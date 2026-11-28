@@ -303,3 +303,43 @@ NS.RegisterNamedMob(57164, {
     },
 })
 -- === END: 57164 ===
+
+-- === ENTRY: 54631 ===
+NS.RegisterNamedMob(54631, {
+    name = "Living Air",
+    subtitle = "Unbound air elemental",
+    species = "unbound_air_elemental",
+    zone = "Dawning Valley, Wandering Isle",
+    source = "Living Air",
+    facts = {
+        { "Race", "Unbound air elemental" },
+        { "Creature Type", "Elemental" },
+        { "Location", "Dawning Valley, Wandering Isle" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        The Living Air can be found in the Dawning Valley on the Wandering Isle, summoned at the Shrine of the Summer Breeze.
+    ]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 73212,
+            name = "Lightning Bolt",
+            text = [=[Blasts an enemy with lightning, inflicting damage.]=],
+        },
+        {
+            spellID = 108693,
+            name = "Lightning Cloud",
+            text = [=[
+                Creates a cloud of lightning that lasts 15 sec., blasting all enemies in a selected area for 37 to 41 Nature damage and inflicting 25 additional damage every 5 sec.
+            ]=],
+        },
+    },
+    sections = {
+        {
+            title = "Objective of",
+            text = [=[- Drops Fluttering Breeze for Fanning the Flames.]=],
+        },
+    },
+})
+-- === END: 54631 ===

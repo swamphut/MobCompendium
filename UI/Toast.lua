@@ -57,6 +57,9 @@ local STYLE_CONFIG = {
 }
 
 local toastFrame
+-- Dedicated always-shown frame runs OnUpdate even while toastFrame is hidden during the GAP
+-- between consecutive toasts (WoW pauses OnUpdate on hidden frames).
+local driverFrame = CreateFrame("Frame")
 local queue = {}
 local queuedKeys = {}
 local activeToast = nil
@@ -104,9 +107,9 @@ local function ShowNextToast()
     if #queue == 0 then
         activeToast = nil
         state = "IDLE"
+        driverFrame:SetScript("OnUpdate", nil)
         if toastFrame then
             toastFrame:Hide()
-            toastFrame:SetScript("OnUpdate", nil)
         end
         return
     end
@@ -147,7 +150,7 @@ end
 
 local function OnToastUpdate(_, elapsed)
     if state == "IDLE" then
-        toastFrame:SetScript("OnUpdate", nil)
+        driverFrame:SetScript("OnUpdate", nil)
         return
     end
 
@@ -185,7 +188,7 @@ local function OnToastUpdate(_, elapsed)
             else
                 activeToast = nil
                 state = "IDLE"
-                toastFrame:SetScript("OnUpdate", nil)
+                driverFrame:SetScript("OnUpdate", nil)
             end
         end
     elseif state == "GAP" then
@@ -320,7 +323,7 @@ local function EnsureToastFrame()
         else
             activeToast = nil
             state = "IDLE"
-            toastFrame:SetScript("OnUpdate", nil)
+            driverFrame:SetScript("OnUpdate", nil)
         end
     end)
 
@@ -356,7 +359,7 @@ function Toast.Enqueue(payload)
 
     if state == "IDLE" then
         ShowNextToast()
-        toastFrame:SetScript("OnUpdate", OnToastUpdate)
+        driverFrame:SetScript("OnUpdate", OnToastUpdate)
     end
 end
 
@@ -366,9 +369,9 @@ function Toast.Clear()
     activeToast = nil
     state = "IDLE"
     isHovered = false
+    driverFrame:SetScript("OnUpdate", nil)
     if toastFrame then
         toastFrame:Hide()
-        toastFrame:SetScript("OnUpdate", nil)
     end
 end
 

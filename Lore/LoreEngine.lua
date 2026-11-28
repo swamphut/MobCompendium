@@ -248,13 +248,16 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
         return mobToSpeciesCache[npcID] or nil
     end
 
-    -- Tier 1: Named mob explicitly declares its species/faction.
+    -- Tier 1: Named mob explicitly declares its species/faction (supporting redirect aliases).
     local named = LoreEngine.GetNamedMob(npcID, mobName)
-    if named and named.species and lore.Species and lore.Species[named.species] then
-        if npcID then
-            mobToSpeciesCache[npcID] = lore.Species[named.species]
+    if named and named.species then
+        local sp = LoreEngine.GetSpecies(named.species)
+        if sp then
+            if npcID then
+                mobToSpeciesCache[npcID] = sp
+            end
+            return sp
         end
-        return lore.Species[named.species]
     end
 
     local resolvedName = mobName
@@ -303,10 +306,20 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
 end
 
 function LoreEngine.GetSpecies(speciesID)
-    if not speciesID or not NS.Lore or not NS.Lore.Species then
+    if type(speciesID) ~= "string" or speciesID == "" or not NS.Lore then
         return nil
     end
-    return NS.Lore.Species[speciesID]
+    if NS.Lore.Species and NS.Lore.Species[speciesID] then
+        return NS.Lore.Species[speciesID]
+    end
+    local lowerID = speciesID:lower()
+    if NS.Lore.Species and NS.Lore.Species[lowerID] then
+        return NS.Lore.Species[lowerID]
+    end
+    if NS.Lore.SpeciesByAlias and NS.Lore.SpeciesByAlias[lowerID] then
+        return NS.Lore.SpeciesByAlias[lowerID]
+    end
+    return nil
 end
 
 -- =========================================================================

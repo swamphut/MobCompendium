@@ -391,3 +391,40 @@ NS.RegisterSpecies("fox", {
     },
 })
 -- === END: fox ===
+
+-- === ENTRY: unbound_elemental ===
+NS.RegisterSpecies("unbound_elemental", {
+    kind = "species",
+    title = "Unbound elemental",
+    subtitle = "Species",
+    source = "Unbound elemental",
+    aliases = { "unbound_air_elemental" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "unbound elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Leader", "Elemental Lords" },
+        { "Faction", "Elemental Lords, Independent, Formerly:, Old Gods' forces" },
+    },
+    summary = [=[
+        Unbound elementals are a type of elemental that do not wear the bracers that bind them to Azeroth and the Elemental Plane.
+
+        Though many elementals have titles of nobility, a subcategory of unbound elementals are "elemental nobles", which are armored (but not bound) fire, lava, and air elementals.
+    ]=],
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+        {
+            title = "Types",
+            text = [=[
+                - Unbound air elemental
+                - Unbound earth elemental
+                - Unbound fire elemental
+                - Unbound fel elemental
+                - Unbound water elemental
+                - Unbound lava elemental
+                - Unbound mercury elemental
+            ]=],
+        },
+    },
+})
+-- === END: unbound_elemental ===

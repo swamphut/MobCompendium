@@ -517,53 +517,6 @@ local function SyncStudiedAbilities()
     end
 end
 
-local function HasSpellOrSameName(spells, spellID, fallbackName)
-    if type(spells) ~= "table" or type(spellID) ~= "number" then
-        return false
-    end
-    if spells[spellID] then
-        return true
-    end
-    local targetInfo = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
-    local targetName = (targetInfo and targetInfo.name) or fallbackName
-    if type(targetName) == "string" and targetName ~= "" and C_Spell and C_Spell.GetSpellInfo then
-        local lowerTarget = strlower(targetName)
-        for existingID, _ in pairs(spells) do
-            if type(existingID) == "number" then
-                local info = C_Spell.GetSpellInfo(existingID)
-                if info and type(info.name) == "string" and strlower(info.name) == lowerTarget then
-                    return true
-                end
-            end
-        end
-    end
-    return false
-end
-
--- Backfills study-unlocked curated abilities (such as Midnight-secret combat buffs) into
--- entry.spells on load so they appear in Known Abilities and spell search immediately.
-local function SyncStudiedAbilities()
-    if not MobCompendiumDB or not NS.LoreEngine or not NS.LoreEngine.GetNamedMob or not NS.LoreEngine.EvaluateAbilities then
-        return
-    end
-    for id, entry in pairs(MobCompendiumDB) do
-        if type(id) == "number" and type(entry) == "table" then
-            local named = NS.LoreEngine.GetNamedMob(id, entry.name)
-            if named and type(named.abilities) == "table" and #named.abilities > 0 then
-                local abilities = NS.LoreEngine.EvaluateAbilities(named, id)
-                for _, item in ipairs(abilities) do
-                    if item.observed and type(item.spellID) == "number" then
-                        entry.spells = entry.spells or {}
-                        if not HasSpellOrSameName(entry.spells, item.spellID, item.name) then
-                            entry.spells[item.spellID] = true
-                        end
-                    end
-                end
-            end
-        end
-    end
-end
-
 -- =========================================================================
 -- Discovery Toast Dispatch (Creatures, Abilities, Lore & History — Never Loot)
 -- =========================================================================
@@ -847,10 +800,26 @@ local function HarvestDamageMeterSpells(foughtNpcs)
                     end
                 end
 
-                -- When creatureName is blank, only attribute if a single enemy type was fought during
-                -- this segment; mixed pulls are skipped rather than polluting one mob with another's spells.
-                if not targetNpcID and npcCount == 1 then
-                    targetNpcID = singleNpcID
+                -- When creatureName is blank:
+                --   1. If a single enemy type was fought, attribute directly.
+                --   2. On a mixed pull, if exactly one fought enemy has this ability documented
+                --      in Lore/NamedMobs.lua, attribute unambiguously to that creature.
+                if not targetNpcID then
+                    if npcCount == 1 then
+                        targetNpcID = singleNpcID
+                    elseif NS.LoreEngine and NS.LoreEngine.FindMatchingNamedAbility then
+                        local loreMatchID = nil
+                        local loreMatchCount = 0
+                        for cid, _ in pairs(canonicalFought) do
+                            if NS.LoreEngine.FindMatchingNamedAbility(cid, spellID) then
+                                loreMatchID = cid
+                                loreMatchCount = loreMatchCount + 1
+                            end
+                        end
+                        if loreMatchCount == 1 then
+                            targetNpcID = loreMatchID
+                        end
+                    end
                 end
 
                 if targetNpcID then

@@ -5,6 +5,7 @@ local _, NS = ...
 -- human-editable, and reloadable with /reload.
 NS.Lore = NS.Lore or {}
 NS.Lore.Species = NS.Lore.Species or {}
+NS.Lore.SpeciesByAlias = NS.Lore.SpeciesByAlias or {}
 NS.Lore.NamedMobs = NS.Lore.NamedMobs or {}
 NS.Lore.NamedMobByAlias = NS.Lore.NamedMobByAlias or {}
 NS.Lore.NamedMobsByName = NS.Lore.NamedMobsByName or {}
@@ -83,6 +84,14 @@ function NS.RegisterSpecies(id, data)
     NormalizeEntryText(data)
     data.id = id
     NS.Lore.Species[id] = data
+
+    if type(data.aliases) == "table" then
+        for _, alias in ipairs(data.aliases) do
+            if type(alias) == "string" and alias ~= "" then
+                NS.Lore.SpeciesByAlias[alias:lower()] = data
+            end
+        end
+    end
 end
 
 function NS.RegisterNamedMob(npcID, data)

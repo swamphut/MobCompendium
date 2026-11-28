@@ -897,12 +897,24 @@ function parseArticle(page, opts) {
         }
     }
 
+    const raceRaw = boxParams.race || "";
+    const raceLinkMatch = raceRaw.match(/\[\[([^|#\]]+)/);
+    const raceTarget = raceLinkMatch ? cleanWikitext(raceLinkMatch[1]) : null;
+    const requestedSlug = opts.title ? slugify(opts.title) : null;
+    const finalSlug = opts.id && mode !== "npc" ? slugify(opts.id) : slugify(page.title);
+    const aliases = [];
+    if (mode !== "npc" && requestedSlug && requestedSlug !== finalSlug) {
+        aliases.push(requestedSlug);
+    }
+
     return {
         mode,
         title: page.title,
         npcID: opts.id && mode === "npc" ? Number(opts.id) : detectedNpcId,
-        slug: opts.id && mode !== "npc" ? slugify(opts.id) : slugify(page.title),
+        slug: finalSlug,
+        aliases,
         race: boxParams.race ? cleanWikitext(boxParams.race) : null,
+        raceTarget,
         affiliation: boxParams.affiliation ? cleanWikitext(boxParams.affiliation) : null,
         location: opts.zone || (boxParams.location ? cleanWikitext(boxParams.location) : null),
         area: boxParams.area ? cleanWikitext(boxParams.area) : null,
@@ -1008,6 +1020,9 @@ function generateSpeciesLua(parsed) {
     lines.push(`    title = ${luaString(parsed.title)},`);
     lines.push(`    subtitle = ${luaString(subtitle)},`);
     lines.push(`    source = ${luaString(parsed.title)},`);
+    if (parsed.aliases && parsed.aliases.length > 0) {
+        lines.push(`    aliases = { ${parsed.aliases.map(luaString).join(", ")} },`);
+    }
     lines.push(`    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).`);
     lines.push(`    keywords = { ${keywords.map(luaString).join(", ")} },`);
     if (inferredTypes.length > 0) {
@@ -1094,7 +1109,9 @@ function generateNamedMobLua(parsed, opts) {
         );
     }
 
-    const speciesId = opts.speciesId ? slugify(opts.speciesId) : (parsed.race ? slugify(parsed.race) : null);
+    const speciesId = opts.speciesId
+        ? slugify(opts.speciesId)
+        : (parsed.raceTarget ? slugify(parsed.raceTarget) : (parsed.race ? slugify(parsed.race) : null));
     const subtitleParts = [];
     if (parsed.race) subtitleParts.push(parsed.race);
     if (parsed.affiliation) subtitleParts.push(parsed.affiliation);
@@ -1203,6 +1220,74 @@ function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
     return "added";
 }
 
+function mergeSpeciesAliases(filePath, entryKey, newAliases) {
+    if (!newAliases || newAliases.length === 0 || !fs.existsSync(filePath)) {
+        return null;
+    }
+    const existing = fs.readFileSync(filePath, "utf8");
+    const startMarker = `-- === ENTRY: ${entryKey} ===`;
+    const endMarker = `-- === END: ${entryKey} ===`;
+    const startIdx = existing.indexOf(startMarker);
+    const endIdx = existing.indexOf(endMarker);
+    if (startIdx === -1 || endIdx === -1) {
+        return null;
+    }
+
+    const entryBlock = existing.slice(startIdx, endIdx + endMarker.length);
+    const aliasLineRegex = /^(\s*aliases\s*=\s*\{)([^}]*)(\},?)$/m;
+    const aliasMatch = entryBlock.match(aliasLineRegex);
+    let updatedBlock;
+    let addedAliases = [];
+
+    if (aliasMatch) {
+        const currentAliases = Array.from(aliasMatch[2].matchAll(/"([^"]+)"/g)).map((m) => m[1]);
+        const seen = new Set(currentAliases.map((a) => a.toLowerCase()));
+        for (const a of newAliases) {
+            if (!seen.has(a.toLowerCase())) {
+                seen.add(a.toLowerCase());
+                currentAliases.push(a);
+                addedAliases.push(a);
+            }
+        }
+        if (addedAliases.length === 0) {
+            return { added: [] };
+        }
+        const replacement = `${aliasMatch[1]} ${currentAliases.map(luaString).join(", ")} ${aliasMatch[3]}`;
+        updatedBlock = entryBlock.replace(aliasLineRegex, replacement);
+    } else {
+        addedAliases = [...newAliases];
+        const sourceLineRegex = /^(\s*source\s*=\s*[^\n]+)$/m;
+        if (!sourceLineRegex.test(entryBlock)) {
+            return null;
+        }
+        updatedBlock = entryBlock.replace(
+            sourceLineRegex,
+            `$1\n    aliases = { ${addedAliases.map(luaString).join(", ")} },`
+        );
+    }
+
+    const updated = existing.slice(0, startIdx) + updatedBlock + existing.slice(endIdx + endMarker.length);
+    fs.writeFileSync(filePath, updated, "utf8");
+    return { added: addedAliases };
+}
+
+function speciesExistsInFile(filePath, speciesId) {
+    if (!speciesId || !fs.existsSync(filePath)) {
+        return false;
+    }
+    const text = fs.readFileSync(filePath, "utf8");
+    if (text.includes(`-- === ENTRY: ${speciesId} ===`) || text.includes(`NS.RegisterSpecies("${speciesId}"`)) {
+        return true;
+    }
+    const aliasRegex = /aliases\s*=\s*\{([^}]*)\}/g;
+    for (const m of text.matchAll(aliasRegex)) {
+        if (m[1].includes(`"${speciesId}"`)) {
+            return true;
+        }
+    }
+    return false;
+}
+
 // =========================================================================
 // Main
 // =========================================================================
@@ -1222,6 +1307,24 @@ async function main() {
         return;
     }
 
+    // If a redirected species fetch targets an entry that already exists (without --overwrite),
+    // automatically append the redirect slug to its `aliases` instead of failing.
+    if (!isNpc && !opts.overwrite && parsed.aliases && parsed.aliases.length > 0 && speciesExistsInFile(SPECIES_FILE, entryKey)) {
+        const merged = mergeSpeciesAliases(SPECIES_FILE, entryKey, parsed.aliases);
+        if (merged) {
+            if (merged.added.length > 0) {
+                console.log(
+                    `[ALIASED] "${opts.title}" redirects to "${parsed.title}" ('${entryKey}') -> added alias ${merged.added.map((a) => `'${a}'`).join(", ")} in ${path.relative(ROOT_DIR, SPECIES_FILE)}`
+                );
+            } else {
+                console.log(
+                    `[OK] "${opts.title}" already linked to "${parsed.title}" ('${entryKey}') in ${path.relative(ROOT_DIR, SPECIES_FILE)}`
+                );
+            }
+            return;
+        }
+    }
+
     const action = upsertEntryBlock(
         targetFile,
         isNpc ? FILE_HEADERS.named : FILE_HEADERS.species,
@@ -1233,6 +1336,9 @@ async function main() {
     console.log(
         `[${action.toUpperCase()}] ${parsed.title} (${isNpc ? "npcID " + entryKey : parsed.mode + " '" + entryKey + "'"}) -> ${path.relative(ROOT_DIR, targetFile)}`
     );
+    if (!isNpc && parsed.aliases && parsed.aliases.length > 0) {
+        console.log(`Aliases:  ${parsed.aliases.join(", ")} (redirected from "${opts.title}")`);
+    }
     console.log(`Sections: ${parsed.sections.map((s) => s.title).join(", ") || "(summary only)"}`);
     if (parsed.abilities && parsed.abilities.length > 0) {
         console.log(`Abilities: ${parsed.abilities.map((a) => a.name).join(", ")}`);
@@ -1247,19 +1353,15 @@ async function main() {
 
     // Remind the author when a newly fetched NPC links to a species not yet in Lore/Species.lua.
     if (isNpc) {
-        const speciesId = opts.speciesId ? slugify(opts.speciesId) : (parsed.race ? slugify(parsed.race) : null);
-        if (speciesId) {
-            const speciesText = fs.existsSync(SPECIES_FILE) ? fs.readFileSync(SPECIES_FILE, "utf8") : "";
-            const hasSpecies =
-                speciesText.includes(`-- === ENTRY: ${speciesId} ===`) ||
-                speciesText.includes(`NS.RegisterSpecies("${speciesId}"`);
-            if (!hasSpecies) {
-                const fetchTitle = parsed.race || speciesId;
-                console.log(
-                    `Hint:     Species "${speciesId}" is not in Lore/Species.lua yet.\n` +
-                    `          Fetch it with: node tools/fetch-wiki.mjs "${fetchTitle}" --species`
-                );
-            }
+        const speciesId = opts.speciesId
+            ? slugify(opts.speciesId)
+            : (parsed.raceTarget ? slugify(parsed.raceTarget) : (parsed.race ? slugify(parsed.race) : null));
+        if (speciesId && !speciesExistsInFile(SPECIES_FILE, speciesId)) {
+            const fetchTitle = parsed.raceTarget || parsed.race || speciesId;
+            console.log(
+                `Hint:     Species "${speciesId}" is not in Lore/Species.lua yet.\n` +
+                `          Fetch it with: node tools/fetch-wiki.mjs "${fetchTitle}" --species`
+            );
         }
     }
 }
