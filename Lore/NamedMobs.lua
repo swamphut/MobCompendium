@@ -40,3 +40,59 @@ NS.RegisterNamedMob(55506, {
     },
 })
 -- === END: 55506 ===
+
+-- === ENTRY: 53714 ===
+NS.RegisterNamedMob(53714, {
+    name = "Training Target",
+    subtitle = "Named Creature",
+    zone = "Shang Xi Training Grounds, Wandering Isle",
+    source = "Training Target",
+    facts = {
+        { "Creature Type", "Uncategorized" },
+        { "Location", "Shang Xi Training Grounds, Wandering Isle" },
+    },
+    summary = [=[
+        Training Targets are training dummies used in the first combat quest of newly-created pandaren. Found at the Shang Xi Training Grounds on the Wandering Isle, Master Shang Xi directs adventurers to destroy five Training Targets before continuing in their training.
+    ]=],
+    sections = {
+        {
+            title = "Quests",
+            text = [=[- The Lesson of the Sandy Fist]=],
+        },
+    },
+})
+-- === END: 53714 ===
+
+-- === ENTRY: 53704 ===
+NS.RegisterNamedMob(53704, {
+    name = "Corsac Fox",
+    subtitle = "Fox",
+    species = "fox",
+    zone = "Dawning Valley, Wandering Isle",
+    source = "Corsac Fox",
+    facts = {
+        { "Race", "Fox" },
+        { "Creature Type", "Beast" },
+        { "Location", "Dawning Valley, Wandering Isle" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Corsac Foxes are foxes found in the Dawning Valley of the Wandering Isle. They can sometimes be seen hunting Mottled Rabbits.
+    ]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 75529,
+            name = "Agile Focus",
+            text = [=[Focusing intensely, the caster will dodge the next 1 attack.]=],
+        },
+        {
+            spellID = 75533,
+            name = "Wily Wits",
+            text = [=[Focusing intensely, the caster will dodge the next 1 spell.]=],
+        },
+    },
+    sections = {
+    },
+})
+-- === END: 53704 ===

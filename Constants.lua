@@ -127,7 +127,7 @@ NS.RANK_CONFIG = {
     },
     normal = {
         text = "Normal",
-        icon = "Interface\\Icons\\Achievement_character_human_male",
+        icon = "Interface\\Icons\\Ability_DualWield",
         coords = { 0, 1, 0, 1 },
         color = { 1, 1, 1 }
     },

@@ -7,8 +7,8 @@ local Toast = NS.UI.Toast
 local TOAST_WIDTH = 306
 local TOAST_HEIGHT = 64
 local FADE_IN_DURATION = 0.25
-local HOLD_DURATION = 3.8
-local FADE_OUT_DURATION = 0.5
+local HOLD_DURATION = 6.0
+local FADE_OUT_DURATION = 0.6
 local QUEUE_GAP_DURATION = 0.15
 
 local STYLE_CONFIG = {
@@ -82,11 +82,17 @@ local function IsToastSoundEnabled()
     return true
 end
 
-local function PlayToastSound()
+local function PlayToastSound(kind)
     if not IsToastSoundEnabled() then
         return
     end
-    local soundID = (SOUNDKIT and SOUNDKIT.UI_BNET_TOAST) or 18019
+    local soundID
+    if kind == "creature" then
+        soundID = SOUNDKIT and SOUNDKIT.CONTENT_TRACKING_ITEM_ACQUIRED_TOAST
+    else
+        soundID = SOUNDKIT and SOUNDKIT.HOUSING_ENDEAVORS_TASK_COMPLETE_TOAST
+    end
+    soundID = soundID or (SOUNDKIT and SOUNDKIT.IG_ABILITY_PAGE_TURN) or 836
     pcall(PlaySound, soundID, "Master")
 end
 
@@ -136,7 +142,7 @@ local function ShowNextToast()
 
     toastFrame:SetAlpha(0)
     toastFrame:Show()
-    PlayToastSound()
+    PlayToastSound(nextItem.kind)
 end
 
 local function OnToastUpdate(_, elapsed)
