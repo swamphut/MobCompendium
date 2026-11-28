@@ -7,6 +7,7 @@ local buttons = {}
 
 function NS.UI.SpellList.Init(parent, anchorTop)
     local scrollFrame = CreateFrame("ScrollFrame", nil, parent, "UIPanelScrollFrameTemplate")
+    NS.ConfigureScrollStep(scrollFrame, 44)
 
     scrollFrame:SetPoint("TOP", anchorTop, "BOTTOM", 0, -5)
     scrollFrame:SetPoint("LEFT", parent, "LEFT", 10, 0)

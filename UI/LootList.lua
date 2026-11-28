@@ -21,6 +21,7 @@ end
 
 function NS.UI.LootList.Init(parent, anchorTop, anchorBottom)
     local scrollFrame = CreateFrame("ScrollFrame", nil, parent, "UIPanelScrollFrameTemplate")
+    NS.ConfigureScrollStep(scrollFrame, 44)
 
     scrollFrame:SetPoint("TOP", anchorTop, "BOTTOM", 0, -5)
     scrollFrame:SetPoint("LEFT", parent, "LEFT", 10, 0)

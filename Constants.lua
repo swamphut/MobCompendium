@@ -54,6 +54,27 @@ function NS.GetItemQualityColor(quality)
     return 1, 1, 1
 end
 
+-- Replaces UIPanelScrollFrameTemplate's default half-page mousewheel jump with a gentle,
+-- fixed pixel step so long lore pages and mob lists scroll comfortably line-by-line.
+function NS.ConfigureScrollStep(scrollFrame, step)
+    if not scrollFrame then
+        return
+    end
+    local px = step or 36
+    scrollFrame:EnableMouseWheel(true)
+    scrollFrame:SetScript("OnMouseWheel", function(self, delta)
+        local current = self:GetVerticalScroll() or 0
+        local maxScroll = self:GetVerticalScrollRange() or 0
+        local nextScroll = current - (delta * px)
+        if nextScroll < 0 then
+            nextScroll = 0
+        elseif nextScroll > maxScroll then
+            nextScroll = maxScroll
+        end
+        self:SetVerticalScroll(nextScroll)
+    end)
+end
+
 -- Midnight restricts live combat telemetry and map coordinates inside instanced content;
 -- presenting those gaps as in-universe "redacted" notes keeps the zoologist journal immersive.
 NS.LORE_REDACTED_TITLE = "[ REDACTED ]"

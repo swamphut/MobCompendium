@@ -13,6 +13,7 @@ local lootCache = {}           -- [guid]  = { [itemID] = true }; prevents duplic
 local tempSpellCache = {}      -- [guid]  = { [spellID] = true }; buffers non-secret casts until defeat is confirmed
 local combatSessionNpcIDs = {} -- [npcID] = true; tracks distinct enemy types fought in the active combat segment
 local pendingNpcSpells = {}    -- [npcID] = { spells, time }; holds post-combat spells if loot arrives after regen
+local pendingCreatureToast = {} -- [npcID] = true; defers discovery toast if mob was first logged as "Unknown (Looted)"
 local lastProcessedDMSessionID = nil
 
 local inCombat = false
@@ -52,6 +53,9 @@ SlashCmdList["MobCompendiumReset"] = function()
     MobCompendiumDB = { dbVersion = NS.DB_VERSION }
     NS.InitSettings()
     NS.ResetUI()
+    if NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
+        NS.UI.Toast.Clear()
+    end
     print("|cff00ffffMobCompendium:|r Database has been reset.")
 end
 
@@ -168,7 +172,53 @@ local function ClearCombatCaches()
     tempSpellCache = {}
     combatSessionNpcIDs = {}
     pendingNpcSpells = {}
+    pendingCreatureToast = {}
     lastTargetGUID = nil
+end
+
+-- =========================================================================
+-- Discovery Toast Dispatch (Creatures, Abilities, Lore & History — Never Loot)
+-- =========================================================================
+
+local function EnqueueCreatureToast(npcID, mobName, rank, zoneLabel)
+    if not (NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue) then
+        return
+    end
+    local rConfig = NS.RANK_CONFIG and (NS.RANK_CONFIG[rank] or NS.RANK_CONFIG.normal)
+    NS.UI.Toast.Enqueue({
+        kind = "creature",
+        title = mobName,
+        subtitle = zoneLabel or "",
+        icon = rConfig and rConfig.icon or nil,
+        npcID = npcID,
+        rightTab = "lore",
+        dedupeKey = "creature:" .. tostring(npcID),
+    })
+end
+
+local function NotifyNewSpell(npcID, spellID)
+    if not (NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue) then
+        return
+    end
+    local spellInfo = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
+    local spellName = spellInfo and spellInfo.name
+    if not spellName or spellName == "" then
+        return
+    end
+
+    local entry = MobCompendiumDB and MobCompendiumDB[npcID]
+    local mobName = (entry and entry.name) or (npcMetaCache[npcID] and npcMetaCache[npcID].name) or "Unknown Creature"
+    local matchedLoreAbility = NS.LoreEngine and NS.LoreEngine.FindMatchingNamedAbility(npcID, spellID)
+
+    NS.UI.Toast.Enqueue({
+        kind = matchedLoreAbility and "loreAbility" or "ability",
+        title = spellName,
+        subtitle = matchedLoreAbility and (mobName .. " · Field Lore Updated") or mobName,
+        icon = spellInfo.iconID,
+        npcID = npcID,
+        rightTab = matchedLoreAbility and "lore" or "lootspells",
+        dedupeKey = "spell:" .. tostring(npcID) .. ":" .. tostring(spellID),
+    })
 end
 
 -- Scans for the highest sessionID rather than relying on array order, because Blizzard does not
@@ -287,6 +337,7 @@ local function HarvestDamageMeterSpells(foughtNpcs)
                         if not entry.spells[spellID] then
                             entry.spells[spellID] = true
                             addedAny = true
+                            NotifyNewSpell(targetNpcID, spellID)
                             if debugMode then
                                 print(string.format("|cff00ff00[MobC Debug]|r Recorded post-combat spell %d (%s) for npcID %d", spellID, spellInfo.name, targetNpcID))
                             end
@@ -491,15 +542,20 @@ end
 -- Database Persistence Helpers
 -- =========================================================================
 
-local function FlushSpellsToEntry(entry, guid)
-    if not guid or not tempSpellCache[guid] then
+local function FlushSpellsToEntry(entry, guid, npcID)
+    if not entry or not guid or not tempSpellCache[guid] then
         return
     end
     if not entry.spells then
         entry.spells = {}
     end
     for spellID, _ in pairs(tempSpellCache[guid]) do
-        entry.spells[spellID] = true
+        if not entry.spells[spellID] then
+            entry.spells[spellID] = true
+            if npcID then
+                NotifyNewSpell(npcID, spellID)
+            end
+        end
     end
     tempSpellCache[guid] = nil
 end
@@ -515,6 +571,11 @@ local function RecordMobKill(npcID, mobName, rank, creatureType, sourceGUID)
     local finalType = creatureType or (meta and meta.type)
 
     local location = GetLocationData()
+
+    -- Snapshot current lore unlocks for this creature's species BEFORE mutating MobCompendiumDB
+    -- so we can accurately detect newly unlocked broods/tribes, Field Notes, and History chapters.
+    local matchedSpecies = NS.LoreEngine and NS.LoreEngine.ResolveSpeciesForMob(npcID, finalName)
+    local beforeSpeciesSnap = matchedSpecies and NS.LoreEngine.SnapshotSpeciesUnlocks(matchedSpecies.id) or nil
 
     -- Blizzard blocks player map coordinates inside instances; skip the query there so
     -- instanced encounters cleanly display the lore-redacted location notice instead.
@@ -542,16 +603,33 @@ local function RecordMobKill(npcID, mobName, rank, creatureType, sourceGUID)
     end
 
     local entry = MobCompendiumDB[npcID]
-    FlushSpellsToEntry(entry, sourceGUID)
+    local newSpellsToToast = {}
 
-    -- Absorb any post-combat DamageMeter spells buffered before this loot-confirmed kill arrived.
+    -- Collect buffered spells and pending DamageMeter spells, deferring ability toasts until
+    -- after the new-creature toast so notifications appear in a natural order.
+    if sourceGUID and tempSpellCache[sourceGUID] then
+        if not entry.spells then
+            entry.spells = {}
+        end
+        for sID, _ in pairs(tempSpellCache[sourceGUID]) do
+            if not entry.spells[sID] then
+                entry.spells[sID] = true
+                table.insert(newSpellsToToast, sID)
+            end
+        end
+        tempSpellCache[sourceGUID] = nil
+    end
+
     local pending = pendingNpcSpells[npcID]
     if pending and (GetTime() - pending.time) < 60 then
         if not entry.spells then
             entry.spells = {}
         end
         for sID, _ in pairs(pending.spells) do
-            entry.spells[sID] = true
+            if not entry.spells[sID] then
+                entry.spells[sID] = true
+                table.insert(newSpellsToToast, sID)
+            end
         end
         pendingNpcSpells[npcID] = nil
     end
@@ -608,6 +686,30 @@ local function RecordMobKill(npcID, mobName, rank, creatureType, sourceGUID)
         seenAliveGUIDs[sourceGUID] = nil
     end
 
+    -- Fire discovery toasts in natural priority order: New Creature -> Abilities -> Lore Unlocks.
+    if newMob then
+        if entry.name and entry.name ~= "Unknown (Looted)" then
+            local toastZone = (location.zoneName and location.zoneName ~= "General")
+                and location.zoneName
+                or location.parentMapName
+            EnqueueCreatureToast(npcID, entry.name, encounter.rank or finalRank, toastZone)
+        else
+            pendingCreatureToast[npcID] = true
+        end
+    end
+
+    for _, sID in ipairs(newSpellsToToast) do
+        NotifyNewSpell(npcID, sID)
+    end
+
+    if matchedSpecies and beforeSpeciesSnap and NS.LoreEngine and NS.UI and NS.UI.Toast then
+        local newUnlocks = NS.LoreEngine.DiffSpeciesUnlocks(matchedSpecies.id, beforeSpeciesSnap)
+        for _, unlock in ipairs(newUnlocks) do
+            unlock.npcID = npcID
+            NS.UI.Toast.Enqueue(unlock)
+        end
+    end
+
     if NS.UpdateUI then
         NS.UpdateUI()
     end
@@ -625,9 +727,11 @@ local function UpgradeExistingEntryMetadata(npcID, name, rank, creatureType)
     end
 
     local changed = false
+    local upgradedName = false
     if name and (not entry.name or entry.name == "Unknown (Looted)") then
         entry.name = name
         changed = true
+        upgradedName = true
     end
 
     if entry.encounters then
@@ -641,6 +745,18 @@ local function UpgradeExistingEntryMetadata(npcID, name, rank, creatureType)
                 changed = true
             end
         end
+    end
+
+    if upgradedName and pendingCreatureToast[npcID] then
+        pendingCreatureToast[npcID] = nil
+        local toastZone = nil
+        if entry.encounters then
+            for _, enc in pairs(entry.encounters) do
+                toastZone = (enc.zoneName and enc.zoneName ~= "General") and enc.zoneName or enc.parentMap
+                break
+            end
+        end
+        EnqueueCreatureToast(npcID, name, rank, toastZone)
     end
 
     if changed and NS.UpdateUI then
@@ -898,7 +1014,7 @@ local function OnLootAvailable()
 
                     if alreadyCountedAsBoss then
                         killedGUIDs[sourceGUID] = true
-                        FlushSpellsToEntry(MobCompendiumDB[npcID], sourceGUID)
+                        FlushSpellsToEntry(MobCompendiumDB[npcID], sourceGUID, npcID)
                     else
                         local eng = engagedGUIDs[sourceGUID]
                         local meta = npcMetaCache[npcID]
@@ -1036,6 +1152,7 @@ local function OnUnitSpellCast(event, unitTarget, _, spellID)
             end
             if not MobCompendiumDB[npcID].spells[resolvedSpellID] then
                 MobCompendiumDB[npcID].spells[resolvedSpellID] = true
+                NotifyNewSpell(npcID, resolvedSpellID)
                 if debugMode then
                     print("|cff00ff00[MobC Debug]|r Saved spell " .. resolvedSpellID .. " directly to npcID " .. npcID)
                 end

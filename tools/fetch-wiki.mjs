@@ -1,0 +1,1147 @@
+#!/usr/bin/env node
+/**
+ * MobCompendium Offline Warcraft Wiki Fetcher
+ *
+ * Fetches a Warcraft Wiki article (https://warcraft.wiki.gg) via the official
+ * MediaWiki Action API, cleans the wikitext into readable prose, extracts
+ * infobox facts and npcIDs, and writes a human-editable Lua entry directly into
+ * Lore/Species.lua or Lore/NamedMobs.lua.
+ *
+ * Zero external dependencies — uses Node.js built-in fetch().
+ *
+ * Usage:
+ *   node tools/fetch-wiki.mjs "Virmen" --species
+ *   node tools/fetch-wiki.mjs "Defias Brotherhood" --faction
+ *   node tools/fetch-wiki.mjs "Raggis" --npc
+ *   node tools/fetch-wiki.mjs "Raggis" --npc --id 55506 --species-id virmen
+ *   node tools/fetch-wiki.mjs "Virmen" --species --overwrite
+ *   node tools/fetch-wiki.mjs "Virmen" --species --dry-run
+ *
+ * All adapted text from Warcraft Wiki is licensed under CC BY-SA 4.0.
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT_DIR = path.resolve(__dirname, "..");
+const SPECIES_FILE = path.join(ROOT_DIR, "Lore", "Species.lua");
+const NAMED_MOBS_FILE = path.join(ROOT_DIR, "Lore", "NamedMobs.lua");
+
+const API_URL = "https://warcraft.wiki.gg/api.php";
+const USER_AGENT = "MobCompendiumWikiTool/1.0 (https://warcraft.wiki.gg; CC BY-SA 4.0 attribution)";
+
+// Sections that rarely belong in an in-game bestiary/field journal.
+const DEFAULT_SKIP_SECTIONS = new Set([
+    "gallery",
+    "references",
+    "external links",
+    "patch changes",
+    "see also",
+    "as a companion pet",
+    "as a mount",
+    "as a battle pet",
+    "criteria of",
+    "videos",
+    "speculation",
+    "in hearthstone",
+    "in the rpg",
+    "world of warcraft: the roleplaying game",
+    "warcraft iii",
+    "merchandise",
+    "notable",
+    "notable members",
+    "known",
+    "known members",
+]);
+
+// =========================================================================
+// CLI Argument Parsing
+// =========================================================================
+
+function parseArgs(argv) {
+    const opts = {
+        title: null,
+        mode: "auto", // "species" | "faction" | "npc" | "auto"
+        id: null,
+        speciesId: null,
+        zone: null,
+        overwrite: false,
+        dryRun: false,
+        includeTrivia: false,
+        includeAllSections: false,
+    };
+
+    for (let i = 0; i < argv.length; i++) {
+        const arg = argv[i];
+        if (arg === "--species") {
+            opts.mode = "species";
+        } else if (arg === "--faction") {
+            opts.mode = "faction";
+        } else if (arg === "--npc" || arg === "--mob") {
+            opts.mode = "npc";
+        } else if (arg === "--id" && argv[i + 1]) {
+            opts.id = argv[++i];
+        } else if ((arg === "--species-id" || arg === "--group") && argv[i + 1]) {
+            opts.speciesId = argv[++i];
+        } else if (arg === "--zone" && argv[i + 1]) {
+            opts.zone = argv[++i];
+        } else if (arg === "--overwrite") {
+            opts.overwrite = true;
+        } else if (arg === "--dry-run") {
+            opts.dryRun = true;
+        } else if (arg === "--include-trivia") {
+            opts.includeTrivia = true;
+        } else if (arg === "--all-sections") {
+            opts.includeAllSections = true;
+        } else if (arg === "-h" || arg === "--help") {
+            printHelp();
+            process.exit(0);
+        } else if (!arg.startsWith("-") && !opts.title) {
+            opts.title = arg;
+        }
+    }
+
+    if (!opts.title) {
+        printHelp();
+        process.exit(1);
+    }
+    return opts;
+}
+
+function printHelp() {
+    console.log(`
+MobCompendium Warcraft Wiki Fetcher
+
+Usage:
+  node tools/fetch-wiki.mjs "<Wiki Page Title>" [options]
+
+Options:
+  --species             Save as a species entry in Lore/Species.lua
+  --faction             Save as a faction entry in Lore/Species.lua
+  --npc                 Save as a unique named mob in Lore/NamedMobs.lua
+  --id <id>             Override slug ID (for species) or numeric npcID (for --npc)
+  --species-id <slug>   Link a named mob to a species/faction ID (e.g. virmen)
+  --zone "<Zone>"       Override zone label for a named mob
+  --include-trivia      Include "Notes and trivia" section
+  --all-sections        Keep sections normally skipped (except Gallery/References/Links/Patch)
+  --overwrite           Replace an existing entry block if it already exists
+  --dry-run             Print the generated Lua block without modifying any files
+  -h, --help            Show this help message
+`);
+}
+
+function slugify(str) {
+    return String(str || "")
+        .toLowerCase()
+        .replace(/['’]/g, "")
+        .replace(/[^a-z0-9]+/g, "_")
+        .replace(/^_+|_+$/g, "");
+}
+
+// =========================================================================
+// MediaWiki Fetch
+// =========================================================================
+
+async function fetchWikiPage(title) {
+    const params = new URLSearchParams({
+        action: "query",
+        prop: "revisions|categories",
+        rvprop: "content",
+        rvslots: "main",
+        cllimit: "50",
+        titles: title,
+        redirects: "1",
+        format: "json",
+        formatversion: "2",
+    });
+
+    const res = await fetch(`${API_URL}?${params.toString()}`, {
+        headers: { "User-Agent": USER_AGENT },
+    });
+
+    if (!res.ok) {
+        throw new Error(`HTTP ${res.status} fetching "${title}" from warcraft.wiki.gg`);
+    }
+
+    const data = await res.json();
+    const page = data?.query?.pages?.[0];
+    if (!page || page.missing) {
+        throw new Error(`Warcraft Wiki page not found: "${title}"`);
+    }
+
+    const content = page.revisions?.[0]?.slots?.main?.content || "";
+    const categories = (page.categories || []).map((c) => c.title.replace(/^Category:/, ""));
+
+    return {
+        title: page.title,
+        content,
+        categories,
+    };
+}
+
+// =========================================================================
+// Balanced Wikitext Parsing Helpers
+// =========================================================================
+
+/**
+ * Finds and extracts top-level templates matching a predicate on template name.
+ */
+function extractTemplates(text, namePredicate) {
+    const found = [];
+    let i = 0;
+    while (i < text.length - 1) {
+        if (text[i] === "{" && text[i + 1] === "{") {
+            let depth = 1;
+            let j = i + 2;
+            while (j < text.length - 1 && depth > 0) {
+                if (text[j] === "{" && text[j + 1] === "{") {
+                    depth++;
+                    j += 2;
+                } else if (text[j] === "}" && text[j + 1] === "}") {
+                    depth--;
+                    j += 2;
+                } else {
+                    j++;
+                }
+            }
+            if (depth === 0) {
+                const raw = text.slice(i, j);
+                const inner = raw.slice(2, -2);
+                const pipeIdx = inner.indexOf("|");
+                const name = (pipeIdx === -1 ? inner : inner.slice(0, pipeIdx)).trim();
+                if (namePredicate(name)) {
+                    found.push({ name, raw, inner, start: i, end: j });
+                }
+                i = j;
+                continue;
+            }
+        }
+        i++;
+    }
+    return found;
+}
+
+/**
+ * Splits a template's inner string by top-level `|` (ignoring pipes inside nested {{}} or [[]]).
+ */
+function splitTopLevelPipes(inner) {
+    const parts = [];
+    let current = "";
+    let braceDepth = 0;
+    let bracketDepth = 0;
+
+    for (let i = 0; i < inner.length; i++) {
+        const ch = inner[i];
+        const next = inner[i + 1];
+        if (ch === "{" && next === "{") {
+            braceDepth++;
+            current += "{{";
+            i++;
+        } else if (ch === "}" && next === "}" && braceDepth > 0) {
+            braceDepth--;
+            current += "}}";
+            i++;
+        } else if (ch === "[" && next === "[") {
+            bracketDepth++;
+            current += "[[";
+            i++;
+        } else if (ch === "]" && next === "]" && bracketDepth > 0) {
+            bracketDepth--;
+            current += "]]";
+            i++;
+        } else if (ch === "|" && braceDepth === 0 && bracketDepth === 0) {
+            parts.push(current);
+            current = "";
+        } else {
+            current += ch;
+        }
+    }
+    parts.push(current);
+    return parts;
+}
+
+function parseInfoboxParams(inner) {
+    const parts = splitTopLevelPipes(inner).slice(1);
+    const params = {};
+    for (const part of parts) {
+        const eq = part.indexOf("=");
+        if (eq !== -1) {
+            const key = part.slice(0, eq).trim().toLowerCase();
+            const val = part.slice(eq + 1).trim();
+            if (val) params[key] = val;
+        }
+    }
+    return params;
+}
+
+/**
+ * Strips balanced [[File:...]] / [[Image:...]] / [[Category:...]] links,
+ * even when their captions contain nested [[links]].
+ */
+function stripPrefixedLinks(text, prefixes) {
+    let out = "";
+    let i = 0;
+    const lowerPrefixes = prefixes.map((p) => p.toLowerCase());
+
+    while (i < text.length) {
+        if (text[i] === "[" && text[i + 1] === "[") {
+            const preview = text.slice(i + 2, i + 20).toLowerCase();
+            if (lowerPrefixes.some((p) => preview.startsWith(p))) {
+                let depth = 1;
+                let j = i + 2;
+                while (j < text.length - 1 && depth > 0) {
+                    if (text[j] === "[" && text[j + 1] === "[") {
+                        depth++;
+                        j += 2;
+                    } else if (text[j] === "]" && text[j + 1] === "]") {
+                        depth--;
+                        j += 2;
+                    } else {
+                        j++;
+                    }
+                }
+                i = j;
+                continue;
+            }
+        }
+        out += text[i++];
+    }
+    return out;
+}
+
+/**
+ * Replaces inline templates with clean text (or removes non-prose templates).
+ */
+function cleanTemplates(text) {
+    let result = "";
+    let i = 0;
+
+    while (i < text.length) {
+        if (text[i] === "{" && text[i + 1] === "{") {
+            let depth = 1;
+            let j = i + 2;
+            while (j < text.length - 1 && depth > 0) {
+                if (text[j] === "{" && text[j + 1] === "{") {
+                    depth++;
+                    j += 2;
+                } else if (text[j] === "}" && text[j + 1] === "}") {
+                    depth--;
+                    j += 2;
+                } else {
+                    j++;
+                }
+            }
+            if (depth === 0) {
+                const inner = text.slice(i + 2, j - 2);
+                const parts = splitTopLevelPipes(inner);
+                const name = (parts[0] || "").trim().toLowerCase();
+                result += renderInlineTemplate(name, parts.slice(1));
+                i = j;
+                continue;
+            }
+        }
+        result += text[i++];
+    }
+
+    return result;
+}
+
+function renderInlineTemplate(name, args) {
+    const cleanArgs = args.map((a) => a.trim());
+    const positional = cleanArgs.filter((a) => !/^[a-z0-9_-]+\s*=/i.test(a));
+
+    if (name === "text") {
+        // {{text|say|You no take carrot!}}
+        const line = positional[1] || positional[0] || "";
+        return line ? `"${line}"` : "";
+    }
+    if (name === "abilities" || name === "ability") {
+        // {{Abilities|Burrow|id=125383|Description...|icon=...}}
+        const abilityName = positional[0] || "";
+        const desc = positional[1] || "";
+        return desc ? `${abilityName}: ${desc}` : abilityName;
+    }
+    if (name === "npc" || name === "mob") {
+        // {{NPC|Combat|Raggis|Title|icon=Virmen}}
+        const npcName = positional[1] || positional[0] || "";
+        const npcTitle = positional[2];
+        return npcTitle ? `${npcName} <${npcTitle}>` : npcName;
+    }
+    if (name === "au") {
+        return positional[0] ? `alternate ${positional[0]}` : "";
+    }
+    if (name === "wplink" || name === "wp" || name === "hs" || name === "hearth") {
+        return positional[1] || positional[0] || "";
+    }
+    if (name === "reputation") {
+        return positional[0] || "";
+    }
+    if (name === "questlong" || name === "quest") {
+        return positional[2] || positional[1] || positional[0] || "";
+    }
+    if (name === "item" || name === "loot" || name === "spell") {
+        return positional[1] || positional[0] || "";
+    }
+    if (name === "g" || name === "race" || name === "class" || name === "faction") {
+        return positional[0] || "";
+    }
+    // Strip structural/meta templates (Infobox, Npcbox, Reflist, novel-section, etc.)
+    return "";
+}
+
+function cleanWikitext(raw) {
+    let text = raw || "";
+
+    // Remove HTML comments, <ref> tags, <gallery> blocks, magic words, and raw wiki tables.
+    text = text.replace(/<!--[\s\S]*?-->/g, "");
+    text = text.replace(/<ref\b[^>]*\/>/gi, "");
+    text = text.replace(/<ref\b[^>]*>[\s\S]*?<\/ref>/gi, "");
+    text = text.replace(/<gallery\b[^>]*>[\s\S]*?<\/gallery>/gi, "");
+    text = text.replace(/\{\|[\s\S]*?\|\}/g, "");
+    text = text.replace(/__[A-Z]+__/g, "");
+
+    // Strip [[File:...]], [[Image:...]], [[Category:...]] cleanly (balanced).
+    text = stripPrefixedLinks(text, ["File:", "Image:", "Category:"]);
+
+    // Resolve or strip templates (run twice in case of one level of nesting).
+    text = cleanTemplates(text);
+    text = cleanTemplates(text);
+
+    // Replace remaining [[Target|Label]] and [[Target]] wiki links with readable text.
+    text = text.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, "$2");
+    text = text.replace(/\[\[([^\]]+)\]\]/g, "$1");
+
+    // Strip external links [https://... label] -> label, bare [https://...] -> "".
+    text = text.replace(/\[https?:\/\/[^\s\]]+\s+([^\]]+)\]/g, "$1");
+    text = text.replace(/\[https?:\/\/[^\s\]]+\]/g, "");
+
+    // Strip bold/italic wiki quotes (including multi-line italics), definition headings (;Title), and HTML tags.
+    text = text.replace(/'''|''/g, "");
+    text = text.replace(/^;+\s*/gm, "");
+    text = text.replace(/<br\s*\/?>/gi, "\n");
+    text = text.replace(/<\/?[a-z][^>]*>/gi, "");
+
+    // Normalize list bullets: "*Text" -> "- Text", "**Text" -> "  - Text"
+    text = text.replace(/^\*\*+\s*/gm, "  - ");
+    text = text.replace(/^\*\s*/gm, "- ");
+
+    // Collapse excessive internal spaces while preserving leading bullet indentation and paragraph breaks.
+    text = text
+        .split("\n")
+        .map((line) => {
+            const lead = line.match(/^[ \t]*/)[0];
+            const rest = line.slice(lead.length).replace(/[ \t]+/g, " ").trimEnd();
+            return rest ? `${lead}${rest}` : "";
+        })
+        .join("\n")
+        .replace(/\n{3,}/g, "\n\n")
+        .trim();
+
+    return text;
+}
+
+function parseAbilitiesSection(lines) {
+    const rawText = lines.join("\n");
+    const abilities = [];
+
+    // 1. Prefer structured {{Abilities|Name|id=125383|Description|icon=...}} templates.
+    const templates = extractTemplates(rawText, (n) => /^abilit(y|ies)$/i.test(n));
+    for (const tpl of templates) {
+        const parts = splitTopLevelPipes(tpl.inner).slice(1).map((p) => p.trim());
+        let spellID = null;
+        const positional = [];
+        for (const p of parts) {
+            const kv = p.match(/^([a-z0-9_-]+)\s*=\s*(.*)$/i);
+            if (kv) {
+                if (kv[1].toLowerCase() === "id" && /^\d+$/.test(kv[2].trim())) {
+                    spellID = Number(kv[2].trim());
+                }
+            } else if (p) {
+                positional.push(p);
+            }
+        }
+        const name = cleanWikitext(positional[0] || "");
+        const desc = cleanWikitext(positional[1] || "");
+        if (name) {
+            abilities.push({ spellID, name, text: desc });
+        }
+    }
+
+    if (abilities.length > 0) {
+        return abilities;
+    }
+
+    // 2. Fallback: plain bullet lines formatted like "* '''Name''' - Description" or "* Name: Description".
+    for (const line of lines) {
+        if (!/^\s*\*/.test(line)) continue;
+        const cleaned = cleanWikitext(line.replace(/^\s*\*+\s*/, ""));
+        const match = cleaned.match(/^([^:—-]{2,60}?)\s*(?::|—|-)\s+(.+)$/);
+        if (match) {
+            abilities.push({
+                spellID: null,
+                name: match[1].trim(),
+                text: match[2].trim(),
+            });
+        }
+    }
+
+    return abilities;
+}
+
+const SUBGROUP_HEADINGS = new Set(["broods", "tribes", "clans", "groups"]);
+
+function normalizeExtractedZone(rawZone) {
+    let z = cleanWikitext(rawZone || "").replace(/[.;]+$/, "").trim();
+    // Strip compass/directional prefixes so "north-central Valley of the Four Winds" -> "Valley of the Four Winds".
+    z = z.replace(/^(?:the\s+)?(?:(?:north|south|east|west|central|northern|southern|eastern|western|northeastern|northwestern|southeastern|southwestern|upper|lower)[-\s]+)+/i, "");
+    z = z.replace(/^the\s+/i, "").trim();
+    return z;
+}
+
+function extractZonesFromWikitext(rawCell) {
+    const zones = [];
+    const seen = new Set();
+    const addZone = (z) => {
+        const cleaned = normalizeExtractedZone(z);
+        if (cleaned && !seen.has(cleaned.toLowerCase())) {
+            seen.add(cleaned.toLowerCase());
+            zones.push(cleaned);
+        }
+    };
+
+    // Pull explicit [[Zone]] links first (e.g. "[[Fe-Feng Village]], [[Wandering Isle]]").
+    for (const m of rawCell.matchAll(/\[\[([^|\]]+)(?:\|([^\]]+))?\]\]/g)) {
+        const target = m[1].trim();
+        if (!/^(File|Image|Category):/i.test(target)) {
+            addZone(m[2] || target);
+        }
+    }
+
+    // Fallback: split plain text on commas / " and ".
+    if (zones.length === 0) {
+        const plain = cleanWikitext(rawCell);
+        for (const part of plain.split(/,|\band\b/i)) {
+            addZone(part);
+        }
+    }
+    return zones;
+}
+
+function parseSubgroupsSection(lines) {
+    const rawText = lines.join("\n");
+    const subgroups = [];
+
+    // 1. MediaWiki table format ({| ... |}), e.g. Hozen ==Tribes==.
+    const tableMatch = rawText.match(/\{\|[\s\S]*?\|\}/);
+    if (tableMatch) {
+        const tableLines = tableMatch[0].split(/\r?\n/);
+        let headers = [];
+        let currentRow = [];
+
+        const flushRow = () => {
+            if (currentRow.length === 0) return;
+            const findCol = (pred) => {
+                const idx = headers.findIndex(pred);
+                return idx >= 0 ? (currentRow[idx] || "") : "";
+            };
+            const nameRaw = findCol((h) => h.includes("name") || h.includes("tribe") || h.includes("clan") || h.includes("brood")) || currentRow[0] || "";
+            const leaderRaw = findCol((h) => h.includes("leader") || h.includes("chief"));
+            const locRaw = findCol((h) => h.includes("location") || h.includes("area") || h.includes("zone") || h.includes("home"));
+
+            const name = cleanWikitext(nameRaw).trim();
+            if (name) {
+                const leader = cleanWikitext(leaderRaw).trim() || null;
+                const location = cleanWikitext(locRaw).trim() || null;
+                const zones = locRaw ? extractZonesFromWikitext(locRaw) : [];
+                subgroups.push({ name, leader, location, zones });
+            }
+            currentRow = [];
+        };
+
+        for (const line of tableLines) {
+            const trimmed = line.trim();
+            if (trimmed.startsWith("{|") || trimmed.startsWith("|}") || trimmed.startsWith("|+")) {
+                continue;
+            }
+            if (trimmed.startsWith("|-")) {
+                flushRow();
+                continue;
+            }
+            if (trimmed.startsWith("!")) {
+                const cols = trimmed.slice(1).split("!!").map((c) => cleanWikitext(c.split("|").pop()).toLowerCase());
+                headers = headers.concat(cols);
+                continue;
+            }
+            if (trimmed.startsWith("|")) {
+                const cols = trimmed.slice(1).split("||").map((c) => c.trim());
+                currentRow = currentRow.concat(cols);
+            }
+        }
+        flushRow();
+
+        if (subgroups.length > 0) {
+            return subgroups;
+        }
+    }
+
+    // 2. Bullet list format, e.g. Virmen ==Broods== ("*[[Plump]] in the Wandering Isle").
+    for (const line of lines) {
+        if (!/^\s*\*/.test(line)) continue;
+        const body = line.replace(/^\s*\*+\s*/, "").trim();
+        if (!body) continue;
+
+        const inMatch = body.match(/^(.+?)\s+in\s+(.+)$/i);
+        if (inMatch) {
+            const name = cleanWikitext(inMatch[1]).trim();
+            const locRaw = inMatch[2].trim();
+            const location = cleanWikitext(locRaw).replace(/^the\s+/i, (m) => m[0].toUpperCase() + m.slice(1)).trim();
+            const zones = extractZonesFromWikitext(locRaw);
+            if (name) {
+                subgroups.push({ name, leader: null, location, zones });
+            }
+        } else {
+            const name = cleanWikitext(body).trim();
+            if (name) {
+                subgroups.push({ name, leader: null, location: null, zones: [] });
+            }
+        }
+    }
+
+    return subgroups;
+}
+
+const EXPANSION_MARKERS = {
+    "classic-section": "World of Warcraft",
+    "wow-section": "World of Warcraft",
+    "bc-section": "The Burning Crusade",
+    "tbc-section": "The Burning Crusade",
+    "wotlk-section": "Wrath of the Lich King",
+    "cata-section": "Cataclysm",
+    "mop-section": "Mists of Pandaria",
+    "wod-section": "Warlords of Draenor",
+    "legion-section": "Legion",
+    "bfa-section": "Battle for Azeroth",
+    "sl-section": "Shadowlands",
+    "df-section": "Dragonflight",
+    "tww-section": "The War Within",
+    "midnight-section": "Midnight",
+    "novel-section": "Novel Lore",
+};
+
+const DEFAULT_HISTORY_MIN_KILLS = 60;
+
+function extractLinkHints(rawText) {
+    const hints = [];
+    const seen = new Set();
+    for (const m of (rawText || "").matchAll(/\[\[([^|\]]+)(?:\|([^\]]+))?\]\]/g)) {
+        const target = m[1].trim();
+        if (/^(File|Image|Category):/i.test(target)) continue;
+        const label = (m[2] || target).trim();
+        const key = label.toLowerCase();
+        if (label && !seen.has(key)) {
+            seen.add(key);
+            hints.push(label);
+            if (hints.length >= 6) break;
+        }
+    }
+    return hints;
+}
+
+/**
+ * Splits a History section on inline expansion templates like {{Mop-section}}
+ * so early/general lore stays cleanly separated from expansion events.
+ */
+function splitHistoryBlock(baseTitle, lines) {
+    const chunks = [];
+    let currentTitle = baseTitle;
+    let currentLines = [];
+
+    const flush = () => {
+        const raw = currentLines.join("\n");
+        const cleaned = cleanWikitext(raw);
+        if (cleaned) {
+            chunks.push({
+                title: currentTitle,
+                text: cleaned,
+                hints: extractLinkHints(raw),
+            });
+        }
+        currentLines = [];
+    };
+
+    for (const line of lines) {
+        const markerMatch = line.trim().match(/^\{\{\s*([a-z0-9-]+)\s*(?:\|[^}]*)?\}\}$/i);
+        const markerName = markerMatch && markerMatch[1].toLowerCase();
+        if (markerName && EXPANSION_MARKERS[markerName]) {
+            if (currentLines.some((l) => l.trim() !== "")) {
+                if (currentTitle.toLowerCase() === "history") {
+                    currentTitle = "Early History";
+                }
+                flush();
+            }
+            currentTitle = EXPANSION_MARKERS[markerName];
+            continue;
+        }
+        currentLines.push(line);
+    }
+    flush();
+
+    return chunks;
+}
+
+// =========================================================================
+// Structured Article Extraction
+// =========================================================================
+
+function parseArticle(page, opts) {
+    const raw = page.content;
+
+    // Extract infoboxes & Elinks-NPC before cleaning.
+    const infoboxes = extractTemplates(raw, (n) => /^(infobox\b|npcbox\b)/i.test(n));
+    const primaryBox = infoboxes[0];
+    const boxName = primaryBox ? primaryBox.name.toLowerCase() : "";
+    const boxParams = primaryBox ? parseInfoboxParams(primaryBox.inner) : {};
+
+    const elinks = extractTemplates(raw, (n) => /^elinks-npc/i.test(n));
+    let detectedNpcId = null;
+    if (elinks[0]) {
+        const parts = splitTopLevelPipes(elinks[0].inner).slice(1);
+        for (const p of parts) {
+            const trimmed = p.trim();
+            if (/^\d+$/.test(trimmed)) {
+                detectedNpcId = Number(trimmed);
+                break;
+            }
+        }
+    }
+
+    // Decide mode automatically if not specified.
+    let mode = opts.mode;
+    if (mode === "auto") {
+        if (boxName.startsWith("npcbox") || detectedNpcId) {
+            mode = "npc";
+        } else if (boxName.includes("faction") || boxName.includes("organization")) {
+            mode = "faction";
+        } else {
+            mode = "species";
+        }
+    }
+
+    // Split article into lead + heading sections.
+    const lines = raw.split(/\r?\n/);
+    let leadLines = [];
+    const rawSections = [];
+    let currentSection = null;
+
+    for (const line of lines) {
+        const headingMatch = line.match(/^(={2,4})\s*(.+?)\s*\1\s*$/);
+        if (headingMatch) {
+            if (currentSection) rawSections.push(currentSection);
+            currentSection = {
+                level: headingMatch[1].length,
+                title: headingMatch[2].replace(/'''|''/g, "").trim(),
+                lines: [],
+            };
+        } else if (currentSection) {
+            currentSection.lines.push(line);
+        } else {
+            leadLines.push(line);
+        }
+    }
+    if (currentSection) rawSections.push(currentSection);
+
+    const summary = cleanWikitext(leadLines.join("\n"));
+
+    // Filter and clean sections (extracting structured Abilities for named mobs,
+    // zone-gated Sub-Groups, and foldable History entries for species/factions).
+    const hardSkip = new Set(["gallery", "references", "external links", "patch changes", "see also"]);
+    const sections = [];
+    const history = [];
+    let abilities = [];
+    let subgroups = [];
+    let subgroupLabel = null;
+    let skipUntilLevel = null;
+    let historyRootLevel = null;
+
+    for (const sec of rawSections) {
+        const lower = sec.title.toLowerCase();
+
+        if (skipUntilLevel !== null && sec.level > skipUntilLevel) {
+            continue;
+        }
+        skipUntilLevel = null;
+
+        if (historyRootLevel !== null && sec.level <= historyRootLevel) {
+            historyRootLevel = null;
+        }
+
+        if (mode === "npc" && lower === "abilities") {
+            const parsedAbilities = parseAbilitiesSection(sec.lines);
+            if (parsedAbilities.length > 0) {
+                abilities = abilities.concat(parsedAbilities);
+                continue;
+            }
+        }
+
+        if (mode !== "npc" && SUBGROUP_HEADINGS.has(lower)) {
+            const parsedSubgroups = parseSubgroupsSection(sec.lines);
+            if (parsedSubgroups.length > 0) {
+                subgroups = subgroups.concat(parsedSubgroups);
+                subgroupLabel = subgroupLabel || sec.title;
+                continue;
+            }
+        }
+
+        const isTrivia = lower === "notes and trivia" || lower === "trivia" || lower === "notes";
+        const shouldSkip =
+            hardSkip.has(lower) ||
+            (!opts.includeAllSections && DEFAULT_SKIP_SECTIONS.has(lower)) ||
+            (isTrivia && !opts.includeTrivia);
+
+        if (shouldSkip) {
+            skipUntilLevel = sec.level;
+            continue;
+        }
+
+        if (mode !== "npc" && (lower === "history" || historyRootLevel !== null)) {
+            if (lower === "history") {
+                historyRootLevel = sec.level;
+            }
+            for (const chunk of splitHistoryBlock(sec.title, sec.lines)) {
+                history.push(chunk);
+            }
+            continue;
+        }
+
+        const cleaned = cleanWikitext(sec.lines.join("\n"));
+        if (cleaned) {
+            sections.push({
+                title: sec.title,
+                text: cleaned,
+            });
+        }
+    }
+
+    // Build clean infobox facts (deliberately omitting `area`/Habitat on species so
+    // unvisited regions are never spoiled — LorePanel shows Observed Regions dynamically).
+    const factMap = mode === "npc"
+        ? [
+            ["race", "Race"],
+            ["creature", "Creature Type"],
+            ["affiliation", "Affiliation"],
+            ["location", "Location"],
+            ["status", "Status"],
+        ]
+        : [
+            ["type", "Type"],
+            ["leader", "Leader"],
+            ["environment", "Environment"],
+            ["organization", "Organization"],
+            ["affiliation", "Affiliation"],
+            ["faction", "Faction"],
+        ];
+
+    const facts = [];
+    for (const [paramKey, label] of factMap) {
+        if (boxParams[paramKey]) {
+            const val = cleanWikitext(boxParams[paramKey]).replace(/\s*\n+\s*/g, ", ");
+            if (val) facts.push([label, val]);
+        }
+    }
+
+    return {
+        mode,
+        title: page.title,
+        npcID: opts.id && mode === "npc" ? Number(opts.id) : detectedNpcId,
+        slug: opts.id && mode !== "npc" ? slugify(opts.id) : slugify(page.title),
+        race: boxParams.race ? cleanWikitext(boxParams.race) : null,
+        affiliation: boxParams.affiliation ? cleanWikitext(boxParams.affiliation) : null,
+        location: opts.zone || (boxParams.location ? cleanWikitext(boxParams.location) : null),
+        area: boxParams.area ? cleanWikitext(boxParams.area) : null,
+        type: boxParams.type ? cleanWikitext(boxParams.type) : null,
+        facts,
+        summary,
+        abilities,
+        subgroups,
+        subgroupLabel,
+        sections,
+        history,
+        categories: page.categories,
+    };
+}
+
+// =========================================================================
+// Human-Readable Lua Code Generation
+// =========================================================================
+
+function luaString(str) {
+    return JSON.stringify(String(str ?? ""));
+}
+
+/**
+ * Formats a multi-line Lua long string (`[[ ... ]]` or `[=[ ... ]=]`)
+ * so text can be edited naturally in any text editor without escaping quotes.
+ */
+function luaLongString(str, indent = "            ") {
+    const text = String(str ?? "").trim();
+    // Always use at least level-1 brackets ([=[ ... ]=]) because Lua 5.1 (WoW)
+    // rejects nested `[[` tokens (like our [[species:...|...]] cross-links) inside `[[ ... ]]`.
+    let eq = "=";
+    while (text.includes(`]${eq}]`) || text.includes(`[${eq}[`)) {
+        eq += "=";
+    }
+    const open = `[${eq}[`;
+    const close = `]${eq}]`;
+
+    if (!text.includes("\n") && text.length < 100) {
+        return `${open}${text}${close}`;
+    }
+
+    const body = text
+        .split("\n")
+        .map((line) => (line.length > 0 ? `${indent}${line}` : ""))
+        .join("\n");
+
+    const closeIndent = indent.length >= 4 ? indent.slice(0, -4) : "";
+    return `${open}\n${body}\n${closeIndent}${close}`;
+}
+
+function generateSpeciesLua(parsed) {
+    const id = parsed.slug;
+    // Omit static `area` from subtitle so unvisited zones are never spoiled.
+    const subtitle = parsed.type || (parsed.mode === "faction" ? "Faction" : "Species");
+
+    const keywords = [parsed.title.toLowerCase()];
+
+    const lines = [];
+    lines.push(`-- === ENTRY: ${id} ===`);
+    lines.push(`NS.RegisterSpecies(${luaString(id)}, {`);
+    lines.push(`    kind = ${luaString(parsed.mode)},`);
+    lines.push(`    title = ${luaString(parsed.title)},`);
+    lines.push(`    subtitle = ${luaString(subtitle)},`);
+    lines.push(`    source = ${luaString(parsed.title)},`);
+    lines.push(`    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).`);
+    lines.push(`    keywords = { ${keywords.map(luaString).join(", ")} },`);
+
+    if (parsed.facts.length > 0) {
+        lines.push(`    facts = {`);
+        for (const [label, value] of parsed.facts) {
+            lines.push(`        { ${luaString(label)}, ${luaString(value)} },`);
+        }
+        lines.push(`    },`);
+    } else {
+        lines.push(`    facts = {},`);
+    }
+
+    lines.push(`    summary = ${luaLongString(parsed.summary, "        ")},`);
+    if (parsed.subgroups && parsed.subgroups.length > 0) {
+        lines.push(`    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.`);
+        lines.push(`    subgroupLabel = ${luaString(parsed.subgroupLabel || "Groups")},`);
+        lines.push(`    subgroups = {`);
+        for (const sg of parsed.subgroups) {
+            lines.push(`        {`);
+            lines.push(`            name = ${luaString(sg.name)},`);
+            if (sg.leader) {
+                lines.push(`            leader = ${luaString(sg.leader)},`);
+            }
+            if (sg.location) {
+                lines.push(`            location = ${luaString(sg.location)},`);
+            }
+            if (sg.zones && sg.zones.length > 0) {
+                lines.push(`            zones = { ${sg.zones.map(luaString).join(", ")} },`);
+            }
+            lines.push(`        },`);
+        }
+        lines.push(`    },`);
+    }
+    lines.push(`    -- Field Guide sections (biology, culture, background).`);
+    lines.push(`    sections = {`);
+    parsed.sections.forEach((sec, idx) => {
+        lines.push(`        {`);
+        lines.push(`            title = ${luaString(sec.title)},`);
+        if (idx > 0) {
+            lines.push(`            minKills = 5,`);
+        }
+        lines.push(`            text = ${luaLongString(sec.text, "                ")},`);
+        lines.push(`        },`);
+    });
+    lines.push(`    },`);
+    if (parsed.history && parsed.history.length > 0) {
+        lines.push(`    -- Foldable History archives. Add \`zones = { "Zone Name" }\` to unlock per-zone by kills in that zone.`);
+        lines.push(`    history = {`);
+        for (const h of parsed.history) {
+            lines.push(`        {`);
+            lines.push(`            title = ${luaString(h.title)},`);
+            if (h.hints && h.hints.length > 0) {
+                lines.push(`            -- Mentioned: ${h.hints.join(", ")}`);
+            }
+            lines.push(`            -- zones = { "" },`);
+            lines.push(`            minKills = ${DEFAULT_HISTORY_MIN_KILLS},`);
+            lines.push(`            text = ${luaLongString(h.text, "                ")},`);
+            lines.push(`        },`);
+        }
+        lines.push(`    },`);
+    }
+    lines.push(`})`);
+    lines.push(`-- === END: ${id} ===`);
+
+    return lines.join("\n");
+}
+
+function generateNamedMobLua(parsed, opts) {
+    if (!parsed.npcID || Number.isNaN(parsed.npcID)) {
+        throw new Error(
+            `Could not detect a numeric npcID from {{Elinks-NPC}} on "${parsed.title}". ` +
+            `Pass one explicitly with --id <npcID>.`
+        );
+    }
+
+    const speciesId = opts.speciesId ? slugify(opts.speciesId) : (parsed.race ? slugify(parsed.race) : null);
+    const subtitleParts = [];
+    if (parsed.race) subtitleParts.push(parsed.race);
+    if (parsed.affiliation) subtitleParts.push(parsed.affiliation);
+    const subtitle = subtitleParts.join(" · ") || "Named Creature";
+
+    const lines = [];
+    lines.push(`-- === ENTRY: ${parsed.npcID} ===`);
+    lines.push(`NS.RegisterNamedMob(${parsed.npcID}, {`);
+    lines.push(`    name = ${luaString(parsed.title)},`);
+    lines.push(`    subtitle = ${luaString(subtitle)},`);
+    if (speciesId) {
+        lines.push(`    species = ${luaString(speciesId)},`);
+    }
+    if (parsed.location) {
+        lines.push(`    zone = ${luaString(parsed.location)},`);
+    }
+    lines.push(`    source = ${luaString(parsed.title)},`);
+
+    if (parsed.facts.length > 0) {
+        lines.push(`    facts = {`);
+        for (const [label, value] of parsed.facts) {
+            lines.push(`        { ${luaString(label)}, ${luaString(value)} },`);
+        }
+        lines.push(`    },`);
+    } else {
+        lines.push(`    facts = {},`);
+    }
+
+    lines.push(`    summary = ${luaLongString(parsed.summary, "        ")},`);
+    if (parsed.abilities && parsed.abilities.length > 0) {
+        lines.push(`    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.`);
+        lines.push(`    abilities = {`);
+        for (const ab of parsed.abilities) {
+            lines.push(`        {`);
+            if (ab.spellID) {
+                lines.push(`            spellID = ${ab.spellID},`);
+            }
+            lines.push(`            name = ${luaString(ab.name)},`);
+            lines.push(`            text = ${luaLongString(ab.text, "                ")},`);
+            lines.push(`        },`);
+        }
+        lines.push(`    },`);
+    }
+    lines.push(`    sections = {`);
+    for (const sec of parsed.sections) {
+        lines.push(`        {`);
+        lines.push(`            title = ${luaString(sec.title)},`);
+        lines.push(`            text = ${luaLongString(sec.text, "                ")},`);
+        lines.push(`        },`);
+    }
+    lines.push(`    },`);
+    lines.push(`})`);
+    lines.push(`-- === END: ${parsed.npcID} ===`);
+
+    return lines.join("\n");
+}
+
+// =========================================================================
+// Safe File Writer (Preserves Hand-Edited Entries)
+// =========================================================================
+
+const FILE_HEADERS = {
+    species: [
+        "-- Species & Faction lore entries for MobCompendium.",
+        "-- Adapted from Warcraft Wiki (https://warcraft.wiki.gg), licensed under CC BY-SA 4.0.",
+        "-- Safe to hand-edit in any text editor; save and type /reload in WoW to see changes.",
+        "local _, NS = ...",
+        "",
+    ].join("\n"),
+    named: [
+        "-- Unique Named Mob lore entries (keyed by npcID) for MobCompendium.",
+        "-- Adapted from Warcraft Wiki (https://warcraft.wiki.gg), licensed under CC BY-SA 4.0.",
+        "-- Safe to hand-edit in any text editor; save and type /reload in WoW to see changes.",
+        "local _, NS = ...",
+        "",
+    ].join("\n"),
+};
+
+function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
+    fs.mkdirSync(path.dirname(filePath), { recursive: true });
+
+    let existing = fs.existsSync(filePath) ? fs.readFileSync(filePath, "utf8") : header;
+    const startMarker = `-- === ENTRY: ${entryKey} ===`;
+    const endMarker = `-- === END: ${entryKey} ===`;
+
+    const startIdx = existing.indexOf(startMarker);
+    const endIdx = existing.indexOf(endMarker);
+
+    if (startIdx !== -1 && endIdx !== -1) {
+        if (!overwrite) {
+            throw new Error(
+                `Entry "${entryKey}" already exists in ${path.relative(ROOT_DIR, filePath)}.\n` +
+                `Use --overwrite to replace it (your other hand-edited entries remain untouched).`
+            );
+        }
+        const before = existing.slice(0, startIdx).trimEnd();
+        const after = existing.slice(endIdx + endMarker.length).trimStart();
+        const updated = [before, block, after].filter(Boolean).join("\n\n") + "\n";
+        fs.writeFileSync(filePath, updated, "utf8");
+        return "updated";
+    }
+
+    const trimmed = existing.trimEnd();
+    const updated = `${trimmed}\n\n${block}\n`;
+    fs.writeFileSync(filePath, updated, "utf8");
+    return "added";
+}
+
+// =========================================================================
+// Main
+// =========================================================================
+
+async function main() {
+    const opts = parseArgs(process.argv.slice(2));
+    const page = await fetchWikiPage(opts.title);
+    const parsed = parseArticle(page, opts);
+
+    const isNpc = parsed.mode === "npc";
+    const block = isNpc ? generateNamedMobLua(parsed, opts) : generateSpeciesLua(parsed);
+    const targetFile = isNpc ? NAMED_MOBS_FILE : SPECIES_FILE;
+    const entryKey = isNpc ? String(parsed.npcID) : parsed.slug;
+
+    if (opts.dryRun) {
+        console.log(block);
+        return;
+    }
+
+    const action = upsertEntryBlock(
+        targetFile,
+        isNpc ? FILE_HEADERS.named : FILE_HEADERS.species,
+        entryKey,
+        block,
+        opts.overwrite
+    );
+
+    console.log(
+        `[${action.toUpperCase()}] ${parsed.title} (${isNpc ? "npcID " + entryKey : parsed.mode + " '" + entryKey + "'"}) -> ${path.relative(ROOT_DIR, targetFile)}`
+    );
+    console.log(`Sections: ${parsed.sections.map((s) => s.title).join(", ") || "(summary only)"}`);
+    console.log(`Source:   https://warcraft.wiki.gg/wiki/${encodeURIComponent(parsed.title.replace(/ /g, "_"))}`);
+}
+
+main().catch((err) => {
+    console.error("Error:", err.message);
+    process.exit(1);
+});

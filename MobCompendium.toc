@@ -8,12 +8,18 @@
 
 Constants.lua
 Settings.lua
+Lore\Registry.lua
+Lore\Species.lua
+Lore\NamedMobs.lua
+Lore\LoreEngine.lua
 UI\LootList.lua
 UI\SpellList.lua
+UI\LorePanel.lua
 UI\RightColumn.lua
 UI\Details.lua
 UI\FilterBar.lua
 UI\List.lua
 UI\Main.lua
 UI\MinimapButton.lua
+UI\Toast.lua
 Core.lua

@@ -6,6 +6,9 @@ local defaultSettings = {
     lockWindow = false,
     printNew = true,
     printUpdate = true,
+    unlockAllLore = false,
+    showToasts = true,
+    toastSound = true,
     minimap = {
         hide = false,
         angle = 45
@@ -95,8 +98,26 @@ function NS.InitSettings()
         MobCompendiumDB.settings.printNew = checked
     end)
 
-    CreateSettingCheckbox(panel, "Chat Message: Kill Update", cbPrintNew, -10, MobCompendiumDB.settings.printUpdate, function(checked)
+    local cbPrintUpdate = CreateSettingCheckbox(panel, "Chat Message: Kill Update", cbPrintNew, -10, MobCompendiumDB.settings.printUpdate, function(checked)
         MobCompendiumDB.settings.printUpdate = checked
+    end)
+
+    local cbUnlockLore = CreateSettingCheckbox(panel, "Unlock All Lore Entries (Ignore Research Tiers)", cbPrintUpdate, -10, MobCompendiumDB.settings.unlockAllLore, function(checked)
+        MobCompendiumDB.settings.unlockAllLore = checked
+        if NS.UpdateUI then
+            NS.UpdateUI()
+        end
+    end)
+
+    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Toasts", cbUnlockLore, -10, MobCompendiumDB.settings.showToasts, function(checked)
+        MobCompendiumDB.settings.showToasts = checked
+        if not checked and NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
+            NS.UI.Toast.Clear()
+        end
+    end)
+
+    CreateSettingCheckbox(panel, "Play Toast Sound", cbShowToasts, -10, MobCompendiumDB.settings.toastSound, function(checked)
+        MobCompendiumDB.settings.toastSound = checked
     end)
 
     -- Retain the registered category handle so right-clicking the minimap button can jump straight here.

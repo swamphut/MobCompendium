@@ -88,20 +88,20 @@ local function CreateCompendiumTab(parent, tabKey, labelText, iconPath, iconSize
     return btn
 end
 
--- Switching tabs clears the center and right panels so a mob from Open World does not linger
--- visually while browsing Instanced Archives (or vice versa).
+-- Switching tabs restores whatever mob was last selected on that tab (or resets panels if none).
 function NS.SetActiveTab(tabKey)
     NS.UI.activeTab = tabKey
     UpdateTabVisuals()
 
-    if NS.UI.List and NS.UI.List.ClearSelection then
-        NS.UI.List.ClearSelection()
-    end
-    if NS.UI.Details and NS.UI.Details.Reset then
-        NS.UI.Details.Reset()
-    end
-    if NS.UI.RightColumn and NS.UI.RightColumn.Reset then
-        NS.UI.RightColumn.Reset()
+    if NS.UI.List and NS.UI.List.RestoreTabSelection then
+        NS.UI.List.RestoreTabSelection(tabKey)
+    else
+        if NS.UI.Details and NS.UI.Details.Reset then
+            NS.UI.Details.Reset()
+        end
+        if NS.UI.RightColumn and NS.UI.RightColumn.Reset then
+            NS.UI.RightColumn.Reset()
+        end
     end
     if NS.UI.List and NS.UI.List.Update then
         NS.UI.List.Update()
@@ -111,6 +111,9 @@ end
 -- Refreshing both the list and the active selection ensures live kill increments, loot drops,
 -- and post-combat harvested spells appear immediately if the window is already open.
 function NS.UpdateUI()
+    if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
+        NS.LoreEngine.InvalidateCache()
+    end
     if NS.UI.List and NS.UI.List.Update then
         NS.UI.List.Update()
     end
@@ -120,6 +123,9 @@ function NS.UpdateUI()
 end
 
 function NS.ResetUI()
+    if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
+        NS.LoreEngine.InvalidateCache()
+    end
     if NS.UI.List then
         NS.UI.List.Reset()
     end
@@ -226,6 +232,26 @@ function NS.ToggleUI()
         mainFrame:Hide()
     else
         mainFrame:Show()
+        NS.UpdateUI()
+    end
+end
+
+-- Opens the compendium (if closed), selects the requested creature, and optionally focuses
+-- a specific third-column tab ("lore" or "lootspells"). Used by clickable discovery toasts.
+function NS.OpenToMob(npcID, rightTabKey)
+    if not mainFrame then
+        NS.CreateUI()
+    elseif not mainFrame:IsShown() then
+        mainFrame:Show()
+    end
+
+    if rightTabKey and NS.UI.RightColumn and NS.UI.RightColumn.SetActiveTab then
+        NS.UI.RightColumn.SetActiveTab(rightTabKey)
+    end
+
+    if npcID and NS.UI.List and NS.UI.List.SelectMob then
+        NS.UI.List.SelectMob(npcID)
+    else
         NS.UpdateUI()
     end
 end

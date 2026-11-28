@@ -14,6 +14,7 @@ local expandedSubZones = {}
 local visibleParentKeys = {}
 local parentToSubZoneKeys = {}
 local initializedTabs = {}
+local selectionByTab = {}
 local selectedNpcID = nil
 local selectedContext = nil
 local searchTimer = nil
@@ -290,6 +291,7 @@ function NS.UI.List.Init(mainFrame)
     local scrollFrame = CreateFrame("ScrollFrame", nil, listBgFrame, "UIPanelScrollFrameTemplate")
     scrollFrame:SetPoint("TOPLEFT", listBgFrame, "TOPLEFT", 10, -50)
     scrollFrame:SetPoint("BOTTOMRIGHT", listBgFrame, "BOTTOMRIGHT", -30, 10)
+    NS.ConfigureScrollStep(scrollFrame, 40)
 
     scrollChild = CreateFrame("Frame")
     scrollChild:SetSize(260, 500)
@@ -304,8 +306,33 @@ function NS.UI.List.Init(mainFrame)
 end
 
 function NS.UI.List.ClearSelection()
+    local activeTab = NS.UI.activeTab or NS.TAB_OPEN_WORLD
+    selectionByTab[activeTab] = nil
     selectedNpcID = nil
     selectedContext = nil
+end
+
+function NS.UI.List.RestoreTabSelection(tabKey)
+    local saved = tabKey and selectionByTab[tabKey] or nil
+    if saved and saved.npcID and MobCompendiumDB and MobCompendiumDB[saved.npcID] then
+        selectedNpcID = saved.npcID
+        selectedContext = saved.context
+        if NS.UI.Details and NS.UI.Details.ShowMob then
+            NS.UI.Details.ShowMob(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance)
+        end
+        if NS.UI.RightColumn and NS.UI.RightColumn.Update then
+            NS.UI.RightColumn.Update(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance)
+        end
+    else
+        selectedNpcID = nil
+        selectedContext = nil
+        if NS.UI.Details and NS.UI.Details.Reset then
+            NS.UI.Details.Reset()
+        end
+        if NS.UI.RightColumn and NS.UI.RightColumn.Reset then
+            NS.UI.RightColumn.Reset()
+        end
+    end
 end
 
 function NS.UI.List.RefreshSelected()
@@ -326,10 +353,78 @@ end
 function NS.UI.List.Reset()
     expandedParents = {}
     expandedSubZones = {}
+    selectionByTab = {}
     selectedNpcID = nil
     selectedContext = nil
     initializedTabs = {}
     NS.UI.List.Update()
+end
+
+-- Expands the matching region/zone branch and selects a specific creature by npcID
+-- (used when clicking a discovery toast to jump straight to that entry).
+function NS.UI.List.SelectMob(npcID)
+    if not npcID or not MobCompendiumDB or not MobCompendiumDB[npcID] then
+        return false
+    end
+
+    local mobData = MobCompendiumDB[npcID]
+    if not mobData.encounters then
+        return false
+    end
+
+    local activeTab = NS.UI.activeTab or NS.TAB_OPEN_WORLD
+    local wantInstances = (activeTab == NS.TAB_INSTANCES)
+
+    local bestEnc = nil
+    for _, enc in pairs(mobData.encounters) do
+        local encIsInstance = NS.IsInstanceType(enc.instType)
+        if not bestEnc then
+            bestEnc = enc
+        elseif encIsInstance == wantInstances and NS.IsInstanceType(bestEnc.instType) ~= wantInstances then
+            bestEnc = enc
+        elseif encIsInstance == NS.IsInstanceType(bestEnc.instType) and (enc.kills or 0) > (bestEnc.kills or 0) then
+            bestEnc = enc
+        end
+    end
+
+    if not bestEnc then
+        return false
+    end
+
+    local targetIsInstance = NS.IsInstanceType(bestEnc.instType)
+    local targetTab = targetIsInstance and NS.TAB_INSTANCES or NS.TAB_OPEN_WORLD
+    if NS.UI.activeTab ~= targetTab and NS.SetActiveTab then
+        NS.SetActiveTab(targetTab)
+    end
+
+    local pKey = bestEnc.parentMap or "Uncategorized"
+    local zKey = bestEnc.zoneName or "Unknown Zone"
+    if bestEnc.instType and bestEnc.instType ~= "none" and bestEnc.diffName and bestEnc.diffName ~= "" then
+        pKey = pKey .. " [" .. bestEnc.diffName .. "]"
+    end
+
+    expandedParents[pKey] = true
+    expandedSubZones[GetSubZoneKey(pKey, zKey)] = true
+
+    selectedNpcID = npcID
+    selectedContext = {
+        groupParent = pKey,
+        groupZone = zKey,
+        isInstance = targetIsInstance,
+    }
+    selectionByTab[targetTab] = {
+        npcID = selectedNpcID,
+        context = selectedContext,
+    }
+
+    NS.UI.List.Update()
+    if NS.UI.Details and NS.UI.Details.ShowMob then
+        NS.UI.Details.ShowMob(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance)
+    end
+    if NS.UI.RightColumn and NS.UI.RightColumn.Update then
+        NS.UI.RightColumn.Update(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance)
+    end
+    return true
 end
 
 function NS.UI.List.Update()
@@ -627,6 +722,10 @@ function NS.UI.List.Update()
                         groupParent = item.groupParent,
                         groupZone = item.groupZone,
                         isInstance = item.isInstance
+                    }
+                    selectionByTab[activeTab] = {
+                        npcID = selectedNpcID,
+                        context = selectedContext
                     }
                     NS.UI.List.Update()
 

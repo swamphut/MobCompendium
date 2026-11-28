@@ -1,0 +1,1340 @@
+local _, NS = ...
+NS.UI = NS.UI or {}
+NS.UI.LorePanel = {}
+
+local LorePanel = NS.UI.LorePanel
+
+local CONTENT_WIDTH = 250
+local SECTION_HEADER_HEIGHT = 22
+local SECTION_GAP = 8
+local BLOCK_GAP = 10
+
+local container, scrollFrame, scrollChild, backBar, backBtn, backLabel
+local emptyFrame, emptyTitle, emptyBody, emptyMeta, copyHint, copyBox
+local measureFS
+
+-- Pooled widgets so switching mobs or toggling sections never leaks WoW frames.
+local textPool = {}
+local headerPool = {}
+local sectionBtnPool = {}
+local abilityRowPool = {}
+local factPool = {}
+local dividerPool = {}
+local footerFS
+
+-- Navigation state: supports viewing a selected mob or following inline cross-links.
+local history = {}
+local currentView = nil
+local sectionOpenState = {}
+
+-- =========================================================================
+-- Widget Pool Helpers
+-- =========================================================================
+
+local function ApplyBodyFont(target, isHtml)
+    local fontPath, fontSize, fontFlags = GameFontHighlightSmall:GetFont()
+    if isHtml then
+        target:SetFont("p", fontPath, fontSize, fontFlags or "")
+        target:SetTextColor("p", 0.92, 0.90, 0.84, 1)
+        target:SetSpacing("p", 3)
+        target:SetJustifyH("p", "LEFT")
+    else
+        target:SetFont(fontPath, fontSize, fontFlags or "")
+        target:SetTextColor(0.92, 0.90, 0.84, 1)
+        target:SetSpacing(3)
+        target:SetJustifyH("LEFT")
+    end
+end
+
+local function MeasurePlainHeight(plainText)
+    if not plainText or plainText == "" then
+        return 0
+    end
+    measureFS:SetWidth(CONTENT_WIDTH)
+    measureFS:SetText(plainText)
+    local h = measureFS:GetStringHeight() or 0
+    -- Count paragraph breaks so SimpleHTML's <p> margins never clip the final line.
+    local blankLines = 0
+    for _ in plainText:gmatch("\n\n") do
+        blankLines = blankLines + 1
+    end
+    return math.ceil(h + 8 + (blankLines * 4))
+end
+
+local function HandleHyperlinkEnter(self, link)
+    if type(link) ~= "string" then
+        return
+    end
+    local state, kind, key = link:match("^mobc:(%a+):(%a+):(.+)$")
+    if not state or not kind or not key then
+        return
+    end
+
+    local target = NS.LoreEngine and NS.LoreEngine.ResolveLinkTarget(kind .. ":" .. key)
+    if not target then
+        return
+    end
+
+    GameTooltip:SetOwner(self, "ANCHOR_CURSOR")
+    if state == "lore" and target.discovered then
+        GameTooltip:SetText(target.title, 1, 0.82, 0)
+        if target.subtitle then
+            GameTooltip:AddLine(target.subtitle, 0.85, 0.85, 0.85, true)
+        end
+        if target.kind == "species" and NS.LoreEngine then
+            local stats = NS.LoreEngine.GetSpeciesStats(target.id)
+            GameTooltip:AddLine(
+                string.format("%d slain across %d creature types", stats.totalKills, stats.uniqueMobs),
+                0.4, 0.85, 1, true
+            )
+        elseif target.kind == "npc" and NS.LoreEngine then
+            local kills = NS.LoreEngine.GetMobKills(target.id)
+            if kills > 0 then
+                GameTooltip:AddLine("Defeated: " .. kills, 0.4, 0.85, 1)
+            end
+        end
+        GameTooltip:AddLine("Click to view field entry", 0.35, 0.9, 0.45)
+    else
+        GameTooltip:SetText(target.title, 0.75, 0.75, 0.8)
+        GameTooltip:AddLine("[Undiscovered Entry]", 0.95, 0.65, 0.25)
+        if target.zone then
+            GameTooltip:AddLine("Rumored location: " .. target.zone, 0.8, 0.8, 0.85, true)
+        end
+        GameTooltip:AddLine("Encounter and defeat this foe to unlock their field lore.", 0.65, 0.65, 0.7, true)
+    end
+    GameTooltip:Show()
+end
+
+local function HandleHyperlinkLeave()
+    GameTooltip:Hide()
+end
+
+local function HandleHyperlinkClick(_, link)
+    if type(link) ~= "string" then
+        return
+    end
+    local state, kind, key = link:match("^mobc:(%a+):(%a+):(.+)$")
+    if state ~= "lore" or not kind or not key then
+        return
+    end
+
+    PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+    GameTooltip:Hide()
+
+    if currentView then
+        table.insert(history, currentView)
+    end
+
+    if kind == "species" then
+        currentView = { kind = "species", speciesID = key }
+    elseif kind == "npc" then
+        local npcID = tonumber(key)
+        if npcID then
+            currentView = { kind = "npc", npcID = npcID }
+        end
+    end
+
+    sectionOpenState = {}
+    LorePanel.Render()
+end
+
+local function AcquireTextBlock(index)
+    local widget = textPool[index]
+    if widget then
+        return widget
+    end
+
+    local html = CreateFrame("SimpleHTML", nil, scrollChild)
+    html:SetWidth(CONTENT_WIDTH)
+    html:EnableMouseWheel(false)
+    ApplyBodyFont(html, true)
+    if html.SetHyperlinksEnabled then
+        html:SetHyperlinksEnabled(true)
+    end
+    html:SetScript("OnHyperlinkEnter", HandleHyperlinkEnter)
+    html:SetScript("OnHyperlinkLeave", HandleHyperlinkLeave)
+    html:SetScript("OnHyperlinkClick", HandleHyperlinkClick)
+
+    -- Fallback FontString in case SimpleHTML ever rejects unexpected markup.
+    local fallback = scrollChild:CreateFontString(nil, "OVERLAY")
+    fallback:SetWidth(CONTENT_WIDTH)
+    ApplyBodyFont(fallback, false)
+    fallback:Hide()
+
+    widget = { html = html, fallback = fallback }
+    textPool[index] = widget
+    return widget
+end
+
+local function AcquireHeaderBlock(index)
+    local block = headerPool[index]
+    if block then
+        return block
+    end
+
+    local frame = CreateFrame("Frame", nil, scrollChild)
+    frame:SetWidth(CONTENT_WIDTH)
+
+    local title = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
+    title:SetPoint("TOPLEFT", 0, 0)
+    title:SetWidth(CONTENT_WIDTH)
+    title:SetJustifyH("LEFT")
+    title:SetTextColor(1, 0.82, 0)
+
+    local subtitle = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    subtitle:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -2)
+    subtitle:SetWidth(CONTENT_WIDTH)
+    subtitle:SetJustifyH("LEFT")
+    subtitle:SetTextColor(0.7, 0.7, 0.74)
+
+    local meta = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    meta:SetPoint("TOPLEFT", subtitle, "BOTTOMLEFT", 0, -4)
+    meta:SetWidth(CONTENT_WIDTH)
+    meta:SetJustifyH("LEFT")
+    meta:SetTextColor(0.38, 0.85, 0.98)
+
+    block = { frame = frame, title = title, subtitle = subtitle, meta = meta }
+    headerPool[index] = block
+    return block
+end
+
+local function AcquireFactRow(index)
+    local row = factPool[index]
+    if row then
+        return row
+    end
+
+    local fs = scrollChild:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    fs:SetWidth(CONTENT_WIDTH)
+    fs:SetJustifyH("LEFT")
+    fs:SetSpacing(1)
+    factPool[index] = fs
+    return fs
+end
+
+local function AcquireSectionButton(index)
+    local btn = sectionBtnPool[index]
+    if btn then
+        return btn
+    end
+
+    btn = CreateFrame("Button", nil, scrollChild)
+    btn:SetSize(CONTENT_WIDTH, SECTION_HEADER_HEIGHT)
+
+    btn.bg = btn:CreateTexture(nil, "BACKGROUND")
+    btn.bg:SetAllPoints()
+    btn.bg:SetColorTexture(1, 1, 1, 0.06)
+
+    btn.accent = btn:CreateTexture(nil, "ARTWORK")
+    btn.accent:SetSize(3, SECTION_HEADER_HEIGHT)
+    btn.accent:SetPoint("LEFT", 0, 0)
+
+    btn.hl = btn:CreateTexture(nil, "HIGHLIGHT")
+    btn.hl:SetAllPoints()
+    btn.hl:SetColorTexture(1, 1, 1, 0.08)
+
+    btn.label = btn:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    btn.label:SetPoint("LEFT", 9, 0)
+    btn.label:SetPoint("RIGHT", -6, 0)
+    btn.label:SetJustifyH("LEFT")
+    btn.label:SetWordWrap(false)
+
+    sectionBtnPool[index] = btn
+    return btn
+end
+
+local function AcquireDivider(index)
+    local tex = dividerPool[index]
+    if tex then
+        return tex
+    end
+
+    tex = scrollChild:CreateTexture(nil, "ARTWORK")
+    tex:SetSize(CONTENT_WIDTH, 1)
+    tex:SetColorTexture(1, 0.82, 0, 0.28)
+    dividerPool[index] = tex
+    return tex
+end
+
+local function AcquireAbilityRow(index)
+    local row = abilityRowPool[index]
+    if row then
+        return row
+    end
+
+    row = CreateFrame("Button", nil, scrollChild)
+    row:SetWidth(CONTENT_WIDTH)
+    row:EnableMouseWheel(false)
+
+    row.bg = row:CreateTexture(nil, "BACKGROUND")
+    row.bg:SetAllPoints()
+    row.bg:SetColorTexture(0.08, 0.08, 0.1, 0.5)
+
+    row.accent = row:CreateTexture(nil, "ARTWORK")
+    row.accent:SetWidth(2)
+    row.accent:SetPoint("TOPLEFT", 0, 0)
+    row.accent:SetPoint("BOTTOMLEFT", 0, 0)
+
+    row.title = row:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    row.title:SetPoint("TOPLEFT", 8, -5)
+    row.title:SetPoint("RIGHT", -6, 0)
+    row.title:SetJustifyH("LEFT")
+
+    row.desc = row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    row.desc:SetPoint("TOPLEFT", row.title, "BOTTOMLEFT", 0, -3)
+    row.desc:SetWidth(CONTENT_WIDTH - 14)
+    row.desc:SetJustifyH("LEFT")
+    row.desc:SetSpacing(2)
+    row.desc:SetTextColor(0.9, 0.88, 0.82)
+
+    abilityRowPool[index] = row
+    return row
+end
+
+-- =========================================================================
+-- Layout Helpers
+-- =========================================================================
+
+local function HideAllPooled()
+    for _, w in ipairs(textPool) do
+        w.html:Hide()
+        w.fallback:Hide()
+    end
+    for _, h in ipairs(headerPool) do
+        h.frame:Hide()
+    end
+    for _, s in ipairs(sectionBtnPool) do
+        s:Hide()
+    end
+    for _, a in ipairs(abilityRowPool) do
+        a:Hide()
+    end
+    for _, f in ipairs(factPool) do
+        f:Hide()
+    end
+    for _, d in ipairs(dividerPool) do
+        d:Hide()
+    end
+    if footerFS then
+        footerFS:Hide()
+    end
+    if emptyFrame then
+        emptyFrame:Hide()
+    end
+end
+
+local function UpdateBackBar()
+    if #history > 0 then
+        local prev = history[#history]
+        local prevName = "Previous"
+        if prev.kind == "mob" and prev.npcID then
+            local mob = MobCompendiumDB and MobCompendiumDB[prev.npcID]
+            local named = NS.LoreEngine and NS.LoreEngine.GetNamedMob(prev.npcID)
+            prevName = (mob and mob.name) or (named and named.name) or "Mob"
+        elseif prev.kind == "species" and prev.speciesID then
+            local sp = NS.LoreEngine and NS.LoreEngine.GetSpecies(prev.speciesID)
+            prevName = (sp and sp.title) or prev.speciesID
+        elseif prev.kind == "npc" and prev.npcID then
+            local named = NS.LoreEngine and NS.LoreEngine.GetNamedMob(prev.npcID)
+            prevName = (named and named.name) or "Entry"
+        end
+
+        backLabel:SetText("< Back to " .. prevName)
+        backBar:Show()
+        scrollFrame:ClearAllPoints()
+        scrollFrame:SetPoint("TOPLEFT", backBar, "BOTTOMLEFT", 0, -4)
+        scrollFrame:SetPoint("BOTTOMRIGHT", container, "BOTTOMRIGHT", -28, 10)
+    else
+        backBar:Hide()
+        scrollFrame:ClearAllPoints()
+        scrollFrame:SetPoint("TOPLEFT", container, "TOPLEFT", 10, -10)
+        scrollFrame:SetPoint("BOTTOMRIGHT", container, "BOTTOMRIGHT", -28, 10)
+    end
+end
+
+-- =========================================================================
+-- Public API
+-- =========================================================================
+
+function LorePanel.Init(parent)
+    container = parent
+
+    -- Offscreen FontString used purely to measure wrapped text height synchronously.
+    measureFS = parent:CreateFontString(nil, "BACKGROUND")
+    measureFS:SetWidth(CONTENT_WIDTH)
+    ApplyBodyFont(measureFS, false)
+    measureFS:Hide()
+
+    backBar = CreateFrame("Frame", nil, parent)
+    backBar:SetHeight(24)
+    backBar:SetPoint("TOPLEFT", parent, "TOPLEFT", 10, -8)
+    backBar:SetPoint("TOPRIGHT", parent, "TOPRIGHT", -10, -8)
+    backBar:Hide()
+
+    backBtn = CreateFrame("Button", nil, backBar)
+    backBtn:SetAllPoints()
+    backBtn.bg = backBtn:CreateTexture(nil, "BACKGROUND")
+    backBtn.bg:SetAllPoints()
+    backBtn.bg:SetColorTexture(1, 0.82, 0, 0.1)
+    backBtn.hl = backBtn:CreateTexture(nil, "HIGHLIGHT")
+    backBtn.hl:SetAllPoints()
+    backBtn.hl:SetColorTexture(1, 0.82, 0, 0.16)
+
+    backLabel = backBtn:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    backLabel:SetPoint("LEFT", 8, 0)
+    backLabel:SetPoint("RIGHT", -8, 0)
+    backLabel:SetJustifyH("LEFT")
+    backLabel:SetTextColor(1, 0.85, 0.25)
+
+    backBtn:SetScript("OnClick", function()
+        if #history > 0 then
+            PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+            currentView = table.remove(history)
+            sectionOpenState = {}
+            LorePanel.Render()
+        end
+    end)
+
+    scrollFrame = CreateFrame("ScrollFrame", nil, parent, "UIPanelScrollFrameTemplate")
+    scrollFrame:SetPoint("TOPLEFT", parent, "TOPLEFT", 10, -10)
+    scrollFrame:SetPoint("BOTTOMRIGHT", parent, "BOTTOMRIGHT", -28, 10)
+    NS.ConfigureScrollStep(scrollFrame, 32)
+
+    scrollChild = CreateFrame("Frame")
+    scrollChild:SetSize(CONTENT_WIDTH, 1)
+    scrollFrame:SetScrollChild(scrollChild)
+
+    footerFS = scrollChild:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
+    footerFS:SetWidth(CONTENT_WIDTH)
+    footerFS:SetJustifyH("LEFT")
+    footerFS:SetTextColor(0.5, 0.5, 0.55)
+    footerFS:Hide()
+
+    emptyFrame = CreateFrame("Frame", nil, scrollFrame)
+    emptyFrame:SetAllPoints()
+    emptyFrame:Hide()
+
+    emptyTitle = emptyFrame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+    emptyTitle:SetPoint("CENTER", emptyFrame, "CENTER", 0, 32)
+    emptyTitle:SetWidth(235)
+    emptyTitle:SetJustifyH("CENTER")
+    emptyTitle:SetTextColor(1, 0.82, 0)
+
+    emptyBody = emptyFrame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    emptyBody:SetPoint("TOP", emptyTitle, "BOTTOM", 0, -8)
+    emptyBody:SetWidth(235)
+    emptyBody:SetJustifyH("CENTER")
+    emptyBody:SetTextColor(0.65, 0.65, 0.7)
+
+    emptyMeta = emptyFrame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    emptyMeta:SetPoint("TOP", emptyBody, "BOTTOM", 0, -14)
+    emptyMeta:SetWidth(235)
+    emptyMeta:SetJustifyH("CENTER")
+    emptyMeta:SetTextColor(0.45, 0.75, 0.85)
+
+    copyHint = emptyFrame:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
+    copyHint:SetPoint("TOP", emptyMeta, "BOTTOM", 0, -18)
+    copyHint:SetWidth(235)
+    copyHint:SetJustifyH("CENTER")
+    copyHint:SetText("Copy to fetch from Warcraft Wiki (Ctrl+C):")
+    copyHint:Hide()
+
+    copyBox = CreateFrame("EditBox", nil, emptyFrame, "InputBoxTemplate")
+    copyBox:SetSize(225, 22)
+    copyBox:SetPoint("TOP", copyHint, "BOTTOM", 4, -6)
+    copyBox:SetAutoFocus(false)
+    copyBox:SetFontObject("ChatFontSmall")
+    copyBox:Hide()
+    copyBox:SetScript("OnEditFocusGained", function(self)
+        self:HighlightText()
+    end)
+    copyBox:SetScript("OnMouseUp", function(self)
+        self:HighlightText()
+    end)
+    copyBox:SetScript("OnEscapePressed", function(self)
+        self:ClearFocus()
+    end)
+    -- Prevent accidental edits from mutating the suggested CLI command.
+    copyBox:SetScript("OnChar", function(self)
+        if self.commandText then
+            self:SetText(self.commandText)
+            self:HighlightText()
+        end
+    end)
+end
+
+local function SetCopyCommand(cmd)
+    if not copyBox or not copyHint then
+        return
+    end
+    if cmd and cmd ~= "" then
+        copyBox.commandText = cmd
+        copyBox:SetText(cmd)
+        copyBox:SetCursorPosition(0)
+        copyHint:Show()
+        copyBox:Show()
+    else
+        copyBox.commandText = nil
+        copyHint:Hide()
+        copyBox:Hide()
+    end
+end
+
+function LorePanel.Reset()
+    history = {}
+    currentView = nil
+    sectionOpenState = {}
+    if not scrollChild then
+        return
+    end
+    HideAllPooled()
+    SetCopyCommand(nil)
+    UpdateBackBar()
+    if emptyTitle then
+        emptyTitle:SetText("Field Journal")
+        emptyBody:SetText("Select a creature from the list to read its species lore, regional notes, and biography.")
+        emptyMeta:SetText("")
+        emptyFrame:Show()
+    end
+    scrollChild:SetHeight(1)
+    scrollFrame:SetVerticalScroll(0)
+end
+
+function LorePanel.Update(npcID, filterParent, filterZone)
+    if not scrollChild then
+        return
+    end
+
+    -- Selecting a new mob from the list resets cross-link navigation history.
+    local sameMob = currentView
+        and currentView.kind == "mob"
+        and currentView.npcID == npcID
+        and currentView.filterParent == filterParent
+        and currentView.filterZone == filterZone
+
+    if not sameMob then
+        history = {}
+        sectionOpenState = {}
+        currentView = {
+            kind = "mob",
+            npcID = npcID,
+            filterParent = filterParent,
+            filterZone = filterZone,
+        }
+    end
+
+    LorePanel.Render(not sameMob)
+end
+
+function LorePanel.Render(resetScroll)
+    if not scrollChild or not NS.LoreEngine then
+        return
+    end
+
+    HideAllPooled()
+    SetCopyCommand(nil)
+    UpdateBackBar()
+
+    if not currentView then
+        LorePanel.Reset()
+        return
+    end
+
+    local y = 0
+    local usedHeaders = 0
+    local usedTexts = 0
+    local usedFacts = 0
+    local usedSections = 0
+    local usedAbilities = 0
+    local usedDividers = 0
+    local sources = {}
+    local seenSources = {}
+
+    local function AddSource(src)
+        if src and src ~= "" and not seenSources[src] then
+            seenSources[src] = true
+            table.insert(sources, src)
+        end
+    end
+
+    local function PlaceHeader(titleText, subtitleText, metaText, isSecondary)
+        usedHeaders = usedHeaders + 1
+        local h = AcquireHeaderBlock(usedHeaders)
+        h.frame:ClearAllPoints()
+        h.frame:SetPoint("TOPLEFT", 0, -y)
+
+        h.title:SetFontObject(isSecondary and "GameFontNormal" or "GameFontNormalLarge")
+        h.title:SetText(titleText or "")
+
+        local totalH = h.title:GetStringHeight() or 16
+        if subtitleText and subtitleText ~= "" then
+            h.subtitle:SetText(subtitleText)
+            h.subtitle:Show()
+            totalH = totalH + 2 + (h.subtitle:GetStringHeight() or 12)
+        else
+            h.subtitle:SetText("")
+            h.subtitle:Hide()
+        end
+
+        if metaText and metaText ~= "" then
+            h.meta:ClearAllPoints()
+            if subtitleText and subtitleText ~= "" then
+                h.meta:SetPoint("TOPLEFT", h.subtitle, "BOTTOMLEFT", 0, -4)
+            else
+                h.meta:SetPoint("TOPLEFT", h.title, "BOTTOMLEFT", 0, -4)
+            end
+            h.meta:SetText(metaText)
+            h.meta:Show()
+            totalH = totalH + 4 + (h.meta:GetStringHeight() or 12)
+        else
+            h.meta:SetText("")
+            h.meta:Hide()
+        end
+
+        h.frame:SetHeight(totalH)
+        h.frame:Show()
+        y = y + totalH + BLOCK_GAP
+    end
+
+    local function PlaceFacts(facts, extraFacts)
+        local combined = {}
+        if type(facts) == "table" then
+            for _, fact in ipairs(facts) do
+                table.insert(combined, fact)
+            end
+        end
+        if type(extraFacts) == "table" then
+            for _, fact in ipairs(extraFacts) do
+                table.insert(combined, fact)
+            end
+        end
+        if #combined == 0 then
+            return
+        end
+        for _, fact in ipairs(combined) do
+            local label, val = fact[1], fact[2]
+            if label and val then
+                usedFacts = usedFacts + 1
+                local fs = AcquireFactRow(usedFacts)
+                fs:ClearAllPoints()
+                fs:SetPoint("TOPLEFT", 4, -y)
+                fs:SetText(string.format("|cffffd24d%s:|r |cffe6e2d8%s|r", label, val))
+                fs:Show()
+                y = y + (fs:GetStringHeight() or 12) + 2
+            end
+        end
+        y = y + 6
+    end
+
+    local function BuildObservedRegionFacts(stats)
+        if stats and type(stats.zoneDisplayNames) == "table" and #stats.zoneDisplayNames > 0 then
+            return { { "Observed Regions", table.concat(stats.zoneDisplayNames, ", ") } }
+        end
+        return nil
+    end
+
+    local function SingularizeLabel(label)
+        local s = type(label) == "string" and label ~= "" and label or "Groups"
+        if s:sub(-3):lower() == "ies" then
+            return s:sub(1, -4) .. "y"
+        elseif s:sub(-1):lower() == "s" then
+            return s:sub(1, -2)
+        end
+        return s
+    end
+
+    local function PlaceSubgroups(keyPrefix, label, evaluatedSubgroups, discoveredCount, totalCount)
+        if type(evaluatedSubgroups) ~= "table" or totalCount == 0 then
+            return
+        end
+
+        local pluralLabel = (type(label) == "string" and label ~= "") and label or "Groups"
+        local singularLabel = SingularizeLabel(pluralLabel)
+
+        usedSections = usedSections + 1
+        local btn = AcquireSectionButton(usedSections)
+        local stateKey = keyPrefix .. ":subgroups"
+        if sectionOpenState[stateKey] == nil then
+            sectionOpenState[stateKey] = (discoveredCount or 0) > 0
+        end
+        local isOpen = sectionOpenState[stateKey]
+
+        btn:ClearAllPoints()
+        btn:SetPoint("TOPLEFT", 0, -y)
+        btn:SetWidth(CONTENT_WIDTH)
+
+        local prefix = isOpen and "- " or "+ "
+        local countTag = string.format(" (%d/%d)", discoveredCount or 0, totalCount)
+        btn.label:SetText(prefix .. "Known " .. pluralLabel .. countTag)
+        if discoveredCount and discoveredCount > 0 then
+            btn.accent:SetColorTexture(1, 0.82, 0, isOpen and 0.95 or 0.5)
+            btn.label:SetTextColor(1, 0.88, 0.45)
+        else
+            btn.accent:SetColorTexture(0.55, 0.55, 0.62, 0.65)
+            btn.label:SetTextColor(0.8, 0.8, 0.85)
+        end
+        btn.bg:SetColorTexture(1, 1, 1, isOpen and 0.08 or 0.05)
+
+        btn:SetScript("OnClick", function()
+            PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+            sectionOpenState[stateKey] = not sectionOpenState[stateKey]
+            LorePanel.Render(false)
+        end)
+        btn:SetScript("OnEnter", function(self)
+            GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+            GameTooltip:SetText("Known " .. pluralLabel, 1, 0.82, 0)
+            GameTooltip:AddLine(
+                "Discover additional " .. pluralLabel:lower() .. " by encountering this species in new regions.",
+                0.85, 0.85, 0.85, true
+            )
+            GameTooltip:Show()
+        end)
+        btn:SetScript("OnLeave", function()
+            GameTooltip:Hide()
+        end)
+
+        btn:Show()
+        y = y + SECTION_HEADER_HEIGHT + 5
+
+        if isOpen then
+            for _, item in ipairs(evaluatedSubgroups) do
+                usedAbilities = usedAbilities + 1
+                local row = AcquireAbilityRow(usedAbilities)
+                row:ClearAllPoints()
+                row:SetPoint("TOPLEFT", 0, -y)
+
+                if item.discovered then
+                    row.bg:SetColorTexture(0.12, 0.14, 0.18, 0.65)
+                    if item.matchesCurrentZone then
+                        row.accent:SetColorTexture(0.3, 0.82, 1, 0.95)
+                        row.title:SetText(item.name .. "  |cff4dd2ff[Here]|r")
+                    else
+                        row.accent:SetColorTexture(1, 0.82, 0, 0.85)
+                        row.title:SetText(item.name)
+                    end
+                    row.title:SetTextColor(1, 0.82, 0)
+
+                    local detailParts = {}
+                    if item.location and item.location ~= "" then
+                        table.insert(detailParts, item.location)
+                    end
+                    if item.leader and item.leader ~= "" then
+                        table.insert(detailParts, "Leader: " .. item.leader)
+                    end
+                    if item.text and item.text ~= "" then
+                        table.insert(detailParts, item.text)
+                    end
+
+                    if #detailParts > 0 then
+                        row.desc:SetText(table.concat(detailParts, "\n"))
+                        row.desc:Show()
+                        local h = 5 + (row.title:GetStringHeight() or 12) + 3 + (row.desc:GetStringHeight() or 12) + 6
+                        row:SetHeight(h)
+                    else
+                        row.desc:SetText("")
+                        row.desc:Hide()
+                        row:SetHeight(24)
+                    end
+
+                    row:SetScript("OnEnter", nil)
+                    row:SetScript("OnLeave", nil)
+                else
+                    row.bg:SetColorTexture(0.07, 0.07, 0.09, 0.65)
+                    row.accent:SetColorTexture(0.45, 0.45, 0.52, 0.55)
+                    row.title:SetText("|cff8a8a95[Undiscovered " .. singularLabel .. "]|r")
+                    row.title:SetTextColor(0.55, 0.55, 0.6)
+                    row.desc:SetText("")
+                    row.desc:Hide()
+                    row:SetHeight(24)
+
+                    row:SetScript("OnEnter", function(self)
+                        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                        GameTooltip:SetText("[Undiscovered " .. singularLabel .. "]", 0.8, 0.8, 0.85)
+                        GameTooltip:AddLine(
+                            "Encounter this species in other regions to uncover additional " .. pluralLabel:lower() .. ".",
+                            1, 0.72, 0.25, true
+                        )
+                        GameTooltip:Show()
+                    end)
+                    row:SetScript("OnLeave", function()
+                        GameTooltip:Hide()
+                    end)
+                end
+
+                row:Show()
+                y = y + row:GetHeight() + 5
+            end
+            y = y + 4
+        else
+            y = y + (SECTION_GAP - 5)
+        end
+    end
+
+    local function PlaceRichText(rawText)
+        if type(rawText) ~= "string" or rawText == "" then
+            return
+        end
+        usedTexts = usedTexts + 1
+        local widget = AcquireTextBlock(usedTexts)
+        local htmlStr, plainStr = NS.LoreEngine.FormatHtmlText(rawText)
+        local estHeight = MeasurePlainHeight(plainStr)
+
+        widget.html:ClearAllPoints()
+        widget.html:SetPoint("TOPLEFT", 0, -y)
+        widget.html:SetWidth(CONTENT_WIDTH)
+        widget.html:SetHeight(math.max(16, estHeight))
+
+        local ok = pcall(widget.html.SetText, widget.html, htmlStr)
+        if ok then
+            widget.fallback:Hide()
+            widget.html:Show()
+            local contentH = widget.html.GetContentHeight and widget.html:GetContentHeight() or 0
+            local finalH = math.max(estHeight, contentH > 0 and (contentH + 4) or 0)
+            widget.html:SetHeight(finalH)
+            y = y + finalH + BLOCK_GAP
+        else
+            widget.html:Hide()
+            widget.fallback:ClearAllPoints()
+            widget.fallback:SetPoint("TOPLEFT", 0, -y)
+            widget.fallback:SetText(plainStr)
+            widget.fallback:Show()
+            y = y + (widget.fallback:GetStringHeight() or estHeight) + BLOCK_GAP
+        end
+    end
+
+    local function PlaceDivider()
+        usedDividers = usedDividers + 1
+        local div = AcquireDivider(usedDividers)
+        div:ClearAllPoints()
+        div:SetPoint("TOPLEFT", 0, -y)
+        div:Show()
+        y = y + 1 + BLOCK_GAP
+    end
+
+    local function PlaceAbilities(keyPrefix, evaluatedAbilities, observedCount, totalCount)
+        if type(evaluatedAbilities) ~= "table" or totalCount == 0 then
+            return
+        end
+
+        usedSections = usedSections + 1
+        local btn = AcquireSectionButton(usedSections)
+        local stateKey = keyPrefix .. ":abilities"
+        if sectionOpenState[stateKey] == nil then
+            sectionOpenState[stateKey] = true
+        end
+        local isOpen = sectionOpenState[stateKey]
+
+        btn:ClearAllPoints()
+        btn:SetPoint("TOPLEFT", 0, -y)
+        btn:SetWidth(CONTENT_WIDTH)
+
+        local prefix = isOpen and "- " or "+ "
+        local countTag = string.format(" (%d/%d)", observedCount or 0, totalCount)
+        btn.label:SetText(prefix .. "Abilities" .. countTag)
+        if observedCount and observedCount > 0 then
+            btn.accent:SetColorTexture(0.38, 0.85, 0.98, isOpen and 0.95 or 0.5)
+            btn.label:SetTextColor(1, 0.88, 0.45)
+        else
+            btn.accent:SetColorTexture(0.55, 0.55, 0.62, 0.65)
+            btn.label:SetTextColor(0.8, 0.8, 0.85)
+        end
+        btn.bg:SetColorTexture(1, 1, 1, isOpen and 0.08 or 0.05)
+
+        btn:SetScript("OnClick", function()
+            PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+            sectionOpenState[stateKey] = not sectionOpenState[stateKey]
+            LorePanel.Render(false)
+        end)
+        btn:SetScript("OnEnter", function(self)
+            GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+            GameTooltip:SetText("Observed Combat Abilities", 1, 0.82, 0)
+            GameTooltip:AddLine(
+                "Abilities unlock automatically once you witness this creature use them in combat.",
+                0.85, 0.85, 0.85, true
+            )
+            GameTooltip:Show()
+        end)
+        btn:SetScript("OnLeave", function()
+            GameTooltip:Hide()
+        end)
+
+        btn:Show()
+        y = y + SECTION_HEADER_HEIGHT + 5
+
+        if isOpen then
+            for _, item in ipairs(evaluatedAbilities) do
+                usedAbilities = usedAbilities + 1
+                local row = AcquireAbilityRow(usedAbilities)
+                row:ClearAllPoints()
+                row:SetPoint("TOPLEFT", 0, -y)
+
+                if item.observed then
+                    row.bg:SetColorTexture(0.12, 0.14, 0.18, 0.65)
+                    row.accent:SetColorTexture(0.38, 0.85, 0.98, 0.9)
+                    row.title:SetText(item.name)
+                    row.title:SetTextColor(1, 0.82, 0)
+
+                    if item.text and item.text ~= "" then
+                        row.desc:SetText(item.text)
+                        row.desc:Show()
+                        local h = 5 + (row.title:GetStringHeight() or 12) + 3 + (row.desc:GetStringHeight() or 12) + 6
+                        row:SetHeight(h)
+                    else
+                        row.desc:SetText("")
+                        row.desc:Hide()
+                        row:SetHeight(24)
+                    end
+
+                    row:SetScript("OnEnter", function(self)
+                        if item.spellID then
+                            GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                            GameTooltip:SetSpellByID(item.spellID)
+                            GameTooltip:Show()
+                        end
+                    end)
+                    row:SetScript("OnLeave", function()
+                        GameTooltip:Hide()
+                    end)
+                else
+                    row.bg:SetColorTexture(0.07, 0.07, 0.09, 0.65)
+                    row.accent:SetColorTexture(0.45, 0.45, 0.52, 0.55)
+                    row.title:SetText("|cff8a8a95[Unobserved Ability]|r")
+                    row.title:SetTextColor(0.55, 0.55, 0.6)
+                    row.desc:SetText("")
+                    row.desc:Hide()
+                    row:SetHeight(24)
+
+                    row:SetScript("OnEnter", function(self)
+                        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                        GameTooltip:SetText("[Unobserved Ability]", 0.8, 0.8, 0.85)
+                        GameTooltip:AddLine(
+                            "Witness this creature cast this ability in combat to uncover its details.",
+                            1, 0.72, 0.25, true
+                        )
+                        GameTooltip:Show()
+                    end)
+                    row:SetScript("OnLeave", function()
+                        GameTooltip:Hide()
+                    end)
+                end
+
+                row:Show()
+                y = y + row:GetHeight() + 5
+            end
+            y = y + 4
+        else
+            y = y + (SECTION_GAP - 5)
+        end
+    end
+
+    local function PlaceSections(keyPrefix, evaluatedSections)
+        if type(evaluatedSections) ~= "table" or #evaluatedSections == 0 then
+            return
+        end
+
+        local expandedFirstUnlocked = false
+
+        for i, item in ipairs(evaluatedSections) do
+            usedSections = usedSections + 1
+            local btn = AcquireSectionButton(usedSections)
+            local stateKey = keyPrefix .. ":" .. i .. ":" .. item.title
+
+            -- Default: first unlocked section and any matching current-zone note start open.
+            if sectionOpenState[stateKey] == nil then
+                if item.unlocked and (item.matchesCurrentZone or not expandedFirstUnlocked) then
+                    sectionOpenState[stateKey] = true
+                    expandedFirstUnlocked = true
+                else
+                    sectionOpenState[stateKey] = false
+                end
+            elseif item.unlocked and not expandedFirstUnlocked then
+                expandedFirstUnlocked = true
+            end
+
+            local isOpen = item.unlocked and sectionOpenState[stateKey]
+
+            btn:ClearAllPoints()
+            btn:SetPoint("TOPLEFT", 0, -y)
+            btn:SetWidth(CONTENT_WIDTH)
+
+            if item.unlocked then
+                local prefix = isOpen and "- " or "+ "
+                local titleStr = prefix .. item.title
+                if item.matchesCurrentZone then
+                    titleStr = titleStr .. "  |cff4dd2ff[Here]|r"
+                    btn.accent:SetColorTexture(0.3, 0.82, 1, 0.95)
+                else
+                    btn.accent:SetColorTexture(1, 0.82, 0, isOpen and 0.95 or 0.45)
+                end
+                btn.label:SetText(titleStr)
+                btn.label:SetTextColor(1, 0.88, 0.45)
+                btn.bg:SetColorTexture(1, 1, 1, isOpen and 0.08 or 0.05)
+
+                btn:SetScript("OnClick", function()
+                    PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+                    sectionOpenState[stateKey] = not sectionOpenState[stateKey]
+                    LorePanel.Render(false)
+                end)
+                btn:SetScript("OnEnter", function(self)
+                    if item.isRegional and item.zones then
+                        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                        GameTooltip:SetText(item.title, 1, 0.82, 0)
+                        GameTooltip:AddLine("Regional note: " .. table.concat(item.zones, ", "), 0.4, 0.85, 1, true)
+                        GameTooltip:Show()
+                    end
+                end)
+                btn:SetScript("OnLeave", function()
+                    GameTooltip:Hide()
+                end)
+            else
+                btn.accent:SetColorTexture(0.45, 0.45, 0.5, 0.5)
+                btn.bg:SetColorTexture(0.08, 0.08, 0.1, 0.55)
+                local lockedTitle = item.hiddenTitle
+                    and "[Undiscovered Regional Notes]"
+                    or ("[Locked] " .. item.title)
+                btn.label:SetText("|cff7f7f8c" .. lockedTitle .. "|r")
+                btn.label:SetTextColor(0.6, 0.6, 0.65)
+
+                btn:SetScript("OnClick", nil)
+                btn:SetScript("OnEnter", function(self)
+                    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                    GameTooltip:SetText(item.hiddenTitle and "[Undiscovered Regional Notes]" or item.title, 0.8, 0.8, 0.85)
+                    GameTooltip:AddLine(item.lockReason or "Continue fighting this group to unlock.", 1, 0.72, 0.25, true)
+                    GameTooltip:Show()
+                end)
+                btn:SetScript("OnLeave", function()
+                    GameTooltip:Hide()
+                end)
+            end
+
+            btn:Show()
+            y = y + SECTION_HEADER_HEIGHT + 5
+
+            if isOpen then
+                PlaceRichText(item.text)
+            else
+                y = y + (SECTION_GAP - 5)
+            end
+        end
+    end
+
+    local function PlaceHistory(keyPrefix, evaluatedHistory, unlockedCount, totalCount)
+        if type(evaluatedHistory) ~= "table" or totalCount == 0 then
+            return
+        end
+
+        usedSections = usedSections + 1
+        local parentBtn = AcquireSectionButton(usedSections)
+        local groupStateKey = keyPrefix .. ":historyGroup"
+        -- Collapsed by default so the Field Guide stays concise; players fold History open on demand.
+        if sectionOpenState[groupStateKey] == nil then
+            sectionOpenState[groupStateKey] = false
+        end
+        local groupOpen = sectionOpenState[groupStateKey]
+
+        parentBtn:ClearAllPoints()
+        parentBtn:SetPoint("TOPLEFT", 0, -y)
+        parentBtn:SetWidth(CONTENT_WIDTH)
+
+        local prefix = groupOpen and "- " or "+ "
+        local countTag = string.format(" (%d/%d)", unlockedCount or 0, totalCount)
+        parentBtn.label:SetText(prefix .. "History" .. countTag)
+        if unlockedCount and unlockedCount > 0 then
+            parentBtn.accent:SetColorTexture(0.85, 0.62, 0.25, groupOpen and 0.95 or 0.55)
+            parentBtn.label:SetTextColor(1, 0.88, 0.45)
+        else
+            parentBtn.accent:SetColorTexture(0.55, 0.55, 0.62, 0.65)
+            parentBtn.label:SetTextColor(0.8, 0.8, 0.85)
+        end
+        parentBtn.bg:SetColorTexture(1, 1, 1, groupOpen and 0.08 or 0.05)
+
+        parentBtn:SetScript("OnClick", function()
+            PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+            sectionOpenState[groupStateKey] = not sectionOpenState[groupStateKey]
+            LorePanel.Render(false)
+        end)
+        parentBtn:SetScript("OnEnter", function(self)
+            GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+            GameTooltip:SetText("Historical Archives", 1, 0.82, 0)
+            GameTooltip:AddLine(
+                "Regional and expansion history unlocks as you defeat more creatures of this group in each region.",
+                0.85, 0.85, 0.85, true
+            )
+            GameTooltip:Show()
+        end)
+        parentBtn:SetScript("OnLeave", function()
+            GameTooltip:Hide()
+        end)
+
+        parentBtn:Show()
+        y = y + SECTION_HEADER_HEIGHT + 5
+
+        if not groupOpen then
+            y = y + (SECTION_GAP - 5)
+            return
+        end
+
+        for i, item in ipairs(evaluatedHistory) do
+            usedSections = usedSections + 1
+            local btn = AcquireSectionButton(usedSections)
+            local itemKey = keyPrefix .. ":hist:" .. i .. ":" .. item.title
+
+            if sectionOpenState[itemKey] == nil then
+                sectionOpenState[itemKey] = item.unlocked and item.matchesCurrentZone
+            end
+            local isOpen = item.unlocked and sectionOpenState[itemKey]
+
+            btn:ClearAllPoints()
+            btn:SetPoint("TOPLEFT", 8, -y)
+            btn:SetWidth(CONTENT_WIDTH - 8)
+
+            if item.unlocked then
+                local subPrefix = isOpen and "- " or "+ "
+                local titleStr = subPrefix .. item.title
+                if item.matchesCurrentZone then
+                    titleStr = titleStr .. "  |cff4dd2ff[Here]|r"
+                    btn.accent:SetColorTexture(0.3, 0.82, 1, 0.95)
+                else
+                    btn.accent:SetColorTexture(0.85, 0.62, 0.25, isOpen and 0.95 or 0.45)
+                end
+                btn.label:SetText(titleStr)
+                btn.label:SetTextColor(1, 0.88, 0.45)
+                btn.bg:SetColorTexture(1, 1, 1, isOpen and 0.08 or 0.04)
+
+                btn:SetScript("OnClick", function()
+                    PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+                    sectionOpenState[itemKey] = not sectionOpenState[itemKey]
+                    LorePanel.Render(false)
+                end)
+                btn:SetScript("OnEnter", function(self)
+                    if item.isRegional and item.zones then
+                        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                        GameTooltip:SetText(item.title, 1, 0.82, 0)
+                        GameTooltip:AddLine("Region: " .. table.concat(item.zones, ", "), 0.4, 0.85, 1, true)
+                        GameTooltip:Show()
+                    end
+                end)
+                btn:SetScript("OnLeave", function()
+                    GameTooltip:Hide()
+                end)
+            else
+                btn.accent:SetColorTexture(0.45, 0.45, 0.5, 0.5)
+                btn.bg:SetColorTexture(0.07, 0.07, 0.09, 0.55)
+                local lockedTitle = item.hiddenTitle
+                    and "[Undiscovered Regional History]"
+                    or ("[Locked] " .. item.title)
+                btn.label:SetText("|cff7f7f8c" .. lockedTitle .. "|r")
+                btn.label:SetTextColor(0.6, 0.6, 0.65)
+
+                btn:SetScript("OnClick", nil)
+                btn:SetScript("OnEnter", function(self)
+                    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                    GameTooltip:SetText(item.hiddenTitle and "[Undiscovered Regional History]" or item.title, 0.8, 0.8, 0.85)
+                    GameTooltip:AddLine(item.lockReason or "Defeat more creatures of this group to unlock.", 1, 0.72, 0.25, true)
+                    GameTooltip:Show()
+                end)
+                btn:SetScript("OnLeave", function()
+                    GameTooltip:Hide()
+                end)
+            end
+
+            btn:Show()
+            y = y + SECTION_HEADER_HEIGHT + 5
+
+            if isOpen then
+                PlaceRichText(item.text)
+            else
+                y = y + 3
+            end
+        end
+        y = y + 4
+    end
+
+    -- Render according to current view mode.
+    if currentView.kind == "species" then
+        local species = NS.LoreEngine.GetSpecies(currentView.speciesID)
+        if not species then
+            emptyTitle:SetText("Entry Not Found")
+            emptyBody:SetText("No species lore is registered for '" .. tostring(currentView.speciesID) .. "'.")
+            emptyMeta:SetText("")
+            emptyFrame:Show()
+            scrollChild:SetHeight(1)
+            return
+        end
+
+        local stats = NS.LoreEngine.GetSpeciesStats(species.id)
+        local sections = NS.LoreEngine.EvaluateSections(species, stats, nil, nil)
+        local subgroups, sgDiscovered, sgTotal = NS.LoreEngine.EvaluateSubgroups(species, stats, nil, nil)
+        local historyList, histUnlocked, histTotal = NS.LoreEngine.EvaluateHistory(species, stats, nil, nil)
+        local metaText = string.format(
+            "Research: %d slain · %d %s · %d %s",
+            stats.totalKills,
+            stats.uniqueMobs,
+            stats.uniqueMobs == 1 and "variant" or "variants",
+            #stats.zoneDisplayNames,
+            #stats.zoneDisplayNames == 1 and "region" or "regions"
+        )
+
+        PlaceHeader(species.title, species.subtitle, metaText, false)
+        PlaceFacts(species.facts, BuildObservedRegionFacts(stats))
+        PlaceRichText(species.summary)
+        PlaceSubgroups("sp:" .. species.id, species.subgroupLabel, subgroups, sgDiscovered, sgTotal)
+        PlaceSections("sp:" .. species.id, sections)
+        PlaceHistory("sp:" .. species.id, historyList, histUnlocked, histTotal)
+        AddSource(species.source)
+
+    elseif currentView.kind == "npc" then
+        local bundle = NS.LoreEngine.ResolveMobLore(currentView.npcID, nil, nil)
+        if not bundle.hasAnyLore then
+            emptyTitle:SetText("No Field Lore Yet")
+            emptyBody:SetText("No lore entry has been written for this creature yet.")
+            emptyMeta:SetText("NPC ID: " .. tostring(currentView.npcID))
+            emptyFrame:Show()
+            scrollChild:SetHeight(1)
+            return
+        end
+
+        if bundle.named then
+            local metaText = bundle.mobKills > 0 and ("Recorded kills: " .. bundle.mobKills) or nil
+            PlaceHeader(bundle.named.name, bundle.named.subtitle, metaText, false)
+            PlaceFacts(bundle.named.facts)
+            PlaceRichText(bundle.named.summary)
+            PlaceAbilities("npc:" .. tostring(currentView.npcID), bundle.namedAbilities, bundle.namedAbilitiesObserved, bundle.namedAbilitiesTotal)
+            PlaceSections("npc:" .. tostring(currentView.npcID), bundle.namedSections)
+            AddSource(bundle.named.source)
+        end
+
+        if bundle.species then
+            if bundle.named then
+                PlaceDivider()
+            end
+            local stats = bundle.speciesStats
+            local metaText = string.format(
+                "Research: %d slain · %d %s",
+                stats.totalKills,
+                stats.uniqueMobs,
+                stats.uniqueMobs == 1 and "variant" or "variants"
+            )
+            PlaceHeader(
+                bundle.named and ("Species: " .. bundle.species.title) or bundle.species.title,
+                bundle.species.subtitle,
+                metaText,
+                bundle.named ~= nil
+            )
+            if not bundle.named then
+                PlaceFacts(bundle.species.facts, BuildObservedRegionFacts(stats))
+            else
+                PlaceFacts(nil, BuildObservedRegionFacts(stats))
+            end
+            PlaceRichText(bundle.species.summary)
+            PlaceSubgroups(
+                "sp:" .. bundle.species.id,
+                bundle.species.subgroupLabel,
+                bundle.speciesSubgroups,
+                bundle.speciesSubgroupsDiscovered,
+                bundle.speciesSubgroupsTotal
+            )
+            PlaceSections("sp:" .. bundle.species.id, bundle.speciesSections)
+            PlaceHistory(
+                "sp:" .. bundle.species.id,
+                bundle.speciesHistory,
+                bundle.speciesHistoryUnlocked,
+                bundle.speciesHistoryTotal
+            )
+            AddSource(bundle.species.source)
+        end
+
+    else
+        -- Default: selected mob from List.lua
+        local bundle = NS.LoreEngine.ResolveMobLore(currentView.npcID, currentView.filterParent, currentView.filterZone)
+        if not bundle.hasAnyLore then
+            local mobName = bundle.mobData and bundle.mobData.name or "Unknown Creature"
+            local zoneHint = currentView.filterZone
+            if not zoneHint or zoneHint == "General" then
+                zoneHint = currentView.filterParent
+            end
+            emptyTitle:SetText(mobName)
+            emptyBody:SetText("No field lore recorded for this creature or its species yet.\n\nUse the wiki fetcher tool to add an entry, then /reload.")
+            emptyMeta:SetText(string.format(
+                "NPC ID: %s%s",
+                tostring(currentView.npcID or "?"),
+                zoneHint and ("\nZone: " .. zoneHint) or ""
+            ))
+            local safeName = mobName:gsub('"', '\\"')
+            SetCopyCommand(string.format(
+                'node tools/fetch-wiki.mjs "%s" --npc --id %s',
+                safeName,
+                tostring(currentView.npcID or "")
+            ))
+            emptyFrame:Show()
+            scrollChild:SetHeight(1)
+            return
+        end
+
+        if bundle.named then
+            PlaceHeader(bundle.named.name, bundle.named.subtitle, nil, false)
+            PlaceFacts(bundle.named.facts)
+            PlaceRichText(bundle.named.summary)
+            PlaceAbilities("npc:" .. tostring(currentView.npcID), bundle.namedAbilities, bundle.namedAbilitiesObserved, bundle.namedAbilitiesTotal)
+            PlaceSections("npc:" .. tostring(currentView.npcID), bundle.namedSections)
+            AddSource(bundle.named.source)
+        end
+
+        if bundle.species then
+            if bundle.named then
+                PlaceDivider()
+            end
+            local stats = bundle.speciesStats
+            local metaText = string.format(
+                "Research: %d slain · %d %s · %d %s",
+                stats.totalKills,
+                stats.uniqueMobs,
+                stats.uniqueMobs == 1 and "variant" or "variants",
+                #stats.zoneDisplayNames,
+                #stats.zoneDisplayNames == 1 and "region" or "regions"
+            )
+            PlaceHeader(
+                bundle.named and ("Species: " .. bundle.species.title) or bundle.species.title,
+                bundle.species.subtitle,
+                metaText,
+                bundle.named ~= nil
+            )
+            if not bundle.named then
+                PlaceFacts(bundle.species.facts, BuildObservedRegionFacts(stats))
+            else
+                PlaceFacts(nil, BuildObservedRegionFacts(stats))
+            end
+            PlaceRichText(bundle.species.summary)
+            PlaceSubgroups(
+                "sp:" .. bundle.species.id,
+                bundle.species.subgroupLabel,
+                bundle.speciesSubgroups,
+                bundle.speciesSubgroupsDiscovered,
+                bundle.speciesSubgroupsTotal
+            )
+            PlaceSections("sp:" .. bundle.species.id, bundle.speciesSections)
+            PlaceHistory(
+                "sp:" .. bundle.species.id,
+                bundle.speciesHistory,
+                bundle.speciesHistoryUnlocked,
+                bundle.speciesHistoryTotal
+            )
+            AddSource(bundle.species.source)
+        end
+    end
+
+    if #sources > 0 then
+        y = y + 4
+        PlaceDivider()
+        footerFS:ClearAllPoints()
+        footerFS:SetPoint("TOPLEFT", 0, -y)
+        footerFS:SetText("Source: Warcraft Wiki (" .. table.concat(sources, ", ") .. ") · CC BY-SA 4.0")
+        footerFS:Show()
+        y = y + (footerFS:GetStringHeight() or 12) + 12
+    end
+
+    scrollChild:SetHeight(math.max(1, y))
+    if resetScroll then
+        scrollFrame:SetVerticalScroll(0)
+    end
+end
