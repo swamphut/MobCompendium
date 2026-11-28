@@ -138,7 +138,7 @@ function NS.UI.List.Init(mainFrame)
     local listBgFrame = CreateFrame("Frame", nil, mainFrame, "BackdropTemplate")
     listBgFrame:SetPoint("TOPLEFT", mainFrame, "TOPLEFT", 4, -22)
     listBgFrame:SetPoint("BOTTOMLEFT", mainFrame, "BOTTOMLEFT", 4, 45)
-    listBgFrame:SetWidth(300)
+    listBgFrame:SetWidth(280)
     listBgFrame:SetBackdrop({
         bgFile = "Interface\\AchievementFrame\\UI-Achievement-StatsBackground",
         edgeFile = "Interface\\DialogFrame\\UI-DialogBox-Border",
@@ -148,7 +148,7 @@ function NS.UI.List.Init(mainFrame)
     listBgFrame:SetBackdropColor(0.25, 0.25, 0.25, 1)
 
     searchBox = CreateFrame("EditBox", nil, listBgFrame, "InputBoxTemplate")
-    searchBox:SetSize(255, 30)
+    searchBox:SetSize(235, 30)
     searchBox:SetPoint("TOPLEFT", listBgFrame, "TOPLEFT", 10, -12)
     searchBox:SetAutoFocus(false)
     searchBox:SetFontObject("ChatFontNormal")
@@ -294,12 +294,12 @@ function NS.UI.List.Init(mainFrame)
     NS.ConfigureScrollStep(scrollFrame, 40)
 
     scrollChild = CreateFrame("Frame")
-    scrollChild:SetSize(260, 500)
+    scrollChild:SetSize(240, 500)
     scrollFrame:SetScrollChild(scrollChild)
 
     emptyStateText = listBgFrame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
     emptyStateText:SetPoint("TOP", listBgFrame, "TOP", 0, -90)
-    emptyStateText:SetWidth(250)
+    emptyStateText:SetWidth(230)
     emptyStateText:SetJustifyH("CENTER")
     emptyStateText:SetTextColor(0.6, 0.6, 0.65)
     emptyStateText:Hide()
@@ -646,7 +646,7 @@ function NS.UI.List.Update()
         else
             btn:Show()
             btn:SetPoint("TOPLEFT", 0, -heightAccumulator)
-            btn:SetWidth(260)
+            btn:SetWidth(240)
 
             if item.type == "PARENT" then
                 local zConfig = NS.ZONE_ICONS[item.instType or "none"] or NS.ZONE_ICONS["none"]

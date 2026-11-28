@@ -411,20 +411,123 @@ NS.RegisterSpecies("unbound_elemental", {
 
         Though many elementals have titles of nobility, a subcategory of unbound elementals are "elemental nobles", which are armored (but not bound) fire, lava, and air elementals.
     ]=],
+    -- Sub-groups stay hidden as [Undiscovered Type] until encountered.
+    subgroupLabel = "Types",
+    subgroups = {
+        { name = "Unbound air elemental" },
+        { name = "Unbound earth elemental" },
+        { name = "Unbound fire elemental" },
+        { name = "Unbound fel elemental" },
+        { name = "Unbound water elemental" },
+        { name = "Unbound lava elemental" },
+        { name = "Unbound mercury elemental" },
+    },
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+    },
+})
+-- === END: unbound_elemental ===
+
+-- === ENTRY: crane ===
+NS.RegisterSpecies("crane", {
+    kind = "species",
+    title = "Crane",
+    subtitle = "Species",
+    source = "Crane",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crane" },
+    facts = {},
+    summary = [=[
+        Cranes are large birds native to Pandaria and also found in the Shadowlands in Bastion and Ardenweald.
+    ]=],
     -- Field Guide sections (biology, culture, background).
     sections = {
         {
-            title = "Types",
+            title = "Characteristics",
             text = [=[
-                - Unbound air elemental
-                - Unbound earth elemental
-                - Unbound fire elemental
-                - Unbound fel elemental
-                - Unbound water elemental
-                - Unbound lava elemental
-                - Unbound mercury elemental
+                The majestic crane is a treasured friend of the pandaren. The pandaren of the Krasarang Wilds believe the cranes of Krasrang to be gifts from Chi-Ji, and their feathers are used to adorn garments and to fletch arrows.
+
+                It is said that each crane flock appoints a sentry who stands guard with a stone in its beak, so that, should it fall asleep, the stone drops and it awakens.
+
+                The Windfeather species of crane, found only on the Timeless Isle, is capable of producing brilliant plumage and is highly protective of their nests. The birds seem to have an affinity with the winds and can smooth down their feathers, allowing them to strike rapidly at predators. The matriarchs of the species sing a soothing melody, calming the chicks when they are agitated. The males seem particularly fierce and will ruffle their feathers to sweep a powerful gust of wind at attackers. The meat of the Windfeathers makes for a savory, if lean, meal. Their feathers seem to have the ability to lighten spirits and may have magical properties. Crane chicks of the Timeless Isle sometimes sing a curious song that calms the nerves and soothes the soul. The feathers of the Windfeather crane are surprisingly light to the touch and will fly away with the slightest breeze.
+
+                Chi-Ji the Red Crane is one of the four creatures known as the August Celestials who watch over Pandaria.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            minKills = 5,
+            text = [=[Cranes are tameable by hunters as part of the Waterfowl pet family.]=],
+        },
+    },
+})
+-- === END: crane ===
+
+-- === ENTRY: water_strider ===
+NS.RegisterSpecies("water_strider", {
+    kind = "species",
+    title = "Water strider",
+    subtitle = "Species",
+    source = "Water strider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "water strider" },
+    creatureTypes = { "Beast", "Critter" },
+    facts = {},
+    summary = [=[
+        "Normally bugs are for bait, but how could you look into its eyes and even think that?" — Nat Pagle
+
+        Water striders are large water-bugs that make their first appearance with the World of Warcraft: Mists of Pandaria expansion. Water striders serve an important role in Jinyu culture, acting as a mount, means of sending communications, and even a family pet. They seem to be drawn to still water, and glow the brightest during spring.
+
+        When preparing to travel to distant locations, Pandaren will traditionally capture a mirror strider and safely relocate it to another body of water.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered Type] until encountered.
+    subgroupLabel = "Types",
+    subgroups = {
+        { name = "Dancing Water Skimmer (critter)" },
+        { name = "Eternal Strider (critter)" },
+        { name = "Fallstrider" },
+        { name = "Jungle Skitterer" },
+        { name = "Jungle Strider" },
+        { name = "Lake Strider" },
+        { name = "Lightfooted Snapclaw" },
+        { name = "Mirror Strider (critter)" },
+        { name = "River Strider" },
+        { name = "Sea Strider" },
+        { name = "Stream Strider" },
+        { name = "Summit Strider" },
+        { name = "Swamp Strider" },
+        { name = "Vale Strider" },
+        { name = "Water Pincer" },
+    },
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+        {
+            title = "As a hunter pet",
+            minKills = 5,
+            text = [=[
+                Only hunters that chose the Beast Mastery specialization at lvl 69 can tame these exotic beasts. What makes these pets unique, is that they are capable of casting Surface Trot (a version of Water Walking) on itself and the hunter.
+
+                Spore walkers may also appear as water striders, to increase the amount of looks for this family type.
             ]=],
         },
     },
 })
--- === END: unbound_elemental ===
+-- === END: water_strider ===
+
+-- === ENTRY: sea_serpent ===
+NS.RegisterSpecies("sea_serpent", {
+    kind = "species",
+    title = "Sea serpent",
+    subtitle = "Species",
+    source = "Sea serpent",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sea serpent" },
+    facts = {},
+    summary = [=[
+        Sea serpents are large aquatic serpents. In Azeroth, they have been encountered in Vashj'ir, the Krasarang Wilds, the Wandering Isle, the Broken Isles, and Northrend. In Draenor, they could be found on Gorgrond's south-eastern coast. There is also one known sea serpent on the world of Argus, Slithon the Last in Eredath. They are migratory creatures. The venom of the murkscale strikers of the Krasarang Wilds causes a potentially deadly condition that the locals call "the murksweats".
+    ]=],
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+    },
+})
+-- === END: sea_serpent ===

@@ -379,37 +379,44 @@ end
 -- Preview Slash Command (/mobctoast)
 -- =========================================================================
 
-SLASH_MobCompendiumToast1 = "/mobctoast"
-SlashCmdList["MobCompendiumToast"] = function()
-    Toast.Enqueue({
-        kind = "creature",
-        title = "Raggis",
-        subtitle = "The Wandering Isle",
-        icon = "Interface\\Icons\\inv_misc_head_dragon_bronze",
-        npcID = 55506,
-        force = true,
-    })
-    Toast.Enqueue({
-        kind = "loreAbility",
-        title = "Burrow",
-        subtitle = "Raggis · Field Lore Updated",
-        icon = "Interface\\Icons\\spell_shaman_earthquake",
-        npcID = 55506,
-        force = true,
-    })
-    Toast.Enqueue({
-        kind = "subgroup",
-        header = "BROOD DISCOVERED",
-        title = "Plump",
-        subtitle = "Virmen · The Wandering Isle",
-        npcID = 55506,
-        force = true,
-    })
-    Toast.Enqueue({
-        kind = "history",
-        title = "Early History",
-        subtitle = "Hozen",
-        force = true,
-    })
-    print("|cff00ffffMobCompendium:|r Queued 4 sample discovery toasts.")
-end
+NS.RegisterSlashCommand({
+    id = "MobCompendiumToast",
+    command = "/mobctoast",
+    usage = "/mobctoast",
+    description = "Queue 4 sample discovery toasts (creature, lore ability, brood/subgroup, and history) to preview appearance and sound.",
+    category = "Preview & Diagnostics",
+    order = 30,
+    handler = function()
+        Toast.Enqueue({
+            kind = "creature",
+            title = "Raggis",
+            subtitle = "The Wandering Isle",
+            icon = "Interface\\Icons\\inv_misc_head_dragon_bronze",
+            npcID = 55506,
+            force = true,
+        })
+        Toast.Enqueue({
+            kind = "loreAbility",
+            title = "Burrow",
+            subtitle = "Raggis · Field Lore Updated",
+            icon = "Interface\\Icons\\spell_shaman_earthquake",
+            npcID = 55506,
+            force = true,
+        })
+        Toast.Enqueue({
+            kind = "subgroup",
+            header = "BROOD DISCOVERED",
+            title = "Plump",
+            subtitle = "Virmen · The Wandering Isle",
+            npcID = 55506,
+            force = true,
+        })
+        Toast.Enqueue({
+            kind = "history",
+            title = "Early History",
+            subtitle = "Hozen",
+            force = true,
+        })
+        print("|cff00ffffMobCompendium:|r Queued 4 sample discovery toasts.")
+    end,
+})

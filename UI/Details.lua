@@ -6,8 +6,8 @@ local parentFrame, nameText, countText, typeText, lastKillText, rankIcon, modelV
 
 function NS.UI.Details.Init(mainFrame)
     parentFrame = CreateFrame("Frame", nil, mainFrame)
-    parentFrame:SetPoint("TOPLEFT", mainFrame, "TOPLEFT", 304, -22)
-    parentFrame:SetPoint("BOTTOMRIGHT", mainFrame, "BOTTOMRIGHT", -305, 45)
+    parentFrame:SetPoint("TOPLEFT", mainFrame, "TOPLEFT", 284, -22)
+    parentFrame:SetPoint("BOTTOMRIGHT", mainFrame, "BOTTOMRIGHT", -325, 45)
 
     local headerFrame = CreateFrame("Frame", nil, parentFrame, "BackdropTemplate")
     headerFrame:SetHeight(120)

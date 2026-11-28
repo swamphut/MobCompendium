@@ -4,10 +4,11 @@ NS.UI.LorePanel = {}
 
 local LorePanel = NS.UI.LorePanel
 
-local CONTENT_WIDTH = 250
-local SECTION_HEADER_HEIGHT = 22
+local CONTENT_WIDTH = 270
+local SECTION_HEADER_HEIGHT = 25
 local SECTION_GAP = 8
 local BLOCK_GAP = 10
+local FONT_SIZE_DELTA = 2
 
 local container, scrollFrame, scrollChild, backBar, backBtn, backLabel
 local emptyFrame, emptyTitle, emptyBody, emptyMeta, copyHint, copyBox
@@ -32,15 +33,24 @@ local sectionOpenState = {}
 -- Widget Pool Helpers
 -- =========================================================================
 
+local function ApplyFontBump(fs, baseFontObj)
+    local src = baseFontObj or fs
+    local fontPath, fontSize, fontFlags = src:GetFont()
+    if fontPath and fontSize then
+        fs:SetFont(fontPath, fontSize + FONT_SIZE_DELTA, fontFlags or "")
+    end
+end
+
 local function ApplyBodyFont(target, isHtml)
     local fontPath, fontSize, fontFlags = GameFontHighlightSmall:GetFont()
+    local bumpedSize = (fontSize or 10) + FONT_SIZE_DELTA
     if isHtml then
-        target:SetFont("p", fontPath, fontSize, fontFlags or "")
+        target:SetFont("p", fontPath, bumpedSize, fontFlags or "")
         target:SetTextColor("p", 0.92, 0.90, 0.84, 1)
         target:SetSpacing("p", 3)
         target:SetJustifyH("p", "LEFT")
     else
-        target:SetFont(fontPath, fontSize, fontFlags or "")
+        target:SetFont(fontPath, bumpedSize, fontFlags or "")
         target:SetTextColor(0.92, 0.90, 0.84, 1)
         target:SetSpacing(3)
         target:SetJustifyH("LEFT")
@@ -177,18 +187,21 @@ local function AcquireHeaderBlock(index)
     frame:SetWidth(CONTENT_WIDTH)
 
     local title = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
+    ApplyFontBump(title, GameFontNormalLarge)
     title:SetPoint("TOPLEFT", 0, 0)
     title:SetWidth(CONTENT_WIDTH)
     title:SetJustifyH("LEFT")
     title:SetTextColor(1, 0.82, 0)
 
     local subtitle = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    ApplyFontBump(subtitle, GameFontHighlightSmall)
     subtitle:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -2)
     subtitle:SetWidth(CONTENT_WIDTH)
     subtitle:SetJustifyH("LEFT")
     subtitle:SetTextColor(0.7, 0.7, 0.74)
 
     local meta = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    ApplyFontBump(meta, GameFontNormalSmall)
     meta:SetPoint("TOPLEFT", subtitle, "BOTTOMLEFT", 0, -4)
     meta:SetWidth(CONTENT_WIDTH)
     meta:SetJustifyH("LEFT")
@@ -206,6 +219,7 @@ local function AcquireFactRow(index)
     end
 
     local fs = scrollChild:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    ApplyFontBump(fs, GameFontHighlightSmall)
     fs:SetWidth(CONTENT_WIDTH)
     fs:SetJustifyH("LEFT")
     fs:SetSpacing(1)
@@ -235,6 +249,7 @@ local function AcquireSectionButton(index)
     btn.hl:SetColorTexture(1, 1, 1, 0.08)
 
     btn.label = btn:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    ApplyFontBump(btn.label, GameFontNormalSmall)
     btn.label:SetPoint("LEFT", 9, 0)
     btn.label:SetPoint("RIGHT", -6, 0)
     btn.label:SetJustifyH("LEFT")
@@ -277,11 +292,13 @@ local function AcquireAbilityRow(index)
     row.accent:SetPoint("BOTTOMLEFT", 0, 0)
 
     row.title = row:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    ApplyFontBump(row.title, GameFontNormalSmall)
     row.title:SetPoint("TOPLEFT", 8, -5)
     row.title:SetPoint("RIGHT", -6, 0)
     row.title:SetJustifyH("LEFT")
 
     row.desc = row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    ApplyFontBump(row.desc, GameFontHighlightSmall)
     row.desc:SetPoint("TOPLEFT", row.title, "BOTTOMLEFT", 0, -3)
     row.desc:SetWidth(CONTENT_WIDTH - 14)
     row.desc:SetJustifyH("LEFT")
@@ -373,7 +390,7 @@ function LorePanel.Init(parent)
     measureFS:Hide()
 
     backBar = CreateFrame("Frame", nil, parent)
-    backBar:SetHeight(24)
+    backBar:SetHeight(26)
     backBar:SetPoint("TOPLEFT", parent, "TOPLEFT", 10, -8)
     backBar:SetPoint("TOPRIGHT", parent, "TOPRIGHT", -10, -8)
     backBar:Hide()
@@ -388,6 +405,7 @@ function LorePanel.Init(parent)
     backBtn.hl:SetColorTexture(1, 0.82, 0, 0.16)
 
     backLabel = backBtn:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    ApplyFontBump(backLabel, GameFontNormalSmall)
     backLabel:SetPoint("LEFT", 8, 0)
     backLabel:SetPoint("RIGHT", -8, 0)
     backLabel:SetJustifyH("LEFT")
@@ -412,12 +430,14 @@ function LorePanel.Init(parent)
     scrollFrame:SetScrollChild(scrollChild)
 
     footerFS = scrollChild:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
+    ApplyFontBump(footerFS, GameFontDisableSmall)
     footerFS:SetWidth(CONTENT_WIDTH)
     footerFS:SetJustifyH("LEFT")
     footerFS:SetTextColor(0.5, 0.5, 0.55)
     footerFS:Hide()
 
     inlineCopyHint = scrollChild:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
+    ApplyFontBump(inlineCopyHint, GameFontDisableSmall)
     inlineCopyHint:SetWidth(CONTENT_WIDTH)
     inlineCopyHint:SetJustifyH("LEFT")
     inlineCopyHint:SetTextColor(0.62, 0.65, 0.72)
@@ -450,32 +470,36 @@ function LorePanel.Init(parent)
     emptyFrame:Hide()
 
     emptyTitle = emptyFrame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+    ApplyFontBump(emptyTitle, GameFontNormal)
     emptyTitle:SetPoint("CENTER", emptyFrame, "CENTER", 0, 32)
-    emptyTitle:SetWidth(235)
+    emptyTitle:SetWidth(255)
     emptyTitle:SetJustifyH("CENTER")
     emptyTitle:SetTextColor(1, 0.82, 0)
 
     emptyBody = emptyFrame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    ApplyFontBump(emptyBody, GameFontHighlightSmall)
     emptyBody:SetPoint("TOP", emptyTitle, "BOTTOM", 0, -8)
-    emptyBody:SetWidth(235)
+    emptyBody:SetWidth(255)
     emptyBody:SetJustifyH("CENTER")
     emptyBody:SetTextColor(0.65, 0.65, 0.7)
 
     emptyMeta = emptyFrame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    ApplyFontBump(emptyMeta, GameFontNormalSmall)
     emptyMeta:SetPoint("TOP", emptyBody, "BOTTOM", 0, -14)
-    emptyMeta:SetWidth(235)
+    emptyMeta:SetWidth(255)
     emptyMeta:SetJustifyH("CENTER")
     emptyMeta:SetTextColor(0.45, 0.75, 0.85)
 
     copyHint = emptyFrame:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
+    ApplyFontBump(copyHint, GameFontDisableSmall)
     copyHint:SetPoint("TOP", emptyMeta, "BOTTOM", 0, -18)
-    copyHint:SetWidth(235)
+    copyHint:SetWidth(255)
     copyHint:SetJustifyH("CENTER")
     copyHint:SetText("Copy to fetch from Warcraft Wiki (Ctrl+C):")
     copyHint:Hide()
 
     copyBox = CreateFrame("EditBox", nil, emptyFrame, "InputBoxTemplate")
-    copyBox:SetSize(225, 22)
+    copyBox:SetSize(245, 22)
     copyBox:SetPoint("TOP", copyHint, "BOTTOM", 4, -6)
     copyBox:SetAutoFocus(false)
     copyBox:SetFontObject("ChatFontSmall")
@@ -598,7 +622,9 @@ function LorePanel.Render(resetScroll)
         h.frame:ClearAllPoints()
         h.frame:SetPoint("TOPLEFT", 0, -y)
 
-        h.title:SetFontObject(isSecondary and "GameFontNormal" or "GameFontNormalLarge")
+        local titleFontObj = isSecondary and GameFontNormal or GameFontNormalLarge
+        h.title:SetFontObject(titleFontObj)
+        ApplyFontBump(h.title, titleFontObj)
         h.title:SetText(titleText or "")
 
         local totalH = h.title:GetStringHeight() or 16
@@ -670,9 +696,12 @@ function LorePanel.Render(resetScroll)
 
     local function SingularizeLabel(label)
         local s = type(label) == "string" and label ~= "" and label or "Groups"
-        if s:sub(-3):lower() == "ies" then
+        local lower = s:lower()
+        if lower:sub(-7) == "species" then
+            return s
+        elseif lower:sub(-3) == "ies" then
             return s:sub(1, -4) .. "y"
-        elseif s:sub(-1):lower() == "s" then
+        elseif lower:sub(-1) == "s" then
             return s:sub(1, -2)
         end
         return s
@@ -719,7 +748,7 @@ function LorePanel.Render(resetScroll)
             GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
             GameTooltip:SetText("Known " .. pluralLabel, 1, 0.82, 0)
             GameTooltip:AddLine(
-                "Discover additional " .. pluralLabel:lower() .. " by encountering this species in new regions.",
+                "Discover additional " .. pluralLabel:lower() .. " by encountering more of this species across your travels.",
                 0.85, 0.85, 0.85, true
             )
             GameTooltip:Show()
@@ -768,7 +797,7 @@ function LorePanel.Render(resetScroll)
                     else
                         row.desc:SetText("")
                         row.desc:Hide()
-                        row:SetHeight(24)
+                        row:SetHeight(26)
                     end
 
                     row:SetScript("OnEnter", nil)
@@ -780,13 +809,13 @@ function LorePanel.Render(resetScroll)
                     row.title:SetTextColor(0.55, 0.55, 0.6)
                     row.desc:SetText("")
                     row.desc:Hide()
-                    row:SetHeight(24)
+                    row:SetHeight(26)
 
                     row:SetScript("OnEnter", function(self)
                         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
                         GameTooltip:SetText("[Undiscovered " .. singularLabel .. "]", 0.8, 0.8, 0.85)
                         GameTooltip:AddLine(
-                            "Encounter this species in other regions to uncover additional " .. pluralLabel:lower() .. ".",
+                            "Encounter more of this species across your travels to uncover additional " .. pluralLabel:lower() .. ".",
                             1, 0.72, 0.25, true
                         )
                         GameTooltip:Show()
@@ -917,7 +946,7 @@ function LorePanel.Render(resetScroll)
                     else
                         row.desc:SetText("")
                         row.desc:Hide()
-                        row:SetHeight(24)
+                        row:SetHeight(26)
                     end
 
                     row:SetScript("OnEnter", function(self)
@@ -937,7 +966,7 @@ function LorePanel.Render(resetScroll)
                     row.title:SetTextColor(0.55, 0.55, 0.6)
                     row.desc:SetText("")
                     row.desc:Hide()
-                    row:SetHeight(24)
+                    row:SetHeight(26)
 
                     row:SetScript("OnEnter", function(self)
                         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
@@ -1215,9 +1244,9 @@ function LorePanel.Render(resetScroll)
         PlaceHeader(species.title, species.subtitle, metaText, false)
         PlaceFacts(species.facts, BuildObservedRegionFacts(stats))
         PlaceRichText(species.summary)
-        PlaceSubgroups("sp:" .. species.id, species.subgroupLabel, subgroups, sgDiscovered, sgTotal)
         PlaceSections("sp:" .. species.id, sections)
         PlaceHistory("sp:" .. species.id, historyList, histUnlocked, histTotal)
+        PlaceSubgroups("sp:" .. species.id, species.subgroupLabel, subgroups, sgDiscovered, sgTotal)
         AddSource(species.source)
 
     elseif currentView.kind == "npc" then
@@ -1266,19 +1295,19 @@ function LorePanel.Render(resetScroll)
                 PlaceFacts(nil, BuildObservedRegionFacts(stats))
             end
             PlaceRichText(bundle.species.summary)
-            PlaceSubgroups(
-                "sp:" .. bundle.species.id,
-                bundle.species.subgroupLabel,
-                bundle.speciesSubgroups,
-                bundle.speciesSubgroupsDiscovered,
-                bundle.speciesSubgroupsTotal
-            )
             PlaceSections("sp:" .. bundle.species.id, bundle.speciesSections)
             PlaceHistory(
                 "sp:" .. bundle.species.id,
                 bundle.speciesHistory,
                 bundle.speciesHistoryUnlocked,
                 bundle.speciesHistoryTotal
+            )
+            PlaceSubgroups(
+                "sp:" .. bundle.species.id,
+                bundle.species.subgroupLabel,
+                bundle.speciesSubgroups,
+                bundle.speciesSubgroupsDiscovered,
+                bundle.speciesSubgroupsTotal
             )
             AddSource(bundle.species.source)
         end
@@ -1346,19 +1375,19 @@ function LorePanel.Render(resetScroll)
                 PlaceFacts(nil, BuildObservedRegionFacts(stats))
             end
             PlaceRichText(bundle.species.summary)
-            PlaceSubgroups(
-                "sp:" .. bundle.species.id,
-                bundle.species.subgroupLabel,
-                bundle.speciesSubgroups,
-                bundle.speciesSubgroupsDiscovered,
-                bundle.speciesSubgroupsTotal
-            )
             PlaceSections("sp:" .. bundle.species.id, bundle.speciesSections)
             PlaceHistory(
                 "sp:" .. bundle.species.id,
                 bundle.speciesHistory,
                 bundle.speciesHistoryUnlocked,
                 bundle.speciesHistoryTotal
+            )
+            PlaceSubgroups(
+                "sp:" .. bundle.species.id,
+                bundle.species.subgroupLabel,
+                bundle.speciesSubgroups,
+                bundle.speciesSubgroupsDiscovered,
+                bundle.speciesSubgroupsTotal
             )
             AddSource(bundle.species.source)
         end

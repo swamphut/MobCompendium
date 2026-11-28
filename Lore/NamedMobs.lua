@@ -343,3 +343,127 @@ NS.RegisterNamedMob(54631, {
     },
 })
 -- === END: 54631 ===
+
+-- === ENTRY: 55015 ===
+NS.RegisterNamedMob(55015, {
+    name = "Whitefeather Crane",
+    subtitle = "Crane",
+    species = "crane",
+    zone = "Singing Pools, Wandering Isle",
+    source = "Whitefeather Crane",
+    facts = {
+        { "Race", "Crane" },
+        { "Creature Type", "Beast" },
+        { "Location", "Singing Pools, Wandering Isle" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Whitefeather Cranes can be found in the Singing Pools on the Wandering Isle. They are normally neutral, but will attack players with the Curses of the Frog and Turtle.
+    ]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 109088,
+            name = "Razor Beak",
+            text = [=[Deals Physical damage and causes the target to bleed for additional Physical damage every 1 sec.]=],
+        },
+    },
+    sections = {
+    },
+})
+-- === END: 55015 ===
+
+-- === ENTRY: 60411 ===
+NS.RegisterNamedMob(60411, {
+    name = "Water Pincer",
+    subtitle = "Water strider",
+    species = "water_strider",
+    zone = "Singing Pools, Wandering Isle",
+    source = "Water Pincer",
+    facts = {
+        { "Race", "Water strider" },
+        { "Creature Type", "Beast" },
+        { "Location", "Singing Pools, Wandering Isle" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Water Pincers can be found on the Singing Pools of the Wandering Isle. They can spit phlogiston and were regularly culled by Old Man Liang.
+    ]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 128448,
+            name = "Phlogiston",
+            text = [=[Inflicts 8 Fire damage to the target.]=],
+        },
+    },
+    sections = {
+        {
+            title = "Drops",
+            text = [=[- Shattered Exoskeleton Fragment]=],
+        },
+        {
+            title = "Objective of",
+            text = [=[- The Sting of Learning]=],
+        },
+    },
+})
+-- === END: 60411 ===
+
+-- === ENTRY: 55292 ===
+NS.RegisterNamedMob(55292, {
+    name = "Fang-she",
+    subtitle = "Sea serpent",
+    species = "sea_serpent",
+    zone = "Singing Pools, Wandering Isle",
+    source = "Fang-she",
+    facts = {
+        { "Race", "Sea serpent" },
+        { "Creature Type", "Beast" },
+        { "Location", "Singing Pools, Wandering Isle" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Fang-she is a sea serpent that can be found in the Singing Pools on the Wandering Isle.]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 128409,
+            name = "Serpent Strike",
+            text = [=[Inflicts X damage to all targets in front of the caster.]=],
+        },
+    },
+    sections = {
+        {
+            title = "Objective of",
+            text = [=[She is guarding the Ancient Clams needed for The Sun Pearl.]=],
+        },
+    },
+})
+-- === END: 55292 ===
+
+-- === ENTRY: 55022 ===
+NS.RegisterNamedMob(55022, {
+    name = "Steam Fiend",
+    subtitle = "Unbound air elemental",
+    species = "unbound_air_elemental",
+    zone = "Singing Pools, Wandering Isle",
+    source = "Steam Fiend",
+    facts = {
+        { "Race", "Unbound air elemental" },
+        { "Creature Type", "Elemental" },
+        { "Location", "Singing Pools, Wandering Isle" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Steam Fiends can be found on the Singing Pools on the Wandering Isle.]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 128408,
+            name = "Steam Blast",
+            text = [=[Inflicts 26 Fire damage to the target.]=],
+        },
+    },
+    sections = {
+    },
+})
+-- === END: 55022 ===

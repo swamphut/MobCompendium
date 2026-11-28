@@ -15,7 +15,7 @@ function NS.UI.SpellList.Init(parent, anchorTop)
     scrollFrame:SetPoint("BOTTOM", parent, "BOTTOM", 0, 10)
 
     scrollChild = CreateFrame("Frame")
-    scrollChild:SetSize(260, 1)
+    scrollChild:SetSize(280, 1)
     scrollFrame:SetScrollChild(scrollChild)
 
     -- Mixed dungeon pulls and redacted instanced combat frequently yield no attributable spell IDs
@@ -42,14 +42,14 @@ function NS.UI.SpellList.Init(parent, anchorTop)
 
     redactedBody = redactedFrame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
     redactedBody:SetPoint("TOP", redactedTitle, "BOTTOM", 0, -10)
-    redactedBody:SetWidth(215)
+    redactedBody:SetWidth(235)
     redactedBody:SetJustifyH("CENTER")
     redactedBody:SetTextColor(0.75, 0.72, 0.8)
     redactedBody:SetText(NS.LORE_REDACTED_SPELLS)
 
     emptyText = scrollFrame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
     emptyText:SetPoint("CENTER", scrollFrame, "CENTER", 0, 0)
-    emptyText:SetWidth(230)
+    emptyText:SetWidth(250)
     emptyText:SetJustifyH("CENTER")
     emptyText:SetTextColor(0.55, 0.55, 0.6)
     emptyText:Hide()
@@ -144,13 +144,13 @@ function NS.UI.SpellList.Update(data, isInstance, npcID, filterParent, filterZon
         local btn = buttons[i]
         if not btn then
             btn = CreateFrame("Button", nil, scrollChild)
-            btn:SetSize(260, 44)
+            btn:SetSize(280, 44)
             btn.icon = btn:CreateTexture(nil, "ARTWORK")
             btn.icon:SetSize(36, 36)
             btn.icon:SetPoint("LEFT", 4, 0)
             btn.name = btn:CreateFontString(nil, "OVERLAY", "GameFontNormal")
             btn.name:SetPoint("LEFT", btn.icon, "RIGHT", 10, 8)
-            btn.name:SetWidth(200)
+            btn.name:SetWidth(220)
             btn.name:SetJustifyH("LEFT")
             btn.name:SetWordWrap(false)
             btn.sub = btn:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")

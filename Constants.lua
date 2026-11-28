@@ -3,6 +3,31 @@ local _, NS = ...
 -- Incrementing this triggers migration logic in Core.lua when the SavedVariables schema changes.
 NS.DB_VERSION = 2
 
+-- Central registry for addon slash commands so every module's commands stay
+-- self-documenting in /mobchelp regardless of load order.
+NS.SLASH_COMMANDS = {}
+
+function NS.RegisterSlashCommand(def)
+    if type(def) ~= "table" or not def.id or not def.command or type(def.handler) ~= "function" then
+        return
+    end
+
+    local aliases = def.aliases or { def.command }
+    for i, slash in ipairs(aliases) do
+        _G["SLASH_" .. def.id .. i] = slash
+    end
+    SlashCmdList[def.id] = def.handler
+
+    table.insert(NS.SLASH_COMMANDS, {
+        id = def.id,
+        command = def.command,
+        usage = def.usage or def.command,
+        description = def.description or "",
+        category = def.category or "General",
+        order = def.order or (#NS.SLASH_COMMANDS + 100),
+    })
+end
+
 -- Tab identifiers used to split open-world field records from instanced archives.
 NS.TAB_OPEN_WORLD = "openworld"
 NS.TAB_INSTANCES = "instances"

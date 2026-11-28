@@ -76,6 +76,25 @@ local function MatchesKeyword(lowerName, lowerKeyword)
     return lowerName:find(pattern) ~= nil
 end
 
+local SUBGROUP_SUFFIXES = { "tribe", "clan", "brood", "pack", "band", "warband" }
+
+local function StripSubgroupSuffix(name)
+    if type(name) ~= "string" then
+        return ""
+    end
+    -- Strip trailing/inline parenthetical annotations like "(critter)" or "(mount)".
+    local s = name:lower():gsub("%s*%([^)]*%)", "")
+    s = s:match("^%s*(.-)%s*$") or ""
+    for _, suffix in ipairs(SUBGROUP_SUFFIXES) do
+        local stripped, count = s:gsub("%s+" .. suffix .. "$", "")
+        if count > 0 then
+            s = stripped
+            break
+        end
+    end
+    return s:match("^%s*(.-)%s*$") or ""
+end
+
 -- =========================================================================
 -- Cache Management
 -- =========================================================================
@@ -284,14 +303,27 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
 
             -- Tier 3: Keyword match against creature name (longest keyword wins),
             -- guarded by optional creatureTypes and excludeKeywords to avoid false positives.
-            if lowerName ~= "" and type(species.keywords) == "table"
+            if lowerName ~= ""
                 and SpeciesAllowsCreatureType(species, mobType)
                 and not MatchesAnyKeyword(lowerName, species.excludeKeywords) then
-                for _, kw in ipairs(species.keywords) do
-                    if type(kw) == "string" and #kw > bestScore then
-                        if MatchesKeyword(lowerName, kw:lower()) then
+                if type(species.keywords) == "table" then
+                    for _, kw in ipairs(species.keywords) do
+                        if type(kw) == "string" and #kw > bestScore then
+                            if MatchesKeyword(lowerName, kw:lower()) then
+                                bestSpecies = species
+                                bestScore = #kw
+                            end
+                        end
+                    end
+                end
+                -- Also allow an exact full-name match against a species' documented sub-types/sub-groups
+                -- (e.g. "Lake Strider" or "Water Pincer" matching Water strider's Types list).
+                if type(species.subgroups) == "table" then
+                    for _, sg in ipairs(species.subgroups) do
+                        local coreName = type(sg) == "table" and StripSubgroupSuffix(sg.name) or ""
+                        if coreName ~= "" and #coreName > bestScore and lowerName == coreName then
                             bestSpecies = species
-                            bestScore = #kw
+                            bestScore = #coreName
                         end
                     end
                 end
@@ -648,19 +680,11 @@ function LoreEngine.EvaluateAbilities(entry, npcID)
 end
 
 -- =========================================================================
--- Sub-Group Discovery (Broods / Tribes / Clans — Zero Zone Spoilers)
+-- Sub-Group Discovery (Broods / Tribes / Clans / Types — Zero Zone Spoilers)
 -- =========================================================================
 
-local function StripSubgroupSuffix(name)
-    if type(name) ~= "string" then
-        return ""
-    end
-    local s = name:lower():gsub("%s+(tribe|clan|brood|pack|band|warband|pack)$", "")
-    return s:match("^%s*(.-)%s*$") or ""
-end
-
--- Checks whether a species sub-group (brood, tribe, clan) has been discovered by
--- encountering the species in one of its zones OR slaying a creature bearing its name.
+-- Checks whether a species sub-group (brood, tribe, clan, type) has been discovered by
+-- encountering the species in one of its zones OR slaying a creature bearing its name/type.
 function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats)
     if type(subgroup) ~= "table" then
         return false
@@ -668,7 +692,7 @@ function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats)
 
     local resolvedStats = stats or LoreEngine.GetSpeciesStats(speciesID)
 
-    -- 1. Check slain mob names (and explicit NamedMobs affiliations) in this species.
+    -- 1. Check slain mob names (and explicit NamedMobs affiliations/subtitles/species aliases) in this species.
     local nameKeywords = {}
     local coreName = StripSubgroupSuffix(subgroup.name)
     if coreName ~= "" then
@@ -688,10 +712,12 @@ function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats)
             local lowerMobName = mobData and type(mobData.name) == "string" and mobData.name:lower() or ""
             local named = LoreEngine.GetNamedMob(mobID)
             local lowerSub = named and type(named.subtitle) == "string" and named.subtitle:lower() or ""
+            local lowerSpeciesSlug = named and type(named.species) == "string" and named.species:lower():gsub("_", " ") or ""
 
             for _, kw in ipairs(nameKeywords) do
                 if (lowerMobName ~= "" and MatchesKeyword(lowerMobName, kw))
-                    or (lowerSub ~= "" and MatchesKeyword(lowerSub, kw)) then
+                    or (lowerSub ~= "" and MatchesKeyword(lowerSub, kw))
+                    or (lowerSpeciesSlug ~= "" and MatchesKeyword(lowerSpeciesSlug, kw)) then
                     return true
                 end
             end
@@ -760,9 +786,12 @@ end
 
 local function SingularizeGroupLabel(label)
     local s = type(label) == "string" and label ~= "" and label or "Groups"
-    if s:sub(-3):lower() == "ies" then
+    local lower = s:lower()
+    if lower:sub(-7) == "species" then
+        return s
+    elseif lower:sub(-3) == "ies" then
         return s:sub(1, -4) .. "y"
-    elseif s:sub(-1):lower() == "s" then
+    elseif lower:sub(-1) == "s" then
         return s:sub(1, -2)
     end
     return s
@@ -1236,82 +1265,89 @@ end
 -- Diagnostic Slash Command (/mobclore <npcID or name>)
 -- =========================================================================
 
-SLASH_MobCompendiumLore1 = "/mobclore"
-SlashCmdList["MobCompendiumLore"] = function(msg)
-    local query = (msg or ""):match("^%s*(.-)%s*$")
-    if query == "" then
-        print("|cff00ffffMobCompendium Lore:|r Usage: /mobclore <npcID or mob name>")
-        return
-    end
+NS.RegisterSlashCommand({
+    id = "MobCompendiumLore",
+    command = "/mobclore",
+    usage = "/mobclore <npcID or name>",
+    description = "Inspect lore matches, kill counts, merged alias IDs, and unlock status for a mob or species (e.g. /mobclore 55506 or /mobclore Virmen).",
+    category = "Lore & Authoring",
+    order = 20,
+    handler = function(msg)
+        local query = (msg or ""):match("^%s*(.-)%s*$")
+        if query == "" then
+            print("|cff00ffffMobCompendium Lore:|r Usage: /mobclore <npcID or mob name>")
+            return
+        end
 
-    local npcID = tonumber(query)
-    if not npcID and MobCompendiumDB then
-        local lowerQuery = query:lower()
-        for id, mobData in pairs(MobCompendiumDB) do
-            if type(id) == "number" and mobData.name and mobData.name:lower():find(lowerQuery, 1, true) then
-                npcID = id
-                break
+        local npcID = tonumber(query)
+        if not npcID and MobCompendiumDB then
+            local lowerQuery = query:lower()
+            for id, mobData in pairs(MobCompendiumDB) do
+                if type(id) == "number" and mobData.name and mobData.name:lower():find(lowerQuery, 1, true) then
+                    npcID = id
+                    break
+                end
             end
         end
-    end
 
-    if not npcID and NS.Lore and NS.Lore.NamedMobs then
-        local lowerQuery = query:lower()
-        for id, named in pairs(NS.Lore.NamedMobs) do
-            if named.name and named.name:lower():find(lowerQuery, 1, true) then
-                npcID = id
-                break
+        if not npcID and NS.Lore and NS.Lore.NamedMobs then
+            local lowerQuery = query:lower()
+            for id, named in pairs(NS.Lore.NamedMobs) do
+                if named.name and named.name:lower():find(lowerQuery, 1, true) then
+                    npcID = id
+                    break
+                end
             end
         end
-    end
 
-    if not npcID then
-        local species = LoreEngine.ResolveSpeciesForMob(nil, query)
-        if species then
-            local stats = LoreEngine.GetSpeciesStats(species.id)
-            print(string.format(
-                "|cff00ffff[MobC Lore]|r Species '%s': %d kills across %d mob types (%s)",
-                species.title,
-                stats.totalKills,
-                stats.uniqueMobs,
-                #stats.zoneDisplayNames > 0 and table.concat(stats.zoneDisplayNames, ", ") or "no zones yet"
-            ))
-        else
-            print("|cffffaa00[MobC Lore]|r No matching mob or species lore found for '" .. query .. "'.")
+        if not npcID then
+            local species = LoreEngine.ResolveSpeciesForMob(nil, query)
+            if species then
+                local stats = LoreEngine.GetSpeciesStats(species.id)
+                print(string.format(
+                    "|cff00ffff[MobC Lore]|r Species '%s': %d kills across %d mob types (%s)",
+                    species.title,
+                    stats.totalKills,
+                    stats.uniqueMobs,
+                    #stats.zoneDisplayNames > 0 and table.concat(stats.zoneDisplayNames, ", ") or "no zones yet"
+                ))
+            else
+                print("|cffffaa00[MobC Lore]|r No matching mob or species lore found for '" .. query .. "'.")
+            end
+            return
         end
-        return
-    end
 
-    local bundle = LoreEngine.ResolveMobLore(npcID)
-    local displayName = (bundle.mobData and bundle.mobData.name) or (bundle.named and bundle.named.name) or ("NPC " .. npcID)
-    print(string.format(
-        "|cff00ffff[MobC Lore]|r %s (npcID %d) — Named=%s, Species=%s, MobKills=%d, SpeciesKills=%d",
-        displayName,
-        npcID,
-        bundle.named and bundle.named.name or "none",
-        bundle.species and bundle.species.title or "none",
-        bundle.mobKills,
-        bundle.speciesStats.totalKills
-    ))
+        local bundle = LoreEngine.ResolveMobLore(npcID)
+        local displayName = (bundle.mobData and bundle.mobData.name) or (bundle.named and bundle.named.name) or ("NPC " .. npcID)
+        print(string.format(
+            "|cff00ffff[MobC Lore]|r %s (npcID %d) — Named=%s, Species=%s, MobKills=%d, SpeciesKills=%d",
+            displayName,
+            npcID,
+            bundle.named and bundle.named.name or "none",
+            bundle.species and bundle.species.title or "none",
+            bundle.mobKills,
+            bundle.speciesStats.totalKills
+        ))
 
-    if bundle.mobData and type(bundle.mobData.aliasIDs) == "table" then
-        local aliases = {}
-        for aID, _ in pairs(bundle.mobData.aliasIDs) do
-            table.insert(aliases, tostring(aID))
+        if bundle.mobData and type(bundle.mobData.aliasIDs) == "table" then
+            local aliases = {}
+            for aID, _ in pairs(bundle.mobData.aliasIDs) do
+                table.insert(aliases, tostring(aID))
+            end
+            if #aliases > 0 then
+                table.sort(aliases)
+                print("  |cffaaaaaaMerged alias npcIDs: " .. table.concat(aliases, ", ") .. "|r")
+            end
         end
-        if #aliases > 0 then
-            table.sort(aliases)
-            print("  |cffaaaaaaMerged alias npcIDs: " .. table.concat(aliases, ", ") .. "|r")
-        end
-    end
 
-    for _, sec in ipairs(bundle.namedSections) do
-        print(string.format("  [Named] %s — %s", sec.title, sec.unlocked and "UNLOCKED" or ("LOCKED: " .. (sec.lockReason or ""))))
-    end
-    for _, sec in ipairs(bundle.speciesSections) do
-        print(string.format("  [Species] %s — %s", sec.title, sec.unlocked and "UNLOCKED" or ("LOCKED: " .. (sec.lockReason or ""))))
-    end
-end
+        for _, sec in ipairs(bundle.namedSections) do
+            print(string.format("  [Named] %s — %s", sec.title, sec.unlocked and "UNLOCKED" or ("LOCKED: " .. (sec.lockReason or ""))))
+        end
+        for _, sec in ipairs(bundle.speciesSections) do
+            print(string.format("  [Species] %s — %s", sec.title, sec.unlocked and "UNLOCKED" or ("LOCKED: " .. (sec.lockReason or ""))))
+        end
+    end,
+})
 
 -- =========================================================================
 -- Solo-Play Authoring Helper (/mobcmissing [all | zone])
@@ -1407,69 +1443,76 @@ end
 
 local MISSING_DISPLAY_LIMIT = 25
 
-SLASH_MobCompendiumMissing1 = "/mobcmissing"
-SlashCmdList["MobCompendiumMissing"] = function(msg)
-    local arg = (msg or ""):match("^%s*(.-)%s*$")
-    local lowerArg = arg:lower()
-    local zoneFilter = nil
-    local scopeLabel = "all zones"
+NS.RegisterSlashCommand({
+    id = "MobCompendiumMissing",
+    command = "/mobcmissing",
+    usage = "/mobcmissing [all / zone]",
+    description = "List up to 25 recorded mobs without an individual lore entry (defaults to your current zone; pass 'all' or a zone name).",
+    category = "Lore & Authoring",
+    order = 21,
+    handler = function(msg)
+        local arg = (msg or ""):match("^%s*(.-)%s*$")
+        local lowerArg = arg:lower()
+        local zoneFilter = nil
+        local scopeLabel = "all zones"
 
-    if lowerArg == "" then
-        local mapID = C_Map and C_Map.GetBestMapForUnit and C_Map.GetBestMapForUnit("player")
-        local info = mapID and C_Map.GetMapInfo and C_Map.GetMapInfo(mapID)
-        if info and info.name and info.name ~= "" then
-            zoneFilter = info.name
-            scopeLabel = info.name
+        if lowerArg == "" then
+            local mapID = C_Map and C_Map.GetBestMapForUnit and C_Map.GetBestMapForUnit("player")
+            local info = mapID and C_Map.GetMapInfo and C_Map.GetMapInfo(mapID)
+            if info and info.name and info.name ~= "" then
+                zoneFilter = info.name
+                scopeLabel = info.name
+            end
+        elseif lowerArg ~= "all" then
+            zoneFilter = arg
+            scopeLabel = arg
         end
-    elseif lowerArg ~= "all" then
-        zoneFilter = arg
-        scopeLabel = arg
-    end
 
-    local missing = LoreEngine.GetMissingLoreMobs(zoneFilter)
+        local missing = LoreEngine.GetMissingLoreMobs(zoneFilter)
 
-    if #missing == 0 and zoneFilter and lowerArg == "" then
-        local allMissing = LoreEngine.GetMissingLoreMobs(nil)
-        if #allMissing == 0 then
-            print("|cff00ff00MobCompendium:|r Every recorded creature in your compendium has lore!")
-        else
+        if #missing == 0 and zoneFilter and lowerArg == "" then
+            local allMissing = LoreEngine.GetMissingLoreMobs(nil)
+            if #allMissing == 0 then
+                print("|cff00ff00MobCompendium:|r Every recorded creature in your compendium has lore!")
+            else
+                print(string.format(
+                    "|cff00ffffMobCompendium:|r No missing lore in %s (%d missing across all zones — use |cffffd24d/mobcmissing all|r).",
+                    scopeLabel,
+                    #allMissing
+                ))
+            end
+            return
+        end
+
+        if #missing == 0 then
+            print("|cff00ff00MobCompendium:|r No missing-lore creatures found for " .. scopeLabel .. ".")
+            return
+        end
+
+        print(string.format(
+            "|cff00ffffMobCompendium:|r %d creature%s without an individual entry (%s):",
+            #missing,
+            #missing == 1 and "" or "s",
+            scopeLabel
+        ))
+
+        local shown = math.min(#missing, MISSING_DISPLAY_LIMIT)
+        for i = 1, shown do
+            local m = missing[i]
+            local spTag = m.speciesTitle and (" |cffffd24d[Species: " .. m.speciesTitle .. "]|r") or ""
             print(string.format(
-                "|cff00ffffMobCompendium:|r No missing lore in %s (%d missing across all zones — use |cffffd24d/mobcmissing all|r).",
-                scopeLabel,
-                #allMissing
+                "  |cffffd24d[%d]|r %s%s |cffaaaaaa(%dx · %s · %s)|r",
+                m.npcID,
+                m.name,
+                spTag,
+                m.kills,
+                m.creatureType,
+                m.zone
             ))
         end
-        return
-    end
 
-    if #missing == 0 then
-        print("|cff00ff00MobCompendium:|r No missing-lore creatures found for " .. scopeLabel .. ".")
-        return
-    end
-
-    print(string.format(
-        "|cff00ffffMobCompendium:|r %d creature%s without an individual entry (%s):",
-        #missing,
-        #missing == 1 and "" or "s",
-        scopeLabel
-    ))
-
-    local shown = math.min(#missing, MISSING_DISPLAY_LIMIT)
-    for i = 1, shown do
-        local m = missing[i]
-        local spTag = m.speciesTitle and (" |cffffd24d[Species: " .. m.speciesTitle .. "]|r") or ""
-        print(string.format(
-            "  |cffffd24d[%d]|r %s%s |cffaaaaaa(%dx · %s · %s)|r",
-            m.npcID,
-            m.name,
-            spTag,
-            m.kills,
-            m.creatureType,
-            m.zone
-        ))
-    end
-
-    if #missing > shown then
-        print(string.format("  |cff888888...and %d more. Filter by zone with /mobcmissing <zone>.|r", #missing - shown))
-    end
-end
+        if #missing > shown then
+            print(string.format("  |cff888888...and %d more. Filter by zone with /mobcmissing <zone>.|r", #missing - shown))
+        end
+    end,
+})

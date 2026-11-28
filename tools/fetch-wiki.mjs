@@ -490,7 +490,24 @@ function parseAbilitiesSection(lines) {
     return abilities;
 }
 
-const SUBGROUP_HEADINGS = new Set(["broods", "tribes", "clans", "groups"]);
+const SUBGROUP_HEADINGS = new Set([
+    "broods",
+    "tribes",
+    "clans",
+    "groups",
+    "types",
+    "known types",
+    "subspecies",
+    "sub-species",
+    "variants",
+    "varieties",
+    "breeds",
+    "packs",
+    "known tribes",
+    "known clans",
+    "known broods",
+    "known groups",
+]);
 
 function normalizeExtractedZone(rawZone) {
     let z = cleanWikitext(rawZone || "").replace(/[.;]+$/, "").trim();
@@ -648,8 +665,19 @@ function parseSubgroupsSection(lines) {
             continue;
         }
 
-        // Fallback: preserve short single-name bullets cleanly.
+        // Pattern C: "Name — Description" / "Name - Description" / "Name: Description"
         const plain = cleanWikitext(body).replace(/[.]+$/, "").trim();
+        const descMatch = plain.match(/^([^:—–-]{2,50}?)\s*(?:—|–|\s-\s|:\s)\s*(.+)$/);
+        if (descMatch) {
+            const name = descMatch[1].replace(/^the\s+/i, "").trim();
+            const desc = descMatch[2].trim();
+            if (name && desc) {
+                subgroups.push({ name, leader: null, location: null, zones: [], text: desc });
+                continue;
+            }
+        }
+
+        // Fallback: preserve short single-name bullets cleanly.
         if (plain && plain.length <= 60) {
             subgroups.push({ name: plain, leader: null, location: null, zones: [] });
         }
@@ -810,6 +838,7 @@ function parseArticle(page, opts) {
     let subgroupLabel = null;
     let skipUntilLevel = null;
     let historyRootLevel = null;
+    let subgroupRootLevel = null;
 
     for (const sec of rawSections) {
         const lower = sec.title.toLowerCase();
@@ -823,6 +852,10 @@ function parseArticle(page, opts) {
             historyRootLevel = null;
         }
 
+        if (subgroupRootLevel !== null && sec.level <= subgroupRootLevel) {
+            subgroupRootLevel = null;
+        }
+
         if (mode === "npc" && lower === "abilities") {
             const parsedAbilities = parseAbilitiesSection(sec.lines);
             if (parsedAbilities.length > 0) {
@@ -831,11 +864,28 @@ function parseArticle(page, opts) {
             }
         }
 
-        if (mode !== "npc" && SUBGROUP_HEADINGS.has(lower)) {
+        if (mode !== "npc" && (SUBGROUP_HEADINGS.has(lower) || subgroupRootLevel !== null)) {
             const parsedSubgroups = parseSubgroupsSection(sec.lines);
             if (parsedSubgroups.length > 0) {
                 subgroups = subgroups.concat(parsedSubgroups);
-                subgroupLabel = subgroupLabel || sec.title;
+                if (!subgroupLabel) {
+                    const cleanHeading = sec.title.replace(/^known\s+/i, "").trim();
+                    subgroupLabel = cleanHeading
+                        ? cleanHeading.charAt(0).toUpperCase() + cleanHeading.slice(1)
+                        : "Groups";
+                }
+                if (SUBGROUP_HEADINGS.has(lower) && subgroupRootLevel === null) {
+                    subgroupRootLevel = sec.level;
+                }
+                continue;
+            }
+            if (SUBGROUP_HEADINGS.has(lower) && cleanWikitext(sec.lines.join("\n")) === "") {
+                // Empty parent heading (e.g. ==Types== followed by ===Critters=== / ===Beasts===)
+                const cleanHeading = sec.title.replace(/^known\s+/i, "").trim();
+                subgroupLabel = subgroupLabel || (cleanHeading
+                    ? cleanHeading.charAt(0).toUpperCase() + cleanHeading.slice(1)
+                    : "Groups");
+                subgroupRootLevel = sec.level;
                 continue;
             }
         }
@@ -992,6 +1042,10 @@ function inferCreatureTypes(parsed) {
                 found.push(cType);
             }
         }
+    }
+    if (!seen.has("critter") && (parsed.subgroups || []).some((sg) => /\bcritter\b/i.test(sg.name || ""))) {
+        seen.add("critter");
+        found.push("Critter");
     }
     return found;
 }
