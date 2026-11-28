@@ -11,6 +11,7 @@ local BLOCK_GAP = 10
 
 local container, scrollFrame, scrollChild, backBar, backBtn, backLabel
 local emptyFrame, emptyTitle, emptyBody, emptyMeta, copyHint, copyBox
+local inlineCopyHint, inlineCopyBox
 local measureFS
 
 -- Pooled widgets so switching mobs or toggling sections never leaks WoW frames.
@@ -318,6 +319,12 @@ local function HideAllPooled()
     if footerFS then
         footerFS:Hide()
     end
+    if inlineCopyHint then
+        inlineCopyHint:Hide()
+    end
+    if inlineCopyBox then
+        inlineCopyBox:Hide()
+    end
     if emptyFrame then
         emptyFrame:Hide()
     end
@@ -409,6 +416,34 @@ function LorePanel.Init(parent)
     footerFS:SetJustifyH("LEFT")
     footerFS:SetTextColor(0.5, 0.5, 0.55)
     footerFS:Hide()
+
+    inlineCopyHint = scrollChild:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
+    inlineCopyHint:SetWidth(CONTENT_WIDTH)
+    inlineCopyHint:SetJustifyH("LEFT")
+    inlineCopyHint:SetTextColor(0.62, 0.65, 0.72)
+    inlineCopyHint:SetText("No individual entry yet (Ctrl+C to fetch):")
+    inlineCopyHint:Hide()
+
+    inlineCopyBox = CreateFrame("EditBox", nil, scrollChild, "InputBoxTemplate")
+    inlineCopyBox:SetSize(CONTENT_WIDTH - 10, 22)
+    inlineCopyBox:SetAutoFocus(false)
+    inlineCopyBox:SetFontObject("ChatFontSmall")
+    inlineCopyBox:Hide()
+    inlineCopyBox:SetScript("OnEditFocusGained", function(self)
+        self:HighlightText()
+    end)
+    inlineCopyBox:SetScript("OnMouseUp", function(self)
+        self:HighlightText()
+    end)
+    inlineCopyBox:SetScript("OnEscapePressed", function(self)
+        self:ClearFocus()
+    end)
+    inlineCopyBox:SetScript("OnChar", function(self)
+        if self.commandText then
+            self:SetText(self.commandText)
+            self:HighlightText()
+        end
+    end)
 
     emptyFrame = CreateFrame("Frame", nil, scrollFrame)
     emptyFrame:SetAllPoints()
@@ -849,7 +884,7 @@ function LorePanel.Render(resetScroll)
             GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
             GameTooltip:SetText("Observed Combat Abilities", 1, 0.82, 0)
             GameTooltip:AddLine(
-                "Abilities unlock automatically once you witness this creature use them in combat.",
+                "Abilities unlock when witnessed in combat or uncovered through repeated encounters.",
                 0.85, 0.85, 0.85, true
             )
             GameTooltip:Show()
@@ -908,7 +943,7 @@ function LorePanel.Render(resetScroll)
                         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
                         GameTooltip:SetText("[Unobserved Ability]", 0.8, 0.8, 0.85)
                         GameTooltip:AddLine(
-                            "Witness this creature cast this ability in combat to uncover its details.",
+                            "Witness this creature use this ability in combat — or continue defeating it — to uncover its details.",
                             1, 0.72, 0.25, true
                         )
                         GameTooltip:Show()
@@ -1150,6 +1185,8 @@ function LorePanel.Render(resetScroll)
         y = y + 4
     end
 
+    local pendingIndividualCmd = nil
+
     -- Render according to current view mode.
     if currentView.kind == "species" then
         local species = NS.LoreEngine.GetSpecies(currentView.speciesID)
@@ -1206,7 +1243,9 @@ function LorePanel.Render(resetScroll)
 
         if bundle.species then
             if bundle.named then
+                y = y + 12
                 PlaceDivider()
+                y = y + 6
             end
             local stats = bundle.speciesStats
             local metaText = string.format(
@@ -1282,7 +1321,9 @@ function LorePanel.Render(resetScroll)
 
         if bundle.species then
             if bundle.named then
+                y = y + 12
                 PlaceDivider()
+                y = y + 6
             end
             local stats = bundle.speciesStats
             local metaText = string.format(
@@ -1321,6 +1362,18 @@ function LorePanel.Render(resetScroll)
             )
             AddSource(bundle.species.source)
         end
+
+        if bundle.species and not bundle.named and currentView.npcID then
+            local mobName = bundle.mobData and bundle.mobData.name
+            if type(mobName) == "string" and mobName ~= "" and mobName ~= "Unknown (Looted)" then
+                local safeName = mobName:gsub('"', '\\"')
+                pendingIndividualCmd = string.format(
+                    'node tools/fetch-wiki.mjs "%s" --npc --id %s',
+                    safeName,
+                    tostring(currentView.npcID)
+                )
+            end
+        end
     end
 
     if #sources > 0 then
@@ -1331,6 +1384,21 @@ function LorePanel.Render(resetScroll)
         footerFS:SetText("Source: Warcraft Wiki (" .. table.concat(sources, ", ") .. ") · CC BY-SA 4.0")
         footerFS:Show()
         y = y + (footerFS:GetStringHeight() or 12) + 12
+    end
+
+    if pendingIndividualCmd and inlineCopyHint and inlineCopyBox then
+        inlineCopyHint:ClearAllPoints()
+        inlineCopyHint:SetPoint("TOPLEFT", 0, -y)
+        inlineCopyHint:Show()
+        y = y + (inlineCopyHint:GetStringHeight() or 12) + 4
+
+        inlineCopyBox:ClearAllPoints()
+        inlineCopyBox:SetPoint("TOPLEFT", 6, -y)
+        inlineCopyBox.commandText = pendingIndividualCmd
+        inlineCopyBox:SetText(pendingIndividualCmd)
+        inlineCopyBox:SetCursorPosition(0)
+        inlineCopyBox:Show()
+        y = y + 30
     end
 
     scrollChild:SetHeight(math.max(1, y))

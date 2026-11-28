@@ -363,6 +363,7 @@ end
 -- Expands the matching region/zone branch and selects a specific creature by npcID
 -- (used when clicking a discovery toast to jump straight to that entry).
 function NS.UI.List.SelectMob(npcID)
+    npcID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
     if not npcID or not MobCompendiumDB or not MobCompendiumDB[npcID] then
         return false
     end

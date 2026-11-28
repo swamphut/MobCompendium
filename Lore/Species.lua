@@ -11,6 +11,7 @@ NS.RegisterSpecies("virmen", {
     source = "Virmen",
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "virmen" },
+    creatureTypes = { "Humanoid" },
     facts = {
         { "Type", "Small humanoid" },
         { "Leader", "Warren-mothers" },
@@ -33,11 +34,13 @@ NS.RegisterSpecies("virmen", {
             name = "Snagtooth",
             location = "Eastern Valley of the Four Winds",
             zones = { "Valley of the Four Winds" },
+            requireName = true,
         },
         {
             name = "Springtail",
             location = "North-central Valley of the Four Winds",
             zones = { "Valley of the Four Winds" },
+            requireName = true,
         },
         {
             name = "Stinkfur",
@@ -48,6 +51,7 @@ NS.RegisterSpecies("virmen", {
             name = "Twitchheel",
             location = "East-central Valley of the Four Winds",
             zones = { "Valley of the Four Winds" },
+            requireName = true,
         },
     },
     -- Sections unlock progressively. Add `zones = { "Zone Name" }` to tie a section to a region.
@@ -90,6 +94,7 @@ NS.RegisterSpecies("hozen", {
     source = "Hozen",
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "hozen", "fe-feng" },
+    creatureTypes = { "Humanoid" },
     facts = {
         { "Leader", "The Monkey King, Tribal chieftains" },
         { "Organization", "Clans or tribes" },
@@ -106,6 +111,7 @@ NS.RegisterSpecies("hozen", {
             leader = "The Ook of Dook",
             location = "Camp Broketooth, Kun-Lai Summit",
             zones = { "Camp Broketooth", "Kun-Lai Summit" },
+            requireName = true,
         },
         {
             name = "Fe-Feng tribe",
@@ -118,12 +124,14 @@ NS.RegisterSpecies("hozen", {
             leader = "Chief Kah Kah",
             location = "Grookin Hill, Jade Forest",
             zones = { "Grookin Hill", "Jade Forest" },
+            requireName = true,
         },
         {
             name = "Knucklethump tribe",
             leader = "The Ook of Dook",
             location = "Knucklethump Hole, Kun-Lai Summit",
             zones = { "Knucklethump Hole", "Kun-Lai Summit" },
+            requireName = true,
         },
         {
             name = "Kunzen tribe",
@@ -136,12 +144,14 @@ NS.RegisterSpecies("hozen", {
             leader = "The Ook of Dook",
             location = "Dooker Dome, Kun-Lai Summit",
             zones = { "Dooker Dome", "Kun-Lai Summit" },
+            requireName = true,
         },
         {
             name = "Oona tribe",
             leader = "Lord Oona",
             location = "Oona Kagu, Jade Forest",
             zones = { "Oona Kagu", "Jade Forest" },
+            requireName = true,
         },
         {
             name = "Saltfur tribe",
@@ -154,12 +164,14 @@ NS.RegisterSpecies("hozen", {
             leader = "The Ook of Dook",
             location = "Kun-Lai Summit",
             zones = { "Kun-Lai Summit" },
+            requireName = true,
         },
         {
             name = "Slingtail tribe",
             leader = "Chief Gukgut",
             location = "Slingtail Pits, Jade Forest",
             zones = { "Slingtail Pits", "Jade Forest" },
+            requireName = true,
         },
         {
             name = "Squidtail tribe",
@@ -257,3 +269,125 @@ NS.RegisterSpecies("hozen", {
     },
 })
 -- === END: hozen ===
+
+-- === ENTRY: sprite ===
+NS.RegisterSpecies("sprite", {
+    kind = "species",
+    title = "Sprite",
+    subtitle = "Small humanoids (nature)",
+    source = "Sprite",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sprite", "amberleaf", "ashleaf", "thistleleaf", "greenwood", "shadowfae", "rikkitun", "darkwood" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Small humanoids (nature)" },
+        { "Leader", "Chief Rikkitun" },
+        { "Environment", "Grassy plains, forests, mountains" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Sprites (also called forest sprites) are small, mischievous nature spirits known for blending into their surroundings and playing tricks on wanderers.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Amberleaf",
+            location = "The Wandering Isle",
+            zones = { "The Wandering Isle" },
+        },
+        {
+            name = "Ashleaf",
+            location = "Timeless Isle",
+            zones = { "Timeless Isle" },
+        },
+        {
+            name = "Darkwood",
+            location = "Townlong Steppes",
+            zones = { "Townlong Steppes" },
+        },
+        {
+            name = "Greenwood",
+            location = "The Jade Forest",
+            zones = { "Jade Forest" },
+            requireName = true,
+        },
+        {
+            name = "Shadowfae",
+            location = "The Jade Forest",
+            zones = { "Jade Forest" },
+            requireName = true,
+        },
+        {
+            name = "Rikkitun",
+            location = "The Dread Wastes",
+            zones = { "Dread Wastes" },
+        },
+        {
+            name = "Thistleleaf",
+            location = "Val'sharah",
+            zones = { "Val'sharah" },
+        },
+        {
+            name = "Mischievous Sprites",
+            location = "Highmountain",
+            zones = { "Highmountain" },
+            text = [=[Disguise themselves as Soothoof Hillstrider goats using Shimmering Dust.]=],
+        },
+    },
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                The mischievous nature sprites resemble the prevalent features of their surroundings, like shrubs or rocks. Their appearance allows them to easily hide and engage in their favorite pastime – playing tricks on others for inscrutable reasons. Many forest sprites' pranks – disguising themselves as stools to trip people, or throwing fruit and nuts at wanderers – seem harmless. Mountain spirits' means of interaction tend to have a higher incidence of violence and death, involving rockslides and falls off cliffs.
+
+                At the time of the War of the Ancients, forest sprites were under the care of Cenarius and helped the demigod whisker Rhonin and Krasus away from Varo'then's night elves.
+
+                Sprites are prevalent on Pandaria. Rumor has it that more deadly, unique varieties of sprites have emerged in sha-tainted areas. If sprites' behavior is simply a reflection of the environments that surround them, any such creatures must be monumentally dangerous.
+
+                Plant-like sprites are really just living plants and will resprout later if killed. The needles of the needle sprites that dwell in Kun-Lai Summit can be used in a special acupuncture technique to purge poison.
+
+                Sprites shroud themselves in illusion to avoid detection. It is a little-known secret that the dust sprites use for their various tricks have restorative properties.
+
+                While fascinated by flowers, the dandelion frolicker has also been known to dance with blades of grass and the occasional weed.
+            ]=],
+        },
+    },
+})
+-- === END: sprite ===
+
+-- === ENTRY: fox ===
+NS.RegisterSpecies("fox", {
+    kind = "species",
+    title = "Fox",
+    subtitle = "Species",
+    source = "Fox",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fox" },
+    facts = {},
+    summary = [=[
+        The fox is a small predator that is found in various areas around the Eastern Kingdoms, Pandaria, the Wandering Isle, and the Broken Isles. They tend to be clever and cunning. Vulpin are foxlike creatures native to the Shadowlands. Thorntails are foxlike beasts native to K'aresh.
+    ]=],
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Foxes are a good test of a hunter's skills, and their fluffy tails can be sold for fine profit to boot. Fox tails are as good to hang on a belt to ward off fleas as they are to line the gloves of a fancy noble. During frigid nights in the Storm Peaks, the arctic fox kits use their fluffy tails as a blanket to stay warm.
+
+                Alpine foxlings burrow deep into snowbanks to hide from predators, and their kits occasionally sneak bites of food from kills made by much larger animals.
+
+                The fighting in Tol Barad has made it difficult to find the native fox kits, and numerous would-be owners have decimated the fox population there as a result.
+
+                The sleek Llothien prowlers can prowl amongst newly-fallen leaves without making a sound, despite their large size.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            minKills = 5,
+            text = [=[Foxes are tameable by hunters as part of the Fox pet family.]=],
+        },
+    },
+})
+-- === END: fox ===

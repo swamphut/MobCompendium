@@ -14,6 +14,8 @@ local tempSpellCache = {}      -- [guid]  = { [spellID] = true }; buffers non-se
 local combatSessionNpcIDs = {} -- [npcID] = true; tracks distinct enemy types fought in the active combat segment
 local pendingNpcSpells = {}    -- [npcID] = { spells, time }; holds post-combat spells if loot arrives after regen
 local pendingCreatureToast = {} -- [npcID] = true; defers discovery toast if mob was first logged as "Unknown (Looted)"
+local aliasToCanonical = {}    -- [cloneNpcID] = canonicalNpcID; merges same-name/rank/zone Blizzard clone IDs
+local preCombatPlayerDebuffs = {} -- [spellID] = true; debuffs already on player before combat so prior fights never leak
 local lastProcessedDMSessionID = nil
 
 local inCombat = false
@@ -51,6 +53,7 @@ end
 SLASH_MobCompendiumReset1 = "/mobcreset"
 SlashCmdList["MobCompendiumReset"] = function()
     MobCompendiumDB = { dbVersion = NS.DB_VERSION }
+    aliasToCanonical = {}
     NS.InitSettings()
     NS.ResetUI()
     if NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
@@ -173,7 +176,392 @@ local function ClearCombatCaches()
     combatSessionNpcIDs = {}
     pendingNpcSpells = {}
     pendingCreatureToast = {}
+    preCombatPlayerDebuffs = {}
     lastTargetGUID = nil
+end
+
+-- =========================================================================
+-- Canonical NPC Deduplication (Merges Same-Name / Same-Rank / Same-Zone Clones)
+-- =========================================================================
+
+function NS.ResolveCanonicalNpcID(npcID)
+    if not npcID then
+        return nil
+    end
+    local current = npcID
+    for _ = 1, 5 do
+        local mapped = aliasToCanonical[current]
+        if not mapped or mapped == current then
+            break
+        end
+        if MobCompendiumDB and MobCompendiumDB[mapped] then
+            current = mapped
+        else
+            break
+        end
+    end
+    return current
+end
+
+-- Only allow "unknown" (from uncached AoE loot) to match "normal" or "unknown" —
+-- never let an unknown-rank kill accidentally fold into a rare, elite, boss, or critter.
+local function RanksCompatible(rankA, rankB)
+    local a = (rankA and rankA ~= "") and rankA or "unknown"
+    local b = (rankB and rankB ~= "") and rankB or "unknown"
+    if a == b then
+        return true
+    end
+    return (a == "unknown" and b == "normal") or (b == "unknown" and a == "normal")
+end
+
+local function TypesCompatible(typeA, typeB)
+    if not typeA or typeA == "" or not typeB or typeB == "" then
+        return true
+    end
+    return strlower(typeA) == strlower(typeB)
+end
+
+local function EncounterMatchesZone(encA, encB)
+    return (encA.parentMap or "") == (encB.parentMap or "")
+        and (encA.zoneName or "") == (encB.zoneName or "")
+        and (encA.instType or "none") == (encB.instType or "none")
+        and (encA.diffName or "") == (encB.diffName or "")
+end
+
+local function EncounterMatchesLocation(enc, location)
+    if not enc or not location then
+        return false
+    end
+    return (enc.parentMap or "") == (location.parentMapName or "")
+        and (enc.zoneName or "") == (location.zoneName or "")
+        and (enc.instType or "none") == (location.instType or "none")
+        and (enc.diffName or "") == (location.shortDiff or "")
+end
+
+local function RebuildAliasIndex()
+    aliasToCanonical = {}
+    if not MobCompendiumDB then
+        return
+    end
+    for id, entry in pairs(MobCompendiumDB) do
+        if type(id) == "number" and type(entry) == "table" and type(entry.aliasIDs) == "table" then
+            for aliasID, _ in pairs(entry.aliasIDs) do
+                if type(aliasID) == "number" and aliasID ~= id and not MobCompendiumDB[aliasID] then
+                    aliasToCanonical[aliasID] = id
+                end
+            end
+        end
+    end
+end
+
+local function MergeEntryInto(sourceID, targetID)
+    if not MobCompendiumDB or not sourceID or not targetID or sourceID == targetID then
+        return false
+    end
+    local src = MobCompendiumDB[sourceID]
+    local dst = MobCompendiumDB[targetID]
+    if type(src) ~= "table" or type(dst) ~= "table" then
+        return false
+    end
+
+    if (not dst.name or dst.name == "Unknown (Looted)") and src.name and src.name ~= "Unknown (Looted)" then
+        dst.name = src.name
+    end
+
+    if type(src.spells) == "table" then
+        dst.spells = dst.spells or {}
+        for sID, _ in pairs(src.spells) do
+            dst.spells[sID] = true
+        end
+    end
+
+    dst.aliasIDs = dst.aliasIDs or {}
+    dst.aliasIDs[sourceID] = true
+    if type(src.aliasIDs) == "table" then
+        for aID, _ in pairs(src.aliasIDs) do
+            if aID ~= targetID then
+                dst.aliasIDs[aID] = true
+            end
+        end
+    end
+
+    if type(src.encounters) == "table" then
+        dst.encounters = dst.encounters or {}
+        for encKey, srcEnc in pairs(src.encounters) do
+            local dstEnc = dst.encounters[encKey]
+            if dstEnc then
+                dstEnc.kills = (dstEnc.kills or 0) + (srcEnc.kills or 0)
+                if type(srcEnc.drops) == "table" then
+                    dstEnc.drops = dstEnc.drops or {}
+                    for itemID, _ in pairs(srcEnc.drops) do
+                        dstEnc.drops[itemID] = true
+                    end
+                end
+                if (dstEnc.rank or "unknown") == "unknown" and srcEnc.rank and srcEnc.rank ~= "unknown" then
+                    dstEnc.rank = srcEnc.rank
+                end
+                if not dstEnc.type and srcEnc.type then
+                    dstEnc.type = srcEnc.type
+                end
+                if srcEnc.lastTime and (not dstEnc.lastTime or srcEnc.lastTime >= dstEnc.lastTime) then
+                    dstEnc.lastTime = srcEnc.lastTime
+                    if srcEnc.lastX and srcEnc.lastY then
+                        dstEnc.lastX = srcEnc.lastX
+                        dstEnc.lastY = srcEnc.lastY
+                    end
+                end
+            else
+                dst.encounters[encKey] = srcEnc
+            end
+        end
+    end
+
+    MobCompendiumDB[sourceID] = nil
+    aliasToCanonical[sourceID] = targetID
+    for aID, mapped in pairs(aliasToCanonical) do
+        if mapped == sourceID then
+            aliasToCanonical[aID] = targetID
+        end
+    end
+    return true
+end
+
+-- Finds an existing canonical DB entry for the same creature (same name, compatible rank & type,
+-- same zone/instance) so Blizzard's duplicate AI-script npcIDs fold into a single entry.
+local function FindCanonicalNpcID(npcID, mobName, rank, creatureType, location)
+    local mapped = NS.ResolveCanonicalNpcID(npcID)
+    if mapped and MobCompendiumDB and MobCompendiumDB[mapped] then
+        return mapped
+    end
+    if not MobCompendiumDB or type(mobName) ~= "string" or mobName == "" or mobName == "Unknown (Looted)" then
+        return npcID
+    end
+
+    local lowerName = strlower(mobName)
+    local bestID = nil
+    local bestHasLore = false
+
+    for existingID, entry in pairs(MobCompendiumDB) do
+        if type(existingID) == "number" and existingID ~= npcID and type(entry) == "table"
+            and type(entry.name) == "string" and strlower(entry.name) == lowerName
+            and type(entry.encounters) == "table" then
+            for _, enc in pairs(entry.encounters) do
+                if EncounterMatchesLocation(enc, location)
+                    and RanksCompatible(enc.rank, rank)
+                    and TypesCompatible(enc.type, creatureType) then
+                    local hasDirectLore = (NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[existingID] ~= nil)
+                    if not bestID or (hasDirectLore and not bestHasLore) or (hasDirectLore == bestHasLore and existingID < bestID) then
+                        bestID = existingID
+                        bestHasLore = hasDirectLore
+                    end
+                    break
+                end
+            end
+        end
+    end
+
+    if bestID then
+        aliasToCanonical[npcID] = bestID
+        return bestID
+    end
+    return npcID
+end
+
+local function GetEntryTotalKills(entry)
+    local total = 0
+    if entry and type(entry.encounters) == "table" then
+        for _, enc in pairs(entry.encounters) do
+            total = total + (enc.kills or 0)
+        end
+    end
+    return total
+end
+
+local function EntriesOverlapZoneAndRank(entryA, entryB)
+    if type(entryA.encounters) ~= "table" or type(entryB.encounters) ~= "table" then
+        return false
+    end
+    for _, encA in pairs(entryA.encounters) do
+        for _, encB in pairs(entryB.encounters) do
+            if EncounterMatchesZone(encA, encB)
+                and RanksCompatible(encA.rank, encB.rank)
+                and TypesCompatible(encA.type, encB.type) then
+                return true
+            end
+        end
+    end
+    return false
+end
+
+-- Merges any pre-existing duplicate same-name/rank/zone entries in SavedVariables on load,
+-- preferring IDs directly registered in Lore/NamedMobs.lua as the canonical entry.
+local function DeduplicateExistingEntries()
+    if not MobCompendiumDB then
+        return
+    end
+
+    local byName = {}
+    for id, entry in pairs(MobCompendiumDB) do
+        if type(id) == "number" and type(entry) == "table"
+            and type(entry.name) == "string" and entry.name ~= "" and entry.name ~= "Unknown (Looted)" then
+            local key = strlower(entry.name)
+            byName[key] = byName[key] or {}
+            table.insert(byName[key], id)
+        end
+    end
+
+    local mergedCount = 0
+    local mergedNames = {}
+
+    for _, idList in pairs(byName) do
+        if #idList > 1 then
+            -- Sort so preferred canonical winners come first:
+            --   1. Direct entry in Lore/NamedMobs.lua
+            --   2. Higher total kills
+            --   3. Lower npcID
+            table.sort(idList, function(a, b)
+                local loreA = NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[a] ~= nil
+                local loreB = NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[b] ~= nil
+                if loreA ~= loreB then
+                    return loreA
+                end
+                local killsA = GetEntryTotalKills(MobCompendiumDB[a])
+                local killsB = GetEntryTotalKills(MobCompendiumDB[b])
+                if killsA ~= killsB then
+                    return killsA > killsB
+                end
+                return a < b
+            end)
+
+            for i = 1, #idList do
+                local keepID = idList[i]
+                local keepEntry = MobCompendiumDB[keepID]
+                if keepEntry then
+                    for j = i + 1, #idList do
+                        local dupID = idList[j]
+                        local dupEntry = MobCompendiumDB[dupID]
+                        if dupEntry and EntriesOverlapZoneAndRank(keepEntry, dupEntry) then
+                            local mobLabel = keepEntry.name or ("NPC " .. keepID)
+                            if MergeEntryInto(dupID, keepID) then
+                                mergedCount = mergedCount + 1
+                                mergedNames[mobLabel] = true
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    RebuildAliasIndex()
+
+    if mergedCount > 0 then
+        local sampleNames = {}
+        for name, _ in pairs(mergedNames) do
+            table.insert(sampleNames, name)
+        end
+        table.sort(sampleNames)
+        print(string.format(
+            "|cff00ffffMobCompendium:|r Merged %d duplicate creature %s (%s).",
+            mergedCount,
+            mergedCount == 1 and "variant" or "variants",
+            table.concat(sampleNames, ", ")
+        ))
+    end
+end
+
+local function HasSpellOrSameName(spells, spellID, fallbackName)
+    if type(spells) ~= "table" or type(spellID) ~= "number" then
+        return false
+    end
+    if spells[spellID] then
+        return true
+    end
+    local targetInfo = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
+    local targetName = (targetInfo and targetInfo.name) or fallbackName
+    if type(targetName) == "string" and targetName ~= "" and C_Spell and C_Spell.GetSpellInfo then
+        local lowerTarget = strlower(targetName)
+        for existingID, _ in pairs(spells) do
+            if type(existingID) == "number" then
+                local info = C_Spell.GetSpellInfo(existingID)
+                if info and type(info.name) == "string" and strlower(info.name) == lowerTarget then
+                    return true
+                end
+            end
+        end
+    end
+    return false
+end
+
+-- Backfills study-unlocked curated abilities (such as Midnight-secret combat buffs) into
+-- entry.spells on load so they appear in Known Abilities and spell search immediately.
+local function SyncStudiedAbilities()
+    if not MobCompendiumDB or not NS.LoreEngine or not NS.LoreEngine.GetNamedMob or not NS.LoreEngine.EvaluateAbilities then
+        return
+    end
+    for id, entry in pairs(MobCompendiumDB) do
+        if type(id) == "number" and type(entry) == "table" then
+            local named = NS.LoreEngine.GetNamedMob(id, entry.name)
+            if named and type(named.abilities) == "table" and #named.abilities > 0 then
+                local abilities = NS.LoreEngine.EvaluateAbilities(named, id)
+                for _, item in ipairs(abilities) do
+                    if item.observed and type(item.spellID) == "number" then
+                        entry.spells = entry.spells or {}
+                        if not HasSpellOrSameName(entry.spells, item.spellID, item.name) then
+                            entry.spells[item.spellID] = true
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
+
+local function HasSpellOrSameName(spells, spellID, fallbackName)
+    if type(spells) ~= "table" or type(spellID) ~= "number" then
+        return false
+    end
+    if spells[spellID] then
+        return true
+    end
+    local targetInfo = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
+    local targetName = (targetInfo and targetInfo.name) or fallbackName
+    if type(targetName) == "string" and targetName ~= "" and C_Spell and C_Spell.GetSpellInfo then
+        local lowerTarget = strlower(targetName)
+        for existingID, _ in pairs(spells) do
+            if type(existingID) == "number" then
+                local info = C_Spell.GetSpellInfo(existingID)
+                if info and type(info.name) == "string" and strlower(info.name) == lowerTarget then
+                    return true
+                end
+            end
+        end
+    end
+    return false
+end
+
+-- Backfills study-unlocked curated abilities (such as Midnight-secret combat buffs) into
+-- entry.spells on load so they appear in Known Abilities and spell search immediately.
+local function SyncStudiedAbilities()
+    if not MobCompendiumDB or not NS.LoreEngine or not NS.LoreEngine.GetNamedMob or not NS.LoreEngine.EvaluateAbilities then
+        return
+    end
+    for id, entry in pairs(MobCompendiumDB) do
+        if type(id) == "number" and type(entry) == "table" then
+            local named = NS.LoreEngine.GetNamedMob(id, entry.name)
+            if named and type(named.abilities) == "table" and #named.abilities > 0 then
+                local abilities = NS.LoreEngine.EvaluateAbilities(named, id)
+                for _, item in ipairs(abilities) do
+                    if item.observed and type(item.spellID) == "number" then
+                        entry.spells = entry.spells or {}
+                        if not HasSpellOrSameName(entry.spells, item.spellID, item.name) then
+                            entry.spells[item.spellID] = true
+                        end
+                    end
+                end
+            end
+        end
+    end
 end
 
 -- =========================================================================
@@ -252,6 +640,138 @@ local function IsIgnoredPlayerOrBasicSpell(spellID)
     return false
 end
 
+local function AreAurasSecretForUnit(unit)
+    if C_Secrets then
+        if C_Secrets.ShouldAurasBeSecret then
+            local ok, sec = pcall(C_Secrets.ShouldAurasBeSecret)
+            if not ok or sec then
+                return true
+            end
+        end
+        if unit and C_Secrets.ShouldUnitAurasBeSecret then
+            local ok, sec = pcall(C_Secrets.ShouldUnitAurasBeSecret, unit)
+            if not ok or sec then
+                return true
+            end
+        end
+    end
+    return false
+end
+
+-- Safely inspects pre-combat ambient buffs on hostile creatures when Midnight permits aura reads.
+-- Buffered into tempSpellCache so nothing is persisted unless the creature is actually defeated.
+local function ScanPreCombatUnitAuras(unit, guid)
+    if inCombat or not guid or not C_UnitAuras or not C_UnitAuras.GetAuraDataByIndex then
+        return
+    end
+    if AreAurasSecretForUnit(unit) then
+        return
+    end
+    for i = 1, 20 do
+        local ok, aura = pcall(C_UnitAuras.GetAuraDataByIndex, unit, i, "HELPFUL")
+        if not ok or not aura then
+            break
+        end
+        local spellID = aura.spellId
+        local srcUnit = aura.sourceUnit
+        if NS.IsSafe(spellID) and type(spellID) == "number" and not IsIgnoredPlayerOrBasicSpell(spellID) then
+            local isSelfCast = (not NS.IsSafe(srcUnit))
+                or (srcUnit == nil)
+                or (type(srcUnit) == "string" and (srcUnit == unit or SafeVal(UnitIsUnit(srcUnit, unit)) == true))
+            if isSelfCast then
+                tempSpellCache[guid] = tempSpellCache[guid] or {}
+                tempSpellCache[guid][spellID] = true
+            end
+        end
+    end
+end
+
+-- Snapshots debuffs already active on the player at combat start so a lingering debuff from
+-- a previous fight is never falsely attributed to the next single-mob skirmish.
+local function SnapshotPreCombatPlayerDebuffs()
+    preCombatPlayerDebuffs = {}
+    if not C_UnitAuras or not C_UnitAuras.GetAuraDataByIndex then
+        return
+    end
+    if AreAurasSecretForUnit("player") then
+        return
+    end
+    for i = 1, 40 do
+        local ok, aura = pcall(C_UnitAuras.GetAuraDataByIndex, "player", i, "HARMFUL")
+        if not ok or not aura then
+            break
+        end
+        local spellID = aura.spellId
+        if NS.IsSafe(spellID) and type(spellID) == "number" then
+            preCombatPlayerDebuffs[spellID] = true
+        end
+    end
+end
+
+-- After combat ends (when Midnight un-secrets player auras), captures any lingering non-damaging
+-- debuffs left on the player when a single enemy type was fought in that segment.
+local function ScanPostCombatPlayerDebuffs(foughtNpcs)
+    local priorDebuffs = preCombatPlayerDebuffs
+    preCombatPlayerDebuffs = {}
+
+    if inCombat or not C_UnitAuras or not C_UnitAuras.GetAuraDataByIndex then
+        return
+    end
+    if AreAurasSecretForUnit("player") then
+        return
+    end
+
+    local canonicalSet = {}
+    local singleCanonicalID = nil
+    local count = 0
+    for rawID, _ in pairs(foughtNpcs) do
+        local cid = NS.ResolveCanonicalNpcID(rawID)
+        if cid and not canonicalSet[cid] then
+            canonicalSet[cid] = true
+            singleCanonicalID = cid
+            count = count + 1
+        end
+    end
+    if count ~= 1 or not singleCanonicalID then
+        return
+    end
+
+    local addedAny = false
+    for i = 1, 40 do
+        local ok, aura = pcall(C_UnitAuras.GetAuraDataByIndex, "player", i, "HARMFUL")
+        if not ok or not aura then
+            break
+        end
+        local spellID = aura.spellId
+        if NS.IsSafe(spellID) and type(spellID) == "number"
+            and not priorDebuffs[spellID]
+            and not IsIgnoredPlayerOrBasicSpell(spellID) then
+            local srcUnit = aura.sourceUnit
+            local isFromPlayer = NS.IsSafe(srcUnit) and type(srcUnit) == "string"
+                and (srcUnit == "player" or srcUnit == "pet" or SafeVal(UnitIsPlayer(srcUnit)) == true)
+            if not isFromPlayer then
+                local entry = MobCompendiumDB and MobCompendiumDB[singleCanonicalID]
+                if entry then
+                    entry.spells = entry.spells or {}
+                    if not entry.spells[spellID] then
+                        entry.spells[spellID] = true
+                        addedAny = true
+                        NotifyNewSpell(singleCanonicalID, spellID)
+                    end
+                else
+                    pendingNpcSpells[singleCanonicalID] = pendingNpcSpells[singleCanonicalID] or { spells = {}, time = GetTime() }
+                    pendingNpcSpells[singleCanonicalID].spells[spellID] = true
+                    pendingNpcSpells[singleCanonicalID].time = GetTime()
+                end
+            end
+        end
+    end
+
+    if addedAny and NS.UpdateUI then
+        NS.UpdateUI()
+    end
+end
+
 -- Midnight hides live enemy UNIT_SPELLCAST_* spellIDs behind Secret Values even in the open world,
 -- but C_DamageMeter un-secrets DamageTaken spell breakdowns once combat ends. Querying the
 -- finalized Current session after PLAYER_REGEN_ENABLED lets us recover damaging enemy abilities
@@ -289,11 +809,16 @@ local function HarvestDamageMeterSpells(foughtNpcs)
         return
     end
 
+    local canonicalFought = {}
     local npcCount = 0
     local singleNpcID = nil
-    for npcID, _ in pairs(foughtNpcs) do
-        npcCount = npcCount + 1
-        singleNpcID = npcID
+    for rawID, _ in pairs(foughtNpcs) do
+        local cid = NS.ResolveCanonicalNpcID(rawID)
+        if cid and not canonicalFought[cid] then
+            canonicalFought[cid] = true
+            npcCount = npcCount + 1
+            singleNpcID = cid
+        end
     end
 
     if npcCount == 0 then
@@ -329,6 +854,7 @@ local function HarvestDamageMeterSpells(foughtNpcs)
                 end
 
                 if targetNpcID then
+                    targetNpcID = NS.ResolveCanonicalNpcID(targetNpcID)
                     local entry = MobCompendiumDB and MobCompendiumDB[targetNpcID]
                     if entry then
                         if not entry.spells then
@@ -560,21 +1086,30 @@ local function FlushSpellsToEntry(entry, guid, npcID)
     tempSpellCache[guid] = nil
 end
 
-local function RecordMobKill(npcID, mobName, rank, creatureType, sourceGUID)
-    if not npcID then
+local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
+    if not rawNpcID then
         return false
     end
 
-    local meta = npcMetaCache[npcID]
+    local meta = npcMetaCache[rawNpcID]
     local finalName = mobName or (meta and meta.name) or "Unknown (Looted)"
     local finalRank = (rank and rank ~= "unknown") and rank or (meta and meta.rank) or "unknown"
     local finalType = creatureType or (meta and meta.type)
 
     local location = GetLocationData()
 
-    -- Snapshot current lore unlocks for this creature's species BEFORE mutating MobCompendiumDB
-    -- so we can accurately detect newly unlocked broods/tribes, Field Notes, and History chapters.
-    local matchedSpecies = NS.LoreEngine and NS.LoreEngine.ResolveSpeciesForMob(npcID, finalName)
+    -- Fold duplicate same-name / same-rank / same-type / same-zone Blizzard clone IDs into one canonical entry.
+    local npcID = FindCanonicalNpcID(rawNpcID, finalName, finalRank, finalType, location)
+
+    -- Snapshot current lore & ability unlocks BEFORE mutating MobCompendiumDB so we can accurately
+    -- detect newly unlocked abilities (study threshold), broods/tribes, Field Notes, and History.
+    local beforeAbilitySnap = NS.LoreEngine and NS.LoreEngine.SnapshotNamedAbilities(
+        npcID,
+        finalName,
+        location.parentMapName,
+        location.zoneName
+    ) or nil
+    local matchedSpecies = NS.LoreEngine and NS.LoreEngine.ResolveSpeciesForMob(npcID, finalName, finalType)
     local beforeSpeciesSnap = matchedSpecies and NS.LoreEngine.SnapshotSpeciesUnlocks(matchedSpecies.id) or nil
 
     -- Blizzard blocks player map coordinates inside instances; skip the query there so
@@ -603,6 +1138,12 @@ local function RecordMobKill(npcID, mobName, rank, creatureType, sourceGUID)
     end
 
     local entry = MobCompendiumDB[npcID]
+    if rawNpcID ~= npcID then
+        entry.aliasIDs = entry.aliasIDs or {}
+        entry.aliasIDs[rawNpcID] = true
+        aliasToCanonical[rawNpcID] = npcID
+    end
+
     local newSpellsToToast = {}
 
     -- Collect buffered spells and pending DamageMeter spells, deferring ability toasts until
@@ -620,18 +1161,24 @@ local function RecordMobKill(npcID, mobName, rank, creatureType, sourceGUID)
         tempSpellCache[sourceGUID] = nil
     end
 
-    local pending = pendingNpcSpells[npcID]
-    if pending and (GetTime() - pending.time) < 60 then
-        if not entry.spells then
-            entry.spells = {}
-        end
-        for sID, _ in pairs(pending.spells) do
-            if not entry.spells[sID] then
-                entry.spells[sID] = true
-                table.insert(newSpellsToToast, sID)
+    local function AbsorbPendingSpells(keyID)
+        local pending = keyID and pendingNpcSpells[keyID]
+        if pending and (GetTime() - pending.time) < 60 then
+            if not entry.spells then
+                entry.spells = {}
             end
+            for sID, _ in pairs(pending.spells) do
+                if not entry.spells[sID] then
+                    entry.spells[sID] = true
+                    table.insert(newSpellsToToast, sID)
+                end
+            end
+            pendingNpcSpells[keyID] = nil
         end
-        pendingNpcSpells[npcID] = nil
+    end
+    AbsorbPendingSpells(rawNpcID)
+    if npcID ~= rawNpcID then
+        AbsorbPendingSpells(npcID)
     end
 
     combatSessionNpcIDs[npcID] = true
@@ -702,6 +1249,25 @@ local function RecordMobKill(npcID, mobName, rank, creatureType, sourceGUID)
         NotifyNewSpell(npcID, sID)
     end
 
+    if beforeAbilitySnap and NS.LoreEngine and NS.UI and NS.UI.Toast then
+        local newAbilityUnlocks = NS.LoreEngine.DiffNamedAbilities(
+            npcID,
+            entry.name,
+            beforeAbilitySnap,
+            location.parentMapName,
+            location.zoneName
+        )
+        for _, abToast in ipairs(newAbilityUnlocks) do
+            if type(abToast.spellID) == "number" then
+                entry.spells = entry.spells or {}
+                if not HasSpellOrSameName(entry.spells, abToast.spellID, abToast.title) then
+                    entry.spells[abToast.spellID] = true
+                end
+            end
+            NS.UI.Toast.Enqueue(abToast)
+        end
+    end
+
     if matchedSpecies and beforeSpeciesSnap and NS.LoreEngine and NS.UI and NS.UI.Toast then
         local newUnlocks = NS.LoreEngine.DiffSpeciesUnlocks(matchedSpecies.id, beforeSpeciesSnap)
         for _, unlock in ipairs(newUnlocks) do
@@ -720,7 +1286,8 @@ end
 -- If an AoE-looted enemy was logged before the player ever targeted or hovered it, later
 -- inspecting its corpse or another instance of the same npcID silently fills in the real
 -- name, rank, and creature type without inflating kill counts.
-local function UpgradeExistingEntryMetadata(npcID, name, rank, creatureType)
+local function UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
+    local npcID = NS.ResolveCanonicalNpcID(rawNpcID)
     local entry = MobCompendiumDB and MobCompendiumDB[npcID]
     if not entry then
         return
@@ -747,8 +1314,28 @@ local function UpgradeExistingEntryMetadata(npcID, name, rank, creatureType)
         end
     end
 
-    if upgradedName and pendingCreatureToast[npcID] then
+    -- If an AoE-looted placeholder resolves to the same name/rank/zone as an existing entry,
+    -- merge it immediately and suppress any duplicate discovery toast.
+    if upgradedName and entry.encounters then
+        local lowerName = strlower(name)
+        for existingID, existingEntry in pairs(MobCompendiumDB) do
+            if type(existingID) == "number" and existingID ~= npcID and type(existingEntry) == "table"
+                and type(existingEntry.name) == "string" and strlower(existingEntry.name) == lowerName
+                and EntriesOverlapZoneAndRank(existingEntry, entry) then
+                MergeEntryInto(npcID, existingID)
+                pendingCreatureToast[npcID] = nil
+                pendingCreatureToast[rawNpcID] = nil
+                if NS.UpdateUI then
+                    NS.UpdateUI()
+                end
+                return
+            end
+        end
+    end
+
+    if upgradedName and (pendingCreatureToast[npcID] or pendingCreatureToast[rawNpcID]) then
         pendingCreatureToast[npcID] = nil
+        pendingCreatureToast[rawNpcID] = nil
         local toastZone = nil
         if entry.encounters then
             for _, enc in pairs(entry.encounters) do
@@ -921,6 +1508,10 @@ local function ObserveUnit(unit)
     if canAttack == true then
         seenAliveGUIDs[guid] = true
 
+        if not inCombat then
+            ScanPreCombatUnitAuras(unit, guid)
+        end
+
         if unit == "target" then
             lastTargetGUID = guid
         end
@@ -973,6 +1564,8 @@ local function OnAddonLoaded()
 
     CheckDatabaseVersion()
     NS.InitSettings()
+    DeduplicateExistingEntries()
+    SyncStudiedAbilities()
     print("|cff00ff00MobCompendium:|r Loaded successfully (Midnight Ready).")
 end
 
@@ -1014,11 +1607,13 @@ local function OnLootAvailable()
 
                     if alreadyCountedAsBoss then
                         killedGUIDs[sourceGUID] = true
-                        FlushSpellsToEntry(MobCompendiumDB[npcID], sourceGUID, npcID)
+                        local canonicalBossID = NS.ResolveCanonicalNpcID(npcID)
+                        FlushSpellsToEntry(MobCompendiumDB[canonicalBossID], sourceGUID, canonicalBossID)
                     else
                         local eng = engagedGUIDs[sourceGUID]
                         local meta = npcMetaCache[npcID]
-                        local name = (eng and eng.name) or (meta and meta.name) or (MobCompendiumDB[npcID] and MobCompendiumDB[npcID].name) or "Unknown (Looted)"
+                        local existingEntry = MobCompendiumDB[NS.ResolveCanonicalNpcID(npcID)]
+                        local name = (eng and eng.name) or (meta and meta.name) or (existingEntry and existingEntry.name) or "Unknown (Looted)"
                         local rank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or "unknown"
                         local cType = (eng and eng.type) or (meta and meta.type)
                         RecordMobKill(npcID, name, rank, cType, sourceGUID)
@@ -1030,7 +1625,8 @@ local function OnLootAvailable()
                     if NS.IsSafe(link) then
                         local itemID = NS.GetItemInfoInstant(link)
                         if itemID and not lootCache[sourceGUID][itemID] then
-                            local entry = MobCompendiumDB[npcID]
+                            local canonicalID = NS.ResolveCanonicalNpcID(npcID)
+                            local entry = MobCompendiumDB[canonicalID]
                             if entry then
                                 if not entry.encounters then
                                     entry.encounters = {}
@@ -1146,15 +1742,16 @@ local function OnUnitSpellCast(event, unitTarget, _, spellID)
 
     if isEngaged then
         MarkEngaged(guid, npcID, meta)
-        if MobCompendiumDB[npcID] then
-            if not MobCompendiumDB[npcID].spells then
-                MobCompendiumDB[npcID].spells = {}
+        local canonicalID = NS.ResolveCanonicalNpcID(npcID)
+        if MobCompendiumDB[canonicalID] then
+            if not MobCompendiumDB[canonicalID].spells then
+                MobCompendiumDB[canonicalID].spells = {}
             end
-            if not MobCompendiumDB[npcID].spells[resolvedSpellID] then
-                MobCompendiumDB[npcID].spells[resolvedSpellID] = true
-                NotifyNewSpell(npcID, resolvedSpellID)
+            if not MobCompendiumDB[canonicalID].spells[resolvedSpellID] then
+                MobCompendiumDB[canonicalID].spells[resolvedSpellID] = true
+                NotifyNewSpell(canonicalID, resolvedSpellID)
                 if debugMode then
-                    print("|cff00ff00[MobC Debug]|r Saved spell " .. resolvedSpellID .. " directly to npcID " .. npcID)
+                    print("|cff00ff00[MobC Debug]|r Saved spell " .. resolvedSpellID .. " directly to npcID " .. canonicalID)
                 end
                 if NS.UpdateUI then
                     NS.UpdateUI()
@@ -1265,6 +1862,7 @@ frame:SetScript("OnEvent", function(_, event, arg1, arg2, arg3)
     end
 
     if event == "PLAYER_REGEN_DISABLED" then
+        SnapshotPreCombatPlayerDebuffs()
         inCombat = true
         combatSessionNpcIDs = {}
         lastPlayerActionTime = GetTime()
@@ -1281,6 +1879,7 @@ frame:SetScript("OnEvent", function(_, event, arg1, arg2, arg3)
         combatSessionNpcIDs = {}
         C_Timer.After(0.3, function()
             HarvestDamageMeterSpells(foughtSnapshot)
+            ScanPostCombatPlayerDebuffs(foughtSnapshot)
         end)
         return
     end

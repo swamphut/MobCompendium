@@ -6,6 +6,8 @@ local _, NS = ...
 NS.Lore = NS.Lore or {}
 NS.Lore.Species = NS.Lore.Species or {}
 NS.Lore.NamedMobs = NS.Lore.NamedMobs or {}
+NS.Lore.NamedMobByAlias = NS.Lore.NamedMobByAlias or {}
+NS.Lore.NamedMobsByName = NS.Lore.NamedMobsByName or {}
 
 -- Strips shared leading indentation from Lua multi-line [[ ... ]] blocks so lore files
 -- can stay cleanly indented in text editors while rendering flush-left in WoW FontStrings.
@@ -90,4 +92,29 @@ function NS.RegisterNamedMob(npcID, data)
     NormalizeEntryText(data)
     data.npcID = npcID
     NS.Lore.NamedMobs[npcID] = data
+
+    if type(data.aliasIDs) == "table" then
+        for _, aliasID in ipairs(data.aliasIDs) do
+            if type(aliasID) == "number" then
+                NS.Lore.NamedMobByAlias[aliasID] = data
+            end
+        end
+    end
+
+    if type(data.name) == "string" and data.name ~= "" then
+        local key = data.name:lower()
+        NS.Lore.NamedMobsByName[key] = NS.Lore.NamedMobsByName[key] or {}
+        local list = NS.Lore.NamedMobsByName[key]
+        local replaced = false
+        for i, existing in ipairs(list) do
+            if existing.npcID == npcID then
+                list[i] = data
+                replaced = true
+                break
+            end
+        end
+        if not replaced then
+            table.insert(list, data)
+        end
+    end
 end

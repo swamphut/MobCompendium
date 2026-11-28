@@ -586,26 +586,72 @@ function parseSubgroupsSection(lines) {
         }
     }
 
-    // 2. Bullet list format, e.g. Virmen ==Broods== ("*[[Plump]] in the Wandering Isle").
+    // 2. Bullet list format:
+    //    - Short form:  "* [[Plump]] in the Wandering Isle"
+    //    - Prose form:  "* The [[Amberleaf]] sprites are found on the [[Wandering Isle]]."
+    //    - Clause form: "* The [[Mischievous Sprite]]s in [[Highmountain]] are using..."
+    const extractGroupName = (rawSubject) => {
+        const cleaned = cleanWikitext(rawSubject)
+            .replace(/^the\s+/i, "")
+            .replace(/\s+(?:sprites?|virmen|hozen|murlocs?|kobolds?|gnolls?)\s*$/i, "")
+            .trim();
+        // Prefer an explicit leading wikilink label if the sentence wrapped it (e.g. "The [[Darkwood]]s").
+        const linkMatch = rawSubject.match(/^(?:the\s+)?\[\[([^|\]]+)(?:\|([^\]]+))?\]\]/i);
+        if (linkMatch) {
+            const label = cleanWikitext(linkMatch[2] || linkMatch[1]).trim();
+            if (label && label.length <= cleaned.length + 4) {
+                return label;
+            }
+        }
+        return cleaned;
+    };
+
     for (const line of lines) {
         if (!/^\s*\*/.test(line)) continue;
         const body = line.replace(/^\s*\*+\s*/, "").trim();
         if (!body) continue;
 
-        const inMatch = body.match(/^(.+?)\s+in\s+(.+)$/i);
-        if (inMatch) {
-            const name = cleanWikitext(inMatch[1]).trim();
-            const locRaw = inMatch[2].trim();
-            const location = cleanWikitext(locRaw).replace(/^the\s+/i, (m) => m[0].toUpperCase() + m.slice(1)).trim();
+        // Pattern A: "The X are found / live / dwell in/on Y"
+        const foundMatch = body.match(/^(.+?)\s+(?:are\s+found|live|dwell|reside)\s+(?:in|on|at)\s+(.+)$/i);
+        if (foundMatch) {
+            const name = extractGroupName(foundMatch[1]);
+            const locRaw = foundMatch[2].replace(/\s+near\s+.+$/i, "").replace(/[.]+$/, "").trim();
+            const location = cleanWikitext(locRaw)
+                .replace(/^the\s+/i, (m) => m[0].toUpperCase() + m.slice(1))
+                .trim();
             const zones = extractZonesFromWikitext(locRaw);
             if (name) {
                 subgroups.push({ name, leader: null, location, zones });
             }
-        } else {
-            const name = cleanWikitext(body).trim();
-            if (name) {
-                subgroups.push({ name, leader: null, location: null, zones: [] });
+            continue;
+        }
+
+        // Pattern B: "X in/on Y" (only when subject is concise so prose like "lure in visitors" doesn't split)
+        const inMatch = body.match(/^(.+?)\s+(?:in|on)\s+(.+)$/i);
+        if (inMatch && cleanWikitext(inMatch[1]).length <= 45) {
+            const name = extractGroupName(inMatch[1]);
+            let locRaw = inMatch[2].trim();
+            let extraText = null;
+            const verbSplit = locRaw.match(/^(.+?)\s+((?:are|have|were|who)\s+.+)$/i);
+            if (verbSplit) {
+                locRaw = verbSplit[1].trim();
+                extraText = cleanWikitext(verbSplit[2]).trim();
             }
+            locRaw = locRaw.replace(/[.]+$/, "").trim();
+            const location = cleanWikitext(locRaw)
+                .replace(/^the\s+/i, (m) => m[0].toUpperCase() + m.slice(1))
+                .trim();
+            const zones = extractZonesFromWikitext(locRaw);
+            if (name) {
+                subgroups.push({ name, leader: null, location, zones, text: extraText });
+            }
+            continue;
+        }
+
+        // Fallback: preserve short single-name bullets cleanly.
+        const plain = cleanWikitext(body).replace(/[.]+$/, "").trim();
+        if (plain && plain.length <= 60) {
+            subgroups.push({ name: plain, leader: null, location: null, zones: [] });
         }
     }
 
@@ -908,12 +954,52 @@ function luaLongString(str, indent = "            ") {
     return `${open}\n${body}\n${closeIndent}${close}`;
 }
 
+const KNOWN_CREATURE_TYPES = [
+    "Beast",
+    "Humanoid",
+    "Dragonkin",
+    "Demon",
+    "Elemental",
+    "Giant",
+    "Mechanical",
+    "Undead",
+    "Aberration",
+    "Critter",
+];
+
+function inferCreatureTypes(parsed) {
+    const found = [];
+    const seen = new Set();
+    const haystacks = [parsed.type || "", ...(parsed.categories || [])];
+    for (const h of haystacks) {
+        const lower = h.toLowerCase();
+        for (const cType of KNOWN_CREATURE_TYPES) {
+            const ctLower = cType.toLowerCase();
+            if (!seen.has(ctLower) && new RegExp(`\\b${ctLower}s?\\b`, "i").test(lower)) {
+                seen.add(ctLower);
+                found.push(cType);
+            }
+        }
+    }
+    return found;
+}
+
 function generateSpeciesLua(parsed) {
     const id = parsed.slug;
     // Omit static `area` from subtitle so unvisited zones are never spoiled.
     const subtitle = parsed.type || (parsed.mode === "faction" ? "Faction" : "Species");
 
     const keywords = [parsed.title.toLowerCase()];
+    const inferredTypes = parsed.mode === "species" ? inferCreatureTypes(parsed) : [];
+
+    // Count how many subgroups share each zone so multi-tribe zones auto-enable requireName = true.
+    const zoneUsage = new Map();
+    for (const sg of parsed.subgroups || []) {
+        for (const z of sg.zones || []) {
+            const key = z.toLowerCase();
+            zoneUsage.set(key, (zoneUsage.get(key) || 0) + 1);
+        }
+    }
 
     const lines = [];
     lines.push(`-- === ENTRY: ${id} ===`);
@@ -924,6 +1010,9 @@ function generateSpeciesLua(parsed) {
     lines.push(`    source = ${luaString(parsed.title)},`);
     lines.push(`    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).`);
     lines.push(`    keywords = { ${keywords.map(luaString).join(", ")} },`);
+    if (inferredTypes.length > 0) {
+        lines.push(`    creatureTypes = { ${inferredTypes.map(luaString).join(", ")} },`);
+    }
 
     if (parsed.facts.length > 0) {
         lines.push(`    facts = {`);
@@ -941,6 +1030,7 @@ function generateSpeciesLua(parsed) {
         lines.push(`    subgroupLabel = ${luaString(parsed.subgroupLabel || "Groups")},`);
         lines.push(`    subgroups = {`);
         for (const sg of parsed.subgroups) {
+            const sharesZone = (sg.zones || []).some((z) => (zoneUsage.get(z.toLowerCase()) || 0) > 1);
             lines.push(`        {`);
             lines.push(`            name = ${luaString(sg.name)},`);
             if (sg.leader) {
@@ -951,6 +1041,12 @@ function generateSpeciesLua(parsed) {
             }
             if (sg.zones && sg.zones.length > 0) {
                 lines.push(`            zones = { ${sg.zones.map(luaString).join(", ")} },`);
+            }
+            if (sg.text) {
+                lines.push(`            text = ${luaLongString(sg.text, "                ")},`);
+            }
+            if (sharesZone) {
+                lines.push(`            requireName = true,`);
             }
             lines.push(`        },`);
         }
@@ -1138,7 +1234,34 @@ async function main() {
         `[${action.toUpperCase()}] ${parsed.title} (${isNpc ? "npcID " + entryKey : parsed.mode + " '" + entryKey + "'"}) -> ${path.relative(ROOT_DIR, targetFile)}`
     );
     console.log(`Sections: ${parsed.sections.map((s) => s.title).join(", ") || "(summary only)"}`);
+    if (parsed.abilities && parsed.abilities.length > 0) {
+        console.log(`Abilities: ${parsed.abilities.map((a) => a.name).join(", ")}`);
+    }
+    if (parsed.subgroups && parsed.subgroups.length > 0) {
+        console.log(`${parsed.subgroupLabel || "Subgroups"}: ${parsed.subgroups.length}`);
+    }
+    if (parsed.history && parsed.history.length > 0) {
+        console.log(`History:  ${parsed.history.map((h) => h.title).join(", ")}`);
+    }
     console.log(`Source:   https://warcraft.wiki.gg/wiki/${encodeURIComponent(parsed.title.replace(/ /g, "_"))}`);
+
+    // Remind the author when a newly fetched NPC links to a species not yet in Lore/Species.lua.
+    if (isNpc) {
+        const speciesId = opts.speciesId ? slugify(opts.speciesId) : (parsed.race ? slugify(parsed.race) : null);
+        if (speciesId) {
+            const speciesText = fs.existsSync(SPECIES_FILE) ? fs.readFileSync(SPECIES_FILE, "utf8") : "";
+            const hasSpecies =
+                speciesText.includes(`-- === ENTRY: ${speciesId} ===`) ||
+                speciesText.includes(`NS.RegisterSpecies("${speciesId}"`);
+            if (!hasSpecies) {
+                const fetchTitle = parsed.race || speciesId;
+                console.log(
+                    `Hint:     Species "${speciesId}" is not in Lore/Species.lua yet.\n` +
+                    `          Fetch it with: node tools/fetch-wiki.mjs "${fetchTitle}" --species`
+                );
+            }
+        }
+    }
 }
 
 main().catch((err) => {

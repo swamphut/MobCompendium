@@ -67,7 +67,7 @@ function NS.UI.SpellList.Reset()
     end
 end
 
-function NS.UI.SpellList.Update(data, isInstance)
+function NS.UI.SpellList.Update(data, isInstance, npcID, filterParent, filterZone)
     for _, btn in pairs(buttons) do
         btn:Hide()
     end
@@ -83,9 +83,42 @@ function NS.UI.SpellList.Update(data, isInstance)
     end
 
     local list = {}
+    local seenIDs = {}
+    local seenNames = {}
+
+    local function AddSpell(spellID, fallbackName)
+        if type(spellID) ~= "number" or seenIDs[spellID] then
+            return
+        end
+        local info = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
+        local sName = (info and info.name) or fallbackName
+        local lowerName = type(sName) == "string" and sName ~= "" and strlower(sName) or nil
+        if lowerName and seenNames[lowerName] then
+            return
+        end
+        seenIDs[spellID] = true
+        if lowerName then
+            seenNames[lowerName] = true
+        end
+        table.insert(list, spellID)
+    end
+
     if data.spells then
         for id, _ in pairs(data.spells) do
-            table.insert(list, id)
+            AddSpell(id)
+        end
+    end
+
+    -- Also cross-fill any unlocked curated lore abilities (e.g., study-unlocked combat buffs).
+    if npcID and NS.LoreEngine and NS.LoreEngine.GetNamedMob and NS.LoreEngine.EvaluateAbilities then
+        local named = NS.LoreEngine.GetNamedMob(npcID, data.name, filterParent, filterZone)
+        if named and type(named.abilities) == "table" then
+            local abilities = NS.LoreEngine.EvaluateAbilities(named, npcID)
+            for _, item in ipairs(abilities) do
+                if item.observed and type(item.spellID) == "number" then
+                    AddSpell(item.spellID, item.name)
+                end
+            end
         end
     end
 

@@ -89,27 +89,172 @@ end
 -- Mob -> Species / NamedMob Resolution
 -- =========================================================================
 
--- Resolves a creature to its Species/Faction lore entry:
---   1. Explicit link from Lore/NamedMobs.lua (`named.species`)
---   2. Explicit `npcIDs` list on a Species entry
---   3. Longest matching keyword from `species.keywords` on the mob's name
-function LoreEngine.ResolveSpeciesForMob(npcID, mobName)
+local function EntryZoneMatchesCandidates(entryZone, candidates)
+    if type(entryZone) ~= "string" or entryZone == "" or not next(candidates) then
+        return false
+    end
+    local normEntry = LoreEngine.NormalizeZone(entryZone)
+    if normEntry == "" then
+        return false
+    end
+    for z, _ in pairs(candidates) do
+        if normEntry == z or normEntry:find(z, 1, true) or z:find(normEntry, 1, true) then
+            return true
+        end
+    end
+    return false
+end
+
+-- Resolves a creature to its NamedMob lore entry:
+--   1. Exact npcID match in Lore/NamedMobs.lua
+--   2. Explicit aliasIDs registration on a NamedMob entry
+--   3. Merged DB aliasIDs (when Blizzard spawns multiple npcIDs for the same creature)
+--   4. Exact case-insensitive name fallback (preferring a zone match when multiple share a name)
+function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
     local lore = NS.Lore
     if not lore then
         return nil
     end
 
-    if npcID and mobToSpeciesCache[npcID] ~= nil then
+    local resolvedID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+
+    if resolvedID and lore.NamedMobs and lore.NamedMobs[resolvedID] then
+        return lore.NamedMobs[resolvedID]
+    end
+    if npcID and npcID ~= resolvedID and lore.NamedMobs and lore.NamedMobs[npcID] then
+        return lore.NamedMobs[npcID]
+    end
+
+    if resolvedID and lore.NamedMobByAlias and lore.NamedMobByAlias[resolvedID] then
+        return lore.NamedMobByAlias[resolvedID]
+    end
+    if npcID and npcID ~= resolvedID and lore.NamedMobByAlias and lore.NamedMobByAlias[npcID] then
+        return lore.NamedMobByAlias[npcID]
+    end
+
+    local mobData = resolvedID and MobCompendiumDB and MobCompendiumDB[resolvedID] or nil
+    if mobData and type(mobData.aliasIDs) == "table" then
+        for aliasID, _ in pairs(mobData.aliasIDs) do
+            if lore.NamedMobs and lore.NamedMobs[aliasID] then
+                return lore.NamedMobs[aliasID]
+            end
+            if lore.NamedMobByAlias and lore.NamedMobByAlias[aliasID] then
+                return lore.NamedMobByAlias[aliasID]
+            end
+        end
+    end
+
+    local resolvedName = mobName or (mobData and mobData.name)
+    if type(resolvedName) == "string" and resolvedName ~= "" and resolvedName ~= "Unknown (Looted)" then
+        local candidates = lore.NamedMobsByName and lore.NamedMobsByName[resolvedName:lower()]
+        if type(candidates) == "table" and #candidates > 0 then
+            local zoneSet = {}
+            local function addZone(z)
+                local nz = LoreEngine.NormalizeZone(z)
+                if nz ~= "" and nz ~= "general" and nz ~= "unknown zone" and nz ~= "unknown region" then
+                    zoneSet[nz] = true
+                end
+            end
+            addZone(filterZone)
+            addZone(filterParent)
+            if mobData and mobData.encounters then
+                for _, enc in pairs(mobData.encounters) do
+                    addZone(enc.zoneName)
+                    addZone(enc.parentMap)
+                end
+            end
+
+            local hasZones = (next(zoneSet) ~= nil)
+            local globalMatch = nil
+            for _, entry in ipairs(candidates) do
+                if not entry.exactIDOnly then
+                    local hasEntryZone = (type(entry.zone) == "string" and entry.zone ~= "")
+                    if hasZones and hasEntryZone then
+                        if EntryZoneMatchesCandidates(entry.zone, zoneSet) then
+                            return entry
+                        end
+                    elseif not hasEntryZone and not globalMatch then
+                        globalMatch = entry
+                    elseif not hasZones and not globalMatch then
+                        globalMatch = entry
+                    end
+                end
+            end
+            if globalMatch then
+                return globalMatch
+            end
+        end
+    end
+
+    return nil
+end
+
+local function GetMobCreatureType(npcID)
+    if not npcID or not MobCompendiumDB then
+        return nil
+    end
+    local resolvedID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+    local mobData = MobCompendiumDB[resolvedID] or MobCompendiumDB[npcID]
+    if not mobData or type(mobData.encounters) ~= "table" then
+        return nil
+    end
+    for _, enc in pairs(mobData.encounters) do
+        if type(enc.type) == "string" and enc.type ~= "" then
+            return enc.type
+        end
+    end
+    return nil
+end
+
+local function SpeciesAllowsCreatureType(species, mobType)
+    if type(species.creatureTypes) ~= "table" or #species.creatureTypes == 0 then
+        return true
+    end
+    if type(mobType) ~= "string" or mobType == "" then
+        return true
+    end
+    local lowerType = mobType:lower()
+    for _, allowed in ipairs(species.creatureTypes) do
+        if type(allowed) == "string" and allowed:lower() == lowerType then
+            return true
+        end
+    end
+    return false
+end
+
+local function MatchesAnyKeyword(lowerName, keywordList)
+    if lowerName == "" or type(keywordList) ~= "table" then
+        return false
+    end
+    for _, kw in ipairs(keywordList) do
+        if type(kw) == "string" and kw ~= "" and MatchesKeyword(lowerName, kw:lower()) then
+            return true
+        end
+    end
+    return false
+end
+
+-- Resolves a creature to its Species/Faction lore entry:
+--   1. Explicit link from Lore/NamedMobs.lua (`named.species`, including alias/name-matched entries)
+--   2. Explicit `npcIDs` list on a Species entry
+--   3. Longest matching keyword from `species.keywords` on the mob's name (filtered by `creatureTypes` / `excludeKeywords`)
+function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
+    local lore = NS.Lore
+    if not lore then
+        return nil
+    end
+
+    if npcID and not creatureTypeOverride and mobToSpeciesCache[npcID] ~= nil then
         return mobToSpeciesCache[npcID] or nil
     end
 
     -- Tier 1: Named mob explicitly declares its species/faction.
-    if npcID and lore.NamedMobs then
-        local named = lore.NamedMobs[npcID]
-        if named and named.species and lore.Species and lore.Species[named.species] then
+    local named = LoreEngine.GetNamedMob(npcID, mobName)
+    if named and named.species and lore.Species and lore.Species[named.species] then
+        if npcID then
             mobToSpeciesCache[npcID] = lore.Species[named.species]
-            return lore.Species[named.species]
         end
+        return lore.Species[named.species]
     end
 
     local resolvedName = mobName
@@ -117,6 +262,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName)
         resolvedName = MobCompendiumDB[npcID].name
     end
     local lowerName = type(resolvedName) == "string" and resolvedName:lower() or ""
+    local mobType = creatureTypeOverride or GetMobCreatureType(npcID)
 
     local bestSpecies = nil
     local bestScore = 0
@@ -133,8 +279,11 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName)
                 end
             end
 
-            -- Tier 3: Keyword match against creature name (longest keyword wins).
-            if lowerName ~= "" and type(species.keywords) == "table" then
+            -- Tier 3: Keyword match against creature name (longest keyword wins),
+            -- guarded by optional creatureTypes and excludeKeywords to avoid false positives.
+            if lowerName ~= "" and type(species.keywords) == "table"
+                and SpeciesAllowsCreatureType(species, mobType)
+                and not MatchesAnyKeyword(lowerName, species.excludeKeywords) then
                 for _, kw in ipairs(species.keywords) do
                     if type(kw) == "string" and #kw > bestScore then
                         if MatchesKeyword(lowerName, kw:lower()) then
@@ -153,13 +302,6 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName)
     return bestSpecies
 end
 
-function LoreEngine.GetNamedMob(npcID)
-    if not npcID or not NS.Lore or not NS.Lore.NamedMobs then
-        return nil
-    end
-    return NS.Lore.NamedMobs[npcID]
-end
-
 function LoreEngine.GetSpecies(speciesID)
     if not speciesID or not NS.Lore or not NS.Lore.Species then
         return nil
@@ -171,8 +313,33 @@ end
 -- Dynamic Discovery & Research Stats (Computed From MobCompendiumDB)
 -- =========================================================================
 
+local function FindDBEntryForNpcID(npcID)
+    if not npcID or not MobCompendiumDB then
+        return nil, nil
+    end
+    local resolvedID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+    if MobCompendiumDB[resolvedID] then
+        return MobCompendiumDB[resolvedID], resolvedID
+    end
+    if MobCompendiumDB[npcID] then
+        return MobCompendiumDB[npcID], npcID
+    end
+    -- Fallback for cross-links like [[npc:53704|Corsac Fox]] if the player first encountered a clone npcID.
+    local named = NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[npcID]
+    if named and type(named.name) == "string" and named.name ~= "" then
+        local lowerTarget = named.name:lower()
+        for id, data in pairs(MobCompendiumDB) do
+            if type(id) == "number" and type(data) == "table" and type(data.name) == "string"
+                and data.name:lower() == lowerTarget then
+                return data, id
+            end
+        end
+    end
+    return nil, nil
+end
+
 function LoreEngine.GetMobKills(npcID)
-    local mob = npcID and MobCompendiumDB and MobCompendiumDB[npcID]
+    local mob = FindDBEntryForNpcID(npcID)
     if not mob or not mob.encounters then
         return 0
     end
@@ -184,7 +351,7 @@ function LoreEngine.GetMobKills(npcID)
 end
 
 function LoreEngine.IsMobDiscovered(npcID)
-    return npcID ~= nil and MobCompendiumDB ~= nil and MobCompendiumDB[npcID] ~= nil
+    return FindDBEntryForNpcID(npcID) ~= nil
 end
 
 function LoreEngine.GetSpeciesStats(speciesID)
@@ -264,25 +431,14 @@ function LoreEngine.IsSpeciesDiscovered(speciesID)
     return LoreEngine.GetSpeciesStats(speciesID).discovered
 end
 
-function LoreEngine.IsUnlockAllEnabled()
-    return MobCompendiumDB ~= nil
-        and MobCompendiumDB.settings ~= nil
-        and MobCompendiumDB.settings.unlockAllLore == true
-end
-
 -- =========================================================================
 -- Section & History Unlock Evaluation (Per-Zone Kills + Spoiler-Free Locks)
 -- =========================================================================
 
-local function EvaluateSectionList(list, groupLabel, stats, filterParent, filterZone, unlockAllOverride, isHistory)
+local function EvaluateSectionList(list, groupLabel, stats, filterParent, filterZone, isHistory)
     local results = {}
     if type(list) ~= "table" then
         return results, 0, 0
-    end
-
-    local unlockAll = unlockAllOverride
-    if unlockAll == nil then
-        unlockAll = LoreEngine.IsUnlockAllEnabled()
     end
 
     local totalKills = (stats and stats.totalKills) or 0
@@ -315,7 +471,7 @@ local function EvaluateSectionList(list, groupLabel, stats, filterParent, filter
         end
 
         local hasKills = (effectiveKills >= minKills)
-        local unlocked = unlockAll or (hasRegion and hasKills)
+        local unlocked = (hasRegion and hasKills)
         if unlocked then
             unlockedCount = unlockedCount + 1
         end
@@ -375,88 +531,103 @@ local function EvaluateSectionList(list, groupLabel, stats, filterParent, filter
 end
 
 -- Evaluates an entry's Field Guide sections against current research stats and selected zone.
-function LoreEngine.EvaluateSections(entry, stats, filterParent, filterZone, unlockAllOverride)
+function LoreEngine.EvaluateSections(entry, stats, filterParent, filterZone)
     if not entry then
         return {}
     end
     local groupLabel = entry.title or entry.name or "this creature"
-    local results = EvaluateSectionList(entry.sections, groupLabel, stats, filterParent, filterZone, unlockAllOverride, false)
+    local results = EvaluateSectionList(entry.sections, groupLabel, stats, filterParent, filterZone, false)
     return results
 end
 
 -- Evaluates an entry's foldable History entries (per-zone kills for regional chapters,
 -- global kills for general/expansion history).
-function LoreEngine.EvaluateHistory(entry, stats, filterParent, filterZone, unlockAllOverride)
+function LoreEngine.EvaluateHistory(entry, stats, filterParent, filterZone)
     if not entry then
         return {}, 0, 0
     end
     local groupLabel = entry.title or entry.name or "this creature"
-    return EvaluateSectionList(entry.history, groupLabel, stats, filterParent, filterZone, unlockAllOverride, true)
+    return EvaluateSectionList(entry.history, groupLabel, stats, filterParent, filterZone, true)
 end
 
 -- =========================================================================
--- Ability Observation Matching (Against MobCompendiumDB[npcID].spells)
+-- Ability Observation & Study-Kill Fallback
 -- =========================================================================
+-- Midnight hides non-damaging enemy combat casts and combat buffs behind Secret Values.
+-- Curated abilities unlock immediately when witnessed in combat (via C_DamageMeter or
+-- non-secret casts/auras), OR automatically after studying the creature across repeated
+-- kills (staggered 5, 8, 11... by default, overridable per ability via `unlockKills`).
+local DEFAULT_ABILITY_STUDY_KILLS = 5
+local ABILITY_STUDY_STEP = 3
 
--- Checks whether the player has witnessed a wiki-documented ability in combat.
--- Matches by exact spellID first, then falls back to case-insensitive spell name
--- because WoW cast spellIDs and damage-tick spellIDs occasionally differ by 1.
-function LoreEngine.IsAbilityObserved(npcID, ability, unlockAllOverride)
+local function GetAbilityStudyThreshold(ability, abilityIndex)
+    if type(ability) ~= "table" or ability.requireObservation then
+        return nil
+    end
+    if type(ability.unlockKills) == "number" then
+        return ability.unlockKills > 0 and ability.unlockKills or nil
+    end
+    local idx = (type(abilityIndex) == "number" and abilityIndex >= 1) and abilityIndex or 1
+    return DEFAULT_ABILITY_STUDY_KILLS + ((idx - 1) * ABILITY_STUDY_STEP)
+end
+
+-- Checks whether a wiki-documented ability is unlocked for a creature.
+-- Returns: isUnlocked (boolean), method ("observed" | "studied" | nil)
+function LoreEngine.IsAbilityObserved(npcID, ability, abilityIndex)
     if type(ability) ~= "table" then
-        return false
+        return false, nil
     end
 
-    local unlockAll = unlockAllOverride
-    if unlockAll == nil then
-        unlockAll = LoreEngine.IsUnlockAllEnabled()
-    end
-    if unlockAll then
-        return true
-    end
-
-    local mobData = npcID and MobCompendiumDB and MobCompendiumDB[npcID]
+    local mobData = FindDBEntryForNpcID(npcID)
     local spells = mobData and mobData.spells
-    if type(spells) ~= "table" then
-        return false
-    end
+    if type(spells) == "table" then
+        if ability.spellID and spells[ability.spellID] then
+            return true, "observed"
+        end
 
-    if ability.spellID and spells[ability.spellID] then
-        return true
-    end
-
-    if type(ability.name) == "string" and ability.name ~= "" and C_Spell and C_Spell.GetSpellInfo then
-        local targetName = ability.name:lower()
-        for recordedID, _ in pairs(spells) do
-            if type(recordedID) == "number" then
-                local info = C_Spell.GetSpellInfo(recordedID)
-                if info and type(info.name) == "string" and info.name:lower() == targetName then
-                    return true
+        if type(ability.name) == "string" and ability.name ~= "" and C_Spell and C_Spell.GetSpellInfo then
+            local targetName = ability.name:lower()
+            for recordedID, _ in pairs(spells) do
+                if type(recordedID) == "number" then
+                    local info = C_Spell.GetSpellInfo(recordedID)
+                    if info and type(info.name) == "string" and info.name:lower() == targetName then
+                        return true, "observed"
+                    end
                 end
             end
         end
     end
 
-    return false
+    -- Fallback for non-damaging buffs/heals/CC masked by Midnight's Secret Values:
+    -- unlock through repeated encounters with the creature.
+    local studyThreshold = GetAbilityStudyThreshold(ability, abilityIndex)
+    if studyThreshold and LoreEngine.GetMobKills(npcID) >= studyThreshold then
+        return true, "studied"
+    end
+
+    return false, nil
 end
 
-function LoreEngine.EvaluateAbilities(entry, npcID, unlockAllOverride)
+function LoreEngine.EvaluateAbilities(entry, npcID)
     local results = {}
     if not entry or type(entry.abilities) ~= "table" then
         return results, 0, 0
     end
 
     local observedCount = 0
-    for _, ab in ipairs(entry.abilities) do
-        local observed = LoreEngine.IsAbilityObserved(npcID, ab, unlockAllOverride)
+    for idx, ab in ipairs(entry.abilities) do
+        local observed, method = LoreEngine.IsAbilityObserved(npcID, ab, idx)
         if observed then
             observedCount = observedCount + 1
         end
         table.insert(results, {
+            index = idx,
             ability = ab,
             spellID = ab.spellID,
             name = ab.name or "Unknown Ability",
             text = ab.text or "",
             observed = observed,
+            method = method,
         })
     end
 
@@ -477,17 +648,9 @@ end
 
 -- Checks whether a species sub-group (brood, tribe, clan) has been discovered by
 -- encountering the species in one of its zones OR slaying a creature bearing its name.
-function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats, unlockAllOverride)
+function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats)
     if type(subgroup) ~= "table" then
         return false
-    end
-
-    local unlockAll = unlockAllOverride
-    if unlockAll == nil then
-        unlockAll = LoreEngine.IsUnlockAllEnabled()
-    end
-    if unlockAll then
-        return true
     end
 
     local resolvedStats = stats or LoreEngine.GetSpeciesStats(speciesID)
@@ -534,7 +697,7 @@ function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats, unlockAllOv
     return false
 end
 
-function LoreEngine.EvaluateSubgroups(species, stats, filterParent, filterZone, unlockAllOverride)
+function LoreEngine.EvaluateSubgroups(species, stats, filterParent, filterZone)
     local results = {}
     if not species or type(species.subgroups) ~= "table" then
         return results, 0, 0
@@ -542,7 +705,7 @@ function LoreEngine.EvaluateSubgroups(species, stats, filterParent, filterZone, 
 
     local discoveredCount = 0
     for index, sg in ipairs(species.subgroups) do
-        local discovered = LoreEngine.IsSubgroupDiscovered(species.id, sg, stats, unlockAllOverride)
+        local discovered = LoreEngine.IsSubgroupDiscovered(species.id, sg, stats)
         if discovered then
             discoveredCount = discoveredCount + 1
         end
@@ -595,7 +758,7 @@ end
 -- Captures which gated sections, sub-groups, and history entries are currently unlocked
 -- for a species right before a kill is written to MobCompendiumDB.
 function LoreEngine.SnapshotSpeciesUnlocks(speciesID)
-    if not speciesID or LoreEngine.IsUnlockAllEnabled() then
+    if not speciesID then
         return nil
     end
     local species = LoreEngine.GetSpecies(speciesID)
@@ -610,17 +773,17 @@ function LoreEngine.SnapshotSpeciesUnlocks(speciesID)
         history = {},
     }
 
-    for _, item in ipairs(LoreEngine.EvaluateSections(species, stats, nil, nil, false)) do
+    for _, item in ipairs(LoreEngine.EvaluateSections(species, stats, nil, nil)) do
         if item.unlocked then
             snap.sections[item.index] = true
         end
     end
-    for _, item in ipairs(LoreEngine.EvaluateSubgroups(species, stats, nil, nil, false)) do
+    for _, item in ipairs(LoreEngine.EvaluateSubgroups(species, stats, nil, nil)) do
         if item.discovered then
             snap.subgroups[item.index] = true
         end
     end
-    for _, item in ipairs(LoreEngine.EvaluateHistory(species, stats, nil, nil, false)) do
+    for _, item in ipairs(LoreEngine.EvaluateHistory(species, stats, nil, nil)) do
         if item.unlocked then
             snap.history[item.index] = true
         end
@@ -633,7 +796,7 @@ end
 -- sub-groups, gated Field Guide sections, or History chapters.
 function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
     local unlocked = {}
-    if not speciesID or not beforeSnap or LoreEngine.IsUnlockAllEnabled() then
+    if not speciesID or not beforeSnap then
         return unlocked
     end
 
@@ -646,7 +809,7 @@ function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
     local stats = LoreEngine.GetSpeciesStats(speciesID)
 
     local singularGroup = SingularizeGroupLabel(species.subgroupLabel)
-    for _, item in ipairs(LoreEngine.EvaluateSubgroups(species, stats, nil, nil, false)) do
+    for _, item in ipairs(LoreEngine.EvaluateSubgroups(species, stats, nil, nil)) do
         if item.discovered and not beforeSnap.subgroups[item.index] then
             table.insert(unlocked, {
                 kind = "subgroup",
@@ -658,7 +821,7 @@ function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
         end
     end
 
-    for _, item in ipairs(LoreEngine.EvaluateSections(species, stats, nil, nil, false)) do
+    for _, item in ipairs(LoreEngine.EvaluateSections(species, stats, nil, nil)) do
         -- Only toast gated sections (minKills > 0 or regional zones) so kill #1 of a new species
         -- does not double-toast base 0-kill Background right on top of New Creature Discovered.
         local isGated = (item.minKills and item.minKills > 0) or item.isRegional
@@ -673,7 +836,7 @@ function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
         end
     end
 
-    for _, item in ipairs(LoreEngine.EvaluateHistory(species, stats, nil, nil, false)) do
+    for _, item in ipairs(LoreEngine.EvaluateHistory(species, stats, nil, nil)) do
         if item.unlocked and not beforeSnap.history[item.index] then
             table.insert(unlocked, {
                 kind = "history",
@@ -709,6 +872,61 @@ function LoreEngine.FindMatchingNamedAbility(npcID, spellID)
     return nil
 end
 
+-- Snapshots currently unlocked curated abilities for a creature before a kill is recorded
+-- so repeated-encounter study unlocks fire discovery toasts cleanly.
+function LoreEngine.SnapshotNamedAbilities(npcID, mobName, filterParent, filterZone)
+    if not npcID then
+        return nil
+    end
+    local named = LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
+    if not named or type(named.abilities) ~= "table" or #named.abilities == 0 then
+        return nil
+    end
+
+    local snap = {}
+    for _, item in ipairs(LoreEngine.EvaluateAbilities(named, npcID)) do
+        if item.observed then
+            snap[item.index] = true
+        end
+    end
+    return snap
+end
+
+function LoreEngine.DiffNamedAbilities(npcID, mobName, beforeSnap, filterParent, filterZone)
+    local unlocked = {}
+    if not npcID or not beforeSnap then
+        return unlocked
+    end
+    local named = LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
+    if not named or type(named.abilities) ~= "table" then
+        return unlocked
+    end
+
+    local displayName = mobName or named.name or "Unknown Creature"
+    for _, item in ipairs(LoreEngine.EvaluateAbilities(named, npcID)) do
+        if item.observed and not beforeSnap[item.index] then
+            local iconID = nil
+            if item.spellID and C_Spell and C_Spell.GetSpellInfo then
+                local info = C_Spell.GetSpellInfo(item.spellID)
+                iconID = info and info.iconID or nil
+            end
+            table.insert(unlocked, {
+                kind = "loreAbility",
+                header = "ABILITY UNLOCKED",
+                title = item.name,
+                subtitle = displayName .. " · Field Lore Updated",
+                icon = iconID,
+                spellID = item.spellID,
+                npcID = npcID,
+                rightTab = "lore",
+                dedupeKey = "spell:" .. tostring(npcID) .. ":" .. tostring(item.spellID or item.name),
+            })
+        end
+    end
+
+    return unlocked
+end
+
 -- =========================================================================
 -- Full Mob Lore Resolution (3-Layer Bundle for UI)
 -- =========================================================================
@@ -717,9 +935,10 @@ end
 --   Layer 1: Unique named mob entry (Lore/NamedMobs.lua)
 --   Layer 2/3: Species/Faction entry + regional context (Lore/Species.lua)
 function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone)
-    local mobData = npcID and MobCompendiumDB and MobCompendiumDB[npcID] or nil
-    local named = LoreEngine.GetNamedMob(npcID)
-    local species = LoreEngine.ResolveSpeciesForMob(npcID, mobData and mobData.name or (named and named.name))
+    local mobData, resolvedID = FindDBEntryForNpcID(npcID)
+    local effectiveID = resolvedID or npcID
+    local named = LoreEngine.GetNamedMob(effectiveID, mobData and mobData.name, filterParent, filterZone)
+    local species = LoreEngine.ResolveSpeciesForMob(effectiveID, mobData and mobData.name or (named and named.name))
 
     local mobKills = LoreEngine.GetMobKills(npcID)
     local speciesStats = species and LoreEngine.GetSpeciesStats(species.id) or {
@@ -797,12 +1016,10 @@ function LoreEngine.ResolveLinkTarget(ref)
         rawID = ref
     end
 
-    local unlockAll = LoreEngine.IsUnlockAllEnabled()
-
     if kind == "npc" then
         local npcID = tonumber(rawID)
         local entry = npcID and LoreEngine.GetNamedMob(npcID) or nil
-        local discovered = unlockAll or LoreEngine.IsMobDiscovered(npcID)
+        local discovered = LoreEngine.IsMobDiscovered(npcID)
         local mobData = npcID and MobCompendiumDB and MobCompendiumDB[npcID] or nil
         return {
             kind = "npc",
@@ -820,7 +1037,7 @@ function LoreEngine.ResolveLinkTarget(ref)
     if kind == "species" or kind == "faction" then
         local slug = rawID:lower()
         local entry = LoreEngine.GetSpecies(slug)
-        local discovered = unlockAll or LoreEngine.IsSpeciesDiscovered(slug)
+        local discovered = LoreEngine.IsSpeciesDiscovered(slug)
         return {
             kind = "species",
             id = slug,
@@ -1064,6 +1281,17 @@ SlashCmdList["MobCompendiumLore"] = function(msg)
         bundle.speciesStats.totalKills
     ))
 
+    if bundle.mobData and type(bundle.mobData.aliasIDs) == "table" then
+        local aliases = {}
+        for aID, _ in pairs(bundle.mobData.aliasIDs) do
+            table.insert(aliases, tostring(aID))
+        end
+        if #aliases > 0 then
+            table.sort(aliases)
+            print("  |cffaaaaaaMerged alias npcIDs: " .. table.concat(aliases, ", ") .. "|r")
+        end
+    end
+
     for _, sec in ipairs(bundle.namedSections) do
         print(string.format("  [Named] %s — %s", sec.title, sec.unlocked and "UNLOCKED" or ("LOCKED: " .. (sec.lockReason or ""))))
     end
@@ -1105,10 +1333,10 @@ function LoreEngine.GetMissingLoreMobs(zoneFilter)
 
     for id, mobData in pairs(MobCompendiumDB) do
         if type(id) == "number" and type(mobData) == "table" then
-            local hasNamed = LoreEngine.GetNamedMob(id) ~= nil
-            local hasSpecies = LoreEngine.ResolveSpeciesForMob(id, mobData.name) ~= nil
+            local hasNamed = LoreEngine.GetNamedMob(id, mobData.name) ~= nil
+            local matchedSpecies = LoreEngine.ResolveSpeciesForMob(id, mobData.name)
 
-            if not hasNamed and not hasSpecies then
+            if not hasNamed then
                 local totalKills = 0
                 local rank = "unknown"
                 local cType = nil
@@ -1142,6 +1370,7 @@ function LoreEngine.GetMissingLoreMobs(zoneFilter)
                         rank = rank,
                         creatureType = cType or "Unknown",
                         zone = GetPrimaryZoneForMob(mobData),
+                        speciesTitle = matchedSpecies and matchedSpecies.title or nil,
                     })
                 end
             end
@@ -1149,6 +1378,11 @@ function LoreEngine.GetMissingLoreMobs(zoneFilter)
     end
 
     table.sort(missing, function(a, b)
+        local aHasSp = a.speciesTitle ~= nil
+        local bHasSp = b.speciesTitle ~= nil
+        if aHasSp ~= bHasSp then
+            return not aHasSp
+        end
         if a.kills ~= b.kills then
             return a.kills > b.kills
         end
@@ -1201,7 +1435,7 @@ SlashCmdList["MobCompendiumMissing"] = function(msg)
     end
 
     print(string.format(
-        "|cff00ffffMobCompendium:|r %d creature%s without lore (%s):",
+        "|cff00ffffMobCompendium:|r %d creature%s without an individual entry (%s):",
         #missing,
         #missing == 1 and "" or "s",
         scopeLabel
@@ -1210,10 +1444,12 @@ SlashCmdList["MobCompendiumMissing"] = function(msg)
     local shown = math.min(#missing, MISSING_DISPLAY_LIMIT)
     for i = 1, shown do
         local m = missing[i]
+        local spTag = m.speciesTitle and (" |cffffd24d[Species: " .. m.speciesTitle .. "]|r") or ""
         print(string.format(
-            "  |cffffd24d[%d]|r %s |cffaaaaaa(%dx · %s · %s)|r",
+            "  |cffffd24d[%d]|r %s%s |cffaaaaaa(%dx · %s · %s)|r",
             m.npcID,
             m.name,
+            spTag,
             m.kills,
             m.creatureType,
             m.zone

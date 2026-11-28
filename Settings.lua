@@ -6,7 +6,6 @@ local defaultSettings = {
     lockWindow = false,
     printNew = true,
     printUpdate = true,
-    unlockAllLore = false,
     showToasts = true,
     toastSound = true,
     minimap = {
@@ -102,14 +101,7 @@ function NS.InitSettings()
         MobCompendiumDB.settings.printUpdate = checked
     end)
 
-    local cbUnlockLore = CreateSettingCheckbox(panel, "Unlock All Lore Entries (Ignore Research Tiers)", cbPrintUpdate, -10, MobCompendiumDB.settings.unlockAllLore, function(checked)
-        MobCompendiumDB.settings.unlockAllLore = checked
-        if NS.UpdateUI then
-            NS.UpdateUI()
-        end
-    end)
-
-    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Toasts", cbUnlockLore, -10, MobCompendiumDB.settings.showToasts, function(checked)
+    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Toasts", cbPrintUpdate, -10, MobCompendiumDB.settings.showToasts, function(checked)
         MobCompendiumDB.settings.showToasts = checked
         if not checked and NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
             NS.UI.Toast.Clear()
