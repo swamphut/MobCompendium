@@ -8,6 +8,7 @@ local defaultSettings = {
     printUpdate = true,
     showToasts = true,
     toastSound = true,
+    showTooltipStatus = true,
     minimap = {
         hide = false,
         angle = 45
@@ -108,8 +109,12 @@ function NS.InitSettings()
         end
     end)
 
-    CreateSettingCheckbox(panel, "Play Toast Sound", cbShowToasts, -10, MobCompendiumDB.settings.toastSound, function(checked)
+    local cbToastSound = CreateSettingCheckbox(panel, "Play Toast Sound", cbShowToasts, -10, MobCompendiumDB.settings.toastSound, function(checked)
         MobCompendiumDB.settings.toastSound = checked
+    end)
+
+    CreateSettingCheckbox(panel, "Show Compendium Status in Unit Tooltips", cbToastSound, -10, MobCompendiumDB.settings.showTooltipStatus, function(checked)
+        MobCompendiumDB.settings.showTooltipStatus = checked
     end)
 
     -- Retain the registered category handle so right-clicking the minimap button can jump straight here.

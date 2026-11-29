@@ -33,6 +33,14 @@ local sectionOpenState = {}
 -- Widget Pool Helpers
 -- =========================================================================
 
+local function ApplyMagnifyingGlassTexture(tex)
+    if tex.SetAtlas and C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo("common-search-magnifyingglass") then
+        tex:SetAtlas("common-search-magnifyingglass", false)
+    else
+        tex:SetTexture("Interface\\Common\\UI-Searchbox-Icon")
+    end
+end
+
 local function ApplyFontBump(fs, baseFontObj)
     local src = baseFontObj or fs
     local fontPath, fontSize, fontFlags = src:GetFont()
@@ -255,6 +263,12 @@ local function AcquireSectionButton(index)
     btn.label:SetJustifyH("LEFT")
     btn.label:SetWordWrap(false)
 
+    btn.insightIcon = btn:CreateTexture(nil, "ARTWORK")
+    btn.insightIcon:SetSize(13, 13)
+    btn.insightIcon:SetPoint("RIGHT", -6, 0)
+    ApplyMagnifyingGlassTexture(btn.insightIcon)
+    btn.insightIcon:Hide()
+
     sectionBtnPool[index] = btn
     return btn
 end
@@ -286,10 +300,20 @@ local function AcquireAbilityRow(index)
     row.bg:SetAllPoints()
     row.bg:SetColorTexture(0.08, 0.08, 0.1, 0.5)
 
+    row.hl = row:CreateTexture(nil, "HIGHLIGHT")
+    row.hl:SetAllPoints()
+    row.hl:SetColorTexture(0, 0, 0, 0)
+
     row.accent = row:CreateTexture(nil, "ARTWORK")
     row.accent:SetWidth(2)
     row.accent:SetPoint("TOPLEFT", 0, 0)
     row.accent:SetPoint("BOTTOMLEFT", 0, 0)
+
+    row.insightIcon = row:CreateTexture(nil, "ARTWORK")
+    row.insightIcon:SetSize(13, 13)
+    row.insightIcon:SetPoint("RIGHT", -6, 0)
+    ApplyMagnifyingGlassTexture(row.insightIcon)
+    row.insightIcon:Hide()
 
     row.title = row:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
     ApplyFontBump(row.title, GameFontNormalSmall)
@@ -559,7 +583,7 @@ function LorePanel.Reset()
     scrollFrame:SetVerticalScroll(0)
 end
 
-function LorePanel.Update(npcID, filterParent, filterZone)
+function LorePanel.Update(npcID, filterParent, filterZone, isInstance)
     if not scrollChild then
         return
     end
@@ -570,6 +594,7 @@ function LorePanel.Update(npcID, filterParent, filterZone)
         and currentView.npcID == npcID
         and currentView.filterParent == filterParent
         and currentView.filterZone == filterZone
+        and currentView.isInstance == isInstance
 
     if not sameMob then
         history = {}
@@ -579,6 +604,7 @@ function LorePanel.Update(npcID, filterParent, filterZone)
             npcID = npcID,
             filterParent = filterParent,
             filterZone = filterZone,
+            isInstance = isInstance,
         }
     end
 
@@ -726,6 +752,8 @@ function LorePanel.Render(resetScroll)
         btn:ClearAllPoints()
         btn:SetPoint("TOPLEFT", 0, -y)
         btn:SetWidth(CONTENT_WIDTH)
+        btn.insightIcon:Hide()
+        btn.label:SetPoint("RIGHT", -6, 0)
 
         local prefix = isOpen and "- " or "+ "
         local countTag = string.format(" (%d/%d)", discoveredCount or 0, totalCount)
@@ -766,6 +794,10 @@ function LorePanel.Render(resetScroll)
                 local row = AcquireAbilityRow(usedAbilities)
                 row:ClearAllPoints()
                 row:SetPoint("TOPLEFT", 0, -y)
+                row:SetScript("OnClick", nil)
+                row.insightIcon:Hide()
+                row.hl:SetColorTexture(0, 0, 0, 0)
+                row.title:SetPoint("RIGHT", -6, 0)
 
                 if item.discovered then
                     row.bg:SetColorTexture(0.12, 0.14, 0.18, 0.65)
@@ -875,7 +907,45 @@ function LorePanel.Render(resetScroll)
         y = y + 1 + BLOCK_GAP
     end
 
-    local function PlaceAbilities(keyPrefix, evaluatedAbilities, observedCount, totalCount)
+    local function RefreshAfterInsightSpend()
+        if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
+            NS.LoreEngine.InvalidateCache()
+        end
+        if currentView and currentView.kind == "mob" and NS.UpdateUI then
+            NS.UpdateUI()
+        else
+            if NS.UI and NS.UI.List and NS.UI.List.Update then
+                NS.UI.List.Update()
+            end
+            LorePanel.Render(false)
+        end
+    end
+
+    local function PlayInsightSpendFeedback(toastPayload)
+        local toastsEnabled = not (MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.showToasts == false)
+        if toastPayload and toastsEnabled and NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
+            NS.UI.Toast.Enqueue(toastPayload)
+        else
+            local soundID = (SOUNDKIT and SOUNDKIT.IG_ABILITY_PAGE_TURN) or 836
+            pcall(PlaySound, soundID, "Master")
+        end
+    end
+
+    local function BuildNamedInsightContext(bundle, targetNpcID)
+        if not bundle or not bundle.named or not bundle.mobData then
+            return nil
+        end
+        return {
+            npcID = bundle.resolvedNpcID or targetNpcID,
+            mobDiscovered = true,
+            insightInfo = bundle.insightInfo,
+            filterParent = bundle.filterParent,
+            filterZone = bundle.filterZone,
+            isInstance = bundle.isInstance,
+        }
+    end
+
+    local function PlaceAbilities(keyPrefix, evaluatedAbilities, observedCount, totalCount, insightContext)
         if type(evaluatedAbilities) ~= "table" or totalCount == 0 then
             return
         end
@@ -891,6 +961,8 @@ function LorePanel.Render(resetScroll)
         btn:ClearAllPoints()
         btn:SetPoint("TOPLEFT", 0, -y)
         btn:SetWidth(CONTENT_WIDTH)
+        btn.insightIcon:Hide()
+        btn.label:SetPoint("RIGHT", -6, 0)
 
         local prefix = isOpen and "- " or "+ "
         local countTag = string.format(" (%d/%d)", observedCount or 0, totalCount)
@@ -913,7 +985,7 @@ function LorePanel.Render(resetScroll)
             GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
             GameTooltip:SetText("Observed Combat Abilities", 1, 0.82, 0)
             GameTooltip:AddLine(
-                "Abilities unlock when witnessed in combat or uncovered through repeated encounters.",
+                "Abilities unlock when witnessed in combat, uncovered through repeated encounters, or studied with a zone Field Insight.",
                 0.85, 0.85, 0.85, true
             )
             GameTooltip:Show()
@@ -925,12 +997,22 @@ function LorePanel.Render(resetScroll)
         btn:Show()
         y = y + SECTION_HEADER_HEIGHT + 5
 
+        local insightInfo = insightContext and insightContext.insightInfo
+        local canSpendInsight = insightContext
+            and insightContext.mobDiscovered
+            and insightInfo
+            and (insightInfo.charges or 0) >= 1
+
         if isOpen then
             for _, item in ipairs(evaluatedAbilities) do
                 usedAbilities = usedAbilities + 1
                 local row = AcquireAbilityRow(usedAbilities)
                 row:ClearAllPoints()
                 row:SetPoint("TOPLEFT", 0, -y)
+                row:SetScript("OnClick", nil)
+                row.insightIcon:Hide()
+                row.hl:SetColorTexture(0, 0, 0, 0)
+                row.title:SetPoint("RIGHT", -6, 0)
 
                 if item.observed then
                     row.bg:SetColorTexture(0.12, 0.14, 0.18, 0.65)
@@ -961,12 +1043,56 @@ function LorePanel.Render(resetScroll)
                     end)
                 else
                     row.bg:SetColorTexture(0.07, 0.07, 0.09, 0.65)
-                    row.accent:SetColorTexture(0.45, 0.45, 0.52, 0.55)
-                    row.title:SetText("|cff8a8a95[Unobserved Ability]|r")
+                    if canSpendInsight then
+                        row.accent:SetColorTexture(0.35, 0.92, 0.78, 0.8)
+                        row.hl:SetColorTexture(0.35, 0.92, 0.78, 0.14)
+                        row.insightIcon:SetVertexColor(0.35, 0.95, 0.80, 0.95)
+                        row.insightIcon:Show()
+                        row.title:SetPoint("RIGHT", -24, 0)
+                        row.title:SetText("|cff9db5b0[Unobserved Ability]|r")
+                    else
+                        row.accent:SetColorTexture(0.45, 0.45, 0.52, 0.55)
+                        row.title:SetText("|cff8a8a95[Unobserved Ability]|r")
+                    end
                     row.title:SetTextColor(0.55, 0.55, 0.6)
                     row.desc:SetText("")
                     row.desc:Hide()
                     row:SetHeight(26)
+
+                    if canSpendInsight then
+                        row:SetScript("OnClick", function()
+                            if not IsShiftKeyDown() then
+                                return
+                            end
+                            local ok, res = NS.LoreEngine.SpendFieldInsightOnAbility(
+                                insightContext.npcID,
+                                item.ability,
+                                item.index,
+                                insightContext.filterParent,
+                                insightContext.filterZone,
+                                insightContext.isInstance
+                            )
+                            if ok and res then
+                                GameTooltip:Hide()
+                                local iconID = nil
+                                if item.spellID and C_Spell and C_Spell.GetSpellInfo then
+                                    local spInfo = C_Spell.GetSpellInfo(item.spellID)
+                                    iconID = spInfo and spInfo.iconID or nil
+                                end
+                                PlayInsightSpendFeedback({
+                                    kind = "loreAbility",
+                                    header = "ABILITY UNLOCKED",
+                                    title = item.name,
+                                    subtitle = res.mobName .. " · Field Insight",
+                                    icon = iconID,
+                                    spellID = item.spellID,
+                                    npcID = res.npcID,
+                                    rightTab = "lore",
+                                })
+                                RefreshAfterInsightSpend()
+                            end
+                        end)
+                    end
 
                     row:SetScript("OnEnter", function(self)
                         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
@@ -975,6 +1101,30 @@ function LorePanel.Render(resetScroll)
                             "Witness this creature use this ability in combat — or continue defeating it — to uncover its details.",
                             1, 0.72, 0.25, true
                         )
+                        if canSpendInsight then
+                            GameTooltip:AddLine(" ", 1, 1, 1)
+                            GameTooltip:AddLine(
+                                string.format(
+                                    "Shift+Click to spend 1 Field Insight (%d/%d available in %s).",
+                                    insightInfo.charges or 0,
+                                    insightInfo.maxCharges or 3,
+                                    insightInfo.displayName or "this zone"
+                                ),
+                                0.35, 0.92, 0.78, true
+                            )
+                        elseif insightInfo and insightInfo.zoneKey then
+                            GameTooltip:AddLine(" ", 1, 1, 1)
+                            GameTooltip:AddLine(
+                                string.format(
+                                    "Field Insights (%s): 0/%d (%d/%d kills toward next).",
+                                    insightInfo.displayName or "Zone",
+                                    insightInfo.maxCharges or 3,
+                                    insightInfo.progress or 0,
+                                    insightInfo.killsPerCharge or 20
+                                ),
+                                0.62, 0.62, 0.68, true
+                            )
+                        end
                         GameTooltip:Show()
                     end)
                     row:SetScript("OnLeave", function()
@@ -991,12 +1141,17 @@ function LorePanel.Render(resetScroll)
         end
     end
 
-    local function PlaceSections(keyPrefix, evaluatedSections)
+    local function PlaceSections(keyPrefix, evaluatedSections, insightContext)
         if type(evaluatedSections) ~= "table" or #evaluatedSections == 0 then
             return
         end
 
         local expandedFirstUnlocked = false
+        local insightInfo = insightContext and insightContext.insightInfo
+        local canSpendInsight = insightContext
+            and insightContext.mobDiscovered
+            and insightInfo
+            and (insightInfo.charges or 0) >= 1
 
         for i, item in ipairs(evaluatedSections) do
             usedSections = usedSections + 1
@@ -1020,6 +1175,8 @@ function LorePanel.Render(resetScroll)
             btn:ClearAllPoints()
             btn:SetPoint("TOPLEFT", 0, -y)
             btn:SetWidth(CONTENT_WIDTH)
+            btn.insightIcon:Hide()
+            btn.label:SetPoint("RIGHT", -6, 0)
 
             if item.unlocked then
                 local prefix = isOpen and "- " or "+ "
@@ -1051,19 +1208,77 @@ function LorePanel.Render(resetScroll)
                     GameTooltip:Hide()
                 end)
             else
-                btn.accent:SetColorTexture(0.45, 0.45, 0.5, 0.5)
                 btn.bg:SetColorTexture(0.08, 0.08, 0.1, 0.55)
                 local lockedTitle = item.hiddenTitle
                     and "[Undiscovered Regional Notes]"
                     or ("[Locked] " .. item.title)
-                btn.label:SetText("|cff7f7f8c" .. lockedTitle .. "|r")
+
+                if canSpendInsight then
+                    btn.accent:SetColorTexture(0.35, 0.92, 0.78, 0.8)
+                    btn.insightIcon:SetVertexColor(0.35, 0.95, 0.80, 0.95)
+                    btn.insightIcon:Show()
+                    btn.label:SetPoint("RIGHT", -24, 0)
+                    btn.label:SetText("|cff9db5b0" .. lockedTitle .. "|r")
+                    btn:SetScript("OnClick", function()
+                        if not IsShiftKeyDown() then
+                            return
+                        end
+                        local ok, res = NS.LoreEngine.SpendFieldInsightOnNamedSection(
+                            insightContext.npcID,
+                            item.section,
+                            insightContext.filterParent,
+                            insightContext.filterZone,
+                            insightContext.isInstance
+                        )
+                        if ok and res then
+                            GameTooltip:Hide()
+                            sectionOpenState[stateKey] = true
+                            PlayInsightSpendFeedback({
+                                kind = "section",
+                                header = "FIELD NOTES UNLOCKED",
+                                title = item.title,
+                                subtitle = res.mobName .. " · Field Insight",
+                                npcID = res.npcID,
+                                rightTab = "lore",
+                            })
+                            RefreshAfterInsightSpend()
+                        end
+                    end)
+                else
+                    btn.accent:SetColorTexture(0.45, 0.45, 0.5, 0.5)
+                    btn.label:SetText("|cff7f7f8c" .. lockedTitle .. "|r")
+                    btn:SetScript("OnClick", nil)
+                end
                 btn.label:SetTextColor(0.6, 0.6, 0.65)
 
-                btn:SetScript("OnClick", nil)
                 btn:SetScript("OnEnter", function(self)
                     GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
                     GameTooltip:SetText(item.hiddenTitle and "[Undiscovered Regional Notes]" or item.title, 0.8, 0.8, 0.85)
                     GameTooltip:AddLine(item.lockReason or "Continue fighting this group to unlock.", 1, 0.72, 0.25, true)
+                    if canSpendInsight then
+                        GameTooltip:AddLine(" ", 1, 1, 1)
+                        GameTooltip:AddLine(
+                            string.format(
+                                "Shift+Click to spend 1 Field Insight (%d/%d available in %s).",
+                                insightInfo.charges or 0,
+                                insightInfo.maxCharges or 3,
+                                insightInfo.displayName or "this zone"
+                            ),
+                            0.35, 0.92, 0.78, true
+                        )
+                    elseif insightContext and insightInfo and insightInfo.zoneKey then
+                        GameTooltip:AddLine(" ", 1, 1, 1)
+                        GameTooltip:AddLine(
+                            string.format(
+                                "Field Insights (%s): 0/%d (%d/%d kills toward next).",
+                                insightInfo.displayName or "Zone",
+                                insightInfo.maxCharges or 3,
+                                insightInfo.progress or 0,
+                                insightInfo.killsPerCharge or 20
+                            ),
+                            0.62, 0.62, 0.68, true
+                        )
+                    end
                     GameTooltip:Show()
                 end)
                 btn:SetScript("OnLeave", function()
@@ -1099,6 +1314,8 @@ function LorePanel.Render(resetScroll)
         parentBtn:ClearAllPoints()
         parentBtn:SetPoint("TOPLEFT", 0, -y)
         parentBtn:SetWidth(CONTENT_WIDTH)
+        parentBtn.insightIcon:Hide()
+        parentBtn.label:SetPoint("RIGHT", -6, 0)
 
         local prefix = groupOpen and "- " or "+ "
         local countTag = string.format(" (%d/%d)", unlockedCount or 0, totalCount)
@@ -1151,6 +1368,8 @@ function LorePanel.Render(resetScroll)
             btn:ClearAllPoints()
             btn:SetPoint("TOPLEFT", 8, -y)
             btn:SetWidth(CONTENT_WIDTH - 8)
+            btn.insightIcon:Hide()
+            btn.label:SetPoint("RIGHT", -6, 0)
 
             if item.unlocked then
                 local subPrefix = isOpen and "- " or "+ "
@@ -1262,11 +1481,12 @@ function LorePanel.Render(resetScroll)
 
         if bundle.named then
             local metaText = bundle.mobKills > 0 and ("Recorded kills: " .. bundle.mobKills) or nil
+            local namedInsightCtx = BuildNamedInsightContext(bundle, currentView.npcID)
             PlaceHeader(bundle.named.name, bundle.named.subtitle, metaText, false)
             PlaceFacts(bundle.named.facts)
             PlaceRichText(bundle.named.summary)
-            PlaceAbilities("npc:" .. tostring(currentView.npcID), bundle.namedAbilities, bundle.namedAbilitiesObserved, bundle.namedAbilitiesTotal)
-            PlaceSections("npc:" .. tostring(currentView.npcID), bundle.namedSections)
+            PlaceAbilities("npc:" .. tostring(currentView.npcID), bundle.namedAbilities, bundle.namedAbilitiesObserved, bundle.namedAbilitiesTotal, namedInsightCtx)
+            PlaceSections("npc:" .. tostring(currentView.npcID), bundle.namedSections, namedInsightCtx)
             AddSource(bundle.named.source)
         end
 
@@ -1314,7 +1534,7 @@ function LorePanel.Render(resetScroll)
 
     else
         -- Default: selected mob from List.lua
-        local bundle = NS.LoreEngine.ResolveMobLore(currentView.npcID, currentView.filterParent, currentView.filterZone)
+        local bundle = NS.LoreEngine.ResolveMobLore(currentView.npcID, currentView.filterParent, currentView.filterZone, currentView.isInstance)
         if not bundle.hasAnyLore then
             local mobName = bundle.mobData and bundle.mobData.name or "Unknown Creature"
             local zoneHint = currentView.filterZone
@@ -1340,11 +1560,12 @@ function LorePanel.Render(resetScroll)
         end
 
         if bundle.named then
+            local namedInsightCtx = BuildNamedInsightContext(bundle, currentView.npcID)
             PlaceHeader(bundle.named.name, bundle.named.subtitle, nil, false)
             PlaceFacts(bundle.named.facts)
             PlaceRichText(bundle.named.summary)
-            PlaceAbilities("npc:" .. tostring(currentView.npcID), bundle.namedAbilities, bundle.namedAbilitiesObserved, bundle.namedAbilitiesTotal)
-            PlaceSections("npc:" .. tostring(currentView.npcID), bundle.namedSections)
+            PlaceAbilities("npc:" .. tostring(currentView.npcID), bundle.namedAbilities, bundle.namedAbilitiesObserved, bundle.namedAbilitiesTotal, namedInsightCtx)
+            PlaceSections("npc:" .. tostring(currentView.npcID), bundle.namedSections, namedInsightCtx)
             AddSource(bundle.named.source)
         end
 

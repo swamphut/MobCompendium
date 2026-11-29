@@ -10,7 +10,7 @@ Constants.lua
 Settings.lua
 Lore\Registry.lua
 Lore\Species.lua
-Lore\NamedMobs.lua
+Lore\Zones\Zones.xml
 Lore\LoreEngine.lua
 UI\LootList.lua
 UI\SpellList.lua

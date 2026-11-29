@@ -487,7 +487,9 @@ function NS.UI.List.Update()
                                     end
 
                                     if not hierarchy[pKey].zones[zKey] then
-                                        hierarchy[pKey].zones[zKey] = { mobs = {}, seen = {} }
+                                        hierarchy[pKey].zones[zKey] = { mobs = {}, seen = {}, sampleMapID = encounter.mapID }
+                                    elseif not hierarchy[pKey].zones[zKey].sampleMapID and encounter.mapID then
+                                        hierarchy[pKey].zones[zKey].sampleMapID = encounter.mapID
                                     end
 
                                     -- A mob can exist across multiple sub-maps that share a display name;
@@ -567,7 +569,8 @@ function NS.UI.List.Update()
             type = "PARENT",
             name = pKey .. " (" .. parentTotal .. ")",
             key = pKey,
-            instType = parentData.type
+            instType = parentData.type,
+            isInstance = wantInstances
         })
 
         -- Force-expand matching branches during an active search so results are never hidden inside collapsed folders.
@@ -580,7 +583,11 @@ function NS.UI.List.Update()
                 table.insert(displayList, {
                     type = "ZONE",
                     name = zKey .. " (" .. count .. ")",
-                    key = uniqueZKey
+                    key = uniqueZKey,
+                    parentKey = pKey,
+                    rawZone = zKey,
+                    sampleMapID = zData.sampleMapID,
+                    isInstance = wantInstances
                 })
 
                 if isSearching or expandedSubZones[uniqueZKey] then
@@ -621,6 +628,28 @@ function NS.UI.List.Update()
         end
     end
 
+    local function ShowFieldInsightTooltip(anchor, info)
+        if not info or not info.zoneKey then
+            return
+        end
+        GameTooltip:SetOwner(anchor, "ANCHOR_RIGHT")
+        GameTooltip:SetText("Field Insights — " .. (info.displayName or "Zone"), 0.35, 0.92, 0.78)
+        GameTooltip:AddLine(
+            string.format("Available Charges: %d / %d", info.charges or 0, info.maxCharges or 3),
+            1, 0.85, 0.35
+        )
+        if (info.charges or 0) >= (info.maxCharges or 3) then
+            GameTooltip:AddLine("Maximum charges stored. Spend a charge to resume earning.", 0.75, 0.85, 0.85, true)
+        else
+            GameTooltip:AddLine(
+                string.format("Progress to next charge: %d / %d combat kills", info.progress or 0, info.killsPerCharge or 20),
+                0.85, 0.85, 0.85, true
+            )
+        end
+        GameTooltip:AddLine("Shift+Click a locked creature ability in the Lore tab to spend 1 charge.", 0.62, 0.62, 0.68, true)
+        GameTooltip:Show()
+    end
+
     local heightAccumulator = 0
     local itemSpacing = 1
 
@@ -632,9 +661,73 @@ function NS.UI.List.Update()
             btn.icon:SetSize(14, 14)
             btn.text = btn:CreateFontString(nil, "OVERLAY", "GameFontNormal")
             btn.text:SetJustifyH("LEFT")
+            btn.text:SetWordWrap(false)
             btn.highlight = btn:CreateTexture(nil, "HIGHLIGHT")
             btn.highlight:SetAllPoints(btn)
             btn.highlight:SetColorTexture(1, 1, 1, 0.1)
+
+            btn.starBtn = CreateFrame("Button", nil, btn)
+            btn.starBtn:SetSize(14, 14)
+            btn.starBtn:SetPoint("RIGHT", btn, "RIGHT", -3, 0)
+            btn.starBtn:Hide()
+            btn.star = btn.starBtn:CreateTexture(nil, "ARTWORK")
+            btn.star:SetAllPoints()
+            if btn.star.SetAtlas and C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo("PetJournal-FavoritesIcon") then
+                btn.star:SetAtlas("PetJournal-FavoritesIcon", false)
+            else
+                btn.star:SetTexture("Interface\\COMMON\\ReputationStar")
+                btn.star:SetTexCoord(0, 0.5, 0, 0.5)
+            end
+            btn.starBtn:SetScript("OnClick", function(self)
+                local parentBtn = self:GetParent()
+                if parentBtn and parentBtn:GetScript("OnClick") then
+                    parentBtn:GetScript("OnClick")(parentBtn)
+                end
+            end)
+            btn.starBtn:SetScript("OnEnter", function(self)
+                GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                if self.status == "complete" then
+                    GameTooltip:SetText("Creature Fully Mastered", 0.671, 0.455, 0) -- #AB7400
+                    GameTooltip:AddLine("All abilities, notes, and species lore for this creature are unlocked.", 0.85, 0.85, 0.85, true)
+                elseif self.status == "mob_complete" then
+                    GameTooltip:SetText("Creature Mastered", 0.78, 0.88, 1)
+                    GameTooltip:AddLine("All abilities and notes for this creature are unlocked. Its species lore still has undiscovered entries.", 0.85, 0.85, 0.85, true)
+                end
+                GameTooltip:Show()
+            end)
+            btn.starBtn:SetScript("OnLeave", function()
+                GameTooltip:Hide()
+            end)
+
+            btn.insightBtn = CreateFrame("Button", nil, btn)
+            btn.insightBtn:SetSize(30, 16)
+            btn.insightBtn:SetPoint("RIGHT", btn, "RIGHT", -2, 0)
+            btn.insightBtn:Hide()
+            btn.insightIcon = btn.insightBtn:CreateTexture(nil, "ARTWORK")
+            btn.insightIcon:SetSize(12, 12)
+            btn.insightIcon:SetPoint("LEFT", btn.insightBtn, "LEFT", 0, 0)
+            if btn.insightIcon.SetAtlas and C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo("common-search-magnifyingglass") then
+                btn.insightIcon:SetAtlas("common-search-magnifyingglass", false)
+            else
+                btn.insightIcon:SetTexture("Interface\\Common\\UI-Searchbox-Icon")
+            end
+            btn.insightIcon:SetVertexColor(0.35, 0.95, 0.80, 1)
+            btn.insightCount = btn.insightBtn:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+            btn.insightCount:SetPoint("LEFT", btn.insightIcon, "RIGHT", 2, 0)
+            btn.insightCount:SetTextColor(0.35, 0.95, 0.80)
+            btn.insightBtn:SetScript("OnClick", function(self)
+                local parentBtn = self:GetParent()
+                if parentBtn and parentBtn:GetScript("OnClick") then
+                    parentBtn:GetScript("OnClick")(parentBtn)
+                end
+            end)
+            btn.insightBtn:SetScript("OnEnter", function(self)
+                ShowFieldInsightTooltip(self, self.insightInfo)
+            end)
+            btn.insightBtn:SetScript("OnLeave", function()
+                GameTooltip:Hide()
+            end)
+
             buttons[i] = btn
         end
 
@@ -647,10 +740,40 @@ function NS.UI.List.Update()
             btn:Show()
             btn:SetPoint("TOPLEFT", 0, -heightAccumulator)
             btn:SetWidth(240)
+            btn.text:ClearAllPoints()
+            btn.starBtn:Hide()
+            btn.starBtn.status = nil
+            btn.insightBtn:Hide()
+            btn.insightBtn.insightInfo = nil
+            btn:SetScript("OnEnter", nil)
+            btn:SetScript("OnLeave", nil)
 
             if item.type == "PARENT" then
                 local zConfig = NS.ZONE_ICONS[item.instType or "none"] or NS.ZONE_ICONS["none"]
                 local iconSize = zConfig.size or 14
+
+                local parentInsightInfo = nil
+                local showParentInsight = false
+                if item.isInstance and NS.LoreEngine and NS.LoreEngine.ResolveInsightZone then
+                    local zKey, zDisplay = NS.LoreEngine.ResolveInsightZone(nil, nil, item.key, true)
+                    if zKey then
+                        parentInsightInfo = NS.LoreEngine.GetFieldInsightInfo(zKey, zDisplay)
+                        if parentInsightInfo then
+                            local charges = parentInsightInfo.charges or 0
+                            showParentInsight = true
+                            btn.insightBtn.insightInfo = parentInsightInfo
+                            btn.insightCount:SetText(tostring(charges))
+                            if charges > 0 then
+                                btn.insightIcon:SetVertexColor(0.35, 0.95, 0.80, 1)
+                                btn.insightCount:SetTextColor(0.35, 0.95, 0.80)
+                            else
+                                btn.insightIcon:SetVertexColor(0.55, 0.55, 0.62, 0.75)
+                                btn.insightCount:SetTextColor(0.55, 0.55, 0.62)
+                            end
+                            btn.insightBtn:Show()
+                        end
+                    end
+                end
 
                 btn:SetHeight(24)
                 btn.icon:SetSize(iconSize, iconSize)
@@ -661,9 +784,19 @@ function NS.UI.List.Update()
                 btn.icon:SetVertexColor(unpack(zConfig.color))
 
                 btn.text:SetPoint("LEFT", 25, 0)
+                btn.text:SetPoint("RIGHT", btn, "RIGHT", showParentInsight and -34 or -4, 0)
                 btn.text:SetFontObject("GameFontNormal")
                 btn.text:SetText(item.name)
                 btn.text:SetTextColor(1.0, 0.6, 0.0, 1)
+
+                if parentInsightInfo then
+                    btn:SetScript("OnEnter", function(self)
+                        ShowFieldInsightTooltip(self, parentInsightInfo)
+                    end)
+                    btn:SetScript("OnLeave", function()
+                        GameTooltip:Hide()
+                    end)
+                end
 
                 btn:SetScript("OnClick", function()
                     if not isSearching then
@@ -674,13 +807,46 @@ function NS.UI.List.Update()
                 end)
 
             elseif item.type == "ZONE" then
+                local zoneInsightInfo = nil
+                local showZoneInsight = false
+                if not item.isInstance and NS.LoreEngine and NS.LoreEngine.ResolveInsightZone then
+                    local zKey, zDisplay = NS.LoreEngine.ResolveInsightZone(item.sampleMapID, item.rawZone, item.parentKey, false)
+                    if zKey then
+                        zoneInsightInfo = NS.LoreEngine.GetFieldInsightInfo(zKey, zDisplay)
+                        if zoneInsightInfo then
+                            local charges = zoneInsightInfo.charges or 0
+                            showZoneInsight = true
+                            btn.insightBtn.insightInfo = zoneInsightInfo
+                            btn.insightCount:SetText(tostring(charges))
+                            if charges > 0 then
+                                btn.insightIcon:SetVertexColor(0.35, 0.95, 0.80, 1)
+                                btn.insightCount:SetTextColor(0.35, 0.95, 0.80)
+                            else
+                                btn.insightIcon:SetVertexColor(0.55, 0.55, 0.62, 0.75)
+                                btn.insightCount:SetTextColor(0.55, 0.55, 0.62)
+                            end
+                            btn.insightBtn:Show()
+                        end
+                    end
+                end
+
                 btn:SetHeight(22)
                 btn.icon:Hide()
 
                 btn.text:SetPoint("LEFT", 20, 0)
+                btn.text:SetPoint("RIGHT", btn, "RIGHT", showZoneInsight and -34 or -4, 0)
                 btn.text:SetFontObject("GameFontNormal")
                 btn.text:SetText(item.name)
                 btn.text:SetTextColor(1.0, 0.82, 0.0, 1)
+
+                if zoneInsightInfo then
+                    btn:SetScript("OnEnter", function(self)
+                        ShowFieldInsightTooltip(self, zoneInsightInfo)
+                    end)
+                    btn:SetScript("OnLeave", function()
+                        GameTooltip:Hide()
+                    end)
+                end
 
                 btn:SetScript("OnClick", function()
                     if not isSearching then
@@ -704,7 +870,25 @@ function NS.UI.List.Update()
                     end
                 end
 
+                local completionStatus = NS.LoreEngine and NS.LoreEngine.GetMobCompletionStatus
+                    and NS.LoreEngine.GetMobCompletionStatus(item.id, item.groupParent, item.groupZone)
+                    or "none"
+
+                local showStar = (completionStatus == "complete" or completionStatus == "mob_complete")
+                if showStar then
+                    btn.starBtn.status = completionStatus
+                    if completionStatus == "complete" then
+                        btn.star:SetDesaturated(false)
+                        btn.star:SetVertexColor(1, 0.84, 0.15, 1)
+                    else
+                        btn.star:SetDesaturated(true)
+                        btn.star:SetVertexColor(0.75, 0.85, 0.96, 0.85)
+                    end
+                    btn.starBtn:Show()
+                end
+
                 btn.text:SetPoint("LEFT", 50, 0)
+                btn.text:SetPoint("RIGHT", btn, "RIGHT", showStar and -20 or -4, 0)
                 btn.text:SetFontObject("GameFontHighlightSmall")
                 btn.text:SetText(item.name)
 

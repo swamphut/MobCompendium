@@ -1,0 +1,561 @@
+#!/usr/bin/env node
+/**
+ * MobCompendium Batch Zone Fetcher
+ *
+ * Fetches all combat/critter NPCs for a Warcraft Wiki zone category
+ * (e.g. "Category:Wandering Isle mobs") in polite MediaWiki API batches,
+ * adds missing entries to Lore/Zones/<Zone>.lua (auto-registered in
+ * Lore/Zones/Zones.xml) without overwriting existing hand-edited entries,
+ * and automatically fetches any missing Species into Lore/Species.lua.
+ *
+ * Output is spoiler-free by default (prints counts only). Pass --verbose to
+ * print individual creature and species names.
+ *
+ * Usage:
+ *   node tools/fetch-zone.mjs "Wandering Isle"
+ *   node tools/fetch-zone.mjs "The Wandering Isle" --dry-run
+ *   node tools/fetch-zone.mjs "Jade Forest" --no-species
+ *   node tools/fetch-zone.mjs "Wandering Isle" --overwrite --verbose
+ *   node tools/fetch-zone.mjs --category "Wandering Isle mobs"
+ *
+ * All adapted text from Warcraft Wiki is licensed under CC BY-SA 4.0.
+ */
+
+import path from "node:path";
+import {
+    API_URL,
+    USER_AGENT,
+    ROOT_DIR,
+    SPECIES_FILE,
+    ZONES_XML_FILE,
+    FILE_HEADERS,
+    slugify,
+    normalizeZoneLabel,
+    getZoneFilePath,
+    makeZoneFileHeader,
+    ensureZoneRegisteredInXml,
+    parseArticle,
+    generateSpeciesLua,
+    generateNamedMobLua,
+    upsertEntryBlock,
+    mergeSpeciesAliases,
+    speciesExistsInFile,
+    findNamedMobInZones,
+} from "./fetch-wiki.mjs";
+
+const BATCH_SIZE = 20;
+const BATCH_DELAY_MS = 350;
+
+const SKIP_MOB_CATEGORY_RE =
+    /removed from world of warcraft|removed npc|unimplemented|unused|in beta|in alpha|ptr only|warcraft iii|hearthstone/i;
+
+const INVALID_SPECIES_NAMES = new Set([
+    "unknown",
+    "uncategorized",
+    "none",
+    "various",
+    "n/a",
+    "not specified",
+    "other",
+]);
+
+function sleep(ms) {
+    return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function parseArgs(argv) {
+    const opts = {
+        zone: null,
+        category: null,
+        overwrite: false,
+        dryRun: false,
+        noSpecies: false,
+        verbose: false,
+        includeTrivia: false,
+        includeAllSections: false,
+    };
+
+    for (let i = 0; i < argv.length; i++) {
+        const arg = argv[i];
+        if ((arg === "--category" || arg === "-c") && argv[i + 1]) {
+            opts.category = argv[++i];
+        } else if (arg === "--overwrite") {
+            opts.overwrite = true;
+        } else if (arg === "--dry-run") {
+            opts.dryRun = true;
+        } else if (arg === "--no-species") {
+            opts.noSpecies = true;
+        } else if (arg === "--verbose" || arg === "-v") {
+            opts.verbose = true;
+        } else if (arg === "--include-trivia") {
+            opts.includeTrivia = true;
+        } else if (arg === "--all-sections") {
+            opts.includeAllSections = true;
+        } else if (arg === "-h" || arg === "--help") {
+            printHelp();
+            process.exit(0);
+        } else if (!arg.startsWith("-") && !opts.zone) {
+            opts.zone = arg;
+        }
+    }
+
+    if (!opts.zone && !opts.category) {
+        printHelp();
+        process.exit(1);
+    }
+    return opts;
+}
+
+function printHelp() {
+    console.log(`
+MobCompendium Batch Zone Fetcher
+
+Usage:
+  node tools/fetch-zone.mjs "<Zone Name>" [options]
+  node tools/fetch-zone.mjs --category "<Category Name>" [options]
+
+Options:
+  --category, -c <name>  Fetch an exact Warcraft Wiki category (without "Category:" prefix)
+  --no-species           Skip auto-fetching missing Species referenced by the zone's mobs
+  --overwrite            Replace existing entries instead of preserving them
+  --dry-run              Preview counts without modifying Lore/Zones/*.lua or Lore/Species.lua
+  --verbose, -v          Print individual mob and species names (may contain zone spoilers!)
+  --include-trivia       Include "Notes and trivia" sections
+  --all-sections         Keep sections normally skipped
+  -h, --help             Show this help message
+`);
+}
+
+async function apiQuery(paramsObj) {
+    const params = new URLSearchParams({
+        action: "query",
+        format: "json",
+        formatversion: "2",
+        ...paramsObj,
+    });
+    const res = await fetch(`${API_URL}?${params.toString()}`, {
+        headers: { "User-Agent": USER_AGENT },
+    });
+    if (!res.ok) {
+        throw new Error(`HTTP ${res.status} querying warcraft.wiki.gg`);
+    }
+    return res.json();
+}
+
+async function fetchCategoryMembers(categoryName) {
+    const cleanCat = categoryName.replace(/^Category:/i, "").trim();
+    const titles = [];
+    let cmcontinue = null;
+
+    do {
+        const params = {
+            list: "categorymembers",
+            cmtitle: `Category:${cleanCat}`,
+            cmnamespace: "0",
+            cmlimit: "500",
+        };
+        if (cmcontinue) {
+            params.cmcontinue = cmcontinue;
+        }
+        const data = await apiQuery(params);
+        const members = data?.query?.categorymembers || [];
+        for (const m of members) {
+            if (m.title) titles.push(m.title);
+        }
+        cmcontinue = data?.continue?.cmcontinue || null;
+        if (cmcontinue) {
+            await sleep(BATCH_DELAY_MS);
+        }
+    } while (cmcontinue);
+
+    return titles;
+}
+
+async function resolveZoneCategories(opts) {
+    if (opts.category) {
+        const cleanCat = opts.category.replace(/^Category:/i, "").trim();
+        const members = await fetchCategoryMembers(cleanCat);
+        return {
+            zoneLabel: normalizeZoneLabel(cleanCat),
+            usedCategories: [cleanCat],
+            titles: members,
+        };
+    }
+
+    const raw = opts.zone.trim();
+    const strippedThe = raw.replace(/^the\s+/i, "").trim();
+    const withThe = /^the\s+/i.test(raw) ? raw : `The ${raw}`;
+
+    const baseCandidates = [];
+    const seen = new Set();
+    for (const c of [raw, strippedThe, withThe]) {
+        const key = c.toLowerCase();
+        if (c && !seen.has(key)) {
+            seen.add(key);
+            baseCandidates.push(c);
+        }
+    }
+
+    const usedCategories = [];
+    const allTitles = [];
+    const seenTitles = new Set();
+
+    // Find primary "<Zone> mobs" category
+    let matchedBase = null;
+    for (const base of baseCandidates) {
+        const catName = /mobs$/i.test(base) ? base : `${base} mobs`;
+        const members = await fetchCategoryMembers(catName);
+        if (members.length > 0) {
+            matchedBase = base.replace(/\s+mobs$/i, "");
+            usedCategories.push(catName);
+            for (const t of members) {
+                if (!seenTitles.has(t)) {
+                    seenTitles.add(t);
+                    allTitles.push(t);
+                }
+            }
+            break;
+        }
+        await sleep(150);
+    }
+
+    // Optionally check "<Zone> critters" too if it exists
+    if (matchedBase) {
+        const critterCat = `${matchedBase} critters`;
+        const critterMembers = await fetchCategoryMembers(critterCat);
+        if (critterMembers.length > 0) {
+            usedCategories.push(critterCat);
+            for (const t of critterMembers) {
+                if (!seenTitles.has(t)) {
+                    seenTitles.add(t);
+                    allTitles.push(t);
+                }
+            }
+        }
+    }
+
+    return {
+        zoneLabel: normalizeZoneLabel(matchedBase || opts.zone),
+        usedCategories,
+        titles: allTitles,
+    };
+}
+
+/**
+ * Fetches multiple Warcraft Wiki pages in chunks of BATCH_SIZE, resolving redirects
+ * and collecting full categories & latest wikitext revisions.
+ */
+async function fetchPagesBatch(titles) {
+    const pagesByFinalTitle = new Map();
+    const requestToFinal = new Map();
+
+    for (let i = 0; i < titles.length; i += BATCH_SIZE) {
+        const chunk = titles.slice(i, i + BATCH_SIZE);
+        const data = await apiQuery({
+            prop: "revisions|categories",
+            rvprop: "content",
+            rvslots: "main",
+            cllimit: "500",
+            redirects: "1",
+            titles: chunk.join("|"),
+        });
+
+        const normMap = new Map();
+        for (const n of data?.query?.normalized || []) {
+            normMap.set(n.from, n.to);
+        }
+        const redirMap = new Map();
+        for (const r of data?.query?.redirects || []) {
+            redirMap.set(r.from, r.to);
+        }
+
+        for (const reqTitle of chunk) {
+            let cur = normMap.get(reqTitle) || reqTitle;
+            let guard = 0;
+            while (redirMap.has(cur) && guard++ < 5) {
+                cur = redirMap.get(cur);
+            }
+            requestToFinal.set(reqTitle, cur);
+        }
+
+        for (const p of data?.query?.pages || []) {
+            if (!p || p.missing) continue;
+            const content = p.revisions?.[0]?.slots?.main?.content || "";
+            const categories = (p.categories || []).map((c) => c.title.replace(/^Category:/, ""));
+            pagesByFinalTitle.set(p.title, {
+                title: p.title,
+                content,
+                categories,
+            });
+        }
+
+        if (i + BATCH_SIZE < titles.length) {
+            await sleep(BATCH_DELAY_MS);
+        }
+    }
+
+    return { pagesByFinalTitle, requestToFinal };
+}
+
+async function main() {
+    const opts = parseArgs(process.argv.slice(2));
+    const { zoneLabel, usedCategories, titles } = await resolveZoneCategories(opts);
+
+    if (titles.length === 0) {
+        console.error(
+            `No pages found for "${opts.category || opts.zone}". ` +
+            `Check the Warcraft Wiki category name (e.g. --category "Wandering Isle mobs").`
+        );
+        process.exit(1);
+    }
+
+    const zoneFilePath = getZoneFilePath(zoneLabel);
+    const zoneHeader = makeZoneFileHeader(zoneLabel);
+    const touchedZoneFiles = new Set();
+    const newlyRegisteredZones = [];
+
+    console.log(
+        `Fetching ${titles.length} articles from ${usedCategories.map((c) => `Category:${c}`).join(" + ")}...`
+    );
+
+    const { pagesByFinalTitle } = await fetchPagesBatch(titles);
+
+    const stats = {
+        mobsAdded: [],
+        mobsUpdated: [],
+        mobsSkippedExisting: [],
+        mobsSkippedNoId: [],
+        mobsSkippedRemoved: [],
+        speciesAdded: [],
+        speciesUpdated: [],
+        speciesAliased: [],
+        speciesSkipped: [],
+    };
+
+    // Track referenced species titles (keyed by requested slug -> { fetchTitle, slug })
+    const referencedSpecies = new Map();
+
+    for (const page of pagesByFinalTitle.values()) {
+        if (page.categories.some((c) => SKIP_MOB_CATEGORY_RE.test(c))) {
+            stats.mobsSkippedRemoved.push(page.title);
+            continue;
+        }
+
+        const parsed = parseArticle(page, {
+            title: page.title,
+            mode: "npc",
+            id: null,
+            speciesId: null,
+            zone: null,
+            includeTrivia: opts.includeTrivia,
+            includeAllSections: opts.includeAllSections,
+        });
+
+        if (!parsed.npcID && !parsed.hasNpcBox) {
+            stats.mobsSkippedNoId.push(page.title);
+            continue;
+        }
+
+        const entryKey = parsed.npcID != null ? String(parsed.npcID) : parsed.slug;
+        const label = `${parsed.title} (${parsed.npcID != null ? parsed.npcID : "name-keyed"})`;
+
+        // Collect referenced species even for already-existing mobs so missing species get backfilled too.
+        const rawSpeciesTitle = parsed.raceTarget || parsed.race;
+        if (rawSpeciesTitle) {
+            const spSlug = slugify(rawSpeciesTitle);
+            if (
+                spSlug &&
+                !INVALID_SPECIES_NAMES.has(rawSpeciesTitle.toLowerCase().trim()) &&
+                !referencedSpecies.has(spSlug)
+            ) {
+                referencedSpecies.set(spSlug, { fetchTitle: rawSpeciesTitle, slug: spSlug });
+            }
+        }
+
+        const existingFile = findNamedMobInZones(entryKey, parsed.title, zoneFilePath);
+        if (existingFile && !opts.overwrite) {
+            stats.mobsSkippedExisting.push(label);
+            continue;
+        }
+
+        const block = generateNamedMobLua(parsed, { speciesId: null });
+        if (opts.dryRun) {
+            (existingFile ? stats.mobsUpdated : stats.mobsAdded).push(label);
+        } else {
+            const destFile = existingFile || zoneFilePath;
+            const action = upsertEntryBlock(
+                destFile,
+                zoneHeader,
+                entryKey,
+                block,
+                opts.overwrite
+            );
+            touchedZoneFiles.add(destFile);
+            if (action === "updated") {
+                stats.mobsUpdated.push(label);
+            } else {
+                stats.mobsAdded.push(label);
+            }
+        }
+    }
+
+    if (!opts.dryRun) {
+        for (const zFile of touchedZoneFiles) {
+            if (ensureZoneRegisteredInXml(zFile)) {
+                newlyRegisteredZones.push(path.basename(zFile));
+            }
+        }
+    }
+
+    // Auto-fetch missing species referenced by the zone's mobs.
+    if (!opts.noSpecies && referencedSpecies.size > 0) {
+        const missingSpecies = [];
+        for (const info of referencedSpecies.values()) {
+            if (opts.overwrite || !speciesExistsInFile(SPECIES_FILE, info.slug)) {
+                missingSpecies.push(info);
+            }
+        }
+
+        if (missingSpecies.length > 0) {
+            console.log(`Checking ${missingSpecies.length} referenced species...`);
+            const fetchTitles = missingSpecies.map((s) => s.fetchTitle);
+            const { pagesByFinalTitle: spPages, requestToFinal } = await fetchPagesBatch(fetchTitles);
+
+            // Group requested slugs by their resolved canonical page title so redirects become aliases.
+            const aliasesByFinalTitle = new Map();
+            for (const info of missingSpecies) {
+                const finalTitle = requestToFinal.get(info.fetchTitle);
+                if (!finalTitle || !spPages.has(finalTitle)) {
+                    stats.speciesSkipped.push(`${info.fetchTitle} (page not found)`);
+                    continue;
+                }
+                if (!aliasesByFinalTitle.has(finalTitle)) {
+                    aliasesByFinalTitle.set(finalTitle, new Set());
+                }
+                const finalSlug = slugify(finalTitle);
+                if (info.slug && info.slug !== finalSlug) {
+                    aliasesByFinalTitle.get(finalTitle).add(info.slug);
+                }
+            }
+
+            for (const [finalTitle, aliasSet] of aliasesByFinalTitle.entries()) {
+                const page = spPages.get(finalTitle);
+                const parsed = parseArticle(page, {
+                    title: finalTitle,
+                    mode: "auto",
+                    id: null,
+                    speciesId: null,
+                    zone: null,
+                    includeTrivia: opts.includeTrivia,
+                    includeAllSections: opts.includeAllSections,
+                });
+
+                // Skip if the linked race page turned out to be an individual NPC page instead of a species.
+                if (parsed.mode === "npc") {
+                    stats.speciesSkipped.push(`${finalTitle} (NPC page, not a species)`);
+                    continue;
+                }
+
+                const extraAliases = Array.from(aliasSet);
+                const mergedAliases = Array.from(new Set([...(parsed.aliases || []), ...extraAliases]));
+                parsed.aliases = mergedAliases;
+
+                const entryKey = parsed.slug;
+                const alreadyExists = speciesExistsInFile(SPECIES_FILE, entryKey);
+
+                if (alreadyExists && !opts.overwrite) {
+                    if (mergedAliases.length > 0) {
+                        if (opts.dryRun) {
+                            stats.speciesAliased.push(`${parsed.title} (+${mergedAliases.join(", ")})`);
+                        } else {
+                            const merged = mergeSpeciesAliases(SPECIES_FILE, entryKey, mergedAliases);
+                            if (merged && merged.added.length > 0) {
+                                stats.speciesAliased.push(`${parsed.title} (+${merged.added.join(", ")})`);
+                            }
+                        }
+                    }
+                    continue;
+                }
+
+                const block = generateSpeciesLua(parsed);
+                if (opts.dryRun) {
+                    (alreadyExists ? stats.speciesUpdated : stats.speciesAdded).push(
+                        `${parsed.title} ('${entryKey}')`
+                    );
+                } else {
+                    const action = upsertEntryBlock(
+                        SPECIES_FILE,
+                        FILE_HEADERS.species,
+                        entryKey,
+                        block,
+                        opts.overwrite
+                    );
+                    if (action === "updated") {
+                        stats.speciesUpdated.push(`${parsed.title} ('${entryKey}')`);
+                    } else {
+                        stats.speciesAdded.push(`${parsed.title} ('${entryKey}')`);
+                    }
+                }
+            }
+        }
+    }
+
+    const prefix = opts.dryRun ? "[DRY RUN] " : "";
+    console.log("");
+    console.log(`${prefix}Zone Fetch Summary (${usedCategories.join(" + ")})`);
+    console.log(`  Mobs added:            ${stats.mobsAdded.length}`);
+    if (stats.mobsUpdated.length > 0) {
+        console.log(`  Mobs updated:          ${stats.mobsUpdated.length}`);
+    }
+    console.log(`  Mobs already existed:  ${stats.mobsSkippedExisting.length} (preserved)`);
+    if (stats.mobsSkippedNoId.length > 0) {
+        console.log(`  Skipped (non-NPC):     ${stats.mobsSkippedNoId.length}`);
+    }
+    if (stats.mobsSkippedRemoved.length > 0) {
+        console.log(`  Skipped (removed/ptr): ${stats.mobsSkippedRemoved.length}`);
+    }
+    if (!opts.noSpecies) {
+        console.log(`  Species added:         ${stats.speciesAdded.length}`);
+        if (stats.speciesUpdated.length > 0) {
+            console.log(`  Species updated:       ${stats.speciesUpdated.length}`);
+        }
+        if (stats.speciesAliased.length > 0) {
+            console.log(`  Species aliased:       ${stats.speciesAliased.length}`);
+        }
+        if (stats.speciesSkipped.length > 0) {
+            console.log(`  Species skipped:       ${stats.speciesSkipped.length}`);
+        }
+    }
+    console.log(
+        `  Files: ${path.relative(ROOT_DIR, zoneFilePath)}, ${path.relative(ROOT_DIR, SPECIES_FILE)}`
+    );
+    if (newlyRegisteredZones.length > 0) {
+        console.log(
+            `  Manifest: Registered ${newlyRegisteredZones.join(", ")} in ${path.relative(ROOT_DIR, ZONES_XML_FILE)} (restart WoW once to load new zone files).`
+        );
+    }
+    if (!opts.verbose) {
+        console.log(`  (Names hidden to keep your playthrough spoiler-free. Pass --verbose to list them.)`);
+    } else {
+        const dump = (label, arr) => {
+            if (arr.length > 0) {
+                console.log(`\n${label} (${arr.length}):`);
+                for (const item of arr) console.log(`  - ${item}`);
+            }
+        };
+        dump("Mobs added", stats.mobsAdded);
+        dump("Mobs updated", stats.mobsUpdated);
+        dump("Mobs already existed", stats.mobsSkippedExisting);
+        dump("Skipped (non-NPC)", stats.mobsSkippedNoId);
+        dump("Skipped (removed/ptr)", stats.mobsSkippedRemoved);
+        dump("Species added", stats.speciesAdded);
+        dump("Species updated", stats.speciesUpdated);
+        dump("Species aliased", stats.speciesAliased);
+        dump("Species skipped", stats.speciesSkipped);
+    }
+}
+
+main().catch((err) => {
+    console.error("Error:", err.message);
+    process.exit(1);
+});

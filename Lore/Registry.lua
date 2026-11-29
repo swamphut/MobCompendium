@@ -1,6 +1,6 @@
 local _, NS = ...
 
--- Central lore registry populated by Lore/Species.lua and Lore/NamedMobs.lua.
+-- Central lore registry populated by Lore/Species.lua and Lore/Zones/*.lua.
 -- Separating registration from lookup logic allows lore data files to stay clean,
 -- human-editable, and reloadable with /reload.
 NS.Lore = NS.Lore or {}
@@ -94,13 +94,16 @@ function NS.RegisterSpecies(id, data)
     end
 end
 
-function NS.RegisterNamedMob(npcID, data)
-    if type(npcID) ~= "number" or type(data) ~= "table" then
+function NS.RegisterNamedMob(idOrKey, data)
+    local idType = type(idOrKey)
+    if (idType ~= "number" and (idType ~= "string" or idOrKey == "")) or type(data) ~= "table" then
         return
     end
     NormalizeEntryText(data)
-    data.npcID = npcID
-    NS.Lore.NamedMobs[npcID] = data
+    local key = (idType == "string") and idOrKey:lower() or idOrKey
+    data.key = key
+    data.npcID = (idType == "number") and idOrKey or nil
+    NS.Lore.NamedMobs[key] = data
 
     if type(data.aliasIDs) == "table" then
         for _, aliasID in ipairs(data.aliasIDs) do
@@ -111,12 +114,12 @@ function NS.RegisterNamedMob(npcID, data)
     end
 
     if type(data.name) == "string" and data.name ~= "" then
-        local key = data.name:lower()
-        NS.Lore.NamedMobsByName[key] = NS.Lore.NamedMobsByName[key] or {}
-        local list = NS.Lore.NamedMobsByName[key]
+        local nameKey = data.name:lower()
+        NS.Lore.NamedMobsByName[nameKey] = NS.Lore.NamedMobsByName[nameKey] or {}
+        local list = NS.Lore.NamedMobsByName[nameKey]
         local replaced = false
         for i, existing in ipairs(list) do
-            if existing.npcID == npcID then
+            if existing.key == key then
                 list[i] = data
                 replaced = true
                 break

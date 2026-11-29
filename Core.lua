@@ -16,7 +16,12 @@ local pendingNpcSpells = {}    -- [npcID] = { spells, time }; holds post-combat 
 local pendingCreatureToast = {} -- [npcID] = true; defers discovery toast if mob was first logged as "Unknown (Looted)"
 local aliasToCanonical = {}    -- [cloneNpcID] = canonicalNpcID; merges same-name/rank/zone Blizzard clone IDs
 local preCombatPlayerDebuffs = {} -- [spellID] = true; debuffs already on player before combat so prior fights never leak
-local lastProcessedDMSessionID = nil
+local lastProcessedDMState = {
+    sessionID = nil,
+    totalsBySpell = {},
+    rowsBySpell = {},
+}
+local lastHarvestedFoughtIDs = {} -- [npcID] = true; last combat segment's canonical enemies (for /mobcdm diagnostics)
 
 local inCombat = false
 local lastPlayerActionTime = 0
@@ -157,6 +162,14 @@ NS.RegisterSlashCommand({
         MobCompendiumDB = { dbVersion = NS.DB_VERSION }
         aliasToCanonical = {}
         NS.InitSettings()
+        if NS.LoreEngine then
+            if NS.LoreEngine.InvalidateCache then
+                NS.LoreEngine.InvalidateCache()
+            end
+            if NS.LoreEngine.EnsureFieldInsightsInitialized then
+                NS.LoreEngine.EnsureFieldInsightsInitialized()
+            end
+        end
         NS.ResetUI()
         if NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
             NS.UI.Toast.Clear()
@@ -197,7 +210,32 @@ NS.RegisterSlashCommand({
             return tostring(v)
         end
         local pGUID = UnitGUID("player")
-        print("|cff00ffff[MobC DM]|r Checking Current DamageTaken for player out-of-combat...")
+        local curSid = nil
+        if C_DamageMeter.GetAvailableCombatSessions then
+            local sOk, sessions = pcall(C_DamageMeter.GetAvailableCombatSessions)
+            if sOk and type(sessions) == "table" then
+                for _, s in ipairs(sessions) do
+                    if s and NS.IsSafe(s.sessionID) and type(s.sessionID) == "number" then
+                        if not curSid or s.sessionID > curSid then
+                            curSid = s.sessionID
+                        end
+                    end
+                end
+            end
+        end
+        local foughtParts = {}
+        for cid, _ in pairs(lastHarvestedFoughtIDs) do
+            local entry = MobCompendiumDB and MobCompendiumDB[cid]
+            local meta = npcMetaCache[cid]
+            local label = (entry and entry.name) or (meta and meta.name) or "?"
+            table.insert(foughtParts, tostring(cid) .. " (" .. label .. ")")
+        end
+        print(string.format(
+            "|cff00ffff[MobC DM]|r sessionID=%s (lastProcessed=%s) lastFought=[%s]",
+            tostring(curSid),
+            tostring(lastProcessedDMState.sessionID),
+            table.concat(foughtParts, ", ")
+        ))
         local ok, src = pcall(
             C_DamageMeter.GetCombatSessionSourceFromType,
             Enum.DamageMeterSessionType.Current,
@@ -392,6 +430,26 @@ local function MergeEntryInto(sourceID, targetID)
         end
     end
 
+    if type(src.insightUnlocks) == "table" then
+        dst.insightUnlocks = dst.insightUnlocks or {}
+        if type(src.insightUnlocks.abilities) == "table" then
+            dst.insightUnlocks.abilities = dst.insightUnlocks.abilities or {}
+            for k, v in pairs(src.insightUnlocks.abilities) do
+                if v then
+                    dst.insightUnlocks.abilities[k] = true
+                end
+            end
+        end
+        if type(src.insightUnlocks.sections) == "table" then
+            dst.insightUnlocks.sections = dst.insightUnlocks.sections or {}
+            for k, v in pairs(src.insightUnlocks.sections) do
+                if v then
+                    dst.insightUnlocks.sections[k] = true
+                end
+            end
+        end
+    end
+
     dst.aliasIDs = dst.aliasIDs or {}
     dst.aliasIDs[sourceID] = true
     if type(src.aliasIDs) == "table" then
@@ -420,8 +478,14 @@ local function MergeEntryInto(sourceID, targetID)
                 if not dstEnc.type and srcEnc.type then
                     dstEnc.type = srcEnc.type
                 end
+                if not dstEnc.mapID and srcEnc.mapID then
+                    dstEnc.mapID = srcEnc.mapID
+                end
                 if srcEnc.lastTime and (not dstEnc.lastTime or srcEnc.lastTime >= dstEnc.lastTime) then
                     dstEnc.lastTime = srcEnc.lastTime
+                    if srcEnc.mapID then
+                        dstEnc.mapID = srcEnc.mapID
+                    end
                     if srcEnc.lastX and srcEnc.lastY then
                         dstEnc.lastX = srcEnc.lastX
                         dstEnc.lastY = srcEnc.lastY
@@ -511,7 +575,7 @@ local function EntriesOverlapZoneAndRank(entryA, entryB)
 end
 
 -- Merges any pre-existing duplicate same-name/rank/zone entries in SavedVariables on load,
--- preferring IDs directly registered in Lore/NamedMobs.lua as the canonical entry.
+-- preferring IDs directly registered in Lore/Zones/*.lua as the canonical entry.
 local function DeduplicateExistingEntries()
     if not MobCompendiumDB then
         return
@@ -533,7 +597,7 @@ local function DeduplicateExistingEntries()
     for _, idList in pairs(byName) do
         if #idList > 1 then
             -- Sort so preferred canonical winners come first:
-            --   1. Direct entry in Lore/NamedMobs.lua
+            --   1. Direct entry in Lore/Zones/*.lua
             --   2. Higher total kills
             --   3. Lower npcID
             table.sort(idList, function(a, b)
@@ -842,11 +906,54 @@ local function ScanPostCombatPlayerDebuffs(foughtNpcs)
     end
 end
 
+local function BuildDamageMeterSnapshot(combatSpells)
+    local totalsBySpell = {}
+    local rowsBySpell = {}
+    if type(combatSpells) == "table" then
+        for _, sp in ipairs(combatSpells) do
+            local sid = sp and sp.spellID
+            if NS.IsSafe(sid) and type(sid) == "number" then
+                local amt = (NS.IsSafe(sp.totalAmount) and type(sp.totalAmount) == "number") and sp.totalAmount or 0
+                totalsBySpell[sid] = (totalsBySpell[sid] or 0) + amt
+                rowsBySpell[sid] = (rowsBySpell[sid] or 0) + 1
+            end
+        end
+    end
+    return totalsBySpell, rowsBySpell
+end
+
+local function SnapshotCurrentDamageMeterState()
+    local sid = GetLatestDamageMeterSessionID()
+    local totalsBySpell, rowsBySpell = {}, {}
+    if not inCombat and C_DamageMeter and Enum and Enum.DamageMeterSessionType and Enum.DamageMeterType then
+        local pGUID = SafeUnitGUID("player")
+        if pGUID then
+            local ok, src = pcall(
+                C_DamageMeter.GetCombatSessionSourceFromType,
+                Enum.DamageMeterSessionType.Current,
+                Enum.DamageMeterType.DamageTaken,
+                pGUID
+            )
+            if ok and src and src.combatSpells then
+                totalsBySpell, rowsBySpell = BuildDamageMeterSnapshot(src.combatSpells)
+            end
+        end
+    end
+    lastProcessedDMState = {
+        sessionID = sid,
+        totalsBySpell = totalsBySpell,
+        rowsBySpell = rowsBySpell,
+    }
+end
+
 -- Midnight hides live enemy UNIT_SPELLCAST_* spellIDs behind Secret Values even in the open world,
 -- but C_DamageMeter un-secrets DamageTaken spell breakdowns once combat ends. Querying the
 -- finalized Current session after PLAYER_REGEN_ENABLED lets us recover damaging enemy abilities
 -- natively without needing CLEU or external combat log parsers.
-local function HarvestDamageMeterSpells(foughtNpcs)
+--
+-- Open-world back-to-back pulls can be merged by Blizzard into the SAME sessionID, so we track
+-- per-spell totalAmount & row-count deltas rather than skipping whenever sessionID is unchanged.
+local function HarvestDamageMeterSpells(foughtNpcs, allowRetry)
     if inCombat then
         return
     end
@@ -854,21 +961,12 @@ local function HarvestDamageMeterSpells(foughtNpcs)
         return
     end
 
-    -- Skip if no new meter segment was created (for example, a 1-shot kill where the player took no damage)
-    -- so spells from the previous fight are never misattributed to the newly defeated mob.
-    local latestSessionID = GetLatestDamageMeterSessionID()
-    if latestSessionID ~= nil then
-        if latestSessionID == lastProcessedDMSessionID then
-            return
-        end
-        lastProcessedDMSessionID = latestSessionID
-    end
-
     local pGUID = SafeUnitGUID("player")
     if not pGUID then
         return
     end
 
+    local latestSessionID = GetLatestDamageMeterSessionID()
     local ok, src = pcall(
         C_DamageMeter.GetCombatSessionSourceFromType,
         Enum.DamageMeterSessionType.Current,
@@ -878,6 +976,39 @@ local function HarvestDamageMeterSpells(foughtNpcs)
     if not ok or not src or not src.combatSpells or #src.combatSpells == 0 then
         return
     end
+
+    local currTotals, currRows = BuildDamageMeterSnapshot(src.combatSpells)
+    local isSameSession = (latestSessionID ~= nil and latestSessionID == lastProcessedDMState.sessionID)
+
+    local deltaRowsBySpell = {}
+    local anyDamageDelta = false
+    for sid, total in pairs(currTotals) do
+        local prevTotal = isSameSession and (lastProcessedDMState.totalsBySpell[sid] or 0) or 0
+        local prevRows = isSameSession and (lastProcessedDMState.rowsBySpell[sid] or 0) or 0
+        local dTotal = total - prevTotal
+        local dRows = (currRows[sid] or 0) - prevRows
+        if (not isSameSession) or dTotal > 0 or dRows > 0 then
+            anyDamageDelta = true
+            deltaRowsBySpell[sid] = dRows > 0 and dRows or 1
+        end
+    end
+
+    -- If the sessionID and every spell's damage total are unchanged, either the player took 0
+    -- damage (e.g. a 1-shot kill) or C_DamageMeter hasn't finished flushing yet.
+    if isSameSession and not anyDamageDelta then
+        if allowRetry then
+            C_Timer.After(0.5, function()
+                HarvestDamageMeterSpells(foughtNpcs, false)
+            end)
+        end
+        return
+    end
+
+    lastProcessedDMState = {
+        sessionID = latestSessionID,
+        totalsBySpell = currTotals,
+        rowsBySpell = currRows,
+    }
 
     local canonicalFought = {}
     local npcCount = 0
@@ -890,79 +1021,93 @@ local function HarvestDamageMeterSpells(foughtNpcs)
             singleNpcID = cid
         end
     end
+    lastHarvestedFoughtIDs = canonicalFought
 
     if npcCount == 0 then
         return
     end
 
     local addedAny = false
+    local function CreditSpellToNpc(rawTargetID, spellID, spellName)
+        local targetNpcID = NS.ResolveCanonicalNpcID(rawTargetID)
+        local entry = MobCompendiumDB and MobCompendiumDB[targetNpcID]
+        if entry then
+            if not entry.spells then
+                entry.spells = {}
+            end
+            if not entry.spells[spellID] then
+                entry.spells[spellID] = true
+                addedAny = true
+                NotifyNewSpell(targetNpcID, spellID)
+                if debugMode then
+                    print(string.format("|cff00ff00[MobC Debug]|r Recorded post-combat spell %d (%s) for npcID %d", spellID, spellName, targetNpcID))
+                end
+            end
+        else
+            -- If the mob hasn't been logged yet (e.g. a brand-new mob discovered via looting
+            -- moments after combat ends), hold the spells briefly so RecordMobKill can absorb them.
+            if not pendingNpcSpells[targetNpcID] then
+                pendingNpcSpells[targetNpcID] = { spells = {}, time = GetTime() }
+            end
+            pendingNpcSpells[targetNpcID].spells[spellID] = true
+            pendingNpcSpells[targetNpcID].time = GetTime()
+        end
+    end
+
+    -- Collect any explicit creatureName matches for spells that increased in this fight.
+    local creatureNameMatchesBySpell = {}
     for _, sp in ipairs(src.combatSpells) do
         local spellID = sp.spellID
-        if NS.IsSafe(spellID) and type(spellID) == "number" and not IsIgnoredPlayerOrBasicSpell(spellID) then
+        if NS.IsSafe(spellID) and type(spellID) == "number"
+            and deltaRowsBySpell[spellID]
+            and not IsIgnoredPlayerOrBasicSpell(spellID)
+            and NS.IsSafe(sp.creatureName) and sp.creatureName ~= "" then
+            local lowerCreature = strlower(sp.creatureName)
+            for npcID, _ in pairs(foughtNpcs) do
+                local meta = npcMetaCache[npcID]
+                local dbEntry = MobCompendiumDB and MobCompendiumDB[npcID]
+                local candidateName = (meta and meta.name) or (dbEntry and dbEntry.name)
+                if candidateName and strlower(candidateName) == lowerCreature then
+                    creatureNameMatchesBySpell[spellID] = creatureNameMatchesBySpell[spellID] or {}
+                    table.insert(creatureNameMatchesBySpell[spellID], npcID)
+                    break
+                end
+            end
+        end
+    end
+
+    for spellID, deltaRows in pairs(deltaRowsBySpell) do
+        if not IsIgnoredPlayerOrBasicSpell(spellID) then
             local spellInfo = C_Spell.GetSpellInfo(spellID)
             if spellInfo and spellInfo.name then
-                local targetNpcID = nil
-
-                -- Prefer explicit creatureName attribution when Blizzard populates it.
-                if NS.IsSafe(sp.creatureName) and sp.creatureName ~= "" then
-                    local lowerCreature = strlower(sp.creatureName)
-                    for npcID, _ in pairs(foughtNpcs) do
-                        local meta = npcMetaCache[npcID]
-                        local dbEntry = MobCompendiumDB and MobCompendiumDB[npcID]
-                        local candidateName = (meta and meta.name) or (dbEntry and dbEntry.name)
-                        if candidateName and strlower(candidateName) == lowerCreature then
-                            targetNpcID = npcID
-                            break
-                        end
-                    end
-                end
+                local targetNpcIDs = creatureNameMatchesBySpell[spellID] or {}
 
                 -- When creatureName is blank:
                 --   1. If a single enemy type was fought, attribute directly.
-                --   2. On a mixed pull, if exactly one fought enemy has this ability documented
-                --      in Lore/NamedMobs.lua, attribute unambiguously to that creature.
-                if not targetNpcID then
+                --   2. On a mixed pull, match against curated abilities in Lore/Zones/*.lua:
+                --      - Exactly 1 fought mob has the ability -> attribute unambiguously.
+                --      - Multiple fought mobs share the ability AND C_DamageMeter recorded at least
+                --        that many new rows for the spell in this fight -> credit all matching mobs.
+                if #targetNpcIDs == 0 then
                     if npcCount == 1 then
-                        targetNpcID = singleNpcID
+                        table.insert(targetNpcIDs, singleNpcID)
                     elseif NS.LoreEngine and NS.LoreEngine.FindMatchingNamedAbility then
-                        local loreMatchID = nil
-                        local loreMatchCount = 0
+                        local loreMatches = {}
                         for cid, _ in pairs(canonicalFought) do
                             if NS.LoreEngine.FindMatchingNamedAbility(cid, spellID) then
-                                loreMatchID = cid
-                                loreMatchCount = loreMatchCount + 1
+                                table.insert(loreMatches, cid)
                             end
                         end
-                        if loreMatchCount == 1 then
-                            targetNpcID = loreMatchID
+                        if #loreMatches == 1 then
+                            table.insert(targetNpcIDs, loreMatches[1])
+                        elseif #loreMatches > 1 and deltaRows >= #loreMatches then
+                            targetNpcIDs = loreMatches
                         end
                     end
                 end
 
-                if targetNpcID then
-                    targetNpcID = NS.ResolveCanonicalNpcID(targetNpcID)
-                    local entry = MobCompendiumDB and MobCompendiumDB[targetNpcID]
-                    if entry then
-                        if not entry.spells then
-                            entry.spells = {}
-                        end
-                        if not entry.spells[spellID] then
-                            entry.spells[spellID] = true
-                            addedAny = true
-                            NotifyNewSpell(targetNpcID, spellID)
-                            if debugMode then
-                                print(string.format("|cff00ff00[MobC Debug]|r Recorded post-combat spell %d (%s) for npcID %d", spellID, spellInfo.name, targetNpcID))
-                            end
-                        end
-                    else
-                        -- If the mob hasn't been logged yet (e.g. a brand-new mob discovered via looting
-                        -- moments after combat ends), hold the spells briefly so RecordMobKill can absorb them.
-                        if not pendingNpcSpells[targetNpcID] then
-                            pendingNpcSpells[targetNpcID] = { spells = {}, time = GetTime() }
-                        end
-                        pendingNpcSpells[targetNpcID].spells[spellID] = true
-                        pendingNpcSpells[targetNpcID].time = GetTime()
-                    end
+                for _, targetNpcID in ipairs(targetNpcIDs) do
+                    CreditSpellToNpc(targetNpcID, spellID, spellInfo.name)
                 end
             end
         end
@@ -1276,6 +1421,7 @@ local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
 
     if not entry.encounters[location.encounterKey] then
         entry.encounters[location.encounterKey] = {
+            mapID = location.mapID,
             zoneName = location.zoneName,
             parentMap = location.parentMapName,
             instType = location.instType,
@@ -1289,6 +1435,9 @@ local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
 
     local encounter = entry.encounters[location.encounterKey]
     encounter.kills = (encounter.kills or 0) + 1
+    if location.mapID then
+        encounter.mapID = location.mapID
+    end
     encounter.lastX = posX
     encounter.lastY = posY
     encounter.lastTime = currentTime
@@ -1359,6 +1508,25 @@ local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
         for _, unlock in ipairs(newUnlocks) do
             unlock.npcID = npcID
             NS.UI.Toast.Enqueue(unlock)
+        end
+    end
+
+    if NS.LoreEngine and NS.LoreEngine.RecordFieldInsightKill then
+        local insightRes = NS.LoreEngine.RecordFieldInsightKill(
+            location,
+            encounter.rank or finalRank,
+            encounter.type or finalType
+        )
+        if insightRes and insightRes.earned and NS.UI and NS.UI.Toast then
+            NS.UI.Toast.Enqueue({
+                kind = "fieldInsight",
+                header = "FIELD INSIGHT EARNED",
+                title = string.format("%s (%d/%d)", insightRes.displayName, insightRes.charges, insightRes.maxCharges),
+                subtitle = "Shift+Click a locked creature ability to uncover it",
+                npcID = npcID,
+                rightTab = "lore",
+                dedupeKey = "insight:" .. tostring(insightRes.zoneKey) .. ":" .. tostring(insightRes.charges),
+            })
         end
     end
 
@@ -1652,14 +1820,18 @@ local function OnAddonLoaded()
     NS.InitSettings()
     DeduplicateExistingEntries()
     SyncStudiedAbilities()
+    if NS.LoreEngine and NS.LoreEngine.EnsureFieldInsightsInitialized then
+        NS.LoreEngine.EnsureFieldInsightsInitialized()
+    end
     print("|cff00ff00MobCompendium:|r Loaded successfully (Midnight Ready). Type |cffffd24d/mobchelp|r for commands.")
 end
 
 local function OnPlayerEnterWorld()
     ClearCombatCaches()
     inCombat = SafeVal(UnitAffectingCombat("player")) == true
-    -- Snapshot the existing meter segment so logging in or zoning never harvests stale combat data.
-    lastProcessedDMSessionID = GetLatestDamageMeterSessionID()
+    -- Snapshot the existing meter segment & per-spell totals so logging in or zoning never
+    -- harvests stale combat data, while still catching new damage if Blizzard merges the next pull.
+    SnapshotCurrentDamageMeterState()
 end
 
 -- Listens to both LOOT_READY and LOOT_OPENED because fast auto-loot addons can close the loot
@@ -1909,6 +2081,308 @@ local function OnBossKill(_, encounterName)
 end
 
 -- =========================================================================
+-- Unit Tooltip Mastery Status
+-- =========================================================================
+
+local tooltipLineHookRan = false
+local tooltipStarFrame = nil
+local tooltipStarTexture = nil
+
+local function GetTooltipStarOverlay()
+    if tooltipStarFrame then
+        return tooltipStarFrame, tooltipStarTexture
+    end
+    if not GameTooltip then
+        return nil, nil
+    end
+
+    -- Parented to GameTooltip without writing fields onto GameTooltip's table (zero taint),
+    -- so we can render the exact same PetJournal-FavoritesIcon star with SetDesaturated(true)
+    -- for Silver and SetDesaturated(false) for Gold matching UI/List.lua.
+    local overlay = CreateFrame("Frame", nil, GameTooltip)
+    overlay:SetSize(14, 14)
+    overlay:Hide()
+
+    local tex = overlay:CreateTexture(nil, "OVERLAY")
+    tex:SetAllPoints()
+    if tex.SetAtlas and C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo("PetJournal-FavoritesIcon") then
+        tex:SetAtlas("PetJournal-FavoritesIcon", false)
+    else
+        tex:SetTexture("Interface\\COMMON\\ReputationStar")
+        tex:SetTexCoord(0, 0.5, 0, 0.5)
+    end
+
+    tooltipStarFrame = overlay
+    tooltipStarTexture = tex
+    return overlay, tex
+end
+
+local function HideTooltipStarOverlay()
+    if tooltipStarFrame then
+        tooltipStarFrame:Hide()
+    end
+end
+
+local function GetFallbackStarMarkup(isGold)
+    if isGold then
+        if CreateAtlasMarkup and C_Texture and C_Texture.GetAtlasInfo
+            and C_Texture.GetAtlasInfo("PetJournal-FavoritesIcon") then
+            return CreateAtlasMarkup("PetJournal-FavoritesIcon", 14, 14)
+        end
+        return "|TInterface\\COMMON\\ReputationStar:14:14:0:0:64:64:0:32:0:32|t"
+    end
+    if CreateAtlasMarkup and C_Texture and C_Texture.GetAtlasInfo
+        and C_Texture.GetAtlasInfo("VignetteKill") then
+        return CreateAtlasMarkup("VignetteKill", 14, 14)
+    end
+    return "|TInterface\\COMMON\\ReputationStar:14:14:0:0:64:64:32:64:0:32|t"
+end
+
+-- Read-only lookup matching FindCanonicalNpcID so hovering a Blizzard duplicate-ID spawn
+-- recognizes the canonical compendium entry without mutating any caches or SavedVariables.
+local function FindExistingDBEntryForUnit(npcID, unitName, rank, creatureType, location)
+    if not npcID or not MobCompendiumDB then
+        return nil
+    end
+    local canonical = NS.ResolveCanonicalNpcID(npcID)
+    if canonical and MobCompendiumDB[canonical] then
+        return canonical
+    end
+    if MobCompendiumDB[npcID] then
+        return npcID
+    end
+    if type(unitName) ~= "string" or unitName == "" or unitName == "Unknown (Looted)" then
+        return nil
+    end
+
+    local lowerName = strlower(unitName)
+    local bestID = nil
+    local bestHasLore = false
+    for existingID, entry in pairs(MobCompendiumDB) do
+        if type(existingID) == "number" and type(entry) == "table"
+            and type(entry.name) == "string" and strlower(entry.name) == lowerName
+            and type(entry.encounters) == "table" then
+            for _, enc in pairs(entry.encounters) do
+                if EncounterMatchesLocation(enc, location)
+                    and RanksCompatible(enc.rank, rank)
+                    and TypesCompatible(enc.type, creatureType) then
+                    local hasDirectLore = (NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[existingID] ~= nil)
+                    if not bestID or (hasDirectLore and not bestHasLore) or (hasDirectLore == bestHasLore and existingID < bestID) then
+                        bestID = existingID
+                        bestHasLore = hasDirectLore
+                    end
+                    break
+                end
+            end
+        end
+    end
+    return bestID
+end
+
+local function ResolveTooltipUnitAndGUID(tooltip, lineData, tooltipData)
+    local unit = nil
+    if type(lineData) == "table" then
+        local tok = SafeVal(lineData.unitToken)
+        if type(tok) == "string" and tok ~= "" then
+            unit = tok
+        end
+    end
+    if not unit and tooltip and tooltip.GetUnit then
+        local ok, _, rawUnit = pcall(tooltip.GetUnit, tooltip)
+        if ok then
+            local safeUnit = SafeVal(rawUnit)
+            if type(safeUnit) == "string" and safeUnit ~= "" then
+                unit = safeUnit
+            end
+        end
+    end
+
+    local data = tooltipData
+    if not data and tooltip and tooltip.GetPrimaryTooltipData then
+        local ok, primary = pcall(tooltip.GetPrimaryTooltipData, tooltip)
+        if ok and type(primary) == "table" then
+            data = primary
+        end
+    end
+
+    local guid = (data and SafeVal(data.guid)) or (unit and SafeUnitGUID(unit))
+    if not unit and guid and UnitTokenFromGUID then
+        local ok, tok = pcall(UnitTokenFromGUID, guid)
+        if ok then
+            local safeTok = SafeVal(tok)
+            if type(safeTok) == "string" and safeTok ~= "" then
+                unit = safeTok
+            end
+        end
+    end
+    if not unit and guid and SafeUnitGUID("mouseover") == guid then
+        unit = "mouseover"
+    end
+
+    return unit, guid, data
+end
+
+local function BuildUnitTooltipStatusLine(unit, guid)
+    local npcID = SafeParseCreatureGUID(guid)
+    if not npcID or not unit then
+        return nil
+    end
+
+    if SafeVal(UnitIsPlayer(unit)) == true
+        or SafeVal(UnitPlayerControlled(unit)) == true
+        or (UnitIsBattlePetCompanion and SafeVal(UnitIsBattlePetCompanion(unit)) == true) then
+        return nil
+    end
+
+    local canAttack = SafeVal(UnitCanAttack("player", unit))
+    local isFriend = SafeVal(UnitIsFriend("player", unit))
+    if isFriend == true and canAttack ~= true then
+        return nil
+    end
+
+    local location = GetLocationData()
+    local unitName = SafeUnitName(unit)
+    local rank = ResolveRank(unit)
+    local creatureType = SafeVal(UnitCreatureType(unit))
+    local dbNpcID = FindExistingDBEntryForUnit(npcID, unitName, rank, creatureType, location)
+
+    -- Show only for attackable creatures (plus corpses of slain enemies or already-archived foes
+    -- whose UnitCanAttack flag flips false upon death).
+    if canAttack ~= true then
+        local isDead = SafeVal(UnitIsDead(unit))
+        local isEnemy = SafeVal(UnitIsEnemy("player", unit))
+        if not (isDead == true and (dbNpcID ~= nil or isEnemy == true)) then
+            return nil
+        end
+    end
+
+    if not dbNpcID then
+        return "No Compendium Entry", 0.62, 0.62, 0.66, nil
+    end
+
+    local status = NS.LoreEngine and NS.LoreEngine.GetMobCompletionStatus
+        and NS.LoreEngine.GetMobCompletionStatus(dbNpcID, location.parentMapName, location.zoneName)
+        or "none"
+
+    if status == "complete" then
+        return "Fully Mastered", 0.671, 0.455, 0, "gold" -- #AB7400
+    elseif status == "mob_complete" then
+        return "Mastered", 0.78, 0.88, 1, "silver"
+    end
+
+    return "Compendium Entry", 0.56, 0.84, 0.62, nil
+end
+
+local function TryInjectTooltipStatus(tooltip, lineData, tooltipData, isLineCall)
+    if tooltip ~= GameTooltip then
+        return
+    end
+    if not MobCompendiumDB then
+        return
+    end
+    if MobCompendiumDB.settings and MobCompendiumDB.settings.showTooltipStatus == false then
+        HideTooltipStarOverlay()
+        return
+    end
+
+    if isLineCall then
+        -- UnitName is always line 1 of a unit tooltip; skip any secondary or embedded lines.
+        if tooltip:NumLines() ~= 1 then
+            return
+        end
+        tooltipLineHookRan = false
+        HideTooltipStarOverlay()
+    elseif tooltipLineHookRan then
+        return
+    end
+
+    local unit, guid, data = ResolveTooltipUnitAndGUID(tooltip, lineData, tooltipData)
+    if data and Enum and Enum.TooltipDataType then
+        local dataType = SafeVal(data.type)
+        if dataType ~= nil and dataType ~= Enum.TooltipDataType.Unit then
+            return
+        end
+    end
+
+    if isLineCall then
+        tooltipLineHookRan = true
+    end
+
+    local text, r, g, b, starStyle = BuildUnitTooltipStatusLine(unit, guid)
+    if not text then
+        HideTooltipStarOverlay()
+        return
+    end
+
+    if starStyle then
+        local overlay, tex = GetTooltipStarOverlay()
+        local tooltipName = tooltip.GetName and tooltip:GetName() or nil
+        if overlay and tex and tooltipName and tooltip.AddTexture
+            and Enum and Enum.TooltipTextureAnchor and Enum.TooltipTextureRelativeRegion then
+            tooltip:AddLine(text, r, g, b)
+            local lineFS = _G[tooltipName .. "TextLeft" .. tooltip:NumLines()]
+            if lineFS then
+                -- Reserve an invisible 14x14 slot via Blizzard's native layout engine so
+                -- lineFS shifts cleanly and tooltip width stays accurate.
+                tooltip:AddTexture("Interface\\Buttons\\WHITE8X8", {
+                    width = 14,
+                    height = 14,
+                    anchor = Enum.TooltipTextureAnchor.LeftCenter,
+                    region = Enum.TooltipTextureRelativeRegion.LeftLine,
+                    margin = { left = 0, right = 4, top = 0, bottom = 0 },
+                    vertexColor = { r = 1, g = 1, b = 1, a = 0 },
+                })
+                if starStyle == "gold" then
+                    tex:SetDesaturated(false)
+                    tex:SetVertexColor(1, 0.84, 0.15, 1)
+                else
+                    tex:SetDesaturated(true)
+                    tex:SetVertexColor(0.75, 0.85, 0.96, 0.85)
+                end
+                overlay:SetFrameLevel((tooltip:GetFrameLevel() or 1) + 5)
+                overlay:ClearAllPoints()
+                overlay:SetPoint("RIGHT", lineFS, "LEFT", -4, 0)
+                overlay:Show()
+            end
+            return
+        end
+        tooltip:AddLine(GetFallbackStarMarkup(starStyle == "gold") .. " " .. text, r, g, b)
+        return
+    end
+
+    HideTooltipStarOverlay()
+    tooltip:AddLine(text, r, g, b)
+end
+
+local function InitUnitTooltipHook()
+    if GameTooltip and GameTooltip.HookScript then
+        GameTooltip:HookScript("OnTooltipCleared", function()
+            tooltipLineHookRan = false
+            HideTooltipStarOverlay()
+        end)
+        GameTooltip:HookScript("OnHide", function()
+            tooltipLineHookRan = false
+            HideTooltipStarOverlay()
+        end)
+    end
+
+    if TooltipDataProcessor and Enum then
+        if TooltipDataProcessor.AddLinePostCall and Enum.TooltipDataLineType and Enum.TooltipDataLineType.UnitName then
+            TooltipDataProcessor.AddLinePostCall(Enum.TooltipDataLineType.UnitName, function(tooltip, lineData)
+                TryInjectTooltipStatus(tooltip, lineData, nil, true)
+            end)
+        end
+        if TooltipDataProcessor.AddTooltipPostCall and Enum.TooltipDataType and Enum.TooltipDataType.Unit then
+            TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Unit, function(tooltip, data)
+                TryInjectTooltipStatus(tooltip, nil, data, false)
+            end)
+        end
+    end
+end
+
+InitUnitTooltipHook()
+
+-- =========================================================================
 -- Event Registration & Dispatch
 -- =========================================================================
 
@@ -1964,7 +2438,7 @@ frame:SetScript("OnEvent", function(_, event, arg1, arg2, arg3)
         local foughtSnapshot = combatSessionNpcIDs
         combatSessionNpcIDs = {}
         C_Timer.After(0.3, function()
-            HarvestDamageMeterSpells(foughtSnapshot)
+            HarvestDamageMeterSpells(foughtSnapshot, true)
             ScanPostCombatPlayerDebuffs(foughtSnapshot)
         end)
         return

@@ -125,7 +125,7 @@ local function EntryZoneMatchesCandidates(entryZone, candidates)
 end
 
 -- Resolves a creature to its NamedMob lore entry:
---   1. Exact npcID match in Lore/NamedMobs.lua
+--   1. Exact npcID match in Lore/Zones/*.lua
 --   2. Explicit aliasIDs registration on a NamedMob entry
 --   3. Merged DB aliasIDs (when Blizzard spawns multiple npcIDs for the same creature)
 --   4. Exact case-insensitive name fallback (preferring a zone match when multiple share a name)
@@ -135,23 +135,24 @@ function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
         return nil
     end
 
-    local resolvedID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+    local lookupKey = (type(npcID) == "string") and npcID:lower() or npcID
+    local resolvedID = (type(lookupKey) == "number" and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(lookupKey)) or lookupKey
 
     if resolvedID and lore.NamedMobs and lore.NamedMobs[resolvedID] then
         return lore.NamedMobs[resolvedID]
     end
-    if npcID and npcID ~= resolvedID and lore.NamedMobs and lore.NamedMobs[npcID] then
-        return lore.NamedMobs[npcID]
+    if lookupKey and lookupKey ~= resolvedID and lore.NamedMobs and lore.NamedMobs[lookupKey] then
+        return lore.NamedMobs[lookupKey]
     end
 
     if resolvedID and lore.NamedMobByAlias and lore.NamedMobByAlias[resolvedID] then
         return lore.NamedMobByAlias[resolvedID]
     end
-    if npcID and npcID ~= resolvedID and lore.NamedMobByAlias and lore.NamedMobByAlias[npcID] then
-        return lore.NamedMobByAlias[npcID]
+    if lookupKey and lookupKey ~= resolvedID and lore.NamedMobByAlias and lore.NamedMobByAlias[lookupKey] then
+        return lore.NamedMobByAlias[lookupKey]
     end
 
-    local mobData = resolvedID and MobCompendiumDB and MobCompendiumDB[resolvedID] or nil
+    local mobData = (type(resolvedID) == "number") and MobCompendiumDB and MobCompendiumDB[resolvedID] or nil
     if mobData and type(mobData.aliasIDs) == "table" then
         for aliasID, _ in pairs(mobData.aliasIDs) do
             if lore.NamedMobs and lore.NamedMobs[aliasID] then
@@ -254,7 +255,7 @@ local function MatchesAnyKeyword(lowerName, keywordList)
 end
 
 -- Resolves a creature to its Species/Faction lore entry:
---   1. Explicit link from Lore/NamedMobs.lua (`named.species`, including alias/name-matched entries)
+--   1. Explicit link from Lore/Zones/*.lua (`named.species`, including alias/name-matched entries)
 --   2. Explicit `npcIDs` list on a Species entry
 --   3. Longest matching keyword from `species.keywords` on the mob's name (filtered by `creatureTypes` / `excludeKeywords`)
 function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
@@ -362,22 +363,44 @@ local function FindDBEntryForNpcID(npcID)
     if not npcID or not MobCompendiumDB then
         return nil, nil
     end
-    local resolvedID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
-    if MobCompendiumDB[resolvedID] then
-        return MobCompendiumDB[resolvedID], resolvedID
+    local lookupKey = (type(npcID) == "string") and npcID:lower() or npcID
+    if type(lookupKey) == "number" then
+        local resolvedID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(lookupKey)) or lookupKey
+        if MobCompendiumDB[resolvedID] then
+            return MobCompendiumDB[resolvedID], resolvedID
+        end
+        if MobCompendiumDB[lookupKey] then
+            return MobCompendiumDB[lookupKey], lookupKey
+        end
     end
-    if MobCompendiumDB[npcID] then
-        return MobCompendiumDB[npcID], npcID
-    end
-    -- Fallback for cross-links like [[npc:53704|Corsac Fox]] if the player first encountered a clone npcID.
-    local named = NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[npcID]
+    -- Fallback for cross-links like [[npc:53704|Corsac Fox]] or slug-keyed entries like
+    -- [[npc:fe_feng_ruffian|Fe-Feng Ruffian]] when the player encountered a clone/phase npcID.
+    local named = NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[lookupKey]
     if named and type(named.name) == "string" and named.name ~= "" then
         local lowerTarget = named.name:lower()
+        local fallbackData, fallbackID = nil, nil
         for id, data in pairs(MobCompendiumDB) do
             if type(id) == "number" and type(data) == "table" and type(data.name) == "string"
                 and data.name:lower() == lowerTarget then
-                return data, id
+                if type(named.zone) == "string" and named.zone ~= "" and type(data.encounters) == "table" then
+                    local zoneSet = {}
+                    for _, enc in pairs(data.encounters) do
+                        local nz = LoreEngine.NormalizeZone(enc.zoneName)
+                        if nz ~= "" then zoneSet[nz] = true end
+                        local np = LoreEngine.NormalizeZone(enc.parentMap)
+                        if np ~= "" then zoneSet[np] = true end
+                    end
+                    if EntryZoneMatchesCandidates(named.zone, zoneSet) then
+                        return data, id
+                    end
+                end
+                if not fallbackData then
+                    fallbackData, fallbackID = data, id
+                end
             end
+        end
+        if fallbackData then
+            return fallbackData, fallbackID
         end
     end
     return nil, nil
@@ -480,7 +503,7 @@ end
 -- Section & History Unlock Evaluation (Per-Zone Kills + Spoiler-Free Locks)
 -- =========================================================================
 
-local function EvaluateSectionList(list, groupLabel, stats, filterParent, filterZone, isHistory)
+local function EvaluateSectionList(list, groupLabel, stats, filterParent, filterZone, isHistory, insightUnlockedSections)
     local results = {}
     if type(list) ~= "table" then
         return results, 0, 0
@@ -515,8 +538,14 @@ local function EvaluateSectionList(list, groupLabel, stats, filterParent, filter
             end
         end
 
+        local secTitleKey = type(sec.title) == "string" and sec.title:lower() or ""
+        local unlockedByInsight = (not isHistory)
+            and type(insightUnlockedSections) == "table"
+            and secTitleKey ~= ""
+            and insightUnlockedSections[secTitleKey] == true
+
         local hasKills = (effectiveKills >= minKills)
-        local unlocked = (hasRegion and hasKills)
+        local unlocked = (hasRegion and hasKills) or unlockedByInsight
         if unlocked then
             unlockedCount = unlockedCount + 1
         end
@@ -550,6 +579,7 @@ local function EvaluateSectionList(list, groupLabel, stats, filterParent, filter
             title = sec.title or (isHistory and "Historical Record" or "Field Notes"),
             text = sec.text or "",
             unlocked = unlocked,
+            unlockedByInsight = unlockedByInsight,
             hiddenTitle = hiddenTitle,
             lockReason = lockReason,
             isRegional = isRegional,
@@ -576,12 +606,12 @@ local function EvaluateSectionList(list, groupLabel, stats, filterParent, filter
 end
 
 -- Evaluates an entry's Field Guide sections against current research stats and selected zone.
-function LoreEngine.EvaluateSections(entry, stats, filterParent, filterZone)
+function LoreEngine.EvaluateSections(entry, stats, filterParent, filterZone, insightUnlockedSections)
     if not entry then
         return {}
     end
     local groupLabel = entry.title or entry.name or "this creature"
-    local results = EvaluateSectionList(entry.sections, groupLabel, stats, filterParent, filterZone, false)
+    local results = EvaluateSectionList(entry.sections, groupLabel, stats, filterParent, filterZone, false, insightUnlockedSections)
     return results
 end
 
@@ -616,8 +646,22 @@ local function GetAbilityStudyThreshold(ability, abilityIndex)
     return DEFAULT_ABILITY_STUDY_KILLS + ((idx - 1) * ABILITY_STUDY_STEP)
 end
 
+local function IsAbilityUnlockedByInsight(mobData, ability)
+    local unlocked = mobData and mobData.insightUnlocks and mobData.insightUnlocks.abilities
+    if type(unlocked) ~= "table" or type(ability) ~= "table" then
+        return false
+    end
+    if type(ability.spellID) == "number" and unlocked["id:" .. tostring(ability.spellID)] then
+        return true
+    end
+    if type(ability.name) == "string" and ability.name ~= "" and unlocked["name:" .. ability.name:lower()] then
+        return true
+    end
+    return false
+end
+
 -- Checks whether a wiki-documented ability is unlocked for a creature.
--- Returns: isUnlocked (boolean), method ("observed" | "studied" | nil)
+-- Returns: isUnlocked (boolean), method ("observed" | "insight" | "studied" | nil)
 function LoreEngine.IsAbilityObserved(npcID, ability, abilityIndex)
     if type(ability) ~= "table" then
         return false, nil
@@ -643,6 +687,11 @@ function LoreEngine.IsAbilityObserved(npcID, ability, abilityIndex)
         end
     end
 
+    -- Permanently unlocked by spending a zone Field Insight charge.
+    if IsAbilityUnlockedByInsight(mobData, ability) then
+        return true, "insight"
+    end
+
     -- Fallback for non-damaging buffs/heals/CC masked by Midnight's Secret Values:
     -- unlock through repeated encounters with the creature.
     local studyThreshold = GetAbilityStudyThreshold(ability, abilityIndex)
@@ -651,6 +700,440 @@ function LoreEngine.IsAbilityObserved(npcID, ability, abilityIndex)
     end
 
     return false, nil
+end
+
+-- =========================================================================
+-- Zone Field Insights (20 Combat Kills per Charge, Max 3 per Zone)
+-- =========================================================================
+-- Stored per Open World Zone (rolling micro-caves into their parent Zone) or per Instance
+-- (shared across floors and difficulties). Excludes critters; pauses progress at 3/3.
+-- Charges can ONLY unlock individual Named Mob abilities or locked Named Mob notes — never Species lore.
+
+LoreEngine.FIELD_INSIGHT_MAX_CHARGES = 3
+LoreEngine.FIELD_INSIGHT_KILLS_PER_CHARGE = 20
+
+local INVALID_INSIGHT_ZONES = {
+    [""] = true,
+    ["general"] = true,
+    ["unknown zone"] = true,
+    ["unknown region"] = true,
+    ["uncategorized"] = true,
+}
+
+local function CleanZoneDisplayName(name)
+    if type(name) ~= "string" then
+        return ""
+    end
+    local s = name:gsub("%s*%[[^%]]+%]%s*$", "")
+    s = s:gsub("%s*%(Surface%)", "")
+    s = s:match("^%s*(.-)%s*$") or ""
+    return s
+end
+
+local function IsValidInsightZoneName(name)
+    local norm = LoreEngine.NormalizeZone(name)
+    return norm ~= "" and not INVALID_INSIGHT_ZONES[norm]
+end
+
+function LoreEngine.IsCritterEncounter(rank, creatureType)
+    if type(rank) == "string" and rank:lower() == "critter" then
+        return true
+    end
+    if type(creatureType) == "string" and creatureType:lower() == "critter" then
+        return true
+    end
+    return false
+end
+
+-- Resolves the canonical Field Insight zone bucket (normalized key + display name).
+-- Open World: rolls micro-caves up to their enclosing UIMapType.Zone when mapID is available.
+-- Instances: uses the instance name (stripping difficulty tags) across all floors/difficulties.
+function LoreEngine.ResolveInsightZone(mapID, zoneName, parentMap, isInstance)
+    if isInstance then
+        local instDisplay = CleanZoneDisplayName(parentMap)
+        if not IsValidInsightZoneName(instDisplay) then
+            instDisplay = CleanZoneDisplayName(zoneName)
+        end
+        if IsValidInsightZoneName(instDisplay) then
+            return LoreEngine.NormalizeZone(instDisplay), instDisplay
+        end
+        return nil, nil
+    end
+
+    if type(mapID) == "number" and C_Map and C_Map.GetMapInfo then
+        local currentMapID = mapID
+        local zoneMapType = Enum and Enum.UIMapType and Enum.UIMapType.Zone
+        local continentMapType = Enum and Enum.UIMapType and Enum.UIMapType.Continent
+        local worldMapType = Enum and Enum.UIMapType and Enum.UIMapType.World
+        local cosmicMapType = Enum and Enum.UIMapType and Enum.UIMapType.Cosmic
+
+        for _ = 1, 10 do
+            if not currentMapID then
+                break
+            end
+            local info = C_Map.GetMapInfo(currentMapID)
+            if not info then
+                break
+            end
+            if zoneMapType and info.mapType == zoneMapType then
+                local cleanName = CleanZoneDisplayName(info.name)
+                if IsValidInsightZoneName(cleanName) then
+                    return LoreEngine.NormalizeZone(cleanName), cleanName
+                end
+            end
+            if (continentMapType and info.mapType == continentMapType)
+                or (worldMapType and info.mapType == worldMapType)
+                or (cosmicMapType and info.mapType == cosmicMapType) then
+                break
+            end
+            if not info.parentMapID or info.parentMapID == currentMapID then
+                break
+            end
+            currentMapID = info.parentMapID
+        end
+    end
+
+    local openDisplay = CleanZoneDisplayName(zoneName)
+    if not IsValidInsightZoneName(openDisplay) then
+        openDisplay = CleanZoneDisplayName(parentMap)
+    end
+    if IsValidInsightZoneName(openDisplay) then
+        return LoreEngine.NormalizeZone(openDisplay), openDisplay
+    end
+    return nil, nil
+end
+
+function LoreEngine.ResolveInsightZoneForMob(npcID, filterParent, filterZone, isInstanceHint)
+    local mobData = FindDBEntryForNpcID(npcID)
+    local normFilterParent = filterParent and LoreEngine.NormalizeZone(filterParent) or ""
+    local normFilterZone = filterZone and LoreEngine.NormalizeZone(filterZone) or ""
+
+    if mobData and type(mobData.encounters) == "table" then
+        local matchedEnc = nil
+        local bestEnc = nil
+        local bestKills = -1
+
+        for _, enc in pairs(mobData.encounters) do
+            local encIsInst = (NS.IsInstanceType and NS.IsInstanceType(enc.instType)) or false
+            local kills = enc.kills or 0
+
+            if (normFilterParent ~= "" or normFilterZone ~= "")
+                and (isInstanceHint == nil or encIsInst == isInstanceHint) then
+                local encParent = LoreEngine.NormalizeZone(enc.parentMap)
+                local encZone = LoreEngine.NormalizeZone(enc.zoneName)
+                local parentMatches = (normFilterParent == "" or encParent == normFilterParent)
+                local zoneMatches = (normFilterZone == "" or encZone == normFilterZone)
+                if parentMatches and zoneMatches then
+                    if not matchedEnc or kills > (matchedEnc.kills or 0) then
+                        matchedEnc = enc
+                    end
+                end
+            end
+
+            if isInstanceHint == nil or encIsInst == isInstanceHint then
+                if kills > bestKills then
+                    bestKills = kills
+                    bestEnc = enc
+                end
+            end
+        end
+
+        local chosen = matchedEnc or bestEnc
+        if chosen then
+            local encIsInst = (NS.IsInstanceType and NS.IsInstanceType(chosen.instType)) or false
+            local zKey, zDisplay = LoreEngine.ResolveInsightZone(chosen.mapID, chosen.zoneName, chosen.parentMap, encIsInst)
+            if zKey then
+                return zKey, zDisplay
+            end
+        end
+    end
+
+    if filterParent or filterZone then
+        return LoreEngine.ResolveInsightZone(nil, filterZone, filterParent, isInstanceHint == true)
+    end
+
+    return nil, nil
+end
+
+function LoreEngine.EnsureFieldInsightsInitialized()
+    if not MobCompendiumDB then
+        return nil
+    end
+
+    if type(MobCompendiumDB.fieldInsights) ~= "table" then
+        MobCompendiumDB.fieldInsights = {
+            seeded = false,
+            zones = {},
+        }
+    end
+    local store = MobCompendiumDB.fieldInsights
+    if type(store.zones) ~= "table" then
+        store.zones = {}
+    end
+
+    -- One-time retroactive seed from existing non-critter kills in MobCompendiumDB.
+    if not store.seeded then
+        store.seeded = true
+        local killsByZone = {}
+        local displayByZone = {}
+
+        for id, mobData in pairs(MobCompendiumDB) do
+            if type(id) == "number" and type(mobData) == "table" and type(mobData.encounters) == "table" then
+                for _, enc in pairs(mobData.encounters) do
+                    local kills = enc.kills or 0
+                    if kills > 0 and not LoreEngine.IsCritterEncounter(enc.rank, enc.type) then
+                        local encIsInst = (NS.IsInstanceType and NS.IsInstanceType(enc.instType)) or false
+                        local zKey, zDisplay = LoreEngine.ResolveInsightZone(enc.mapID, enc.zoneName, enc.parentMap, encIsInst)
+                        if zKey then
+                            killsByZone[zKey] = (killsByZone[zKey] or 0) + kills
+                            if not displayByZone[zKey] and zDisplay then
+                                displayByZone[zKey] = zDisplay
+                            end
+                        end
+                    end
+                end
+            end
+        end
+
+        local maxCharges = LoreEngine.FIELD_INSIGHT_MAX_CHARGES
+        local perCharge = LoreEngine.FIELD_INSIGHT_KILLS_PER_CHARGE
+        for zKey, totalKills in pairs(killsByZone) do
+            local existing = store.zones[zKey]
+            if not existing then
+                local charges = math.min(maxCharges, math.floor(totalKills / perCharge))
+                local progress = (charges >= maxCharges) and 0 or (totalKills % perCharge)
+                store.zones[zKey] = {
+                    displayName = displayByZone[zKey] or zKey,
+                    charges = charges,
+                    progress = progress,
+                }
+            end
+        end
+    end
+
+    return store
+end
+
+function LoreEngine.GetFieldInsightInfo(zoneKey, displayNameFallback)
+    local maxCharges = LoreEngine.FIELD_INSIGHT_MAX_CHARGES
+    local perCharge = LoreEngine.FIELD_INSIGHT_KILLS_PER_CHARGE
+    if type(zoneKey) ~= "string" or zoneKey == "" then
+        return {
+            zoneKey = nil,
+            displayName = displayNameFallback or "Unknown Zone",
+            charges = 0,
+            maxCharges = maxCharges,
+            progress = 0,
+            killsPerCharge = perCharge,
+        }
+    end
+
+    local store = LoreEngine.EnsureFieldInsightsInitialized()
+    local rec = store and store.zones and store.zones[zoneKey]
+    local charges = rec and math.min(maxCharges, math.max(0, rec.charges or 0)) or 0
+    local progress = (charges >= maxCharges) and 0 or (rec and math.max(0, rec.progress or 0) or 0)
+
+    return {
+        zoneKey = zoneKey,
+        displayName = (rec and rec.displayName) or displayNameFallback or zoneKey,
+        charges = charges,
+        maxCharges = maxCharges,
+        progress = progress,
+        killsPerCharge = perCharge,
+    }
+end
+
+function LoreEngine.RecordFieldInsightKill(location, rank, creatureType)
+    if not location or LoreEngine.IsCritterEncounter(rank, creatureType) then
+        return nil
+    end
+
+    local store = LoreEngine.EnsureFieldInsightsInitialized()
+    if not store then
+        return nil
+    end
+
+    local zoneKey, displayName = LoreEngine.ResolveInsightZone(
+        location.mapID,
+        location.zoneName,
+        location.parentMapName,
+        location.isInInstance == true
+    )
+    if not zoneKey then
+        return nil
+    end
+
+    local rec = store.zones[zoneKey]
+    if not rec then
+        rec = {
+            displayName = displayName or zoneKey,
+            charges = 0,
+            progress = 0,
+        }
+        store.zones[zoneKey] = rec
+    elseif displayName and displayName ~= "" then
+        rec.displayName = displayName
+    end
+
+    local maxCharges = LoreEngine.FIELD_INSIGHT_MAX_CHARGES
+    local perCharge = LoreEngine.FIELD_INSIGHT_KILLS_PER_CHARGE
+
+    -- Progress pauses at max charges until the player spends an insight.
+    if (rec.charges or 0) >= maxCharges then
+        rec.charges = maxCharges
+        rec.progress = 0
+        return {
+            earned = false,
+            capped = true,
+            zoneKey = zoneKey,
+            displayName = rec.displayName,
+            charges = rec.charges,
+            maxCharges = maxCharges,
+            progress = 0,
+        }
+    end
+
+    rec.progress = (rec.progress or 0) + 1
+    if rec.progress >= perCharge then
+        rec.progress = 0
+        rec.charges = math.min(maxCharges, (rec.charges or 0) + 1)
+        return {
+            earned = true,
+            capped = (rec.charges >= maxCharges),
+            zoneKey = zoneKey,
+            displayName = rec.displayName,
+            charges = rec.charges,
+            maxCharges = maxCharges,
+            progress = 0,
+        }
+    end
+
+    return {
+        earned = false,
+        capped = false,
+        zoneKey = zoneKey,
+        displayName = rec.displayName,
+        charges = rec.charges or 0,
+        maxCharges = maxCharges,
+        progress = rec.progress,
+    }
+end
+
+local function HasSpellOrSameNameInTable(spells, spellID, abilityName)
+    if type(spells) ~= "table" then
+        return false
+    end
+    if spellID and spells[spellID] then
+        return true
+    end
+    if type(abilityName) == "string" and abilityName ~= "" and C_Spell and C_Spell.GetSpellInfo then
+        local lowerTarget = abilityName:lower()
+        for existingID, _ in pairs(spells) do
+            if type(existingID) == "number" then
+                local info = C_Spell.GetSpellInfo(existingID)
+                if info and type(info.name) == "string" and info.name:lower() == lowerTarget then
+                    return true
+                end
+            end
+        end
+    end
+    return false
+end
+
+function LoreEngine.SpendFieldInsightOnAbility(npcID, ability, abilityIndex, filterParent, filterZone, isInstanceHint)
+    if not npcID or type(ability) ~= "table" then
+        return false, "Invalid ability."
+    end
+
+    local mobData, resolvedID = FindDBEntryForNpcID(npcID)
+    if not mobData or not resolvedID then
+        return false, "Defeat this creature first before studying its field notes."
+    end
+
+    if LoreEngine.IsAbilityObserved(resolvedID, ability, abilityIndex) then
+        return false, "This ability is already unlocked."
+    end
+
+    local store = LoreEngine.EnsureFieldInsightsInitialized()
+    local zoneKey, displayName = LoreEngine.ResolveInsightZoneForMob(resolvedID, filterParent, filterZone, isInstanceHint)
+    if not store or not zoneKey then
+        return false, "Could not determine this creature's zone."
+    end
+
+    local rec = store.zones[zoneKey]
+    if not rec or (rec.charges or 0) < 1 then
+        return false, "No Field Insights available for " .. (displayName or zoneKey) .. "."
+    end
+
+    rec.charges = rec.charges - 1
+
+    mobData.insightUnlocks = mobData.insightUnlocks or {}
+    mobData.insightUnlocks.abilities = mobData.insightUnlocks.abilities or {}
+    if type(ability.spellID) == "number" then
+        mobData.insightUnlocks.abilities["id:" .. tostring(ability.spellID)] = true
+        mobData.spells = mobData.spells or {}
+        if not HasSpellOrSameNameInTable(mobData.spells, ability.spellID, ability.name) then
+            mobData.spells[ability.spellID] = true
+        end
+    end
+    if type(ability.name) == "string" and ability.name ~= "" then
+        mobData.insightUnlocks.abilities["name:" .. ability.name:lower()] = true
+    end
+
+    LoreEngine.InvalidateCache()
+
+    return true, {
+        npcID = resolvedID,
+        mobName = mobData.name or "Unknown Creature",
+        ability = ability,
+        zoneKey = zoneKey,
+        displayName = rec.displayName or displayName or zoneKey,
+        remainingCharges = rec.charges,
+    }
+end
+
+function LoreEngine.SpendFieldInsightOnNamedSection(npcID, section, filterParent, filterZone, isInstanceHint)
+    if not npcID or type(section) ~= "table" or type(section.title) ~= "string" or section.title == "" then
+        return false, "Invalid field note section."
+    end
+
+    local mobData, resolvedID = FindDBEntryForNpcID(npcID)
+    if not mobData or not resolvedID then
+        return false, "Defeat this creature first before studying its field notes."
+    end
+
+    local titleKey = section.title:lower()
+    if mobData.insightUnlocks and mobData.insightUnlocks.sections and mobData.insightUnlocks.sections[titleKey] then
+        return false, "This field note is already unlocked."
+    end
+
+    local store = LoreEngine.EnsureFieldInsightsInitialized()
+    local zoneKey, displayName = LoreEngine.ResolveInsightZoneForMob(resolvedID, filterParent, filterZone, isInstanceHint)
+    if not store or not zoneKey then
+        return false, "Could not determine this creature's zone."
+    end
+
+    local rec = store.zones[zoneKey]
+    if not rec or (rec.charges or 0) < 1 then
+        return false, "No Field Insights available for " .. (displayName or zoneKey) .. "."
+    end
+
+    rec.charges = rec.charges - 1
+
+    mobData.insightUnlocks = mobData.insightUnlocks or {}
+    mobData.insightUnlocks.sections = mobData.insightUnlocks.sections or {}
+    mobData.insightUnlocks.sections[titleKey] = true
+
+    LoreEngine.InvalidateCache()
+
+    return true, {
+        npcID = resolvedID,
+        mobName = mobData.name or "Unknown Creature",
+        section = section,
+        zoneKey = zoneKey,
+        displayName = rec.displayName or displayName or zoneKey,
+        remainingCharges = rec.charges,
+    }
 end
 
 function LoreEngine.EvaluateAbilities(entry, npcID)
@@ -893,7 +1376,7 @@ function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
     return unlocked
 end
 
--- Checks whether a newly recorded spellID matches a curated ability entry in Lore/NamedMobs.lua.
+-- Checks whether a newly recorded spellID matches a curated ability entry in Lore/Zones/*.lua.
 function LoreEngine.FindMatchingNamedAbility(npcID, spellID)
     local named = LoreEngine.GetNamedMob(npcID)
     if not named or type(named.abilities) ~= "table" or type(spellID) ~= "number" then
@@ -974,9 +1457,9 @@ end
 -- =========================================================================
 
 -- Resolves all lore layers for a selected mob:
---   Layer 1: Unique named mob entry (Lore/NamedMobs.lua)
+--   Layer 1: Unique named mob entry (Lore/Zones/*.lua)
 --   Layer 2/3: Species/Faction entry + regional context (Lore/Species.lua)
-function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone)
+function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHint)
     local mobData, resolvedID = FindDBEntryForNpcID(npcID)
     local effectiveID = resolvedID or npcID
     local named = LoreEngine.GetNamedMob(effectiveID, mobData and mobData.name, filterParent, filterZone)
@@ -995,20 +1478,31 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone)
 
     local namedAbilities, namedAbilitiesObserved, namedAbilitiesTotal = LoreEngine.EvaluateAbilities(named, npcID)
 
+    local insightSections = mobData and mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
     local namedSections = named and LoreEngine.EvaluateSections(named, {
         totalKills = mobKills,
         zones = speciesStats.zones,
         killsByZone = speciesStats.killsByZone,
-    }, filterParent, filterZone) or {}
+    }, filterParent, filterZone, insightSections) or {}
 
+    -- Species lore is never unlockable with Field Insights (insightUnlockedSections omitted).
     local speciesSections = species and LoreEngine.EvaluateSections(species, speciesStats, filterParent, filterZone) or {}
     local speciesSubgroups, speciesSubgroupsDiscovered, speciesSubgroupsTotal =
         LoreEngine.EvaluateSubgroups(species, speciesStats, filterParent, filterZone)
     local speciesHistory, speciesHistoryUnlocked, speciesHistoryTotal =
         LoreEngine.EvaluateHistory(species, speciesStats, filterParent, filterZone)
 
+    local insightZoneKey, insightZoneDisplay = LoreEngine.ResolveInsightZoneForMob(
+        effectiveID,
+        filterParent,
+        filterZone,
+        isInstanceHint
+    )
+    local insightInfo = insightZoneKey and LoreEngine.GetFieldInsightInfo(insightZoneKey, insightZoneDisplay) or nil
+
     return {
         npcID = npcID,
+        resolvedNpcID = resolvedID,
         mobData = mobData,
         named = named,
         species = species,
@@ -1025,10 +1519,65 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone)
         speciesHistory = speciesHistory,
         speciesHistoryUnlocked = speciesHistoryUnlocked,
         speciesHistoryTotal = speciesHistoryTotal,
+        insightInfo = insightInfo,
         filterParent = filterParent,
         filterZone = filterZone,
+        isInstance = isInstanceHint,
         hasAnyLore = (named ~= nil or species ~= nil),
     }
+end
+
+-- Evaluates how completely a creature's Lore entry has been discovered for list indicators:
+--   "complete"     -> Creature entry AND its Species lore (sections, subgroups, history) are 100% unlocked.
+--   "mob_complete" -> This creature's own abilities & notes are 100% unlocked, but its Species still has locked lore.
+--   "incomplete"   -> Creature still has unobserved abilities or locked creature notes.
+--   "none"         -> No lore entry exists yet for this creature or its species.
+function LoreEngine.GetMobCompletionStatus(npcID, filterParent, filterZone)
+    if not npcID then
+        return "none"
+    end
+    local bundle = LoreEngine.ResolveMobLore(npcID, filterParent, filterZone)
+    if not bundle or not bundle.hasAnyLore then
+        return "none"
+    end
+
+    local mobComplete = true
+    if bundle.named then
+        if (bundle.namedAbilitiesObserved or 0) < (bundle.namedAbilitiesTotal or 0) then
+            mobComplete = false
+        else
+            for _, item in ipairs(bundle.namedSections or {}) do
+                if not item.unlocked then
+                    mobComplete = false
+                    break
+                end
+            end
+        end
+    else
+        mobComplete = false
+    end
+
+    local speciesComplete = true
+    if bundle.species then
+        if (bundle.speciesSubgroupsDiscovered or 0) < (bundle.speciesSubgroupsTotal or 0)
+            or (bundle.speciesHistoryUnlocked or 0) < (bundle.speciesHistoryTotal or 0) then
+            speciesComplete = false
+        else
+            for _, item in ipairs(bundle.speciesSections or {}) do
+                if not item.unlocked then
+                    speciesComplete = false
+                    break
+                end
+            end
+        end
+    end
+
+    if (bundle.named and mobComplete and speciesComplete) or (not bundle.named and bundle.species and speciesComplete) then
+        return "complete"
+    elseif bundle.named and mobComplete then
+        return "mob_complete"
+    end
+    return "incomplete"
 end
 
 -- =========================================================================
@@ -1059,14 +1608,15 @@ function LoreEngine.ResolveLinkTarget(ref)
     end
 
     if kind == "npc" then
-        local npcID = tonumber(rawID)
-        local entry = npcID and LoreEngine.GetNamedMob(npcID) or nil
-        local discovered = LoreEngine.IsMobDiscovered(npcID)
-        local mobData = npcID and MobCompendiumDB and MobCompendiumDB[npcID] or nil
+        local npcKey = tonumber(rawID) or rawID:lower()
+        local entry = LoreEngine.GetNamedMob(npcKey)
+        local mobData, dbNpcID = FindDBEntryForNpcID(npcKey)
+        local discovered = (dbNpcID ~= nil)
+        local resolvedID = dbNpcID or (type(npcKey) == "number" and npcKey or nil)
         return {
             kind = "npc",
-            id = npcID,
-            key = npcID and tostring(npcID) or rawID,
+            id = resolvedID or npcKey,
+            key = resolvedID and tostring(resolvedID) or tostring(npcKey),
             title = (entry and entry.name) or (mobData and mobData.name) or rawID,
             subtitle = entry and entry.subtitle or nil,
             zone = entry and entry.zone or nil,
@@ -1318,7 +1868,7 @@ NS.RegisterSlashCommand({
         end
 
         local bundle = LoreEngine.ResolveMobLore(npcID)
-        local displayName = (bundle.mobData and bundle.mobData.name) or (bundle.named and bundle.named.name) or ("NPC " .. npcID)
+        local displayName = (bundle.mobData and bundle.mobData.name) or (bundle.named and bundle.named.name) or ("NPC " .. tostring(npcID))
         print(string.format(
             "|cff00ffff[MobC Lore]|r %s (npcID %d) — Named=%s, Species=%s, MobKills=%d, SpeciesKills=%d",
             displayName,
@@ -1338,6 +1888,18 @@ NS.RegisterSlashCommand({
                 table.sort(aliases)
                 print("  |cffaaaaaaMerged alias npcIDs: " .. table.concat(aliases, ", ") .. "|r")
             end
+        end
+
+        if bundle.insightInfo and bundle.insightInfo.zoneKey then
+            local info = bundle.insightInfo
+            print(string.format(
+                "  |cff59ebccField Insights (%s): %d/%d (progress %d/%d)|r",
+                info.displayName,
+                info.charges,
+                info.maxCharges,
+                info.progress,
+                info.killsPerCharge
+            ))
         end
 
         for _, sec in ipairs(bundle.namedSections) do

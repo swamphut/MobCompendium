@@ -206,6 +206,6 @@ function NS.UI.RightColumn.Update(npcID, filterParent, filterZone, isInstance)
         NS.UI.SpellList.Update(data, isInstance, npcID, filterParent, filterZone)
     end
     if NS.UI.LorePanel then
-        NS.UI.LorePanel.Update(npcID, filterParent, filterZone)
+        NS.UI.LorePanel.Update(npcID, filterParent, filterZone, isInstance)
     end
 end

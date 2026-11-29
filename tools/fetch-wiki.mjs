@@ -5,7 +5,7 @@
  * Fetches a Warcraft Wiki article (https://warcraft.wiki.gg) via the official
  * MediaWiki Action API, cleans the wikitext into readable prose, extracts
  * infobox facts and npcIDs, and writes a human-editable Lua entry directly into
- * Lore/Species.lua or Lore/NamedMobs.lua.
+ * Lore/Species.lua or Lore/Zones/<Zone>.lua (auto-registered in Zones.xml).
  *
  * Zero external dependencies — uses Node.js built-in fetch().
  *
@@ -27,7 +27,8 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
 const SPECIES_FILE = path.join(ROOT_DIR, "Lore", "Species.lua");
-const NAMED_MOBS_FILE = path.join(ROOT_DIR, "Lore", "NamedMobs.lua");
+const ZONES_DIR = path.join(ROOT_DIR, "Lore", "Zones");
+const ZONES_XML_FILE = path.join(ZONES_DIR, "Zones.xml");
 
 const API_URL = "https://warcraft.wiki.gg/api.php";
 const USER_AGENT = "MobCompendiumWikiTool/1.0 (https://warcraft.wiki.gg; CC BY-SA 4.0 attribution)";
@@ -120,10 +121,10 @@ Usage:
 Options:
   --species             Save as a species entry in Lore/Species.lua
   --faction             Save as a faction entry in Lore/Species.lua
-  --npc                 Save as a unique named mob in Lore/NamedMobs.lua
+  --npc                 Save as a unique named mob in Lore/Zones/<Zone>.lua
   --id <id>             Override slug ID (for species) or numeric npcID (for --npc)
   --species-id <slug>   Link a named mob to a species/faction ID (e.g. virmen)
-  --zone "<Zone>"       Override zone label for a named mob
+  --zone "<Zone>"       Override zone label & target zone file for a named mob
   --include-trivia      Include "Notes and trivia" section
   --all-sections        Keep sections normally skipped (except Gallery/References/Links/Patch)
   --overwrite           Replace an existing entry block if it already exists
@@ -417,9 +418,10 @@ function cleanWikitext(raw) {
     text = text.replace(/\[https?:\/\/[^\s\]]+\s+([^\]]+)\]/g, "$1");
     text = text.replace(/\[https?:\/\/[^\s\]]+\]/g, "");
 
-    // Strip bold/italic wiki quotes (including multi-line italics), definition headings (;Title), and HTML tags.
+    // Strip bold/italic wiki quotes (including multi-line italics), definition headings (;Title), indent colons (:Quote), and HTML tags.
     text = text.replace(/'''|''/g, "");
     text = text.replace(/^;+\s*/gm, "");
+    text = text.replace(/^:+\s*/gm, "");
     text = text.replace(/<br\s*\/?>/gi, "\n");
     text = text.replace(/<\/?[a-z][^>]*>/gi, "");
 
@@ -778,23 +780,30 @@ function parseArticle(page, opts) {
     const boxName = primaryBox ? primaryBox.name.toLowerCase() : "";
     const boxParams = primaryBox ? parseInfoboxParams(primaryBox.inner) : {};
 
+    const hasNpcBox = boxName.startsWith("npcbox");
     const elinks = extractTemplates(raw, (n) => /^elinks-npc/i.test(n));
-    let detectedNpcId = null;
-    if (elinks[0]) {
-        const parts = splitTopLevelPipes(elinks[0].inner).slice(1);
+    const detectedNpcIds = [];
+    const seenNpcIds = new Set();
+    for (const tpl of elinks) {
+        const parts = splitTopLevelPipes(tpl.inner).slice(1);
         for (const p of parts) {
             const trimmed = p.trim();
             if (/^\d+$/.test(trimmed)) {
-                detectedNpcId = Number(trimmed);
-                break;
+                const num = Number(trimmed);
+                if (!seenNpcIds.has(num)) {
+                    seenNpcIds.add(num);
+                    detectedNpcIds.push(num);
+                }
             }
         }
     }
+    const detectedNpcId = detectedNpcIds[0] || null;
+    const extraNpcIds = detectedNpcIds.slice(1);
 
     // Decide mode automatically if not specified.
     let mode = opts.mode;
     if (mode === "auto") {
-        if (boxName.startsWith("npcbox") || detectedNpcId) {
+        if (hasNpcBox || detectedNpcId) {
             mode = "npc";
         } else if (boxName.includes("faction") || boxName.includes("organization")) {
             mode = "faction";
@@ -951,16 +960,35 @@ function parseArticle(page, opts) {
     const raceLinkMatch = raceRaw.match(/\[\[([^|#\]]+)/);
     const raceTarget = raceLinkMatch ? cleanWikitext(raceLinkMatch[1]) : null;
     const requestedSlug = opts.title ? slugify(opts.title) : null;
-    const finalSlug = opts.id && mode !== "npc" ? slugify(opts.id) : slugify(page.title);
+    const hasNumericOptId = opts.id && /^\d+$/.test(String(opts.id).trim());
+    const finalSlug = opts.id && (!hasNumericOptId || mode !== "npc") ? slugify(opts.id) : slugify(page.title);
     const aliases = [];
     if (mode !== "npc" && requestedSlug && requestedSlug !== finalSlug) {
         aliases.push(requestedSlug);
     }
 
+    let npcID = detectedNpcId;
+    let aliasIDs = extraNpcIds;
+    if (mode === "npc" && opts.id) {
+        if (hasNumericOptId) {
+            npcID = Number(opts.id);
+            aliasIDs = detectedNpcIds.filter((id) => id !== npcID);
+        } else {
+            npcID = null;
+            aliasIDs = detectedNpcIds;
+        }
+    }
+    const npcKey = npcID != null && !Number.isNaN(npcID)
+        ? npcID
+        : (hasNpcBox || mode === "npc" ? finalSlug : null);
+
     return {
         mode,
         title: page.title,
-        npcID: opts.id && mode === "npc" ? Number(opts.id) : detectedNpcId,
+        hasNpcBox,
+        npcID,
+        npcKey,
+        aliasIDs,
         slug: finalSlug,
         aliases,
         race: boxParams.race ? cleanWikitext(boxParams.race) : null,
@@ -1156,12 +1184,19 @@ function generateSpeciesLua(parsed) {
 }
 
 function generateNamedMobLua(parsed, opts) {
-    if (!parsed.npcID || Number.isNaN(parsed.npcID)) {
+    const entryKey = (parsed.npcID != null && !Number.isNaN(parsed.npcID))
+        ? parsed.npcID
+        : (parsed.npcKey || parsed.slug);
+    if (!entryKey) {
         throw new Error(
-            `Could not detect a numeric npcID from {{Elinks-NPC}} on "${parsed.title}". ` +
+            `Could not determine an npcID or slug key for "${parsed.title}". ` +
             `Pass one explicitly with --id <npcID>.`
         );
     }
+
+    const isNumericKey = typeof entryKey === "number";
+    const keyMarker = String(entryKey);
+    const keyLua = isNumericKey ? String(entryKey) : luaString(entryKey);
 
     const speciesId = opts.speciesId
         ? slugify(opts.speciesId)
@@ -1172,10 +1207,13 @@ function generateNamedMobLua(parsed, opts) {
     const subtitle = subtitleParts.join(" · ") || "Named Creature";
 
     const lines = [];
-    lines.push(`-- === ENTRY: ${parsed.npcID} ===`);
-    lines.push(`NS.RegisterNamedMob(${parsed.npcID}, {`);
+    lines.push(`-- === ENTRY: ${keyMarker} ===`);
+    lines.push(`NS.RegisterNamedMob(${keyLua}, {`);
     lines.push(`    name = ${luaString(parsed.title)},`);
     lines.push(`    subtitle = ${luaString(subtitle)},`);
+    if (parsed.aliasIDs && parsed.aliasIDs.length > 0) {
+        lines.push(`    aliasIDs = { ${parsed.aliasIDs.join(", ")} },`);
+    }
     if (speciesId) {
         lines.push(`    species = ${luaString(speciesId)},`);
     }
@@ -1218,7 +1256,7 @@ function generateNamedMobLua(parsed, opts) {
     }
     lines.push(`    },`);
     lines.push(`})`);
-    lines.push(`-- === END: ${parsed.npcID} ===`);
+    lines.push(`-- === END: ${keyMarker} ===`);
 
     return lines.join("\n");
 }
@@ -1243,6 +1281,131 @@ const FILE_HEADERS = {
         "",
     ].join("\n"),
 };
+
+const INVALID_ZONE_NAMES = new Set([
+    "",
+    "unknown",
+    "various",
+    "n/a",
+    "none",
+    "azeroth",
+    "multiple",
+]);
+
+function normalizeZoneLabel(raw) {
+    return String(raw || "")
+        .trim()
+        .replace(/^Category:/i, "")
+        .replace(/\s+(mobs|critters|npcs)$/i, "")
+        .trim();
+}
+
+function zoneToFileName(zoneName) {
+    let cleaned = normalizeZoneLabel(zoneName).replace(/^the\s+/i, "").trim();
+    if (!cleaned || INVALID_ZONE_NAMES.has(cleaned.toLowerCase())) {
+        return "Misc.lua";
+    }
+    cleaned = cleaned.replace(/['’]/g, "");
+    const words = cleaned.split(/[^a-zA-Z0-9]+/).filter(Boolean);
+    if (words.length === 0) {
+        return "Misc.lua";
+    }
+    const pascal = words
+        .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+        .join("");
+    return `${pascal}.lua`;
+}
+
+function inferZoneFromLocation(location) {
+    if (!location) return "Misc";
+    const firstSegment = String(location).split(";")[0].trim();
+    const parts = firstSegment
+        .split(",")
+        .map((p) => p.trim())
+        .filter(Boolean);
+    if (parts.length === 0) return "Misc";
+
+    // Prefer an existing Lore/Zones/<Zone>.lua file if any comma segment matches it.
+    for (let i = parts.length - 1; i >= 0; i--) {
+        const fn = zoneToFileName(parts[i]);
+        if (fn !== "Misc.lua" && fs.existsSync(path.join(ZONES_DIR, fn))) {
+            return parts[i];
+        }
+    }
+
+    // Warcraft Wiki locations are usually "Subzone, Zone" -> take the last segment.
+    const candidate = parts[parts.length - 1];
+    if (INVALID_ZONE_NAMES.has(candidate.toLowerCase())) {
+        return "Misc";
+    }
+    return candidate;
+}
+
+function getZoneFilePath(zoneName) {
+    return path.join(ZONES_DIR, zoneToFileName(zoneName));
+}
+
+function makeZoneFileHeader(zoneLabel) {
+    const clean = normalizeZoneLabel(zoneLabel);
+    const label = clean && !INVALID_ZONE_NAMES.has(clean.toLowerCase())
+        ? clean
+        : "Miscellaneous / Cross-Zone";
+    return [
+        `-- Named Mob lore entries for ${label} (keyed by npcID) for MobCompendium.`,
+        "-- Adapted from Warcraft Wiki (https://warcraft.wiki.gg), licensed under CC BY-SA 4.0.",
+        "-- Safe to hand-edit in any text editor; save and type /reload in WoW to see changes.",
+        "local _, NS = ...",
+        "",
+    ].join("\n");
+}
+
+function listZoneFiles() {
+    if (!fs.existsSync(ZONES_DIR)) {
+        return [];
+    }
+    return fs
+        .readdirSync(ZONES_DIR)
+        .filter((f) => f.toLowerCase().endsWith(".lua"))
+        .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }))
+        .map((f) => path.join(ZONES_DIR, f));
+}
+
+function ensureZoneRegisteredInXml(zoneFilePath) {
+    fs.mkdirSync(ZONES_DIR, { recursive: true });
+    const fileName = path.basename(zoneFilePath);
+    const existingFiles = new Set();
+
+    if (fs.existsSync(ZONES_XML_FILE)) {
+        const xml = fs.readFileSync(ZONES_XML_FILE, "utf8");
+        for (const m of xml.matchAll(/<Script\s+file="([^"]+)"\s*\/>/gi)) {
+            existingFiles.add(m[1]);
+        }
+    }
+
+    const alreadyRegistered = Array.from(existingFiles).some(
+        (f) => f.toLowerCase() === fileName.toLowerCase()
+    );
+    if (alreadyRegistered) {
+        return false;
+    }
+
+    existingFiles.add(fileName);
+    const sorted = Array.from(existingFiles).sort((a, b) => {
+        if (a.toLowerCase() === "misc.lua") return 1;
+        if (b.toLowerCase() === "misc.lua") return -1;
+        return a.localeCompare(b, "en", { sensitivity: "base" });
+    });
+
+    const lines = [
+        `<Ui xmlns="http://www.blizzard.com/wow/ui/">`,
+        `    <!-- Auto-maintained by tools/fetch-zone.mjs and tools/fetch-wiki.mjs -->`,
+        ...sorted.map((f) => `    <Script file="${f}"/>`),
+        `</Ui>`,
+        "",
+    ];
+    fs.writeFileSync(ZONES_XML_FILE, lines.join("\n"), "utf8");
+    return true;
+}
 
 function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
     fs.mkdirSync(path.dirname(filePath), { recursive: true });
@@ -1353,12 +1516,32 @@ async function main() {
 
     const isNpc = parsed.mode === "npc";
     const block = isNpc ? generateNamedMobLua(parsed, opts) : generateSpeciesLua(parsed);
-    const targetFile = isNpc ? NAMED_MOBS_FILE : SPECIES_FILE;
-    const entryKey = isNpc ? String(parsed.npcID) : parsed.slug;
+    const entryKey = isNpc ? String(parsed.npcKey || parsed.slug) : parsed.slug;
+    const keyDesc = isNpc
+        ? (parsed.npcID != null ? "npcID " + entryKey : "name-keyed '" + entryKey + "'")
+        : parsed.mode + " '" + entryKey + "'";
+
+    let targetFile = SPECIES_FILE;
+    let existingZoneFile = null;
+    let zoneLabel = null;
+    if (isNpc) {
+        zoneLabel = opts.zone || inferZoneFromLocation(parsed.location);
+        const defaultZoneFile = getZoneFilePath(zoneLabel);
+        existingZoneFile = findNamedMobInZones(entryKey, parsed.title, defaultZoneFile);
+        targetFile = existingZoneFile || defaultZoneFile;
+    }
 
     if (opts.dryRun) {
+        console.error(`[DRY RUN] Target: ${path.relative(ROOT_DIR, targetFile)}`);
         console.log(block);
         return;
+    }
+
+    if (isNpc && existingZoneFile && !opts.overwrite) {
+        throw new Error(
+            `Entry "${entryKey}" (${parsed.title}) already exists in ${path.relative(ROOT_DIR, existingZoneFile)}.\n` +
+            `Use --overwrite to replace it (your other hand-edited entries remain untouched).`
+        );
     }
 
     // If a redirected species fetch targets an entry that already exists (without --overwrite),
@@ -1381,15 +1564,22 @@ async function main() {
 
     const action = upsertEntryBlock(
         targetFile,
-        isNpc ? FILE_HEADERS.named : FILE_HEADERS.species,
+        isNpc ? makeZoneFileHeader(zoneLabel) : FILE_HEADERS.species,
         entryKey,
         block,
         opts.overwrite
     );
 
+    const registeredInXml = isNpc ? ensureZoneRegisteredInXml(targetFile) : false;
+
     console.log(
-        `[${action.toUpperCase()}] ${parsed.title} (${isNpc ? "npcID " + entryKey : parsed.mode + " '" + entryKey + "'"}) -> ${path.relative(ROOT_DIR, targetFile)}`
+        `[${action.toUpperCase()}] ${parsed.title} (${keyDesc}) -> ${path.relative(ROOT_DIR, targetFile)}`
     );
+    if (registeredInXml) {
+        console.log(
+            `Manifest: Registered ${path.basename(targetFile)} in ${path.relative(ROOT_DIR, ZONES_XML_FILE)} (restart WoW once to load new zone files).`
+        );
+    }
     if (!isNpc && parsed.aliases && parsed.aliases.length > 0) {
         console.log(`Aliases:  ${parsed.aliases.join(", ")} (redirected from "${opts.title}")`);
     }
@@ -1420,7 +1610,79 @@ async function main() {
     }
 }
 
-main().catch((err) => {
-    console.error("Error:", err.message);
-    process.exit(1);
-});
+function namedMobExistsInFile(filePath, idOrKey, sourceTitle = null) {
+    if (!idOrKey || !fs.existsSync(filePath)) {
+        return false;
+    }
+    const text = fs.readFileSync(filePath, "utf8");
+    const keyStr = String(idOrKey);
+    if (
+        text.includes(`-- === ENTRY: ${keyStr} ===`) ||
+        text.includes(`NS.RegisterNamedMob(${keyStr},`) ||
+        text.includes(`NS.RegisterNamedMob(${luaString(keyStr)},`)
+    ) {
+        return true;
+    }
+    if (sourceTitle && text.includes(`source = ${luaString(sourceTitle)},`)) {
+        return true;
+    }
+    return false;
+}
+
+function findNamedMobInZones(idOrKey, sourceTitle = null, preferredFile = null) {
+    const checked = new Set();
+    if (preferredFile) {
+        const resolvedPref = path.resolve(preferredFile);
+        checked.add(resolvedPref.toLowerCase());
+        if (namedMobExistsInFile(resolvedPref, idOrKey, sourceTitle)) {
+            return resolvedPref;
+        }
+    }
+    for (const filePath of listZoneFiles()) {
+        const resolved = path.resolve(filePath);
+        if (checked.has(resolved.toLowerCase())) continue;
+        checked.add(resolved.toLowerCase());
+        if (namedMobExistsInFile(resolved, idOrKey, sourceTitle)) {
+            return resolved;
+        }
+    }
+    return null;
+}
+
+export {
+    API_URL,
+    USER_AGENT,
+    ROOT_DIR,
+    SPECIES_FILE,
+    ZONES_DIR,
+    ZONES_XML_FILE,
+    FILE_HEADERS,
+    slugify,
+    normalizeZoneLabel,
+    zoneToFileName,
+    inferZoneFromLocation,
+    getZoneFilePath,
+    makeZoneFileHeader,
+    listZoneFiles,
+    ensureZoneRegisteredInXml,
+    fetchWikiPage,
+    parseArticle,
+    generateSpeciesLua,
+    generateNamedMobLua,
+    upsertEntryBlock,
+    mergeSpeciesAliases,
+    speciesExistsInFile,
+    namedMobExistsInFile,
+    findNamedMobInZones,
+};
+
+const isDirectRun =
+    process.argv[1] &&
+    path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
+
+if (isDirectRun) {
+    main().catch((err) => {
+        console.error("Error:", err.message);
+        process.exit(1);
+    });
+}

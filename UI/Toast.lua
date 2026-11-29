@@ -54,6 +54,13 @@ local STYLE_CONFIG = {
         defaultIcon = "Interface\\Icons\\INV_Misc_Note_02",
         rightTab = "lore",
     },
+    fieldInsight = {
+        header = "FIELD INSIGHT EARNED",
+        accent = { 0.35, 0.92, 0.78 },
+        border = { 0.35, 0.88, 0.75 },
+        defaultIcon = "Interface\\Icons\\INV_Misc_Spyglass_03",
+        rightTab = "lore",
+    },
 }
 
 local toastFrame
@@ -417,6 +424,13 @@ NS.RegisterSlashCommand({
             subtitle = "Hozen",
             force = true,
         })
-        print("|cff00ffffMobCompendium:|r Queued 4 sample discovery toasts.")
+        Toast.Enqueue({
+            kind = "fieldInsight",
+            title = "The Wandering Isle (2/3)",
+            subtitle = "Shift+Click a locked creature ability to uncover it",
+            npcID = 55506,
+            force = true,
+        })
+        print("|cff00ffffMobCompendium:|r Queued 5 sample discovery toasts.")
     end,
 })
