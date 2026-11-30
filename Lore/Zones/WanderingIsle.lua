@@ -67,6 +67,7 @@ NS.RegisterNamedMob(53714, {
 NS.RegisterNamedMob(53704, {
     name = "Corsac Fox",
     subtitle = "Fox",
+    aliasIDs = { 57797 },
     species = "fox",
     zone = "Dawning Valley, Wandering Isle",
     source = "Corsac Fox",
@@ -176,6 +177,7 @@ NS.RegisterNamedMob(54134, {
 NS.RegisterNamedMob(59637, {
     name = "Amberleaf Troublemaker",
     subtitle = "Sprite",
+    aliasIDs = { 61801 },
     species = "sprite",
     zone = "Cave of Meditation, Wandering Isle",
     source = "Amberleaf Troublemaker",
@@ -229,6 +231,7 @@ NS.RegisterNamedMob(56730, {
 NS.RegisterNamedMob(57205, {
     name = "Fe-Feng Hozen",
     subtitle = "Hozen · Fe-Feng tribe",
+    aliasIDs = { 54131 },
     species = "hozen",
     zone = "Wu-Song Village, Wandering Isle",
     source = "Fe-Feng Hozen",
@@ -768,53 +771,6 @@ NS.RegisterNamedMob(60858, {
     },
 })
 -- === END: 60858 ===
-
--- === ENTRY: 54131 ===
-NS.RegisterNamedMob(54131, {
-    name = "Fe-Feng Hozen",
-    subtitle = "Hozen · Fe-Feng tribe",
-    species = "hozen",
-    zone = "Wu-Song Village, Wandering Isle",
-    source = "Fe-Feng Hozen",
-    facts = {
-        { "Race", "Hozen" },
-        { "Creature Type", "Humanoid" },
-        { "Affiliation", "Fe-Feng tribe" },
-        { "Location", "Wu-Song Village, Wandering Isle" },
-        { "Status", "Killable" },
-    },
-    summary = [=[Fe-Feng Hozen are hozen found at Wu-Song Village on the Wandering Isle.]=],
-    
-    abilities = {
-        {
-            spellID = 115006,
-            name = "Hozen Rage",
-            text = [=[Fills your heart with rage, increasing all damage inflicted and damage taken by 15%.]=],
-        },
-        {
-            spellID = 114974,
-            name = "Impale",
-            text = [=[Impales an enemy, inflicting damage every 3 sec. for 9 sec.]=],
-        },
-        {
-            spellID = 109136,
-            name = "Monkey on your back!",
-            text = [=[It seems there's a monkey on your back. Uncomfortable.]=],
-        },
-        {
-            spellID = 121484,
-            name = "Ook'em",
-            text = [=[Pounds the ground causing rocks to fly up and inflict damage to all nearby enemies.]=],
-        },
-    },
-    sections = {
-        {
-            title = "Objective of",
-            text = [=[- The Way of the Huojin]=],
-        },
-    },
-})
--- === END: 54131 ===
 
 -- === ENTRY: 64442 ===
 NS.RegisterNamedMob(64442, {
@@ -1392,8 +1348,8 @@ NS.RegisterNamedMob(55786, {
 })
 -- === END: 55786 ===
 
--- === ENTRY: fe_feng_ruffian ===
-NS.RegisterNamedMob("fe_feng_ruffian", {
+-- === ENTRY: 55632 ===
+NS.RegisterNamedMob(55632, {
     name = "Fe-Feng Ruffian",
     subtitle = "Hozen · Fe-Feng tribe",
     species = "hozen",
@@ -1428,7 +1384,7 @@ NS.RegisterNamedMob("fe_feng_ruffian", {
         },
     },
 })
--- === END: fe_feng_ruffian ===
+-- === END: 55632 ===
 
 -- === ENTRY: felguard_invader ===
 NS.RegisterNamedMob("felguard_invader", {

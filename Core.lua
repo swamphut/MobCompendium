@@ -501,6 +501,25 @@ local function MergeEntryInto(sourceID, targetID)
     end
 
     MobCompendiumDB[sourceID] = nil
+    if type(MobCompendiumDB.unreadDiscoveries) == "table" and MobCompendiumDB.unreadDiscoveries[sourceID] then
+        local srcUnread = MobCompendiumDB.unreadDiscoveries[sourceID]
+        local dstUnread = MobCompendiumDB.unreadDiscoveries[targetID]
+        if type(dstUnread) ~= "table" then
+            MobCompendiumDB.unreadDiscoveries[targetID] = srcUnread
+        elseif type(srcUnread) == "table" then
+            local seen = {}
+            for _, label in ipairs(dstUnread) do
+                seen[label] = true
+            end
+            for _, label in ipairs(srcUnread) do
+                if not seen[label] and #dstUnread < 12 then
+                    seen[label] = true
+                    table.insert(dstUnread, label)
+                end
+            end
+        end
+        MobCompendiumDB.unreadDiscoveries[sourceID] = nil
+    end
     aliasToCanonical[sourceID] = targetID
     for aID, mapped in pairs(aliasToCanonical) do
         if mapped == sourceID then
@@ -679,10 +698,88 @@ local function SyncStudiedAbilities()
 end
 
 -- =========================================================================
+-- Unread Discovery Markers (Tracked While Compendium Is Closed — Never Loot)
+-- =========================================================================
+
+local MAX_UNREAD_LABELS_PER_MOB = 12
+
+function NS.MarkUnreadDiscovery(rawNpcID, label)
+    if not rawNpcID or not MobCompendiumDB then
+        return
+    end
+    if NS.IsMainWindowShown and NS.IsMainWindowShown() then
+        return
+    end
+    local npcID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(rawNpcID)) or rawNpcID
+    if type(npcID) ~= "number" then
+        return
+    end
+
+    MobCompendiumDB.unreadDiscoveries = MobCompendiumDB.unreadDiscoveries or {}
+    local list = MobCompendiumDB.unreadDiscoveries[npcID]
+    if type(list) ~= "table" then
+        list = {}
+        MobCompendiumDB.unreadDiscoveries[npcID] = list
+    end
+
+    local text = (type(label) == "string" and label ~= "") and label or "New discovery"
+    for _, existing in ipairs(list) do
+        if existing == text then
+            return
+        end
+    end
+    if #list < MAX_UNREAD_LABELS_PER_MOB then
+        table.insert(list, text)
+    end
+end
+
+function NS.GetUnreadDiscoveries(rawNpcID)
+    if not rawNpcID or not MobCompendiumDB or type(MobCompendiumDB.unreadDiscoveries) ~= "table" then
+        return nil
+    end
+    local npcID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(rawNpcID)) or rawNpcID
+    local list = MobCompendiumDB.unreadDiscoveries[npcID] or MobCompendiumDB.unreadDiscoveries[rawNpcID]
+    if type(list) == "table" and #list > 0 then
+        return list
+    end
+    return nil
+end
+
+function NS.HasUnreadDiscovery(rawNpcID)
+    return NS.GetUnreadDiscoveries(rawNpcID) ~= nil
+end
+
+function NS.ClearUnreadDiscovery(rawNpcID)
+    if not rawNpcID or not MobCompendiumDB or type(MobCompendiumDB.unreadDiscoveries) ~= "table" then
+        return
+    end
+    local npcID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(rawNpcID)) or rawNpcID
+    MobCompendiumDB.unreadDiscoveries[rawNpcID] = nil
+    MobCompendiumDB.unreadDiscoveries[npcID] = nil
+
+    local entry = MobCompendiumDB[npcID]
+    if entry and type(entry.aliasIDs) == "table" then
+        for aliasID, _ in pairs(entry.aliasIDs) do
+            MobCompendiumDB.unreadDiscoveries[aliasID] = nil
+        end
+    end
+    if not next(MobCompendiumDB.unreadDiscoveries) then
+        MobCompendiumDB.unreadDiscoveries = nil
+    end
+end
+
+function NS.ClearAllUnreadDiscoveries()
+    if MobCompendiumDB then
+        MobCompendiumDB.unreadDiscoveries = nil
+    end
+end
+
+-- =========================================================================
 -- Discovery Toast Dispatch (Creatures, Abilities, Lore & History — Never Loot)
 -- =========================================================================
 
 local function EnqueueCreatureToast(npcID, mobName, rank, zoneLabel)
+    NS.MarkUnreadDiscovery(npcID, "New creature discovered")
     if not (NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue) then
         return
     end
@@ -699,12 +796,15 @@ local function EnqueueCreatureToast(npcID, mobName, rank, zoneLabel)
 end
 
 local function NotifyNewSpell(npcID, spellID)
-    if not (NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue) then
-        return
-    end
     local spellInfo = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
     local spellName = spellInfo and spellInfo.name
     if not spellName or spellName == "" then
+        return
+    end
+
+    NS.MarkUnreadDiscovery(npcID, "Ability: " .. spellName)
+
+    if not (NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue) then
         return
     end
 
@@ -1461,6 +1561,7 @@ local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
                 or location.parentMapName
             EnqueueCreatureToast(npcID, entry.name, encounter.rank or finalRank, toastZone)
         else
+            NS.MarkUnreadDiscovery(npcID, "New creature discovered")
             pendingCreatureToast[npcID] = true
         end
     end
@@ -1469,7 +1570,7 @@ local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
         NotifyNewSpell(npcID, sID)
     end
 
-    if beforeAbilitySnap and NS.LoreEngine and NS.UI and NS.UI.Toast then
+    if beforeAbilitySnap and NS.LoreEngine then
         local newAbilityUnlocks = NS.LoreEngine.DiffNamedAbilities(
             npcID,
             entry.name,
@@ -1484,11 +1585,14 @@ local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
                     entry.spells[abToast.spellID] = true
                 end
             end
-            NS.UI.Toast.Enqueue(abToast)
+            NS.MarkUnreadDiscovery(npcID, "Ability: " .. (abToast.title or "Unknown"))
+            if NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
+                NS.UI.Toast.Enqueue(abToast)
+            end
         end
     end
 
-    if beforeNamedSectionSnap and NS.LoreEngine and NS.LoreEngine.DiffNamedSections and NS.UI and NS.UI.Toast then
+    if beforeNamedSectionSnap and NS.LoreEngine and NS.LoreEngine.DiffNamedSections then
         local newNamedSections = NS.LoreEngine.DiffNamedSections(
             npcID,
             entry.name,
@@ -1497,15 +1601,30 @@ local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
             location.zoneName
         )
         for _, secToast in ipairs(newNamedSections) do
-            NS.UI.Toast.Enqueue(secToast)
+            NS.MarkUnreadDiscovery(npcID, "Field Notes: " .. (secToast.title or "Notes"))
+            if NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
+                NS.UI.Toast.Enqueue(secToast)
+            end
         end
     end
 
-    if matchedSpecies and beforeSpeciesSnap and NS.LoreEngine and NS.UI and NS.UI.Toast then
+    if matchedSpecies and beforeSpeciesSnap and NS.LoreEngine then
         local newUnlocks = NS.LoreEngine.DiffSpeciesUnlocks(matchedSpecies.id, beforeSpeciesSnap)
         for _, unlock in ipairs(newUnlocks) do
             unlock.npcID = npcID
-            NS.UI.Toast.Enqueue(unlock)
+            local spTitle = matchedSpecies.title or "Species"
+            local unreadLabel
+            if unlock.kind == "subgroup" then
+                unreadLabel = string.format("%s (%s)", unlock.title or "Sub-group", spTitle)
+            elseif unlock.kind == "history" then
+                unreadLabel = string.format("History: %s (%s)", unlock.title or "Archive", spTitle)
+            else
+                unreadLabel = string.format("%s: %s", spTitle, unlock.title or "Field Notes")
+            end
+            NS.MarkUnreadDiscovery(npcID, unreadLabel)
+            if NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
+                NS.UI.Toast.Enqueue(unlock)
+            end
         end
     end
 

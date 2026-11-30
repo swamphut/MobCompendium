@@ -439,6 +439,9 @@ function renderInlineTemplate(name, args) {
 function cleanWikitext(raw) {
     let text = raw || "";
 
+    // Strip invisible Unicode bidi marks / BOM that occasionally leak from MediaWiki articles.
+    text = text.replace(/[\u200E\u200F\u202A-\u202E\uFEFF]/g, "");
+
     // Remove HTML comments, <ref> tags, <gallery> blocks, magic words, and raw wiki tables.
     text = text.replace(/<!--[\s\S]*?-->/g, "");
     text = text.replace(/<ref\b[^>]*\/>/gi, "");
@@ -592,6 +595,59 @@ function extractZonesFromWikitext(rawCell) {
     return zones;
 }
 
+// Strips MediaWiki table-cell attributes (e.g. `align="left" | Foo`, `style="..." | Foo`,
+// or icon-only prefix cells like `[[File:...]] | Foo`) without breaking `[[Target|Label]]`
+// or `{{Template|arg}}` syntax inside the cell.
+function stripTableCellAttributes(rawCell) {
+    const s = String(rawCell || "").trim();
+    if (!s) return "";
+
+    let bracketDepth = 0;
+    let braceDepth = 0;
+    for (let i = 0; i < s.length; i++) {
+        const ch = s[i];
+        const next = s[i + 1];
+        if (ch === "[" && next === "[") {
+            bracketDepth++;
+            i++;
+            continue;
+        }
+        if (ch === "]" && next === "]" && bracketDepth > 0) {
+            bracketDepth--;
+            i++;
+            continue;
+        }
+        if (ch === "{" && next === "{") {
+            braceDepth++;
+            i++;
+            continue;
+        }
+        if (ch === "}" && next === "}" && braceDepth > 0) {
+            braceDepth--;
+            i++;
+            continue;
+        }
+        if (ch === "|" && bracketDepth === 0 && braceDepth === 0) {
+            const left = s.slice(0, i).trim();
+            const right = s.slice(i + 1).trim();
+            const looksLikeAttr =
+                left === "" ||
+                /\b(?:align|valign|style|class|width|height|colspan|rowspan|scope|bgcolor|data-[a-z-]+)\s*=/i.test(left) ||
+                cleanWikitext(left).trim() === "";
+            if (looksLikeAttr) {
+                return stripTableCellAttributes(right);
+            }
+            break;
+        }
+    }
+    return s;
+}
+
+function cleanTableCellText(rawCell) {
+    const stripped = stripTableCellAttributes(rawCell);
+    return cleanWikitext(stripped).replace(/^[|\s]+|[|\s]+$/g, "").trim();
+}
+
 function parseSubgroupsSection(lines) {
     const rawText = lines.join("\n");
     const subgroups = [];
@@ -613,11 +669,12 @@ function parseSubgroupsSection(lines) {
             const leaderRaw = findCol((h) => h.includes("leader") || h.includes("chief"));
             const locRaw = findCol((h) => h.includes("location") || h.includes("area") || h.includes("zone") || h.includes("home"));
 
-            const name = cleanWikitext(nameRaw).trim();
+            const name = cleanTableCellText(nameRaw);
             if (name) {
-                const leader = cleanWikitext(leaderRaw).trim() || null;
-                const location = cleanWikitext(locRaw).trim() || null;
-                const zones = locRaw ? extractZonesFromWikitext(locRaw) : [];
+                const leader = cleanTableCellText(leaderRaw) || null;
+                const cleanLocRaw = stripTableCellAttributes(locRaw);
+                const location = cleanTableCellText(cleanLocRaw) || null;
+                const zones = cleanLocRaw ? extractZonesFromWikitext(cleanLocRaw) : [];
                 subgroups.push({ name, leader, location, zones });
             }
             currentRow = [];
@@ -633,7 +690,7 @@ function parseSubgroupsSection(lines) {
                 continue;
             }
             if (trimmed.startsWith("!")) {
-                const cols = trimmed.slice(1).split("!!").map((c) => cleanWikitext(c.split("|").pop()).toLowerCase());
+                const cols = trimmed.slice(1).split("!!").map((c) => cleanTableCellText(c).toLowerCase());
                 headers = headers.concat(cols);
                 continue;
             }

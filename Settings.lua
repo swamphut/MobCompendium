@@ -8,6 +8,7 @@ local defaultSettings = {
     printUpdate = true,
     showToasts = true,
     toastSound = true,
+    clearDiscoveriesOnClose = false,
     showTooltipStatus = true,
     minimap = {
         hide = false,
@@ -148,7 +149,36 @@ function NS.InitSettings()
     end)
     settingCheckboxes.toastSound = cbToastSound
 
-    local cbTooltipStatus = CreateSettingCheckbox(panel, "Show Compendium Status in Unit Tooltips", cbToastSound, -10, MobCompendiumDB.settings.showTooltipStatus, function(checked)
+    local cbClearOnClose = CreateSettingCheckbox(
+        panel,
+        "Clear New Discovery Markers on Close",
+        cbToastSound,
+        -10,
+        MobCompendiumDB.settings.clearDiscoveriesOnClose,
+        function(checked)
+            MobCompendiumDB.settings.clearDiscoveriesOnClose = checked
+        end
+    )
+    cbClearOnClose:SetScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+        GameTooltip:SetText("Clear New Discovery Markers on Close", 1, 0.82, 0)
+        GameTooltip:AddLine(
+            "When unchecked (default), creatures with new discoveries stay highlighted in the mob list until you click them.",
+            0.85, 0.85, 0.85, true
+        )
+        GameTooltip:AddLine(" ", 1, 1, 1)
+        GameTooltip:AddLine(
+            "When checked, all unread discovery markers clear automatically when you close the compendium.",
+            0.85, 0.85, 0.85, true
+        )
+        GameTooltip:Show()
+    end)
+    cbClearOnClose:SetScript("OnLeave", function()
+        GameTooltip:Hide()
+    end)
+    settingCheckboxes.clearDiscoveriesOnClose = cbClearOnClose
+
+    local cbTooltipStatus = CreateSettingCheckbox(panel, "Show Compendium Status in Unit Tooltips", cbClearOnClose, -10, MobCompendiumDB.settings.showTooltipStatus, function(checked)
         MobCompendiumDB.settings.showTooltipStatus = checked
     end)
     settingCheckboxes.showTooltipStatus = cbTooltipStatus

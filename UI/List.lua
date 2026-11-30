@@ -466,6 +466,10 @@ function NS.UI.List.SelectMob(npcID)
         context = selectedContext,
     }
 
+    if NS.ClearUnreadDiscovery then
+        NS.ClearUnreadDiscovery(selectedNpcID)
+    end
+
     NS.UI.List.Update()
     if NS.UI.Details and NS.UI.Details.ShowMob then
         NS.UI.Details.ShowMob(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance)
@@ -691,6 +695,18 @@ function NS.UI.List.Update()
         GameTooltip:Show()
     end
 
+    local function ShowUnreadDiscoveryTooltip(owner, items)
+        if type(items) ~= "table" or #items == 0 then
+            return
+        end
+        GameTooltip:SetOwner(owner, "ANCHOR_RIGHT")
+        GameTooltip:SetText(#items == 1 and "New Discovery" or "New Discoveries", 1, 0.84, 0.18)
+        for _, label in ipairs(items) do
+            GameTooltip:AddLine("• " .. tostring(label), 0.92, 0.90, 0.84, true)
+        end
+        GameTooltip:Show()
+    end
+
     local heightAccumulator = 0
     local itemSpacing = 1
 
@@ -706,6 +722,43 @@ function NS.UI.List.Update()
             btn.highlight = btn:CreateTexture(nil, "HIGHLIGHT")
             btn.highlight:SetAllPoints(btn)
             btn.highlight:SetColorTexture(1, 1, 1, 0.1)
+
+            btn.unreadBg = btn:CreateTexture(nil, "BACKGROUND")
+            btn.unreadBg:SetPoint("TOPLEFT", btn, "TOPLEFT", 24, 0)
+            btn.unreadBg:SetPoint("BOTTOMRIGHT", btn, "BOTTOMRIGHT", -2, 0)
+            btn.unreadBg:SetColorTexture(1.0, 0.82, 0.15, 0.11)
+            btn.unreadBg:Hide()
+
+            btn.unreadAccent = btn:CreateTexture(nil, "ARTWORK")
+            btn.unreadAccent:SetWidth(2)
+            btn.unreadAccent:SetPoint("TOPLEFT", btn, "TOPLEFT", 24, -1)
+            btn.unreadAccent:SetPoint("BOTTOMLEFT", btn, "BOTTOMLEFT", 24, 1)
+            btn.unreadAccent:SetColorTexture(1.0, 0.82, 0.18, 0.92)
+            btn.unreadAccent:Hide()
+
+            btn.unreadBtn = CreateFrame("Button", nil, btn)
+            btn.unreadBtn:SetSize(11, 11)
+            btn.unreadBtn:Hide()
+            btn.unreadIcon = btn.unreadBtn:CreateTexture(nil, "ARTWORK")
+            btn.unreadIcon:SetAllPoints()
+            if btn.unreadIcon.SetAtlas and C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo("communities-icon-notification") then
+                btn.unreadIcon:SetAtlas("communities-icon-notification", false)
+            else
+                btn.unreadIcon:SetTexture("Interface\\COMMON\\Indicator-Yellow")
+            end
+            btn.unreadIcon:SetVertexColor(1.0, 0.86, 0.22, 1)
+            btn.unreadBtn:SetScript("OnClick", function(self)
+                local parentBtn = self:GetParent()
+                if parentBtn and parentBtn:GetScript("OnClick") then
+                    parentBtn:GetScript("OnClick")(parentBtn)
+                end
+            end)
+            btn.unreadBtn:SetScript("OnEnter", function(self)
+                ShowUnreadDiscoveryTooltip(self, self.items)
+            end)
+            btn.unreadBtn:SetScript("OnLeave", function()
+                GameTooltip:Hide()
+            end)
 
             btn.starBtn = CreateFrame("Button", nil, btn)
             btn.starBtn:SetSize(14, 14)
@@ -788,6 +841,10 @@ function NS.UI.List.Update()
             btn.highlight:SetColorTexture(1, 1, 1, 0.1)
             btn.starBtn:Hide()
             btn.starBtn.status = nil
+            btn.unreadBg:Hide()
+            btn.unreadAccent:Hide()
+            btn.unreadBtn:Hide()
+            btn.unreadBtn.items = nil
             btn.insightBtn:Hide()
             btn.insightBtn.insightInfo = nil
             btn:SetScript("OnEnter", nil)
@@ -940,14 +997,45 @@ function NS.UI.List.Update()
                     btn.starBtn:Show()
                 end
 
+                local unreadItems = NS.GetUnreadDiscoveries and NS.GetUnreadDiscoveries(item.id) or nil
+                local hasUnread = (unreadItems ~= nil)
+                if hasUnread then
+                    btn.unreadBg:Show()
+                    btn.unreadAccent:Show()
+                    btn.unreadBtn.items = unreadItems
+                    btn.unreadBtn:ClearAllPoints()
+                    if showStar then
+                        btn.unreadBtn:SetPoint("RIGHT", btn.starBtn, "LEFT", -3, 0)
+                    else
+                        btn.unreadBtn:SetPoint("RIGHT", btn, "RIGHT", -4, 0)
+                    end
+                    btn.unreadBtn:Show()
+                    btn:SetScript("OnEnter", function(self)
+                        ShowUnreadDiscoveryTooltip(self, unreadItems)
+                    end)
+                    btn:SetScript("OnLeave", function()
+                        GameTooltip:Hide()
+                    end)
+                end
+
+                local rightInset = -4
+                if showStar and hasUnread then
+                    rightInset = -34
+                elseif showStar or hasUnread then
+                    rightInset = -20
+                end
+
                 btn.text:SetPoint("LEFT", 50, 0)
-                btn.text:SetPoint("RIGHT", btn, "RIGHT", showStar and -20 or -4, 0)
+                btn.text:SetPoint("RIGHT", btn, "RIGHT", rightInset, 0)
                 btn.text:SetFontObject("GameFontHighlightSmall")
                 btn.text:SetText(item.name)
 
                 if item.id == selectedNpcID then
                     btn.text:SetTextColor(0.2, 1, 1, 1)
                     btn.highlight:SetColorTexture(0.2, 1, 1, 0.1)
+                elseif hasUnread then
+                    btn.text:SetTextColor(1.0, 0.93, 0.68, 1)
+                    btn.highlight:SetColorTexture(1.0, 0.85, 0.2, 0.14)
                 else
                     btn.text:SetTextColor(1, 1, 1, 1)
                     btn.highlight:SetColorTexture(1, 1, 1, 0.1)
@@ -955,6 +1043,10 @@ function NS.UI.List.Update()
 
                 btn:SetScript("OnClick", function()
                     PlaySound(856)
+                    GameTooltip:Hide()
+                    if NS.ClearUnreadDiscovery then
+                        NS.ClearUnreadDiscovery(item.id)
+                    end
                     selectedNpcID = item.id
                     selectedContext = {
                         groupParent = item.groupParent,

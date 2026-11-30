@@ -179,6 +179,11 @@ function NS.CreateUI()
     end)
     mainFrame:SetScript("OnHide", function()
         PlaySoundFile(4256145)
+        if MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.clearDiscoveriesOnClose then
+            if NS.ClearAllUnreadDiscoveries then
+                NS.ClearAllUnreadDiscoveries()
+            end
+        end
     end)
 
     -- Registering with UISpecialFrames allows the Escape key to dismiss the window natively.
@@ -223,6 +228,10 @@ function NS.CreateUI()
     end
 
     UpdateTabVisuals()
+end
+
+function NS.IsMainWindowShown()
+    return mainFrame ~= nil and mainFrame:IsShown()
 end
 
 function NS.ToggleUI()
