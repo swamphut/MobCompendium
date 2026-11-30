@@ -197,7 +197,8 @@ end
 -- Loot is filtered to the selected zone/difficulty context because boss drops vary by difficulty,
 -- whereas abilities are stored globally per npcID and lore layers individual, regional, and species data.
 function NS.UI.RightColumn.Update(npcID, filterParent, filterZone, isInstance)
-    local data = MobCompendiumDB[npcID]
+    npcID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+    local data = MobCompendiumDB and MobCompendiumDB[npcID]
 
     if NS.UI.LootList then
         NS.UI.LootList.Update(data, filterParent, filterZone, isInstance)

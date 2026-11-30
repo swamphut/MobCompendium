@@ -126,6 +126,9 @@ function NS.ResetUI()
     if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
         NS.LoreEngine.InvalidateCache()
     end
+    if NS.UI.FilterBar and NS.UI.FilterBar.Reset then
+        NS.UI.FilterBar.Reset()
+    end
     if NS.UI.List then
         NS.UI.List.Reset()
     end

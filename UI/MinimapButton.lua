@@ -29,14 +29,19 @@ button:SetHighlightTexture("Interface\\Minimap\\UI-Minimap-ZoomButton-Highlight"
 -- Storing position as a polar angle rather than raw X/Y keeps the button anchored cleanly
 -- along the minimap perimeter regardless of UI scaling or minimap resizing.
 local function UpdatePosition()
+    if not MobCompendiumDB or not MobCompendiumDB.settings or not MobCompendiumDB.settings.minimap then
+        return
+    end
     local settings = MobCompendiumDB.settings.minimap
-    local angle = math.rad(settings.angle)
+    local angle = math.rad(settings.angle or 45)
 
     local x = math.cos(angle) * BUTTON_RADIUS
     local y = math.sin(angle) * BUTTON_RADIUS
 
     button:SetPoint("CENTER", Minimap, "CENTER", x, y)
 end
+
+NS.UpdateMinimapButton = UpdatePosition
 
 button:SetMovable(true)
 button:RegisterForDrag("LeftButton")

@@ -501,7 +501,8 @@ local function GetEncounterKeys(encounter)
 end
 
 function NS.UI.Details.ShowMob(npcID, filterParent, filterZone, isInstance)
-    local data = MobCompendiumDB[npcID]
+    npcID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+    local data = MobCompendiumDB and MobCompendiumDB[npcID]
     if not data then
         return
     end

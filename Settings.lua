@@ -26,6 +26,19 @@ local defaultSettings = {
     }
 }
 
+local settingCheckboxes = {}
+
+local function SyncSettingsCheckboxes()
+    if not MobCompendiumDB or not MobCompendiumDB.settings then
+        return
+    end
+    for key, cb in pairs(settingCheckboxes) do
+        if cb and cb.SetChecked then
+            cb:SetChecked(MobCompendiumDB.settings[key] == true)
+        end
+    end
+end
+
 function NS.InitSettings()
     -- CopyTable prevents mutating the default template in place when settings are first created.
     if not MobCompendiumDB.settings then
@@ -49,8 +62,10 @@ function NS.InitSettings()
         end
     end
 
-    -- Avoid registering a duplicate Settings category if /mobcreset re-initializes defaults mid-session.
+    -- Avoid registering a duplicate Settings category if /mobcreset re-initializes defaults mid-session,
+    -- while still syncing existing checkbox widgets back to the freshly reset SavedVariables.
     if NS.SettingsCategory then
+        SyncSettingsCheckboxes()
         return
     end
 
@@ -93,14 +108,17 @@ function NS.InitSettings()
     local cbLock = CreateSettingCheckbox(panel, "Lock Main Window", desc, -20, MobCompendiumDB.settings.lockWindow, function(checked)
         MobCompendiumDB.settings.lockWindow = checked
     end)
+    settingCheckboxes.lockWindow = cbLock
 
     local cbPrintNew = CreateSettingCheckbox(panel, "Chat Message: New Discovery", cbLock, -10, MobCompendiumDB.settings.printNew, function(checked)
         MobCompendiumDB.settings.printNew = checked
     end)
+    settingCheckboxes.printNew = cbPrintNew
 
     local cbPrintUpdate = CreateSettingCheckbox(panel, "Chat Message: Kill Update", cbPrintNew, -10, MobCompendiumDB.settings.printUpdate, function(checked)
         MobCompendiumDB.settings.printUpdate = checked
     end)
+    settingCheckboxes.printUpdate = cbPrintUpdate
 
     local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Toasts", cbPrintUpdate, -10, MobCompendiumDB.settings.showToasts, function(checked)
         MobCompendiumDB.settings.showToasts = checked
@@ -108,14 +126,17 @@ function NS.InitSettings()
             NS.UI.Toast.Clear()
         end
     end)
+    settingCheckboxes.showToasts = cbShowToasts
 
     local cbToastSound = CreateSettingCheckbox(panel, "Play Toast Sound", cbShowToasts, -10, MobCompendiumDB.settings.toastSound, function(checked)
         MobCompendiumDB.settings.toastSound = checked
     end)
+    settingCheckboxes.toastSound = cbToastSound
 
-    CreateSettingCheckbox(panel, "Show Compendium Status in Unit Tooltips", cbToastSound, -10, MobCompendiumDB.settings.showTooltipStatus, function(checked)
+    local cbTooltipStatus = CreateSettingCheckbox(panel, "Show Compendium Status in Unit Tooltips", cbToastSound, -10, MobCompendiumDB.settings.showTooltipStatus, function(checked)
         MobCompendiumDB.settings.showTooltipStatus = checked
     end)
+    settingCheckboxes.showTooltipStatus = cbTooltipStatus
 
     -- Retain the registered category handle so right-clicking the minimap button can jump straight here.
     local category = Settings.RegisterCanvasLayoutCategory(panel, "Mob Compendium")

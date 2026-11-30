@@ -137,6 +137,25 @@ local function HandleHyperlinkClick(_, link)
         return
     end
 
+    local nextView = nil
+    if kind == "species" and key ~= "" then
+        nextView = { kind = "species", speciesID = key }
+    elseif kind == "npc" and key ~= "" then
+        local npcKey = tonumber(key) or key:lower()
+        nextView = { kind = "npc", npcID = npcKey }
+    end
+    if not nextView then
+        return
+    end
+
+    if currentView and currentView.kind == nextView.kind then
+        local sameTarget = (nextView.kind == "species" and currentView.speciesID == nextView.speciesID)
+            or (nextView.kind == "npc" and currentView.npcID == nextView.npcID)
+        if sameTarget then
+            return
+        end
+    end
+
     PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
     GameTooltip:Hide()
 
@@ -144,15 +163,7 @@ local function HandleHyperlinkClick(_, link)
         table.insert(history, currentView)
     end
 
-    if kind == "species" then
-        currentView = { kind = "species", speciesID = key }
-    elseif kind == "npc" then
-        local npcID = tonumber(key)
-        if npcID then
-            currentView = { kind = "npc", npcID = npcID }
-        end
-    end
-
+    currentView = nextView
     sectionOpenState = {}
     LorePanel.Render()
 end
@@ -384,7 +395,8 @@ local function UpdateBackBar()
             prevName = (sp and sp.title) or prev.speciesID
         elseif prev.kind == "npc" and prev.npcID then
             local named = NS.LoreEngine and NS.LoreEngine.GetNamedMob(prev.npcID)
-            prevName = (named and named.name) or "Entry"
+            local mob = (type(prev.npcID) == "number" and MobCompendiumDB) and MobCompendiumDB[prev.npcID] or nil
+            prevName = (named and named.name) or (mob and mob.name) or "Entry"
         end
 
         backLabel:SetText("< Back to " .. prevName)

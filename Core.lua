@@ -29,8 +29,8 @@ local lastTargetGUID = nil
 local debugMode = false
 
 -- C_DamageMeter DamageTaken includes melee swings and player self-damage mechanics (such as
--- Brewmaster Stagger ticks) whose spell IDs do not appear in IsPlayerSpell(). Filtering them
--- explicitly prevents attributing player class mechanics to whatever mob happened to be fought.
+-- Brewmaster Stagger ticks) whose spell IDs do not appear in C_SpellBook.IsSpellKnownOrInSpellBook().
+-- Filtering them explicitly prevents attributing player class mechanics to whatever mob happened to be fought.
 local IGNORED_DAMAGE_TAKEN_SPELLS = {
     [6603] = true,   -- Auto Attack (Melee)
     [75] = true,     -- Auto Shot
@@ -171,6 +171,9 @@ NS.RegisterSlashCommand({
             end
         end
         NS.ResetUI()
+        if NS.UpdateMinimapButton then
+            NS.UpdateMinimapButton()
+        end
         if NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
             NS.UI.Toast.Clear()
         end
@@ -768,25 +771,23 @@ local function IsIgnoredPlayerOrBasicSpell(spellID)
     if IGNORED_DAMAGE_TAKEN_SPELLS[spellID] then
         return true
     end
-    if IsPlayerSpell and IsPlayerSpell(spellID) then
-        return true
+    if C_SpellBook and C_SpellBook.IsSpellKnownOrInSpellBook then
+        if C_SpellBook.IsSpellKnownOrInSpellBook(spellID) then
+            return true
+        end
+    elseif C_SpellBook and C_SpellBook.IsSpellKnown then
+        if C_SpellBook.IsSpellKnown(spellID) then
+            return true
+        end
     end
     return false
 end
 
-local function AreAurasSecretForUnit(unit)
-    if C_Secrets then
-        if C_Secrets.ShouldAurasBeSecret then
-            local ok, sec = pcall(C_Secrets.ShouldAurasBeSecret)
-            if not ok or sec then
-                return true
-            end
-        end
-        if unit and C_Secrets.ShouldUnitAurasBeSecret then
-            local ok, sec = pcall(C_Secrets.ShouldUnitAurasBeSecret, unit)
-            if not ok or sec then
-                return true
-            end
+local function AreAurasSecret()
+    if C_Secrets and C_Secrets.ShouldAurasBeSecret then
+        local ok, sec = pcall(C_Secrets.ShouldAurasBeSecret)
+        if not ok or sec then
+            return true
         end
     end
     return false
@@ -798,7 +799,7 @@ local function ScanPreCombatUnitAuras(unit, guid)
     if inCombat or not guid or not C_UnitAuras or not C_UnitAuras.GetAuraDataByIndex then
         return
     end
-    if AreAurasSecretForUnit(unit) then
+    if AreAurasSecret() then
         return
     end
     for i = 1, 20 do
@@ -827,7 +828,7 @@ local function SnapshotPreCombatPlayerDebuffs()
     if not C_UnitAuras or not C_UnitAuras.GetAuraDataByIndex then
         return
     end
-    if AreAurasSecretForUnit("player") then
+    if AreAurasSecret() then
         return
     end
     for i = 1, 40 do
@@ -851,7 +852,7 @@ local function ScanPostCombatPlayerDebuffs(foughtNpcs)
     if inCombat or not C_UnitAuras or not C_UnitAuras.GetAuraDataByIndex then
         return
     end
-    if AreAurasSecretForUnit("player") then
+    if AreAurasSecret() then
         return
     end
 

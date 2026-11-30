@@ -90,6 +90,17 @@ function NS.UI.FilterBar.Init(mainFrame)
     NS.UI.FilterBar.frame = filterBar
 end
 
+function NS.UI.FilterBar.Reset()
+    local rf = MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.rankFilters
+    for key, cb in pairs(checkButtons) do
+        local savedState = rf and rf[key]
+        if savedState == nil then
+            savedState = true
+        end
+        cb:SetChecked(savedState)
+    end
+end
+
 function NS.UI.FilterBar.GetState()
     local state = {}
     for key, cb in pairs(checkButtons) do

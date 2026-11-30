@@ -1842,10 +1842,14 @@ NS.RegisterSlashCommand({
 
         if not npcID and NS.Lore and NS.Lore.NamedMobs then
             local lowerQuery = query:lower()
-            for id, named in pairs(NS.Lore.NamedMobs) do
-                if named.name and named.name:lower():find(lowerQuery, 1, true) then
-                    npcID = id
-                    break
+            if NS.Lore.NamedMobs[lowerQuery] then
+                npcID = lowerQuery
+            else
+                for id, named in pairs(NS.Lore.NamedMobs) do
+                    if named.name and named.name:lower():find(lowerQuery, 1, true) then
+                        npcID = id
+                        break
+                    end
                 end
             end
         end
@@ -1869,10 +1873,14 @@ NS.RegisterSlashCommand({
 
         local bundle = LoreEngine.ResolveMobLore(npcID)
         local displayName = (bundle.mobData and bundle.mobData.name) or (bundle.named and bundle.named.name) or ("NPC " .. tostring(npcID))
+        local numericID = (type(bundle.resolvedNpcID) == "number" and bundle.resolvedNpcID)
+            or (type(npcID) == "number" and npcID)
+            or nil
+        local idLabel = numericID and ("npcID " .. tostring(numericID)) or ("key '" .. tostring(npcID) .. "'")
         print(string.format(
-            "|cff00ffff[MobC Lore]|r %s (npcID %d) — Named=%s, Species=%s, MobKills=%d, SpeciesKills=%d",
+            "|cff00ffff[MobC Lore]|r %s (%s) — Named=%s, Species=%s, MobKills=%d, SpeciesKills=%d",
             displayName,
-            npcID,
+            idLabel,
             bundle.named and bundle.named.name or "none",
             bundle.species and bundle.species.title or "none",
             bundle.mobKills,

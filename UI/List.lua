@@ -19,6 +19,32 @@ local selectedNpcID = nil
 local selectedContext = nil
 local searchTimer = nil
 local searchMenu = nil
+local searchCheckboxes = {}
+
+local function EnsureSearchFilterDefaults()
+    if MobCompendiumDB and not MobCompendiumDB.searchFilter then
+        MobCompendiumDB.searchFilter = {
+            mobs = true,
+            zones = true,
+            loot = true,
+            spells = true
+        }
+    end
+end
+
+local function SyncCanonicalSelections()
+    if not NS.ResolveCanonicalNpcID then
+        return
+    end
+    if selectedNpcID then
+        selectedNpcID = NS.ResolveCanonicalNpcID(selectedNpcID) or selectedNpcID
+    end
+    for _, saved in pairs(selectionByTab) do
+        if saved and saved.npcID then
+            saved.npcID = NS.ResolveCanonicalNpcID(saved.npcID) or saved.npcID
+        end
+    end
+end
 
 -- Qualifies zone names with their parent so identical sub-zone names (like "General") across
 -- different continents or instances maintain independent expand/collapse state.
@@ -126,14 +152,7 @@ local function ToggleSubZone(uniqueKey)
 end
 
 function NS.UI.List.Init(mainFrame)
-    if MobCompendiumDB and not MobCompendiumDB.searchFilter then
-        MobCompendiumDB.searchFilter = {
-            mobs = true,
-            zones = true,
-            loot = true,
-            spells = true
-        }
-    end
+    EnsureSearchFilterDefaults()
 
     local listBgFrame = CreateFrame("Frame", nil, mainFrame, "BackdropTemplate")
     listBgFrame:SetPoint("TOPLEFT", mainFrame, "TOPLEFT", 4, -22)
@@ -254,6 +273,7 @@ function NS.UI.List.Init(mainFrame)
                 end
             end
         end)
+        searchCheckboxes[key] = cb
         return cb
     end
 
@@ -313,6 +333,7 @@ function NS.UI.List.ClearSelection()
 end
 
 function NS.UI.List.RestoreTabSelection(tabKey)
+    SyncCanonicalSelections()
     local saved = tabKey and selectionByTab[tabKey] or nil
     if saved and saved.npcID and MobCompendiumDB and MobCompendiumDB[saved.npcID] then
         selectedNpcID = saved.npcID
@@ -342,6 +363,17 @@ function NS.UI.List.RefreshSelected()
     if not scrollChild or not scrollChild:IsVisible() then
         return
     end
+    SyncCanonicalSelections()
+    if not MobCompendiumDB or not MobCompendiumDB[selectedNpcID] then
+        NS.UI.List.ClearSelection()
+        if NS.UI.Details and NS.UI.Details.Reset then
+            NS.UI.Details.Reset()
+        end
+        if NS.UI.RightColumn and NS.UI.RightColumn.Reset then
+            NS.UI.RightColumn.Reset()
+        end
+        return
+    end
     if NS.UI.Details and NS.UI.Details.ShowMob then
         NS.UI.Details.ShowMob(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance)
     end
@@ -351,6 +383,26 @@ function NS.UI.List.RefreshSelected()
 end
 
 function NS.UI.List.Reset()
+    EnsureSearchFilterDefaults()
+    for key, cb in pairs(searchCheckboxes) do
+        local isChecked = (MobCompendiumDB and MobCompendiumDB.searchFilter and MobCompendiumDB.searchFilter[key])
+        if isChecked == nil then
+            isChecked = true
+        end
+        cb:SetChecked(isChecked)
+    end
+    if searchMenu then
+        searchMenu:Hide()
+    end
+    if searchBox then
+        searchBox:SetText("")
+        searchBox:ClearFocus()
+    end
+    if searchTimer then
+        searchTimer:Cancel()
+        searchTimer = nil
+    end
+
     expandedParents = {}
     expandedSubZones = {}
     selectionByTab = {}
@@ -434,6 +486,7 @@ function NS.UI.List.Update()
         return
     end
 
+    SyncCanonicalSelections()
     visibleParentKeys = {}
     parentToSubZoneKeys = {}
 
@@ -737,10 +790,14 @@ function NS.UI.List.Update()
             btn:Hide()
             heightAccumulator = heightAccumulator + item.height
         else
+            local rowHeight = 20
             btn:Show()
             btn:SetPoint("TOPLEFT", 0, -heightAccumulator)
             btn:SetWidth(240)
             btn.text:ClearAllPoints()
+            btn.icon:SetTexCoord(0, 1, 0, 1)
+            btn.icon:SetVertexColor(1, 1, 1, 1)
+            btn.highlight:SetColorTexture(1, 1, 1, 0.1)
             btn.starBtn:Hide()
             btn.starBtn.status = nil
             btn.insightBtn:Hide()
@@ -749,6 +806,7 @@ function NS.UI.List.Update()
             btn:SetScript("OnLeave", nil)
 
             if item.type == "PARENT" then
+                rowHeight = 24
                 local zConfig = NS.ZONE_ICONS[item.instType or "none"] or NS.ZONE_ICONS["none"]
                 local iconSize = zConfig.size or 14
 
@@ -775,13 +833,15 @@ function NS.UI.List.Update()
                     end
                 end
 
-                btn:SetHeight(24)
+                btn:SetHeight(rowHeight)
                 btn.icon:SetSize(iconSize, iconSize)
                 btn.icon:Show()
                 btn.icon:ClearAllPoints()
                 btn.icon:SetPoint("CENTER", btn, "LEFT", 12, 0)
                 btn.icon:SetTexture(zConfig.icon)
-                btn.icon:SetVertexColor(unpack(zConfig.color))
+                if zConfig.color then
+                    btn.icon:SetVertexColor(unpack(zConfig.color))
+                end
 
                 btn.text:SetPoint("LEFT", 25, 0)
                 btn.text:SetPoint("RIGHT", btn, "RIGHT", showParentInsight and -34 or -4, 0)
@@ -807,6 +867,7 @@ function NS.UI.List.Update()
                 end)
 
             elseif item.type == "ZONE" then
+                rowHeight = 22
                 local zoneInsightInfo = nil
                 local showZoneInsight = false
                 if not item.isInstance and NS.LoreEngine and NS.LoreEngine.ResolveInsightZone then
@@ -830,7 +891,7 @@ function NS.UI.List.Update()
                     end
                 end
 
-                btn:SetHeight(22)
+                btn:SetHeight(rowHeight)
                 btn.icon:Hide()
 
                 btn.text:SetPoint("LEFT", 20, 0)
@@ -857,8 +918,9 @@ function NS.UI.List.Update()
                 end)
 
             elseif item.type == "MOB" then
+                rowHeight = 20
                 local rConfig = NS.RANK_CONFIG[item.rank or "normal"]
-                btn:SetHeight(20)
+                btn:SetHeight(rowHeight)
                 btn.icon:SetSize(14, 14)
                 btn.icon:Show()
                 btn.icon:ClearAllPoints()
@@ -867,6 +929,9 @@ function NS.UI.List.Update()
                     btn.icon:SetTexture(rConfig.icon)
                     if rConfig.coords then
                         btn.icon:SetTexCoord(unpack(rConfig.coords))
+                    end
+                    if rConfig.color then
+                        btn.icon:SetVertexColor(unpack(rConfig.color))
                     end
                 end
 
@@ -923,7 +988,7 @@ function NS.UI.List.Update()
                 end)
             end
 
-            heightAccumulator = heightAccumulator + (item.type == "PARENT" and 24 or (item.type == "ZONE" and 22 or 18)) + itemSpacing
+            heightAccumulator = heightAccumulator + rowHeight + itemSpacing
         end
     end
 
