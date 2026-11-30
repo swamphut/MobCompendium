@@ -1135,7 +1135,7 @@ end
 --   Layer 1: Unique named mob entry (Lore/Zones/*.lua)
 --   Layer 2/3: Species/Faction entry + regional context (Lore/Species.lua)
 function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHint)
-    local mobData, resolvedID = FindDBEntryForNpcID(npcID)
+    local mobData, resolvedID = LoreEngine.FindDBEntryForNpcID(npcID)
     local effectiveID = resolvedID or npcID
     local named = LoreEngine.GetNamedMob(effectiveID, mobData and mobData.name, filterParent, filterZone)
     local species = LoreEngine.ResolveSpeciesForMob(effectiveID, mobData and mobData.name or (named and named.name))

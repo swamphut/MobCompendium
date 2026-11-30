@@ -12,9 +12,13 @@ Lore\Registry.lua
 Lore\Species.lua
 Lore\Zones\Zones.xml
 Lore\LoreEngine.lua
+Lore\FieldInsights.lua
+Lore\LoreLinks.lua
+Lore\LoreCommands.lua
 Data\CreatureSounds.lua
 UI\LootList.lua
 UI\SpellList.lua
+UI\LoreWidgets.lua
 UI\LorePanel.lua
 UI\RightColumn.lua
 UI\Details.lua
