@@ -1,4 +1,5 @@
 <Ui xmlns="http://www.blizzard.com/wow/ui/">
     <!-- Auto-maintained by tools/fetch-zone.mjs and tools/fetch-wiki.mjs -->
+    <Script file="HellfirePeninsula.lua"/>
     <Script file="WanderingIsle.lua"/>
 </Ui>
