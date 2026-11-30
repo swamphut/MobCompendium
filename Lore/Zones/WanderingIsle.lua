@@ -20,7 +20,7 @@ NS.RegisterNamedMob(55506, {
     summary = [=[
         Raggis is a large [[species:virmen|virmen]] found at the Ki-Han Brewery on the Wandering Isle. He's preventing the farmers from working on the brewery. Dai-Lo Recess Mallet can be found sitting on a barrel near him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 125383,
@@ -79,7 +79,7 @@ NS.RegisterNamedMob(53704, {
     summary = [=[
         Corsac Foxes are foxes found in the Dawning Valley of the Wandering Isle. They can sometimes be seen hunting Mottled Rabbits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 75529,
@@ -135,7 +135,7 @@ NS.RegisterNamedMob(54130, {
 
         Some of them have surrounded Min Dimwind, Lorvo's driver who attempted to chase after the sprites.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 109081,
@@ -208,7 +208,7 @@ NS.RegisterNamedMob(56730, {
         { "Status", "Killable" },
     },
     summary = [=[Fe-Feng Brewthieves are among the hozen attacking Wu-Song Village on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 109084,
@@ -240,7 +240,7 @@ NS.RegisterNamedMob(57205, {
         { "Status", "Killable" },
     },
     summary = [=[Fe-Feng Hozen are hozen found at Wu-Song Village on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 115006,
@@ -287,7 +287,7 @@ NS.RegisterNamedMob(57164, {
         { "Status", "Killable" },
     },
     summary = [=[Fe-Feng Leapers are hozen found at Wu-Song Village on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 107526,
@@ -320,7 +320,7 @@ NS.RegisterNamedMob(54631, {
     summary = [=[
         The Living Air can be found in the Dawning Valley on the Wandering Isle, summoned at the Shrine of the Summer Breeze.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 73212,
@@ -360,7 +360,7 @@ NS.RegisterNamedMob(55015, {
     summary = [=[
         Whitefeather Cranes can be found in the Singing Pools on the Wandering Isle. They are normally neutral, but will attack players with the Curses of the Frog and Turtle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 109088,
@@ -389,7 +389,7 @@ NS.RegisterNamedMob(60411, {
     summary = [=[
         Water Pincers can be found on the Singing Pools of the Wandering Isle. They can spit phlogiston and were regularly culled by Old Man Liang.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128448,
@@ -424,7 +424,7 @@ NS.RegisterNamedMob(55292, {
         { "Status", "Killable" },
     },
     summary = [=[Fang-she is a sea serpent that can be found in the Singing Pools on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128409,
@@ -455,7 +455,7 @@ NS.RegisterNamedMob(55022, {
         { "Status", "Killable" },
     },
     summary = [=[Steam Fiends can be found on the Singing Pools on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128408,
@@ -483,7 +483,7 @@ NS.RegisterNamedMob(55483, {
         { "Status", "Killable" },
     },
     summary = [=[Plump Virmen are virmen found on the Rows and in the Teeming Burrow on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 107936,
@@ -540,7 +540,7 @@ NS.RegisterNamedMob(60685, {
     summary = [=[
         Deepscale Aggressors are saurok that step out of the shadows during the Vordraka, the Deep Sea Nightmare encounter in the Wreck of the Skyseeker on the Wandering Isle during An Ancient Evil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 117407,
@@ -589,7 +589,7 @@ NS.RegisterNamedMob(55601, {
     summary = [=[
         Fe-Feng Wisemen are hozen found on the Ridge of Laughing Winds on the Wandering Isle. They defile Elder Shaopai's scrolls of wisdom by painting their own wisdom over the pandaren ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128413,
@@ -628,7 +628,7 @@ NS.RegisterNamedMob(56008, {
     summary = [=[
         Darkened Terrors are saurok found in the Pei-Wu Forest of the Wandering Isle. They are trying to kill the escaped Horde and Alliance members that shipwrecked into the forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128424,
@@ -687,7 +687,7 @@ NS.RegisterNamedMob(54976, {
     summary = [=[
         Barbed Rays are rays found in the Singing Pools on the Wandering Isle, swimming around Fang-she and the Ancient Clam.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128407,
@@ -717,7 +717,7 @@ NS.RegisterNamedMob(56360, {
     summary = [=[
         Deepscale Tormentors are saurok that can be found at the Wreck of the Skyseeker of the Wandering Isle. They attack the shipwrecked Alliance and Horde members. They attack with their doubleblade-axes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128270,
@@ -755,7 +755,7 @@ NS.RegisterNamedMob(60858, {
 
         As a result of the massive explosion, a huge gash has opened up in Shen-zin Su, so the healers of the Alliance and Horde forces on the Wandering Isle have banded together in an attempt to close the wound. The Deepscale Ravagers and Fleshrippers are not going to allow this, however, so fend them off in The Healing of Shen-zin Su.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128533,
@@ -783,7 +783,7 @@ NS.RegisterNamedMob(54131, {
         { "Status", "Killable" },
     },
     summary = [=[Fe-Feng Hozen are hozen found at Wu-Song Village on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 115006,
@@ -849,7 +849,7 @@ NS.RegisterNamedMob(56007, {
         { "Status", "Killable" },
     },
     summary = [=[Darkened Horrors are saurok found in Pei-Wu Forest of the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128417,
@@ -885,7 +885,7 @@ NS.RegisterNamedMob(55633, {
     summary = [=[
         Fe-Feng Firethieves can be found at Fe-Feng Village on the Wandering Isle. They are armed with stolen fireworks, that they use as rifle substitutes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 127940,
@@ -943,7 +943,7 @@ NS.RegisterNamedMob(55634, {
         { "Status", "Killable" },
     },
     summary = [=[Ruk-Ruk is the hozen leader found near Fe-Feng Village on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 125609,
@@ -986,7 +986,7 @@ NS.RegisterNamedMob(56009, {
     summary = [=[
         Vordraka, the Deep Sea Nightmare is the leader of the invading forces attacking the Wreck of the Skyseeker on the Wandering Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 117287,
@@ -1024,7 +1024,7 @@ NS.RegisterNamedMob(53705, {
         { "Status", "Killable" },
     },
     summary = [=[Pangolins can be found in the Pei-Wu Forest on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128406,
@@ -1055,7 +1055,7 @@ NS.RegisterNamedMob(56174, {
     summary = [=[
         Pei-Wu Tiger Cubs are tigers found in the Pei-Wu Forest on the Wandering Isle alongside their Pei-Wu Tiger mothers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128277,
@@ -1084,7 +1084,7 @@ NS.RegisterNamedMob(55946, {
     summary = [=[
         Pei-Wu Tigers are tigers found in the Pei-Wu Forest on the Wandering Isle. Some may be watching their cubs, others are hunting Escaped Horde Crewmen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128272,
@@ -1138,7 +1138,7 @@ NS.RegisterNamedMob(56274, {
     summary = [=[
         Guardian of the Elders is a quilen statue found on the Elders' Path on the Wandering Isle. He tests pandaren to see if they are worthy enough to enter the Wood of Staves. There are many ways to prove one's worth, including besting him in single combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 132020,
@@ -1179,7 +1179,7 @@ NS.RegisterNamedMob(55504, {
         { "Status", "Killable" },
     },
     summary = [=[Plump Carrotcrunchers are virmen found at the Rows on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 107936,
@@ -1234,7 +1234,7 @@ NS.RegisterNamedMob(55640, {
     summary = [=[
         Thornbranch Scamps are sprites found in the Wood of Staves on the Wandering Isle. According to Master Shang Xi, they're crueler and more dangerous than the other sprites on the Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 109126,
@@ -1327,7 +1327,7 @@ NS.RegisterNamedMob(229529, {
     summary = [=[
         Huk Huk is a hozen located in Fe-Feng Village on the Wandering Isle. He is the chieftain of the Fe Feng hozen, seemingly succeeding Ruk-Ruk. When Jia approached the hozen and asked them to take the fireworks at Morning Breeze Village so that she could play with Kee Kee, Huk Huk obliged. Some time after taking the fireworks and moving them to the village, he was confronted by Aysa Cloudsinger, Ji Firepaw, and a pandaren champion about the fireworks. He insisted he did not steal them and had to fight the champion. He halted the duel, took the visitors to the western part of the village to see where the fireworks were, and reaffirmed that he had not stolen them, as they were wanted by the kids. Upon hearing apologies from the two kids, Aysa and Ji invited the hozen to attend the Spirit Festival and bring the fireworks along. Huk Huk couldn't say no to the pleas of going there from the kids. Huk Huk and his hozen came to Wu-Song Village, and he was watching Kee Kee and Jia during the festivities and was thankful for the hospitality.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 1254013,
@@ -1366,9 +1366,9 @@ NS.RegisterNamedMob(55786, {
         { "Status", "Killable" },
     },
     summary = [=[
-        Zhao-Ren is a cloud serpent terrorizing Dafeng just outside the Chamber of Whispers on the Wandering Isle. His first appearance is when you cross the Dawning Span during Morning Breeze Village (quest). This serpent needs to be dealt with so Dafeng will join the remaining spirits at the Temple of Five Dawns.
+        Zhao-Ren is a cloud serpent terrorizing Dafeng just outside the Chamber of Whispers on the Wandering Isle. His first appearance is when you cross the Dawning Span during the quest Morning Breeze Village. This serpent needs to be dealt with so Dafeng will join the remaining spirits at the Temple of Five Dawns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 132020,
@@ -1409,7 +1409,7 @@ NS.RegisterNamedMob("fe_feng_ruffian", {
 
         They attended the Spirit Festival at Wu-Song Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 128414,
@@ -1447,7 +1447,7 @@ NS.RegisterNamedMob("felguard_invader", {
 
         They also appear in Tian Monastery in the Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    
     abilities = {
         {
             spellID = 213279,
@@ -1467,7 +1467,6 @@ NS.RegisterNamedMob("felguard_invader", {
                 - Last Chance
                 - Raid on High
                 - Desperate Strike
-
                 - Finding a Gateway
             ]=],
         },
