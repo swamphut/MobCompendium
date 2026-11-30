@@ -54,8 +54,8 @@ NS.RegisterSpecies("virmen", {
             requireName = true,
         },
     },
-    -- Sections unlock progressively. Add `zones = { "Zone Name" }` to tie a section to a region.
-    -- Add `minKills = 5` to gate deeper research tiers behind kill counts.
+    -- Sections unlock progressively by paragraph chunk along the engine's Curve B schedule.
+    -- Add `zones = { "Zone Name" }` for regional notes or `minKills = N` to override the starting kill threshold.
     sections = {
         {
             title = "Background",
@@ -77,7 +77,6 @@ NS.RegisterSpecies("virmen", {
         {
             title = "The Untamed Valley",
             zones = { "Valley of the Four Winds" },
-            minKills = 60,
             text = [=[
                 A group of virmen living in the Valley of the Four Winds led by Warren Mother tried to trade with and harassed Maraad and Lyalia, but the arrival of local farmers forced them away. Later, they encountered the dark shaman Zertin who killed the mother. Hooktooth then took leadership of the group. The dark shaman attacked the farmstead of Haohan Mudclaw, but the farmers tricked the virmen into attacking the orcs by stating that carrots would be killed.
             ]=],
@@ -200,7 +199,6 @@ NS.RegisterSpecies("hozen", {
         },
         {
             title = "Culture",
-            minKills = 5,
             text = [=[
                 The hozen are uncannily dexterous foragers and hunters who dwell in tribes among treetops and mountains of Pandaria. They are a simple race driven by their passions. As a result of their short life spans, their relative maturity when compared to the other speaking races is quite minimal and their society lacks roots (and rules) as a result. Uncouth and impulsive, hozen nonetheless play, live, and squabble together... at least until their clans grow so large that they collapse into multiple smaller groups.
 
@@ -239,7 +237,6 @@ NS.RegisterSpecies("hozen", {
             title = "Early History",
             -- Mentioned: Age of a Hundred Kings, Vale of Eternal Blossoms, August Celestial, The Chronicle of Ages#Sheilun, Staff of the Mists, jinyu, Pearlfin Aqualyte
             -- zones = { "" },
-            minKills = 60,
             text = [=[
                 During the Age of a Hundred Kings, several races settled in the land surrounding the Vale of Eternal Blossoms, the hozen among them. The bold and mischievous monkey-men came to inhabit the dense jungles surrounding the vale. They worshipped the August Celestials, and in return, the spirits offered them knowledge and guidance. For a time, there was peace.
 
@@ -254,7 +251,6 @@ NS.RegisterSpecies("hozen", {
             title = "Mists of Pandaria",
             -- Mentioned: Invasion of Pandaria, Horde, adventurer, Jinyu
             -- zones = { "" },
-            minKills = 60,
             text = [=[
                 During the Invasion of Pandaria, some tribes of forest hozen were befriended by the Horde after adventurers earned their grudging respect. Equipped with machine guns and weapons from the Horde, these hozen were trained and recruited to join the battle against the Alliance and their Jinyu allies.
             ]=],
@@ -263,7 +259,6 @@ NS.RegisterSpecies("hozen", {
             title = "Battle for Azeroth",
             -- Mentioned: Fourth War, Horde Vanguard, Dazar'alor
             -- zones = { "" },
-            minKills = 60,
             text = [=[During the Fourth War, some hozen were seen among the ranks of the Horde Vanguard in Dazar'alor.]=],
         },
     },
@@ -385,7 +380,6 @@ NS.RegisterSpecies("fox", {
         },
         {
             title = "As a hunter pet",
-            minKills = 5,
             text = [=[Foxes are tameable by hunters as part of the Fox pet family.]=],
         },
     },
@@ -456,7 +450,6 @@ NS.RegisterSpecies("crane", {
         },
         {
             title = "As a hunter pet",
-            minKills = 5,
             text = [=[Cranes are tameable by hunters as part of the Waterfowl pet family.]=],
         },
     },
@@ -503,7 +496,6 @@ NS.RegisterSpecies("water_strider", {
     sections = {
         {
             title = "As a hunter pet",
-            minKills = 5,
             text = [=[
                 Only hunters that chose the Beast Mastery specialization at lvl 69 can tame these exotic beasts. What makes these pets unique, is that they are capable of casting Surface Trot (a version of Water Walking) on itself and the hunter.
 
@@ -682,7 +674,6 @@ NS.RegisterSpecies("saurok", {
             title = "History",
             -- Mentioned: Saurok Creation Pit, Lei Shen, twisted them in body and mind, mogu, Emperor Dojan, Vale of Eternal Blossoms
             -- zones = { "" },
-            minKills = 60,
             text = [=[
                 The saurok were likely created in the Saurok Creation Pit during the reign of Lei Shen, as the Throne of Thunder was abandoned afterwards.
 
@@ -697,7 +688,6 @@ NS.RegisterSpecies("saurok", {
             title = "Mists of Pandaria",
             -- Mentioned: Deepscale tribe, Wandering Isle, Vordraka, the Deep Sea Nightmare, Glintrok, Mogu'shan Palace, Chief Salyis
             -- zones = { "" },
-            minKills = 60,
             text = [=[
                 The Deepscale tribe attacked the Wandering Isle from the sea, led by Vordraka, the Deep Sea Nightmare.
 
@@ -736,7 +726,6 @@ NS.RegisterSpecies("moth", {
         },
         {
             title = "Subtypes",
-            minKills = 5,
             text = [=[
                 - Ardenmoth, a type of moth found in Ardenweald.
                 - Underlight moth, a type of moth found in underground areas.
@@ -744,7 +733,6 @@ NS.RegisterSpecies("moth", {
         },
         {
             title = "As a hunter pet",
-            minKills = 5,
             text = [=[Moths are tameable by hunters as part of the Moth pet family.]=],
         },
     },
@@ -819,7 +807,6 @@ NS.RegisterSpecies("windsteed", {
         },
         {
             title = "As a hunter pet",
-            minKills = 5,
             text = [=[
                 Windsteeds are tameable by hunters as part of the Stag pet family. The only windsteed enemies that can be tamed are located on the Wandering Isle during the pandaren heritage armor questline. Non-pandaren hunters can access the island from a hot-air balloon in Stormwind City or Orgrimmar after they have finished the questline on a pandaren on their account.
             ]=],
@@ -904,7 +891,6 @@ NS.RegisterSpecies("frog", {
         },
         {
             title = "As a hunter pet",
-            minKills = 5,
             text = [=[Frogs are tameable by hunters as part of the Hopper pet family.]=],
         },
     },
@@ -941,7 +927,6 @@ NS.RegisterSpecies("tiger", {
         },
         {
             title = "As a hunter pet",
-            minKills = 5,
             text = [=[
                 Tigers are tameable by hunters part of the Cat pet family. With the exception of Sul'raka who is part of the spirit beast family instead.
             ]=],
@@ -1093,7 +1078,6 @@ NS.RegisterSpecies("quilen", {
         },
         {
             title = "As a hunter pet",
-            minKills = 5,
             text = [=[
                 Quilen are tamable by hunters as part of the stone hound family. The family was originally named "quilen", but was renamed and expanded to include gargons in patch 9.0.1.
             ]=],
@@ -1208,7 +1192,6 @@ NS.RegisterSpecies("cloud_serpent", {
         },
         {
             title = "As a hunter pet",
-            minKills = 5,
             text = [=[
                 Cloud serpents are tameable by hunters as part of the lesser dragonkin family (prior to Dragonflight, they were in the serpent family). Only pandaren hunters can tame them by default; other races must learn the skill from How to School Your Serpent, which can be purchased from San Redscale when with the Order of the Cloud Serpent and unlocks the skill for all hunters on that account. This requirement extends to Elegon, who is classified as a spirit beast.
             ]=],
@@ -1248,7 +1231,6 @@ NS.RegisterSpecies("felguard", {
         },
         {
             title = "In Warcraft III",
-            minKills = 5,
             text = [=[
                 - Felguard
                 - Bloodfiend
@@ -1297,12 +1279,10 @@ NS.RegisterSpecies("turtle", {
         },
         {
             title = "As a hunter pet",
-            minKills = 5,
             text = [=[Turtles are tameable by hunters as part of the Turtle pet family.]=],
         },
         {
             title = "In Warcraft III",
-            minKills = 5,
             text = [=[Turtles are creeps found in the Sunken Ruins tileset.]=],
         },
     },

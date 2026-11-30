@@ -15,6 +15,7 @@ local MeasurePlainHeight = LoreWidgets.MeasurePlainHeight
 local AcquireTextBlock = LoreWidgets.AcquireTextBlock
 local AcquireHeaderBlock = LoreWidgets.AcquireHeaderBlock
 local AcquireFactRow = LoreWidgets.AcquireFactRow
+local AcquireHintRow = LoreWidgets.AcquireHintRow
 local AcquireSectionButton = LoreWidgets.AcquireSectionButton
 local AcquireDivider = LoreWidgets.AcquireDivider
 local AcquireAbilityRow = LoreWidgets.AcquireAbilityRow
@@ -400,6 +401,7 @@ function LorePanel.Render(resetScroll)
     local usedHeaders = 0
     local usedTexts = 0
     local usedFacts = 0
+    local usedHints = 0
     local usedSections = 0
     local usedAbilities = 0
     local usedDividers = 0
@@ -658,6 +660,34 @@ function LorePanel.Render(resetScroll)
             widget.fallback:SetText(plainStr)
             widget.fallback:Show()
             y = y + (widget.fallback:GetStringHeight() or estHeight) + BLOCK_GAP
+        end
+    end
+
+    local function PlaceHintText(hintText, indentX)
+        if type(hintText) ~= "string" or hintText == "" then
+            return
+        end
+        local offsetX = indentX or 2
+        usedHints = usedHints + 1
+        local fs = AcquireHintRow(usedHints)
+        fs:ClearAllPoints()
+        fs:SetWidth(CONTENT_WIDTH - offsetX)
+        fs:SetPoint("TOPLEFT", offsetX, -(math.max(0, y - 4)))
+        fs:SetText(hintText)
+        fs:Show()
+        y = math.max(0, y - 4) + (fs:GetStringHeight() or 12) + BLOCK_GAP
+    end
+
+    local function PlaceSpeciesSummary(speciesSummary, fallbackText)
+        if type(speciesSummary) == "table" then
+            if type(speciesSummary.text) == "string" and speciesSummary.text ~= "" then
+                PlaceRichText(speciesSummary.text)
+            end
+            if speciesSummary.hasMore and speciesSummary.ctaText then
+                PlaceHintText(speciesSummary.ctaText, 2)
+            end
+        elseif type(fallbackText) == "string" and fallbackText ~= "" then
+            PlaceRichText(fallbackText)
         end
     end
 
@@ -947,6 +977,9 @@ function LorePanel.Render(resetScroll)
             if item.unlocked then
                 local prefix = isOpen and "- " or "+ "
                 local titleStr = prefix .. item.title
+                if item.totalChunks and item.totalChunks > 1 and not item.fullyUnlocked then
+                    titleStr = titleStr .. string.format(" (%d/%d)", item.unlockedChunks or 0, item.totalChunks)
+                end
                 if item.matchesCurrentZone then
                     titleStr = titleStr .. "  |cff4dd2ff[Here]|r"
                     btn.accent:SetColorTexture(0.3, 0.82, 1, 0.95)
@@ -1060,6 +1093,9 @@ function LorePanel.Render(resetScroll)
 
             if isOpen then
                 PlaceRichText(item.text)
+                if item.hasMore and item.ctaText then
+                    PlaceHintText(item.ctaText, 2)
+                end
             else
                 y = y + (SECTION_GAP - 5)
             end
@@ -1143,6 +1179,9 @@ function LorePanel.Render(resetScroll)
             if item.unlocked then
                 local subPrefix = isOpen and "- " or "+ "
                 local titleStr = subPrefix .. item.title
+                if item.totalChunks and item.totalChunks > 1 and not item.fullyUnlocked then
+                    titleStr = titleStr .. string.format(" (%d/%d)", item.unlockedChunks or 0, item.totalChunks)
+                end
                 if item.matchesCurrentZone then
                     titleStr = titleStr .. "  |cff4dd2ff[Here]|r"
                     btn.accent:SetColorTexture(0.3, 0.82, 1, 0.95)
@@ -1196,6 +1235,9 @@ function LorePanel.Render(resetScroll)
 
             if isOpen then
                 PlaceRichText(item.text)
+                if item.hasMore and item.ctaText then
+                    PlaceHintText(item.ctaText, 8)
+                end
             else
                 y = y + 3
             end
@@ -1218,6 +1260,7 @@ function LorePanel.Render(resetScroll)
         end
 
         local stats = NS.LoreEngine.GetSpeciesStats(species.id)
+        local summaryEval = NS.LoreEngine.EvaluateSpeciesSummary(species, stats)
         local sections = NS.LoreEngine.EvaluateSections(species, stats, nil, nil)
         local subgroups, sgDiscovered, sgTotal = NS.LoreEngine.EvaluateSubgroups(species, stats, nil, nil)
         local historyList, histUnlocked, histTotal = NS.LoreEngine.EvaluateHistory(species, stats, nil, nil)
@@ -1232,7 +1275,7 @@ function LorePanel.Render(resetScroll)
 
         PlaceHeader(species.title, species.subtitle, metaText, false)
         PlaceFacts(species.facts, BuildObservedRegionFacts(stats))
-        PlaceRichText(species.summary)
+        PlaceSpeciesSummary(summaryEval, species.summary)
         PlaceSections("sp:" .. species.id, sections)
         PlaceHistory("sp:" .. species.id, historyList, histUnlocked, histTotal)
         PlaceSubgroups("sp:" .. species.id, species.subgroupLabel, subgroups, sgDiscovered, sgTotal)
@@ -1286,7 +1329,7 @@ function LorePanel.Render(resetScroll)
             else
                 PlaceFacts(nil, BuildObservedRegionFacts(stats))
             end
-            PlaceRichText(bundle.species.summary)
+            PlaceSpeciesSummary(bundle.speciesSummary, bundle.species.summary)
             PlaceSections("sp:" .. bundle.species.id, bundle.speciesSections)
             PlaceHistory(
                 "sp:" .. bundle.species.id,
@@ -1367,7 +1410,7 @@ function LorePanel.Render(resetScroll)
             else
                 PlaceFacts(nil, BuildObservedRegionFacts(stats))
             end
-            PlaceRichText(bundle.species.summary)
+            PlaceSpeciesSummary(bundle.speciesSummary, bundle.species.summary)
             PlaceSections("sp:" .. bundle.species.id, bundle.speciesSections)
             PlaceHistory(
                 "sp:" .. bundle.species.id,

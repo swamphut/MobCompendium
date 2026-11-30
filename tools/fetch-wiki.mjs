@@ -750,8 +750,6 @@ const EXPANSION_MARKERS = {
     "novel-section": "Novel Lore",
 };
 
-const DEFAULT_HISTORY_MIN_KILLS = 60;
-
 function extractLinkHints(rawText) {
     const hints = [];
     const seen = new Set();
@@ -1203,20 +1201,17 @@ function generateSpeciesLua(parsed) {
         }
         lines.push(`    },`);
     }
-    lines.push(`    -- Field Guide sections (biology, culture, background).`);
+    lines.push(`    -- Field Guide sections unlock progressively by paragraph chunk (optional \`minKills = N\` overrides start threshold).`);
     lines.push(`    sections = {`);
-    parsed.sections.forEach((sec, idx) => {
+    parsed.sections.forEach((sec) => {
         lines.push(`        {`);
         lines.push(`            title = ${luaString(sec.title)},`);
-        if (idx > 0) {
-            lines.push(`            minKills = 5,`);
-        }
         lines.push(`            text = ${luaLongString(sec.text, "                ")},`);
         lines.push(`        },`);
     });
     lines.push(`    },`);
     if (parsed.history && parsed.history.length > 0) {
-        lines.push(`    -- Foldable History archives. Add \`zones = { "Zone Name" }\` to unlock per-zone by kills in that zone.`);
+        lines.push(`    -- Foldable History archives unlock progressively by paragraph chunk. Add \`zones = { "Zone Name" }\` for zone-scoped kills.`);
         lines.push(`    history = {`);
         for (const h of parsed.history) {
             lines.push(`        {`);
@@ -1225,7 +1220,6 @@ function generateSpeciesLua(parsed) {
                 lines.push(`            -- Mentioned: ${h.hints.join(", ")}`);
             }
             lines.push(`            -- zones = { "" },`);
-            lines.push(`            minKills = ${DEFAULT_HISTORY_MIN_KILLS},`);
             lines.push(`            text = ${luaLongString(h.text, "                ")},`);
             lines.push(`        },`);
         }

@@ -105,8 +105,45 @@ NS.RegisterSlashCommand({
         for _, sec in ipairs(bundle.namedSections) do
             print(string.format("  [Named] %s — %s", sec.title, sec.unlocked and "UNLOCKED" or ("LOCKED: " .. (sec.lockReason or ""))))
         end
+        if bundle.speciesSummary and (bundle.speciesSummary.totalChunks or 0) > 1 then
+            print(string.format(
+                "  [Species] Overview — %d/%d chunks%s",
+                bundle.speciesSummary.unlockedChunks or 0,
+                bundle.speciesSummary.totalChunks or 0,
+                bundle.speciesSummary.nextMinKills and (" (next at " .. tostring(bundle.speciesSummary.nextMinKills) .. " kills)") or " (COMPLETE)"
+            ))
+        end
         for _, sec in ipairs(bundle.speciesSections) do
-            print(string.format("  [Species] %s — %s", sec.title, sec.unlocked and "UNLOCKED" or ("LOCKED: " .. (sec.lockReason or ""))))
+            local stateStr
+            if sec.fullyUnlocked then
+                stateStr = string.format("COMPLETE (%d/%d)", sec.unlockedChunks or 1, sec.totalChunks or 1)
+            elseif sec.unlocked then
+                stateStr = string.format(
+                    "PARTIAL (%d/%d, next at %s kills)",
+                    sec.unlockedChunks or 0,
+                    sec.totalChunks or 1,
+                    tostring(sec.nextMinKills or "?")
+                )
+            else
+                stateStr = string.format("LOCKED (0/%d, starts at %s kills)", sec.totalChunks or 1, tostring(sec.nextMinKills or sec.minKills or "?"))
+            end
+            print(string.format("  [Species] %s — %s", sec.title, stateStr))
+        end
+        for _, h in ipairs(bundle.speciesHistory) do
+            local stateStr
+            if h.fullyUnlocked then
+                stateStr = string.format("COMPLETE (%d/%d)", h.unlockedChunks or 1, h.totalChunks or 1)
+            elseif h.unlocked then
+                stateStr = string.format(
+                    "PARTIAL (%d/%d, next at %s kills)",
+                    h.unlockedChunks or 0,
+                    h.totalChunks or 1,
+                    tostring(h.nextMinKills or "?")
+                )
+            else
+                stateStr = string.format("LOCKED (0/%d, starts at %s kills)", h.totalChunks or 1, tostring(h.nextMinKills or h.minKills or "?"))
+            end
+            print(string.format("  [History] %s — %s", h.title, stateStr))
         end
     end,
 })

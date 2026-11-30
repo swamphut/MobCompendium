@@ -11,6 +11,7 @@ local LoreEngine = NS.LoreEngine
 -- a new kill is recorded or the database is reset.
 local speciesStatsCache = {}
 local mobToSpeciesCache = {}
+local speciesScheduleCache = {}
 
 -- =========================================================================
 -- Normalization Helpers
@@ -500,10 +501,410 @@ function LoreEngine.IsSpeciesDiscovered(speciesID)
 end
 
 -- =========================================================================
+-- Progressive Species Chunking & Curve B Research Schedule
+-- =========================================================================
+-- Species lore reveals only the bare minimum (facts + opening summary chunk) on kill #1.
+-- Additional summary paragraphs, Field Guide sections, and History chapters split into
+-- readable paragraph chunks that unlock along escalating curves designed to span multiple
+-- zones/expansions while capping gracefully on massive Warcraft Wiki articles.
+local MIN_CHUNK_CHARS = 105
+local MAX_SUMMARY_CHUNKS = 4
+local MAX_SECTION_CHUNKS = 6
+local MAX_HISTORY_CHUNKS = 5
+
+local SPECIES_GUIDE_CURVE = { 15, 35, 60, 90, 125, 160 }
+local SPECIES_GUIDE_STEP = 35
+local SPECIES_GUIDE_CEILING = 500
+local SPECIES_GUIDE_MIN_TAIL_STEP = 10
+
+local SPECIES_REGIONAL_SECTION_CURVE = { 15, 35, 60, 90 }
+local SPECIES_REGIONAL_SECTION_STEP = 30
+local SPECIES_REGIONAL_SECTION_CEILING = 180
+local SPECIES_REGIONAL_SECTION_MIN_TAIL_STEP = 10
+
+local SPECIES_HISTORY_CURVE = { 50, 80, 115, 150, 185 }
+local SPECIES_HISTORY_STEP = 35
+local SPECIES_HISTORY_CEILING = 500
+local SPECIES_HISTORY_MIN_TAIL_STEP = 15
+
+local SPECIES_REGIONAL_HISTORY_CURVE = { 30, 55, 85, 115 }
+local SPECIES_REGIONAL_HISTORY_STEP = 30
+local SPECIES_REGIONAL_HISTORY_CEILING = 180
+local SPECIES_REGIONAL_HISTORY_MIN_TAIL_STEP = 15
+
+local function PlainChunkLength(text)
+    if type(text) ~= "string" or text == "" then
+        return 0
+    end
+    local plain = LoreEngine.StripLinks and LoreEngine.StripLinks(text) or text
+    return #plain
+end
+
+local function DedentBlockLines(lines)
+    local minIndent = nil
+    for _, line in ipairs(lines) do
+        if line:match("%S") then
+            local lead = #(line:match("^[ \t]*") or "")
+            if minIndent == nil or lead < minIndent then
+                minIndent = lead
+            end
+        end
+    end
+    minIndent = minIndent or 0
+    local cleaned = {}
+    for _, line in ipairs(lines) do
+        local stripped = minIndent > 0 and line:sub(minIndent + 1) or line
+        stripped = stripped:gsub("[ \t]+$", "")
+        table.insert(cleaned, stripped)
+    end
+    return table.concat(cleaned, "\n")
+end
+
+-- Splits multi-paragraph lore prose into clean, readable chunks:
+--   1. Separates paragraphs on blank lines (preserving bullet lists inside a block).
+--   2. Glues `:`-ending lead-in lines onto an immediately following bullet list.
+--   3. Merges short one-liners (< MIN_CHUNK_CHARS) into an adjacent paragraph.
+--   4. Evenly buckets massive articles down to at most `maxChunks` chunks.
+function LoreEngine.SplitLoreChunks(rawText, maxChunks)
+    if type(rawText) ~= "string" then
+        return {}
+    end
+
+    local normalized = rawText:gsub("\r\n", "\n"):gsub("\r", "\n")
+    local rawBlocks = {}
+    local currentLines = {}
+
+    for line in (normalized .. "\n"):gmatch("(.-)\n") do
+        if line:match("%S") then
+            table.insert(currentLines, line)
+        elseif #currentLines > 0 then
+            table.insert(rawBlocks, DedentBlockLines(currentLines))
+            currentLines = {}
+        end
+    end
+    if #currentLines > 0 then
+        table.insert(rawBlocks, DedentBlockLines(currentLines))
+    end
+
+    if #rawBlocks <= 1 then
+        return rawBlocks
+    end
+
+    -- Pass 1: glue lead-in lines ending with `:` to an immediately following bullet block.
+    local glued = {}
+    local idx = 1
+    while idx <= #rawBlocks do
+        local blk = rawBlocks[idx]
+        local nextBlk = rawBlocks[idx + 1]
+        if nextBlk and blk:sub(-1) == ":" and nextBlk:match("^%s*%-%s") then
+            table.insert(glued, blk .. "\n" .. nextBlk)
+            idx = idx + 2
+        else
+            table.insert(glued, blk)
+            idx = idx + 1
+        end
+    end
+
+    -- Pass 2: merge tiny one-liner blocks (< MIN_CHUNK_CHARS) so unlocks always feel substantial.
+    local merged = {}
+    local pending = nil
+    for _, blk in ipairs(glued) do
+        local candidate = pending and (pending .. "\n\n" .. blk) or blk
+        if PlainChunkLength(candidate) < MIN_CHUNK_CHARS then
+            pending = candidate
+        else
+            table.insert(merged, candidate)
+            pending = nil
+        end
+    end
+    if pending then
+        if #merged > 0 then
+            merged[#merged] = merged[#merged] .. "\n\n" .. pending
+        else
+            table.insert(merged, pending)
+        end
+    end
+
+    -- Pass 3: cap massive sections by evenly grouping consecutive blocks in reading order.
+    if type(maxChunks) == "number" and maxChunks >= 1 and #merged > maxChunks then
+        local bucketed = {}
+        local n = #merged
+        for k = 1, maxChunks do
+            local startI = math.floor(((k - 1) * n) / maxChunks) + 1
+            local endI = math.floor((k * n) / maxChunks)
+            local slice = {}
+            for j = startI, endI do
+                table.insert(slice, merged[j])
+            end
+            table.insert(bucketed, table.concat(slice, "\n\n"))
+        end
+        return bucketed
+    end
+
+    return merged
+end
+
+local function BuildCurveThresholds(count, baseCurve, linearStep, softCeiling, minTailStep)
+    local out = {}
+    if not count or count <= 0 then
+        return out
+    end
+
+    for i = 1, count do
+        if i <= #baseCurve then
+            out[i] = baseCurve[i]
+        else
+            out[i] = out[i - 1] + linearStep
+        end
+    end
+
+    if out[count] <= softCeiling then
+        return out
+    end
+
+    local anchorCount = math.min(#baseCurve, count)
+    local anchorVal = out[anchorCount]
+    local rem = count - anchorCount
+    if rem <= 0 then
+        return out
+    end
+
+    local span = math.max(softCeiling - anchorVal, rem * minTailStep)
+    local prev = anchorVal
+    for j = 1, rem do
+        local raw = anchorVal + (span * j) / rem
+        local rounded = math.floor((raw + 2.5) / 5) * 5
+        local val = math.max(prev + minTailStep, rounded)
+        out[anchorCount + j] = val
+        prev = val
+    end
+    return out
+end
+
+local function BuildExplicitOffsetThresholds(count, startKills, baseCurve, linearStep, softCeiling, minTailStep)
+    local out = {}
+    if not count or count <= 0 then
+        return out
+    end
+    if startKills == 0 then
+        out[1] = 0
+        if count > 1 then
+            local tail = BuildCurveThresholds(count - 1, baseCurve, linearStep, softCeiling, minTailStep)
+            for i = 1, #tail do
+                out[i + 1] = tail[i]
+            end
+        end
+        return out
+    end
+
+    out[1] = startKills
+    local ceiling = math.max(softCeiling, startKills + (count - 1) * minTailStep)
+    local span = math.min((count - 1) * linearStep, ceiling - startKills)
+    local prev = startKills
+    for j = 2, count do
+        local raw = startKills + (span * (j - 1)) / (count - 1)
+        local rounded = math.floor((raw + 2.5) / 5) * 5
+        local val = math.max(prev + minTailStep, rounded)
+        out[j] = val
+        prev = val
+    end
+    return out
+end
+
+local function IsSpeciesEntry(entry)
+    return type(entry) == "table" and (entry.kind == "species" or entry.kind == "faction")
+end
+
+-- Computes (and caches) the full chunk + kill-threshold schedule for a Species entry:
+--   - Summary chunk 1 is always unlocked on discovery (0 kills).
+--   - Summary chunks 2+ and all non-regional Field Guide section chunks share Curve B.
+--   - Regional sections and regional History chapters use zone-scoped curves.
+--   - Global History chapters share the global History curve.
+local function GetSpeciesSchedule(species)
+    if not species or not species.id then
+        return nil
+    end
+    local cached = speciesScheduleCache[species.id]
+    if cached and cached.sourceRef == species then
+        return cached
+    end
+
+    local schedule = {
+        sourceRef = species,
+        summaryChunks = LoreEngine.SplitLoreChunks(species.summary, MAX_SUMMARY_CHUNKS),
+        summaryThresholds = {},
+        sections = {},
+        history = {},
+    }
+
+    -- Collect global Field Guide chunks (trailing summary chunks 2..N + auto-scheduled global sections).
+    local globalGuideSlots = {}
+    if #schedule.summaryChunks > 0 then
+        schedule.summaryThresholds[1] = 0
+        for i = 2, #schedule.summaryChunks do
+            table.insert(globalGuideSlots, { kind = "summary", chunkIdx = i })
+        end
+    end
+
+    if type(species.sections) == "table" then
+        for secIdx, sec in ipairs(species.sections) do
+            local chunks = LoreEngine.SplitLoreChunks(sec.text, MAX_SECTION_CHUNKS)
+            if #chunks == 0 then
+                chunks = { "" }
+            end
+            local isRegional = (type(sec.zones) == "table" and #sec.zones > 0)
+            local secPlan = { chunks = chunks, thresholds = {} }
+            schedule.sections[secIdx] = secPlan
+
+            if type(sec.minKills) == "number" then
+                secPlan.thresholds = BuildExplicitOffsetThresholds(
+                    #chunks,
+                    sec.minKills,
+                    isRegional and SPECIES_REGIONAL_SECTION_CURVE or SPECIES_GUIDE_CURVE,
+                    isRegional and SPECIES_REGIONAL_SECTION_STEP or SPECIES_GUIDE_STEP,
+                    isRegional and SPECIES_REGIONAL_SECTION_CEILING or SPECIES_GUIDE_CEILING,
+                    isRegional and SPECIES_REGIONAL_SECTION_MIN_TAIL_STEP or SPECIES_GUIDE_MIN_TAIL_STEP
+                )
+            elseif isRegional then
+                secPlan.thresholds = BuildCurveThresholds(
+                    #chunks,
+                    SPECIES_REGIONAL_SECTION_CURVE,
+                    SPECIES_REGIONAL_SECTION_STEP,
+                    SPECIES_REGIONAL_SECTION_CEILING,
+                    SPECIES_REGIONAL_SECTION_MIN_TAIL_STEP
+                )
+            else
+                for cIdx = 1, #chunks do
+                    table.insert(globalGuideSlots, { kind = "section", secIdx = secIdx, chunkIdx = cIdx })
+                end
+            end
+        end
+    end
+
+    local guideThresholds = BuildCurveThresholds(
+        #globalGuideSlots,
+        SPECIES_GUIDE_CURVE,
+        SPECIES_GUIDE_STEP,
+        SPECIES_GUIDE_CEILING,
+        SPECIES_GUIDE_MIN_TAIL_STEP
+    )
+    for slotIdx, slot in ipairs(globalGuideSlots) do
+        local thresh = guideThresholds[slotIdx] or SPECIES_GUIDE_CURVE[1]
+        if slot.kind == "summary" then
+            schedule.summaryThresholds[slot.chunkIdx] = thresh
+        elseif slot.kind == "section" then
+            schedule.sections[slot.secIdx].thresholds[slot.chunkIdx] = thresh
+        end
+    end
+
+    -- Collect History chunks (global History chapters share the global History track;
+    -- regional History chapters use the zone-scoped regional History curve).
+    local globalHistorySlots = {}
+    if type(species.history) == "table" then
+        for hIdx, h in ipairs(species.history) do
+            local chunks = LoreEngine.SplitLoreChunks(h.text, MAX_HISTORY_CHUNKS)
+            if #chunks == 0 then
+                chunks = { "" }
+            end
+            local isRegional = (type(h.zones) == "table" and #h.zones > 0)
+            local hPlan = { chunks = chunks, thresholds = {} }
+            schedule.history[hIdx] = hPlan
+
+            if type(h.minKills) == "number" then
+                hPlan.thresholds = BuildExplicitOffsetThresholds(
+                    #chunks,
+                    h.minKills,
+                    isRegional and SPECIES_REGIONAL_HISTORY_CURVE or SPECIES_HISTORY_CURVE,
+                    isRegional and SPECIES_REGIONAL_HISTORY_STEP or SPECIES_HISTORY_STEP,
+                    isRegional and SPECIES_REGIONAL_HISTORY_CEILING or SPECIES_HISTORY_CEILING,
+                    isRegional and SPECIES_REGIONAL_HISTORY_MIN_TAIL_STEP or SPECIES_HISTORY_MIN_TAIL_STEP
+                )
+            elseif isRegional then
+                hPlan.thresholds = BuildCurveThresholds(
+                    #chunks,
+                    SPECIES_REGIONAL_HISTORY_CURVE,
+                    SPECIES_REGIONAL_HISTORY_STEP,
+                    SPECIES_REGIONAL_HISTORY_CEILING,
+                    SPECIES_REGIONAL_HISTORY_MIN_TAIL_STEP
+                )
+            else
+                for cIdx = 1, #chunks do
+                    table.insert(globalHistorySlots, { hIdx = hIdx, chunkIdx = cIdx })
+                end
+            end
+        end
+    end
+
+    local historyThresholds = BuildCurveThresholds(
+        #globalHistorySlots,
+        SPECIES_HISTORY_CURVE,
+        SPECIES_HISTORY_STEP,
+        SPECIES_HISTORY_CEILING,
+        SPECIES_HISTORY_MIN_TAIL_STEP
+    )
+    for slotIdx, slot in ipairs(globalHistorySlots) do
+        schedule.history[slot.hIdx].thresholds[slot.chunkIdx] = historyThresholds[slotIdx] or SPECIES_HISTORY_CURVE[1]
+    end
+
+    speciesScheduleCache[species.id] = schedule
+    return schedule
+end
+
+function LoreEngine.EvaluateSpeciesSummary(species, stats)
+    if not species then
+        return {
+            text = "",
+            unlockedChunks = 0,
+            totalChunks = 0,
+            hasMore = false,
+            ctaText = nil,
+        }
+    end
+
+    local schedule = GetSpeciesSchedule(species)
+    local chunks = schedule and schedule.summaryChunks or {}
+    local thresholds = schedule and schedule.summaryThresholds or {}
+    local totalChunks = #chunks
+    if totalChunks == 0 then
+        return {
+            text = "",
+            unlockedChunks = 0,
+            totalChunks = 0,
+            hasMore = false,
+            ctaText = nil,
+        }
+    end
+
+    local totalKills = (stats and stats.totalKills) or 0
+    local unlockedChunks = 0
+    local visible = {}
+    for i = 1, totalChunks do
+        local req = thresholds[i] or 0
+        if i == 1 or totalKills >= req then
+            unlockedChunks = unlockedChunks + 1
+            table.insert(visible, chunks[i])
+        else
+            break
+        end
+    end
+
+    local groupLabel = species.title or "this species"
+    local hasMore = unlockedChunks < totalChunks
+    return {
+        text = table.concat(visible, "\n\n"),
+        unlockedChunks = unlockedChunks,
+        totalChunks = totalChunks,
+        hasMore = hasMore,
+        ctaText = hasMore and string.format("Continue encountering %s to uncover more about this.", groupLabel) or nil,
+        nextMinKills = hasMore and thresholds[unlockedChunks + 1] or nil,
+    }
+end
+
+-- =========================================================================
 -- Section & History Unlock Evaluation (Per-Zone Kills + Spoiler-Free Locks)
 -- =========================================================================
 
-local function EvaluateSectionList(list, groupLabel, stats, filterParent, filterZone, isHistory, insightUnlockedSections)
+local function EvaluateSectionList(list, groupLabel, stats, filterParent, filterZone, isHistory, insightUnlockedSections, sectionPlans)
     local results = {}
     if type(list) ~= "table" then
         return results, 0, 0
@@ -512,12 +913,12 @@ local function EvaluateSectionList(list, groupLabel, stats, filterParent, filter
     local totalKills = (stats and stats.totalKills) or 0
     local discoveredZones = (stats and stats.zones) or {}
     local killsByZone = (stats and stats.killsByZone) or {}
-    local unlockedCount = 0
+    local unlockedTotal = 0
+    local grandTotal = 0
 
     for index, sec in ipairs(list) do
         local isRegional = (type(sec.zones) == "table" and #sec.zones > 0)
         local matchesCurrentZone = isRegional and LoreEngine.ZoneMatches(sec.zones, filterZone, filterParent) or false
-        local minKills = sec.minKills or 0
 
         local hasRegion = true
         local effectiveKills = totalKills
@@ -544,16 +945,56 @@ local function EvaluateSectionList(list, groupLabel, stats, filterParent, filter
             and secTitleKey ~= ""
             and insightUnlockedSections[secTitleKey] == true
 
-        local hasKills = (effectiveKills >= minKills)
-        local unlocked = (hasRegion and hasKills) or unlockedByInsight
-        if unlocked then
-            unlockedCount = unlockedCount + 1
+        local plan = sectionPlans and sectionPlans[index] or nil
+        local unlockedChunks = 0
+        local totalChunks = 1
+        local visibleText = ""
+        local firstMinKills = sec.minKills or 0
+        local nextMinKills = nil
+
+        if plan and type(plan.chunks) == "table" and #plan.chunks > 0 then
+            totalChunks = #plan.chunks
+            firstMinKills = plan.thresholds[1] or 0
+            if unlockedByInsight then
+                unlockedChunks = totalChunks
+                visibleText = table.concat(plan.chunks, "\n\n")
+            elseif hasRegion then
+                local visible = {}
+                for cIdx = 1, totalChunks do
+                    local req = plan.thresholds[cIdx] or 0
+                    if effectiveKills >= req then
+                        unlockedChunks = unlockedChunks + 1
+                        table.insert(visible, plan.chunks[cIdx])
+                    else
+                        nextMinKills = req
+                        break
+                    end
+                end
+                visibleText = table.concat(visible, "\n\n")
+            else
+                nextMinKills = firstMinKills
+            end
+        else
+            local hasKills = (effectiveKills >= firstMinKills)
+            if (hasRegion and hasKills) or unlockedByInsight then
+                unlockedChunks = 1
+                visibleText = sec.text or ""
+            else
+                nextMinKills = firstMinKills
+            end
         end
+
+        local unlocked = (unlockedChunks > 0)
+        local fullyUnlocked = (unlockedChunks >= totalChunks)
+        local hasMore = unlocked and (not fullyUnlocked)
+
+        unlockedTotal = unlockedTotal + unlockedChunks
+        grandTotal = grandTotal + totalChunks
 
         -- Hide unvisited zone titles so future regions are never spoiled.
         local hiddenTitle = (not unlocked) and isRegional and (not hasRegion)
         local lockReason = nil
-        if not unlocked then
+        if not fullyUnlocked then
             if hiddenTitle then
                 lockReason = isHistory
                     and ("Encounter " .. groupLabel .. " in other regions to uncover additional history.")
@@ -567,7 +1008,7 @@ local function EvaluateSectionList(list, groupLabel, stats, filterParent, filter
                 )
             else
                 lockReason = string.format(
-                    "Continue encountering %s to uncover more.",
+                    "Continue encountering %s to uncover more about this.",
                     groupLabel
                 )
             end
@@ -577,15 +1018,21 @@ local function EvaluateSectionList(list, groupLabel, stats, filterParent, filter
             index = index,
             section = sec,
             title = sec.title or (isHistory and "Historical Record" or "Field Notes"),
-            text = sec.text or "",
+            text = visibleText,
             unlocked = unlocked,
+            fullyUnlocked = fullyUnlocked,
+            unlockedChunks = unlockedChunks,
+            totalChunks = totalChunks,
+            hasMore = hasMore,
+            ctaText = hasMore and lockReason or nil,
             unlockedByInsight = unlockedByInsight,
             hiddenTitle = hiddenTitle,
             lockReason = lockReason,
             isRegional = isRegional,
             matchesCurrentZone = matchesCurrentZone,
             zones = sec.zones,
-            minKills = minKills,
+            minKills = firstMinKills,
+            nextMinKills = nextMinKills,
             currentKills = effectiveKills,
         })
     end
@@ -602,7 +1049,7 @@ local function EvaluateSectionList(list, groupLabel, stats, filterParent, filter
         return a.index < b.index
     end)
 
-    return results, unlockedCount, #results
+    return results, unlockedTotal, grandTotal
 end
 
 -- Evaluates an entry's Field Guide sections against current research stats and selected zone.
@@ -611,18 +1058,28 @@ function LoreEngine.EvaluateSections(entry, stats, filterParent, filterZone, ins
         return {}
     end
     local groupLabel = entry.title or entry.name or "this creature"
-    local results = EvaluateSectionList(entry.sections, groupLabel, stats, filterParent, filterZone, false, insightUnlockedSections)
+    local plans = nil
+    if IsSpeciesEntry(entry) then
+        local schedule = GetSpeciesSchedule(entry)
+        plans = schedule and schedule.sections or nil
+    end
+    local results = EvaluateSectionList(entry.sections, groupLabel, stats, filterParent, filterZone, false, insightUnlockedSections, plans)
     return results
 end
 
 -- Evaluates an entry's foldable History entries (per-zone kills for regional chapters,
--- global kills for general/expansion history).
+-- global kills for general/expansion history), split progressively into paragraph chunks.
 function LoreEngine.EvaluateHistory(entry, stats, filterParent, filterZone)
     if not entry then
         return {}, 0, 0
     end
     local groupLabel = entry.title or entry.name or "this creature"
-    return EvaluateSectionList(entry.history, groupLabel, stats, filterParent, filterZone, true)
+    local plans = nil
+    if IsSpeciesEntry(entry) then
+        local schedule = GetSpeciesSchedule(entry)
+        plans = schedule and schedule.history or nil
+    end
+    return EvaluateSectionList(entry.history, groupLabel, stats, filterParent, filterZone, true, nil, plans)
 end
 
 -- =========================================================================
@@ -631,9 +1088,9 @@ end
 -- Midnight hides non-damaging enemy combat casts and combat buffs behind Secret Values.
 -- Curated abilities unlock immediately when witnessed in combat (via C_DamageMeter or
 -- non-secret casts/auras), OR automatically after studying the creature across repeated
--- kills (staggered 5, 8, 11... by default, overridable per ability via `unlockKills`).
-local DEFAULT_ABILITY_STUDY_KILLS = 5
-local ABILITY_STUDY_STEP = 3
+-- kills (fixed wiki order: 7, 11, 15, then tapering gently for 10+ ability bosses;
+-- overridable per ability via `unlockKills`).
+local ABILITY_STUDY_CURVE = { 7, 11, 15, 18, 21, 23, 25, 27 }
 
 local function GetAbilityStudyThreshold(ability, abilityIndex)
     if type(ability) ~= "table" or ability.requireObservation then
@@ -642,8 +1099,11 @@ local function GetAbilityStudyThreshold(ability, abilityIndex)
     if type(ability.unlockKills) == "number" then
         return ability.unlockKills > 0 and ability.unlockKills or nil
     end
-    local idx = (type(abilityIndex) == "number" and abilityIndex >= 1) and abilityIndex or 1
-    return DEFAULT_ABILITY_STUDY_KILLS + ((idx - 1) * ABILITY_STUDY_STEP)
+    local idx = (type(abilityIndex) == "number" and abilityIndex >= 1) and math.floor(abilityIndex) or 1
+    if idx <= #ABILITY_STUDY_CURVE then
+        return ABILITY_STUDY_CURVE[idx]
+    end
+    return ABILITY_STUDY_CURVE[#ABILITY_STUDY_CURVE] + (idx - #ABILITY_STUDY_CURVE)
 end
 
 local function IsAbilityUnlockedByInsight(mobData, ability)
@@ -899,8 +1359,8 @@ function LoreEngine.SingularizeGroupLabel(label)
     return s
 end
 
--- Captures which gated sections, sub-groups, and history entries are currently unlocked
--- for a species right before a kill is written to MobCompendiumDB.
+-- Captures which summary chunks, sections, sub-groups, and history chunks are currently
+-- unlocked for a species right before a kill is written to MobCompendiumDB.
 function LoreEngine.SnapshotSpeciesUnlocks(speciesID)
     if not speciesID then
         return nil
@@ -911,16 +1371,16 @@ function LoreEngine.SnapshotSpeciesUnlocks(speciesID)
     end
 
     local stats = LoreEngine.GetSpeciesStats(speciesID)
+    local summaryEval = LoreEngine.EvaluateSpeciesSummary(species, stats)
     local snap = {
+        summary = summaryEval.unlockedChunks or 0,
         sections = {},
         subgroups = {},
         history = {},
     }
 
     for _, item in ipairs(LoreEngine.EvaluateSections(species, stats, nil, nil)) do
-        if item.unlocked then
-            snap.sections[item.index] = true
-        end
+        snap.sections[item.index] = item.unlockedChunks or 0
     end
     for _, item in ipairs(LoreEngine.EvaluateSubgroups(species, stats, nil, nil)) do
         if item.discovered then
@@ -928,16 +1388,14 @@ function LoreEngine.SnapshotSpeciesUnlocks(speciesID)
         end
     end
     for _, item in ipairs(LoreEngine.EvaluateHistory(species, stats, nil, nil)) do
-        if item.unlocked then
-            snap.history[item.index] = true
-        end
+        snap.history[item.index] = item.unlockedChunks or 0
     end
 
     return snap
 end
 
 -- Compares current unlock state against a pre-kill snapshot and returns any newly unlocked
--- sub-groups, gated Field Guide sections, or History chapters.
+-- sub-groups, summary beats, Field Guide section chunks, or History chunks.
 function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
     local unlocked = {}
     if not speciesID or not beforeSnap then
@@ -965,29 +1423,54 @@ function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
         end
     end
 
+    local summaryEval = LoreEngine.EvaluateSpeciesSummary(species, stats)
+    local beforeSummary = math.max(1, beforeSnap.summary or 1)
+    if (summaryEval.unlockedChunks or 0) > beforeSummary then
+        local titleStr = (summaryEval.totalChunks or 0) > 1
+            and string.format("Overview (%d/%d)", summaryEval.unlockedChunks, summaryEval.totalChunks)
+            or "Overview"
+        table.insert(unlocked, {
+            kind = "section",
+            header = "FIELD NOTES UPDATED",
+            title = titleStr,
+            subtitle = species.title,
+            dedupeKey = "summary:" .. speciesID .. ":" .. tostring(summaryEval.unlockedChunks),
+        })
+    end
+
     for _, item in ipairs(LoreEngine.EvaluateSections(species, stats, nil, nil)) do
-        -- Only toast gated sections (minKills > 0 or regional zones) so kill #1 of a new species
-        -- does not double-toast base 0-kill Background right on top of New Creature Discovered.
-        local isGated = (item.minKills and item.minKills > 0) or item.isRegional
-        if isGated and item.unlocked and not beforeSnap.sections[item.index] then
+        local beforeCount = beforeSnap.sections[item.index] or 0
+        local afterCount = item.unlockedChunks or 0
+        -- Only toast gated unlocks (minKills > 0, regional zones, or additional chunks beyond chunk 1)
+        -- so kill #1 of a new species never double-toasts an explicit 0-kill section.
+        local isGated = (beforeCount > 0) or (item.minKills and item.minKills > 0) or item.isRegional
+        if isGated and afterCount > beforeCount then
+            local titleStr = (item.totalChunks and item.totalChunks > 1)
+                and string.format("%s (%d/%d)", item.title, afterCount, item.totalChunks)
+                or item.title
             table.insert(unlocked, {
                 kind = "section",
-                header = "FIELD NOTES UNLOCKED",
-                title = item.title,
+                header = beforeCount == 0 and "FIELD NOTES UNLOCKED" or "FIELD NOTES UPDATED",
+                title = titleStr,
                 subtitle = species.title,
-                dedupeKey = "section:" .. speciesID .. ":" .. item.index,
+                dedupeKey = "section:" .. speciesID .. ":" .. item.index .. ":" .. tostring(afterCount),
             })
         end
     end
 
     for _, item in ipairs(LoreEngine.EvaluateHistory(species, stats, nil, nil)) do
-        if item.unlocked and not beforeSnap.history[item.index] then
+        local beforeCount = beforeSnap.history[item.index] or 0
+        local afterCount = item.unlockedChunks or 0
+        if afterCount > beforeCount then
+            local titleStr = (item.totalChunks and item.totalChunks > 1)
+                and string.format("%s (%d/%d)", item.title, afterCount, item.totalChunks)
+                or item.title
             table.insert(unlocked, {
                 kind = "history",
-                header = "HISTORY UNLOCKED",
-                title = item.title,
+                header = beforeCount == 0 and "HISTORY UNLOCKED" or "HISTORY UPDATED",
+                title = titleStr,
                 subtitle = species.title,
-                dedupeKey = "history:" .. speciesID .. ":" .. item.index,
+                dedupeKey = "history:" .. speciesID .. ":" .. item.index .. ":" .. tostring(afterCount),
             })
         end
     end
@@ -1158,6 +1641,7 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
     local namedSections = named and LoreEngine.EvaluateSections(named, mobSectionStats, filterParent, filterZone, insightSections) or {}
 
     -- Species lore is never unlockable with Field Insights (insightUnlockedSections omitted).
+    local speciesSummary = species and LoreEngine.EvaluateSpeciesSummary(species, speciesStats) or nil
     local speciesSections = species and LoreEngine.EvaluateSections(species, speciesStats, filterParent, filterZone) or {}
     local speciesSubgroups, speciesSubgroupsDiscovered, speciesSubgroupsTotal =
         LoreEngine.EvaluateSubgroups(species, speciesStats, filterParent, filterZone)
@@ -1180,6 +1664,7 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
         species = species,
         mobKills = mobKills,
         speciesStats = speciesStats,
+        speciesSummary = speciesSummary,
         namedAbilities = namedAbilities,
         namedAbilitiesObserved = namedAbilitiesObserved,
         namedAbilitiesTotal = namedAbilitiesTotal,
@@ -1200,7 +1685,7 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
 end
 
 -- Evaluates how completely a creature's Lore entry has been discovered for list indicators:
---   "complete"     -> Creature entry AND its Species lore (sections, subgroups, history) are 100% unlocked.
+--   "complete"     -> Creature entry AND its Species lore (summary, sections, subgroups, history) are 100% unlocked.
 --   "mob_complete" -> This creature's own abilities & notes are 100% unlocked, but its Species still has locked lore.
 --   "incomplete"   -> Creature still has unobserved abilities or locked creature notes.
 --   "none"         -> No lore entry exists yet for this creature or its species.
@@ -1219,7 +1704,7 @@ function LoreEngine.GetMobCompletionStatus(npcID, filterParent, filterZone)
             mobComplete = false
         else
             for _, item in ipairs(bundle.namedSections or {}) do
-                if not item.unlocked then
+                if not item.fullyUnlocked then
                     mobComplete = false
                     break
                 end
@@ -1231,12 +1716,13 @@ function LoreEngine.GetMobCompletionStatus(npcID, filterParent, filterZone)
 
     local speciesComplete = true
     if bundle.species then
-        if (bundle.speciesSubgroupsDiscovered or 0) < (bundle.speciesSubgroupsTotal or 0)
+        if (bundle.speciesSummary and bundle.speciesSummary.hasMore)
+            or (bundle.speciesSubgroupsDiscovered or 0) < (bundle.speciesSubgroupsTotal or 0)
             or (bundle.speciesHistoryUnlocked or 0) < (bundle.speciesHistoryTotal or 0) then
             speciesComplete = false
         else
             for _, item in ipairs(bundle.speciesSections or {}) do
-                if not item.unlocked then
+                if not item.fullyUnlocked then
                     speciesComplete = false
                     break
                 end

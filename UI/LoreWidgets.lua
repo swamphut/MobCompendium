@@ -22,6 +22,7 @@ local headerPool = {}
 local sectionBtnPool = {}
 local abilityRowPool = {}
 local factPool = {}
+local hintPool = {}
 local dividerPool = {}
 
 -- =========================================================================
@@ -94,6 +95,7 @@ function LoreWidgets.InitPools(parent, child, handlers)
     sectionBtnPool = {}
     abilityRowPool = {}
     factPool = {}
+    hintPool = {}
     dividerPool = {}
 end
 
@@ -180,6 +182,22 @@ function LoreWidgets.AcquireFactRow(index)
     fs:SetJustifyH("LEFT")
     fs:SetSpacing(1)
     factPool[index] = fs
+    return fs
+end
+
+function LoreWidgets.AcquireHintRow(index)
+    local row = hintPool[index]
+    if row then
+        return row
+    end
+
+    local fs = scrollChild:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
+    LoreWidgets.ApplyFontBump(fs, GameFontDisableSmall)
+    fs:SetWidth(CONTENT_WIDTH - 4)
+    fs:SetJustifyH("LEFT")
+    fs:SetSpacing(2)
+    fs:SetTextColor(0.58, 0.60, 0.66)
+    hintPool[index] = fs
     return fs
 end
 
@@ -298,6 +316,9 @@ function LoreWidgets.HideAll()
     end
     for _, f in ipairs(factPool) do
         f:Hide()
+    end
+    for _, h in ipairs(hintPool) do
+        h:Hide()
     end
     for _, d in ipairs(dividerPool) do
         d:Hide()
