@@ -2,8 +2,10 @@ local _, NS = ...
 NS.UI = NS.UI or {}
 NS.UI.Details = {}
 
-local parentFrame, headerFrame, nameText, countText, typeText, lastKillText, rankIcon, modelView, rankText, mapPinBtn
+local parentFrame, headerFrame, nameText, countText, typeText, lastKillText, rankIcon, modelView, rankText, mapPinBtn, voiceBtn
 local lastEncounterState = nil
+local currentNpcID = nil
+local currentVoiceState = nil
 
 local HEADER_HEIGHT = 82
 
@@ -102,10 +104,107 @@ local function ShowLastEncounterOnMap()
     end
 end
 
+local ANIM_STAND = 0
+local ANIM_TALK = 60
+local ANIM_BATTLE_ROAR = 55
+local ANIM_EMOTE_ROAR = 74
+
+local function TriggerVoiceAnimation(kind)
+    if not modelView or not modelView.SetAnimation then
+        return
+    end
+    if modelView.GetPaused then
+        local okPaused, isPaused = pcall(modelView.GetPaused, modelView)
+        if okPaused and isPaused then
+            return
+        end
+    end
+
+    local candidates = (kind == "greeting")
+        and { ANIM_TALK, ANIM_BATTLE_ROAR, ANIM_EMOTE_ROAR }
+        or { ANIM_BATTLE_ROAR, ANIM_EMOTE_ROAR, ANIM_TALK }
+
+    local chosenAnim = candidates[1]
+    if modelView.HasAnimation then
+        chosenAnim = nil
+        for i = 1, #candidates do
+            local animID = candidates[i]
+            local okHas, hasAnim = pcall(modelView.HasAnimation, modelView, animID)
+            if okHas and hasAnim then
+                chosenAnim = animID
+                break
+            end
+        end
+        if not chosenAnim then
+            return
+        end
+    end
+
+    modelView.voiceAnimToken = (modelView.voiceAnimToken or 0) + 1
+    modelView.voiceAnimActive = true
+    pcall(modelView.SetAnimation, modelView, chosenAnim)
+end
+
+local function RefreshVoiceButton()
+    if not voiceBtn then
+        return
+    end
+    if not currentNpcID or not NS.CreatureSounds or not NS.CreatureSounds.Resolve then
+        currentVoiceState = nil
+        voiceBtn:Hide()
+        return
+    end
+
+    local displayID = nil
+    local modelFileID = nil
+    if modelView then
+        if modelView.GetDisplayInfo then
+            local ok, val = pcall(modelView.GetDisplayInfo, modelView)
+            if ok and NS.IsSafe(val) and type(val) == "number" and val > 0 then
+                displayID = val
+            end
+        end
+        if modelView.GetModelFileID then
+            local ok, val = pcall(modelView.GetModelFileID, modelView)
+            if ok and NS.IsSafe(val) and type(val) == "number" and val > 0 then
+                modelFileID = val
+            end
+        end
+    end
+
+    local soundKitID, kind = NS.CreatureSounds.Resolve(currentNpcID, displayID, modelFileID)
+    if soundKitID then
+        currentVoiceState = {
+            soundKitID = soundKitID,
+            kind = kind or "cry",
+        }
+        voiceBtn:Show()
+    else
+        currentVoiceState = nil
+        voiceBtn:Hide()
+    end
+end
+
+local function PlayCurrentCreatureVoice()
+    local state = currentVoiceState
+    if not state or not state.soundKitID then
+        return
+    end
+    if NS.CreatureSounds and NS.CreatureSounds.Play then
+        NS.CreatureSounds.Play(state.soundKitID, state.kind)
+    end
+    TriggerVoiceAnimation(state.kind)
+end
+
 function NS.UI.Details.Init(mainFrame)
     parentFrame = CreateFrame("Frame", nil, mainFrame)
     parentFrame:SetPoint("TOPLEFT", mainFrame, "TOPLEFT", 284, -22)
     parentFrame:SetPoint("BOTTOMRIGHT", mainFrame, "BOTTOMRIGHT", -325, 45)
+    parentFrame:SetScript("OnHide", function()
+        if NS.CreatureSounds and NS.CreatureSounds.Stop then
+            NS.CreatureSounds.Stop()
+        end
+    end)
 
     headerFrame = CreateFrame("Frame", nil, parentFrame, "BackdropTemplate")
     headerFrame:SetHeight(HEADER_HEIGHT)
@@ -304,6 +403,89 @@ function NS.UI.Details.Init(mainFrame)
         self.currentZoom = math.max(-15, math.min(4, self.currentZoom + (d * 0.5)))
         self:SetPosition(self.currentZoom, self.panX, self.panY)
     end)
+
+    modelView:SetScript("OnModelLoaded", function()
+        RefreshVoiceButton()
+    end)
+
+    -- SetAnimation() stops on the final frame once an animation completes; return to Stand (0)
+    -- on the next frame (avoiding same-frame OnAnimFinished re-entry quirks) so the model keeps
+    -- idling naturally after a voice animation finishes.
+    modelView:SetScript("OnAnimFinished", function(self)
+        if not self.voiceAnimActive then
+            return
+        end
+        local token = self.voiceAnimToken
+        local function ResumeIdle()
+            if not self.voiceAnimActive or self.voiceAnimToken ~= token or not self:IsShown() then
+                return
+            end
+            if self.GetPaused then
+                local okPaused, isPaused = pcall(self.GetPaused, self)
+                if okPaused and isPaused then
+                    return
+                end
+            end
+            if self.SetAnimation then
+                pcall(self.SetAnimation, self, ANIM_STAND)
+            end
+        end
+        if C_Timer and C_Timer.After then
+            C_Timer.After(0, ResumeIdle)
+        else
+            ResumeIdle()
+        end
+    end)
+
+    -- Speech bubble button in the top-right of the model viewport to preview the creature's voice/cry.
+    voiceBtn = CreateFrame("Button", nil, modelFrame, "BackdropTemplate")
+    voiceBtn:SetSize(28, 28)
+    voiceBtn:SetPoint("TOPRIGHT", modelFrame, "TOPRIGHT", -10, -10)
+    voiceBtn:SetFrameLevel(modelView:GetFrameLevel() + 5)
+    voiceBtn:SetBackdrop({
+        bgFile = "Interface\\DialogFrame\\UI-DialogBox-Background",
+        edgeFile = "Interface\\DialogFrame\\UI-DialogBox-Border",
+        tile = true, tileSize = 32, edgeSize = 8,
+        insets = { left = 2, right = 2, top = 2, bottom = 2 }
+    })
+    voiceBtn:SetBackdropColor(0.20, 0.16, 0.11, 0.92)
+    voiceBtn:SetBackdropBorderColor(0.88, 0.72, 0.22, 0.95)
+
+    voiceBtn.icon = voiceBtn:CreateTexture(nil, "ARTWORK")
+    voiceBtn.icon:SetTexture("Interface\\GossipFrame\\GossipGossipIcon")
+    voiceBtn.icon:SetSize(18, 18)
+    voiceBtn.icon:SetPoint("CENTER", voiceBtn, "CENTER", 0, 0)
+
+    voiceBtn.highlight = voiceBtn:CreateTexture(nil, "HIGHLIGHT")
+    voiceBtn.highlight:SetPoint("TOPLEFT", 2, -2)
+    voiceBtn.highlight:SetPoint("BOTTOMRIGHT", -2, 2)
+    voiceBtn.highlight:SetColorTexture(1, 0.85, 0.35, 0.18)
+
+    voiceBtn:SetScript("OnMouseDown", function(self)
+        self.icon:SetPoint("CENTER", self, "CENTER", 1, -1)
+    end)
+    voiceBtn:SetScript("OnMouseUp", function(self)
+        self.icon:SetPoint("CENTER", self, "CENTER", 0, 0)
+    end)
+    voiceBtn:SetScript("OnClick", PlayCurrentCreatureVoice)
+    voiceBtn:SetScript("OnEnter", function(self)
+        local state = currentVoiceState
+        if not state then
+            return
+        end
+        GameTooltip:SetOwner(self, "ANCHOR_LEFT")
+        GameTooltip:SetText("Play Creature Voice", 1, 0.82, 0)
+        if state.kind == "greeting" then
+            GameTooltip:AddLine("Click to hear this creature's greeting.", 0.85, 0.85, 0.85, true)
+        else
+            GameTooltip:AddLine("Click to hear this creature's vocalization.", 0.85, 0.85, 0.85, true)
+        end
+        GameTooltip:Show()
+    end)
+    voiceBtn:SetScript("OnLeave", function()
+        GameTooltip:Hide()
+    end)
+    voiceBtn:Hide()
 end
 
 -- Mirrors the parent/zone key formatting used in List.lua so encounter aggregation matches
@@ -475,19 +657,40 @@ function NS.UI.Details.ShowMob(npcID, filterParent, filterZone, isInstance)
     -- Reset camera transforms before loading a new creature so zoom/pan from a previous model
     -- does not push the newly selected mob out of frame. pcall protects against retired or
     -- unsupported creature IDs that could otherwise throw in Midnight's model pipeline.
+    if NS.CreatureSounds and NS.CreatureSounds.Stop then
+        NS.CreatureSounds.Stop()
+    end
+    currentNpcID = npcID
+    currentVoiceState = nil
+    if voiceBtn then
+        voiceBtn:Hide()
+    end
+
+    modelView.voiceAnimActive = false
+    modelView.voiceAnimToken = (modelView.voiceAnimToken or 0) + 1
     modelView.currentZoom = 0
     modelView.panX = 0
     modelView.panY = 0
     modelView:SetFacing(0)
     modelView:SetPosition(0, 0, 0)
     pcall(modelView.SetCreature, modelView, npcID)
+    RefreshVoiceButton()
 end
 
 function NS.UI.Details.Reset()
     if not nameText then
         return
     end
+    if NS.CreatureSounds and NS.CreatureSounds.Stop then
+        NS.CreatureSounds.Stop()
+    end
     lastEncounterState = nil
+    currentNpcID = nil
+    currentVoiceState = nil
+    if modelView then
+        modelView.voiceAnimActive = false
+        modelView.voiceAnimToken = (modelView.voiceAnimToken or 0) + 1
+    end
     nameText:SetText("")
     countText:SetText("")
     typeText:SetText("")
@@ -496,6 +699,9 @@ function NS.UI.Details.Reset()
     rankIcon:Hide()
     if mapPinBtn then
         mapPinBtn:Hide()
+    end
+    if voiceBtn then
+        voiceBtn:Hide()
     end
     modelView:ClearModel()
 end

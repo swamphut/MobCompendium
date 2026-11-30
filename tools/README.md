@@ -46,6 +46,21 @@ node tools/fetch-wiki.mjs "Kobold" --species --dry-run
 node tools/fetch-wiki.mjs "Virmen" --species --overwrite
 ```
 
+## Creature Voice Lookup Table (`build-sounds.mjs`)
+
+Pulls Blizzard's public DB2 tables (`CreatureModelData`, `CreatureDisplayInfo`, `CreatureSoundData`, `NPCSounds`) from [wago.tools](https://wago.tools) and generates a compact, spoiler-free numeric lookup module at `Data/CreatureSounds.lua` for the model viewer's speech-bubble button.
+
+```powershell
+# Refresh Data/CreatureSounds.lua for the latest Retail build
+node tools/build-sounds.mjs
+
+# Preview counts and size without writing
+node tools/build-sounds.mjs --dry-run
+```
+
+- Only needs to be re-run when a new WoW expansion or major patch adds new creature models.
+- Individual mobs in `Lore/Zones/<Zone>.lua` can optionally override the lookup with `greetingSoundKit = <id>` or `soundKit = <id>`.
+
 ## Hand-Editing & `/reload` Workflow
 
 1. Run `fetch-zone.mjs` before starting a new zone (or `fetch-wiki.mjs` for individual mobs/species).
