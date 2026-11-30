@@ -33,6 +33,8 @@ local function UpdatePosition()
         return
     end
     local settings = MobCompendiumDB.settings.minimap
+    button:SetShown(not settings.hide)
+
     local angle = math.rad(settings.angle or 45)
 
     local x = math.cos(angle) * BUTTON_RADIUS

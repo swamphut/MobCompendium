@@ -349,6 +349,31 @@ function cleanTemplates(text) {
     return result;
 }
 
+function formatLinkedLabel(baseRaw, secondArg) {
+    const base = (baseRaw || "").replace(/\s*\([^)]+\)\s*$/, "").trim() || (baseRaw || "");
+    if (!secondArg) {
+        return base;
+    }
+    if (/^(?:s|es|ies|d|ed|ing|'s)$/i.test(secondArg)) {
+        if (secondArg.toLowerCase() === "ies" && /y$/i.test(base)) {
+            return base.slice(0, -1) + secondArg;
+        }
+        return base + secondArg;
+    }
+    return secondArg;
+}
+
+const LOOT_QUALITIES = new Set([
+    "poor",
+    "common",
+    "uncommon",
+    "rare",
+    "epic",
+    "legendary",
+    "artifact",
+    "heirloom",
+]);
+
 function renderInlineTemplate(name, args) {
     const cleanArgs = args.map((a) => a.trim());
     const positional = cleanArgs.filter((a) => !/^[a-z0-9_-]+\s*=/i.test(a));
@@ -365,9 +390,12 @@ function renderInlineTemplate(name, args) {
         return desc ? `${abilityName}: ${desc}` : abilityName;
     }
     if (name === "npc" || name === "mob") {
-        // {{NPC|Combat|Raggis|Title|icon=Virmen}}
-        const npcName = positional[1] || positional[0] || "";
-        const npcTitle = positional[2];
+        // {{NPC|Combat|Raggis|Title|Display|icon=Virmen}} or {{mob|Darkmoon Rabbit|icon=Rabbit}}
+        const hasFactionArg = positional.length >= 2 && /^(?:alliance|horde|neutral|combat|friendly|hostile|boss)$/i.test(positional[0] || "");
+        const rawName = hasFactionArg ? positional[1] : positional[0];
+        const npcTitle = hasFactionArg ? positional[2] : positional[1];
+        const displayOverride = hasFactionArg ? positional[3] : positional[2];
+        const npcName = displayOverride || formatLinkedLabel(rawName || "", "");
         return npcTitle ? `${npcName} <${npcTitle}>` : npcName;
     }
     if (name === "au") {
@@ -376,14 +404,30 @@ function renderInlineTemplate(name, args) {
     if (name === "wplink" || name === "wp" || name === "hs" || name === "hearth") {
         return positional[1] || positional[0] || "";
     }
-    if (name === "reputation") {
+    if (name === "reputation" || name === "school") {
         return positional[0] || "";
     }
     if (name === "questlong" || name === "quest") {
         return positional[2] || positional[1] || positional[0] || "";
     }
-    if (name === "item" || name === "loot" || name === "spell") {
-        return positional[1] || positional[0] || "";
+    if (name === "loot") {
+        // {{loot|common|Stolen Carrot|s}}
+        if (positional.length >= 2 && LOOT_QUALITIES.has((positional[0] || "").toLowerCase())) {
+            return formatLinkedLabel(positional[1], positional[2]);
+        }
+        return formatLinkedLabel(positional[0], positional[1]);
+    }
+    if (
+        name === "item" ||
+        name === "questitem" ||
+        name === "qi" ||
+        name === "object" ||
+        name === "obj" ||
+        name === "spell" ||
+        name === "zone" ||
+        name === "subzone"
+    ) {
+        return formatLinkedLabel(positional[0], positional[1]);
     }
     if (name === "g" || name === "race" || name === "class" || name === "faction") {
         return positional[0] || "";
@@ -803,7 +847,17 @@ function parseArticle(page, opts) {
     // Decide mode automatically if not specified.
     let mode = opts.mode;
     if (mode === "auto") {
-        if (hasNpcBox || detectedNpcId) {
+        const lowerTitle = page.title.toLowerCase();
+        const hasSpeciesSelfCategory = (page.categories || []).some((cat) => {
+            const c = cat.toLowerCase();
+            return (
+                c === lowerTitle ||
+                c === `${lowerTitle}s` ||
+                c === `${lowerTitle}es` ||
+                (lowerTitle.endsWith("y") && c === `${lowerTitle.slice(0, -1)}ies`)
+            );
+        });
+        if (hasNpcBox || (detectedNpcId && !hasSpeciesSelfCategory)) {
             mode = "npc";
         } else if (boxName.includes("faction") || boxName.includes("organization")) {
             mode = "faction";
@@ -1425,7 +1479,7 @@ function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
             );
         }
         const before = existing.slice(0, startIdx).trimEnd();
-        const after = existing.slice(endIdx + endMarker.length).trimStart();
+        const after = existing.slice(endIdx + endMarker.length).trim();
         const updated = [before, block, after].filter(Boolean).join("\n\n") + "\n";
         fs.writeFileSync(filePath, updated, "utf8");
         return "updated";

@@ -488,18 +488,6 @@ function NS.UI.Details.Init(mainFrame)
     voiceBtn:Hide()
 end
 
--- Mirrors the parent/zone key formatting used in List.lua so encounter aggregation matches
--- whichever tree branch the user clicked.
-local function GetEncounterKeys(encounter)
-    local pKey = encounter.parentMap or "Uncategorized"
-    local zKey = encounter.zoneName or "Unknown Zone"
-
-    if encounter.instType and encounter.instType ~= "none" and encounter.diffName and encounter.diffName ~= "" then
-        pKey = pKey .. " [" .. encounter.diffName .. "]"
-    end
-    return pKey, zKey
-end
-
 function NS.UI.Details.ShowMob(npcID, filterParent, filterZone, isInstance)
     npcID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
     local data = MobCompendiumDB and MobCompendiumDB[npcID]
@@ -524,7 +512,7 @@ function NS.UI.Details.ShowMob(npcID, filterParent, filterZone, isInstance)
             if isInstance == nil or encIsInstance == isInstance then
                 totalKills = totalKills + (encounter.kills or 0)
 
-                local pKey, zKey = GetEncounterKeys(encounter)
+                local pKey, zKey = NS.GetEncounterKeys(encounter)
                 local isMatch = (not filterParent or pKey == filterParent) and
                         (not filterZone or zKey == filterZone)
 

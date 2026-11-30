@@ -654,29 +654,6 @@ local function DeduplicateExistingEntries()
     end
 end
 
-local function HasSpellOrSameName(spells, spellID, fallbackName)
-    if type(spells) ~= "table" or type(spellID) ~= "number" then
-        return false
-    end
-    if spells[spellID] then
-        return true
-    end
-    local targetInfo = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
-    local targetName = (targetInfo and targetInfo.name) or fallbackName
-    if type(targetName) == "string" and targetName ~= "" and C_Spell and C_Spell.GetSpellInfo then
-        local lowerTarget = strlower(targetName)
-        for existingID, _ in pairs(spells) do
-            if type(existingID) == "number" then
-                local info = C_Spell.GetSpellInfo(existingID)
-                if info and type(info.name) == "string" and strlower(info.name) == lowerTarget then
-                    return true
-                end
-            end
-        end
-    end
-    return false
-end
-
 -- Backfills study-unlocked curated abilities (such as Midnight-secret combat buffs) into
 -- entry.spells on load so they appear in Known Abilities and spell search immediately.
 local function SyncStudiedAbilities()
@@ -691,7 +668,7 @@ local function SyncStudiedAbilities()
                 for _, item in ipairs(abilities) do
                     if item.observed and type(item.spellID) == "number" then
                         entry.spells = entry.spells or {}
-                        if not HasSpellOrSameName(entry.spells, item.spellID, item.name) then
+                        if not NS.LoreEngine.HasSpellOrSameName(entry.spells, item.spellID, item.name) then
                             entry.spells[item.spellID] = true
                         end
                     end
@@ -1341,6 +1318,13 @@ local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
         location.parentMapName,
         location.zoneName
     ) or nil
+    local beforeNamedSectionSnap = NS.LoreEngine and NS.LoreEngine.SnapshotNamedSections
+        and NS.LoreEngine.SnapshotNamedSections(
+            npcID,
+            finalName,
+            location.parentMapName,
+            location.zoneName
+        ) or nil
     local matchedSpecies = NS.LoreEngine and NS.LoreEngine.ResolveSpeciesForMob(npcID, finalName, finalType)
     local beforeSpeciesSnap = matchedSpecies and NS.LoreEngine.SnapshotSpeciesUnlocks(matchedSpecies.id) or nil
 
@@ -1496,11 +1480,24 @@ local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
         for _, abToast in ipairs(newAbilityUnlocks) do
             if type(abToast.spellID) == "number" then
                 entry.spells = entry.spells or {}
-                if not HasSpellOrSameName(entry.spells, abToast.spellID, abToast.title) then
+                if not NS.LoreEngine.HasSpellOrSameName(entry.spells, abToast.spellID, abToast.title) then
                     entry.spells[abToast.spellID] = true
                 end
             end
             NS.UI.Toast.Enqueue(abToast)
+        end
+    end
+
+    if beforeNamedSectionSnap and NS.LoreEngine and NS.LoreEngine.DiffNamedSections and NS.UI and NS.UI.Toast then
+        local newNamedSections = NS.LoreEngine.DiffNamedSections(
+            npcID,
+            entry.name,
+            beforeNamedSectionSnap,
+            location.parentMapName,
+            location.zoneName
+        )
+        for _, secToast in ipairs(newNamedSections) do
+            NS.UI.Toast.Enqueue(secToast)
         end
     end
 
@@ -1893,13 +1890,28 @@ local function OnLootAvailable()
                                 -- Create the encounter bucket if the kill was logged under a different sub-map
                                 -- (for example, stepping across a floor boundary before looting a boss).
                                 if not entry.encounters[location.encounterKey] then
+                                    local eng = engagedGUIDs[sourceGUID]
+                                    local meta = npcMetaCache[npcID] or npcMetaCache[canonicalID]
+                                    local fallbackRank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or nil
+                                    local fallbackType = (eng and eng.type) or (meta and meta.type) or nil
+                                    for _, prevEnc in pairs(entry.encounters) do
+                                        if (not fallbackRank or fallbackRank == "unknown") and prevEnc.rank and prevEnc.rank ~= "unknown" then
+                                            fallbackRank = prevEnc.rank
+                                        end
+                                        if not fallbackType and prevEnc.type then
+                                            fallbackType = prevEnc.type
+                                        end
+                                    end
                                     entry.encounters[location.encounterKey] = {
+                                        mapID = location.mapID,
                                         zoneName = location.zoneName,
                                         parentMap = location.parentMapName,
                                         instType = location.instType,
                                         diffName = location.shortDiff,
                                         drops = {},
-                                        kills = 0
+                                        kills = 0,
+                                        rank = fallbackRank or "unknown",
+                                        type = fallbackType,
                                     }
                                 end
                                 entry.encounters[location.encounterKey].drops[itemID] = true

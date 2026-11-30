@@ -8,17 +8,6 @@ local buttons = {}
 -- pooled buttons if the player clicks through several mobs before item metadata finishes loading.
 local updateToken = 0
 
--- Matches List.lua's header key format so Normal/Heroic/Mythic drops stay scoped to the selected run.
-local function GetEncounterKeys(encounter)
-    local pKey = encounter.parentMap or "Uncategorized"
-    local zKey = encounter.zoneName or "Unknown Zone"
-
-    if encounter.instType and encounter.instType ~= "none" and encounter.diffName and encounter.diffName ~= "" then
-        pKey = pKey .. " [" .. encounter.diffName .. "]"
-    end
-    return pKey, zKey
-end
-
 function NS.UI.LootList.Init(parent, anchorTop, anchorBottom)
     local scrollFrame = CreateFrame("ScrollFrame", nil, parent, "UIPanelScrollFrameTemplate")
     NS.ConfigureScrollStep(scrollFrame, 44)
@@ -71,7 +60,7 @@ function NS.UI.LootList.Update(data, filterParent, filterZone, isInstance)
     for _, encounter in pairs(data.encounters) do
         local encIsInstance = NS.IsInstanceType(encounter.instType)
         local tabMatches = (isInstance == nil) or (encIsInstance == isInstance)
-        local pKey, zKey = GetEncounterKeys(encounter)
+        local pKey, zKey = NS.GetEncounterKeys(encounter)
         local contextMatches = (not filterParent or pKey == filterParent) and (not filterZone or zKey == filterZone)
 
         if tabMatches and contextMatches and encounter.drops then

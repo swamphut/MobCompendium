@@ -1308,3 +1308,26 @@ NS.RegisterSpecies("turtle", {
     },
 })
 -- === END: turtle ===
+
+-- === ENTRY: rabbit ===
+NS.RegisterSpecies("rabbit", {
+    kind = "species",
+    title = "Rabbit",
+    subtitle = "Critter",
+    source = "Rabbit",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "rabbit", "hare", "cottontail" },
+    creatureTypes = { "Critter", "Beast" },
+    facts = {},
+    summary = [=[
+        A rabbit is a small, fluffy critter that can be found in almost all grassy or forested areas of Azeroth. It is a favorite target of predators.
+
+        When you have two rabbits, you'll often soon have three. Spring rabbits symbolize fertility, and they love to demonstrate why. Despite their idyllic surroundings, grasslands cottontails hop at surprising speed when evading their pursuers. Mountain cottontails can leap up a steep incline with speed you would not believe. The elfin rabbits' proximity to the magic of the elves has caused some of them unnatural long life. And in some elfin rabbits... stranger things.
+
+        The presence of Jade, the majestic Pandaren rabbit spirit, brings joy and happiness and is heralded as a wonderful omen. Legend says that in its eyes, you can glimpse the greatest happiness of your life, even if it is yet to come.
+    ]=],
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+    },
+})
+-- === END: rabbit ===

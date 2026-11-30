@@ -206,9 +206,10 @@ end
 -- Resolves the best SoundKitID for a creature.
 -- Returns: soundKitID (number or nil), kind ("greeting" | "cry" | nil)
 function NS.CreatureSounds.Resolve(npcID, displayID, modelFileID)
-    -- 1. Optional manual override from Lore/Zones/*.lua
-    if npcID and NS.Lore and NS.Lore.NamedMobs then
-        local named = NS.Lore.NamedMobs[npcID]
+    -- 1. Optional manual override from Lore/Zones/*.lua (supports aliasIDs and merged clones)
+    if npcID then
+        local named = (NS.LoreEngine and NS.LoreEngine.GetNamedMob and NS.LoreEngine.GetNamedMob(npcID))
+            or (NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[npcID])
         if named then
             if type(named.greetingSoundKit) == "number" and named.greetingSoundKit > 0 then
                 return named.greetingSoundKit, "greeting"

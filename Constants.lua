@@ -79,6 +79,20 @@ function NS.GetItemQualityColor(quality)
     return 1, 1, 1
 end
 
+-- Formats an encounter's region and sub-zone keys consistently across List, Details, and LootList
+-- (appending difficulty brackets like " [H]" on instanced runs).
+function NS.GetEncounterKeys(encounter)
+    if not encounter then
+        return "Uncategorized", "Unknown Zone"
+    end
+    local pKey = encounter.parentMap or "Uncategorized"
+    local zKey = encounter.zoneName or "Unknown Zone"
+    if encounter.instType and encounter.instType ~= "none" and encounter.diffName and encounter.diffName ~= "" then
+        pKey = pKey .. " [" .. encounter.diffName .. "]"
+    end
+    return pKey, zKey
+end
+
 -- Replaces UIPanelScrollFrameTemplate's default half-page mousewheel jump with a gentle,
 -- fixed pixel step so long lore pages and mob lists scroll comfortably line-by-line.
 function NS.ConfigureScrollStep(scrollFrame, step)

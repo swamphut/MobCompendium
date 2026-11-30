@@ -249,6 +249,7 @@ end
 local function AcquireSectionButton(index)
     local btn = sectionBtnPool[index]
     if btn then
+        btn.hl:SetColorTexture(1, 1, 1, 0.08)
         return btn
     end
 
@@ -732,26 +733,15 @@ function LorePanel.Render(resetScroll)
         return nil
     end
 
-    local function SingularizeLabel(label)
-        local s = type(label) == "string" and label ~= "" and label or "Groups"
-        local lower = s:lower()
-        if lower:sub(-7) == "species" then
-            return s
-        elseif lower:sub(-3) == "ies" then
-            return s:sub(1, -4) .. "y"
-        elseif lower:sub(-1) == "s" then
-            return s:sub(1, -2)
-        end
-        return s
-    end
-
     local function PlaceSubgroups(keyPrefix, label, evaluatedSubgroups, discoveredCount, totalCount)
         if type(evaluatedSubgroups) ~= "table" or totalCount == 0 then
             return
         end
 
         local pluralLabel = (type(label) == "string" and label ~= "") and label or "Groups"
-        local singularLabel = SingularizeLabel(pluralLabel)
+        local singularLabel = (NS.LoreEngine and NS.LoreEngine.SingularizeGroupLabel)
+            and NS.LoreEngine.SingularizeGroupLabel(pluralLabel)
+            or pluralLabel
 
         usedSections = usedSections + 1
         local btn = AcquireSectionButton(usedSections)
@@ -830,7 +820,10 @@ function LorePanel.Render(resetScroll)
                         table.insert(detailParts, "Leader: " .. item.leader)
                     end
                     if item.text and item.text ~= "" then
-                        table.insert(detailParts, item.text)
+                        local cleanText = (NS.LoreEngine and NS.LoreEngine.StripLinks)
+                            and NS.LoreEngine.StripLinks(item.text)
+                            or item.text
+                        table.insert(detailParts, cleanText)
                     end
 
                     if #detailParts > 0 then
@@ -1033,7 +1026,10 @@ function LorePanel.Render(resetScroll)
                     row.title:SetTextColor(1, 0.82, 0)
 
                     if item.text and item.text ~= "" then
-                        row.desc:SetText(item.text)
+                        local cleanText = (NS.LoreEngine and NS.LoreEngine.StripLinks)
+                            and NS.LoreEngine.StripLinks(item.text)
+                            or item.text
+                        row.desc:SetText(cleanText)
                         row.desc:Show()
                         local h = 5 + (row.title:GetStringHeight() or 12) + 3 + (row.desc:GetStringHeight() or 12) + 6
                         row:SetHeight(h)
@@ -1225,8 +1221,10 @@ function LorePanel.Render(resetScroll)
                     and "[Undiscovered Regional Notes]"
                     or ("[Locked] " .. item.title)
 
-                if canSpendInsight then
+                local canSpendOnItem = canSpendInsight and not item.hiddenTitle
+                if canSpendOnItem then
                     btn.accent:SetColorTexture(0.35, 0.92, 0.78, 0.8)
+                    btn.hl:SetColorTexture(0.35, 0.92, 0.78, 0.14)
                     btn.insightIcon:SetVertexColor(0.35, 0.95, 0.80, 0.95)
                     btn.insightIcon:Show()
                     btn.label:SetPoint("RIGHT", -24, 0)
@@ -1258,6 +1256,7 @@ function LorePanel.Render(resetScroll)
                     end)
                 else
                     btn.accent:SetColorTexture(0.45, 0.45, 0.5, 0.5)
+                    btn.hl:SetColorTexture(0, 0, 0, 0)
                     btn.label:SetText("|cff7f7f8c" .. lockedTitle .. "|r")
                     btn:SetScript("OnClick", nil)
                 end
@@ -1267,7 +1266,7 @@ function LorePanel.Render(resetScroll)
                     GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
                     GameTooltip:SetText(item.hiddenTitle and "[Undiscovered Regional Notes]" or item.title, 0.8, 0.8, 0.85)
                     GameTooltip:AddLine(item.lockReason or "Continue fighting this group to unlock.", 1, 0.72, 0.25, true)
-                    if canSpendInsight then
+                    if canSpendOnItem then
                         GameTooltip:AddLine(" ", 1, 1, 1)
                         GameTooltip:AddLine(
                             string.format(
@@ -1278,7 +1277,7 @@ function LorePanel.Render(resetScroll)
                             ),
                             0.35, 0.92, 0.78, true
                         )
-                    elseif insightContext and insightInfo and insightInfo.zoneKey then
+                    elseif not item.hiddenTitle and insightContext and insightInfo and insightInfo.zoneKey then
                         GameTooltip:AddLine(" ", 1, 1, 1)
                         GameTooltip:AddLine(
                             string.format(
@@ -1415,6 +1414,7 @@ function LorePanel.Render(resetScroll)
             else
                 btn.accent:SetColorTexture(0.45, 0.45, 0.5, 0.5)
                 btn.bg:SetColorTexture(0.07, 0.07, 0.09, 0.55)
+                btn.hl:SetColorTexture(0, 0, 0, 0)
                 local lockedTitle = item.hiddenTitle
                     and "[Undiscovered Regional History]"
                     or ("[Locked] " .. item.title)
@@ -1510,10 +1510,12 @@ function LorePanel.Render(resetScroll)
             end
             local stats = bundle.speciesStats
             local metaText = string.format(
-                "Research: %d slain · %d %s",
+                "Research: %d slain · %d %s · %d %s",
                 stats.totalKills,
                 stats.uniqueMobs,
-                stats.uniqueMobs == 1 and "variant" or "variants"
+                stats.uniqueMobs == 1 and "variant" or "variants",
+                #stats.zoneDisplayNames,
+                #stats.zoneDisplayNames == 1 and "region" or "regions"
             )
             PlaceHeader(
                 bundle.named and ("Species: " .. bundle.species.title) or bundle.species.title,

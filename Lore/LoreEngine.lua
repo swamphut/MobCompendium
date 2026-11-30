@@ -1019,15 +1019,19 @@ function LoreEngine.RecordFieldInsightKill(location, rank, creatureType)
     }
 end
 
-local function HasSpellOrSameNameInTable(spells, spellID, abilityName)
+function LoreEngine.HasSpellOrSameName(spells, spellID, fallbackName)
     if type(spells) ~= "table" then
         return false
     end
-    if spellID and spells[spellID] then
+    if type(spellID) == "number" and spells[spellID] then
         return true
     end
-    if type(abilityName) == "string" and abilityName ~= "" and C_Spell and C_Spell.GetSpellInfo then
-        local lowerTarget = abilityName:lower()
+    local targetInfo = (type(spellID) == "number" and C_Spell and C_Spell.GetSpellInfo)
+        and C_Spell.GetSpellInfo(spellID)
+        or nil
+    local targetName = (targetInfo and targetInfo.name) or fallbackName
+    if type(targetName) == "string" and targetName ~= "" and C_Spell and C_Spell.GetSpellInfo then
+        local lowerTarget = targetName:lower()
         for existingID, _ in pairs(spells) do
             if type(existingID) == "number" then
                 local info = C_Spell.GetSpellInfo(existingID)
@@ -1072,7 +1076,7 @@ function LoreEngine.SpendFieldInsightOnAbility(npcID, ability, abilityIndex, fil
     if type(ability.spellID) == "number" then
         mobData.insightUnlocks.abilities["id:" .. tostring(ability.spellID)] = true
         mobData.spells = mobData.spells or {}
-        if not HasSpellOrSameNameInTable(mobData.spells, ability.spellID, ability.name) then
+        if not LoreEngine.HasSpellOrSameName(mobData.spells, ability.spellID, ability.name) then
             mobData.spells[ability.spellID] = true
         end
     end
@@ -1092,6 +1096,34 @@ function LoreEngine.SpendFieldInsightOnAbility(npcID, ability, abilityIndex, fil
     }
 end
 
+local function GetMobSectionStats(mobData)
+    local stats = {
+        totalKills = 0,
+        zones = {},
+        killsByZone = {},
+    }
+    if not mobData or type(mobData.encounters) ~= "table" then
+        return stats
+    end
+    for _, enc in pairs(mobData.encounters) do
+        local encKills = enc.kills or 0
+        stats.totalKills = stats.totalKills + encKills
+        local countedThisEnc = {}
+        local rawZones = { enc.zoneName, enc.parentMap }
+        for _, z in ipairs(rawZones) do
+            local norm = LoreEngine.NormalizeZone(z)
+            if norm ~= "" and norm ~= "general" and norm ~= "unknown zone" and norm ~= "unknown region" then
+                stats.zones[norm] = true
+                if not countedThisEnc[norm] then
+                    countedThisEnc[norm] = true
+                    stats.killsByZone[norm] = (stats.killsByZone[norm] or 0) + encKills
+                end
+            end
+        end
+    end
+    return stats
+end
+
 function LoreEngine.SpendFieldInsightOnNamedSection(npcID, section, filterParent, filterZone, isInstanceHint)
     if not npcID or type(section) ~= "table" or type(section.title) ~= "string" or section.title == "" then
         return false, "Invalid field note section."
@@ -1105,6 +1137,19 @@ function LoreEngine.SpendFieldInsightOnNamedSection(npcID, section, filterParent
     local titleKey = section.title:lower()
     if mobData.insightUnlocks and mobData.insightUnlocks.sections and mobData.insightUnlocks.sections[titleKey] then
         return false, "This field note is already unlocked."
+    end
+
+    local mobStats = GetMobSectionStats(mobData)
+    local insightSections = mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
+    local evaluated = EvaluateSectionList({ section }, mobData.name or "this creature", mobStats, filterParent, filterZone, false, insightSections)
+    local evalItem = evaluated[1]
+    if evalItem then
+        if evalItem.unlocked then
+            return false, "This field note is already unlocked."
+        end
+        if evalItem.hiddenTitle then
+            return false, "Encounter this creature in that region first before studying its regional notes."
+        end
     end
 
     local store = LoreEngine.EnsureFieldInsightsInitialized()
@@ -1267,7 +1312,7 @@ end
 -- Unlock Snapshot & Diffing (Drives Discovery Toast Notifications)
 -- =========================================================================
 
-local function SingularizeGroupLabel(label)
+function LoreEngine.SingularizeGroupLabel(label)
     local s = type(label) == "string" and label ~= "" and label or "Groups"
     local lower = s:lower()
     if lower:sub(-7) == "species" then
@@ -1333,7 +1378,7 @@ function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
     LoreEngine.InvalidateCache()
     local stats = LoreEngine.GetSpeciesStats(speciesID)
 
-    local singularGroup = SingularizeGroupLabel(species.subgroupLabel)
+    local singularGroup = LoreEngine.SingularizeGroupLabel(species.subgroupLabel)
     for _, item in ipairs(LoreEngine.EvaluateSubgroups(species, stats, nil, nil)) do
         if item.discovered and not beforeSnap.subgroups[item.index] then
             table.insert(unlocked, {
@@ -1452,6 +1497,62 @@ function LoreEngine.DiffNamedAbilities(npcID, mobName, beforeSnap, filterParent,
     return unlocked
 end
 
+-- Snapshots gated Named Mob sections before a kill is recorded so organic kill-threshold
+-- or regional section unlocks on individual creatures fire discovery toasts cleanly.
+function LoreEngine.SnapshotNamedSections(npcID, mobName, filterParent, filterZone)
+    if not npcID then
+        return nil
+    end
+    local named = LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
+    if not named or type(named.sections) ~= "table" or #named.sections == 0 then
+        return nil
+    end
+
+    local mobData = FindDBEntryForNpcID(npcID)
+    local mobStats = GetMobSectionStats(mobData)
+    local insightSections = mobData and mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
+    local snap = {}
+    for _, item in ipairs(LoreEngine.EvaluateSections(named, mobStats, filterParent, filterZone, insightSections)) do
+        if item.unlocked then
+            snap[item.index] = true
+        end
+    end
+    return snap
+end
+
+function LoreEngine.DiffNamedSections(npcID, mobName, beforeSnap, filterParent, filterZone)
+    local unlocked = {}
+    if not npcID or not beforeSnap then
+        return unlocked
+    end
+    local named = LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
+    if not named or type(named.sections) ~= "table" then
+        return unlocked
+    end
+
+    local mobData = FindDBEntryForNpcID(npcID)
+    local mobStats = GetMobSectionStats(mobData)
+    local insightSections = mobData and mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
+    local displayName = mobName or named.name or "Unknown Creature"
+
+    for _, item in ipairs(LoreEngine.EvaluateSections(named, mobStats, filterParent, filterZone, insightSections)) do
+        local isGated = (item.minKills and item.minKills > 0) or item.isRegional
+        if isGated and item.unlocked and not beforeSnap[item.index] then
+            table.insert(unlocked, {
+                kind = "section",
+                header = "FIELD NOTES UNLOCKED",
+                title = item.title,
+                subtitle = displayName,
+                npcID = npcID,
+                rightTab = "lore",
+                dedupeKey = "namedsection:" .. tostring(npcID) .. ":" .. tostring(item.index),
+            })
+        end
+    end
+
+    return unlocked
+end
+
 -- =========================================================================
 -- Full Mob Lore Resolution (3-Layer Bundle for UI)
 -- =========================================================================
@@ -1465,13 +1566,14 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
     local named = LoreEngine.GetNamedMob(effectiveID, mobData and mobData.name, filterParent, filterZone)
     local species = LoreEngine.ResolveSpeciesForMob(effectiveID, mobData and mobData.name or (named and named.name))
 
-    local mobKills = LoreEngine.GetMobKills(npcID)
+    local mobSectionStats = GetMobSectionStats(mobData)
+    local mobKills = mobSectionStats.totalKills
     local speciesStats = species and LoreEngine.GetSpeciesStats(species.id) or {
         totalKills = mobKills,
         uniqueMobs = mobData and 1 or 0,
         mobIDs = mobData and { [npcID] = true } or {},
-        zones = {},
-        killsByZone = {},
+        zones = mobSectionStats.zones,
+        killsByZone = mobSectionStats.killsByZone,
         zoneDisplayNames = {},
         discovered = mobData ~= nil,
     }
@@ -1479,11 +1581,7 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
     local namedAbilities, namedAbilitiesObserved, namedAbilitiesTotal = LoreEngine.EvaluateAbilities(named, npcID)
 
     local insightSections = mobData and mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
-    local namedSections = named and LoreEngine.EvaluateSections(named, {
-        totalKills = mobKills,
-        zones = speciesStats.zones,
-        killsByZone = speciesStats.killsByZone,
-    }, filterParent, filterZone, insightSections) or {}
+    local namedSections = named and LoreEngine.EvaluateSections(named, mobSectionStats, filterParent, filterZone, insightSections) or {}
 
     -- Species lore is never unlockable with Field Insights (insightUnlockedSections omitted).
     local speciesSections = species and LoreEngine.EvaluateSections(species, speciesStats, filterParent, filterZone) or {}
@@ -1645,49 +1743,19 @@ function LoreEngine.ResolveLinkTarget(ref)
     return nil
 end
 
--- Converts inline `[[ref|Label]]` tokens into WoW hyperlink strings (suitable for
--- SimpleHTML or FontString hyperlink handlers) with Fog-of-War styling for undiscovered targets.
-function LoreEngine.FormatRichText(text)
+-- Replaces inline `[[ref|Label]]` tokens with their plain display text (for plain FontStrings
+-- and synchronous height measurement).
+function LoreEngine.StripLinks(text)
     if type(text) ~= "string" or text == "" then
         return ""
     end
-
     return (text:gsub("%[%[([^%]]+)%]%]", function(inner)
-        local ref, label = inner:match("^([^|]+)|(.+)$")
-        if not ref then
-            ref = inner
-            label = nil
-        end
-        ref = ref:match("^%s*(.-)%s*$") or ""
+        local _, label = inner:match("^([^|]+)|(.+)$")
         if label then
-            label = label:match("^%s*(.-)%s*$")
+            return label:match("^%s*(.-)%s*$") or label
         end
-
-        local target = LoreEngine.ResolveLinkTarget(ref)
-        if not target then
-            return label or ref
-        end
-
-        local displayLabel = label or target.title
-        if target.exists and target.discovered then
-            local color = (target.kind == "species") and LINK_COLOR_SPECIES or LINK_COLOR_DISCOVERED
-            return string.format(
-                "|cff%s|Haddon:MobCompendium:lore:%s:%s|h%s|h|r",
-                color,
-                target.kind,
-                target.key,
-                displayLabel
-            )
-        end
-
-        -- Undiscovered (or not-yet-authored) target: render dimmed as a Fog-of-War teaser link.
-        return string.format(
-            "|cff%s|Haddon:MobCompendium:locked:%s:%s|h%s|h|r",
-            LINK_COLOR_LOCKED,
-            target.kind,
-            target.key,
-            displayLabel
-        )
+        local target = LoreEngine.ResolveLinkTarget(inner:match("^%s*(.-)%s*$") or "")
+        return (target and target.title) or inner
     end))
 end
 
@@ -1705,15 +1773,7 @@ function LoreEngine.FormatHtmlText(text)
         return "<html><body></body></html>", ""
     end
 
-    -- Build plain text (links replaced with display label) for height measurement.
-    local plain = text:gsub("%[%[([^%]]+)%]%]", function(inner)
-        local ref, label = inner:match("^([^|]+)|(.+)$")
-        if label then
-            return label:match("^%s*(.-)%s*$") or label
-        end
-        local target = LoreEngine.ResolveLinkTarget(inner:match("^%s*(.-)%s*$") or "")
-        return (target and target.title) or inner
-    end)
+    local plain = LoreEngine.StripLinks(text)
 
     -- Replace link tokens with unique placeholders before HTML-escaping prose.
     local placeholders = {}
@@ -1774,41 +1834,6 @@ function LoreEngine.FormatHtmlText(text)
     table.insert(htmlParts, "</body></html>")
 
     return table.concat(htmlParts), plain
-end
-
--- Extracts deduplicated cross-link targets referenced anywhere in an entry.
-function LoreEngine.GetEntryLinks(entry)
-    local links = {}
-    local seen = {}
-
-    local function scan(str)
-        if type(str) ~= "string" then
-            return
-        end
-        for inner in str:gmatch("%[%[([^%]]+)%]%]") do
-            local ref = inner:match("^([^|]+)") or inner
-            ref = ref:match("^%s*(.-)%s*$") or ""
-            local target = LoreEngine.ResolveLinkTarget(ref)
-            if target then
-                local dedupeKey = target.kind .. ":" .. tostring(target.key)
-                if not seen[dedupeKey] then
-                    seen[dedupeKey] = true
-                    table.insert(links, target)
-                end
-            end
-        end
-    end
-
-    if entry then
-        scan(entry.summary)
-        if type(entry.sections) == "table" then
-            for _, sec in ipairs(entry.sections) do
-                scan(sec.text)
-            end
-        end
-    end
-
-    return links
 end
 
 -- =========================================================================

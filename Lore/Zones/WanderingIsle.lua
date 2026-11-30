@@ -472,6 +472,7 @@ NS.RegisterNamedMob(55022, {
 NS.RegisterNamedMob(55483, {
     name = "Plump Virmen",
     subtitle = "Virmen · Plump",
+    aliasIDs = { 229359 },
     species = "virmen",
     zone = "Rows, Wandering Isle",
     source = "Plump Virmen",
@@ -483,7 +484,7 @@ NS.RegisterNamedMob(55483, {
         { "Status", "Killable" },
     },
     summary = [=[Plump Virmen are virmen found on the Rows and in the Teeming Burrow on the Wandering Isle.]=],
-    
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107936,
@@ -493,12 +494,12 @@ NS.RegisterNamedMob(55483, {
         {
             spellID = 107938,
             name = "Tail Thrash",
-            text = [=[Deals 350 to 477 damage to all enemies within within 8 yards in front of the caster.]=],
+            text = [=[Deals 350 to 477 Physical damage to all enemies within 8 yards in front of the caster.]=],
         },
         {
             spellID = 112945,
             name = "Carrot Breath",
-            text = [=[Deals damage every 0.5 secs for 4 sec to targets in a frontal arc.]=],
+            text = [=[Deals Nature damage every 0.5 secs for 4 sec to targets in a frontal arc.]=],
         },
     },
     sections = {
@@ -589,17 +590,17 @@ NS.RegisterNamedMob(55601, {
     summary = [=[
         Fe-Feng Wisemen are hozen found on the Ridge of Laughing Winds on the Wandering Isle. They defile Elder Shaopai's scrolls of wisdom by painting their own wisdom over the pandaren ones.
     ]=],
-    
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128413,
             name = "Hozen Shock",
-            text = [=[Inflicts 50 damage to the target.]=],
+            text = [=[Inflicts 50 Nature damage to the target.]=],
         },
         {
             spellID = 128751,
             name = "Paint it Red!",
-            text = [=[Inflict offensive painting for 27 to 32 damage.]=],
+            text = [=[Inflict offensive painting for 27 to 32 Physical damage.]=],
         },
     },
     sections = {
@@ -872,6 +873,7 @@ NS.RegisterNamedMob(56007, {
 NS.RegisterNamedMob(55633, {
     name = "Fe-Feng Firethief",
     subtitle = "Hozen · Fe-Feng tribe",
+    aliasIDs = { 57466 },
     species = "hozen",
     zone = "Fe-Feng Village, Wandering Isle",
     source = "Fe-Feng Firethief",
@@ -885,12 +887,12 @@ NS.RegisterNamedMob(55633, {
     summary = [=[
         Fe-Feng Firethieves can be found at Fe-Feng Village on the Wandering Isle. They are armed with stolen fireworks, that they use as rifle substitutes.
     ]=],
-    
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127940,
             name = "Shoot",
-            text = [=[Deals 4 damage.]=],
+            text = [=[Deals 4 Fire damage.]=],
         },
         {
             spellID = 109104,
@@ -943,13 +945,13 @@ NS.RegisterNamedMob(55634, {
         { "Status", "Killable" },
     },
     summary = [=[Ruk-Ruk is the hozen leader found near Fe-Feng Village on the Wandering Isle.]=],
-    
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125609,
             name = "Aim!",
             text = [=[
-                The caster aims his cannon at a random enemy and then fires a rocket in a straight line. Enemies in the path of the rocket receive 40 damage. Ruk-Ruk's Rocket Explodes at the end of its flight for 50 Fire damage.
+                The caster aims his cannon at a random enemy and then fires a rocket in a straight line. Enemies in the path of the rocket receive 40 Fire damage. Ruk-Ruk's Rocket Explodes at the end of its flight for 50 Fire damage.
             ]=],
         },
         {
@@ -1179,7 +1181,7 @@ NS.RegisterNamedMob(55504, {
         { "Status", "Killable" },
     },
     summary = [=[Plump Carrotcrunchers are virmen found at the Rows on the Wandering Isle.]=],
-    
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107936,
@@ -1189,7 +1191,7 @@ NS.RegisterNamedMob(55504, {
         {
             spellID = 107938,
             name = "Tail Thrash",
-            text = [=[Deals 414 damage to all enemies within within 8 yards in front of the caster.]=],
+            text = [=[Deals 414 Physical damage to all enemies within 8 yards in front of the caster.]=],
         },
         {
             spellID = 112944,
@@ -1202,7 +1204,7 @@ NS.RegisterNamedMob(55504, {
             title = "Objective of",
             text = [=[
                 - Rascals
-                - They drop s for Still Good!
+                - They drop Stolen Carrots for Still Good!
             ]=],
         },
         {

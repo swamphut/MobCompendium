@@ -450,11 +450,7 @@ function NS.UI.List.SelectMob(npcID)
         NS.SetActiveTab(targetTab)
     end
 
-    local pKey = bestEnc.parentMap or "Uncategorized"
-    local zKey = bestEnc.zoneName or "Unknown Zone"
-    if bestEnc.instType and bestEnc.instType ~= "none" and bestEnc.diffName and bestEnc.diffName ~= "" then
-        pKey = pKey .. " [" .. bestEnc.diffName .. "]"
-    end
+    local pKey, zKey = NS.GetEncounterKeys(bestEnc)
 
     expandedParents[pKey] = true
     expandedSubZones[GetSubZoneKey(pKey, zKey)] = true
@@ -524,16 +520,8 @@ function NS.UI.List.Update()
                             end
 
                             if isRankAllowed then
-                                local pKey = encounter.parentMap or "Uncategorized"
-
-                                if pKey ~= "Uncategorized" then
-                                    local zKey = encounter.zoneName or "Unknown Zone"
-
-                                    -- Suffix instanced parent headers with difficulty so Normal/Heroic/Mythic
-                                    -- runs remain visually distinct in the Instances tab.
-                                    if encounter.instType and encounter.instType ~= "none" and encounter.diffName and encounter.diffName ~= "" then
-                                        pKey = pKey .. " [" .. encounter.diffName .. "]"
-                                    end
+                                if encounter.parentMap and encounter.parentMap ~= "Uncategorized" then
+                                    local pKey, zKey = NS.GetEncounterKeys(encounter)
 
                                     if not hierarchy[pKey] then
                                         hierarchy[pKey] = { zones = {}, type = (encounter.instType or "none") }

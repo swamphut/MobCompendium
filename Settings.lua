@@ -27,6 +27,7 @@ local defaultSettings = {
 }
 
 local settingCheckboxes = {}
+local minimapCheckbox = nil
 
 local function SyncSettingsCheckboxes()
     if not MobCompendiumDB or not MobCompendiumDB.settings then
@@ -36,6 +37,10 @@ local function SyncSettingsCheckboxes()
         if cb and cb.SetChecked then
             cb:SetChecked(MobCompendiumDB.settings[key] == true)
         end
+    end
+    if minimapCheckbox and minimapCheckbox.SetChecked then
+        local hide = MobCompendiumDB.settings.minimap and MobCompendiumDB.settings.minimap.hide == true
+        minimapCheckbox:SetChecked(not hide)
     end
 end
 
@@ -50,7 +55,17 @@ function NS.InitSettings()
             end
         end
 
-        -- Backfill nested rankFilters separately because the top-level merge skips existing sub-tables.
+        -- Backfill nested sub-tables separately because the top-level merge skips existing sub-tables.
+        if not MobCompendiumDB.settings.minimap then
+            MobCompendiumDB.settings.minimap = CopyTable(defaultSettings.minimap)
+        else
+            for k, v in pairs(defaultSettings.minimap) do
+                if MobCompendiumDB.settings.minimap[k] == nil then
+                    MobCompendiumDB.settings.minimap[k] = v
+                end
+            end
+        end
+
         if not MobCompendiumDB.settings.rankFilters then
             MobCompendiumDB.settings.rankFilters = CopyTable(defaultSettings.rankFilters)
         else
@@ -137,6 +152,13 @@ function NS.InitSettings()
         MobCompendiumDB.settings.showTooltipStatus = checked
     end)
     settingCheckboxes.showTooltipStatus = cbTooltipStatus
+
+    minimapCheckbox = CreateSettingCheckbox(panel, "Show Minimap Button", cbTooltipStatus, -10, not MobCompendiumDB.settings.minimap.hide, function(checked)
+        MobCompendiumDB.settings.minimap.hide = not checked
+        if NS.UpdateMinimapButton then
+            NS.UpdateMinimapButton()
+        end
+    end)
 
     -- Retain the registered category handle so right-clicking the minimap button can jump straight here.
     local category = Settings.RegisterCanvasLayoutCategory(panel, "Mob Compendium")
