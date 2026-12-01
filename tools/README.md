@@ -61,6 +61,30 @@ node tools/build-sounds.mjs --dry-run
 - Only needs to be re-run when a new WoW expansion or major patch adds new creature models.
 - Individual mobs in `Lore/Zones/<Zone>.lua` can optionally override the lookup with `greetingSoundKit = <id>` or `soundKit = <id>`.
 
+## Addon Bundler & Packager (`bundle.mjs`)
+
+Reads `MobCompendium.toc` (and any referenced `.xml` manifests such as `Lore/Zones/Zones.xml`), `## IconTexture`, any local addon assets referenced in Lua, and `LICENSE`, then copies only those runtime files into your WoW AddOns folder (removing stale files) and/or builds a publish-ready release archive.
+
+```powershell
+# Sync clean addon files into WoW's Interface\AddOns\MobCompendium
+node tools/bundle.mjs
+
+# Sync to WoW AND create dist/MobCompendium-v<version>.zip
+node tools/bundle.mjs --zip
+
+# Build release zip only (without modifying WoW AddOns)
+node tools/bundle.mjs --zip-only
+
+# Preview bundled files and sync actions without writing
+node tools/bundle.mjs --dry-run --verbose
+
+# Override destination AddOns directory (or set WOW_ADDONS_DIR)
+node tools/bundle.mjs --target "C:\Path\To\_retail_\Interface\AddOns"
+```
+
+- Excludes development files (`tools/`, `Resources/`, `README.md`, `GEMINI.md`, `.git/`, etc.).
+- Release archives wrap all files inside a top-level `MobCompendium/` folder using forward-slash paths for CurseForge, Wago Addons, and manual extraction.
+
 ## Hand-Editing & `/reload` Workflow
 
 1. Run `fetch-zone.mjs` before starting a new zone (or `fetch-wiki.mjs` for individual mobs/species).
