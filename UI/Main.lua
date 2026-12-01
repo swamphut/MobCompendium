@@ -437,7 +437,7 @@ function NS.CreateUI()
         windowFrame,
         NS.VIEW_ACCOLADES,
         "Accolades",
-        "Interface\\Icons\\Achievement_General",
+        NS.ACCOLADES_ICON or "Interface\\Icons\\Achievement_Quests_Completed_08",
         200
     )
 
@@ -543,4 +543,14 @@ function NS.OpenToMob(npcID, rightTabKey)
     else
         NS.UpdateUI()
     end
+end
+
+-- Opens the window (if closed) directly to the Accolades grid. Used by clickable accolade toasts.
+function NS.OpenToAccolades()
+    if not mainFrame then
+        NS.CreateUI()
+    elseif not mainFrame:IsShown() then
+        mainFrame:Show()
+    end
+    NS.SetActiveView(NS.VIEW_ACCOLADES)
 end

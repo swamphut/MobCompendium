@@ -704,6 +704,9 @@ function LorePanel.Render(resetScroll)
         if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
             NS.LoreEngine.InvalidateCache()
         end
+        if NS.Accolades and NS.Accolades.Evaluate then
+            NS.Accolades.Evaluate()
+        end
         if currentView and currentView.kind == "mob" and NS.UpdateUI then
             NS.UpdateUI()
         else

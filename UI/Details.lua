@@ -74,6 +74,10 @@ local function ShowLastEncounterOnMap()
     local soundID = (SOUNDKIT and (SOUNDKIT.UI_MAP_WAYPOINT_CLICK_TO_PLACE or SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)) or 856
     pcall(PlaySound, soundID)
 
+    if NS.Accolades and NS.Accolades.RecordMapPinUsed then
+        NS.Accolades.RecordMapPinUsed(state.mobName)
+    end
+
     local placedPin = false
     if state.canPin and C_Map and C_Map.SetUserWaypoint and UiMapPoint and UiMapPoint.CreateFromCoordinates then
         local nx = math.max(0, math.min(1, state.x / 100))
@@ -194,6 +198,9 @@ local function PlayCurrentCreatureVoice()
         NS.CreatureSounds.Play(state.soundKitID, state.kind)
     end
     TriggerVoiceAnimation(state.kind)
+    if currentNpcID and NS.Accolades and NS.Accolades.RecordVoiceHeard then
+        NS.Accolades.RecordVoiceHeard(currentNpcID)
+    end
 end
 
 function NS.UI.Details.Init(mainFrame)

@@ -61,6 +61,18 @@ local STYLE_CONFIG = {
         defaultIcon = "Interface\\Icons\\INV_Misc_Spyglass_03",
         rightTab = "lore",
     },
+    accolade = {
+        header = "ACCOLADE EARNED",
+        accent = { 1.0, 0.84, 0.22 },
+        border = { 1.0, 0.86, 0.35 },
+        defaultIcon = NS.ACCOLADES_ICON or "Interface\\Icons\\Achievement_Quests_Completed_08",
+    },
+    legendaryAccolade = {
+        header = "LEGENDARY ACCOLADE",
+        accent = { 1.0, 0.50, 0.0 },
+        border = { 1.0, 0.55, 0.12 },
+        defaultIcon = "Interface\\Icons\\INV_Crown_02",
+    },
 }
 
 local toastFrame
@@ -97,7 +109,9 @@ local function PlayToastSound(kind)
         return
     end
     local soundID
-    if kind == "creature" then
+    if kind == "accolade" or kind == "legendaryAccolade" then
+        soundID = (SOUNDKIT and SOUNDKIT.UI_ACHIEVEMENT_EARNED) or 12891
+    elseif kind == "creature" then
         soundID = SOUNDKIT and SOUNDKIT.CONTENT_TRACKING_ITEM_ACQUIRED_TOAST
     else
         soundID = SOUNDKIT and SOUNDKIT.HOUSING_ENDEAVORS_TASK_COMPLETE_TOAST
@@ -283,7 +297,9 @@ local function EnsureToastFrame()
         isHovered = true
         GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
         GameTooltip:SetText("Mob Compendium", 1, 0.82, 0)
-        if activeToast and activeToast.npcID then
+        if activeToast and activeToast.accoladeID then
+            GameTooltip:AddLine("Left-click: Open Accolades", 1, 0.86, 0.3)
+        elseif activeToast and activeToast.npcID then
             GameTooltip:AddLine("Left-click: Open entry in Compendium", 0.35, 0.9, 0.45)
         end
         GameTooltip:AddLine("Right-click: Dismiss", 0.75, 0.75, 0.8)
@@ -316,10 +332,14 @@ local function EnsureToastFrame()
 
     toastFrame:SetScript("OnClick", function(_, button)
         GameTooltip:Hide()
-        if button == "LeftButton" and activeToast and activeToast.npcID and NS.OpenToMob then
-            local style = STYLE_CONFIG[activeToast.kind] or STYLE_CONFIG.creature
-            local rightTab = activeToast.rightTab or style.rightTab
-            NS.OpenToMob(activeToast.npcID, rightTab)
+        if button == "LeftButton" and activeToast then
+            if activeToast.accoladeID and NS.OpenToAccolades then
+                NS.OpenToAccolades(activeToast.accoladeID)
+            elseif activeToast.npcID and NS.OpenToMob then
+                local style = STYLE_CONFIG[activeToast.kind] or STYLE_CONFIG.creature
+                local rightTab = activeToast.rightTab or style.rightTab
+                NS.OpenToMob(activeToast.npcID, rightTab)
+            end
         end
         -- Dismiss current toast and advance queue cleanly.
         isHovered = false
@@ -389,11 +409,35 @@ end
 NS.RegisterSlashCommand({
     id = "MobCompendiumToast",
     command = "/mobctoast",
-    usage = "/mobctoast",
-    description = "Queue 4 sample discovery toasts (creature, lore ability, brood/subgroup, and history) to preview appearance and sound.",
+    usage = "/mobctoast [accolade]",
+    description = "Queue sample discovery toasts (or '/mobctoast accolade' to preview an accolade toast and fanfare).",
     category = "Preview & Diagnostics",
     order = 30,
-    handler = function()
+    handler = function(msg)
+        local arg = strlower(strtrim(msg or ""))
+        if arg == "accolade" then
+            Toast.Enqueue({
+                kind = "accolade",
+                title = "First Mastery",
+                subtitle = "Mastered: Raggis",
+                icon = "Interface\\Icons\\INV_Misc_Book_11",
+                accoladeID = "first_mastered_creature",
+                force = true,
+            })
+            print("|cff00ffffMobCompendium:|r Queued sample Accolade toast.")
+            return
+        elseif arg == "legendary" then
+            Toast.Enqueue({
+                kind = "legendaryAccolade",
+                title = "The Living Legend",
+                subtitle = "Earn all 109 other Field Accolades.",
+                icon = "Interface\\Icons\\INV_Crown_02",
+                accoladeID = "legendary_all_accolades",
+                force = true,
+            })
+            print("|cff00ffffMobCompendium:|r Queued sample Legendary Accolade toast.")
+            return
+        end
         Toast.Enqueue({
             kind = "creature",
             title = "Raggis",
@@ -431,6 +475,14 @@ NS.RegisterSlashCommand({
             npcID = 55506,
             force = true,
         })
-        print("|cff00ffffMobCompendium:|r Queued 5 sample discovery toasts.")
+        Toast.Enqueue({
+            kind = "accolade",
+            title = "First Mastery",
+            subtitle = "Mastered: Raggis",
+            icon = "Interface\\Icons\\INV_Misc_Book_11",
+            accoladeID = "first_mastered_creature",
+            force = true,
+        })
+        print("|cff00ffffMobCompendium:|r Queued 6 sample discovery toasts.")
     end,
 })

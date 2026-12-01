@@ -979,8 +979,13 @@ local function ScanPostCombatPlayerDebuffs(foughtNpcs)
         end
     end
 
-    if addedAny and NS.UpdateUI then
-        NS.UpdateUI()
+    if addedAny then
+        if NS.Accolades and NS.Accolades.Evaluate then
+            NS.Accolades.Evaluate()
+        end
+        if NS.UpdateUI then
+            NS.UpdateUI()
+        end
     end
 end
 
@@ -1191,8 +1196,13 @@ local function HarvestDamageMeterSpells(foughtNpcs, allowRetry)
         end
     end
 
-    if addedAny and NS.UpdateUI then
-        NS.UpdateUI()
+    if addedAny then
+        if NS.Accolades and NS.Accolades.Evaluate then
+            NS.Accolades.Evaluate()
+        end
+        if NS.UpdateUI then
+            NS.UpdateUI()
+        end
     end
 end
 
@@ -1647,6 +1657,10 @@ local function RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
         end
     end
 
+    if NS.Accolades and NS.Accolades.Evaluate then
+        NS.Accolades.Evaluate()
+    end
+
     if NS.UpdateUI then
         NS.UpdateUI()
     end
@@ -1940,6 +1954,9 @@ local function OnAddonLoaded()
     if NS.LoreEngine and NS.LoreEngine.EnsureFieldInsightsInitialized then
         NS.LoreEngine.EnsureFieldInsightsInitialized()
     end
+    if NS.Accolades and NS.Accolades.Evaluate then
+        NS.Accolades.Evaluate({ silent = true })
+    end
     print("|cff00ff00MobCompendium:|r Loaded successfully (Midnight Ready). Type |cffffd24d/mobchelp|r for commands.")
 end
 
@@ -2034,6 +2051,11 @@ local function OnLootAvailable()
                                     }
                                 end
                                 entry.encounters[location.encounterKey].drops[itemID] = true
+                                local _, _, _, _, lootQuality = GetLootSlotInfo(i)
+                                if NS.IsSafe(lootQuality) and type(lootQuality) == "number" then
+                                    MobCompendiumDB.itemQualities = MobCompendiumDB.itemQualities or {}
+                                    MobCompendiumDB.itemQualities[itemID] = lootQuality
+                                end
                                 lootCache[sourceGUID][itemID] = true
                                 foundNewData = true
                             end
@@ -2044,8 +2066,13 @@ local function OnLootAvailable()
         end
     end
 
-    if foundNewData and NS.UpdateUI then
-        NS.UpdateUI()
+    if foundNewData then
+        if NS.Accolades and NS.Accolades.Evaluate then
+            NS.Accolades.Evaluate()
+        end
+        if NS.UpdateUI then
+            NS.UpdateUI()
+        end
     end
 end
 
@@ -2142,6 +2169,9 @@ local function OnUnitSpellCast(event, unitTarget, _, spellID)
                 NotifyNewSpell(canonicalID, resolvedSpellID)
                 if debugMode then
                     print("|cff00ff00[MobC Debug]|r Saved spell " .. resolvedSpellID .. " directly to npcID " .. canonicalID)
+                end
+                if NS.Accolades and NS.Accolades.Evaluate then
+                    NS.Accolades.Evaluate()
                 end
                 if NS.UpdateUI then
                     NS.UpdateUI()

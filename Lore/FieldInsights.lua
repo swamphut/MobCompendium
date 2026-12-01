@@ -172,6 +172,38 @@ function LoreEngine.EnsureFieldInsightsInitialized()
         store.zones = {}
     end
 
+    -- One-time retroactive count of previously spent Field Insights from MobCompendiumDB.
+    if type(store.totalSpent) ~= "number" then
+        local spent = 0
+        for id, mobData in pairs(MobCompendiumDB) do
+            if type(id) == "number" and type(mobData) == "table" and type(mobData.insightUnlocks) == "table" then
+                local abilities = mobData.insightUnlocks.abilities
+                if type(abilities) == "table" then
+                    local idCount, nameCount = 0, 0
+                    for key, val in pairs(abilities) do
+                        if val then
+                            if type(key) == "string" and key:sub(1, 3) == "id:" then
+                                idCount = idCount + 1
+                            elseif type(key) == "string" and key:sub(1, 5) == "name:" then
+                                nameCount = nameCount + 1
+                            end
+                        end
+                    end
+                    spent = spent + math.max(idCount, nameCount)
+                end
+                local sections = mobData.insightUnlocks.sections
+                if type(sections) == "table" then
+                    for _, val in pairs(sections) do
+                        if val then
+                            spent = spent + 1
+                        end
+                    end
+                end
+            end
+        end
+        store.totalSpent = spent
+    end
+
     -- One-time retroactive seed from existing non-critter kills in MobCompendiumDB.
     if not store.seeded then
         store.seeded = true
@@ -346,6 +378,7 @@ function LoreEngine.SpendFieldInsightOnAbility(npcID, ability, abilityIndex, fil
     end
 
     rec.charges = rec.charges - 1
+    store.totalSpent = (store.totalSpent or 0) + 1
 
     mobData.insightUnlocks = mobData.insightUnlocks or {}
     mobData.insightUnlocks.abilities = mobData.insightUnlocks.abilities or {}
@@ -418,6 +451,7 @@ function LoreEngine.SpendFieldInsightOnNamedSection(npcID, section, filterParent
     end
 
     rec.charges = rec.charges - 1
+    store.totalSpent = (store.totalSpent or 0) + 1
 
     mobData.insightUnlocks = mobData.insightUnlocks or {}
     mobData.insightUnlocks.sections = mobData.insightUnlocks.sections or {}
