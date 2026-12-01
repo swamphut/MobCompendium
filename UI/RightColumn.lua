@@ -44,7 +44,7 @@ local function CreateSideTab(tabsParent, anchorFrame, tabKey, tooltipTitle, tool
         tooltipDesc = tooltipDesc,
         onClick = function()
             if activeSideTab ~= tabKey then
-                PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
+                NS.PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
                 NS.UI.RightColumn.SetActiveTab(tabKey)
             end
         end,

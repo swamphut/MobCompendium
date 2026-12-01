@@ -251,7 +251,7 @@ local function CreateBottomTab(parent, anchorFrame, viewKey, labelText, iconPath
 
     btn:SetScript("OnClick", function()
         if NS.UI.activeView ~= viewKey then
-            PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
+            NS.PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
             NS.SetActiveView(viewKey)
         end
     end)
@@ -372,10 +372,10 @@ function NS.CreateUI()
 
     -- Book open/close foley reinforces the field-journal feel of the compendium.
     mainFrame:SetScript("OnShow", function()
-        PlaySound(603)
+        NS.PlaySound(603)
     end)
     mainFrame:SetScript("OnHide", function()
-        PlaySoundFile(4256145)
+        NS.PlaySoundFile(4256145)
         if MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.clearDiscoveriesOnClose then
             if NS.ClearAllUnreadDiscoveries then
                 NS.ClearAllUnreadDiscoveries()
@@ -458,7 +458,7 @@ function NS.CreateUI()
         tooltipDesc = "Browse creatures encountered across Azeroth's open-world zones.",
         onClick = function()
             if NS.UI.activeTab ~= NS.TAB_OPEN_WORLD then
-                PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
+                NS.PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
                 NS.SetActiveTab(NS.TAB_OPEN_WORLD)
             end
         end,
@@ -476,7 +476,7 @@ function NS.CreateUI()
         tooltipDesc = "Browse creatures encountered inside dungeons, raids, and delves.",
         onClick = function()
             if NS.UI.activeTab ~= NS.TAB_INSTANCES then
-                PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
+                NS.PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
                 NS.SetActiveTab(NS.TAB_INSTANCES)
             end
         end,

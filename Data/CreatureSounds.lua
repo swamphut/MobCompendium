@@ -119,16 +119,15 @@ function NS.CreatureSounds.Stop()
 end
 
 function NS.CreatureSounds.Play(soundKitID, kind)
-    if type(soundKitID) ~= "number" or soundKitID <= 0 or not PlaySound then
+    if type(soundKitID) ~= "number" or soundKitID <= 0 then
         return false
     end
 
     NS.CreatureSounds.Stop()
 
-    local channel = (kind == "greeting") and "Dialog" or "SFX"
-    local ok, willPlay, handle = pcall(PlaySound, soundKitID, channel, false)
-    if ok and handle then
+    local willPlay, handle = NS.PlaySound(soundKitID, false)
+    if handle then
         activeSoundHandle = handle
     end
-    return ok and (willPlay == true)
+    return willPlay
 end

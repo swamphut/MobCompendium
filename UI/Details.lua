@@ -72,7 +72,7 @@ local function ShowLastEncounterOnMap()
     end
 
     local soundID = (SOUNDKIT and (SOUNDKIT.UI_MAP_WAYPOINT_CLICK_TO_PLACE or SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)) or 856
-    pcall(PlaySound, soundID)
+    NS.PlaySound(soundID)
 
     if NS.Accolades and NS.Accolades.RecordMapPinUsed then
         NS.Accolades.RecordMapPinUsed(state.mobName)

@@ -74,7 +74,7 @@ function NS.UI.FilterBar.Init(mainFrame)
 
             cb:SetScript("OnClick", function(self)
                 local isChecked = self:GetChecked()
-                PlaySound(isChecked and SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON or SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_OFF)
+                NS.PlaySound(isChecked and SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON or SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_OFF)
 
                 MobCompendiumDB.settings.rankFilters[rankKey] = isChecked
 

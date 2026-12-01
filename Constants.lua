@@ -98,6 +98,60 @@ function NS.GetEncounterKeys(encounter)
     return pKey, zKey
 end
 
+-- Shared sound channel configuration and playback wrappers so every addon sound
+-- (toasts, UI interactions, book foley, and creature voices) obeys the user's chosen channel.
+NS.SOUND_CHANNELS = {
+    { value = "Master",   label = "Master" },
+    { value = "SFX",      label = "Sound Effects" },
+    { value = "Music",    label = "Music" },
+    { value = "Ambience", label = "Ambience" },
+    { value = "Dialog",   label = "Dialog" },
+}
+NS.DEFAULT_SOUND_CHANNEL = "SFX"
+
+local VALID_SOUND_CHANNELS = {}
+for _, entry in ipairs(NS.SOUND_CHANNELS) do
+    VALID_SOUND_CHANNELS[entry.value] = true
+end
+
+function NS.GetSoundChannel()
+    local ch = MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.soundChannel
+    if type(ch) == "string" and VALID_SOUND_CHANNELS[ch] then
+        return ch
+    end
+    return NS.DEFAULT_SOUND_CHANNEL
+end
+
+function NS.PlaySound(soundKitID, forceNoDuplicates, runFinishCallback)
+    if type(soundKitID) ~= "number" or soundKitID <= 0 or not PlaySound then
+        return false, nil
+    end
+    local channel = NS.GetSoundChannel()
+    local ok, willPlay, handle
+    if runFinishCallback ~= nil then
+        ok, willPlay, handle = pcall(PlaySound, soundKitID, channel, forceNoDuplicates, runFinishCallback)
+    elseif forceNoDuplicates ~= nil then
+        ok, willPlay, handle = pcall(PlaySound, soundKitID, channel, forceNoDuplicates)
+    else
+        ok, willPlay, handle = pcall(PlaySound, soundKitID, channel)
+    end
+    if not ok then
+        return false, nil
+    end
+    return willPlay == true, handle
+end
+
+function NS.PlaySoundFile(soundFile)
+    if not soundFile or not PlaySoundFile then
+        return false, nil
+    end
+    local ok, willPlay, handle = pcall(PlaySoundFile, soundFile, NS.GetSoundChannel())
+    if not ok then
+        return false, nil
+    end
+    return willPlay == true, handle
+end
+
 -- Replaces UIPanelScrollFrameTemplate's default half-page mousewheel jump with a gentle,
 -- fixed pixel step so long lore pages and mob lists scroll comfortably line-by-line.
 function NS.ConfigureScrollStep(scrollFrame, step)

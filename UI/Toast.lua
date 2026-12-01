@@ -117,7 +117,7 @@ local function PlayToastSound(kind)
         soundID = SOUNDKIT and SOUNDKIT.HOUSING_ENDEAVORS_TASK_COMPLETE_TOAST
     end
     soundID = soundID or (SOUNDKIT and SOUNDKIT.IG_ABILITY_PAGE_TURN) or 836
-    pcall(PlaySound, soundID, "Master")
+    NS.PlaySound(soundID)
 end
 
 -- =========================================================================

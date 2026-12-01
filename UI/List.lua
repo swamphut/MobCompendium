@@ -202,7 +202,7 @@ function NS.UI.List.Init(mainFrame)
     end)
 
     clearBtn:SetScript("OnClick", function()
-        PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+        NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
         searchBox:SetText("")
         searchBox:ClearFocus()
     end)
@@ -275,7 +275,7 @@ function NS.UI.List.Init(mainFrame)
             local isChecked = self:GetChecked()
             if MobCompendiumDB and MobCompendiumDB.searchFilter then
                 MobCompendiumDB.searchFilter[key] = isChecked
-                PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+                NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
                 if searchBox:GetText() ~= "" then
                     NS.UI.List.Update()
                 end
@@ -308,7 +308,7 @@ function NS.UI.List.Init(mainFrame)
     end)
 
     settingsBtn:SetScript("OnClick", function()
-        PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+        NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
         if searchMenu:IsShown() then
             searchMenu:Hide()
         else
@@ -913,7 +913,7 @@ function NS.UI.List.Update()
 
                 btn:SetScript("OnClick", function()
                     if not isSearching then
-                        PlaySound(856)
+                        NS.PlaySound(856)
                         ToggleParent(item.key)
                         NS.UI.List.Update()
                     end
@@ -964,7 +964,7 @@ function NS.UI.List.Update()
 
                 btn:SetScript("OnClick", function()
                     if not isSearching then
-                        PlaySound(856)
+                        NS.PlaySound(856)
                         ToggleSubZone(item.key)
                         NS.UI.List.Update()
                     end
@@ -1050,7 +1050,7 @@ function NS.UI.List.Update()
                 end
 
                 btn:SetScript("OnClick", function()
-                    PlaySound(856)
+                    NS.PlaySound(856)
                     GameTooltip:Hide()
                     if NS.ClearUnreadDiscovery then
                         NS.ClearUnreadDiscovery(item.id)

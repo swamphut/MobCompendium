@@ -8,6 +8,7 @@ local defaultSettings = {
     printUpdate = true,
     showToasts = true,
     toastSound = true,
+    soundChannel = NS.DEFAULT_SOUND_CHANNEL or "SFX",
     clearDiscoveriesOnClose = false,
     showTooltipStatus = true,
     minimap = {
@@ -29,8 +30,9 @@ local defaultSettings = {
 
 local settingCheckboxes = {}
 local minimapCheckbox = nil
+local soundChannelDropdown = nil
 
-local function SyncSettingsCheckboxes()
+local function SyncSettingsWidgets()
     if not MobCompendiumDB or not MobCompendiumDB.settings then
         return
     end
@@ -42,6 +44,9 @@ local function SyncSettingsCheckboxes()
     if minimapCheckbox and minimapCheckbox.SetChecked then
         local hide = MobCompendiumDB.settings.minimap and MobCompendiumDB.settings.minimap.hide == true
         minimapCheckbox:SetChecked(not hide)
+    end
+    if soundChannelDropdown and soundChannelDropdown.GenerateMenu then
+        soundChannelDropdown:GenerateMenu()
     end
 end
 
@@ -79,9 +84,9 @@ function NS.InitSettings()
     end
 
     -- Avoid registering a duplicate Settings category if /mobcreset re-initializes defaults mid-session,
-    -- while still syncing existing checkbox widgets back to the freshly reset SavedVariables.
+    -- while still syncing existing settings widgets back to the freshly reset SavedVariables.
     if NS.SettingsCategory then
-        SyncSettingsCheckboxes()
+        SyncSettingsWidgets()
         return
     end
 
@@ -149,10 +154,75 @@ function NS.InitSettings()
     end)
     settingCheckboxes.toastSound = cbToastSound
 
+    local soundChannelRow = CreateFrame("Frame", nil, panel)
+    soundChannelRow:SetSize(400, 26)
+    soundChannelRow:SetPoint("TOPLEFT", cbToastSound, "BOTTOMLEFT", 0, -10)
+
+    local soundChannelLabel = soundChannelRow:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
+    soundChannelLabel:SetPoint("LEFT", soundChannelRow, "LEFT", 4, 0)
+    soundChannelLabel:SetText("Sound Channel:")
+
+    soundChannelDropdown = CreateFrame("DropdownButton", nil, soundChannelRow, "WowStyle1DropdownTemplate")
+    soundChannelDropdown:SetSize(150, 24)
+    soundChannelDropdown:SetPoint("LEFT", soundChannelLabel, "RIGHT", 12, 0)
+    if soundChannelDropdown.SetDefaultText then
+        soundChannelDropdown:SetDefaultText("Sound Effects")
+    end
+    if soundChannelDropdown.SetupMenu then
+        soundChannelDropdown:SetupMenu(function(_, rootDescription)
+            for _, entry in ipairs(NS.SOUND_CHANNELS or {}) do
+                rootDescription:CreateRadio(
+                    entry.label,
+                    function()
+                        return NS.GetSoundChannel() == entry.value
+                    end,
+                    function()
+                        MobCompendiumDB.settings.soundChannel = entry.value
+                        local clickID = (SOUNDKIT and SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON) or 856
+                        NS.PlaySound(clickID)
+                    end
+                )
+            end
+        end)
+    end
+    soundChannelDropdown:HookScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+        GameTooltip:SetText("Sound Channel", 1, 0.82, 0)
+        GameTooltip:AddLine(
+            "Choose which World of Warcraft audio channel is used for all sounds played by Mob Compendium (discovery toasts, UI clicks, book open/close, and creature voice previews).",
+            0.85, 0.85, 0.85, true
+        )
+        GameTooltip:Show()
+    end)
+    soundChannelDropdown:HookScript("OnLeave", function()
+        GameTooltip:Hide()
+    end)
+
+    local testSoundBtn = CreateFrame("Button", nil, soundChannelRow, "UIPanelButtonTemplate")
+    testSoundBtn:SetSize(64, 24)
+    testSoundBtn:SetPoint("LEFT", soundChannelDropdown, "RIGHT", 8, 0)
+    testSoundBtn:SetText("Test")
+    testSoundBtn:SetScript("OnClick", function()
+        local previewID = (SOUNDKIT and (SOUNDKIT.HOUSING_ENDEAVORS_TASK_COMPLETE_TOAST or SOUNDKIT.IG_ABILITY_PAGE_TURN)) or 836
+        NS.PlaySound(previewID)
+    end)
+    testSoundBtn:SetScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+        GameTooltip:SetText("Test Sound Channel", 1, 0.82, 0)
+        GameTooltip:AddLine(
+            "Plays a sample notification sound on the currently selected audio channel.",
+            0.85, 0.85, 0.85, true
+        )
+        GameTooltip:Show()
+    end)
+    testSoundBtn:SetScript("OnLeave", function()
+        GameTooltip:Hide()
+    end)
+
     local cbClearOnClose = CreateSettingCheckbox(
         panel,
         "Clear New Discovery Markers on Close",
-        cbToastSound,
+        soundChannelRow,
         -10,
         MobCompendiumDB.settings.clearDiscoveriesOnClose,
         function(checked)

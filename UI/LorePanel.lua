@@ -110,7 +110,7 @@ local function HandleHyperlinkClick(_, link)
         end
     end
 
-    PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+    NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
     GameTooltip:Hide()
 
     if currentView then
@@ -203,7 +203,7 @@ function LorePanel.Init(parent)
 
     backBtn:SetScript("OnClick", function()
         if #history > 0 then
-            PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+            NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
             currentView = table.remove(history)
             sectionOpenState = {}
             LorePanel.Render()
@@ -530,7 +530,7 @@ function LorePanel.Render(resetScroll)
         btn.bg:SetColorTexture(1, 1, 1, isOpen and 0.08 or 0.05)
 
         btn:SetScript("OnClick", function()
-            PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+            NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
             sectionOpenState[stateKey] = not sectionOpenState[stateKey]
             LorePanel.Render(false)
         end)
@@ -723,7 +723,7 @@ function LorePanel.Render(resetScroll)
             NS.UI.Toast.Enqueue(toastPayload)
         else
             local soundID = (SOUNDKIT and SOUNDKIT.IG_ABILITY_PAGE_TURN) or 836
-            pcall(PlaySound, soundID, "Master")
+            NS.PlaySound(soundID)
         end
     end
 
@@ -773,7 +773,7 @@ function LorePanel.Render(resetScroll)
         btn.bg:SetColorTexture(1, 1, 1, isOpen and 0.08 or 0.05)
 
         btn:SetScript("OnClick", function()
-            PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+            NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
             sectionOpenState[stateKey] = not sectionOpenState[stateKey]
             LorePanel.Render(false)
         end)
@@ -994,7 +994,7 @@ function LorePanel.Render(resetScroll)
                 btn.bg:SetColorTexture(1, 1, 1, isOpen and 0.08 or 0.05)
 
                 btn:SetScript("OnClick", function()
-                    PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+                    NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
                     sectionOpenState[stateKey] = not sectionOpenState[stateKey]
                     LorePanel.Render(false)
                 end)
@@ -1138,7 +1138,7 @@ function LorePanel.Render(resetScroll)
         parentBtn.bg:SetColorTexture(1, 1, 1, groupOpen and 0.08 or 0.05)
 
         parentBtn:SetScript("OnClick", function()
-            PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+            NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
             sectionOpenState[groupStateKey] = not sectionOpenState[groupStateKey]
             LorePanel.Render(false)
         end)
@@ -1196,7 +1196,7 @@ function LorePanel.Render(resetScroll)
                 btn.bg:SetColorTexture(1, 1, 1, isOpen and 0.08 or 0.04)
 
                 btn:SetScript("OnClick", function()
-                    PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+                    NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
                     sectionOpenState[itemKey] = not sectionOpenState[itemKey]
                     LorePanel.Render(false)
                 end)
