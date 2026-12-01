@@ -5428,3 +5428,37 @@ NS.RegisterSpecies("voidcaller", {
     },
 })
 -- === END: voidcaller ===
+
+-- === ENTRY: scorpid ===
+NS.RegisterSpecies("scorpid", {
+    kind = "species",
+    title = "Scorpid",
+    subtitle = "Species",
+    source = "Scorpid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "scorpid", "scorpion" },
+    facts = {},
+    summary = [=[
+        Scorpids, also known as scorpions, are eight-legged arachnids with front claws and a curved tail that holds a sharp, poisonous stinger. They are native to both Azeroth and Draenor. Amber scorpions are scorpids fed kyparite by the mantid, causing a mutation in which their armor is infused with amber. Crystal scorpids are a type of armored crystalline scorpids. There are also sea scorpions in the seas of alternate Draenor. Flame scorpions are a type of fire scorpid native to the Firelands. Juggernauts are scorpid-like war machines. Arachnathid are creatures native to Northrend, resembling scorpids.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Creatures of the arid lands, these giant arachnids strike with venomous stingers that are located in their tails to kill their prey. The poison they employ is extremely painful and causes a slow and wicked death. They are hunters by nature and will attack anything that strays near their nests.
+
+                Hunters of the underground, these are as venomous and deadly as any creation of the Warlocks. Their tails are tipped by a sharp spike and can tear through the armor and flesh of their prey to inject a deadly and painful poison into the unfortunate. Human conjurers have learned to command the smallest of these fiends, and can summon them to do their bidding.
+
+                They attack anything they perceive as a threat with their claws and stinger, which holds venom capable of killing creatures up to 100 times its own body weight. When stung, the venom causes rapid suffocation followed by violent seizures, and shortly after, death. Although the tail venom of most scorpids is the most deadly, it is the bite of the diminutive scorpling that is the greatest threat. Some species also have venomous pincers. Hunting and killing scorpid is considered a rite of passage by the orcs. The antidote for their sting is actually made from venom extracted from their stingers. Scorpids speak in complex clicking and chittering sounds, which sentient beings can actually learn and communicate with, such as Zathra. They measure an average of 3 ft. long.
+
+                The volatile Durotar scorpion is a fierce desert predator. It's known for only occasionally stinging its owner.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Scorpids are tameable by hunters as part of the Scorpid pet family.]=],
+        },
+    },
+})
+-- === END: scorpid ===

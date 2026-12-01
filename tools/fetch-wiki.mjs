@@ -458,8 +458,8 @@ function cleanWikitext(raw) {
     text = cleanTemplates(text);
 
     // Replace remaining [[Target|Label]] and [[Target]] wiki links with readable text.
-    text = text.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, "$2");
-    text = text.replace(/\[\[([^\]]+)\]\]/g, "$1");
+    text = text.replace(/\[\[:?([^|\]]+)\|([^\]]+)\]\]/g, "$2");
+    text = text.replace(/\[\[:?([^\]]+)\]\]/g, "$1");
 
     // Strip external links [https://... label] -> label, bare [https://...] -> "".
     text = text.replace(/\[https?:\/\/[^\s\]]+\s+([^\]]+)\]/g, "$1");

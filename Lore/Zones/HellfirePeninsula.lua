@@ -6120,3 +6120,30 @@ NS.RegisterNamedMob(24919, {
     },
 })
 -- === END: 24919 ===
+
+-- === ENTRY: 15476 ===
+NS.RegisterNamedMob(15476, {
+    name = "Scorpid",
+    subtitle = "Scorpid",
+    aliasIDs = { 61326 },
+    species = "scorpid",
+    source = "Scorpid (critter)",
+    facts = {
+        { "Race", "Scorpid" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Scorpids are neutral critters found across arid regions of Azeroth and Outland.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Venom capable of killing creatures up to 100 times its own body weight.]=],
+        },
+        {
+            title = "Achievements",
+            text = [=[- Killing one of these is required for Pest Control]=],
+        },
+    },
+})
+-- === END: 15476 ===

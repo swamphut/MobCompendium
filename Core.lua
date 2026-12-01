@@ -16,6 +16,11 @@ local pendingNpcSpells = {}    -- [npcID] = { spells, time }; holds post-combat 
 local pendingCreatureToast = {} -- [npcID] = true; defers discovery toast if mob was first logged as "Unknown (Looted)"
 local aliasToCanonical = {}    -- [cloneNpcID] = canonicalNpcID; merges same-name/rank/zone Blizzard clone IDs
 local preCombatPlayerDebuffs = {} -- [spellID] = true; debuffs already on player before combat so prior fights never leak
+local lastKnownPlayerDebuffs = {} -- [spellID] = true; fallback out-of-combat debuff baseline if combat-start auras are secret
+local pendingHarvest = nil -- { seq, foughtNpcs, hasUnknownSource }; carries over unharvested pulls across rapid re-aggro
+local harvestSeq = 0
+local combatSessionHasUnknownSource = false -- true if an unharvested pull with unseen enemies merged into this segment
+local lastThreatScanTime = 0
 local lastProcessedDMState = {
     sessionID = nil,
     totalsBySpell = {},
@@ -335,6 +340,10 @@ local function ClearCombatCaches()
     pendingNpcSpells = {}
     pendingCreatureToast = {}
     preCombatPlayerDebuffs = {}
+    lastKnownPlayerDebuffs = {}
+    pendingHarvest = nil
+    harvestSeq = harvestSeq + 1
+    combatSessionHasUnknownSource = false
     lastTargetGUID = nil
 end
 
@@ -898,16 +907,11 @@ local function ScanPreCombatUnitAuras(unit, guid)
     end
 end
 
--- Snapshots debuffs already active on the player at combat start so a lingering debuff from
--- a previous fight is never falsely attributed to the next single-mob skirmish.
-local function SnapshotPreCombatPlayerDebuffs()
-    preCombatPlayerDebuffs = {}
-    if not C_UnitAuras or not C_UnitAuras.GetAuraDataByIndex then
-        return
+local function ReadCurrentPlayerDebuffs()
+    if not C_UnitAuras or not C_UnitAuras.GetAuraDataByIndex or AreAurasSecret() then
+        return nil
     end
-    if AreAurasSecret() then
-        return
-    end
+    local debuffs = {}
     for i = 1, 40 do
         local ok, aura = pcall(C_UnitAuras.GetAuraDataByIndex, "player", i, "HARMFUL")
         if not ok or not aura then
@@ -915,14 +919,123 @@ local function SnapshotPreCombatPlayerDebuffs()
         end
         local spellID = aura.spellId
         if NS.IsSafe(spellID) and type(spellID) == "number" then
-            preCombatPlayerDebuffs[spellID] = true
+            debuffs[spellID] = true
         end
+    end
+    return debuffs
+end
+
+-- Guards against off-screen/leashed ranged casters (whose unit tokens were never visible under
+-- Midnight's no-CLEU API) leaking their spells onto a solo killed mob.
+-- Only activates when:
+--   1. The target mob has a curated ability list in Lore/Zones/*.lua that does NOT include spellID, AND
+--   2. Another recently engaged/observed mob (or another mob registered in the exact same sub-zone)
+--      explicitly owns spellID in its curated abilities.
+local function IsSpellLikelyFromAnotherNearbyMob(singleNpcID, spellID)
+    if not singleNpcID or type(spellID) ~= "number" or not NS.LoreEngine or not NS.LoreEngine.GetNamedMob then
+        return false
+    end
+
+    local entry = MobCompendiumDB and MobCompendiumDB[singleNpcID]
+    local singleName = (entry and entry.name) or (npcMetaCache[singleNpcID] and npcMetaCache[singleNpcID].name)
+    local singleNamed = NS.LoreEngine.GetNamedMob(singleNpcID, singleName)
+    if not singleNamed or type(singleNamed.abilities) ~= "table" or #singleNamed.abilities == 0 then
+        return false
+    end
+
+    local spellInfo = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
+    local lowerSpellName = spellInfo and type(spellInfo.name) == "string" and strlower(spellInfo.name) or nil
+
+    local function NamedEntryOwnsSpell(named)
+        if not named or type(named.abilities) ~= "table" then
+            return false
+        end
+        for _, ab in ipairs(named.abilities) do
+            if ab.spellID and ab.spellID == spellID then
+                return true
+            end
+            if lowerSpellName and type(ab.name) == "string" and strlower(ab.name) == lowerSpellName then
+                return true
+            end
+        end
+        return false
+    end
+
+    -- Always allow attribution when this creature's own curated kit includes the spell.
+    if NamedEntryOwnsSpell(singleNamed) then
+        return false
+    end
+
+    local now = GetTime()
+    local checked = { [singleNpcID] = true }
+
+    local function OtherNpcOwnsSpell(otherID, fallbackName)
+        if type(otherID) ~= "number" then
+            return false
+        end
+        local cid = NS.ResolveCanonicalNpcID(otherID)
+        if not cid or checked[cid] then
+            return false
+        end
+        checked[cid] = true
+        local otherNamed = NS.LoreEngine.GetNamedMob(cid, fallbackName)
+        if not otherNamed or otherNamed == singleNamed then
+            return false
+        end
+        return NamedEntryOwnsSpell(otherNamed)
+    end
+
+    -- 1. Check any other recently engaged mob (for example, a second mob that leashed/evaded).
+    for _, eng in pairs(engagedGUIDs) do
+        if eng and eng.npcID and (now - (eng.time or 0)) < 180 then
+            if OtherNpcOwnsSpell(eng.npcID, eng.name) then
+                return true
+            end
+        end
+    end
+
+    -- 2. Check any other mob seen nearby recently (nameplate, target, focus, mouseover).
+    for otherID, meta in pairs(npcMetaCache) do
+        if meta and (now - (meta.lastSeen or 0)) < 180 then
+            if OtherNpcOwnsSpell(otherID, meta.name) then
+                return true
+            end
+        end
+    end
+
+    -- 3. Check any other mob registered in the exact same specific sub-zone (e.g. "Zeth'Gor, Hellfire Peninsula").
+    local singleZone = type(singleNamed.zone) == "string" and singleNamed.zone or nil
+    if singleZone and singleZone:find(",", 1, true) and not singleZone:find(";", 1, true)
+        and NS.Lore and type(NS.Lore.NamedMobs) == "table" then
+        for otherID, otherNamed in pairs(NS.Lore.NamedMobs) do
+            if type(otherID) == "number" and otherNamed ~= singleNamed and otherNamed.zone == singleZone then
+                if NamedEntryOwnsSpell(otherNamed) then
+                    return true
+                end
+            end
+        end
+    end
+
+    return false
+end
+
+-- Snapshots debuffs already active on the player at combat start so a lingering debuff from
+-- a previous fight is never falsely attributed to the next single-mob skirmish.
+local function SnapshotPreCombatPlayerDebuffs()
+    local snap = ReadCurrentPlayerDebuffs()
+    if snap then
+        preCombatPlayerDebuffs = snap
+        lastKnownPlayerDebuffs = snap
+    else
+        -- If Midnight already locked auras on PLAYER_REGEN_DISABLED, keep the last known
+        -- out-of-combat debuff set so lingering DoTs from an immediately preceding fight stay excluded.
+        preCombatPlayerDebuffs = lastKnownPlayerDebuffs or {}
     end
 end
 
 -- After combat ends (when Midnight un-secrets player auras), captures any lingering non-damaging
 -- debuffs left on the player when a single enemy type was fought in that segment.
-local function ScanPostCombatPlayerDebuffs(foughtNpcs)
+local function ScanPostCombatPlayerDebuffs(foughtNpcs, hasUnknownSource)
     local priorDebuffs = preCombatPlayerDebuffs
     preCombatPlayerDebuffs = {}
 
@@ -930,6 +1043,32 @@ local function ScanPostCombatPlayerDebuffs(foughtNpcs)
         return
     end
     if AreAurasSecret() then
+        return
+    end
+
+    local currentDebuffs = {}
+    local candidateDebuffs = {}
+    for i = 1, 40 do
+        local ok, aura = pcall(C_UnitAuras.GetAuraDataByIndex, "player", i, "HARMFUL")
+        if not ok or not aura then
+            break
+        end
+        local spellID = aura.spellId
+        if NS.IsSafe(spellID) and type(spellID) == "number" then
+            currentDebuffs[spellID] = true
+            if not priorDebuffs[spellID] and not IsIgnoredPlayerOrBasicSpell(spellID) then
+                local srcUnit = aura.sourceUnit
+                local isFromPlayer = NS.IsSafe(srcUnit) and type(srcUnit) == "string"
+                    and (srcUnit == "player" or srcUnit == "pet" or SafeVal(UnitIsPlayer(srcUnit)) == true)
+                if not isFromPlayer then
+                    candidateDebuffs[spellID] = true
+                end
+            end
+        end
+    end
+    lastKnownPlayerDebuffs = currentDebuffs
+
+    if hasUnknownSource then
         return
     end
 
@@ -949,33 +1088,29 @@ local function ScanPostCombatPlayerDebuffs(foughtNpcs)
     end
 
     local addedAny = false
-    for i = 1, 40 do
-        local ok, aura = pcall(C_UnitAuras.GetAuraDataByIndex, "player", i, "HARMFUL")
-        if not ok or not aura then
-            break
-        end
-        local spellID = aura.spellId
-        if NS.IsSafe(spellID) and type(spellID) == "number"
-            and not priorDebuffs[spellID]
-            and not IsIgnoredPlayerOrBasicSpell(spellID) then
-            local srcUnit = aura.sourceUnit
-            local isFromPlayer = NS.IsSafe(srcUnit) and type(srcUnit) == "string"
-                and (srcUnit == "player" or srcUnit == "pet" or SafeVal(UnitIsPlayer(srcUnit)) == true)
-            if not isFromPlayer then
-                local entry = MobCompendiumDB and MobCompendiumDB[singleCanonicalID]
-                if entry then
-                    entry.spells = entry.spells or {}
-                    if not entry.spells[spellID] then
-                        entry.spells[spellID] = true
-                        addedAny = true
-                        NotifyNewSpell(singleCanonicalID, spellID)
-                    end
-                else
-                    pendingNpcSpells[singleCanonicalID] = pendingNpcSpells[singleCanonicalID] or { spells = {}, time = GetTime() }
-                    pendingNpcSpells[singleCanonicalID].spells[spellID] = true
-                    pendingNpcSpells[singleCanonicalID].time = GetTime()
+    for spellID, _ in pairs(candidateDebuffs) do
+        if not IsSpellLikelyFromAnotherNearbyMob(singleCanonicalID, spellID) then
+            local entry = MobCompendiumDB and MobCompendiumDB[singleCanonicalID]
+            if entry then
+                entry.spells = entry.spells or {}
+                if not entry.spells[spellID] then
+                    entry.spells[spellID] = true
+                    addedAny = true
+                    NotifyNewSpell(singleCanonicalID, spellID)
                 end
+            else
+                pendingNpcSpells[singleCanonicalID] = pendingNpcSpells[singleCanonicalID] or { spells = {}, time = GetTime() }
+                pendingNpcSpells[singleCanonicalID].spells[spellID] = true
+                pendingNpcSpells[singleCanonicalID].time = GetTime()
             end
+        elseif debugMode then
+            local info = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
+            print(string.format(
+                "|cffffaa00[MobC Debug]|r Blocked likely stray-mob debuff %d (%s) from solo npcID %d",
+                spellID,
+                (info and info.name) or "?",
+                singleCanonicalID
+            ))
         end
     end
 
@@ -1036,16 +1171,25 @@ end
 --
 -- Open-world back-to-back pulls can be merged by Blizzard into the SAME sessionID, so we track
 -- per-spell totalAmount & row-count deltas rather than skipping whenever sessionID is unchanged.
-local function HarvestDamageMeterSpells(foughtNpcs, allowRetry)
+local function HarvestDamageMeterSpells(foughtNpcs, allowRetry, seq, hasUnknownSource)
     if inCombat then
         return
     end
+    if seq and pendingHarvest and pendingHarvest.seq ~= seq then
+        return
+    end
     if not C_DamageMeter or not Enum or not Enum.DamageMeterSessionType or not Enum.DamageMeterType then
+        if pendingHarvest and pendingHarvest.seq == seq then
+            pendingHarvest = nil
+        end
         return
     end
 
     local pGUID = SafeUnitGUID("player")
     if not pGUID then
+        if pendingHarvest and pendingHarvest.seq == seq then
+            pendingHarvest = nil
+        end
         return
     end
 
@@ -1057,6 +1201,9 @@ local function HarvestDamageMeterSpells(foughtNpcs, allowRetry)
         pGUID
     )
     if not ok or not src or not src.combatSpells or #src.combatSpells == 0 then
+        if pendingHarvest and pendingHarvest.seq == seq then
+            pendingHarvest = nil
+        end
         return
     end
 
@@ -1081,10 +1228,18 @@ local function HarvestDamageMeterSpells(foughtNpcs, allowRetry)
     if isSameSession and not anyDamageDelta then
         if allowRetry then
             C_Timer.After(0.5, function()
-                HarvestDamageMeterSpells(foughtNpcs, false)
+                if pendingHarvest and pendingHarvest.seq == seq then
+                    HarvestDamageMeterSpells(foughtNpcs, false, seq, hasUnknownSource)
+                end
             end)
+        elseif pendingHarvest and pendingHarvest.seq == seq then
+            pendingHarvest = nil
         end
         return
+    end
+
+    if pendingHarvest and pendingHarvest.seq == seq then
+        pendingHarvest = nil
     end
 
     lastProcessedDMState = {
@@ -1166,14 +1321,21 @@ local function HarvestDamageMeterSpells(foughtNpcs, allowRetry)
                 local targetNpcIDs = creatureNameMatchesBySpell[spellID] or {}
 
                 -- When creatureName is blank:
-                --   1. If a single enemy type was fought, attribute directly.
-                --   2. On a mixed pull, match against curated abilities in Lore/Zones/*.lua:
+                --   1. If a single enemy type was fought (and no unharvested unknown-source pull
+                --      merged into this segment), attribute directly unless curated lore indicates
+                --      the spell belongs to another nearby/sub-zone creature rather than this one.
+                --   2. On a mixed pull (or merged unknown-source pull), match against curated
+                --      abilities in Lore/Zones/*.lua:
                 --      - Exactly 1 fought mob has the ability -> attribute unambiguously.
                 --      - Multiple fought mobs share the ability AND C_DamageMeter recorded at least
                 --        that many new rows for the spell in this fight -> credit all matching mobs.
                 if #targetNpcIDs == 0 then
-                    if npcCount == 1 then
-                        table.insert(targetNpcIDs, singleNpcID)
+                    if npcCount == 1 and not hasUnknownSource then
+                        if not IsSpellLikelyFromAnotherNearbyMob(singleNpcID, spellID) then
+                            table.insert(targetNpcIDs, singleNpcID)
+                        elseif debugMode then
+                            print(string.format("|cffffaa00[MobC Debug]|r Blocked likely stray-mob spell %d (%s) from solo npcID %d", spellID, spellInfo.name, singleNpcID))
+                        end
                     elseif NS.LoreEngine and NS.LoreEngine.FindMatchingNamedAbility then
                         local loreMatches = {}
                         for cid, _ in pairs(canonicalFought) do
@@ -2121,6 +2283,13 @@ local function OnUnitSpellCast(event, unitTarget, _, spellID)
     local guid = SafeVal(rawGUID)
     local npcID = SafeParseCreatureGUID(guid)
 
+    -- Even when Midnight hides the spellID behind a Secret Value, still observe the casting
+    -- enemy so ranged casters engaged with the player/group are recorded in combatSessionNpcIDs
+    -- and cannot have their C_DamageMeter damage misattributed to another killed mob.
+    if npcID and SafeVal(UnitCanAttack("player", unitTarget)) == true then
+        ObserveUnit(unitTarget)
+    end
+
     if debugMode then
         local castSecretFlag = "n/a"
         if C_Secrets and C_Secrets.ShouldUnitSpellCastingBeSecret then
@@ -2557,6 +2726,7 @@ frame:RegisterEvent("PLAYER_FOCUS_CHANGED")
 frame:RegisterEvent("PLAYER_SOFT_ENEMY_CHANGED")
 frame:RegisterEvent("UPDATE_MOUSEOVER_UNIT")
 frame:RegisterEvent("NAME_PLATE_UNIT_ADDED")
+frame:RegisterEvent("NAME_PLATE_UNIT_REMOVED")
 frame:RegisterEvent("UNIT_HEALTH")
 frame:RegisterEvent("UNIT_FLAGS")
 frame:RegisterEvent("UNIT_THREAT_LIST_UPDATE")
@@ -2586,8 +2756,38 @@ frame:SetScript("OnEvent", function(_, event, arg1, arg2, arg3)
     if event == "PLAYER_REGEN_DISABLED" then
         SnapshotPreCombatPlayerDebuffs()
         inCombat = true
-        combatSessionNpcIDs = {}
         lastPlayerActionTime = GetTime()
+
+        -- Preserve any mobs engaged moments before PLAYER_REGEN_DISABLED (e.g. a threat/target
+        -- tick arriving just before combat flips) and carry over any previous combat segment whose
+        -- post-combat C_DamageMeter harvest was preempted by rapidly re-entering combat.
+        local carriedNpcIDs = {}
+        local carriedUnknown = false
+        local now = GetTime()
+
+        for _, eng in pairs(engagedGUIDs) do
+            if eng and eng.npcID and (now - (eng.time or 0)) < 2 then
+                carriedNpcIDs[eng.npcID] = true
+            end
+        end
+
+        if pendingHarvest then
+            local hadKnown = false
+            if type(pendingHarvest.foughtNpcs) == "table" then
+                for id, _ in pairs(pendingHarvest.foughtNpcs) do
+                    carriedNpcIDs[id] = true
+                    hadKnown = true
+                end
+            end
+            if pendingHarvest.hasUnknownSource or not hadKnown then
+                carriedUnknown = true
+            end
+            pendingHarvest = nil
+            harvestSeq = harvestSeq + 1
+        end
+
+        combatSessionNpcIDs = carriedNpcIDs
+        combatSessionHasUnknownSource = carriedUnknown
         ScanActiveUnits()
         return
     end
@@ -2598,10 +2798,24 @@ frame:SetScript("OnEvent", function(_, event, arg1, arg2, arg3)
         -- Snapshot fought enemies before the 0.3s delay so re-entering combat cannot corrupt
         -- the set while waiting for C_DamageMeter to finalize and un-secret the segment.
         local foughtSnapshot = combatSessionNpcIDs
+        local unknownSourceSnapshot = combatSessionHasUnknownSource
         combatSessionNpcIDs = {}
+        combatSessionHasUnknownSource = false
+
+        harvestSeq = harvestSeq + 1
+        local mySeq = harvestSeq
+        pendingHarvest = {
+            seq = mySeq,
+            foughtNpcs = foughtSnapshot,
+            hasUnknownSource = unknownSourceSnapshot,
+        }
+
         C_Timer.After(0.3, function()
-            HarvestDamageMeterSpells(foughtSnapshot, true)
-            ScanPostCombatPlayerDebuffs(foughtSnapshot)
+            if not pendingHarvest or pendingHarvest.seq ~= mySeq then
+                return
+            end
+            HarvestDamageMeterSpells(foughtSnapshot, true, mySeq, unknownSourceSnapshot)
+            ScanPostCombatPlayerDebuffs(foughtSnapshot, unknownSourceSnapshot)
         end)
         return
     end
@@ -2626,9 +2840,25 @@ frame:SetScript("OnEvent", function(_, event, arg1, arg2, arg3)
         return
     end
 
-    if event == "NAME_PLATE_UNIT_ADDED" or event == "UNIT_HEALTH" or event == "UNIT_FLAGS"
-        or event == "UNIT_THREAT_LIST_UPDATE" or event == "UNIT_THREAT_SITUATION_UPDATE"
-        or event == "UNIT_TARGET" then
+    if event == "UNIT_THREAT_SITUATION_UPDATE" then
+        -- UNIT_THREAT_SITUATION_UPDATE fires with unitTarget == "player" (or "pet"/nil) when
+        -- the player gains or loses threat on an enemy; sweep active units/nameplates so newly
+        -- aggroed mid-fight mobs are immediately recorded in combatSessionNpcIDs.
+        if NS.IsSafe(arg1) and arg1 ~= "player" and arg1 ~= "pet" then
+            ObserveUnit(arg1)
+        else
+            local now = GetTime()
+            if (now - lastThreatScanTime) >= 0.25 then
+                lastThreatScanTime = now
+                ScanActiveUnits()
+            end
+        end
+        return
+    end
+
+    if event == "NAME_PLATE_UNIT_ADDED" or event == "NAME_PLATE_UNIT_REMOVED"
+        or event == "UNIT_HEALTH" or event == "UNIT_FLAGS"
+        or event == "UNIT_THREAT_LIST_UPDATE" or event == "UNIT_TARGET" then
         if NS.IsSafe(arg1) then
             ObserveUnit(arg1)
         end

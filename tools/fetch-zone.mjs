@@ -171,6 +171,77 @@ async function fetchCategoryMembers(categoryName) {
     return titles;
 }
 
+async function searchZoneCritters(zoneName) {
+    const cleanZone = String(zoneName || "").trim();
+    if (!cleanZone) return [];
+
+    const titles = [];
+    let sroffset = null;
+
+    do {
+        const params = {
+            list: "search",
+            srsearch: `incategory:"Critters" "${cleanZone}"`,
+            srnamespace: "0",
+            srlimit: "500",
+        };
+        if (sroffset != null) {
+            params.sroffset = String(sroffset);
+        }
+        const data = await apiQuery(params);
+        const hits = data?.query?.search || [];
+        for (const h of hits) {
+            if (h.title) titles.push(h.title);
+        }
+        sroffset = data?.continue?.sroffset ?? null;
+        if (sroffset != null) {
+            await sleep(BATCH_DELAY_MS);
+        }
+    } while (sroffset != null);
+
+    return titles;
+}
+
+function escapeRegex(str) {
+    return String(str || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function locationMentionsZone(location, zoneLabel) {
+    if (!location || !zoneLabel) return false;
+    const loc = String(location);
+    const base = normalizeZoneLabel(zoneLabel);
+    const stripped = base.replace(/^the\s+/i, "").trim();
+    const candidates = stripped && stripped.toLowerCase() !== base.toLowerCase()
+        ? [base, stripped]
+        : [base];
+    for (const c of candidates) {
+        if (!c) continue;
+        const re = new RegExp(`(^|[^a-z0-9])${escapeRegex(c)}($|[^a-z0-9])`, "i");
+        if (re.test(loc)) return true;
+    }
+    return false;
+}
+
+/**
+ * Returns true when a multi-zone critter's infobox location lists multiple separate
+ * zones (e.g. "Ahn'Qiraj, Blade's Edge Mountains, ..., Hellfire Peninsula, ..."),
+ * which would spoil unvisited regions if written verbatim into facts/zone.
+ */
+function isMultiZoneCritterLocation(location, zoneLabel) {
+    if (!location) return false;
+    const raw = String(location).trim();
+    if (raw.includes(";")) return true;
+    const parts = raw
+        .split(",")
+        .map((p) => p.trim())
+        .filter(Boolean);
+    if (parts.length >= 3) return true;
+    if (parts.length === 2) {
+        return !locationMentionsZone(parts[1], zoneLabel);
+    }
+    return false;
+}
+
 async function resolveZoneCategories(opts) {
     if (opts.category) {
         const cleanCat = opts.category.replace(/^Category:/i, "").trim();
@@ -179,6 +250,7 @@ async function resolveZoneCategories(opts) {
             zoneLabel: normalizeZoneLabel(cleanCat),
             usedCategories: [cleanCat],
             titles: members,
+            critterSearchOnlyTitles: new Set(),
         };
     }
 
@@ -199,6 +271,7 @@ async function resolveZoneCategories(opts) {
     const usedCategories = [];
     const allTitles = [];
     const seenTitles = new Set();
+    const critterSearchOnlyTitles = new Set();
 
     // Find primary "<Zone> mobs" category
     let matchedBase = null;
@@ -232,12 +305,30 @@ async function resolveZoneCategories(opts) {
                 }
             }
         }
+
+        // Also search Category:Critters for widespread multi-zone critters (e.g. "Scorpid (critter)")
+        // that list this zone in {{Npcbox}} |location= without belonging to a per-zone wiki category.
+        const searchTerm = normalizeZoneLabel(matchedBase).replace(/^the\s+/i, "").trim();
+        const searchHits = await searchZoneCritters(searchTerm);
+        let addedFromSearch = 0;
+        for (const t of searchHits) {
+            if (!seenTitles.has(t)) {
+                seenTitles.add(t);
+                allTitles.push(t);
+                critterSearchOnlyTitles.add(t);
+                addedFromSearch++;
+            }
+        }
+        if (addedFromSearch > 0) {
+            usedCategories.push(`Critters (location match)`);
+        }
     }
 
     return {
         zoneLabel: normalizeZoneLabel(matchedBase || opts.zone),
         usedCategories,
         titles: allTitles,
+        critterSearchOnlyTitles,
     };
 }
 
@@ -299,7 +390,12 @@ async function fetchPagesBatch(titles) {
 
 async function main() {
     const opts = parseArgs(process.argv.slice(2));
-    const { zoneLabel, usedCategories, titles } = await resolveZoneCategories(opts);
+    const {
+        zoneLabel,
+        usedCategories,
+        titles,
+        critterSearchOnlyTitles,
+    } = await resolveZoneCategories(opts);
 
     if (titles.length === 0) {
         console.error(
@@ -318,7 +414,22 @@ async function main() {
         `Fetching ${titles.length} articles from ${usedCategories.map((c) => `Category:${c}`).join(" + ")}...`
     );
 
-    const { pagesByFinalTitle } = await fetchPagesBatch(titles);
+    const { pagesByFinalTitle, requestToFinal } = await fetchPagesBatch(titles);
+
+    // Identify pages that were discovered ONLY via the broad Category:Critters search
+    // (not from Category:<Zone> mobs or Category:<Zone> critters), accounting for redirects.
+    const primaryFinalTitles = new Set();
+    const critterSearchFinalTitles = new Set();
+    for (const [reqTitle, finalTitle] of requestToFinal.entries()) {
+        if (critterSearchOnlyTitles.has(reqTitle)) {
+            critterSearchFinalTitles.add(finalTitle);
+        } else {
+            primaryFinalTitles.add(finalTitle);
+        }
+    }
+    const critterOnlyFinalTitles = new Set(
+        Array.from(critterSearchFinalTitles).filter((t) => !primaryFinalTitles.has(t))
+    );
 
     const stats = {
         mobsAdded: [],
@@ -326,6 +437,7 @@ async function main() {
         mobsSkippedExisting: [],
         mobsSkippedNoId: [],
         mobsSkippedRemoved: [],
+        mobsSkippedOtherZone: [],
         speciesAdded: [],
         speciesUpdated: [],
         speciesAliased: [],
@@ -350,6 +462,20 @@ async function main() {
             includeTrivia: opts.includeTrivia,
             includeAllSections: opts.includeAllSections,
         });
+
+        const isFromCritterSearch = critterOnlyFinalTitles.has(page.title);
+        if (isFromCritterSearch) {
+            // Only keep Category:Critters search hits whose {{Npcbox}} |location= actually lists this zone.
+            if (!parsed.hasNpcBox || !locationMentionsZone(parsed.location, zoneLabel)) {
+                stats.mobsSkippedOtherZone.push(page.title);
+                continue;
+            }
+            // Strip multi-zone Location/zone fields on widespread critters so unvisited regions are never spoiled.
+            if (isMultiZoneCritterLocation(parsed.location, zoneLabel)) {
+                parsed.location = null;
+                parsed.facts = parsed.facts.filter(([label]) => label !== "Location");
+            }
+        }
 
         if (!parsed.npcID && !parsed.hasNpcBox) {
             stats.mobsSkippedNoId.push(page.title);
@@ -548,6 +674,7 @@ async function main() {
         dump("Mobs already existed", stats.mobsSkippedExisting);
         dump("Skipped (non-NPC)", stats.mobsSkippedNoId);
         dump("Skipped (removed/ptr)", stats.mobsSkippedRemoved);
+        dump("Skipped (critter not in zone)", stats.mobsSkippedOtherZone);
         dump("Species added", stats.speciesAdded);
         dump("Species updated", stats.speciesUpdated);
         dump("Species aliased", stats.speciesAliased);
