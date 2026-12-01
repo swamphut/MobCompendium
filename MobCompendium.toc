@@ -24,6 +24,7 @@ UI\RightColumn.lua
 UI\Details.lua
 UI\FilterBar.lua
 UI\List.lua
+UI\Accolades.lua
 UI\Main.lua
 UI\MinimapButton.lua
 UI\Toast.lua

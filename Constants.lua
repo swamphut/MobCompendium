@@ -28,7 +28,11 @@ function NS.RegisterSlashCommand(def)
     })
 end
 
--- Tab identifiers used to split open-world field records from instanced archives.
+-- Primary bottom-edge view tabs switching between the 3-column Compendium and Accolades.
+NS.VIEW_COMPENDIUM = "compendium"
+NS.VIEW_ACCOLADES = "accolades"
+
+-- Left-edge bookmark tabs splitting open-world field records from instanced archives.
 NS.TAB_OPEN_WORLD = "openworld"
 NS.TAB_INSTANCES = "instances"
 

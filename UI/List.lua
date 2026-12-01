@@ -165,6 +165,14 @@ function NS.UI.List.Init(mainFrame)
         insets = { left = 4, right = 4, top = 4, bottom = 4 }
     })
     listBgFrame:SetBackdropColor(0.25, 0.25, 0.25, 1)
+    listBgFrame:SetScript("OnHide", function()
+        if searchMenu then
+            searchMenu:Hide()
+        end
+        if searchBox then
+            searchBox:ClearFocus()
+        end
+    end)
 
     searchBox = CreateFrame("EditBox", nil, listBgFrame, "InputBoxTemplate")
     searchBox:SetSize(235, 30)

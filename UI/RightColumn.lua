@@ -23,75 +23,32 @@ local function UpdateSideTabVisuals()
 
     for tabKey, btn in pairs(sideTabs) do
         local isActive = (tabKey == activeSideTab)
-        if isActive then
-            btn:SetBackdropColor(0.22, 0.18, 0.12, 1)
-            btn:SetBackdropBorderColor(1, 0.82, 0, 1)
-            btn.accent:Show()
-            btn.icon:SetDesaturated(false)
-            btn.icon:SetVertexColor(1, 1, 1)
-            btn:SetFrameLevel(rightPanel:GetFrameLevel() + 5)
-        else
-            btn:SetBackdropColor(0.1, 0.1, 0.12, 0.92)
-            btn:SetBackdropBorderColor(0.45, 0.45, 0.5, 0.85)
-            btn.accent:Hide()
-            btn.icon:SetDesaturated(true)
-            btn.icon:SetVertexColor(0.75, 0.75, 0.8)
-            btn:SetFrameLevel(rightPanel:GetFrameLevel() + 1)
+        if NS.UI.StyleBookmarkTab then
+            NS.UI.StyleBookmarkTab(btn, isActive)
         end
     end
 end
 
--- Vertical bookmark tabs attached to the right outer edge of the main window,
--- matching the dark-and-gold field-journal styling of the bottom Open World / Instances tabs.
-local function CreateSideTab(mainFrame, tabKey, tooltipTitle, tooltipDesc, iconPath, anchorAbove)
-    local btn = CreateFrame("Button", nil, mainFrame, "BackdropTemplate")
-    btn:SetSize(42, 46)
-    if anchorAbove then
-        btn:SetPoint("TOPLEFT", anchorAbove, "BOTTOMLEFT", 0, -6)
-    else
-        btn:SetPoint("TOPLEFT", mainFrame, "TOPRIGHT", -3, -40)
-    end
-
-    btn:SetBackdrop({
-        bgFile = "Interface\\DialogFrame\\UI-DialogBox-Background",
-        edgeFile = "Interface\\DialogFrame\\UI-DialogBox-Border",
-        tile = true, tileSize = 32, edgeSize = 10,
-        insets = { left = 3, right = 3, top = 3, bottom = 3 }
+-- Vertical SpellBook-style wood-and-brass bookmark tabs attached to the right outer edge
+-- of the window, mirroring the left-edge Open World / Instanced Archives bookmark tabs.
+local function CreateSideTab(tabsParent, anchorFrame, tabKey, tooltipTitle, tooltipDesc, iconPath, anchorAbove)
+    local btn = NS.UI.CreateBookmarkTab({
+        parent = tabsParent,
+        anchorFrame = anchorFrame,
+        anchorAbove = anchorAbove,
+        side = "RIGHT",
+        offsetY = -52,
+        iconPath = iconPath,
+        texCoord = { 0.08, 0.92, 0.08, 0.92 },
+        tooltipTitle = tooltipTitle,
+        tooltipDesc = tooltipDesc,
+        onClick = function()
+            if activeSideTab ~= tabKey then
+                PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
+                NS.UI.RightColumn.SetActiveTab(tabKey)
+            end
+        end,
     })
-
-    btn.accent = btn:CreateTexture(nil, "OVERLAY")
-    btn.accent:SetWidth(2)
-    btn.accent:SetPoint("TOPLEFT", btn, "TOPLEFT", 4, -6)
-    btn.accent:SetPoint("BOTTOMLEFT", btn, "BOTTOMLEFT", 4, 6)
-    btn.accent:SetColorTexture(1, 0.82, 0, 0.95)
-
-    btn.icon = btn:CreateTexture(nil, "ARTWORK")
-    btn.icon:SetSize(24, 24)
-    btn.icon:SetPoint("CENTER", btn, "CENTER", 1, 0)
-    btn.icon:SetTexture(iconPath)
-    btn.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
-
-    btn.highlight = btn:CreateTexture(nil, "HIGHLIGHT")
-    btn.highlight:SetAllPoints(btn)
-    btn.highlight:SetColorTexture(1, 1, 1, 0.1)
-
-    btn:SetScript("OnEnter", function(self)
-        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-        GameTooltip:SetText(tooltipTitle, 1, 0.82, 0)
-        GameTooltip:AddLine(tooltipDesc, 0.85, 0.85, 0.85, true)
-        GameTooltip:Show()
-    end)
-
-    btn:SetScript("OnLeave", function()
-        GameTooltip:Hide()
-    end)
-
-    btn:SetScript("OnClick", function()
-        if activeSideTab ~= tabKey then
-            PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
-            NS.UI.RightColumn.SetActiveTab(tabKey)
-        end
-    end)
 
     sideTabs[tabKey] = btn
     return btn
@@ -110,7 +67,7 @@ function NS.UI.RightColumn.GetActiveTab()
 end
 
 -- Hosts two swappable views inside the third column: Field Lore (default) and Known Loot / Abilities.
-function NS.UI.RightColumn.Init(mainFrame)
+function NS.UI.RightColumn.Init(mainFrame, tabsParent)
     rightPanel = CreateFrame("Frame", nil, mainFrame, "BackdropTemplate")
     rightPanel:SetPoint("TOPRIGHT", mainFrame, "TOPRIGHT", -4, -22)
     rightPanel:SetPoint("BOTTOMRIGHT", mainFrame, "BOTTOMRIGHT", -4, 45)
@@ -161,7 +118,9 @@ function NS.UI.RightColumn.Init(mainFrame)
     end
 
     -- Vertical bookmark tabs along the right border of the window.
+    local sideTabParent = tabsParent or mainFrame
     local loreTab = CreateSideTab(
+        sideTabParent,
         mainFrame,
         TAB_LORE,
         "Field Lore",
@@ -170,6 +129,7 @@ function NS.UI.RightColumn.Init(mainFrame)
         nil
     )
     CreateSideTab(
+        sideTabParent,
         mainFrame,
         TAB_LOOT_SPELLS,
         "Loot & Abilities",
