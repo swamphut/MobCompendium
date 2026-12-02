@@ -391,13 +391,13 @@ NS.RegisterSpecies("windsteed", {
 -- === END: windsteed ===
 
 -- === ENTRY: wolf ===
--- generated: 7ffe8a10f586
+-- generated: 90c1d3c931f9
 NS.RegisterSpecies("wolf", {
     kind = "species",
     title = "Wolf",
     subtitle = "Species",
     source = "Wolf",
-    aliases = { "dire_wolf" },
+    aliases = { "dire_wolf", "timber_wolf" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "wolf" },
     facts = {},
@@ -1158,3 +1158,433 @@ NS.RegisterSpecies("wyrmtongue", {
     },
 })
 -- === END: wyrmtongue ===
+
+-- === ENTRY: water_revenant ===
+-- generated: 4d3207f98444
+NS.RegisterSpecies("water_revenant", {
+    kind = "species",
+    title = "Water revenant",
+    subtitle = "Species",
+    source = "Water revenant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "water revenant" },
+    facts = {
+        { "Faction", "Neptulon's forces, Primalists, Independent, Formerly:, Old Gods' forces" },
+    },
+    summary = [=[Water revenants are elemental revenants based around the element of water.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ancient Water Spirit",
+        },
+        {
+            name = "Fiend of Water",
+        },
+        {
+            name = "Primalbound Water Spirit",
+        },
+        {
+            name = "Revenant of Neptulon",
+        },
+        {
+            name = "Scalding Water Lord",
+        },
+        {
+            name = "Swirling Water Revenant",
+        },
+        {
+            name = "Tides of Longing",
+        },
+        {
+            name = "Water Revenant",
+        },
+        {
+            name = "Water Terror",
+        },
+        {
+            name = "Watery Lord",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Aquanos
+                - Aquarian
+                - Gargoral the Water Lord
+                - Ichoron
+                - Lord Hydronis
+                - Monsoo, The Boiling Rage
+                - Waterpots
+            ]=],
+        },
+    },
+})
+-- === END: water_revenant ===
+
+-- === ENTRY: wildkin ===
+-- generated: 9b606b099aa8
+NS.RegisterSpecies("wildkin", {
+    kind = "species",
+    title = "Wildkin",
+    subtitle = "Species",
+    source = "Wildkin",
+    aliases = { "owlkin", "owlbeast" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wildkin" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        The wildkin are serene, powerful creatures, believed by the night elves and tauren to have been created by the moon goddess Elune to protect her sacred places. They look like a cross between a bear and a horned owl, which explains both their wisdom and ferocity. Wildkin have long been allies of the night elves, helping to protect their sacred sites. Though they are thoughtful creatures, wildkin harbor a particular hatred for the Burning Legion and the Scourge, recognizing the danger they pose. While wildkin are not naturally hostile to the other denizens of Azeroth, some who have been corrupted or otherwise manipulated have become aggressive, lashing out at travelers and even their night elf allies.
+
+        The wildkin also go by many other names — moonkin, owlbear, owlbeast, ravenbear and owlkin, to name a few. These gentle giants possess a natural energy described by an academic of the Kirin Tor to be druidic and similar to that of the night elves. Wildkin feathers appear to contain traces of magical qualities. These powers don't seem to be wielded by the creatures, they are simply inherent to the species--part of their very essence. Wherever they are found in the world, they are protecting something of importance, as they reportedly were entrusted to do long ago by Elune. But if Elune's influence over them wanes or is cut off, the creatures can become dangerous and destructive.
+
+        Wildkin lay eggs and, although they can't use their wings to fly, they can use them to make their fall slower.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture and behavior",
+            text = [=[
+                Wildkin have their own language which possibly has many dialects and, although they are, in fact, capable of speaking Common, not all of them do. They make nests for their eggs and live in small societies. It's not uncommon for them to sleep inside caves or hollowed-out trees, and some of their settlements have a fireplace in the middle which they use for heating and cooking. They commonly use torches too. They also have been observed to make effigies of themselves to mark the beginning of their territory and, occasionally, organize rituals with varied purposes.
+
+                They commonly have leaders of which there is usually only one per community. How or why one wildkin becomes the leader is not known. These leaders have an organizational purpose in their communities and often organize the invasion or defense of some territory during conflicts with other races.
+
+                Moonkin children are taught dancing, enjoy moonberries and can use Moonfire from a very young age.
+
+                It is unknown if they can read, but a book was found among the possessions of the Blackfeather chieftain, Cukkaw, in a cave in Stormtorn Foothills in Stormheim.
+
+                They collect the feathers of their fallen kind onto a funeral pyre, which they burned with a special torch holding Elune's fire. They believe that, once laid to rest, their spirits will return to Elune.
+
+                The wildkin can be seen using simple weapons and tools such as spears, hammers, knives, and rope. They understand and are able to use symbols and effigies with ritualistic or territorial purposes, which they commonly construct using wood, stone, rope, and bone or draw using a white paint of unknown origins, one commonly found symbol made with this white paint is their paws or feet.
+            ]=],
+        },
+        {
+            title = "Breeds",
+            text = [=[
+                Besides the regular wildkin, there are other breeds that can be found throughout Azeroth. Sometimes the word "wildkin" is used to refer to all of these breeds:
+            ]=],
+        },
+        {
+            title = "Owlbear",
+            text = [=[
+                Owlbears are lumbering, misshapen creatures, beloved by the night elf druids and treants alike. They are benevolent by nature, but fearsome when roused or angered. Though they stay away from populated areas, they are often found in the serene glades of Mount Hyjal. Several of them were part of the Primal Guardians group on Moonglade Isle during the Third War.
+
+                Owlbears can be found in Darkshore and the Hinterlands.
+            ]=],
+        },
+        {
+            title = "Owlbeast",
+            text = [=[
+                Owlbeasts are wildkin found in Winterspring, the Hillsbrad Foothills and Val'sharah. Nils Beerot calls them "soulless, feathered monstrosities sent from the darkest depths of the Twisting Nether to prey upon the weak". Some of the owlbeasts in Winterspring are referred to as "moontouched", but what exactly this means is unclear.
+
+                They were charged by Elune to protect her places of importance and sacred places.
+
+                When cut from the light of Elune, they may turn aggressive.
+            ]=],
+        },
+        {
+            title = "Owlkin",
+            text = [=[
+                Owlkin are found on Azuremyst Isle. This specific breed is not normally hostile to other humanoids. However, the draenei ship The Exodar recently crashed nearby, and the radiation from the power crystals of the ship has caused some of the Nestlewood Owlkin to become Mutated Owlkin. The owlkin have also absconded with some of the draenei's spare parts which were scattered about the area. Recently, some draenei have been inoculating as many of the unaffected owlkin as they can, hoping to protect the innocent creatures. Unfortunately, for the Mutated Owlkin it is too late.
+            ]=],
+        },
+        {
+            title = "Moonkin",
+            text = [=[
+                Moonkin are blessed by Elune and spread nature's grace wherever they travel. Native to night elf areas in northern Kalimdor, such as Darkshore, these large, flightless, sapient, and bipedal creatures have the size of an upright walking bear, but with bird-like features such as a beak, feathers, and flightless wings. They also drop eggs of various sorts. The distinct roar of the moonkin is one of the most terrifying sounds in nature. A group of them also lives in Verdant Wilds. Some of them are also present in the Emerald Dream and appear to revere Q'onzu.
+
+                Most notably, balance druids, druids who wield and balance the power of the sun and moon, can take the form of a moonkin.
+            ]=],
+        },
+        {
+            title = "Ravenbear",
+            text = [=[
+                Ravenbears are black-feathered wildkin found at Blackbeak Overlook and the Stormtorn Foothills in Stormheim.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                The wildkin are likely inspired by the owlbear, a magical half-avian, half-ursine beast in Dungeons & Dragons that was in turn based upon a plastic toy from Hong Kong. The pet description for Ragepeep references this by saying "Part owl, part bear... and part stag, which handily avoids potential lawsuits."
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: night elf, scholar, Priestess of Elune (Winterspring), Elune, Guardians of the Altar
+            -- zones = { "" },
+            text = [=[
+                Some night elf scholars and priests claim that wildkin are the creation of the Moon Goddess Elune, who created them to guard all of her sacred places. They claim that Elune created the first wildkin in the early days of the world to serve as guardians to a powerful gem through which she channeled her infinite wisdom and could communicate with her priestesses. But now, many years later, the wildkin have grown more feral, and without the guidance of the goddess, they are confused. They wander without purpose, though many find their way back to the sacred areas that they once were sworn to protect.
+            ]=],
+        },
+        {
+            title = "Third War",
+            -- Mentioned: Third War, regular, enraged, berserk, Watchers, Ancient Watcher (Warcraft III)
+            -- zones = { "" },
+            text = [=[
+                During the time of the Third War, besides regular wildkin, enraged and berserk wildkin could also be found in the wilds, stronger and more resilient than their brethren. Some intelligent wildkin also served among the night elf Watchers. Eastern Kingdoms wildkin were also exhibited at Stratholme's zoo.
+
+                A group of wildkin located in Azshara went mad after Illidan and his naga ravaged through the area. Maiev encountered them as well and ordered her Watchers to put them out of their misery.
+
+                In Dustwallow Marsh, the wildkin led by Bloodbeak the Berserker destroyed an orc village. The orc blademaster Samuro, in turn, killed them all.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Hinterlands, Revantusk trolls, Huntsman Markhor, Horde, adventurer, Hunt the Savages
+            -- zones = { "" },
+            text = [=[
+                Among the more ornery of the wildlife of the Hinterlands were the savage owlbeasts. After many Revantusk trolls were killed, Huntsman Markhor tasked an Horde adventurer to reduce their numbers.
+
+                In Winterspring, Trull Failbane sought to find what the Owl Wing wildkin were guarding. Jadrag the Slicer was also sent to find relics at Owl Wing Thicket but was overwhelmed by the wildkin, and later tasked adventurers to deal with them. At some point, several dwarves had set up camp at Dun Mandarr but would be overrun by the wildkin.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Exodar, Azuremyst Isles, Moonwing wildkin, Silvermyst Isle, night elf, radiation
+            -- zones = { "" },
+            text = [=[
+                After the Exodar crashed on Azuremyst Isles, its crystals corrupted the Moonwing wildkin of Silvermyst Isle. Once friendly to the local night elf family and living together in harmony, the radiation from the draenei crystals drove them mad. They also began to worship Hauteur, a crazed fire elemental, who ordered them to regularly build effigies and burn them in his honor. Among the Nestlewood wildkin on the isle, the mutated ones were put down by the draenei while the unaffected ones were made immune.
+
+                The Oomooroo wildkin also attacked their former allies, the Stillpine tribe, and took over their hold with the help of a beast known as The Kurken. Through some digging, an adventurer found a Blood Crystal stationed deep in the cave as the source of their corruption. After Chieftain Oomooroo was killed, Stillpine the Younger sent an attack squad to wipe out the corrupted wildkin.
+
+                On Bloodmyst Isle, the Ragefeather wildkin where also affected after the Royal Blue Flutterers helped spread the corruption even further.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, Moontouched wildkin, Darkshore, Aroom, The Last Wildkin, Moontouched Den
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm, all the Moontouched wildkin in Darkshore perished, except Aroom, with their ghosts hunting the Moontouched Den. With the help of the adventurer, Aroom chose to burn the remains of his tribe with the Elune's Torch recovered from Horoo the Flamekeeper. After he finally laid his tribe to rest, Aroom went to join Malfurion Stormrage.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Brood of Nithogg, Blackfeather, Stormheim, Cukkaw, storm dragon
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion, the Brood of Nithogg attacked the Blackfeather wildkin in Stormheim. Their leader, Cukkaw, tried to appease the storm dragons with the help of an adventurer. At the Blackfeather Altar, they performed a ritual and were able to summon Nithogg. Unfortunately, the latter wasn't impressed and killed the chieftain, leaving his tribe leaderless.
+
+                In Val'sharah, the Lostlight wildkin were so connected to Elune that they became aggressive in her absence. Several dryads were sent to calm the owlbeasts, but never returned after they have been turned into Undulating Boneslimes. Their presumed leader, Boneflux, was the one holding Remulos captive in his lair in the Undergorge, until the adventurer and Guviena Bladesong came to free him.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Battle for Stromgarde, Ragebeak wildkin, Hatchet Ridge, Alliance, Arathi Highlands
+            -- zones = { "" },
+            text = [=[
+                During the Battle for Stromgarde, the Ragebeak wildkin emerged at Hatchet Ridge when the Alliance advanced in the Arathi Highlands.
+            ]=],
+        },
+    },
+})
+-- === END: wildkin ===
+
+-- === ENTRY: wildhammer_dwarf ===
+-- generated: eb912fd9349c
+NS.RegisterSpecies("wildhammer_dwarf", {
+    kind = "species",
+    title = "Wildhammer dwarf",
+    subtitle = "Species",
+    source = "Wildhammer dwarf",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wildhammer dwarf" },
+    facts = {
+        { "Faction", "Wildhammer clan, Ironforge, Explorer's League, Alliance, Independent, Argent Dawn, Earthen Ring, Twilight's Hammer (Old Gods' forces), Primalists, Timewalkers" },
+    },
+    summary = [=[
+        Wildhammer dwarves are a type of dwarf currently centered mainly in the Hinterlands and the Twilight Highlands; although many others can be found in Kalimdor and Outland as well.
+
+        The Wildhammer dwarves are renowned for their close bond with gryphons, they treat these animals as equals in battle instead of pets, leading to numerous successes in the Second and Third Wars. They also value nature and have close ties to shamanism. The bulk of their people are led by the eponymous Wildhammer clan. The ancient fortress of Grim Batol was once a massive Wildhammer dwarf city, though it was lost following the War of the Three Hammers.
+
+        They are also referred to as wild dwarves, feral dwarves, Aerie dwarves and may also be known as mountain dwarves.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Region",
+            text = [=[
+                The Wildhammer dwarves are a diverse race of dwarves composed of many familiar clans. Thus, they have many holdings that each individual clan claims as their home, but not a specific capital. The Hinterlands Wildhammer clan for example, hails from Aerie Peak in the Hinterlands of Lordaeron, a region as yet untouched by the Scourge. Since Aerie Peak was where High Thane Khardros Wildhammer led his Wildhammers to settle after the War of the Three Hammers, it is a prominent and respected Wildhammer city. Many Wildhammer clans also hail from the Twilight Highlands (formerly the Highlands), the original land where their former capital, Grim Batol, was established.
+            ]=],
+        },
+        {
+            title = "Appearance and equipment",
+            text = [=[
+                Wildhammer dwarves are taller, leaner, and wilder than their earthier Ironforge cousins. Wildhammers are similar in appearance to Ironforge dwarves, though they have different skin tones in comparison to their cousins. Where the Ironforge dwarves range from tan to pale and ashy, Wildhammers are near exclusively tan, with some having nearly orange-toned skin.
+
+                Wildhammer riders favor stormhammers. Wildhammers are all adorned in war-paint like tattoos and often wear leather garb embossed with gryphon or flight-related iconography. Gryphon feathers are also common amongst Wildhammer adornments. Unlike their cousins to the south, the Wildhammers do not use an extensive amount of engineering; to the point where there are few guns seen amongst the Wildhammers, and instead of siege tanks and other gun-powder weapons, they use catapults. The most instrumental part of Wildhammer warfare is that of their gryphons, whom they rule over the skies with atop their backs.
+            ]=],
+        },
+        {
+            title = "With the Alliance",
+            text = [=[
+                Within the Alliance, the Wildhammer dwarves are represented mainly by the various Wildhammer clans. Nearly every Wildhammer clan in the modern time has pledged to the Alliance under the eponymous Wildhammer clan. The clans of the Highlands were united by the efforts of Kurdran Wildhammer under the Alliance as well.
+
+                Within the faction, the Wildhammers have a cordial but complex relationship with their Bronzebeard cousins. The two clans had strong tensions between each other before the War of the Three Hammers, and fought against each other and the Dark Iron clan before the Bronzebeards won and expelled their cousins of Ironforge. Despite this, the Wildhammers did not seek revenge on their cousins, unlike the Dark Irons, and eventually reconciled and allied with the Bronzebeards against the common threat of the Dark Irons in the second half of the war. Nevertheless, the Wildhammers rejected the Bronzebeard dwarves' offer of rejoining Ironforge, though built together the Thandol Span as a token of reconciliation and friendship between the two clans. The two clans would fight side-by-side again during the Second War and Third War, before reuniting with the creation of the council of the Council of Three Hammers, though political and cultural tensions remain between the clans.
+
+                The Wildhammers had a long period of isolationism. The Wildhammer clan itself was not a part of the new Alliance at first, having not reforged that bond as their Ironforge brethren had. Though they still kept ties with the Alliance members and even worked with the Alliance, they still valued their independence too much to formalize their relationship. As of Cataclysm, the clan had rejoined the Alliance and Falstad Wildhammer moved to Ironforge to aid with its governing as a part of the Council of Three Hammers. Outside of the Hinterlands dwarves, however, the Wildhammer dwarves did not all rejoin the Alliance, instead, Kurdran Wildhammer had to reunite the various clans back under the leadership of the Wildhammer clan before they would be considered members again.
+
+                Their relationship with the gryphons of the Hinterlands has proven profitable as the Alliance has established an extensive travel network using these flying beasts. In addition to convenient travel, the Wildhammers are an important military force. In Outland, for example, the Wildhammer clan is supplying select Alliance members with gryphons of their own and perform bombing operations on important legion-controlled points. Members of the Wildhammer clan reside in towns of Khaz Modan and the human city of Stormwind, teaching its denizens shamanism.
+
+                The high elves of Quel'Thalas are among the only other peoples that the Wildhammer dwarves truly trust. During the Scourge invasion, the high elves planned to send their children to seek refuge with the dwarves in the Hinterlands even though the elves had already left the Alliance of Lordaeron. Following the Third War, the Wildhammer dwarves of Aerie Peak began an alliance with the high elves of Quel'Danil, much to the ire of their common enemy, the Revantusk trolls.
+            ]=],
+        },
+        {
+            title = "With the Horde",
+            text = [=[
+                The Wildhammer people, like most dwarves, have a strained relationship towards the Horde. Even in periods where the clan was outside of the Alliance; most Wildhammers considered the Horde to be their enemy. This is best seen in World of Warcrafts classic era; where despite not being part of the Alliance, the Wildhammer are openly hostile to the Horde. They assailed the Horde once they began to invade their homeland of The Hinterlands during the Second War, and since then have held a hatred for the faction.
+
+                Gryphon riders, under Daelin Proudmoore and Kul Tiras, attacked Durotar and the Darkspear tribe's home of Echo Isles. Though they inflicted damage to the Darkspear, they were ultimately pushed back and driven out. Wildhammer mercenaries helped firebomb Camp Taurajo. While outside of the Alliance at the time, the Highlands dwarf clans were heated enemies with the Dragonmaw clan, against whom they vied for control of the region. This bloodshed only seemed to grow after both factions would later join the overarching faction war, as seen in Thundermar and Twin Peaks. They have also had many conflicts with the Revantusk tribe in the Hinterlands; a forest troll faction that was one of the few still aligned with the Horde.
+
+                The only elements of the Wildhammer people that have shown the ability to work with the Horde have been those that work in neutral organizations, such as the Argent Dawn and Argent Crusade, the Timewalkers, and most prominently, the Earthen Ring. Gavan Grayfeather, a Wildhammer shaman of the Earthen Ring, was instrumental in aiding Aggra to make the then-warchief, Thrall, understand he could not lead the Horde and seek to heal Azeroth in the wake of the Cataclysm. Stormcaller Mylra has been shown to work with the Horde multiple times while still holding some loyalty to her people, as her faction ties are primarily to the Earthen Ring.
+
+                Several Wildhammer dwarves are a part of the Explorer's League. Many of them chose to team up with the Horde-aligned Reliquary to form the Dragonscale Expedition. Most prominently one of their leaders, Toddy Whiskers, is a Wildhammmer dwarf.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                The Wildhammer dwarves rely on action and deeds rather than talk to prove one's worth. Before gaining their trust, one may need to perform a task to prove that they're willing to get their hands dirty, a trait the Wildhammers value in their associates. Though self-reliant, Wildhammer dwarves are expected to look out for each other no matter the clan. Only a coward--a disgrace to the Wildhammer--would turn down the call of their people, especially in a dire time. All the great Wildhammer heroes from ages past are kept alive through the songs of their bards.
+
+                In terms of their communities, Wildhammers value three things: independence, family bonds, and their gryphons. Wildhammers revere the gryphon as a sacred animal. The ancient Wildhammer shamans who first encountered gryphons believed them to be elemental spirits in mortal form. This encounter would forever imprint on the Wildhammer clan for generations to come. The Wildhammer dwarves act as companions, caretakers, and trainers to the gryphons. They're majestic creatures of the skies, and more than just beasts; they're intelligent and cunning. Some say the Wildhammers keep them as pets, but it's more of a friendship. They do everything to protect their kin and gryphons. That includes chasing off predators, whether they be from the forest or from the Horde. Wildhammers train young gryphons by sending them out to hunt rattlesnakes in the Twilight Highlands. Wildhammers are trained to fight using their trusty stormhammers while riding their gryphon friends, a partnership which makes Wildhammer gryphon riders renowned. Usually, Wildhammer gryphon riders fight with those who are from the same family and fight in groups under the command of a family leader or a wing commander that they trust and respect. When a congregation of gryphon riders fights as a unit, this aviation brigade is known as a gryphon wing.
+
+                Kirthaven is the spiritual center for the Wildhammers of the Twilight Highlands and the one place where the clans can come together in peace. There, the clans honor their dead heroes before burying them with their gryphons atop Thunderstrike Mountain, where they are believed to spend eternity at one with the sky. The Wildhammers also believe that their dead ride into the hereafter to join "the halls of [their] ancestors" and that their spirits "fight proud through eternity". Wildhammers are known for honoring their dead with epic mourning songs. When speaking of a dead person, they sometimes slap a fist over their heart as a sign of respect.
+
+                There is an old Wildhammer myth about air elementals called stormrooks. Only gryphon riders of great renown are able to be bonded with them.
+
+                The following Wildhammer clans are known:
+                - The eponymous Wildhammer clan led by Falstad Wildhammer.
+                - Firebeard clan led by Keegan Firebeard.
+                - Thundermar clan led by Colin Thundermar.
+                - Mullan clan led by Duglas Mullan.
+                - Moore clan
+                - Dunwald clan
+                - MacDuff clan
+                - Doyle clan (destroyed by twilight drakes)
+                - According to Prospector Brewer, the Brewer family is also storied.
+            ]=],
+        },
+        {
+            title = "Nomenclature",
+            text = [=[
+                Wildhammers have been differentiated from their kin numerous times, though the terminology is very inconsistent. Throughout World of Warcraft, Wildhammers are called "Wildhammer dwarves", though within the novels and other games this is not always the case.
+
+                Day of the Dragon uses terms wild dwarf, mountain dwarf, and Aerie dwarf to refer the Wildhammer dwarves while Falstad deferentially refers to the dwarves of Ironforge as hill dwarves, meaning that the term is likely not used when referring to Wildhammers in canon. The now non-canon RPG books described them as "hill dwarves" according to Lands of Conflict.
+
+                The term wild dwarf is used again in the Warcraft III manual. "Wild dwarves are armed with their trusty, lightning-powered Stormhammers, they seek to keep the skies of Lordaeron free from enemy forces."
+            ]=],
+        },
+        {
+            title = "Warcraft Adventures: Lord of the Clans",
+            text = [=[
+                In the canceled Warcraft Adventures, some Wildhammer dwarves were seen protecting a gryphon aviary north-east of Tyr's Hand. Among the people inside the aviary were notably bearded female dwarves and an irate captain who wanted a new stormhammer.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: history section on Wildhammer clan
+            -- zones = { "" },
+            text = [=[For the history of the Wildhammer people, see the history section on Wildhammer clan.]=],
+        },
+    },
+})
+-- === END: wildhammer_dwarf ===
+
+-- === ENTRY: wight ===
+-- generated: 996612709bb8
+NS.RegisterSpecies("wight", {
+    kind = "species",
+    title = "Wight",
+    subtitle = "Species",
+    source = "Wight",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wight" },
+    facts = {},
+    summary = [=[
+        Wights are an unusual species of undead used occasionally by the Scourge. They most closely resemble a zombie, but their bodies have grown to monstrous sizes and are horridly deformed. It is unknown how this transformation occurred.
+
+        They are mostly employed in places of importance: Magistrate Barthilas protects the key to the city of Stratholme, while two other wights (Feugen and Stalagg) act as the bodyguards of the flesh titan Thaddius. In addition, The Ravenian is one of the six bosses that must be defeated to summon Darkmaster Gandling in the Scholomance.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Flesh-Cobbled Brute",
+        },
+        {
+            name = "Flesh-Cobbled Ripper",
+        },
+        {
+            name = "Hulking Corpse",
+        },
+        {
+            name = "Living Monstrosity",
+        },
+        {
+            name = "Mindless Wight",
+        },
+        {
+            name = "Monstrous Wight",
+        },
+        {
+            name = "Nightmare Illusion",
+        },
+        {
+            name = "Pallid Horror (removed)",
+        },
+        {
+            name = "Putrid Wight",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: wight ===
+
+-- === ENTRY: warframe ===
+-- generated: 373fa26a8bf7
+NS.RegisterSpecies("warframe", {
+    kind = "species",
+    title = "Warframe",
+    subtitle = "Species",
+    source = "Warframe",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "warframe" },
+    facts = {},
+    summary = [=[
+        Warframes (sometimes called battlesuits) are mechanized armor suits used by the Army of the Light. The Lightforged conduct quick, brutal hit-and-run attacks on the Burning Legion using these agile war machines. They are truly fearsome instruments of war, capable of dealing and withstanding much damage. They are even capable of flight, although the Lightforged try to keep a low profile to avoid attracting the attention of the Legion. According to Artificer Farud, the augmentation runes on the warframe are used to magnify the energy output from the Judgment Core.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: warframe ===
+
+-- === ENTRY: wolf_eel ===
+-- generated: a0e882646889
+NS.RegisterSpecies("wolf_eel", {
+    kind = "species",
+    title = "Wolf eel",
+    subtitle = "Species",
+    source = "Wolf eel",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wolf eel" },
+    facts = {},
+    summary = [=[
+        Wolf eels are gigantic fish found deep in the oceans on Azeroth. One such creature, the Blackwater Behemoth, summoned from depths unknown, lurked in an abyss so dark that not even the naga dared to venture into it. Only Queen Azshara was capable of taming the beast, and she trained it to faithfully guard her treasures. These creatures were also seen during the naga attack on the Throne of Tides and in Hallowfall.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: wolf_eel ===

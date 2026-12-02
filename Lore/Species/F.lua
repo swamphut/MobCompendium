@@ -2332,3 +2332,367 @@ NS.RegisterSpecies("felbat", {
     },
 })
 -- === END: felbat ===
+
+-- === ENTRY: flamekin ===
+-- generated: 69e7f069faac
+NS.RegisterSpecies("flamekin", {
+    kind = "species",
+    title = "Flamekin",
+    subtitle = "Species",
+    source = "Flamekin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "flamekin" },
+    facts = {},
+    summary = [=[
+        Flamekin are a brand of fire demon that are found in the Burning Steppes. To the untrained eye, they will look exactly like imps. As demons, they are easily resurrected. They are weak but travel in packs.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Fallen Flamekin",
+        },
+        {
+            name = "Flamekin Rager",
+        },
+        {
+            name = "Flamekin Spitter",
+        },
+        {
+            name = "Flamekin Sprite",
+        },
+        {
+            name = "Flamekin Torcher",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: flamekin ===
+
+-- === ENTRY: flesh_giant ===
+-- generated: e481c518bbda
+NS.RegisterSpecies("flesh_giant", {
+    kind = "species",
+    title = "Flesh giant",
+    subtitle = "Species",
+    source = "Flesh giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "flesh giant" },
+    creatureTypes = { "Giant" },
+    facts = {},
+    summary = [=[The term flesh giant refers to two different undead creations of the Scourge.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Flesh giant (Northrend)",
+            text = [=[
+                The same dark sorcery used to command the Scourge's powerful abominations was utilized to even greater effect in the harsh and distant realm of Northrend. Here the Lich King focused his malefic powers on flesh giants: nightmarish creatures that make abominations look tame by comparison.
+
+                Scourge minions assembled flesh giants and abominations in a similar manner, piecing them together out of body parts from numerous corpses. Unlike abominations, though, the "spare parts" used to create flesh giants were harvested from multiple types of fearsome Northrend giants. These living battering rams employed tremendous brute strength in carrying out the inexorable will of their loathsome master.
+
+                Flesh giants can be constructed from the pieces of vargul.
+
+                A little-known quality of the flesh giants is that their spinal fluid interacts with the plague in a very interesting way, turning it into a corrosive acid.
+            ]=],
+        },
+        {
+            title = "Flesh giant (Naxxramas)",
+            text = [=[
+                Flesh giants are a horrific combination of flesh and machine. Equipped with syringes, tubes, and other technology, they appeared for the first time in the halls of Naxxramas. Grobbulus was the prototype flesh giant, the first successful one of its kind, created to build a formidable army capable of quickly spreading the undead plague that coursed through their bodies.
+            ]=],
+        },
+    },
+})
+-- === END: flesh_giant ===
+
+-- === ENTRY: frillfish ===
+-- generated: 05ff423da5bb
+NS.RegisterSpecies("frillfish", {
+    kind = "species",
+    title = "Frillfish",
+    subtitle = "Species",
+    source = "Frillfish",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "frillfish" },
+    facts = {},
+    summary = [=[
+        Frillfish are fish found across the waters of the Dragon Isles, Quel'Thalas, and Harandar that resemble real-life lionfish.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bubble Drifter",
+        },
+        {
+            name = "Disturbed Frillfish",
+        },
+        {
+            name = "Frillfish",
+        },
+        {
+            name = "Frothing Frillfish",
+        },
+        {
+            name = "Highwater Frillfish",
+        },
+        {
+            name = "Ocean Frillfish",
+        },
+        {
+            name = "River Frillfish",
+        },
+        {
+            name = "Stingthroat Ambusher",
+        },
+        {
+            name = "Vibrant Frillfish",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Lionel
+                - Spinefrill
+            ]=],
+        },
+    },
+})
+-- === END: frillfish ===
+
+-- === ENTRY: fathom_ray ===
+-- generated: 005c6af038bd
+NS.RegisterSpecies("fathom_ray", {
+    kind = "species",
+    title = "Fathom ray",
+    subtitle = "Species",
+    source = "Fathom ray",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fathom ray" },
+    facts = {},
+    summary = [=[
+        Fathom rays, bloatrays, sky rays, or waverays are large flying rays found primarily in Nazjatar. Gases naturally stored within the creatures allow them to survive within the depths, and those same gases also allow them to effortlessly float through the air. These gases originate from local corals that are part of the diet of the rays. The naga raise bloatrays in captivity, harvesting their gas organs to craft alchemy, which allows them to breathe air more easily. Both the ankoans and the Unshackled use waverays as mounts.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Fathom rays are tameable by hunters as part of the Ray pet family.]=],
+        },
+    },
+})
+-- === END: fathom_ray ===
+
+-- === ENTRY: forsaken_catapult ===
+-- generated: fb67d4422298
+NS.RegisterSpecies("forsaken_catapult", {
+    kind = "species",
+    title = "Forsaken catapult",
+    subtitle = "Species",
+    source = "Forsaken catapult",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "forsaken catapult" },
+    facts = {},
+    summary = [=[
+        The Forsaken catapult (or blight spreaders) is a type of Forsaken catapult found in Wintergrasp and Lordaeron. They are much quicker than the demolisher, with faster acceleration and quicker turning speed. However, it does not have as long as a range as the demolisher and does not inflict as much damage. It does not carry any passengers but has a frontal flame attack. This is the lowest cost vehicle available.
+
+        Catapults have been used as both as blight-spreaders and siege weapons by the Forsaken. They typically launch barrels of the New Plague which explode on impact, makes the land toxic, and typically turn its targets into shapeless piles of goo. The catapults have been equipped on Forsaken battleships providing projectile weapons and blight anti-air to their ships. According to Sylvanas Windrunner, the Bilgewater Cartel have modified them to be faster and more powerful.
+
+        The preview info was mainly about the Wintergrasp Catapult.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Catapult (Isle of Conquest)",
+        },
+        {
+            name = "Blight Slinger",
+        },
+        {
+            name = "Blight Spreader",
+        },
+        {
+            name = "Forsaken Blight Spreader",
+        },
+        {
+            name = "Wintergrasp Catapult",
+        },
+        {
+            name = "Refurbished Catapult",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Grand Apothecary Putress, Battle of Angrathar the Wrathgate, blight
+            -- zones = { "" },
+            text = [=[
+                Forsaken catapults were used by Grand Apothecary Putress at the Battle of Angrathar the Wrathgate to hurl the containers of blight onto the battlefield.
+            ]=],
+        },
+    },
+})
+-- === END: forsaken_catapult ===
+
+-- === ENTRY: felsteed ===
+-- generated: 4f32e901b698
+NS.RegisterSpecies("felsteed", {
+    kind = "species",
+    title = "Felsteed",
+    subtitle = "Species",
+    source = "Felsteed",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "felsteed" },
+    facts = {},
+    summary = [=[
+        Felsteeds (or fel steeds and nightmares) are a type of demonic horse that are part of the forces of the Burning Legion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Origin",
+            text = [=[
+                The remote plains of Desolace were once home to a unique breed of horse too proud and wild to countenance riders. Yet it is precisely this willful conceit that enticed the elders of the Shadow Council to bind these majestic steeds to their service with dark rituals too horrific to perform by any but the most depraved of warlocks. Although they retain their imposing forms, these newly christened felsteeds have become twisted with infernal energies, treading flames and breathing fire. Where their eyes once shone with exuberance and a zest for life, they now burn with hatred for the warlocks who corrupted them and anguish at the passing of the lives they once knew.
+
+                A demonic hollow in the east of Desolace, Shadowbreak Ravine, is home to a fair number of Shadow Council members. The ravine has several buildings, including a few stables that house felsteeds, most likely to be bound to the will of Shadow Council warlocks.
+
+                Some felsteeds were stabled in Shadowfang Keep.
+
+                A rare felsteed roams the mountains of Searing Gorge from time to time, his name is Shleipnarr. Jezelle's Felsteed can be found in Undercity, under the ownership of Jezelle Pruitt.
+            ]=],
+        },
+        {
+            title = "Named",
+            text = [=[- Shleipnarr - Searing Gorge]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Fel Steeds in Shadowfang Keep are tamable by hunters as part of the courser family.]=],
+        },
+        {
+            title = "Possibly related horse types",
+            text = [=[
+                Warlock only mounts:
+                - Dreadsteed
+                - Wrathsteed
+                Other similar horse mounts:
+                - Fiery Warhorse
+                - Headless Horseman's Mount
+                - Midnight's Eternal Reins
+                - Warforged Nightmare
+            ]=],
+        },
+    },
+})
+-- === END: felsteed ===
+
+-- === ENTRY: fire_revenant ===
+-- generated: 2d08063c6ffc
+NS.RegisterSpecies("fire_revenant", {
+    kind = "species",
+    title = "Fire revenant",
+    subtitle = "Species",
+    source = "Fire revenant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fire revenant" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Faction", "Smolderon's forces, Primalists, Independent, Formerly:, Ragnaros' forces (Old Gods' forces)" },
+    },
+    summary = [=[Fire revenants are elemental revenants based on the element of fire.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Charred Vanquisher",
+        },
+        {
+            name = "Conjured Guardian",
+        },
+        {
+            name = "Fiend of Fire",
+        },
+        {
+            name = "Fire Elemental Rager",
+        },
+        {
+            name = "Fire Revenant",
+        },
+        {
+            name = "Flame Revenant",
+        },
+        {
+            name = "Flame Warder",
+        },
+        {
+            name = "Magma Rager",
+        },
+        {
+            name = "Molten Slag",
+        },
+        {
+            name = "Primal Revenant",
+        },
+        {
+            name = "Raging Firestorm",
+        },
+        {
+            name = "Seething Pyrelord",
+        },
+        {
+            name = "Seething Revenant",
+        },
+        {
+            name = "Unbound Firestorm",
+        },
+        {
+            name = "Fire Revenant",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Duke Singen
+                - Lord Cannon
+                - Lord Everblaze
+                - Firava the Rekindler
+            ]=],
+        },
+    },
+})
+-- === END: fire_revenant ===
+
+-- === ENTRY: fel_dragon ===
+-- generated: 158434218a9a
+NS.RegisterSpecies("fel_dragon", {
+    kind = "species",
+    title = "Fel dragon",
+    subtitle = "Species",
+    source = "Fel dragon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fel dragon" },
+    creatureTypes = { "Undead" },
+    facts = {},
+    summary = [=[
+        Fel dragons are a type of fel-inflicted skeleton dragon raised by a demon's blood that seeps to the body of the corpse.
+
+        Felmyst in Sunwell Plateau is the only known fel dragon, originally Madrigosa, was raised by the blood of Brutallus seeping to her corpse.
+
+        It seems likely that the blue dragon Arcanagos became a fel dragon.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: fel_dragon ===

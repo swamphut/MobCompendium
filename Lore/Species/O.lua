@@ -1215,3 +1215,47 @@ NS.RegisterSpecies("owl", {
     },
 })
 -- === END: owl ===
+
+-- === ENTRY: orca ===
+-- generated: a7f165cb7a8c
+NS.RegisterSpecies("orca", {
+    kind = "species",
+    title = "Orca",
+    subtitle = "Species",
+    source = "Orca",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "orca" },
+    facts = {},
+    summary = [=[
+        Orcas are a type of predatory black-and-white whales found in various Azerothian oceans, mostly around Northrend.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: orca ===
+
+-- === ENTRY: ottuk ===
+-- generated: d9a613de5b8d
+NS.RegisterSpecies("ottuk", {
+    kind = "species",
+    title = "Ottuk",
+    subtitle = "Species",
+    source = "Ottuk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ottuk" },
+    facts = {},
+    summary = [=[
+        Ottuks are a species of large, tusked otters native to the Dragon Isles. They act as hunting companions and mounts of the tuskarr of the Isles, who regard them not as pets, but as friends and family members. Hunters of the Uktulut tribe hold the bond between a tuskarr and their ottuk to be sacred. They prefer to build dens near waterfalls.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Ottuks are tameable by hunters as part of the Rodent pet family. They require completing While the Iron Is Hot.
+            ]=],
+        },
+    },
+})
+-- === END: ottuk ===

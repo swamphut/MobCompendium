@@ -36,6 +36,19 @@ const ZONES_XML_FILE = path.join(ZONES_DIR, "Zones.xml");
 const API_URL = "https://warcraft.wiki.gg/api.php";
 const USER_AGENT = "MobCompendiumWikiTool/1.0 (https://warcraft.wiki.gg; CC BY-SA 4.0 attribution)";
 
+// Placeholder wiki |race= values that are not real species pages.
+const INVALID_SPECIES_NAMES = new Set([
+    "unknown",
+    "uncategorized",
+    "none",
+    "various",
+    "n/a",
+    "n_a",
+    "not specified",
+    "not_specified",
+    "other",
+]);
+
 // Sections that rarely belong in an in-game bestiary/field journal.
 const DEFAULT_SKIP_SECTIONS = new Set([
     "gallery",
@@ -1340,9 +1353,10 @@ function generateNamedMobLua(parsed, opts) {
     const keyMarker = String(entryKey);
     const keyLua = isNumericKey ? String(entryKey) : luaString(entryKey);
 
-    const speciesId = opts.speciesId
+    const rawSpeciesId = opts.speciesId
         ? slugify(opts.speciesId)
         : (parsed.raceTarget ? slugify(parsed.raceTarget) : (parsed.race ? slugify(parsed.race) : null));
+    const speciesId = rawSpeciesId && !INVALID_SPECIES_NAMES.has(rawSpeciesId) ? rawSpeciesId : null;
     const subtitleParts = [];
     if (parsed.race) subtitleParts.push(parsed.race);
     if (parsed.affiliation) subtitleParts.push(parsed.affiliation);
@@ -2206,9 +2220,10 @@ async function main() {
 
     // Remind the author when a newly fetched NPC links to a species not yet in Lore/Species/.
     if (isNpc) {
-        const speciesId = opts.speciesId
+        const rawSpeciesId = opts.speciesId
             ? slugify(opts.speciesId)
             : (parsed.raceTarget ? slugify(parsed.raceTarget) : (parsed.race ? slugify(parsed.race) : null));
+        const speciesId = rawSpeciesId && !INVALID_SPECIES_NAMES.has(rawSpeciesId) ? rawSpeciesId : null;
         if (speciesId && !speciesExists(speciesId)) {
             const fetchTitle = parsed.raceTarget || parsed.race || speciesId;
             console.log(
@@ -2264,6 +2279,7 @@ function findNamedMobInZones(idOrKey, sourceTitle = null, preferredFile = null) 
 export {
     API_URL,
     USER_AGENT,
+    INVALID_SPECIES_NAMES,
     ROOT_DIR,
     SPECIES_DIR,
     SPECIES_XML_FILE,

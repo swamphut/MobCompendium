@@ -1059,3 +1059,387 @@ NS.RegisterSpecies("august_celestial", {
     },
 })
 -- === END: august_celestial ===
+
+-- === ENTRY: ancient ===
+-- generated: 99960c940733
+NS.RegisterSpecies("ancient", {
+    kind = "species",
+    title = "Ancient",
+    subtitle = "Species",
+    source = "Ancient",
+    -- Name keywords intentionally omitted (too generic); matched via explicit species links and subgroups.
+    keywords = {},
+    facts = {},
+    summary = [=[
+        Ancients are giant, sentient demigod-like trees that serve as protectors of nature. They were among the first creatures of Azeroth, the first guardians of its life.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ancient of the Arcane",
+        },
+        {
+            name = "Ancient of Lore",
+        },
+        {
+            name = "Ancient of War",
+        },
+        {
+            name = "Ancient of Wind",
+        },
+        {
+            name = "Ancient of Wonders",
+        },
+        {
+            name = "Ancient protector",
+        },
+        {
+            name = "Corrupted ancient",
+        },
+        {
+            name = "Coral ancient",
+        },
+        {
+            name = "Tree of life",
+        },
+        {
+            name = "Treants",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Azeroth",
+            text = [=[
+                The simple power of age and wisdom pouring from these truly magnificent beings can make one feel small and awestruck when standing next to them. Ancients are all connected to one another and can sense disturbances to the world from deep within their roots. Their memories are as long and winding as their branches. A piece of their strength sometimes stays behind when ancients fall.
+
+                Most of the time, they are rooted deep into the ground and look just like normal trees to the inattentive eye. Animals or other protectors of nature can nest in their branches, such as faerie dragons. Wisps and night elves can also act in unison to strengthen the ancients.
+
+                Able to live for thousands of years, the lifespan of an ancient makes those of night elves look very short. As such, they see time differently from the mortal races, and oftentimes years are seen as akin to seconds. For example, though Gnarl had known of Anessa's death during the Third War, when he met up again with her father Broll Bearmantle, just before the time of the Cataclysm, he gave his condolences as if the incident had only just happened.
+
+                The acorn of an ancient looks like any other acorn but, in reality, is much rarer, much more powerful, and magical. It holds all the knowledge of its tree, and all the knowledge of the tree's parent tree, and so on back to their origins. Some treants may grow to become ancient protectors. Trees of life can also become trees of ages, and then trees of eternity.
+            ]=],
+        },
+        {
+            title = "Draenor",
+            text = [=[
+                Ancients also existed on alternate Draenor. There once was a grove of ancients in the Blade's Edge Mountains, its name forgotten. Mosswood the Ancient is one of the last of these ancients.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Third War",
+            -- Mentioned: Kalimdor, Burning Legion, demon, undead, night elves, faerie dragon
+            -- zones = { "" },
+            text = [=[
+                During the invasion of Kalimdor by the Burning Legion, the ancients were one of the many forces of nature to rise against the demons and the undead. The mighty protectors fought alongside night elves, faerie dragons, chimaeras, and others. The ancients suffered heavy losses during the Third War, with many, especially the varieties that were never in great supply to begin with, returning to the forests to hopefully spread their seeds and replenish their numbers undisturbed.
+
+                Following the Third War, the Ancients remained allies with the night elves, having a presence in their holdings.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: infinite dragonflight, Feralas, Desolace, Alexstrasza, red dragonflight
+            -- zones = { "" },
+            text = [=[
+                As extremely old beings, the disturbance in the timeways caused by the infinite dragonflight affected the ancients in Feralas. Though they did not know the cause of their troubles, their memories started to blend, or fade, and became confusing. They gave Thrall an acorn to be planted in a place where it seemed right for it to grow. He planted it in Desolace as a gift to the emotionally shattered Alexstrasza. The Life-Binder's tears caused plants, flowers, and other signs of verdant life to "appear ten thousand times more swiftly than it should have happened". This blossoming of new life chastened the Dragonqueen enough that she was finally able to reunite with the red dragonflight and the other Dragon Aspects.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: War Against the Nightmare, dreamform army, Emerald Nightmare, Emerald Dream, Stormrage
+            -- zones = { "" },
+            text = [=[
+                During the War Against the Nightmare, many ancients joined the dreamform army and fought against the Emerald Nightmare in the Emerald Dream.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Verdant Wilds
+            -- zones = { "" },
+            text = [=[A group of ancients lives in the Verdant Wilds.]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: gnoll, Azure Span, Decay, Dragon Isles, Tome-ward Bound, The Field of Ferocity: Lord of Decay!
+            -- zones = { "" },
+            text = [=[
+                The gnolls of the Azure Span have been using their Decay magic to transform Dragon Isles ancients into rotting nightmares. Many ancients joined the night elves in defending the Emerald Dream from the Primalists. However, some such as Gnarlroot were corrupted by Shadowflame.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: War of Light and Shadow, Shandris Feathermoon, United Elves, Sunwell, Awaken the Ancient of War, The Battle of the Bridge
+            -- zones = { "" },
+            text = [=[
+                During the War of Light and Shadow, Shandris Feathermoon awoke the ancients of war and lore to aid the United Elves retake the Sunwell.
+            ]=],
+        },
+    },
+})
+-- === END: ancient ===
+
+-- === ENTRY: alarm_o_bot ===
+-- generated: e257fe75a0f2
+NS.RegisterSpecies("alarm_o_bot", {
+    kind = "species",
+    title = "Alarm-o-bot",
+    subtitle = "Species",
+    source = "Alarm-o-bot",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "alarm-o-bot" },
+    facts = {},
+    summary = [=[
+        Alarm-o-bots are small, mechanical creations which can be seen frequently in Gnomeregan. As their name suggests, they serve mostly as walking alarms, and many shout "Intruder alert! Intruder alert!" and/or "Warning! Warning! Warning!" upon detecting enemies.
+
+        On Mechagon Island, a new type of alarm-o-bot can be seen.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Crime Scene Alarm-o-Bot",
+        },
+        {
+            name = "Crushcog Sentry-Bot",
+        },
+        {
+            name = "Emergency Fire Bot",
+        },
+        {
+            name = "Gnomebot Siren",
+        },
+        {
+            name = "Mobile Alert System",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Items",
+            text = [=[
+                - Gnomish Alarm-o-Bot can be crafted by gnomish engineers.
+                - Proximity Alarm-o-Bot 2000 is purchasable from Tomas Riogain /Dazzerian in Ashran at a cost of .
+            ]=],
+        },
+    },
+})
+-- === END: alarm_o_bot ===
+
+-- === ENTRY: aqir_drone ===
+-- generated: ed578b35b9d6
+NS.RegisterSpecies("aqir_drone", {
+    kind = "species",
+    title = "Aqir drone",
+    subtitle = "Species",
+    source = "Aqir drone",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "aqir drone" },
+    facts = {},
+    summary = [=[Aqir drones are aqir that resemble giant flying insects.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Aqir drones are tameable by hunters as part of the Wasp pet family.]=],
+        },
+    },
+})
+-- === END: aqir_drone ===
+
+-- === ENTRY: aqir ===
+-- generated: 2220186f7851
+NS.RegisterSpecies("aqir", {
+    kind = "species",
+    title = "Aqir",
+    subtitle = "Insectoid",
+    source = "Aqir",
+    aliases = { "aqir_dominator", "aqir_caster" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "aqir" },
+    facts = {
+        { "Type", "Insectoid" },
+        { "Leader", "Old Gods" },
+        { "Faction", "Black Empire, Old Gods' forces" },
+    },
+    summary = [=[
+        The aqir ( ) are an ancient, sentient insectoid race who—much like the n'raqi—arose from the organic matter seeping from the Old Gods' massive bulks during the primordial era of Azeroth. When the Old Gods' Black Empire was defeated by the titan-forged, the aqir were driven underground, where they remained until they were reawakened by Kith'ix millennia later. Obsessed with eradicating all non-insectoid life on Kalimdor, they waged war against the trolls, but were eventually defeated and split into three distinct colonies: the nerubians of Azjol-Nerub, the qiraji of Ahn'Qiraj, and the mantid of Manti'vess. Armies of the original aqir race reemerged thousands of years later in service to the newly freed Old God N'Zoth.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                The aqir are visually defined by a chitinous exoskeleton that protects a softer, cephalopod-like body, but they otherwise show extreme variation, both physically and mentally. According to the nerubians of Azj-Kahet, new forms were created by folding flesh and warping life with dark alchemy, and they were designed to serve specific purposes to the Old God. Most aqir behave like animals, even able to be tamed by hunters, but others are sapient beings capable of speech and magic, often charged with coordinating offensives among other aqir. This can vary even within types, with Zek'voz described as an intelligent messenger which speaks in Shath'Yar, while most other aqir goliaths are classified as beasts. They seem to possess a hivemind that allows certain powerful individuals to control swarms of weaker aqir, though the exact nature of this control is unclear. Pheromones are used to coordinate and direct attacks, with scouts known to produce a foul-smelling secretion to draw other aqir to its location.
+
+                Aqir are carnivores and eat sapient races, including even fellow creations of the Old Gods like n'raqi and k'thir. However, eating other aqir (as well as aqir offshoots like mantid) makes them sick. Aqir reproduce through eggs, which can be laid in free-standing clutches or within corpses, with the latter causing the corpse to become a bloated zombie. Eggs require a great deal of void energy to thrive, and are sometimes empowered with void magic by other aqir. Upon hatching, they typically appear as slimy, slug-like larvae, but some hatch with similar forms to adult aqir. Larvae will eventually form a cocoon before emerging as hatchlings, which are capable of combat almost immediately.
+
+                Aqir are known to produce venom and a sticky webbing, the latter of which is used for combat, hive construction, and egg care. They are especially adept at burrowing, with some colonies being able to survive while completely cut off from the surface world. They are highly social and struggle when separated from other aqir.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Aqiri goliaths are tameable as part of the Aqiri pet family. While aqir scarabs and aqir drones are tameable as part of the Beetle and Wasp families, respectively.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "The Black Empire",
+            -- Mentioned: Old God, Azeroth, n'raqi, Y'Shaarj, Black Empire, titan-forged
+            -- zones = { "" },
+            text = [=[
+                After the Old Gods embedded themselves in the surface of primordial Azeroth, they soon began spreading corruption around them, blighting and withering the land. The organic matter that seeped from their massive bodies gave rise to two distinct races: the aqir and the n'raqi (or "faceless ones"). The incredibly strong and resilient aqir were employed as laborers by the cunning and intelligent n'raqi and were forced to build temple cities and towering citadels around their masters' massive bulks. The greatest of these holdings was built around the most powerful of the Old Gods, Y'Shaarj, and this civilization soon spread across Azeroth, forming the Black Empire.
+
+                However, one day the titan-forged, servants of the titan Pantheon, arrived on Azeroth to combat the Black Empire. The titan-forged were successful in imprisoning the enslaved Elemental Lords and thereafter turned their attention to the aqir, many of which dwelled in enormous catacombs below the surface of the empire. The titan-forged Archaedas used his earth magic to collapse the burrows, forcing the insectoids to escape above ground, where they found themselves surrounded by the titan-forged. Most of the aqir were destroyed by the titan-forged, though several small pockets survived by tunneling deep underground, too weakened to launch a counterattack.
+            ]=],
+        },
+        {
+            title = "Aqir and Troll War",
+            -- Mentioned: troll, First War, Zan'do, an ancient blade, Kith'ix, Yogg-Saron
+            -- zones = { "" },
+            text = [=[
+                Thousands of years later, long after the Black Empire's fall, a race known as the trolls rose to prominence in Kalimdor and established great civilizations that covered most of the continent. One day, roughly 16,000 years before the First War, a rebellious group of trolls led by Zan'do was manipulated by an ancient blade into unknowingly awakening Kith'ix, a servant of the Old God Yogg-Saron who had survived an encounter with the titan-forged Tyr centuries earlier. Kith'ix, knowing that destroying the trolls would please its Old God masters, reached out with its mind and discovered the aqir, rallying them into building the subterranean empire of Azj'Aqir. When the time was right, Kith'ix led the aqir to the surface, launching a terrible war against the trolls.
+
+                The aqiri threat was unlike anything the trolls had ever faced before. When the insectoids had almost reached the sacred Zandalar Mountains, the Zandalar tribe united the trolls into the Empire of Zul to fight back against the legions of Azj'Aqir. Ambush tactics and the aid of the Wild Gods helped the trolls push back the insectoids and even wound Kith'ix, who retreated with a group of its closest followers to the northeastern corner of the continent. Knowing that the aqir would soon move to attack outlying troll territories and would simply burrow underground and establish new colonies if allowed to live, the Zandalari sent the powerful Amani, Gurubashi and Drakkari tribes to track down and eliminate the insectoids, as well as establish new strongholds to guard the distant corners of the troll empire. The Drakkari overthrew the northern aqir, who had enslaved a group of titan-forged tol'vir known as obsidian destroyers, while the Gurubashi succeeded in containing a group of aqir in the titan-forged prison complex of Ahn'Qiraj through a war of attrition. In the northeast, the Amani succeeded in tracking down and killing Kith'ix before establishing the city of Zul'Aman over its corpse.
+
+                During the war, the aqir ravaged the jungle of Vol'dun near the Zandalar Mountains, transforming it into a desert.
+
+                In a vision granted by Hir'eek of ancient times, Vol'jin saw Amani trolls sacrificing aqiri captives. When a priest used a knife adorned with loa symbols to rip open an aqir's belly, Hir'eek himself manifested above the altar and breathed in the aqir's spirit, using subtle wing motions to pull more of it to himself and becoming more sharply defined. Vol'jin interpreted this as Hir'eek showing him the proper way to worship the loa.
+
+                With Kith'ix dead, the trolls eventually managed to shatter Azj'Aqir. Having successfully eradicated all aqiri presence from central Kalimdor and contained the insectoids in the far northern and southern reaches of the continent, the trolls proclaimed themselves victorious.
+
+                Three distinct groups of aqir managed to survive the destruction of their empire. The ones in the north congregated around the underground prison of the Old God Yogg-Saron, evolving into the nerubian race and establishing the kingdom of Azjol-Nerub. The ones in the southwest remained inside Ahn'Qiraj, where the energies of the Old God C'Thun warped them into a race known as the qiraji. During the later stages of the war, one group had also fled to the southeast. Drawn towards the lingering energies of the dead Old God Y'Shaarj, these aqir took up the name mantid and founded the colony of Manti'vess. A number of aqir that maintained their ancestral forms went into hiding to rebuild, unbeknownst to the rest of Azeroth's peoples.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Great Sundering, Zek'voz, N'Zoth, Uldir, Archives of Eternity, Zek'voz#Adventure Guide
+            -- zones = { "" },
+            text = [=[
+                Shortly after the Great Sundering, the surviving aqir known as Zek'voz arrived on Zandalar—now turned into an island—in order to bring the newly isolated Zandalari trolls into the service of his master N'Zoth. However, he was not prepared to encounter the titanic defenses of Uldir and ended up being captured, studied, and finally stored in the Archives of Eternity.
+
+                When adventurers delved into Uldir in order to stop the rise of G'huun, they encountered and slew Zek'voz, who summoned various Old God servants from his people's successor races.
+            ]=],
+        },
+        {
+            title = "Visions of N'Zoth",
+            -- Mentioned: its prison, Hivemind, Maut#Adventure Guide, Hivemind#Adventure Guide, Black Empire, Ny'alotha
+            -- zones = { "" },
+            text = [=[
+                When N'Zoth was freed from its prison, the remnant aqiri population emerged from hiding and was unleashed upon Azeroth at his call under the command of the Hivemind. These forces made up a large portion of N'Zoth's Black Empire forces from within his realm of Ny'alotha, attacking both Uldum and the Vale of Eternal Blossoms. The Champions of Azeroth eventually invaded Ny'alotha itself and struck down the Hivemind as N'Zoth itself, scattering the remaining aqir and the rest of the Old God's forces.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Time Rifts, Tyrhold Reservoir, alternate version, Black Empire
+            -- zones = { "" },
+            text = [=[
+                During certain Time Rifts, various aqir were brought to Tyrhold Reservoir from an alternate version of Azeroth where the Black Empire never fell. Notably, mantid are present alongside them, but no qiraji or nerubians can be found.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Ula'tek, Kith'ix, Quel'Thalas, Twilight's Blade, Coiled Isle, blood elves
+            -- zones = { "" },
+            text = [=[
+                Following the death of Ula'tek and the revival of Kith'ix, an army of dormant aqir emerged from underneath Quel'Thalas, joining with the Twilight's Blade and seizing the Coiled Isle before launching attacks against both the trolls and blood elves. Their invasions were synchronized and predictable, happening once an hour at either Eversong Woods or Zul'Aman. While the blood elves initially blamed the Amani for the appearance of the aqir, the two sides put aside their differences to send a small force against Kith'ix and his army. After fighting through the aqir and cultists on the Coiled Isle, Lady Liadrin and a group of adventurers killed Kith'ix, leaving the swarm leaderless. Eventually, the aqir ceased attacking and went dormant again.
+            ]=],
+        },
+    },
+})
+-- === END: aqir ===
+
+-- === ENTRY: aqir_goliath ===
+-- generated: 078ca2ca7aa3
+NS.RegisterSpecies("aqir_goliath", {
+    kind = "species",
+    title = "Aqir goliath",
+    subtitle = "Species",
+    source = "Aqir goliath",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "aqir goliath" },
+    facts = {},
+    summary = [=[
+        Aqir goliaths are a type of giant aqir found mainly inside Ny'alotha, the Waking City. Many also appeared during the Assault in Uldum.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Aqir goliaths are tameable by hunters as part of the Aqiri exotic pet family.]=],
+        },
+    },
+})
+-- === END: aqir_goliath ===
+
+-- === ENTRY: aqir_scarab ===
+-- generated: 235793726fc7
+NS.RegisterSpecies("aqir_scarab", {
+    kind = "species",
+    title = "Aqir scarab",
+    subtitle = "Species",
+    source = "Aqir scarab",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "aqir scarab" },
+    facts = {},
+    summary = [=[
+        Aqir scarabs are aqiri beetles mainly found in Uldum during the Assault in Uldum and Ny'alotha, the Waking City. A specific kind of aqir scarab called Aqir Tunnelers are masters at tunneling through any terrain.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Aqir scarabs are tameable by hunters as part of the Beetle pet family.]=],
+        },
+    },
+})
+-- === END: aqir_scarab ===
+
+-- === ENTRY: alterac_brewhound ===
+-- generated: 1932df1cbc90
+NS.RegisterSpecies("alterac_brewhound", {
+    kind = "species",
+    title = "Alterac brewhound",
+    subtitle = "Species",
+    source = "Alterac brewhound",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "alterac brewhound" },
+    facts = {},
+    summary = [=[
+        The Alterac brewhound is a breed of mastiff from the Alterac Mountains bred for rescue duty. Their bloodline is famous for finding many travelers trapped in snow high in the mountains and resuscitating them with Alterac brandy (and then slobbering all over them). The most famous brewhound of all is Bernard, credited with saving upwards of 50 lives, many in Alterac Valley.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: alterac_brewhound ===
+
+-- === ENTRY: azerite_elemental ===
+-- generated: 4471a68f463c
+NS.RegisterSpecies("azerite_elemental", {
+    kind = "species",
+    title = "Azerite elemental",
+    subtitle = "Species",
+    source = "Azerite elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "azerite elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Azerite elementals (or Azermentals) are conglomerate elementals of earth and Azerite, the power of which drives them crazy. The process of Azerite elementals spawning is called "azer-genesis."
+
+        After Sargeras wounded Azeroth in 32 ADP, the worldsoul began to bleed out, leading to the emergence of Azerite-infused elementals across the planet.
+
+        During the Fourth War in 33 ADP, an Azerite wound erupted at the Maelstrom, causing rampaging Azerite elementals to attack the Earthen Ring shaman. Azerite scars later appeared at the roots of Nordrassil, where Aviana and the adventurers destroyed an Azerite Leviathan emerging from the magical lake. At the MOTHERLODE!!, goblins drilling for Azerite disturbed a powerful earth spirit, Azerokk, who took physical form to exact vengeance.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: azerite_elemental ===

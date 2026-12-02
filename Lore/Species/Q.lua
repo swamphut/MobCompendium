@@ -283,3 +283,211 @@ NS.RegisterSpecies("quilen", {
     },
 })
 -- === END: quilen ===
+
+-- === ENTRY: quilboar ===
+-- generated: 3e7f8b7fb99c
+NS.RegisterSpecies("quilboar", {
+    kind = "species",
+    title = "Quilboar",
+    subtitle = "Species",
+    source = "Quilboar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "quilboar" },
+    facts = {
+        { "Leader", "See below" },
+        { "Organization", "Tribes" },
+        { "Faction", "Independent, Scourge" },
+    },
+    summary = [=[
+        Quilboar (also spelled quillboar and sometimes pluralized as quilboars) are a race of aggressive, primitive boar-like humanoids native to Kalimdor, Kul Tiras and the Exile's Reach island. They have razor-sharp spines protruding from their muscular, hunched backs. These resilient, fearless creatures inhabit the central Barrens of Kalimdor in the labyrinthine maze of thorns called Razorfen Downs. Among them, the quilboar brutes are larger and more powerful male quilboar changed by a special ritual.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Briarback",
+            leader = "Wagga Snarltusk",
+            location = "Stormsong Valley, Kul Tiras",
+            zones = { "Stormsong Valley", "Kul Tiras" },
+        },
+        {
+            name = "Bristleback",
+            leader = "Chief Squealer Thornmantle",
+            location = "Southern Barrens & Mulgore",
+            zones = { "Barrens", "Mulgore" },
+            requireName = true,
+        },
+        {
+            name = "Bristlemane",
+            leader = "Iron Orkas",
+            location = "Un'gol Ruins",
+            zones = { "Un'gol Ruins" },
+        },
+        {
+            name = "Death's Head",
+            leader = "Death Speaker Blackthorn",
+            location = "Barrens, Razorfen Downs & Razorfen Kraul",
+            zones = { "Barrens", "Razorfen Downs", "Razorfen Kraul" },
+            requireName = true,
+        },
+        {
+            name = "Razorfen",
+            leader = "Charlga Razorflank",
+            location = "Barrens & Razorfen Kraul",
+            zones = { "Barrens", "Razorfen Kraul" },
+            requireName = true,
+        },
+        {
+            name = "Razormane",
+            leader = "Mangletooth",
+            location = "Barrens & Durotar",
+            zones = { "Barrens", "Durotar" },
+            requireName = true,
+        },
+        {
+            name = "Exile's Reach quilboar",
+            leader = "Geolord Grek'og",
+            location = "Exile's Reach",
+            zones = { "Exile's Reach" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Physiology",
+            text = [=[
+                Quilboar are upright porcine humanoids that are fairly short in height, their model in World of Warcraft depicting them roughly around 4 to 5 feet. Their most notable feature is a set of razor-sharp spines running alongside their back which sometimes grows at the top of the head to form a "hairstyle". Warcraft III depicts basic quilboar soldiers as able to detach their quills to use them as projectiles, whilst their unarmed animations in World of Warcraft have them extend their spines to attack. The names of quilboar tribes often reference their spines, such as the Bristleback tribe.
+
+                Battle for Azeroth introduced a larger model for quilboar males called the quilboar brute.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Quilboar are known for their fearlessness and savagery. Believed to be the mortal descendants of the demigod Ancient Agamaggan, they have clashed with other races, such as the centaur and tauren, over land and food. They build their homes among the colossal, thorn-covered vines, believed to have been grown from the blood of Agamaggan, that make up their colonies. The most prominent of these are Razorfen Kraul and Razorfen Downs in Kalimdor, home to Razorfen and Death's Head tribes respectively. As such, the thorns are considered sacred. The quilboar of Stormsong Valley store bramble pods safely and later use thornweaving magic and seemingly human blood to feed and grow them.
+
+                Quilboar are fiercely loyal to their tribe and defend their territory with reckless ferocity. Though warriors are highly prized in quilboar society, a powerful shaman often rules quilboar tribes.
+
+                The orcs suspect that the quilboar of the Barrens often intentionally frighten flocks of tallstriders into the path of Horde caravans just prior to an ambush.
+
+                Boars are revered within quilboar culture, and particularly large and tenacious ones are seen as a favor from Agamaggan.
+
+                The quilboar in the Barrens are protective of the water in the area. Even a small water source is a vast hoard of wealth to them. They have great feasts when even the slightest rain comes to the Barrens. Water is sacred to their kind because it is so scarce.
+
+                The quilboar have their own tongue, which apparently involves squealing, grumbling and grunting in low guttural tones.
+
+                They eat codfish like the rockscale, but some even eat boar jerky.
+
+                One respectful greeting gesture of the quilboar is to snort loudly. They are known to decorate their tusks with war paint and intricate patterns.
+
+                Although centaur, tauren, and quilboar all hate each other, the three races come together to do trade at Flayers' Point in Desolace. But there is no love lost between them, and brawls erupt like clockwork every five minutes, earning the trading post the nickname "Slayers' Point".
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                Quilboar practice geomancy, a crude form of shamanism. Some plagued quilboar practice this form of magic even in undeath. Quilboar society regards the reading of stones and crystals as the highest form of shamanism.
+
+                The shaman and geomancers of the quilboar tribes call upon the strength of Agamaggan to help them in battle and in their rituals. It is said that Blood Shards, which used to be found all over the Barrens, were formed from the blood of Agamaggan, and quilboar of the Bristleback tribe dig them up for strength in battle and as totems for their magics. A quilboar tribe's greatest shaman are named prophets of Agamaggan. Calling upon the power of their demigod ancestor, these prophets may summon boar spirits to aid them in battle much as other shaman call upon spirit wolves.
+            ]=],
+        },
+        {
+            title = "Settlements",
+            text = [=[
+                In the lands they come from, quilboar live in the shade and protection of huge thorned roots. When they move, their shaman seed and grow new roots for them to live in. These thorns mar the land and choke out other life, turning the earth around them barren. The quilboar tribes flock to the thorny areas throughout the Barrens because they are holy places, but none as holy as Razorfen. Agamaggan's body makes up the entirety of the Razorfen, but the Downs are especially protected because the entrance is made from his great maw.
+
+                The great mass of Razorfen Kraul was conquered by the old crone, Charlga Razorflank. Under her rule, the shamanistic quilboar stage attacks on rival tribes as well as Horde villages.
+
+                Crafted from the same mighty vines as the Kraul, Razorfen Downs was the traditional capital city of the quilboar race. However, when Charlga Razorflank rose to power, she allied with the Scourge and now the city is inhabited by the Scourge undead and Charlga's Death's Head tribe. The crone rules the bulk of the quilboar race, however, from the Kraul.
+
+                The two feuding quilboar tribes encountered in the Barrens are the Razormanes and the Bristlebacks. The quilboar occupying Razorfen Downs under the control of Amnennar the Coldbringer are the Death's Head tribe and Razorfen tribe. Quilboar can be found throughout Mulgore, the Barrens, and Durotar.
+
+                According to tauren braves who fight them, the quilboar are willing to do anything to save their bramble homes, even throw away their best fighters. It is standard for the Horde to set fire to the vines after clearing a quilboar encroachment.
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                Quilboars are creeps found in the Barrens tileset. A large number of quilboar campaign units notably appear in the Founding of Durotar campaign, including Quillboar Chieftains, Quillboar Medicine Men, Quillboar Rangers, Quillboar Spirit Callers, Quillboar Wild Ones, Razormane Champions, and Razormane Spirit Chanters.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Great Sundering, Warcraft III: Reign of Chaos Game Manual, War of the Ancients, Agamaggan, Burning Legion, boar
+            -- zones = { "" },
+            text = [=[
+                The quilboar were abundant before the Great Sundering.
+
+                Ten thousand years ago, during the War of the Ancients, the mighty demigod Agamaggan came forth to battle the Burning Legion. Though the colossal boar fell in combat, his actions helped save Azeroth from ruin. Yet over time, in the areas where his blood fell, massive thorn-ridden vines sprouted from the earth. The quilboar, believed to be the mortal offspring of the mighty god, came to occupy these regions and hold them sacred. The heart of these thorn-colonies was known as the "Razorfen".
+
+                After the Great Sundering as the centuries passed, the quilboar reappeared and flourished in the land.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Third War, Mulgore, Durotar, Razorfen tribe, Scourge, bolstered
+            -- zones = { "" },
+            text = [=[
+                Years after the Third War, the quilboar tribes made their homes throughout Mulgore, Durotar, and the Barrens and defended their territory, while striking out against the Horde. While most tribes were independent, the Razorfen tribe entered into an alliance with the Scourge, who have bolstered their forces with them and allowed Amnennar the Coldbringer to transform Razorfen Downs into a Scourge stronghold.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Cataclysm, Warchief Hellscream, Kor'kron, Baine Bloodhoof, Hamuul Runetotem, As Our Fathers Before Us
+            -- zones = { "" },
+            text = [=[
+                In the wake of the Cataclysm, a group of quilboar raided Horde water supplies due to their own being cut off. Warchief Hellscream led a Kor'kron strike team against them but the quilboar proved to be too numerous for them to handle, and the Warchief and his men were saved by the timely intervention of Baine Bloodhoof and his forces. With the quilboar on their heels, the Horde was forced to retreat out of the tunnels where upon reaching Hamuul Runetotem the tauren archdruid caused water to pour forth from a gash in the earth. While many of the quilboar were swept down the tunnels, others were merely knocked to the ground. However, due to having a now-active water source, this group of quilboar was seemingly convinced to cease hostilities against the Horde, and both sides returned to their homes.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Mulgore, expanding, Horde holdings, Charlga Razorflank, Echoes of Agamaggan, Agamaggan's Spirit
+            -- zones = { "" },
+            text = [=[
+                Despite reaching peace with one tribe, the other quilboar tribes have used the Cataclysm to their advantage by expanding their territory and launching a full-out assault against Horde holdings. In response, the Horde has enlisted new recruits to combat the renewed quilboar assaults, with counterattacks resulting in the deaths of quilboar leaders. Charlga Razorflank manipulated her followers into attacking other races by lying to them that they needed blood to revive Agamaggan. Meanwhile, Agamaggan's Spirit has returned to Azeroth and instructs adventurers to put an end to the Razorfen leadership within the Razorfen Kraul for allying with the Scourge.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Shagtusk, dryad, Taryndrella, Razorfen Downs, Chugara Razorflank, Death Speaker Blackthorn
+            -- zones = { "" },
+            text = [=[
+                At some point after the Cataclysm, a Razorfen quilboar named Shagtusk tried to use the dryad Taryndrella to purify the cursed place of Razorfen Downs. Both were captured by Chugara Razorflank and Death Speaker Blackthorn. Aramar Thorne and his group of friends then entered the Downs and with the help of Shagtusk located Chugara and Blackthorn in the Bone Pile. Blackthorn tried to raise Amnennar the Coldbringer and sacrifice Drella to the lich, but the effort was ultimately thwarted by Reigol Valdread.
+
+                A handful of nomadic quilboar tribes live in the Last Forest of Desolace.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: war in Draenor, Auld Stonespire, spirit of Agamaggan, adventurer, Razorfen Kraul, red dragon
+            -- zones = { "" },
+            text = [=[
+                During the war in Draenor, Auld Stonespire and the spirit of Agamaggan directed the adventurers to deal with the quilboar in Razorfen Kraul.
+
+                Later, the red dragon Koristrasza and adventurers entered the Razorfen Downs once again to kill the undead quilboar, including Death Speaker Blackthorn, whose death resurrected Amnennar the Coldbringer.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: Exile's Reach, Fourth War, quilboar tribe, Alliance, Horde, Quilboar Briarpatch
+            -- zones = { "" },
+            text = [=[
+                Prior to the Fourth War, the quilboar tribe living on Exile's Reach were encountered by both Alliance and Horde expeditions to the island. In the Quilboar Briarpatch, they were performing a necromantic ritual on expedition captives. They worked under the Darkmaul ogres that ruled the island.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Briarback tribe, Stormsong Valley, Kul Tiras, Briarback Kraul, Amber Waves
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War, the Briarback tribe could be found in Stormsong Valley, on Kul Tiras. They had moved out of Briarback Kraul and began attacking the farmers at the Amber Waves.
+
+                The Bristlemane tribe live on the island of Un'gol Ruins, and were encountered by the adventurers during the Island Expeditions.
+            ]=],
+        },
+    },
+})
+-- === END: quilboar ===

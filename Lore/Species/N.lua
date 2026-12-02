@@ -1676,3 +1676,316 @@ NS.RegisterSpecies("nraqi", {
     },
 })
 -- === END: nraqi ===
+
+-- === ENTRY: naga_brute ===
+-- generated: 03019f4a4e82
+NS.RegisterSpecies("naga_brute", {
+    kind = "species",
+    title = "Naga brute",
+    subtitle = "Species",
+    source = "Naga brute",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "naga brute" },
+    facts = {
+        { "Leader", "(Nazjatar), (Illidari)" },
+        { "Faction", "Nazjatar Empire, Old Gods' forces, Illidari" },
+    },
+    summary = [=[
+        Naga brutes (also known as behemoths and hulks) are huge, mutated naga used as heavy fighters and even as siege weapons by the naga army. While some naga brutes act more like mere beasts, others have shown intelligence and the ability to speak; some even have rank.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: naga_brute ===
+
+-- === ENTRY: naga_elite ===
+-- generated: 176e3237dc87
+NS.RegisterSpecies("naga_elite", {
+    kind = "species",
+    title = "Naga elite",
+    subtitle = "Species",
+    source = "Naga elite",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "naga elite" },
+    facts = {
+        { "Faction", "Nazjatar Empire" },
+    },
+    summary = [=[
+        Naga elites are a type of naga with a humanoid upper body and the lower body of a scaled three-tentacled cephalopod. They are mostly found in Nazjatar and seem to mainly serve as high-ranking servants of Queen Azshara.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Uu'nat
+                - Aldrantiss
+                - Eldanar
+                - High Cultivator Zareth
+                - Inquisitor Ithriza
+                - Nazarduun
+                - Warlord Zalzjar
+
+                - Nereu of the Silent Wave
+            ]=],
+        },
+    },
+})
+-- === END: naga_elite ===
+
+-- === ENTRY: naga_centaur ===
+-- generated: 542ea301f6cb
+NS.RegisterSpecies("naga_centaur", {
+    kind = "species",
+    title = "Naga centaur",
+    subtitle = "Species",
+    source = "Naga centaur",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "naga centaur" },
+    facts = {
+        { "Faction", "Nazjatar Empire" },
+    },
+    summary = [=[
+        Naga centaur are a type of female naga with a humanoid upper body and the lower body of a six-legged crustacean. They are mostly found in Nazjatar and seem to mainly serve as high-ranking servants of Queen Azshara.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Abyssal Commander Sivara
+                - Commander Minzera
+                - Alzana, Arrow of Thunder
+                - Qalina, Spear of Ice
+                - Lady Zharessa
+                - Lady Silazsi
+                - Lady Narjiss
+
+                - Siris the Sea Scorpion
+            ]=],
+        },
+    },
+})
+-- === END: naga_centaur ===
+
+-- === ENTRY: naaru ===
+-- generated: b3788abab9d4
+NS.RegisterSpecies("naaru", {
+    kind = "species",
+    title = "Naaru",
+    subtitle = "Species",
+    source = "Naaru",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "naaru" },
+    facts = {
+        { "Faction", "The Light, Draenei, Sha'tar, Conclave, Army of the Light" },
+    },
+    summary = [=[
+        Naaru ( ) are a race of living, sentient energy beings made up of scintillating holy energies. They are perhaps the purest expression of the Holy Light that exists in the Great Dark Beyond, and have vowed to bring peace and hope to all mortal civilizations and waylay the forces of the Void. They are known to travel through dimensions, and are the sworn enemies of the Legion.
+
+        Not all naaru necessarily have the same motives, and they have their own personalities and own goals, with Xe'ra, who was notably different from other naaru players have met, being the best example of this. As such, not all naaru are necessarily good from the player's perspective, for while Xe'ra believed that she was indeed doing good, that good was not necessarily good for everyone.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology and characteristics",
+            text = [=[
+                Naaru are composed of scintillating holy energies, from clouds of fractured Light gathered in the Great Dark Beyond, that may freely move around a central "core". Their sentience core can be detached from their main body and seems to house their mind, soul-equivalent, and knowledge as shown with Xe'ra and her Light's Heart.
+
+                Naaru may leave a "spark" when they die, as in the case of M'uru. Just like demons in the Twisting Nether, Naaru can normally only be killed within the realm of the Light itself, as if they died in the mortal realm their essence returns to the Light to reconstitute, so it is necessary to go to the realm of Light to destroy them definitively. However, some exceptionally powerful forces can intervene in the process. But it takes a significant influence as it’s not something that casually happens.
+
+                It is unknown whether or not the naaru have separate genders. K'ure, A'dal, Xi'ri and M'uru have all been described using the pronoun "he," and K'ara and L'ura are referred to as female. However, the pronoun "it" has also been used. It is possible that the naaru are genderless, given that "gender" only exists in races that engage in sexual reproduction, and it is unknown if naaru do, though O'ros was stated to be part of Xe'ra's lineage, which means they do reproduce somehow.
+
+                The naaru appear to have different motives and agendas, with A'dal openly calling for Illidan's demise, and Xe'ra championing him as the Child of Light and Shadow, whose destiny would be to destroy the Legion and eventually the Void forever. K'ure informed Velen on Argus that the naaru were unable to stop the eredar's corruption due to "free will", and were only able to save those who chose to reject Sargeras, while Xe'ra disregarded Illidan's free will to the point of trying to directly compel him to embrace the Light, leading to her destruction and even Velen's disapproval. Not only did she inform Alleria that their two cosmic forces could not exist together, Xe'ra also refused to tell the Army of the Light that the naaru were able to fall into a Void state, but D'ore freely told adventurers that it was a facet of the naaru condition, and that furthermore, without the Void, the Light could not exist.
+            ]=],
+        },
+        {
+            title = "Dark naaru",
+            text = [=[
+                Naaru can die, but if their physical form is damaged, it may bleed their energy causing them to enter a darkened state in which they are weakened and produce void energies, becoming dark naaru (Dark Naaru) or darkened naaru. A naaru's darkened state is different than death. Their energy may take up to one thousand years to regenerate. It should be noted that some darkened naaru still appear to harbor altruistic intentions; however, their weakened state may be exploited for nefarious purposes, such as creating void minions and raising the undead. It is unknown if this cycle occurs naturally without an external catalyst. Examples of darkened naaru are D'ore, M'uru, K'ure, and K'ara. Thrice, darkened naaru have also been shown to transform further into void gods; though in all known occasions this was only when their light was forcibly drained by an outside party, so it does not seem to be a natural phenomenon and is normally extremely rare. The ethereal Locus-Walker noted that the few cases of naaru falling into Void he knew of had occurred when mortals were involved, which he thought carried fascinating implications.
+            ]=],
+        },
+        {
+            title = "Powers and technology",
+            text = [=[
+                The dimensional fortress Tempest Keep, as well as the draenei dimensional ship/city the Exodar, are examples of naaru technology.
+
+                The naaru have advanced knowledge of magic and access to otherworldly materials and reagents that have not been seen in Azeroth. The Mechanar, for example, employs naaru technology to create manacells, objects which provide great amounts of power. The Tempest Keep has "automated" defenses, the ability to fly, the ability to travel through other dimensions such as the Twisting Nether or the Great Dark Beyond, and the ability to teleport itself and anything in it. For example, the Exodar was able to transcend dimensions and warp the fabric of time itself, and even a Shard of the Exodar retains some of its temporal powers.
+
+                The power levels and resilience of individual naaru appear to vary significantly, although most appear to be largely immortal and typically channel the Light's holy energies for offensive, defensive and healing purposes. The naaru provided the Gift of the Naaru to the entire draenei race, enabling them to periodically heal themselves and their allies, and are able to temporarily bolster entire groups of people, such as with A'dal's Song of Battle and K'iru's Song of Victory.
+
+                Maiev Shadowsong described A'dal's power as sufficient to destroy entire cities and level mountains. According to Khadgar, who stated he learned more from the naaru in five months than he did in all his years in the libraries of Dalaran, A'dal and his Sha'tar were able to drive the Legion away from Shattrath City, and A'dal was possibly "the most powerful being" the adventurer would ever face. He and two other naaru were able to teleport themselves to Azeroth and prevent the Scourge from raising the soul of Crusader Bridenbrad by sending it directly into the Light, when others such as Remulos and Alexstrasza were only able to delay his fate, and some of the naaru also appear to have immense resurrection capabilities, such as the Prime Naaru on Argus, or lingering remnants of M'uru's Light able to bring back a fallen blood elf. Alonsus Faol, Anduin Wrynn and Saa'ra, who appeared to have prophetic abilities, were able to together revive Calia Menethil as a Light-infused undead.
+
+                From abroad the Xenedar, Xe'ra was able to make Turalyon "an eternal protector of creation", bestowing upon him immortality, and helped Alleria Windrunner share her "pure, infinite love" for her son Arator in Stormwind, filling her heart with joy so intensely that it hurt as she watched him reaching out to her with his hand. T'uure's holy nova sacrifice was able to banish Dimensius the All-Devouring from Karkora, even its shard became one of the most powerful Artifacts of Light in existence as T'uure, Beacon of the Naaru, able to heal wounds physical and mental, and inspire hope in times of overwhelming darkness. M'uru's spark was capable of purifying and permanently restoring the tainted Sunwell, and alternate K'ara was able to instantaneously annihilate most of the Iron Horde's naval fleet in the Defense of Karabor, and provided the final and ultimate blessing for the Alliance commander's legendary ring.
+
+                Despite being one of the oldest and strongest of the naaru, described as far more powerful than A'dal in their first encounter and even able to help Illidan escape from the clutches of Kil'jaeden, Xe'ra was easily destroyed by Illidan. During the Battle for the Exodar, O'ros was slain by the Fel Annihilator of High General Rakeesh, despite being completely healed by Velen.
+            ]=],
+        },
+        {
+            title = "Notable naaru",
+            text = [=[
+                Main universe
+
+                Alternate universe
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origins",
+            -- Mentioned: Light, Void, Great Dark Beyond, holy, titan, Pantheon
+            -- zones = { "" },
+            text = [=[
+                In the primordial era following the birth of the universe — a result of the clash between the Light and Void — shards of fractured Light occasionally gathered in the Great Dark Beyond and formed clouds of Light from which powerful beings emerged, among which were the benevolent naaru. When the naaru gazed out across the universe, they saw limitless possibilities and vowed to use their mastery over holy magic to nurture life and hope throughout the cosmos. Although the titans were described as "more extraordinary" than the naaru, and presumably considerably more powerful than the average naaru, the naaru far outnumber the known titans of the Pantheon. The prime naaru were the first naaru to be forged during the great ordering of the cosmos. Velen believed that the naaru's powers greatly resembled those of the moon goddess Elune, and Archmage Khadgar found in an ancient cosmology tome a passage indicating that the prime naaru may have been created by Elune during the great ordering of Light and Shadow.
+
+                As nurturing as they may be, the naaru are not passive pacifists either. In seeking goodness and harmony, they struggle against the servants of cosmic forces who oppose the Light, being notably in conflict with the Void and Disorder, as well as making sure Death keeps its place.
+
+                According to the prime naaru, Xe'ra, the Light and the Void have been at war since the beginning of the entire universe, before time itself, and she notably reacted with cold disgust to the idea of the Army of the Light cooperating with the Void even against the Legion, as the Void sought to destroy or enslave everything in existence; she also declared that the two forces could not exist together. Alleria Windrunner herself briefly glimpsed the cosmic conflict between the Light and Void affecting millions of lives across countless worlds and planets. At least some of the naaru such as A'dal, however, recognize the Void's creatures as "a necessary part of the universe", but they must nevertheless be held in check by the Light. Xe'ra also refused to tell the Army of the Light that the naaru, like L'ura, were able to fall into a Void state, but D'ore openly acknowledged it was a facet of the naaru condition, and furthermore stated that without the Void, the Light could not exist.
+
+                According to Xal'atath, while the naaru regarded them as "horrors to be resisted", the void beings regard the naaru as "beloved brethren that lost the true path" which will return to their embrace eventually.
+
+                When it comes to facing Disorder, the naaru have been waging open war against the Burning Legion for thousands of years, apparently sustaining heavy losses, with the Xenedar described as the Light's largest remaining refuge, and despite Sargeras believing he had already defeated the Light, they were apparently the last major cosmic force openly opposing the Burning Crusade after the Pantheon's destruction.
+
+                Long ago, the forces of the Light additionally assaulted the Shadowlands realm of Revendreth in retaliation to an affront against them by Sire Denathrius. The affront was the nathrezim, Denathrius' creations, infiltrating the forces of Light and being discovered. The location of the battlefield between the Light and the Venthyr is now a Light-scorched ruin known as the Ember Ward. The naaru Z'rali was injured in the battle, captured by the "unseen ones", and held prisoner by the Venthyr.
+
+                The naaru are not always directly intervening either. Their plans might last millennia, with them indirectly reaching out to younger mortal races of the cosmos, preparing them for when the time would come. They as such once bestowed the Ata'mal crystal to the fledgling eredar of Argus. The crystal became the eredar's most sacred artifact, with them not knowing of its true origin.
+            ]=],
+        },
+        {
+            title = "Shepherding the draenei",
+            -- Mentioned: Prophet Velen, draenei, Argus, Sargeras, world, eredar
+            -- zones = { "" },
+            text = [=[
+                When Sargeras came to the world of Argus and began convincing the eredar to join the Burning Legion, Velen, one of the three eredar leader, prayed for help. The naaru appeared to him in visions, offering to take Velen and any other like-minded eredar to safety. Velen and his faction accepted, and the naaru came to rescue Velen and his followers with a dimensional ship named the Genedar. They thus began to call themselves draenei, meaning "the Exiled Ones" in eredun. The Genedar then split into two different ships, the Genedar and Xenedar. The draenei who boarded the Xenedar would become the Lightforged, and went their separate ways, with the former fleeing across the cosmos, and the latter openly striking back and fighting the Legion.
+
+                During the draenei's journey, the enigmatic naaru race taught them the ways of the Light, though they already had a certain experience with it through Velen and T'uure. The naaru explained that there were other forces in the cosmos that would stand against the Burning Legion. One day the naaru would forge them into a single unstoppable Army of the Light. The naaru also bestowed a blessing, the Gift of the Naaru, upon the draenei to signify their new connection with the Light, Velen's sigil being visible at all times, and to this day, all the draenei are able to tap into this power to heal themselves and others. Deeply affected by the naaru's words, the draenei vowed to honor the Light and uphold the naaru's altruistic ideals.
+            ]=],
+        },
+        {
+            title = "Communing with humanity",
+            -- Mentioned: Troll Wars, BDP, human, priest, angel, Great Dark Beyond
+            -- zones = { "" },
+            text = [=[
+                Following the Troll Wars in 2,800 BDP, a number of human priests began having faint dreams and visions of angelic forms thrumming with living light. They did not know it, but they had actually managed to commune with the naaru in the Great Dark Beyond, and through this connection, the Holy Light was introduced to the early humans for the first time. Mereldar was the first of these prophets, receiving visions of holiness, protection, justice, retribution, and compassion. With others who had also reported seeing the visions, they codified and wrote down the wisdom of this higher power. The movement sparked widespread faith in the Light and became the predominant human religion, and centuries later the different Light-based traditions and belief systems were codified by Lordaeron's leaders into the Church of the Holy Light.
+
+                Right before the Invasion of Draenor in 8 ADP, the paladin Turalyon received a vision from the naaru when he learned that Ner'zhul's Horde planned to invade and plunder other worlds in the cosmos. The vision convinced him that the Alliance had to send an expedition to Draenor and save all those innumerable innocents.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Sha'tar, Shattrath City, invasion of Outland, Khadgar, Velen, Outland
+            -- zones = { "" },
+            text = [=[
+                Prior to the invasion of Outland in 26 ADP, Khadgar and Velen reached out to the naaru independently, both seeking aid against the dark forces of the Burning Legion amassing on Outland. The Army of the Light heard their pleas but the Army's battles with the Legion were costly and ceaseless, so they could not spare soldiers to protect Outland. Instead A'dal, M'uru, and O'ros volunteered to help the people of Outland and arrived with Tempest Keep.
+
+                When the shattered realm of Outland became a strategic battlefront in the Burning Crusade, the naaru used the mighty fortress of Tempest Keep to reach the shattered land. However, when the naaru set out from their stronghold, Prince Kael'thas Sunstrider and his blood elves quickly raided the dimensional fortress and assumed control over its satellite structures. Though most of the naaru had already left the fortress, the blood elves succeeded in capturing the sole remaining guardian of Tempest Keep, M'uru, and transported it back to Silvermoon City to serve as a power source for the blood elves. Grand Magister Rommath, Astalor Bloodsworn and Liadrin created the Blood Knights order.
+
+                Meanwhile, A'dal, leading the Sha'tar and later apparently joined by other naaru including V'eru, G'eras and Xi'ri, traveled to Shattrath City, its presence managing to keep the Legion at bay, and O'ros journeyed with the draenei to Azeroth upon the Exodar, crash-landing with them on the Azuremyst Isles.
+
+                Shortly before the Siege of the Black Temple, an elder naaru (Xe'ra) appeared to Illidan Stormrage and told him that he was destined to become a hero of the Light battling against the Void.
+
+                After Kil'jaeden was defeated, Velen purified the Sunwell using the dying spark of M'uru, restoring it as a fount of arcane and holy power, and thereby beginning the rebirth of the soul of an entire nation.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Scourge Invasion, Church of the Light, Scourge, necropolis, Stormwind (quest), Icecrown
+            -- zones = { "" },
+            text = [=[
+                During the Scourge Invasion in 27 ADP, using the concentration of Light from the naaru of Shattrath, and the shared benedictions from the faithful, the Church of the Light created holy artifacts of profound power to strike down the Scourge necropolises. In Icecrown, A'dal and two other naaru, M'ori and K'uri, were able to purify Crusader Bridenbrad's soul from the Scourge's corruption, guaranteeing him "paradise eternal" in his afterlife after promising that the Light does not abandon its champions.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: war in Draenor, Darkness Falls, void god, Decimatus, The Dark Heart of Oshu'gun
+            -- zones = { "" },
+            text = [=[
+                During the war in Draenor in 31 ADP, the Dark Star worshipped by the alternate Shadowmoon clan in alternate Draenor was in fact the fallen naaru, alternate K'ara. The alternate version of alternate Velen eventually sacrificed his life to purify K'ara and return it to the Light. In alternate Nagrand, alternate Cho'gall drained alternate K'ure of its power and transformed it into the void god Decimatus.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: prime, third invasion of the Burning Legion, :Light's Heart, Xe'ra, Azeroth, Suramar
+            -- zones = { "" },
+            text = [=[
+                During the course of the third invasion of the Burning Legion in 32 ADP, Light's Heart, the core of the naaru prime Xe'ra, was sent to Azeroth by High Exarch Turalyon and crashed off the coast of Suramar on the Broken Isles. It was to be brought to Velen aboard the Exodar. O'ros, as the last naaru in the line of Xe'ra, was the only one with the ability to unlock the core, but the Burning Legion attacked the Exodar and killed O'ros to prevent that from happening. Light's Heart was then stored within a Class Order Hall for safekeeping, and was finally unlocked using the Tears of Elune.
+
+                Xe'ra later started communing with the order leader through Light's Heart and revealed that she was searching for her prophecized "Child of Light and Shadow" destined to bring an end to the age of demons: Illidan Stormrage. Xe'ra then taught the order leader the story of Illidan, and revealed at the end that the goal was, in fact, not to prepare Light's Heart but to prepare the class leader, for Xe'ra wept over the death of Illidan at the hands of the then-adventurer and in her eyes, the class leader needed to redeem their self.
+
+                At Netherlight Temple, priests across Azeroth worked together to transform the void god Saraka the Lighteater back into the naaru Saa'ra, and succeeded.
+
+                On Argus, a disembodied Xe'ra was rescued aboard the Xenedar. Returning her to the Vindicaar, she was made whole again as Light's Heart was returned to her. She however died shortly after, slain by Illidan as she attempted to forcefully fill him with the Light. Xe'ra had mentioned Tempest Keep to the Army of the Light, but they had never seen it in person.
+
+                Upon landing on Eredath, Velen reminisced about the naaru named L'ura who stayed behind to fend off the demons in order to allow the draenei to flee Argus, thousands of years ago. L'ura was captured and imprisoned within the Seat of the Triumvirate on the order of Kil'jaeden, where she would gradually turn into a darkened naaru. She was eventually slain and absorbed by Alleria.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Calia Menethil, Gathering, Arathi Highlands, Saa'ra, Netherlight Temple, Anduin Wrynn
+            -- zones = { "" },
+            text = [=[
+                In Year 33 ADP, after Calia Menethil was killed at the Gathering in Arathi Highlands, she was brought to Saa'ra at Netherlight Temple and, with the aid of Anduin Wrynn and Alonsus Faol, she was revived as an undead infused with the Light.
+
+                While only a handful of years had passed on Azeroth since the events of the war in Draenor, in the alternate universe several decades had passed. In the initial years after the Burning Legion was pushed off the planet and Archimonde was killed, the draenei and orcs lived together in peace. Eventually, however, more naaru arrived on Draenor, and the draenei became fanatical. Led by the alternate Light Mother, the draenei formed the Lightbound and began spreading the Light to the orcs whether they wanted it or not; while some went willingly, others had the Light forced upon them. The Lightbound and their naaru masters waged a war against the resisting alternate Mag'har orcs in the name of bringing them together under the Light, and the Light Mother granted Yrel a vision of the Lightbound becoming an Army of the Light that would spread the Light across the universe.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: war against the Jailer, Shadowlands, Z'rali, Sanguine Depths, Revendreth, Ti'or
+            -- zones = { "" },
+            text = [=[
+                During the war against the Jailer in 35 ADP, two naaru were found within the Shadowlands. Z'rali was imprisoned in the Sanguine Depths of Revendreth, and the dark naaru Ti'or was imprisoned as a fighter in the Theater of Pain in Maldraxxus. Z'rali was kept captive until being freed by the Court of Harvesters, a rebellion of Venthyr against their Sire. After she was freed, Z'rali was moved to Dawnkeep in the Ember Ward, as she cannot return to her home because the other naaru would only consider her tainted by the touch of Denathrius. She decided to remain in Revendreth to ensure that the Light is felt there, that justice is rendered, and that Death is made to know its place.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Nashabor, T'era, Nethersent, Burning Legion, Domanaar, Voidstorm
+            -- zones = { "" },
+            text = [=[
+                On the world of Nashabor, the naaru T'era encountered the Nethersent, a group of draenei and other refugees seeking shelter from the Burning Legion. She offered to take them somewhere safer, but the Nethersent were divided over whether to accept her aid. Some found comfort in her presence, while others remained skeptical of her intentions. Before a decision could be reached, T'era and the Nethersent were abducted by the Domanaar and brought to the Voidstorm.
+
+                After being separated from the refugees, T'era was captured by the Shadowguard, who sought to corrupt her into a servant of Xal'atath by forcing her to fall to the Void. Alleria Windrunner, Arator Windrunner, Lothraxion, and Decimus learned of the Shadowguard's plan and hurried to Nexus-Point Mid'Ar to rescue her. As they worked to bring down the barrier imprisoning the naaru, Nexus-King Salhadaar continued her torture. The heroes succeeded in destroying the barrier, but they were too late; T'era had already fallen to the Void. Salhadaar commanded the dark naaru to destroy the intruders while he retreated to the Voidspire. Left with no other option, Alleria unleashed her own dark naaru against T'era, destroying both the fallen naaru and the Nexus-Point.
+
+                Atop the Voidspire, Xal'atath managed to erode Alleria's mastery over the Void and used the Blade of the Black Empire to free L'ura from her body. Using the dark naaru's power, she corrupted the Sunwell into the Darkwell, allowing the Devouring Host to overrun Quel'Danas. L'ura presided within the central chamber of the Sunwell, corrupting its power. The elves of Azeroth united to retake the isle from the Devouring Host and slayed L'ura.
+            ]=],
+        },
+    },
+})
+-- === END: naaru ===
+
+-- === ENTRY: nightsaber ===
+-- generated: 2dda16c60bef
+NS.RegisterSpecies("nightsaber", {
+    kind = "species",
+    title = "Nightsaber",
+    subtitle = "Species",
+    source = "Nightsaber",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nightsaber" },
+    facts = {},
+    summary = [=[
+        Nightsabers are large nocturnal saber cats found primarily in northern Kalimdor and the Broken Isles. Like frostsabers, they are commonly used as mounts by the night elves. Furthermore, nightsabers are one of the favored shapeshift forms of night elf druids.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Considered one of Azeroth's perfect predators, these agile beasts can sprint through dense forests without making a sound. The moon goddess Elune made them silver and black so they could meld into the shadows on a moonlit night. When a night elf's mount perishes, it is customary for the rider to keep one of the saber's great fangs as a token of remembrance. If the reverse occurs and a nightsaber's rider dies, the cat will spend time in mourning and shed tears for their fallen rider.
+
+                Tyrande Whisperwind has compared riding one to being similar to a gryphon on the ground, but with a smoother gait.
+
+                Before they were domesticated and trained as mounts, Kalimdor's savage nightsaber panthers were considered to be among the continent's most vicious inhabitants. While many of these grand predatory beasts still prowl the dusky shores and forests of the night elves' homeland, the finest pedigrees of the species, recognized by their superior swiftness and agility, now serve a more practical purpose for those skilled enough to ride them. The connection between a nightsaber and its hunter or huntress is nearly inseparable.
+
+                Night elves once believed that seeing the light-colored dawnsaber breed in the wild was an ill omen. Some historians claim that the mistsaber's misty grey coat is the result of ancient Highborne experiments conducted on nightsabers. Rumor has it that the stormsaber breed was named after the renowned archdruid Malfurion Stormrage. Like their distant nightsaber cousins, tigers are renowned for their razor-sharp claws, incredible agility, and love of being scratched behind the ears. Moonsabers come in pearl-bright color and are revered by many night elves because their shimmering coats symbolize Elune.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Nightsabers are tameable by hunters part of the Cat pet family.]=],
+        },
+    },
+})
+-- === END: nightsaber ===

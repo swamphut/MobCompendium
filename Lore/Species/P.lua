@@ -857,3 +857,392 @@ NS.RegisterSpecies("phylactery", {
     },
 })
 -- === END: phylactery ===
+
+-- === ENTRY: pig ===
+-- generated: f5aea9c69ce7
+NS.RegisterSpecies("pig", {
+    kind = "species",
+    title = "Pig",
+    subtitle = "Species",
+    source = "Pig",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "pig" },
+    facts = {},
+    summary = [=[
+        A pig is a domesticated descendant of the wild boar (colloquially called the boar). Pigs are much smaller than their wild cousins. They are often raised by orcs for meat in pig farms.
+
+        Golden pig honors its ancestors by giving its allies good fortune. Druids think silver pigs have a special bond with golden pigs, as both breeds appeared on Azeroth at the same time.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Silver Pig Coin was available through the original Recruit A Friend program; it was also available through an Amazon Prime Gaming promotion.
+                - Fortune Coin was available exclusively on Korean servers to attendees of the Blizzard Worldwide Invitational.
+                - Golden Pig Coin was originally available exclusively on Chinese servers for the 2008 Chinese New Year celebration; it was then made available through the original Recruit A Friend program.
+                - Piglet's Collar available for 1 Well-loved Figurine during Children's Week.
+                - Drustvar Piglet can be purchased for 75 Polished Pet Charms from Nigel Rifthold in Drustvar and Olly in Dazar'alor.
+                - Taptaf (pet) is a reward from Taptaf the Pig!
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Pigs are tameable by hunters as part of the Boar pet family.]=],
+        },
+    },
+})
+-- === END: pig ===
+
+-- === ENTRY: pirate ===
+-- generated: a48577485090
+NS.RegisterSpecies("pirate", {
+    kind = "species",
+    title = "Pirate",
+    subtitle = "Species",
+    source = "Pirate",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "pirate" },
+    facts = {},
+    summary = [=[
+        Pirates (also named buccaneers) are seamen and robbers of all races who attack, seize or destroy any ship at high seas. They are involved in many other illegal activities for their personal interests, such as smuggling, mercenary, kidnapping, slave trading, and assassinations. Therefore, they are feared by travelers and merchants for their cruelty, and are the enemies of the Alliance and Horde navies against which they are at war for control of the Great Sea. There are many different titles used to refer to pirates, including freebooters, privateers, corsairs, and raiders.
+
+        Despite their image as free men, seekers of treasure, with a life full of glory and adventure on the high seas, the life of a pirate is actually not so great. They don't have a warm home or even their own bed, they are constantly surrounded by enemies and betrayals, and are hated by society. Piracy is considered one of the most vile of crimes under Kul Tiran law, and those caught are sentenced to death and publicly executed. In very rare cases, pirate crews may obtain a royal pardon for past crimes if they manage to accomplish a mission of great importance, giving them access to the kingdom's port.
+
+        Pirate-controlled settlements include Booty Bay, Plunder Isle, Rustberg Village, both Freehold and Plunder Harbor, and the Scalawag Point.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                As they value their freedom and only follow captains they deem competent, mutinies are common in the piracy community. On the other hand, the evidence of a mutiny is enough for a crew captain to accuse and execute the culprits. In organizations made up of several fleets, a captain cannot execute a member of his crew without impunity, as only the leader of the fleet can do so.
+
+                A human ship flying no colors usually meant it was a pirate ship. They may use the fog to hide their arrival and ambush their target more easily. During a boarding, they use harpoons with ropes to hook their ship and climb aboard to slaughter and capture its occupants. In case of difficulty, the pirates sound the retreat and sometimes throw crates of supplies to the sea in order to cover their escape.
+
+                Some pirates have their own special way of speaking, and sometimes with very pronounced accents, to such an extent that it is difficult or impossible to understand what they are saying. As a pirate's word is of very little value, it is necessary between them to present evidence to prove that they accomplished their mission. It is also difficult if not impossible to negotiate with buccaneers unless you have appropriate clothing, wearing pirate outfits is particularly recommended.
+
+                In order to expand their ranks or replace their dead comrades, pirate crews employ recruiters, or go as far as kidnapping to force new recruits among them, threatening to kill them if they refuse or try to flee. The captain also seeks to have a clerk with them to ensure the cataloging of their treasures, and if something is missing, the latter will be held responsible in the event of a lack of a culprit. In cases of crime or betrayal on board, pirates are notorious for the cruelty of their punishments, this can range from being executed by the captain, to being thrown alive to sharks, or tied up at the top of the mainsail to be devoured by the buzzards.
+
+                When a crew has been at sea for a long time, and their supplies are as low as the morale of the occupants on board, the captain brings them back to their hideout or somewhere where they can restock, but above all, to rest and relax in partying over lots of rum for several days. A duel between pirates has nothing to do with honor, only those concerned compete, but all the blows, even the most treacherous, are allowed because only victory counts. When they fight, the buccaneers are shouting joyfully as they give vent to their bloodlust, pausing in their slaughter only long enough to rifle through the pockets and pouches of the fallen—friend or foe.
+
+                The buccaneers are known for many things, but hygiene isn't one of them, as most pirate ships carry five or six times as many rats as other ships. Because most pirates get scurvy and therefore have sore gums, they keep plenty of limes in stock to prevent this disease, which has claimed the lives of many pirates. Garr's Limeade is notably enjoyed by swashbuckling pirates looking to prevent scurvy. Tobacco transformed into snuff is commonly consommed by pirates.
+
+                According to Colonel Lorena of the Theramore Guard, pirates on the whole aren’t especially picky about who they attack, as they’ll go after goblins, orcs, trolls, ogres, elves, dwarves or humans. Depending on the captain, they can slaughter the entire crew and sink the ship, or leave survivors to continue trading and attack them again in the future.
+
+                According to Handsome Terry, regular pirates don't appreciate treasures related to art, relics, antiquities, and collector's pieces, for they simply prefer gold and jewels.
+
+                To keep themselves busy in their spare time, buccaneers sometimes play dice and card games to pass the time. They have a habit of splitting their coins up in eighths.
+            ]=],
+        },
+        {
+            title = "Pirate shanties",
+            text = [=[
+                Jerias Bloodvein's crew chant
+                Well we hate to see her go, but we love to watch her leave!
+                She'll do her best for William and Wes and Mike and Steve!
+                Her name is spread both far and wide!
+                Her legend is renowned!
+                They call her broadside Betty, she's the roundest game in town!
+                So if you've mind to travel south, be sure to stop and play!
+                Cause she's the real reason that they call it Booty Bay!
+            ]=],
+        },
+        {
+            title = "Alternate Draenor",
+            text = [=[
+                - The Bonefleet
+                - Giras the Guileful
+                - Vhaka the Vile
+                - The Bloody Scimitar
+            ]=],
+        },
+        {
+            title = "Plunderstorm",
+            text = [=[
+                During the limited-time event Plunderstorm, players could participate as pirates of Keg Leg's Crew in matches in the Arathi Highlands, with the goal of collecting plunder from the land.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Invasion of Draenor, Kul Tiran, Warcraft III: Reign of Chaos Game Manual, Azeroth, :Fate, :Fortune
+            -- zones = { "" },
+            text = [=[
+                Following the Invasion of Draenor in 8 ADP, Kul Tiran fleets patrolled the trade lanes hunting pirates and marauders on the high seas. Azeroth's buccaneers raided one another in search of treasure, giving little thought to the risks they would undertake. The choice to create a pair of nimble cutlasses, Fate and Fortune, the sort of weapons favored on the high seas, meant that the eredar Talgath saw great potential in corrupting pirates to the Burning Legion's cause, including the Bellwethers crew and later a portion of the Bloodsail Buccaneers who splintered into the Dread Fleet.
+
+                The island of Tol Barad's location on sea lanes and lack of policing due to the collapse of many of the Alliance's states during the events of the Third War made it a very attractive location for buccaneers. After the Year 21 ADP, the abandoned Rustberg Village was repurposed by a band of pirates into a base from which they would strike at the wealthy trade towns along the shores of the Baradin Bay. Some pirates also had journeyed to Kalimdor and recruited or impressed various tauren into their crews, tauren who would later call Rustberg home just as their shipmates do.
+
+                Unlike Boralus, the town of Freehold in Tiragarde Sound is a "free people's port", as it has no rules or regulations about what vessels are allowed to dock. Merchants, privateers, mercenaries, and even pirates are welcome. One can get anything they want in Freehold, provided that they pay for it, in gold or steel.
+
+                In Year 27 ADP, it was the Northsea Freebooters' greed that brought the kvaldir to Northrend's shores. The thieves stole artifacts from a vrykul burial ground and disturbed the spirits of the dead. Although the tuskarr tried to lay the spirits to rest by returning the stolen items, it was too late, as the cursed souls were called in from the sea to raid the coasts and take souls to their mistress Helya.
+
+                After the Cataclysm in 28 ADP, Feral Scar of Feralas "made a deal" with some pirates to transport his yetis and the Woodpaw gnolls to the Blasted Lands, or he would have pounded them into dust.
+
+                Prior to its destruction in 30 ADP, the city-state of Theramore was in charge of protecting the Alliance and Horde merchant ships arriving in Kalimdor, notably through patrols from Theramore and Northwatch Hold tasked with tracking down pirate crews at sea.
+
+                During the trial of Garrosh Hellscream, the Northsea Freebooters pirates were recruited by Zaela to attack the Temple of the White Tiger. When the True Horde escaped, the pirates were quickly rounded up and turned over to the pandaren.
+
+                In alternate Draenor, the Bonefleet appears every year around Hallow's End with the sole objective of destroying all living things on the planet with their undead curse.
+
+                During the Burning Legion's third invasion in 32 ADP, pirates of the Bloodsail Buccaneers joined the Uncrowned and could be trained into duelists.
+
+                By the Year 40 ADP, Lord Admiral Jaina Proudmoore was reported to be in conflict with the pirates in Kul Tiras.
+
+                Some time after the discovery of the Dragon Isles, on a pirate ship in the Shrouded Coast of the Forbidden Reach, a book mentioned that the Irontide Raiders, Bloodsail Buccaneers, Defias Brotherhood and Southsea Freebooters are welcomed to sail under the flag of Nightsquall's crew, who aims to build the biggest pirate fleet Azeroth has ever known. The volunteers were invited to travel to the Dragon Isles and to plunder its secrets in the name of Dread Admiral Nightsquall.
+            ]=],
+        },
+    },
+})
+-- === END: pirate ===
+
+-- === ENTRY: panther ===
+-- generated: 55a9a4e74a8b
+NS.RegisterSpecies("panther", {
+    kind = "species",
+    title = "Panther",
+    subtitle = "Species",
+    source = "Panther",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "panther" },
+    facts = {},
+    summary = [=[
+        Panthers are a variety of dark big cats hunting in the shadows. They are found in the Lost Isles, Swamp of Sorrows, and all over Stranglethorn Vale. Since the Cataclysm, they have disappeared from the Swamp of Sorrows.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The jungle trolls have long coveted panther fangs, using them for rituals or as ingredients in mojos.
+
+                A being like a "winged panther" was one of the Ancient Guardians that fought during the War of the Ancients. It had almost human hands. This may have been Ashamane.
+
+                Panther meat is suitable for comsumption.
+
+                Their fangs are commonly used in troll rituals and certain kinds of mojo, their claws can be used in troll alchemy, their hearts, when combined with the fungus of a bog beast and the blood of a green dragon, can be used to make a truth serum, and their hides are valuable across Azeroth.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Panthers are tameable by hunters part of the Cat pet family.]=],
+        },
+    },
+})
+-- === END: panther ===
+
+-- === ENTRY: polar_bear ===
+-- generated: e0470b94d52c
+NS.RegisterSpecies("polar_bear", {
+    kind = "species",
+    title = "Polar bear",
+    subtitle = "Species",
+    source = "Polar bear",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "polar bear" },
+    facts = {},
+    summary = [=[
+        Polar bears (also called arctic bears) are a species of white pelted bear that reside in the cold regions of Azeroth such as Dun Morogh, Winterspring, and Northrend. Ice bears are a type of polar bear found in the Azure Span on the Dragon Isles that have elemental ice powers. The frost vrykul believe that wearing a necklace of polar bear claws will grant them otherworldly strength. The Hyldnir ride arctic warbears in their Hyldsmeet competition, but they don't give out a warbear to just anyone. The rare baby blizzard bear is bred for its small size and perpetually youthful appearance.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Polar bears are tameable by hunters as part of the bear pet family.]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[Polar bears are creeps that appear in the Icecrow Glacier and Northrend tilesets.]=],
+        },
+    },
+})
+-- === END: polar_bear ===
+
+-- === ENTRY: plague_eruptor ===
+-- generated: ae8c065db9f7
+NS.RegisterSpecies("plague_eruptor", {
+    kind = "species",
+    title = "Plague eruptor",
+    subtitle = "Species",
+    source = "Plague eruptor",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "plague eruptor" },
+    facts = {
+        { "Faction", "Scourge, Cult of the Damned, Forsaken (Horde), Knights of the Ebon Blade, Independent" },
+    },
+    summary = [=[
+        Plague eruptors are a type of powerful zombie that can mainly be encountered in Northrend. One of the experiments of the Lich King introduced during the war in Northrend, plague eruptors are designed to spread horror and chaos across the world of the living. These hyper-violent, incredibly strong, and deceptively fast walking corpses have quickly earned a reputation as the most destructive of the Scourge army. The most terrifying weapon in the eruptors' arsenal are the myriad pulsing nodules that dominate their rotting skin and from which the undead plague festers and bursts, ensuring that the eruptors spread the Lich King's apocalyptic contagion wherever they go.
+
+        The plague eruptors roaming around the Warsong Farms Outpost were once orcs and tauren.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Blistering Zombie",
+        },
+        {
+            name = "Choking Horror",
+        },
+        {
+            name = "Death's Step Miscreation",
+        },
+        {
+            name = "Empowered Zombie",
+        },
+        {
+            name = "Fearsome Horror",
+        },
+        {
+            name = "Hideous Plaguebringer",
+        },
+        {
+            name = "Hulking Atrocity",
+        },
+        {
+            name = "Lucid Test Subject",
+        },
+        {
+            name = "Mindless Horror",
+        },
+        {
+            name = "Monstrous Cadaver",
+        },
+        {
+            name = "Plague Beast",
+        },
+        {
+            name = "Plague Eruptor",
+        },
+        {
+            name = "Plague Walker",
+        },
+        {
+            name = "Plagueborn Horror",
+        },
+        {
+            name = "Putrid Amalgamation",
+        },
+        {
+            name = "Putrid Atrocity",
+        },
+        {
+            name = "Pustulant Monstrosity",
+        },
+        {
+            name = "Pustulating Horror",
+        },
+        {
+            name = "Putrid Experiment",
+        },
+        {
+            name = "Reanimated Monstrosity",
+        },
+        {
+            name = "Time-Twisted Scourge Beast",
+        },
+        {
+            name = "Unstable Assistant",
+        },
+        {
+            name = "Volatile Sailor",
+        },
+        {
+            name = "Wastewander Host",
+        },
+        {
+            name = "Wretched Horror",
+        },
+        {
+            name = "Ziggurat Defender",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: plague_eruptor ===
+
+-- === ENTRY: petalwing ===
+-- generated: ea12974a8c4e
+NS.RegisterSpecies("petalwing", {
+    kind = "species",
+    title = "Petalwing",
+    subtitle = "Species",
+    source = "Petalwing",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "petalwing" },
+    facts = {},
+    summary = [=[Petalwings are bird-like florafaun found on Harandar.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Petalwings are tameable by hunters as part of the carrion bird pet family.]=],
+        },
+    },
+})
+-- === END: petalwing ===
+
+-- === ENTRY: pug ===
+-- generated: cc6495773ef1
+NS.RegisterSpecies("pug", {
+    kind = "species",
+    title = "Pug",
+    subtitle = "Species",
+    source = "Pug",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "pug" },
+    facts = {},
+    summary = [=[
+        The pug is a type of small dog with a wrinkly, short-muzzled face and a curled tail. Although small, pugs are very dangerous when provoked. They appear to be common companions in human societies.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Adopted Puppy",
+        },
+        {
+            name = "Kidnapped Puppy",
+        },
+        {
+            name = "Pug",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As companion",
+            text = [=[- Perky Pug is rewarded from Looking For Multitudes.]=],
+        },
+    },
+})
+-- === END: pug ===
+
+-- === ENTRY: pink_elekk ===
+-- generated: ec48f8927f75
+NS.RegisterSpecies("pink_elekk", {
+    kind = "species",
+    title = "Pink elekk",
+    subtitle = "Species",
+    source = "Pink elekk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "pink elekk" },
+    facts = {},
+    summary = [=[
+        Pink elekks are sometimes hallucinated by drunk people. During the annual Brewfest, reports of pink elekks come in from the various beer gardens set up across Azeroth. The elekks can't be harmed with normal weapons, but an Elekk Dispersion Ray can be used to make their forms dissipate. People who don't wish to actually get drunk can use Synthebrew Goggles to see them instead.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                A pink elekk, tameable by hunters as part of the Mammoth pet family, can be found in the Grim Guzzler of Blackrock Depths during Brewfest.
+            ]=],
+        },
+    },
+})
+-- === END: pink_elekk ===

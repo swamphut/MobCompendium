@@ -1036,13 +1036,13 @@ NS.RegisterSpecies("dragonhawk", {
 -- === END: dragonhawk ===
 
 -- === ENTRY: dragonspawn ===
--- generated: c472d3b0ea24
+-- generated: 880b018e41d3
 NS.RegisterSpecies("dragonspawn", {
     kind = "species",
     title = "Dragonspawn",
     subtitle = "Species",
     source = "Dragonspawn",
-    aliases = { "black_dragonspawn", "infinite_dragonspawn" },
+    aliases = { "black_dragonspawn", "infinite_dragonspawn", "green_dragonspawn", "twilight_dragonspawn" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "dragonspawn" },
     facts = {
@@ -1168,12 +1168,13 @@ NS.RegisterSpecies("dragonspawn", {
 -- === END: dragonspawn ===
 
 -- === ENTRY: drakonid ===
--- generated: 9a8971d3fe32
+-- generated: a5e2592562cd
 NS.RegisterSpecies("drakonid", {
     kind = "species",
     title = "Drakonid",
     subtitle = "Species",
     source = "Drakonid",
+    aliases = { "black_drakonid", "twilight_drakonid", "blue_drakonid", "infinite_drakonid" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "drakonid" },
     facts = {
@@ -1711,13 +1712,13 @@ NS.RegisterSpecies("deepsea_crab", {
 -- === END: deepsea_crab ===
 
 -- === ENTRY: deer ===
--- generated: 67b2388840b7
+-- generated: 56fe7c577d2f
 NS.RegisterSpecies("deer", {
     kind = "species",
     title = "Deer",
     subtitle = "Species",
     source = "Deer",
-    aliases = { "stag" },
+    aliases = { "stag", "doe" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "deer" },
     facts = {},
@@ -1857,3 +1858,885 @@ NS.RegisterSpecies("demolisher", {
     },
 })
 -- === END: demolisher ===
+
+-- === ENTRY: deep_sea_murloc ===
+-- generated: 9d0a1ddd5adb
+NS.RegisterSpecies("deep_sea_murloc", {
+    kind = "species",
+    title = "Deep sea murloc",
+    subtitle = "Species",
+    source = "Deep sea murloc",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "deep sea murloc" },
+    facts = {
+        { "Environment", "Underwater" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Deep sea murlocs, also called deep murlocs, are a species of anglerfish-like murloc that lives in the ocean depths, in locations such as Vashj'ir and the Throne of the Tides. They possess long, sharp fangs and phosphorecent antennae which they use to lure fish out of the reeds. Larger individuals hunt for fish in the kelp, while the smaller ones practice some kind of magic.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Murloc High Sorcerer",
+        },
+        {
+            name = "Coldlight Hunter",
+        },
+        {
+            name = "Coldlight Oracle",
+        },
+        {
+            name = "Deep Murloc Drudge",
+        },
+        {
+            name = "Deep Murloc Hunter",
+        },
+        {
+            name = "Deep Murloc Invader",
+        },
+        {
+            name = "Glimmerdeep Tidehunter",
+        },
+        {
+            name = "Redgill Scavenger",
+        },
+        {
+            name = "Blindlight Bilefin",
+        },
+        {
+            name = "Blindlight Murloc",
+        },
+        {
+            name = "Blindlight Razorjaw",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: deep_sea_murloc ===
+
+-- === ENTRY: dragon ===
+-- generated: 11836a9fd0ed
+NS.RegisterSpecies("dragon", {
+    kind = "species",
+    title = "Dragon",
+    subtitle = "Species",
+    source = "Dragon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dragon" },
+    facts = {
+        { "Leader", "Vyranoth" },
+        { "Organization", "Various dragonflights" },
+        { "Faction", "Kingdom of dragons, Valdrakken Accord, Wyrmrest Accord, Pantheon of Order, Old Gods' forces, Independent" },
+    },
+    summary = [=[
+        Dragons are immense, powerful, winged reptilian creatures. Those on Azeroth were created from proto-dragons by the titans and their keepers to safeguard the world millennia ago. They are divided into several types called dragonflights, which are identified by their coloration: red, blue, black, green, and bronze. The leaders of each group are called the Dragon Aspects. Lesser dragonflights and organizations beyond the main five also exist, which are usually off-shoots of the other flights in some capacity. Other variants have been seen on both Draenor and K'aresh, in the form of fey dragons and void dragons, respectively. The titan Eonar also held dragons on her personal sanctum of Elunaria, though it is unknown from where they originate.
+
+        Dragon is the name for these beings in the Common language. It's not confirmed what they call themselves in Draconic. In Orcish, dragons are called nelghor, meaning "loyal beasts". The Dragonmaw clan originally used this word to refer to their rylak mounts on Draenor. After arriving on Azeroth, they applied the term to dragons as well. All orcs eventually came to refer to dragons as nelghor.
+
+        After the fall of Deathwing during the Cataclysm, the Aspects lost their titan-given powers as well as the ability to reproduce, though they still remained powerful sorcerers. Following the blooming of Amirdrassil on the Dragon Isles, the Dragon Aspects were empowered this time by Azeroth herself, and it seems their dragonflights can now reproduce once more.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Dragonflights",
+            text = [=[
+                {| width="left" border="0" cellspacing="0" cellpadding="0" style="table-layout:fixed;"
+                |- valign="top"
+                |
+            ]=],
+        },
+        {
+            title = "Main",
+            text = [=[
+                - Black dragonflight
+                - Blue dragonflight
+                - Bronze dragonflight
+                - Green dragonflight
+                - Red dragonflight
+                |
+            ]=],
+        },
+        {
+            title = "Derived",
+            text = [=[
+                - Chromatic dragonflight created as experiments in Blackrock Mountain from samples of the five main dragonflights.
+                - Infinite dragonflight corrupted bronze dragons that seek to subvert the timelines.
+                - Netherwing dragonflight created by black dragon eggs being altered by energies of the Twisting Nether.
+                - Nightmare dragonflight corrupted green dragons by Old Gods' forces.
+                - Twilight dragonflight originally created with experimentation from various dragonflights' stolen eggs through dark magic.
+                |
+                |}
+            ]=],
+        },
+        {
+            title = "Biology and culture",
+            text = [=[
+                Although each dragonflight has its own unique characteristics, there are a number of traits shared by all dragons.
+            ]=],
+        },
+        {
+            title = "Physique",
+            text = [=[
+                The older a dragon gets, the larger they grow. They have enough sexual dimorphism that it's possible to determine if they're male or female based on their appearance. Specifically, males have larger crests.
+
+                Dragons have keen senses far surpassing even those of high elves, including exceptional hearing, eyesight, night vision, and smell. They are able to recognize the scents of individual mortals, and some mortals even say that they can, within limitations, smell magic.
+
+                Dragons are covered in defensive scales, but they're vulnerable at the back of the skull and can be killed if struck there. Dragon scale is an extremely strong and durable material, and very small amounts of it can go a long way in crafting. One of the few things capable of ripping through their scales are the beings' own claws. When a dragon shakes their body, their scales clatter rhythmically. They generally lose scales in the same way that other creatures lose fur. The exposed area eventually hardens and becomes new scales, but until then, the soft flesh is vulnerable to weapons and poison. Holding a scale or other part of a dragon supposedly grants a hold of their power, as expressed in a saying once heard by Rhonin: "To bear some bit of the greatest of leviathans is to have a hold on their power". Korialstrasz internally remarked that a gem he had magically fashioned from one of his scales bore properties that would've astounded any mage if they'd known how to cast "dragon magic", which few do.
+
+                Dragons are known for their deadly breaths, each dragonflight having a different one. But cutting off their air passage when they are seeking to unleash their internal powers might end in catastrophic results, such as the dragon exploding from within.
+
+                Dragon blood is scarlet in color. Most animals can't tolerate ingesting dragon blood, with the notable exception of crocolisks, whose stomachs are protected like plate armor.
+
+                While the blue dragonflight are the ones most attuned to it, all dragons are "creatures of magic". As a result, draining the magic from them is even more lethal than plunging a sword through their throat. Dragons always keep various natural magical defenses about themselves.
+
+                Dragons are born to the sky. Despite their size, they can leap into the air with less effort than many other flying creatures, fly much faster than hippogryphs and most other creatures, and cover several miles in a matter of minutes. They can fly at least as high as Azeroth's stratosphere, thousands of feet above the ground. Racing has always been a popular competition among dragons, and they play games where they maneuver through mountain ranges from the moment they can fly.
+
+                They are also skilled swimmers. Some are more born to the water than others, but even members of the red dragonflight—who are primarily creatures of the sky—can swim very well, and Korialstrasz had the ability to hold his breath for more than an hour.
+
+                Dragons do not need as much sleep as most races. They can slumber for minutes, days, or weeks at a time, depending on the circumstances. During some periods, the black dragon Sinestra went for more than a century without sleeping, though this is not normal for most of her kind. Dragons do dream, a fact not limited to the green dragonflight.
+
+                At least some dragons can survive being submerged in lava, but only for a short time before burning to death. If gravely injured, red and black dragons can dive into lava and use its heat to revive themselves, but this is more the way of the black flight and is a very unpleasant experience for reds.
+
+                Dragons are capable of making a vocalization called a bugle. It could be used for celebration, warning, or declaring one's presence, and was often used in warfare while coordinating troops. They could sometimes be mistaken for a hunting horn.
+            ]=],
+        },
+        {
+            title = "Language and naming",
+            text = [=[
+                Draconic is the language of dragons. Every dragon has a unique name; among them, "a name is granted to one and one alone". Most of the dragonflights have unique naming patterns, however, not all use them extensively.
+            ]=],
+        },
+        {
+            title = "Behavior",
+            text = [=[
+                Dragon minds are far more complex and advanced than those of the short-lived races. They think on a larger scale and can cope with sensory impressions that humans would find overwhelming, such as a spell to expand one's view in all directions.
+
+                Among their kind, many dragons regard with arrogance the mortal races which they call the "lesser races". The others are intrigued by them, and take pleasure in mingling among them with their mortal forms.
+
+                Since dragons live long, and their mind refuses to forget the horrors that have beset this world for ages upon ages, the duty and burdens of the world can often weigh heavy on their mind wishing for silence or the peace of a dream. Consequently, some dragonkin specialize in tinctures and tonics to ease the burdens for a time, so that the dragons might find their way to a dream.
+
+                A common draconic show of affection is to gently nuzzle each other. They can also hug each other by folding their wings around the other's body. They express respect or obeisance by bowing their heads (which can also be done as a polite greeting) and gratitude by sliding their tails back and forth. They prick up their ears when attentive and flatten them against their skulls when angered. Dragon cheers are described as sounding thrumming and musical, and their laughter is oddly sweet and bell-like. When fighting, they snap, hiss, and display their teeth and claws to each other. Despite being covered in scales, dragons visibly blush when they feel embarrassed.
+
+                Objects called oathstones are important to dragons as bonds of agreement.
+
+                Dragons enjoy the sport Lish Llrath.
+            ]=],
+        },
+        {
+            title = "Life cycle",
+            text = [=[
+                Dragon is both the name for the race as a whole and the short title for the mature-aged dragon (aka "mature dragon"). When young, dragons are known for their bloodlust, which they eventually grow out of when becoming older and wiser. Once a dragon has come of age, it is acceptable for them to choose a different gender identity than the one they were born with if they wish.
+
+                While full dragons can vary greatly in size and power, most easily exceed the size of a small dwelling and are covered in brilliant, defensive scales that reflect the color of their namesake flight. Likewise, any horns, growths, fins, or crystals unique to their Aspect's titan calling have reached full maturity. Once fully grown, aging appears to slow drastically, allowing dragons to enjoy exceptionally long lifespans.
+
+                - Whelp (whelpling)
+                - Drake
+                - Dragon (mature)
+                - Wyrm
+            ]=],
+        },
+        {
+            title = "Reproduction",
+            text = [=[
+                As with most reptilian life on Azeroth, dragons are oviparous and thus produce their young by way of eggs that hatch after a set period of maturation. While the incubation time from egg to whelp remains a secret of the dragonflights, one can identify an egg nearing its prime by its rough, stony texture and the appearance of protective spikes.
+
+                Since the fall of Deathwing during the Cataclysm, the main dragonflights have all lost the ability to lay eggs.
+
+                According to Sinestra, it was possible for dragons from different flights to interbreed, but the flights tended to keep strictly to their own kind due to tradition and prejudice.
+
+                When dragons could still reproduce, only half of all eggs ever hatched, and only half of those who hatched survived to adulthood—a harsh beginning to a life of wonder and glory. Dragon eggs can range from being the size of an elf's fist to being almost as large as one whole elf. Newly-laid eggs are smooth and nearly round. As they get closer to hatching, they take on an oval shape, and their shells become rough and scaly. At this point, they shine with a pulsing glow from within and have veins running through their thick shells. Dragons are already conscious while in their unhatched eggs. Following the emergence of Amirdrassil and the subsequent re-empowering of the Dragon Aspects, it seems the dragons can reproduce once more.
+
+                Dragons from the same clutch of eggs refer to each other as "clutch brother"/"clutch sister" and are considered the closest of siblings, forming special bonds due to a keen awareness shared by all egg-bound dragons. Dragons also use the term "my blood" for individuals they have close ties with; not just comrades or members of the same flight, but closer yet, such as clutch siblings or parents and offspring.
+            ]=],
+        },
+        {
+            title = "Death and afterlife",
+            text = [=[
+                When dragons near the end of their lives, they fly to the Dragon Wastes in the center of the Dragonblight in Northrend to die and enrich the land with their passing. As a result, the Dragon Wastes are a place of powerful magical energies left by the spirits of the dead dragons, and some of their bones still hold this power. The taunka believe that this magic can be wielded by those that the dragons' spirits deem worthy. The reason they fly specifically to the Dragonblight is possibly because it is the site of Wyrmrest Temple and the Chamber of Aspects, where the Dragon Aspects were allegedly empowered by the Pantheon of Order. Many choose to set their bodies close to the resting place of Galakrond, since he is (incorrectly) believed to have been the progenitor of dragons.
+
+                Kalecgos has variously thought of his own soul as "what passed for a dragon's soul" and "any soul one of his kind might have", implying that their souls are different in some way from short-lived races. Members of the blue dragonflight often stay near the Dragonblight to commune with the spirits of long-dead dragons.
+
+                As they are creatures of the sky, the Wild God Aviana considers dragons to be under her protection. The souls of dragons who died are brought to Aviana's realm, the great tree G'Hanir in the Emerald Dream, to spend the afterlife alongside birds and other winged creatures. Some dragons believe that the spirits of their dead kin "ascend" to the Chamber of Aspects. Zeryxia claimed that she could hear the voice of the deceased Sintharia whispering to her from "the Dark Beyond". After Ysera died, her soul was sent to the Shadowlands realm of Ardenweald to recover in a wildseed, while Sapphiron was summoned by Kel'Thuzad in the form of an undead dragon in Maldraxxus. Maldraxxus is also home to other undead dragons such as Xantuth the Blighted and the Rotwing Construct, but their origin is not stated.
+            ]=],
+        },
+        {
+            title = "Shapeshifting",
+            text = [=[
+                Dragons (and some other dragonkin, like the dracthyr and drakonid) have the innate ability to shapeshift into many different forms, primarily the various humanoid races. As evidenced by Alurmi, Wrathion, and some of Chronormu's appearances, they have this ability even when they are as young as whelps. Ysera was the one who came up with the idea of visages, in order to approach mortal races without scaring them and so they could better empathize with and understand them. The spell to do so was designed by Malygos.
+
+                They shapeshift for a variety of reasons, the main one being that it is easier to communicate, work with, and live among mortals while wearing a mortal guise. When the Aspects first realized that dragons were destined to share Azeroth with the younger races, the timeways told them that they had to learn to live alongside them. As such, each of them took on a form to allow them to see the world as the young races do. The dragonflights keep disguised spies placed among each of the younger races, who (in the dragons' view) have a tendency to cause disasters when left to their own devices. Even when the mortals they interact with know their true nature, some dragons choose to use their humanoid form to appear less threatening as a show of courtesy. Other reasons include moving unnoticed through areas where a being as large as a dragon would be easily spotted, fitting in smaller spaces, or even for enjoyment: one of the great pleasures of humanoid forms is that soft skin is more sensitive to receiving a loving touch than scales. According to Desharin, dragons generally do not use their disguises to take positions of power among the short-lived races, with some exceptions: black dragons often use humanoid disguises to manipulate mortal affairs (with Deathwing and Onyxia both famously infiltrating human kingdoms) and Korialstrasz became a member of the Council of Six under the name Krasus. Up to the Second War, it was considered a secret even amongst mages that dragons had such transformation powers.
+
+                All dragons are individuals and prefer different shapes for different reasons, though some dragons will have shapes looking like those of their own relatives. Deathwing, Onyxia, and Nefarian all had visage shapes featuring similar facial features. When a dragon comes of age, they undergo a ceremony known as Visage Day and cast a special incantation that defines their main mortal form ("visage"). The choice of visage is deeply personal and says much about the dragon's personality, as it is not only about how they wish for others to perceive them, but also about how they see themselves and how they experience the world alongside others. The guises of the former Aspects are elaborate and formal, as they command the respect of both dragons and mortals, and many dragons follow their example with their own visages. Others like Kalecgos intentionally choose humbler forms as a contrast to this, since they want to walk among mortals as friends and equals. Yet others, like Onyxia, view shapeshifting solely as a tool to manipulate mortals and take what they want, which was reflected in Onyxia's choice of a form that appealed to human vanity. Tyrygosa refuses to take the form of a human, since she finds elves to be more aesthetically pleasing. While all dragons decide for themselves what form they want to use, each of the main dragonflights tends to gravitate to appearing as certain races. Greens prefer the forms of night elves due to their relationship with Malfurion Stormrage. Reds prefer high elves / blood elves, blues prefer humans, and bronzes (though their task necessitates a variety of disguises) seem to enjoy appearing as gnomes.
+
+                Even after choosing a visage, dragons are not limited to a single disguise and can assume any form they wish, as shown by Deathwing, Korialstrasz, Acridostrasz, Kairozdormu, and Vaelastrasz all appearing as different races on different occasions. However, if they use a form different from the one they're used to, this may be evident by unnatural-looking movements.
+
+                They are not limited to appearing as humanoids—for example, they can also take on the appearance of proto-dragons or disguise themselves as part of a tree— or even lifeforms that don't already exist. A red dragon assigned to spy on Cenarius prior to the War of the Ancients used a form whose face resembled a strange mix of reptile and elf. During his long madness, Malygos wore the form of a strange, insect-like humanoid creature, and on one occasion, Nozdormu used an elf-like shape with the face of an owl. Dragons also do not need to transform the entirety of their body all at once, and can instead choose to alter only certain parts of it, such as stretching a smile to inhuman length and revealing menacing draconic teeth.
+
+                Transforming is normally a quick process that takes place in the space of a heartbeat or the blink of an eye, with the dragon's body changing faster than the eye can follow. Sometimes, the transformation is accompanied by a swirl of magic that envelops the dragon as they shift, such as a cloud of golden magic for Nozdormu and Chronormu, swirls of arcane magic for Kalecgos, and a cloud of ash for Onyxia. However, rapidly shifting back and forth can be very painful and exhausting.
+
+                Dragons are more vulnerable in mortal form, such as being more sensitive to poison, but they can still survive wounds and injuries that would kill or incapacitate humans and other mortal races. Their senses—including sight, smell, and night vision—remain much more acute than those of the beings they disguise themselves as, though their night vision is implied to be weaker than when they're in their true shape. When in mortal form, they also require far less food than when they are in their dragon form.
+
+                Many dragons have nicknames they use when in the company of mortals, since dragon names can sound "a bit formal" for the younger races. The clothes they wear in their humanoid forms are not true clothes but rather a false image conjured by the dragon. This also means that they are much more durable than true garments. If such clothes do get damaged, the disguised dragon can make them whole again with a simple wave of their hand. When they resume their dragon form, any clothes they're wearing either fade to nothing or get shredded, fly into the air, and settle on their body to become scales. If a dragon carries an injury in their true form, this will be reflected in their mortal guise as well (such as with Sinestra's various scars and burns). If they die while shapeshifted, they remain in their shapeshifted form.
+
+                Various factors can cause dragons to become trapped in their mortal guise. During the Cataclysm, Ysondre appeared exclusively as a night elf since she was too weak to assume her true form. Dar'Khan Drathir used an enchanted collar to keep Kalecgos trapped in his mortal form. Years later, the Twilight's Hammer did the same to Kirygosa using a magical chain.
+            ]=],
+        },
+        {
+            title = "The Dragon Aspects",
+            text = [=[
+                The titans chose a member of each of the five dragonflights to watch over Azeroth in their absence. Several have died, though others have risen to take their place:
+            ]=],
+        },
+        {
+            title = "Consorts",
+            text = [=[
+                The Aspects are aided in their tasks by their consorts, who are their companions, partners, and lovers. Typically, they are chosen by traditional draconic courtship rituals; though a consort may be smarter or more powerful than the average dragon, only those loved by the Aspect will rise to the position. The consorts at any given time are led by the Prime Consort, the one who has held the position longest or is else the most capable. Typically, an Aspect would have three or four consorts at any time.
+            ]=],
+        },
+        {
+            title = "Other consorts",
+            text = [=[
+                - Nozdormu has three other unnamed consorts.
+                - Alexstrasza has two other unnamed consorts who both perished during the Second War. At least two Ruby Consorts.
+                - Ysera has at least two Emerald Consorts.
+                - Malygos had at least two Azure Consorts. See also Consort of Malygos
+                - Deathwing had at least two Obsidian Consorts.
+            ]=],
+        },
+        {
+            title = "Other draconic species",
+            text = [=[
+                - Chimaera
+                - Dragon golem
+                - Faerie dragons
+                - Fel dragons
+                - Proto-dragons
+                - Storm drakes
+                - Undead dragonkin
+                - Plagued dragon
+                - Dragonspawn
+                - Drakonid
+                - Drakeadon
+                - Dragonman
+                - Cloud serpents are frequently referred to as dragons, but are not directly related to the dragonflights.
+                - Veilwings
+            ]=],
+        },
+        {
+            title = "Warcraft II",
+            text = [=[
+                Dragons first appeared as a unit of the Old Horde in Warcraft II: Tides of Darkness. They were described as such:
+
+                Dragons are native to the untamed northlands of Azeroth. Reclusive by nature, Dragons have had little contact with their earthbound neighbors over the centuries. Rend and Maim, the Chieftains of The Black Tooth Grin clan, masterminded the capture of the Dragon Queen Alexstraza by the Dragonmaw clan. With their Queen held captive, these majestic creatures have been forced into subservience by the Horde - her progeny being raised by the Dragonmaw clan to slaughter the enemies of the Horde.
+
+                By combining their incredible destructive powers with a keen intellect, the Dragons represent the single most powerful force within the Horde. The devastating flame that issues forth from the mouths of older serpents can level any number of enemy troops, while their powerful wings allow them to tirelessly soar through the skies.
+
+                Despite being depicted with green sprites, the dragons of Warcraft II were enslaved members of the red dragonflight as later lore developed. These red dragons were additionally explained to be mounted by orcish riders instead of acting on their own. The Dragonmaw riders launched attacks on Lordaeron throughout the war and even after its end.
+
+                In Beyond the Dark Portal, the dragons of the Horde were then being described as once having been enslaved but now continuing to feed upon humans, roosting at Blackrock Spire and being led by Deathwing. Later lore changed them to being willing members of the black dragonflight.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: see here
+            -- zones = { "" },
+            text = [=[
+                Note: The following focuses on the overall history of dragonkind, for more information on each flight, see here.
+            ]=],
+        },
+        {
+            title = "Dawn of dragonkind",
+            -- Mentioned: Galakrond, proto-dragon, gryphon, wyvern, Warcraft III, manual
+            -- zones = { "" },
+            text = [=[
+                The proto-dragons were the ancestors of dragons before they evolved into the sapient, beautiful majestic creatures that they are known as today. Dragons share a common ancestry with both gryphons and wyverns, but it is unknown how far back they diverged.
+
+                Around 20,245 BDP, Keeper Tyr along with the help of five powerful and intelligent proto-dragons - Alexstrasza, Malygos, Neltharion, Nozdormu, and Ysera - defeated the massive, corrupted, bloodthirsty proto-dragon known as Galakrond. Tyr later suggested to the other Keepers to empower them as defenders of Azeroth since they proved they were able to stand for the planet. While Prime Designate Odyn disagreed and forbade the others from proceeding with that idea, they eventually decided to go against him and reached out to the Pantheon of Order. Each of the titans blessed the proto-dragons with a portion of their vast power, channeled through the keepers. Aman'Thul, the Highfather of the Pantheon, charged the bronze dragon Nozdormu with guarding over time itself and police the ever-spinning pathways of fate and destiny. Eonar, the titan patron of all life, blessed both the red dragon Alexstrasza and her younger sister, the green dragon Ysera, so they would safeguard all living creatures and watch over the growing wilds of the world, respectively. Norgannon, the Titan lore keeper and master magician, made the blue dragon Malygos the guardian of magic and hidden arcanum. Finally, Khaz'goroth, the Titan shaper and forger of the world, gave the black dragon Neltharion dominion over the earth and the deep places of the world.
+
+                The Keepers then went on to imbue hundreds of proto-dragons with the same grace and power of the Aspects, thus creating the five dragonflights of Azeroth. However, mortals are told that the dragons were created from Galakrond, also known as the "Father of Dragons" and "progenitor of dragonkind". This is a rumor spread by the Aspects themselves in order to prevent proto-dragons and dragons from doing cannibalism to become like Galakrond; immeasurably powerful but also mad.
+
+                Though each of these flights would serve a different Dragon Aspect, they would all be bound by their duty to protect Azeroth. To strengthen the bond between them, the Keepers also forged a grand tower in northern Kalimdor named Wyrmrest Temple. It would serve as the heart of the dragons' culture, a sanctuary where they could gather and discuss their activities, but above all, it would stand as a symbol of their unity. The time following this came to be known as the age of dragons, when the civilization of dragonkind was at its peak.
+
+                In time, Tyr created the refti, a titan-forged race that would work in harmony with the dragons. He also crafted the facility Uldorus for the dragons, which they started calling "Tyrhold", much to his embarrassment. Meanwhile, the Aspects uplifted the tarasek into the first drakonid, with the roles of guardians, warriors, architects, craftsmen, and caretakers of the dragons' sacred sites. One of their topmost missions is to protect the dragon eggs of their flight.
+
+                Though many proto-dragons chose to become infused with Order magic, others were disturbed by the changes and titanic influences it brought, and afraid of the dragons' newfound power. These proto-dragons were unified into the Primalists by Iridikron and Fyrakk, who became the first Primal Incarnates. Under their leadership, they grew the Primalists by taking advantage of anger from events such as the Winterskorn War and spreading rumors about the Dragon Aspects ordering unethical deeds, such as the kidnapping of tarasek to create subservient drakonid. But unbeknownst to them, Tyr had recently instructed the Dragon Aspects to grow their numbers by stealing eggs from proto-dragons. While the Aspects initially balked at the proposal, they were afraid of both the Primalists and disobeying the keeper's will, and began a program of taking eggs from the wild to be raised as ordered dragons in their flights.
+
+                Over the next 200 years, relations remained tense but peaceful between the two groups. The kingdom of dragons grew both in population and in scale, with places such as Valdrakken, the Ruby Life Pools, and the Obsidian Citadel finishing construction. But at the same time, Ikronia and Raszageth, the third Incarnate, began attacking mortal villages and blaming them on the dragonflights, sending tarasek and mortals alike scrambling to the Primalists while proto-dragons, including Alexstrasza's friend Vyranoth, grew untrusting of the Aspects.
+
+                During this time, Neltharion was concerned about this festering schism between Primalists and dragons, but the other Aspects dismissed his concerns, with the Dragonqueen hoping to resolve the tensions through communication. Fearing conflict was inevitable, the Earth-Warder created the laboratory of Aberrus in Zaralek Cavern, where he combined kidnapped mortals with draconic essence in search of the perfect soldier to counter the Primalists. While he suffered countless failures and setbacks, he eventually succeeded in creating the dracthyr, which he sent to the Forbidden Reach for further training.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Primalists, Forbidden Reach, Azurathel's dialogue with Emberthal, Battle of Stormsunder Crater, World of Warcraft: War of the Scaleborn, Oathbinder
+            -- zones = { "" },
+            text = [=[
+                But one day around 20,000 years ago, Raszageth discovered the Reach and the dracthyr within, and launched a surprise attack that became known as the Battle of Stormsunder Crater. While it was only garrisoned by a token force of black dragons, the dracthyr proved themselves incredible warriors, made both loyal and fearless by the Oathbinder, a titan relic Neltharion used to control their wills. But during the battle, when Raszageth seemed on the verge of defeat, she used a bolt of lightning to destroy the Oathbinder, fracturing the dracthyr's unity. Neltharion, consumed by fear and despair, resorted to the Void to capture her. In the wake of the battle, he requested his friend Malygos seal the dracthyr away and swear to never mention their existence to the other Aspects.
+
+                In the wake of this battle, the Dragon Aspects formally declared war on the Primalists and banned all proto-dragons from their lands. But at the same time, the Primalists learned about the stolen eggs, and the knowledge that hundreds or even thousands of their children had been taken drove many proto-dragons to join the Primalists, including ancient and powerful individuals such as Oxoria and Vyranoth. At the same time, the drakes born from those stolen eggs were rattled by this knowledge. One of them, Talinstrasz, even visited Vyranoth in order to learn more and would convince a small number of his fellow drakes to join the Primalists.
+
+                Over the next 25 years, the Primalists began a campaign against the kingdom of dragons. At first, they were unable to attack the Broodlands directly, as the Aspects had created a barrier to kill any proto-dragon that crossed it, but they could still attack their holdings outside the barrier, such as Wyrmrest Temple. During this time, the Broodlands became increasingly militarized as the Aspects prepared for war, constructing the Vault of the Incarnates to seal away the Incarnates and Algeth'ar Academy to train drakes for war. The dragonflights fought carefully, seeking to minimize losses while draining the Primalists of resources, but eventually the Primalists reached their borders.
+
+                While the barrier had the potential to hold them off, it was sabotaged by a group of blue dragons affiliated with Talinstrasz. The next few days saw fierce fighting as both Fyrakk and Vyranoth led the Primalists against the western border, causing serious casualties to the dragonflights. However, the Aspects hatched a plan to capture Fyrakk by taking advantage of his rash nature, luring him to the Obsidian Citadel and catching him by surprise. The battle, known as the Battle of Flamesfall, was the deadliest of the war so far, killing over 500 proto-dragons and an unknown number of ordered dragons.
+
+                While the loss of Fyrakk slowed the Primalists, it did not stop them. War continued in the Reach while Vyranoth switched to attacking Thaldraszus, seeking to free her kin and capture Valdrakken. The Veiled Ossuary was swiftly captured, while Vyranoth struggled to besiege Algeth'ar with its magic-using defenders. Battles grew increasingly costly, and dragons aligned with the Primalists continually sabotaged the Aspects' efforts. After a particularly harsh battle in Algeth'ar, Alexstrasza challenged Vyranoth to a one-on-one duel, which she accepted. While the Dragonqueen was away, Iridikron launched a surprise attack against Valdrakken itself, using tunnels he had prepared in secret. Neltharion noticed the ploy just before the attack was launched, and mounted a desperate but ultimately successful defense. After Iridikron's failure in Valdrakken and Vyranoth's capture, the Aspects went on the offensive, swiftly claiming the territory up to his lair of Harrowsdeep. The subsequent Battle of Harrowsdeep was won despite the Primalists' alliance with the djaradin, and the final Incarnate was imprisoned after more than 200 years of warfare.
+
+                After the war ended, Cysanz and Dragon Queen Alexstrasza met at Wyrmrest Temple to discuss the terms of peace. The Incarnates would remain imprisoned for their crimes, and the primal dragons swear to not again raise wing or talon against the Broodlands — in exchange, the dragonflights would withdraw entirely from the Dragonwilds and would never again steal a primal egg from its nest. Cysanz also requested that the drakes that had been encouraged to defect from the dragonflights would be granted pardons for their actions and allowed to fly free once more; a request that Alexstrasza fulfilled despite the uncertainty of the other Aspects. For the next 10,000 years, the Broodlands would remain free of conflict, though Neltharion continued to hear whispers of increasing intensity.
+            ]=],
+        },
+        {
+            title = "Deathwing's betrayal",
+            -- Mentioned: Dragon Soul, Highborne, Burning Legion, Well of Eternity, War of the Ancients, Dragon Isles
+            -- zones = { "" },
+            text = [=[
+                Ten thousand years ago, when the Highborne opened the portal for the Burning Legion through the Well of Eternity, marking the start of the War of the Ancients, all the dragonflights left the Dragon Isles to join the fight against the demonic invaders. On the battlefield, Neltharion led the dragon forces, consuming the demons under their fiery breaths, but their strength was not enough. Under the orders of Dragonqueen Alexstrasza, the dragons convened at their ancient meeting ground of Wyrmrest Temple to discuss how best to hold back the Legion's invasion. It was during one of these gatherings that Neltharion convinced his fellow Aspects and the dragons of all the other flights to sacrifice a portion of their power and infuse it into a magical matrix that greatly enhanced the device's power, the Dragon Soul. During the artifact's empowerment, the area where the ritual took place was surrounded by a giant, impenetrable magical barrier, as Neltharion didn't want anything or anyone to stop the ritual. This barrier was guarded from the inside by dragons from all flights. The black flight, however, had secretly refrained from imparting any of their own power.
+
+                Amid a furious battle between the demons and the Kaldorei Resistance, the five dragonflights made their final assault, and Neltharion unleashed the full might of the empowered Dragon Soul, utterly decimating the Legion. However, the Black Aspect then revealed his madness and turned the weapon against his own allies, night elf and dragon, killing thousands and demanding that all of Azeroth bow to his mastery. Malygos and his blue dragonflight attempted to stop Neltharion, who summarily executed the entirety of the flight with the exception of the Aspect of Magic himself. The other dragons were locked in Deathwing's control until the unexpected intervention of Korialstrasz broke his concentration and allowed the other dragons to counter-attack. This proved a failure, however, and Neltharion scattered the hundreds of assembled dragons before retreating from the field of battle, taking the Dragon Soul with him.
+
+                Though Neltharion's assault was short-lived, it had changed the world forever. Single-handedly, he had shattered the unity and power of the great dragonflights. On seeing his followers die, Malygos was driven mad with a grief that would linger for thousands and thousands of years. Henceforth, Neltharion would be known as Deathwing, and his treachery would curse his own flight to a life of fear and seclusion. The Dragon Wars began just after the betrayal, leading all the dragonflights against the black dragonflight, which left the dragon race in a state of near-extinction. The black dragons were hunted down and nearly annihilated, and the Dragon Isles were ultimately sealed after they defeat.
+
+                To ensure Deathwing would never hold power over dragonkind again, Alexstrasza, Ysera, and Nozdormu placed an enchantment upon the Demon Soul, so that no dragon could wield it, and hid the foul disc deep beneath the earth. The trio then visited the night elven survivors to present the devastated race a gift. The Dragon Queen planted a colossal tree that scraped the heavens, named Nordrassil, within the new Well of Eternity.
+
+                According to Legends of the Four Hammers, the Dragonhunter lived in a distant era when dragons tormented her people, and after her village temple was destroyed, she rallied the local tribes as their queen and killed all of the dragons. Eliezer Hammerbeard theorized she may have fought against Deathwing and his flight, leaving a draconig slag from a metal idol in her birth village as proof.
+            ]=],
+        },
+        {
+            title = "Before the Great Wars",
+            -- Mentioned: blue dragon, red dragon, Azeroth, Malygos, titan, Kirin Tor
+            -- zones = { "" },
+            text = [=[
+                After Deathwing had killed nearly every blue dragon in existence, their entire flight would have gone extinct if not for the actions of Alexstrasza and her red dragons. They gathered the remaining blue dragon eggs and did what they could to hatch and raise new whelps. For a time, some of the Dragonqueen's followers also safeguarded magical artifacts and places of power on Azeroth, fulfilling the blue dragonflight's ancient duties. In time, the flight's ancient biases against mortals were tempered by the influence of the other dragonflights who had stepped in to care for Malygos' clutch in his absence. Unlike the elder blues, this new generation of dragons accepted both the titan mantle of arcane guardianship and the dragonflights' sacred duty to protect Azeroth. Though they initially hid their true identities behind mortal visages, younger blues sought membership within the Kirin Tor to offer their support and to ensure that the elite mages of Azeroth did not misuse magic again.
+
+                During the War of the Shifting Sands in 975 BDP, the qiraji swarmed out of Silithus, pushing into the eastern deserts of Tanaris where they assaulted the Caverns of Time. Consequently, the bronze flight led by Anachronos enlisted the help of the red, green, and blue dragonflights. The mighty dragons joined the night elves and helped drive the qiraji armies back to their city-kingdom. But even with the mighty dragons joining the war, the qiraji were too numerous to vanquish entirely, and Fandral Staghelm feared that the war would never end. Ultimately, the archdruid and the dragons devised a means to end the war immediately: they would lock the insectoids inside Ahn'Qiraj itself. The night elves and dragons gathered before Ahn'Qiraj to complete this task, summoning a great barricade to close off the cursed city behind the Scarab Wall. The dragons suffered few casualties, among them Caelestrasz, Arygos, and Merithra were believed lost, having charged deep into Ahn'Qiraj during the final push. When Staghelm shattered The Scepter of the Shifting Sands in a fit of rage and griefs, Anachronos took the four shards and entrusted each to a member of the four flights, including himself.
+
+                823 years before the First War, a large hunting party of demons were stalking blue dragons in Northrend, having also managed to kill a green one. The Guardian of Tirisfal Aegwynn traveled to the distant north and tracked these demons into the mountains. There, she found that the demons were killing and draining their prey of their innate magic. The mighty dragons, who had fled from the ever-advancing march of mortal societies, found themselves too evenly matched against the dark magics of the Burning Legion. Aegwynn confronted the demons, and with help from the noble dragons, eradicated them.
+            ]=],
+        },
+        {
+            title = "Second War",
+            -- Mentioned: Second War, Demon Soul, Day of the Dragon, Chieftain, Zuluhed the Whacked, Dragonmaw clan
+            -- zones = { "" },
+            text = [=[
+                During the Second War in 5 ADP, Deathwing saw the opportunity to decimate Alexstrasza and her flight. Unable to wield the Demon Soul himself, he sent visions of the artifact to Chieftain Zuluhed the Whacked of the Dragonmaw clan, who claimed the disc for the Orcish Horde. His lieutenant, the warlock Nekros Skullcrusher, used it to enslave the Dragonqueen and most of her flight, turning them into the Horde's hounds of war. For years, Alexstrasza was forced to birth more dragons, and she cried for the deaths of her children and the deaths they caused. The orcs quickly learned how to utilize the great leviathans, and they were forced to wreak havoc throughout the lands of the Alliance of Lordaeron, committing destructive acts such as setting the forests of Quel'Thalas ablaze, and the complete destruction of the third fleet of Kul Tiras.
+
+                Near the end of the war, Deathwing traveled through the Dark Portal to Draenor where he secreted away a cache of black dragon eggs before returning to Azeroth. However, when Ner'zhul recklessly opened multiple portals on Draenor, the magical stress tore the planet apart, and the energies released in this catastrophe altered Deathwing's eggs, resulting in the nether dragons. They became ethereal dragons whose bodies are composed of energies from the Twisting Nether, and without Deathwing's guidance, they ended up finding their own way among the blasted ruins of Outland.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Deathwing, Battle of Grim Batol, ADP, Rhonin, mage, Vereesa Windrunner
+            -- zones = { "" },
+            text = [=[
+                In Year 10 ADP, Nekros built up a sizeable army to reunite the failing Old Horde, but the intervention of Rhonin threw his plans awry. The mage rallied his allies, including Vereesa Windrunner and Falstad Wildhammer, and rushed to Grim Batol with dwarven resistance fighters. As the battle unfolded, they freed Alexstrasza who turned her wrath upon Deathwing. The Aspects Ysera, Nozdormu, and Malygos soon joined her in the fight against their corrupted brother. As the five Dragon Aspects grappled in the sky, Rhonin found a flaw in the ancient artifact and destroyed it. In that moment, the power trapped within the relic escaped, returning to the Aspects, and Deathwing was forced to flee as he could not stand against the newly empowered dragons. For ten thousand years, Deathwing's fellow Dragon Aspects had lived without the full measure of their power, and the sudden return of their strength was physically and mentally exhausting. Needing to recover, the Aspects and most of their flights sequestered themselves away to heal, both physically and emotionally, and thus did not play any significant role in the events of the Third War.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: lair, Blackrock Mountain, Nefarian, dragon whelp, Ragnaros, Underdev/Blackwing Lair
+            -- zones = { "" },
+            text = [=[
+                In his lair at the top of Blackrock Mountain, Nefarian captured whelps from the other four flights and magically combined their traits to form the first chromatic dragon whelps, with the intent to bolster his forces against Ragnaros. His experiments were horrific, brutal, and for years his creations died before hatching. Eventually, a few survived, and he eagerly set his minions to preparing a clutch that would hatch an entire generation of this flight. However, adventurers of the Horde soon killed Nefarian, destroying the chromatic dragonflight with the aid of the red dragon Vaelastrasz.
+
+                Within Scholomance, the Cult of the Damned worked to spread the Plague of Undeath. Under the lead of Vectus, they used black dragon eggs as the basis for their experiments, and hoped to unleash their plagued dragons on the world. However, the Argent Dawn caught wind of their activities and worked to destroy all of them before they could be deployed.
+
+                Meanwhile, several green dragons were corrupted by the Emerald Nightmare and became the nightmare dragons. Warped by the dark powers residing within the Emerald Dream, they passed through into Azeroth, intending to spread madness and terror until they were defeated during the War Against the Nightmare and by the adventurers with the help of Ysondre.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: nether dragon, Zzeraku, Zendarin Windrunner, Sintharia, Deathwing, twilight dragon
+            -- zones = { "" },
+            text = [=[
+                After the nether dragon Zzeraku was captured by Zendarin Windrunner, he was delivered to Sintharia, the prime consort of Deathwing, who fed him little by little to her newest creation, the twilight dragon Dargonax. Hidden deep within Grim Batol, she created the twilight dragonflight using the Balacgos's Bane and shards of the infamous Demon Soul to alter several dragon eggs from various dragonflights. Although these earliest creations proved unstable and were destroyed by Korialstrasz and Kalecgos, Dargonax was more powerful and far more cunning, and only the sacrifice of Zzeraku allowed Iridi and her allies to finally defeat him.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Malygos the Spell-Weaver, magic, Azeroth, Nexus War, Nexus, Wrath of the Lich King Expansion Features/The Nexus
+            -- zones = { "" },
+            text = [=[
+                Having regained a part of his sanity, Malygos the Spell-Weaver assessed that magic had run amok on Azeroth and that it had to be reined in, declaring the Nexus War on all mortal spellcasters. He then began redirecting ley lines to the Nexus, with disastrous consequences, splintering the world's crust and opening up unstable rifts.
+
+                During the war against the Lich King in 27 ADP, Wyrmrest Accord was founded by Alexstrasza after the dragonflights' delegation to the Aspect of Magic was met with hostility. The Dragonqueen gathered together representatives from the other three dragonflights, both to oppose the blue dragonflight and to defend the Dragonblight against the undead Scourge. At the top of Wyrmrest Temple was placed a massive sphere, the Orb of Unity, as a symbol of the dragons' alliance. At the end of the conflict, the Aspects saw no way to end the senseless violence other than destroying Malygos. In the Eye of Eternity, Malygos was ultimately slain by the heroes and agents of the Wyrmrest Accord.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Wyrmrest Temple, Cataclysm, Deathwing, twilight, masters, Twilight Highlands
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm in 28 ADP, and the return of Deathwing, the dragonflights allied with the mortal races of Azeroth to confront the black and twilight dragonflights, and their masters in the shadows. In the Twilight Highlands, full-out warfare has erupted in the Twilight Highlands between the black and red dragonflights, where even the mighty Aspects themselves, Deathwing and Alexstrasza, become engaged in the battle over Grim Batol. In the aftermath, the Dragon Queen decided that the black dragonflight could not be saved and should be totally destroyed.
+
+                After being reanimated by the Twilight's Hammer, Nefarian returned to his own experiments and forged a new generation of chromatic dragons. Under the direction of the mysterious Twilight Father, a massive chromatic dragon named Chromatus was created. He had five heads, one representing each of the dragonflight, and was animated by the energies of the Eye of Eternity and the blood of Malygos's son, Arygos. Chromatus was eventually defeated by the combined might of all the Dragon Aspects with the assistance of Thrall, but his body proved indestructible by any known means and was locked in an arcane prison by Kalecgos and the blue dragonflight.
+
+                In Year 29 ADP, Deathwing and his black and twilight dragons, aided by his Old God benefactors, laid siege to Wyrmrest Temple. The Aspects, their flights, and the world shaman Thrall agreed upon a course of action and fought to bring the Dragon Soul to bear against the Destroyer. All of them charged the artifact with their powers and managed to destroy the Black Aspect once and for all before he could unleash a second cataclysm to destroy the world. However, the Aspects had to sacrifice their powers to defeat their fallen brother, losing their immortality in the process and condemning their flight to no longer being able to reproduce. The Dragonqueen then announced the beginning of the Age of Mortals.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Dragon Isles, Koranos, Beacon of Tyrhold, ''Dragonflight'' cinematic, Valdrakken, Valdrakken Accord
+            -- zones = { "" },
+            text = [=[
+                After being hidden for 10,000 years, the titan watcher Koranos lit the Beacon of Tyrhold, lifting the veil that was hiding the Dragon Isles from the world, and calling the dragons back home. In their most ancient city, Valdrakken, the Valdrakken Accord was formed by the unified dragonflights to represent the might of all dragonkind, working harmoniously to carry out their orders.
+
+                In Year 40 ADP, the Primal Incarnates, ancient proto-dragon enemies of the Dragon Aspects who oppose the titans and embrace the elements, returned from their imprisonment. Knowing that the Aspects could not defeat the Incarnates, as they had been weakened since Deathwing's defeat, Dragon Queen Alexstrasza declared that they must find a way to regain their powers. To this end, the Aspects set out to restore their flights' oathstones. However, even restored, the oathstones did not bring back their Aspectral powers, and Raszageth mocked that titans had abandoned them.
+
+                After the black dragonflight's eggs were secured at the Ruby Life Pools, Alexstrasza announced that dragonkind was united as it had not been in thousands of years. She then enlisted heroes to Wrathion and the Blacktalon in claiming the Obsidian Citadel, while she helped focus on protecting the new generation of dragons.
+
+                Once Wrathion and Sabellian claimed back the citadel from the djaradin, they began competing for leadership, both stating themselves as the heirs of Neltharion. However, after they discovered Aberrus, the Shadowed Crucible, it was Ebyssian who was declared as the new Aspect of the black dragonflight. When Ysera returned from the Shadowlands, her daughter Merithra offered to return "The Dreamer" mantle back to her, but she refused, and declared that she was the leader of the green dragonflight and that when they reclaimed their full powers, she would be the Aspect.
+
+                When Fyrakk and the Druids of the Flame invaded the Emerald Dream, the dragonflights answered to the defence of the World Tree Amirdrassil. Following Fyrakk's death, Azeroth herself blessed the Aspects and restored their Aspectral powers when Amirdrassil bloomed into the world. Originally the Primal Incarnate of Frost before her defection, Vyranoth was also empowered as the new Aspect of Storms, and has since come to represent the less conventional dragons within the Valdrakken Accord, having taken the netherwing dragonflight, the Thorignir storm dragons, and some proto-dragons who follow her still, as her flights. With her fellow Aspects by her side, Dragon Queen Alexstrasza formally thanked Azeroth's champions for all they've done for dragonkind and named them, Champion of the Dragonflights.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: K'aresh, void dragons, Shadowguard, Royal Voidwing, Reshanor, Devouring War
+            -- zones = { "" },
+            text = [=[
+                In Year 42 ADP, dragons were also found on the broken world of K'aresh. These void dragons were either in service to the Shadowguard, such as the Royal Voidwing, or wild rampaging beasts, such as Reshanor. Some of these dragons, such as Reshanor, existed since the Devouring War, which occurred at least a hundred thousand years ago. Others are corrupted members of the blue dragonflight, who were abducted from the Azure Vault and corrupted by the Shadowguard. The blue dragonflight actively fought against the Shadowguard attempting to pilfer the Azure Vault, aided by adventurers who delved into the ethereal's portals to stop them.
+            ]=],
+        },
+    },
+})
+-- === END: dragon ===
+
+-- === ENTRY: dark_iron_dwarf ===
+-- generated: 08e58fccb316
+NS.RegisterSpecies("dark_iron_dwarf", {
+    kind = "species",
+    title = "Dark Iron dwarf",
+    subtitle = "Species",
+    source = "Dark Iron dwarf",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dark iron dwarf" },
+    facts = {
+        { "Leader", "Moira Thaurissan, Overseer Oilfist, High Justice Grimstone" },
+        { "Faction", "Dark Iron clan, Alliance, Kirin Tor, Silver Hand, Thorium Brotherhood, Cult of Ragnaros, Twilight's Hammer, Old Gods' forces, Venture Company, Independent" },
+    },
+    summary = [=[
+        The Dark Iron dwarves, also known as dark dwarves, are a type of dwarves on par with hill, mountain and frost dwarves. Though the majority of them are members of the Dark Iron clan, many are also members of independent organizations such as the Twilight's Hammer, Thorium Brotherhood, Venture Company, and Mountain-Lord Rendan's followers.
+
+        Some dwarves from the Dark Iron clan became the cursed skardyn that roam Grim Batol after the War of the Three Hammers.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Physical appearance",
+            text = [=[
+                In World of Warcraft, Dark Iron dwarves have darkish gray or black skin, with red glowing eyes. As of Battle for Azeroth, their hair glows slightly and embers flake off the ends.
+
+                They are fire-resistant, but on the other hand, they have a weakness to water which "extinguishes" them. According to Guldros Onyxbrand, his father once got extinguished and his family had to "kindle" him twice a day for a month before he could walk straight again.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Dark Iron dwarves are known for being manipulative, underhanded, greedy, cruel, and despotic but Franclorn Forgewright states that they were not always that way and that these evil traits may have been caused by the influence of Ragnaros. This may be true as certain individuals such as General Angerforge, Franclorn Forgewright, and the Thorium Brotherhood have shown themselves to be stalwart, valorous, and even honorable, despite their history of strife with the other dwarven clans and even among themselves. Predominantly, Dark Iron dwarves are known for their fiery tempers and fierce determination.
+
+                Dark Iron politics is both treacherous and brutal. There is only one punishment for crimes committed against the Dark Iron dwarves: death. Ancient tradition calls for the guilty to pay the blood price in the Ring of the Law by battling savage creatures gathered from across Azeroth. To date, it is unknown if anyone has ever survived this brutal crucible. Dark Iron dwarves are also known for their craftsmanship, their sorcery, and their sturdy architecture.
+
+                Dark Irons have a habit of bringing their own food and drink with them when traveling. This developed from the fact that among their clan, poisoning is not uncommon. A host should not take offense, as it's not meant to be a slight against them.
+
+                Dark Iron dwarves need a lot of rest and they have a hard time sleeping without pillows.
+
+                The hammer Ironfoe, forged by Franclorn Forgewright, is one of the Dark Irons' most sacred artifacts.
+
+                Just like the dwarves of Ironforge, some Dark Iron dwarves have adopted the values ​​and philosophy of the Church of the Light, becoming followers and practitioners of the Holy Light. Their Queen, Moira Thaurissan, joined the Conclave as a priestess with Betild Deepanvil and other Dark Iron priests. Dark Iron priests were also present in the Arathi Highlands, during the Battle for Stromgarde, fighting alongside the Alliance. Some of them also joined the ranks of the Silver Hand, notably the Champion of the Light Frida Ironbellows, accompanied by Anointed Disciples and the Darkforged Crusader during the Battle of Dazar'alor. The paladin Nella Slagheart fought against the Horde soldiers with the order's tabard in Arathi Basin.
+
+                Dark Iron dwarves use a rune language different from that of other dwarves and described as being "ugly" and "jagged".
+            ]=],
+        },
+        {
+            title = "Clans and organizations",
+            text = [=[
+                - Dark Iron clan - A faction split between the Alliance and the Twilight's Hammer.
+                  - Shadowforge clan
+                  - Anvilrage legion
+                  - Dark Iron Army
+                  - Dark Iron Demolishers
+                  - Forgeguard
+                  - Shadowforge Senate
+                  - Angerforge
+                  - Doomforge
+                - Thorium Brotherhood
+                - Cult of Ragnaros
+                - Mountain-Lord Rendan's faction
+
+                Additionally, the skardyn are a race of cursed descendants of Dark Iron dwarves from below Grim Batol.
+            ]=],
+        },
+    },
+})
+-- === END: dark_iron_dwarf ===
+
+-- === ENTRY: drakeadon ===
+-- generated: c6aec4022154
+NS.RegisterSpecies("drakeadon", {
+    kind = "species",
+    title = "Drakeadon",
+    subtitle = "Species",
+    source = "Drakeadon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "drakeadon" },
+    facts = {},
+    summary = [=[
+        Drakeadons are a type of four-legged, two-headed draconic beast. One, Chromaggus, can be found in Blackwing Lair, and smaller ones can be found in Blackwing Descent. They were apparently created by the same experiments that made the powerful chromatic dragonflight. Like full chromatic dragons, they have the power of all five dragonflights.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Drakeadons are part of the Core hound family of exotic Ferocity pets, only being tamable by hunters with the talent Exotic Beasts.
+                However only Chromehound and Chromaggus are tameable to hunters. Getting to Chromaggus may require a bit of aid, as he is the second-to-last boss in Blackwing Lair. In patch 5.1.0, Chromehound can be seen wandering the main road in Blackrock Mountain.
+            ]=],
+        },
+    },
+})
+-- === END: drakeadon ===
+
+-- === ENTRY: dwarven_golem ===
+-- generated: 72fae26e20e9
+NS.RegisterSpecies("dwarven_golem", {
+    kind = "species",
+    title = "Dwarven golem",
+    subtitle = "Large construct",
+    source = "Dwarven golem",
+    aliases = { "dark_iron_golem" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dwarven golem" },
+    facts = {
+        { "Type", "Large construct" },
+        { "Faction", "Dark Iron clan (Alliance), Black dragonflight (Old Gods' forces), Earthen" },
+    },
+    summary = [=[
+        Dwarven golems are a type of golem created by the Dark Iron dwarves in their own image. Units with this model were allegedly created centuries ago by their clan, and then abandoned. The ones in Blackwing Descent were considered the dwarves' greatest tactical achievements. The earthen of Deepholm use similar-looking golems.
+
+        During their years-long war with the black dragonflight, the Dark Iron dwarves tried crafting smaller golems that were more difficult to hit. The Omnotron Defense System was once touted as their greatest technological marvel. When Nefarian arrived in Blackwing Descent, he repurposed the run-down system to annihilate anyone intruding on his laboratories.
+
+        By the time of the Fourth War, the dwarven golems were once again employed to protect Shadowforge City, while some were used to fight the Horde in the Battle for Stromgarde.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ironforge Siegebreaker",
+        },
+        {
+            name = "Warbringer Construct",
+        },
+        {
+            name = "Golem Sentry",
+        },
+        {
+            name = "War Construct",
+        },
+        {
+            name = "Deactivated War Construct",
+        },
+        {
+            name = "Reactivated War Construct",
+        },
+        {
+            name = "War Guardian",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: dwarven_golem ===
+
+-- === ENTRY: duck ===
+-- generated: 08a72fa5a749
+NS.RegisterSpecies("duck", {
+    kind = "species",
+    title = "Duck",
+    subtitle = "Species",
+    source = "Duck",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "duck" },
+    facts = {},
+    summary = [=[
+        Ducks are aquatic birds native to the Dragon Isles. They are perhaps the most mysterious creatures in the Isles, as no one knows where they come from or what they're planning. They are elusive and have erratic, difficult-to-track migratory patterns, leading some explorers to incorrectly believe that they didn't exist.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Ducks are tamable by hunters as part of the waterfowl family.]=],
+        },
+    },
+})
+-- === END: duck ===
+
+-- === ENTRY: devilsaptor ===
+-- generated: acf9ae2fdf16
+NS.RegisterSpecies("devilsaptor", {
+    kind = "species",
+    title = "Devilsaptor",
+    subtitle = "Species",
+    source = "Devilsaptor",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "devilsaptor" },
+    facts = {},
+    summary = [=[Devilsaptors are devilsaur-like florafaun found in Harandar.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Devilsaptors are tameable by Beast Mastery hunters as part of the Devilsaur exotic pet family. They require Trials of the Florafaun Hunter to tame, with the exception of haranir hunters.
+            ]=],
+        },
+    },
+})
+-- === END: devilsaptor ===
+
+-- === ENTRY: dolphin ===
+-- generated: 275f8db2de9b
+NS.RegisterSpecies("dolphin", {
+    kind = "species",
+    title = "Dolphin",
+    subtitle = "Species",
+    source = "Dolphin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dolphin" },
+    facts = {},
+    summary = [=[Dolphins are beasts introduced in Battle for Azeroth.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: dolphin ===
+
+-- === ENTRY: darkfallen ===
+-- generated: 05ed6221c8be
+NS.RegisterSpecies("darkfallen", {
+    kind = "species",
+    title = "Darkfallen",
+    subtitle = "Species",
+    source = "Darkfallen",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "darkfallen" },
+    creatureTypes = { "Undead" },
+    facts = {
+        { "Faction", "San'layn (Scourge),, Forsaken, Quel'Thalas (Horde),, Ren'dorei, Darnassus (Alliance),, Knights of the Ebon Blade" },
+    },
+    summary = [=[
+        The Darkfallen (also spelled darkfallen) are undead elves, including the dark rangers of the Forsaken, the vampiric San'layn of the Scourge, and the death knights of the Ebon Blade.
+
+        Darkfallen are accessible as a playable option in the form of a skintone for the void elf, night elf, and blood elf races upon the first completion of the Return to Lordaeron achievement.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                Darkfallen mostly retain the builds of their still-living kin. Their once lustrous skin is now pale and lifeless, while the color of their eyes is displaced by a glow of crimson red or icy blue. In at least one case, they may instead have what appear to be entire black eyes, or possibly no eyes at all.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Novel Lore",
+            -- Mentioned: Fall of Quel'Thalas, ADP, death knight, Arthas Menethil, Ranger-General, Sylvanas Windrunner
+            -- zones = { "" },
+            text = [=[
+                During the Fall of Quel'Thalas in 20 ADP, the death knight Arthas Menethil raised the fallen soldiers of Ranger-General Sylvanas Windrunner's army, either as incorporeal banshee or intact bodies. These fallen high elves would become known as Darkfallen, prowling the lands as either dark rangers or blood mages for the Scourge. Others were reanimated as death knights, becoming the Lich King's champions.
+
+                When Ner'zhul began to lose his power after Illidan's failed attempt to destroy him, many Darkfallen dark rangers had their conscious will restored. They later joined Sylvanas and her Forsaken and, shunned by their living brethren in Silvermoon, made a new home in the ruins of Lordaeron. Darkfallen most prominently served as elite agents and personal guards of the Banshee Queen.
+            ]=],
+        },
+        {
+            title = "The Frozen Throne",
+            -- Mentioned: Crimson Hall, Illidan Stormrage, Frozen Throne, The Return to Northrend (WC3 Undead), Sunfury, blood elves
+            -- zones = { "" },
+            text = [=[
+                When Illidan Stormrage and his allies assaulted the Frozen Throne, many Sunfury blood elves fell in battle, and were later raised by Arthas into a sect of vampyr Darkfallen known as the San'layn.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Second Battle for Light's Hope Chapel, Death Knights of Acherus, Lich King, Koltira Deathweaver, The Light of Dawn (quest), Ashen Verdict
+            -- zones = { "" },
+            text = [=[
+                During the Second Battle for Light's Hope Chapel in 27 ADP, the Death Knights of Acherus freed themselves from the will of the Lich King, including Darkfallen death knights such as Koltira Deathweaver.
+
+                When the Ashen Verdict assaulted Icecrown Citadel, the San'layn leadership, including Blood-Queen Lana'thel and the Blood Prince Council, were largely wiped out by the adventurers.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: War of the Thorns, Forsaken, night elves, Sylvanas Windrunner, Delaryn Summermoon, Calia Menethil
+            -- zones = { "" },
+            text = [=[
+                After the War of the Thorns in 33 ADP, the Forsaken raised to undeath fallen night elves, turning them into Darkfallen dark rangers. While a few sided with Sylvanas Windrunner after she raised them, many of them, including their leader Delaryn Summermoon, joined Calia Menethil in a quest to learn about life as one of the undead. She told them they weren't obligated to stay, and if any of them wanted to return to their people in the Alliance, they were free to do so.
+
+                In Nazmir, Blood Prince Dreven and his undead brethren attempted to join the Horde, but were dealt with by Alliance forces led by General Shandris Feathermoon.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: Ruins of Lordaeron, Tirisfal Glades, Dark Ranger Velonara, Desolate Council, Alliance, Path of the Dark Rangers
+            -- zones = { "" },
+            text = [=[
+                After the Ruins of Lordaeron were cleansed in 36 ADP, several Darkfallen joined the Forsaken as they mustered in the Tirisfal Glades, while Dark Ranger Velonara joined the Desolate Council, the new governing body of the Forsaken. While Delaryn and other Darkfallen night elves joined the Horde, Dark Ranger Velonara said those who wished to depart and rejoin the Alliance were free to do so.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Amirdrassil, Dragon Isles, Twilight Watchtower, demon hunter, death knight
+            -- zones = { "" },
+            text = [=[
+                Several Darkfallen night elves raised during the Fourth War rejoined their kaldorei people in the newly bloomed Amirdrassil on the Dragon Isles. Most of them are gathered at the Twilight Watchtower, along with demon hunters and death knights.
+            ]=],
+        },
+    },
+})
+-- === END: darkfallen ===
+
+-- === ENTRY: dreadtick ===
+-- generated: 679e460f704a
+NS.RegisterSpecies("dreadtick", {
+    kind = "species",
+    title = "Dreadtick",
+    subtitle = "Species",
+    source = "Dreadtick",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dreadtick" },
+    facts = {},
+    summary = [=[
+        Dreadticks (also called blood ticks or bloodfeasters) are a species of insects that are commonly found in Nazmir and some in Azj-Kahet. They seem to be a common pet among the blood trolls.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Blood-Engorged Larva",
+        },
+        {
+            name = "Blood Spawn",
+        },
+        {
+            name = "Blood Tick",
+        },
+        {
+            name = "Corpse Feeder",
+        },
+        {
+            name = "Dreadtick Larva",
+        },
+        {
+            name = "Dreadtick Larvae",
+        },
+        {
+            name = "Engorged Parasite",
+        },
+        {
+            name = "Ixoda Tick",
+        },
+        {
+            name = "Marsh Feaster",
+        },
+        {
+            name = "Underrot Tick",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                - Dreadticks are tameable as blood beasts once in possession of the Blood-Soaked Tome of Dark Whispers.
+            ]=],
+        },
+    },
+})
+-- === END: dreadtick ===
+
+-- === ENTRY: dragonman ===
+-- generated: 5c5892c85d7b
+NS.RegisterSpecies("dragonman", {
+    kind = "species",
+    title = "Dragonman",
+    subtitle = "Species",
+    source = "Dragonman",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dragonman" },
+    facts = {
+        { "Leader", "Nefarian" },
+        { "Faction", "Black dragonflight, Old Gods' forces, Iron Horde" },
+    },
+    summary = [=[
+        A dragonman is a type of dragonkin. The result of Nefarian's grotesque experiments, these creatures are chimera, a combination of bodies under a single mind.
+
+        The prime example of these aberrations was Maloriak, a human kidnapped by Nefarian and fused with the corpse of a dragonspawn. The result was described as "a bumbling minion who possessed only a dull of his former intelligence." Failed fusions are called aberrations and can be found in the Fleshrender's Workshop. Several dragonmen appear as enemies in Island Expeditions, accompanying the black dragonflight.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Aberration",
+        },
+        {
+            name = "Chromatic Prototype",
+        },
+        {
+            name = "Drakonid Monstrosity",
+        },
+        {
+            name = "Obsidian Wing-Spreader",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: dragonman ===
+
+-- === ENTRY: darkglare ===
+-- generated: 2dcc4ae343f7
+NS.RegisterSpecies("darkglare", {
+    kind = "species",
+    title = "Darkglare",
+    subtitle = "Demon",
+    source = "Darkglare",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "darkglare" },
+    creatureTypes = { "Demon" },
+    facts = {
+        { "Type", "Demon" },
+        { "Faction", "Burning Legion" },
+    },
+    summary = [=[
+        A darkglare is a floating, horned, one-eyed or five-eyed octopus-like demon similar to an observer. Little is currently known about them.
+
+        Affliction warlocks can call forth a darkglare to aid them in battle using the Summon Darkglare ability.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Abyss Watcher",
+        },
+        {
+            name = "Eye of Gurgh",
+        },
+        {
+            name = "Eye of the Torturer",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: darkglare ===

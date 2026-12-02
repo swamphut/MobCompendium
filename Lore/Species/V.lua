@@ -445,12 +445,13 @@ NS.RegisterSpecies("voidwraith", {
 -- === END: voidwraith ===
 
 -- === ENTRY: vulture ===
--- generated: ce2f40837e33
+-- generated: 27485b27176c
 NS.RegisterSpecies("vulture", {
     kind = "species",
     title = "Vulture",
     subtitle = "Species",
     source = "Vulture",
+    aliases = { "buzzard" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "vulture" },
     facts = {},
@@ -870,3 +871,555 @@ NS.RegisterSpecies("vrykul", {
     },
 })
 -- === END: vrykul ===
+
+-- === ENTRY: void_elf ===
+-- generated: 1233886d41f8
+NS.RegisterSpecies("void_elf", {
+    kind = "species",
+    title = "Void elf",
+    subtitle = "Species",
+    source = "Void elf",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "void elf" },
+    facts = {
+        { "Faction", "The Ren'dorei, Singularity, Alliance, Illidari, SI:7, 7th Legion, Ebon Blade, Blacktalon, Timewalkers, Black Empire, Independent" },
+    },
+    summary = [=[
+        The void elves, or ren'dorei ( , , or ) (meaning "children of the Void" in Thalassian), are a race of Void-infused elves affiliated with the Alliance. Their origins lie with a group of blood elven followers of Magister Umbric who were exiled from Silvermoon City by the Magisters after they refused to halt their research to understand the Void. Upon discovering Telogrus Rift, the group was captured by the Netherguard void ethereals who attempted to "strip them of the limitations of flesh", until they were rescued by Alleria Windrunner. Permanently transformed by the process, the void elves have since pledged their loyalty to the Alliance and to Alleria as their new leader, who taught them how to control their dark powers. They are based in Telogrus Rift, the fragmented remains of an ancient Void-infested world.
+
+        The void elves seek to utilize their great but dangerous powers for the sake of defending Azeroth as weapons of the Alliance, and to prove those who doubt or judge their abilities wrong, all the while resisting the Void's call to madness. They do not stand with the Alliance out of convenience, nor as a mere gesture of thanks to Alleria, but because they believe in its values. In fact, Magister Umbric and his followers never felt loyalty to the Horde, but only to the kingdom of Quel'Thalas and its people. Since their ordeal taught them the importance of great powers being in the right hands, they do not trust the Horde to possess their knowledge and abilities, and now hope to bring Silvermoon back into the Alliance.
+
+        During the War of Light and Shadow, the void elves returned to Quel'Thalas to defend their homeland from Xal'atath and the Devouring Host. Despite mistrust from the Vanguard of the Light and their former kin, the ren'dorei proved instrumental in breaching the Voidstorm. Though still wary of their research, for their part in retaking the Sunwell, the leaders of Silvermoon officially granted them re-entry to the city.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                The void elves are tied to the experiences of two Thalassian elves who came into contact with the Void, and whose convergence, kinship, and shared ideals would lead to the birth of the ren'dorei.
+
+                Many have sought to harness the corruptive magic of the Void. Most who tried have fallen into madness. Determined to use this power for the good of Azeroth, Alleria Windrunner is the first mortal to succeed at defying the shadow's whispers. Coming to the aid of a group of her kin who nearly gave in to the darkness, Alleria has vowed to train these void elves to control the shadows within them and pledge their newfound powers to the Alliance. Void elves constantly hear voices from the Void that seek to corrupt them, something they have learned to fight against and keep control over. They are determined to master their newfound powers and resist the whispers eager to lure them into madness. This assault is relentless, and the discipline needed to resist them is extraordinary, as the voices say many things, from lies to things that are true from a certain point of view, things that sound true, and things that one would wish were true.
+
+                Many void elves--those of Magister Umbric's original group--did not become void elves by choice, but had it forced upon them by a group of ethereals. However, there are some who later chose to become void elves of their own free will, and traveled to Telogrus to transform themselves. As exiles from Silvermoon City, the void elves were torn apart from their families and loved ones, their homes and belongings confiscated.
+            ]=],
+        },
+        {
+            title = "Appearance and biology",
+            text = [=[
+                Void elves have extremely pale skin, blue eyes, and hair with varying shades of purple and blue - sometimes with tentacle-shaped dreadlocks. On occasion, they can fully embrace the void in combat, shrouding their entire bodies in purple shadow magic. Since their transformation, their blood became purple, while their voice now rings with a dark echo. However, even if they have been changed by the shadows, their hearts and minds remained their own. Once transformed, it took them time to get used to their new forms, Aevedos notably testified that his usual dexterity felt impeded for a while.
+
+                By the time of df, some void elves were seen with their original appearance, their skin having not changed to purple, although their voice still took on a dark echo. Ennas retained his blood elf green eyes, while those of Lyria Skystrider took on the same shade as those of the void elves.
+
+                Since their transformation, the void elves constantly hear whispers that seek to corrupt them, something they have learned to fight against and keep control over. This assault is relentless, and the discipline needed to resist them is extraordinary, as the Void seeks to strip away the void elves of their flesh and their mortality, so that they may become slaves to the shadow's all-consuming hunger. According to Instructor Duskwalker, the void elves must remain in control of their thoughts as the Void cannot sway that which is immutable, as well as their emotions, which are a weakness that the whispers will use against them. Furthermore, they have become beacons for other Void creatures; if they cannot corrupt the ren'dorei, they will use them to corrupt other powerful sources, such as the Sunwell.
+
+                As the Light and the Shadow cannot exist together, Alleria cannot have physical contact with Turalyon, who has been Lightforged by Xe'ra, when she uses her powers or void form, for the slightest touch causes them both pain like that of a burn. However, contact is possible when she is not using her powers. It is unknown, but most likely, if the void elves are also subject to this phenomenon since their bodies have been corrupted and mutated by the Void. Brother Joshua was able to sense the shadows within them, though it was diminished in the presence of the Light.
+
+                In Telogrus Rift, the void elves have been training to master their abilities, as without Alleria Windrunner's guidance they would have fallen into madness. Even after she helped them quiet their minds and dampen the whispers, it remains a constant struggle. Once they have learned basic control, they can only attain mastery through practical application, notably by learning how to banish void creatures to their plane. Among the powers they gained after their transformation, they have learned how to open rifts in space and time to teleport on short distances, and to conjure void portals to teleport on long distances. They can also empower themselves with the power of the Void to improve their skills, are more resistant to shadow magic, and cannot be slowed down during their incantations thanks to their tremendous self-control.
+
+                A void elf's negative emotions, such as grief, regret, or loneliness, can manifest in a physical existence called a "shade" that then attacks them. Ask a dozen riftwalkers what exactly the shades are, and one'll get a dozen answers; manifestations, dark reflections, illusions. Understanding them is like trying to grasp a shadow.
+
+                As the Void can see all alternatives, it may show them a winding road of infinite possibilities. Some void elves, therefore, refer to visions and prophecies they have seen or heard through the whispers. However, the voices say many things, from lies to things that are true from a certain point of view, things that sound true, and things that one would wish were true.
+
+                Rather than a peaceful melody, void elves hear the chiming of naaru as an out-of-tune and irritating noise.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                They produce drinks such as Bottle of Voidwine and Distilled Voidblend, which are described as "tasting of nothing and everything" and "always cold".
+            ]=],
+        },
+        {
+            title = "Language",
+            text = [=[
+                Void elves speak Thalassian, the language of their ancient race, and Common as their allies of the Alliance.
+            ]=],
+        },
+        {
+            title = "Classes",
+            text = [=[
+                Void elves are commonly represented by the Umbral Rangers, Riftblades, Locus Researchers, Riftwardens, and Star-Eaters, respectively representing the hunter, warrior, mage, warlock, and demon hunter classes. They can also become rogues, priests, death knights, and monks, and have successfully completed demon hunter training alongside the night elves and blood elves.
+            ]=],
+        },
+        {
+            title = "Mounts and companions",
+            text = [=[
+                Their racial mounts, the shadow-infused striders, embody their commitment to harness the power of the Void in the name of the Alliance.
+
+                Dragonhawks and voidstalkers are other creatures the void elves have been seen using as mounts or companions.
+
+                Void elves have been shown to keep void-infused cats and dogs around their cities and settlements.
+            ]=],
+        },
+        {
+            title = "Night elves",
+            text = [=[
+                The void elves have cooperated on several occasions with General Shandris Feathermoon and the night elves, notably during the military campaigns of the Fourth War and in the March on Quel'Danas as part of the United Elves.
+            ]=],
+        },
+        {
+            title = "High elves",
+            text = [=[
+                Although no high elves were originally part of Magister Umbric's group, some quel'dorei have since been seen interacting with the ren'dorei, both in Telogrus Rift and Stormwind City, where the two groups can be found walking side by side. After a few years, quel'dorei wanderers willingly underwent the ritual that had transformed the first generation of void elves.
+            ]=],
+        },
+        {
+            title = "Blood elves",
+            text = [=[
+                The blood elves and void elves have incompatible philosophies and divergent loyalties. Disagreements over policy in the wake of the Sunwell's restoration led to a splintering among the people of Quel'Thalas: most embraced the Light and saw the downfall of Prince Kael'thas as a warning against corruptive sorcery, while some denounced the Sunwell as a flawed and complacent solution to their need for sources of power. Believing that the blood elves ought to harness multiple sources of power, no matter how taboo or corrupting, to mitigate the loss of any single one, some turned to the Void as one such power. For the threat his chosen path posed to the Sunwell, as well as his pursuit of research originating with the betrayer of Quel'Thalas, Magister Umbric and his followers were exiled from Silvermoon by Grand Magister Rommath and Regent Lord Lor'themar Theron. Some void elves were deeply embittered by their exile and came to despise the blood elves and Silvermoon.
+
+                In turn, many sin'dorei scorned the ren'dorei for endangering the prosperity their people had fought to reclaim. Families were divided, and the estates of those exiled were confiscated, while their asylum in the Alliance placed them further at odds with their brethren in the Horde. The void elves' ranks were eventually bolstered by sin'dorei defectors and quel'dorei wanderers, some of whom willingly underwent the ritual that had transformed the first generation of void elves. The bitterest among them would rather stand apart from the sin'dorei in the Great Dark Beyond than live at the mercy of the Magisters in a city of the Horde. Yet not all sin'dorei consider the ren'dorei lost, and some void elves still hope to improve the blood elves' opinion of their people. Following their contributions during the War of Light and Shadow, the blood elf leadership granted Umbric and those among his people who remained in good standing with Silvermoon an embassy, helping to improve relations between the two peoples.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Novel Lore",
+            -- Mentioned: Army of the Light, Alleria Windrunner, Void, Burning Legion, ethereal, Locus-Walker
+            -- zones = { "" },
+            text = [=[
+                While sojourning with the Army of the Light, Alleria Windrunner was attacked and infected with the Void on a Burning Legion prison world that had been deeply saturated by its energies. As she grew fascinated by the void, she eventually learned of a mysterious ethereal named Locus-Walker, a peerless master of void energies and a ruthless enemy of the Legion. When she desired to meet him to learn and wield the shadow against the Legion, the naaru prime Xe'ra strictly forbade her to do so. Alleria acquiesced to Xe'ra's wishes but did not abandon her belief that the void, while built on chaos, could be a force utilized for good. Eventually, Alleria used the void in a confrontation with demons, then escaped through a shadowy rift after promising Turalyon that she would never be his enemy.
+
+                On the world of Niskara, Alleria was taken prisoner alongside Locus-Walker. She later used her newly acquired powers to fight off their demonic assailants, and together they escaped to a plane of pure shadow, the Void itself. Here, Locus Walker taught Alleria much of the void, its workings, and its place in the universe. He emphasized the importance of control and sanity when wielding the void's power, and spoke at length of the duality of Light and Shadow. He explained how the shadow sees the Light as nothing but horrors, just as the Light sees the shadow, and how neither is true nor wrong. How the Light seeks one path and shuns all others as lies, while the Void seeks every possible path and sees them all as truth. However, Alleria left her training incomplete after learning that Turalyon was in grave danger, and departed the shadowy realm after a brief battle with her teacher, who told Alleria that they would meet again. Reuniting with Turalyon, Alleria used her newfound control of the void to drive off his attackers and save his life, but even his plea for mercy could not stay Xe'ra's judgment: for refusing to renounce the void, Alleria would be imprisoned by the Army of the Light.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: dark naaru, L'ura, Argus Campaign, ADP, Xenedar, naaru
+            -- zones = { "" },
+            text = [=[
+                During the Argus Campaign in 32 ADP, Alleria was set free after the Xenedar was shot down, and eventually became aware of the dark naaru L'ura, whose fallen state had attracted the attention of the Shadowguard void ethereals. As long as she remained in control of herself and her mind, the shadow would be her ally, and so Locus-Walker offered her the heart of the slain void revenant Nhal'athoth to consume. Within the Seat of the Triumvirate, Alleria confronted L'ura herself, then absorbed her essence to turn into a void state. Although the process changed her, giving her access to a void form, Alleria maintained that she was still in control, the same person she had always been, but now something more: she had become the first of the void elves.
+            ]=],
+        },
+        {
+            title = "Exile from Silvermoon",
+            -- Mentioned: Void, Sunwell, Magister Umbric, Silvermoon, Grand Magister Rommath, Magisters' Terrace: Homecoming
+            -- zones = { "" },
+            text = [=[
+                Following the restoration of the Sunwell in 26 ADP, Magister Umbric and his followers were convinced that the Void was essential to the defense of Silvermoon, and delved into it against the wishes of Grand Magister Rommath. After the culmination of the Argus Campaign, Rommath had them banished, reasoning that anyone who dealt with the Void would pose a danger to the Sunwell. Pursuing their research in the Ghostlands, Umbric and his followers made a breakthrough after discovering notes left by Dar'Khan Drathir, one of Quel'Thalas' most vile traitors, who had sought the power of the void long before selling his people to Arthas Menethil. While Drathir had eventually abandoned his research after a failed attempt to reach a void-infused rift world supposedly containing an item of great power, Umbric — who only now conceded that Rommath may have been right to oppose this course of study — was able to build upon Drathir's findings and open the way to the rift.
+
+                With his followers, Umbric traveled to the void world now known as Telogrus Rift, which had been destroyed long ago by a being of great power (possibly Sargeras himself). But the fragmented world endured, heavily bathed in the void's energies. At last, they found what they were looking for: an ancient and powerful cube that could grant its masters control over shadows.
+
+                Returning to Azeroth, Alleria was called upon by High King Anduin Wrynn to seek out new allies for the Alliance. Determined to see Silvermoon stand again on the Alliance's side, and certain that her people would shrug off the Horde if given the choice, Alleria presented Regent-Lord Lor'themar Theron with a diplomatic offer but he remained unreceptive. Seeing her offer had been "anticipated and spurned," she accepted his answer and prepared to depart, but made a final request — that she be permitted to visit the Sunwell again; as it had been a thousand years, from her perspective, since she had seen it last. Grand Magister Rommath immediately objected, suspicious of Alleria's intentions, but Lor'themar overruled him, stating that no matter what she'd become, Alleria was still a daughter of Quel'Thalas and he would not deny her a pilgrimage to their people's most sacred site.
+
+                Alongside the blood elf leaders and the nightborne delegation, Alleria discovered that the well's energies had been changed: it was no longer a source of pure arcane energy, but also of Light. When she stepped closer, however, the plateau erupted into void corruption. An unseen presence loomed behind the curtain, apparently using the void within Alleria as a "vessel" to corrupt the Sunwell, and unleashed a void horror upon it. Combining her powers with Rommath and Thalyssra, Alleria succeeded in closing the void rift before disaster could strike. When Rommath ordered Alleria arrested as a saboteur, Lor'themar interceded and instead banished her back to Stormwind, on the grounds that her very presence posed a danger to Quel'Thalas.
+
+                After she made a report of the poor outcome of her negotiations, an earlier comment made by Rommath, suggesting that like Alleria, other blood elves had been exiled for dabbling in the void, gave her another quest to pursue.
+            ]=],
+        },
+        {
+            title = "Birth of the ren'dorei",
+            -- Mentioned: Dawnstar Spire, The Ghostlands (quest), adventurer, Nether-Prince Durzaan, Alliance, native tongue
+            -- zones = { "" },
+            text = [=[
+                On the trail of Umbric and his group, Alleria gained a better understanding and empathy for these elves, exiled and shunned for delving into the Void, as she had been. Furthermore, she worried about where this research into such a strange and unknowable object might take them, and followed the trail to Dawnstar Spire where she opened her own portal to Telogrus.
+
+                Alongside the adventurer, she arrived just in time for the ritual to unlock the cube, with Umbric being honored to make her acquaintance, having learned much of her ordeal on Argus and the shadows she'd consumed. As Alleria cautioned Umbric to be wary of their ritual, at that very moment, the cube opened with an explosion and allowed Nether-Prince Durzaan — the void ethereal who had stalked Alleria and made an attempt to claim the Sunwell — to surge into Telogrus. Durzaan immediately began a spell to capture and corrupt Umbric and his followers, binding them in an attempt to transform the elves into creatures of the void. Displaying her fortitude, neither Durzaan's power nor his offers to share it were enough to sway Alleria's resolve, as she made clear to Umbric that the whispers were not to be trusted.
+
+                After they succeeded in killing Durzaan, while their minds and souls were still their own, the sin'dorei had been transformed by the ritual: now, having consumed the void as Alleria had, they had achieved new powers as well as a dangerous susceptibility to its whispers. Alleria immediately offered her aid, wanting to help her transformed kin understand and control their new forms and powers; and Umbric, apologizing for his arrogance, happily accepted. Since Umbric felt that Silvermoon had turned its back on him and his people long ago, the void elves swore their allegiance to Alleria and as allies of the Alliance. They became the first to embrace a new identity: the void elves, ren'dorei in their native tongue — "children of the void".
+            ]=],
+        },
+        {
+            title = "Rejoining the Alliance",
+            -- Mentioned: Locus-Walker, Silvermoon scholars, high elf wayfarers, adventurer, Stormwind City, Stormwind Embassy
+            -- zones = { "" },
+            text = [=[
+                Under Alleria's guidance, as well as the tutelage and instruction of her own teacher, Locus-Walker, the void elves made strides in mastering their nature and claimed Telogrus as their base of operations. Although they were not recruiting necessarily, they were open to those who share similar interests, and their research had even attracted other Thalassian elves to Telogrus, such as blood elf Silvermoon scholars and high elf wayfarers curious to learn more about the Void from their transformed kin. They were also trying to find out if they could reproduce the original process that transformed the void elves.
+
+                Aspiring void elf adventurers were later sent to Stormwind City from Telogrus, where the ren'dorei have established a presence in the Stormwind Embassy area, with void elves serving as innkeepers and profession trainers. Upon their arrival, Ambassador Moorgard welcomed them, but then warned that it was better for them to keep control of their shadow powers, as not everyone in Stormwind was as enlightened as he. The void elf emissary Keira Onyxraven later testified that she did not receive a very warm welcome too, but that most folk were polite enough. The void elf adventurers later met High King Anduin Wrynn, who assured them that while the path they walk may be trying, they will never face the darkness alone, for the Alliance stood with them.
+
+                Consequently, Riftwarden Acolytes and Ghostblade Scouts could be seen throughout the capital, with one seen walking with a High Elf Sorceress in the Mage Quarter. In the Wizard's Sanctum, some became Apprentice Mages trained by the high elf Elsharin. However, they were not welcomed at the Cathedral of Light, where the clergy invited them to leave as their presence was not considered appropriate.
+
+                After they achieved mastery over the forces that constantly seek to control them, becoming formidable weapons of the Alliance, Alleria rewarded experienced void elf adventurers with the ren'dorei-themed heritage armors to honor their accomplishments. As many doubted that the ren'dorei could harness the power of the void without falling prey to its influence, she thanked the heroes who had proven them wrong.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Alliance, Silvermoon, Magister Umbric, Battle for Lordaeron, High King Anduin Wrynn, Lor'themar Theron
+            -- zones = { "" },
+            text = [=[
+                During the Battle for Lordaeron in 33 ADP, Alleria and her followers intervened at a crucial moment, saving the lives of High King Anduin Wrynn and his allies, and helping to momentarily turn the tide of battle in the Alliance's favor. Lor'themar Theron, upon noticing their arrival, asserted that they were "traitors" who had to be dealt with.
+
+                During the 7th Legion's invasion of Zandalar, a regiment of void elves led by Magister Umbric - seeing the opportunity to prove their capabilities and their loyalty to the Alliance - attacked the Bilgewater Cartel's mining operations in Zandalar and cooperated with the Dark Iron dwarves to find and capture Jastor Gallywix. Although their mission ended in failure, the void elves managed to uncover Gallywix's decoy and send the trade prince on the run, impressing High Commander Halford Wyrmbane.
+
+                The void elves played a major supporting role in the Alliance War Campaign culminating in the Battle of Dazar'alor, with Magister Umbric personally working with Jaina Proudmoore to open a portal into the Halls of Opulence. Meanwhile, a battalion of Void Elf Mages assisted in a suicide diversion mission alongside the 7th Legion, helping contribute to the Alliance victory.
+
+                During the Black Empire Campaign in 34 ADP, some void elves were corrupted by the Old God N'Zoth and became Sleepless Voidseekers under his control, others followed X'korr the Compelling in the Karazhan Catacombs to attack the black dragon Wrathion. Corrupted versions of Magister Umbric, several Fallen Riftwalkers, and Alleria Windrunner were encountered in the Vision of Stormwind.
+
+                After the Fourth War, the ren'dorei who perished during the conflict were later raised as death knights by Bolvar Fordragon and sent to Stormwind to fight for the Alliance once again.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Riftwalkers, Telogrus, Dragon Isles, Nethandril Duskthorn, Spelunker Lockeye, Dragonscale Expedition
+            -- zones = { "" },
+            text = [=[
+                With the return of the Dragon Isles in 40 ADP, void elves including Nethandril Duskthorn and Spelunker Lockeye joined the Dragonscale Expedition, while others joined the forces of the dragonflights. Among the Timewalkers, Ramaniel sought to help the bronze dragonflight protect the timeways, while Talonstalker Kavia joined the Blacktalon to aid Wrathion claim the title of Earth-Warder.
+
+                By the time Amirdrassil bloomed on Azeroth, the void elves had made progress in their research, allowing them to welcome new members into their ranks, such as Voidlight Everdawn, who mentioned being only at the beginning of her journey with the shadows. They also settled further into Telogrus Rift, with more tents and equipment, in order to accommodate more void elves.
+
+                After Iridikron gave the Dark Heart to the Harbinger, Alleria suggested consulting the void elves and opened a portal to Telogrus Rift, where they learned that Magister Umbric had recently deployed his Riftwalkers to investigate reports of increased Void activity across Azeroth. Their investigation was eventually halted when the Shadowguard void ethereals launched an assault on Telogrus. After Locus-Walker revealed that the Harbinger was Xal'atath, Alleria continued her hunt but decided to distance herself from the void elves, believing they'd be in danger so long as she remained. Some were concerned that Alleria was leaving them, but Magister Umbric reassured them that she would return to them in time and to seek Locus-Walker for guidance for now.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Dalaran, Magister Umbric, Alliance, Jaina Proudmoore, Thrall, Boralus
+            -- zones = { "" },
+            text = [=[
+                After the destruction of Dalaran in 42 ADP, Magister Umbric was amongst the Alliance leaders who answered Jaina Proudmoore and Thrall's joint meeting in Boralus, where they helped organize the strike force to confront Xal'atath in Khaz Algar. As part of the War in Khaz Algar, the ren'dorei were aboard the Alliance fleet led by Lord Commander Turalyon to the Isle of Dorn, and later supported the Arathi when the Kaheti nerubians launched an all-out assault on Hallowfall.
+
+                During the war on K'aresh in 43 ADP, the ren'dorei answered Alleria Windrunner's call to stop the return of the Dimensius the All-Devouring. They were accompanied by Adarus Duskblaze, a member of the Illidari trained by Illidan Stormrage, who promised to teach Leona Darkstrider the ways of the demon hunter after she conducted a ritual to infuse him with the power of the Void. The process ultimately failed, forcing Leona to banish the mad demon hunter through a portal.
+
+                Within Manaforge Omega, the ren'dorei fought against the Shadowguard led by Nexus-King Salhadaar, holding their ground until the heroes arrived to confront the king of the ethereals.
+
+                Following the void lord's defeat, the void elves lingered on K'aresh until Arator the Redeemer informed Umbric of the danger Silvermoon faced, leading the ren'dorei to return to Azeroth and defend their former homeland.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Voidstorm, Illidari, Leona Darkstrider, Allari the Souleater, The Pursuit Continues, Magister Umbric
+            -- zones = { "" },
+            text = [=[
+                Still seeking an Illidari teacher, Leona Darkstrider convinced Allari the Souleater to help her. After Leona completed Allari's trials, the demon hunter agreed to take her and other willing void elves in as her disciples. In turn, Magister Umbric agreed to share the secrets of the Void with the Illidari. From this alliance between the Ren'dorei and the Illidari, the Devourer Demon Hunters were born.
+
+                When Magister Umbric and his forces arrived in Windrunner Village, Grand Magister Rommath and a platoon of Blood Knights and Spellbreakers intercepted them. Although Rommath refused to trust the void elves, believing they were still a danger to the Sunwell, he eventually relented to his old friend's plea but forbade them from entering Silvermoon City. After they ousted the Twilight's Blade from Stormwind City, Umbric and the void elves entered into a temporary alliance with Rommath and the blood elves to defeat the cultists in the Twilight Highlands.
+
+                Following the Devouring Host's siege of Quel'Danas, Umbric implored Rommath to allow the ren'dorei entry into Silvermoon to aid in combating the Voidstorm, but the Grand Magister remained adamant in his decision, leading them to continue their research in Tranquillien and Windrunner Village. Despite vocal opposition to the void elves, Lor'themar Theron was more open to accepting their aid and dispatched Arator Windrunner to assist Umbric with his research. Together, they learned that Umbric's student, Kasiea, had been investigating a way to enter the storm but was murdered by the Twilight's Blade. Their host in Tranquillien, Lord Antenorian, had aligned himself with the cult, stolen her research, and allowed the Twilight's Blade to infiltrate Eversong Woods.
+
+                After saving the town from the cult, Arator and Umbric rallied the other void elves in Windrunner Village and activated the town's guardians to save them from an ambush by the cult. They then tracked Antenorian to Deatholme and, with the assistance of Valeera Sanguinar, recovered Kasiea's research. As the Voidstorm intensified over Silvermoon, Umbric attempted to approach the Sunwell to study it, but was detained by Rommath and the Vanguard. Though the situation continued to grow more dire, Rommath still refused to accept the void elves' aid, but the Vanguard was convinced to release Umbric into the custody of Anduin Wrynn.
+
+                When High Exarch Turalyon authorized cooperation with the void elves to breach the Voidstorm, Lor'themar Theron allowed their entry into Silvermoon to conduct their research. Umbric required an artifact housed within Magisters' Terrace, the Cynosure of Twilight, to perform a ritual that would allow them to enter the land within the Voidstorm. However, the Grand Magister defied the Regent Lord's orders and barred him from entering the Terrace. Assisted by the heroes, Umbric subdued the magisters' defenses and acquired the Cynosure, however, the artifact's power attracted the attention of the Devouring Host, resulting in an attack led by Degentrius. With the artifact acquired, Umbric gathered a ren'dorei strike team to enter the Voidstorm.
+
+                During the invasion of Voidstorm, the void elves were quickly affected by the overwhelming void energies of the Voidstorm, and Voidlight Everdawn almost immediately deserted from their forces when they arrived at the Ingress. The void elves were able to establish two settlements within the Voidstorm, a camp at Locus Point and a base at Howling Ridge, courtesy of Decimus' hospitality. The etheral Kifaan later introduced his sister Veraan and her followers to the void elves in Howling Ridge, convincing her sister that there were likely other void ethereals still resisting their fate. A few ren'dorei were later captured at the Ethereum Overcroft, where the Shadowguard siphoned their life force to serve as batteries for their siege turrets.
+
+                After the March on Quel'Danas, during which the void elves carved a path through the Devouring Host to access the Sunwell, the grand magister returned to Umbric his old research equipment, as well as an official decree ratified by Regent Lord Lor'themar Theron, stating that the warehouse that stored his material would henceforth serve as an embassy for the ren'dorei in good standing with Silvermoon. Following their return to Silvermoon, the ren'dorei magisters were also allowed to resume their studies at Magisters' Terrace.
+
+                When the Riftwalkers discovered that the Devouring Host were operating from former Burning Legion-controlled worlds, Riftblade Maella organized a counteroffensive with the support of the Illidari and the Army of the Light. In order to preserve the void elves' newfound standing within Silvermoon, Magister Umbric could not officially sanction the operation, but discreetly allowed them to use the Cynosure of Twilight to open rifts to the worlds of Naigtal and Val.
+            ]=],
+        },
+    },
+})
+-- === END: void_elf ===
+
+-- === ENTRY: void_dragon ===
+-- generated: 1e86aac5303f
+NS.RegisterSpecies("void_dragon", {
+    kind = "species",
+    title = "Void dragon",
+    subtitle = "Species",
+    source = "Void dragon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "void dragon" },
+    facts = {},
+    summary = [=[Void dragons are a type of Void-corrupted dragons found on Azeroth and K'aresh.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                After the Devouring War, which occurred at least a hundred thousand years ago, Reshanor made his appearance on the broken world of K'aresh. The ethereals believed the void dragon had manifested as their eternal punishment - for it came back around to keep eating them and their planet as he grew infinitely bigger over the years.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            text = [=[
+                During the Black Empire Campaign in 34 ADP, the adventurers met a void dragon for the first time, Vexiona, who led the twilight dragonflight against Alexstrasza and Kalecgos at the Vermillion Redoubt. Obsessively wielding the power that N'Zoth had granted her, Vexiona created the Cult of the Void, and from high atop her temple, she transformed her most devout followers into unstoppable horrors. She was ultimately confronted and killed atop the Twilight Landing within Ny'alotha, the Waking City. After N'Zoth's defeat, the heroes brought forth twilight young dragons, ones which had been raised inside N'Zoth's carapace and so been exposed more directly to his Void corruption, to Wrathion who cleared their minds of the whispers. The Black Prince then promised that they, as well as he himself, would find themselves again one day despite their pasts.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            text = [=[
+                During the war on K'aresh in 42 ADP, void dragons were found on the broken world, either in service to the Shadowguard, such as the Royal Voidwing, or wild rampaging beasts, such as Reshanor. Others were corrupted members of the blue dragonflight, who were abducted from the Azure Vault and corrupted by the Shadowguard, draining their essence to replace it with their own tainted energies. At the request of Xeronia, the heroes saved some of the Siphoned Drakes and destroyed those who fell to the whispers. In the void-scarred wake of Dimensius the All-Devouring and his kith, twisted remnants of distant worlds and forgotten aeons find their way across the Great Dark Beyond, such as the Unbound Star-Eater.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            text = [=[
+                The red dragons Vaelgor and Ezzorak were corrupted into void dragons and laid siege to Quel'Danas as part of the Devouring Host. They were eventually defeated at the Voidspire by the Vanguard of the Light and their allies.
+            ]=],
+        },
+    },
+})
+-- === END: void_dragon ===
+
+-- === ENTRY: voidscythe ===
+-- generated: 8b5250081dcb
+NS.RegisterSpecies("voidscythe", {
+    kind = "species",
+    title = "Voidscythe",
+    subtitle = "Species",
+    source = "Voidscythe",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "voidscythe" },
+    facts = {},
+    summary = [=[
+        Voidscythes are winged creatures twisted and driven mad by the Void. A flurry of claws and teeth, they rule the skies of K'aresh. During the War of Light and Shadow, they were used by the Devouring Host as aerial units, and were encountered by the adventurers across the Voidstorm and during the Siege of the Sunwell on the Isle of Quel'Danas.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "NPCs",
+            text = [=[
+                - Agitated Voidscythes
+                - Horrifying Voidscythes
+                - Malspawn Harbinger
+                - Untethered Swarmers
+                - Voidfused Ragers
+            ]=],
+        },
+    },
+})
+-- === END: voidscythe ===
+
+-- === ENTRY: valkyr ===
+-- generated: f488c51b4732
+NS.RegisterSpecies("valkyr", {
+    kind = "species",
+    title = "Val'kyr",
+    subtitle = "Species",
+    source = "Val'kyr",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "val'kyr" },
+    facts = {
+        { "Leader", "(Eyir)" },
+        { "Faction", "Valarjar (Valkyra), Helarjar,, Jotunheim vrykul,, Knights of the Ebon Blade, Formerly:, Mawsworn, Forsaken, Scourge" },
+    },
+    summary = [=[
+        Val'kyr are a type of ascended female vrykul. The original Val'kyr are warriors of the Light created to serve the Prime Designate Odyn by bringing the spirits of the glorious dead to his Halls of Valor. The Val'kyr of the Scourge acted as the Lich King's agents in the spirit world and were described by Thoralius the Wise as fearsome creatures made of pure nightmare. After the fall of Arthas, several Val'kyr came to serve the Forsaken under Sylvanas Windrunner, and following her desertion, they followed her to serve under the Zovaal's forces in the Maw.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                The first Val'kyr were created in ancient times by the titanic keeper Odyn, who disagreed with the other keepers' uplifting of the Dragon Aspects and decided to form his own elite army to protect Azeroth. He offered vrykul warriors who died in glorious combat the opportunity to become part of his Valarjar in the Halls of Valor. However, Odyn first had to find a way to take the spirits of these departed vrykul from the Shadowlands to the Halls of Valor. With the help of his adopted daughter, the titan-forged sorceress Helya, Odyn contacted the powerful spirit Mueh'zala and sacrificed his eye to him in exchange for the ability to gaze into the Shadowlands. There he saw the kyrian of Bastion, winged beings responsible for ferrying the souls of the dead to the afterlife, and decided to create his own beings based on them. These "Val'kyr" would travel between the Shadowlands and the physical world to guide souls to the Halls of Valor, but would also be cursed to a wraithlike existence for eternity. Since no vrykul volunteered for the task, Odyn decided to create his servants by force, a plan Helya vehemently objected to. Seeing Helya's disobedience as a threat to his plans, Odyn shattered her physical form, twisted her spirit into the first Val'kyr, and ordered her to begin transforming other unwilling vrykul into Val'kyr as well. Helya was forced to obey Odyn's commands but nursed resentment against him for millennia, ultimately causing her to rebel against him with the aid of Loken.
+
+                In the current day, Valarjar Val'kyr are ascended warriors of the Valkyra, who prove their worth to Eyir in order to become Val'kyr. As Val'kyr, they take worthy vrykul warriors who die with glory in battle to the Halls of Valor, where they will feast and battle for eternity as part of Odyn's Valarjar. Val'kyr are considered "sunborne" when they are honored in the presence of Odyn. They are also considered warriors of the Light, which Odyn also follows.
+
+                From the vrykul in his service, the Lich King learned of the Val'kyr and their ability to corral spirits and even delve into the Shadowlands, the realm of death. The Lich King tried to create his own Val'kyr, but the task proved difficult even for him. After missteps, he finally succeeded, and the Scourge Val'kyr were born. The Val'kyr greatly enhanced his ability to control the dark powers of undeath. Some of his Val'kyr were also corrupted original Val'kyr, twisted and bent to his will.
+
+                The vrykul bard, Helgus, who lived in the town of Nifflevar, wrote three sagas, one of which was the Saga of the Val'kyr. This is ancient knowledge, and it is unknown if other mentions of the Val'kyr in the Howling Fjord are references to the original Val'kyr, or are direct references to the Lich King's Val'kyr forces.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            text = [=[
+                The Scourge Val'kyr were described as warrior maidens of old, and each was the greatest warrior of her generation. They are sisters who served the warriors of the north in life, and chose to continue [their] service in death. An unknown amount of them were created from the female vrykul of Valkyrion, who fought and trained to receive the Lich King's unusual gift. At least one example exists of a female vrykul being turned into a Val'kyr at another location as well. Those that were deemed worthy underwent the transformation from vrykul to Val'kyr. It is said that the Val'kyr serve to judge the fate of vrykul combatants, transforming the favored contestants to Ymirjar, and the failed contestants to the ranks of the undead Vargul. Val'kyr are considered "unborn" until they vanquish a creature of high nobility.
+
+                The Val'kyr Battle-maidens watched the fates of the training death knights of Acherus, making sure the newly born warriors didn't fall in battle before their time. These Val'kyr were acting much like spirit healers. If they fell in battle, the Val'kyr would return them to their unlife. During the Battle for the Ebon Hold shortly after the death knights were freed, they were aiding the remains of the Scourge.
+
+                Upon Ingvar the Plunderer's death during his encounter in Utgarde Keep, the Val'kyr Annhylde the Caller judged Ingvar as unworthy and resurrected him as Vargul as a second chance.
+
+                Geirrvif was appointed to oversee the trials of Valhalas; judging those worthy to ascend to the ranks of the Ymirjar, while those unworthy became Varguls. She is notably extremely friendly to the adventurers, expressing genuine joy at seeing them return to fight in the arena and holding no ill will or threats towards them.
+
+                Fjola Lightbane and Eydis Darkbane were two very powerful Val'kyr that were originally sent by the Lich King along with their Vengeful Val'kyr army to disrupt, destroy, and terrorize the Argent Tournament and its citizens. However, Argent Confessor Paletress came to battle the twins, and upon her victory, Fjola and Eydis were captured by paladins of the Argent Crusade. Their bonds were maintained by Priestess Alorah and Priest Grimmin. They later appeared as the final challenge of the coliseum after the raid defeated the Faction Champions.
+            ]=],
+        },
+        {
+            title = "Edge of Night",
+            text = [=[
+                After the events took place within the Icecrown Citadel, and the death of Arthas, nine of the Scourge's Val'kyr remained at the Frozen Throne. These nine, led by Annhylde the Caller, were bound to the will of their new dormant Lich King. Imprisoned atop the Icecrown, possibly for eternity, they hungered for their freedom. To gain this freedom, they needed a vessel, one like them, a sister of war, strong, and who understood life and death. Someone who had seen the light and the dark. Someone worthy of power over life and death. Sylvanas Windrunner, after having just committed suicide off the Frozen Throne, was shown what would happen to her people and herself if she was gone. Using this information, they convinced her to make a pact with them. In this pact, the Val'kyr would be free of the Lich King forever, but their souls would be bound to the Dark Lady. Sylvanas will walk with the living once again but through the sisterhood of the Val'kyr. As long as they live, so too would Sylvanas. All of them would have their freedom, life, and power over death. Sylvanas agreed to this pact if only to prolong her fate, which filled her with terror. Annhylde took Sylvanas's place in death as the pact was made, and the remaining eight sisters were bound to their new leader.
+            ]=],
+        },
+        {
+            title = "Part of the Forsaken",
+            text = [=[
+                The Forsaken had one major flaw working against them; they could not reproduce. The Lich King was the one who created the Scourge, and now that the Lich King was gone, there were no Scourge left to turn to Forsaken. The Val'kyr were her salvation and solution to her dilemma. Since the Val'kyr could raise the undead, they were essentially the key to keeping the Forsaken "alive" as a viable race. After leaving Northrend, a few of the Val'kyr were sent to the Deathknell Graves to "recruit" any remaining corpses there into the Forsaken, while the Dark Lady made her way to Silverpine to prevent her people from being slaughtered by Garrosh's command. With her were the rest of the Val'kyr making their presence known.
+
+                After Garrosh backed down and allowed Sylvanas to take command of the campaign for Gilneas, Sylvanas had decided that her people would no longer be carelessly used or squandered away for some orc. They would be used wisely and with a purpose, as a bulwark to safeguard her and their kingdom. A bulwark that grows stronger as the Val'kyr raises the living's dead to bolster their numbers, even with former enemies joining their ranks. This is due to the fact that those raised by the Val'kyr who die in combat or under extreme stress, enter into a violent, frenzied state. Undead in this state are easily manipulated, and their rage is often directed at the foes of those who raised them. After the effects wear off, the remaining resurrected are given the option of joining the Forsaken or being returned to the grave.
+
+                The Val'kyr themselves have been deployed into several battles since their conscription, notably throughout Silverpine and Andorhal, both of which were sound Forsaken victories due to the Val'kyr's input. However, the Val'kyr were only able to reanimate human corpses as Forsaken. The humans trapped in the conflict with the Forsaken sought to escape that fate by turning into worgen, and thus the surviving leaders and refugees of Hillsbrad Fields and Southshore were willing to take the worgen curse and became Hillsbrad Worgen to prevent the Forsaken from raising them into undeath.
+
+                When Sylvanas was killed in Silverpine Forest, Agatha, Arthura, and Daschla sacrificed themselves to revive her once more. Then later in the battle at Andorhal, the Alliance would kill Aradne, thus leaving only four dark Val'kyr in existence. It's unknown where they currently are, but they're likely in a safe area continuing to raise more Forsaken members.
+
+                During the Siege of Orgrimmar, Sylvanas intended to use her Val'kyr to raise slain Alliance soldiers in the streets of Orgrimmar.
+            ]=],
+        },
+        {
+            title = "Legion",
+            text = [=[
+                During the Battle for Broken Shore, Warchief Sylvanas Windrunner called her Val'kyr. Two of them took Baine Bloodhoof and Thrall to her position and later, five of them arrived and picked the bodies of fallen heroes of the Horde by the end of the conflict.
+
+                The Val'kyr loyal to the Valarjar were encountered for the first time in the Halls of Valor. Unlike the ones that were bound to servitude by the Lich King, the Val'kyr residing within these halls are pure beings that are warriors of the Light. They are tasked with bringing the souls of deceased Vrykul heroes from Stormheim and Northrend to these halls for eternal feasts.
+
+                The vrykul shieldmaidens of Skold-Ashil employed a rite of ascension to be granted access to a vault that provides an audience with Eyir. In time, Sylvanas Windrunner made a deal with Helya and was granted a magical lantern called the Soulcage which she intended to subjugate Eyir with and force her to make more Val'kyr for the Forsaken. The Banshee Queen had a Horde adventurer undergo the rite of ascension and used the Soulcage to bind Eyir. However, Genn Greymane followed Sylvanas into the vault and foiled her plan by smashing the lantern and freeing Eyir.
+
+                Val'kyr known as Dark Seraphs appeared to help Helya in Helheim during the Trial of Valor.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            text = [=[
+                During the war against the Jailer, Helya kidnapped several of the Valarjar val'kyr, including Danica the Reclaimer. She intended to corrupt them all into Mawsworn, using Odyn's sacrificed eye as a weapon of darkness. After an adventurer freed Danica in the Maw, Odyn declared that this "insult" could not stand and ordered the heroes to create the Ilskahorn to lure his Eye to battle, and to recruit a group of worthy Val'kyr to accompany Danica in battle. The heroes and Val'kyr eventually managed to defeat the Eye and forced it to flee back to Torghast.
+            ]=],
+        },
+        {
+            title = "Exploring Azeroth: Northrend",
+            text = [=[
+                During their exploration of Northrend, the brothers Bronzebeard inspected the city of Jotunheim. There, they found that the Val'kyr Geirrvif continued her duties at Valhalas; though her people no longer have a death god to serve. Notably, this makes her the last of the known named Scourge Val'kyr; and the only one of them to have not joined with the Nine or the Knights of the Ebon Blade.
+            ]=],
+        },
+        {
+            title = "The nine",
+            text = [=[
+                After the defeat of the Lich King, only nine of his Val'kyr remained present in his citadel. These nine bound themselves to Sylvanas and in order to seal the pact, the strongest Val'kyr Annhylde sacrificed herself to save the banshee's life. Later, in Silverpine, Agatha, Daschla, and Arthura sacrificed themselves to revive the Dark Lady once more after she was shot dead by Lord Godfrey. In Andorhal, Aradne was killed by Alliance forces.
+
+                Multiple lesser Val'kyr maidens were spotted in the skies during the Battle for Andorhal, and though they can raise corpses these lesser Val'kyr are not part of the original pact and are thus not strong enough to revive Sylvanas. How exactly they are created remains unknown, and where they dwell now is a mystery. It is known that they are bound to greater Val'kyr, as when Aradne was slain, these Val'kyr dissipated.
+
+                The number of Val'kyr who appeared during the Battle for the Broken Shore cinematic was five, though five Val'kyr had died, and thus there should be only four left. These could have been lesser Val'kyr.
+
+                In the Arathi Highlands, Nathanos Blightcaller ordered Val'kyr to raise several powerful slain enemies.
+
+                In Darkshore, Brynja was killed by Tyrande Whisperwind. The Val'kyr left alive were: Signe, Kyra, and one other.
+
+                The Val'kyr are able to raise corpses into undeath, which is how more Forsaken are created. The power of the Lich King previously allowed them to raise more powerful undead in the form of death knights. They can still extremely rarely use their own powers to reshape the body of an active undead and make it stronger, though it is an arduous endeavor that they are reluctant to undertake. For this reason, Sylvanas cannot have all the Forsaken undergo the ritual, and the only known person to have done it is Nathanos Blightcaller.
+
+                In the Sanctum of Domination, the final Val'kyr is revealed to be Skyja. The remaining three Val'kyr and Sylvanas raise the six who died back, so that they can block the heroes' progress and protect Sylvanas. This resurrection was seemingly incomplete, or somehow rested on Skyja, as the six are only able to take a supporting role in the ensuing battle with the Maw Walkers, and once Skyja is struck down, the fallen six vanish. When the heroes finally reached the pinnacle of the Sanctum of Domination, Bolvar Fordragon announced to Sylvanas that all of her Val'kyr were eliminated, and that she would die here for the last time. Sylvanas was undeterred, coldly comparing the losses of her Val'kyr to that of an archer losing their arrows.
+
+                Sylvanas' Val'kyr
+            ]=],
+        },
+    },
+})
+-- === END: valkyr ===
+
+-- === ENTRY: vigilant ===
+-- generated: 416ebc16a889
+NS.RegisterSpecies("vigilant", {
+    kind = "species",
+    title = "Vigilant",
+    subtitle = "Species",
+    source = "Vigilant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "vigilant" },
+    facts = {
+        { "Faction", "Exodar, Auchenai, Army of the Light, Nethersent, Burning Legion, Alternate Draenor:, Auchenai, Sha'tari Defense, Sargerei, Lightbound" },
+    },
+    summary = [=[
+        Vigilants are armored mechanical constructs inhabited by the souls of the greatest warriors of the eredar. Originally created by the Wakeners on Argus, vigilants can be found as protectors of the draenei civilization on alternate Draenor, and recently on Azeroth as well. As they stand on the precipice of the afterlife, the greatest warriors of the draenei may be called upon for one final service: through the holiest of rituals, their souls are imbued into eternal vigilants that serve as defenders of their people and protectors of the draenei's cities and temples, such as alternate Auchindoun.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ancient Argus Construct",
+        },
+        {
+            name = "Archenon Vigilant",
+        },
+        {
+            name = "Argussian Vigilant",
+        },
+        {
+            name = "Aruuna Vigilant",
+        },
+        {
+            name = "Auchenai Vigilant",
+        },
+        {
+            name = "Construct Peacekeeper",
+        },
+        {
+            name = "Elodor Vigilant",
+        },
+        {
+            name = "Embaari Vigilant",
+        },
+        {
+            name = "Fel-Powered Purifier",
+        },
+        {
+            name = "Karabor Vigilant",
+        },
+        {
+            name = "Sha'tari Vigilant",
+        },
+        {
+            name = "Soulbound Construct",
+        },
+        {
+            name = "Teluuna Vigilant}}",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Vigilants were originally invented on Argus by High Wakener Aargon, under whom the Wakeners delved deeply into the mysteries of soulbinding, and represented only a mere fraction of what their order could do. Eredathi nobles used household vigilants powered by crystals to protect their estates. To this day, some vigilants can still be found in Eredath, where knowledge to create more vigilants still rests within the Wakener's Enclave. Some have not aged well, however, and where an ancient eredar soul was once stored in their cores, the constructs' long vigil have left behind nothing but a crystalline shell. Vigilants have a calming effect on souls, like swaddling a baby in a cloth, as the weight of a physical body grounds their emotions. It is for this reason that the Auchenai use them to calm broken souls until they heal.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            text = [=[
+                On alternate Draenor, the high arakkoa of Skyreach closely observed the civilization of the draenei, taking a keen interest in the towering vigilants, and eventually set out to create their own superior version in the form of Araknath. After his defeat in Talador, Socrethar perverted the vigilant ritual and used a warped fel construct to preserve his own soul.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            text = [=[
+                After the Argus Campaign in 32 ADP, Vigilant Quoram relocated to the Vindicaar as part of the Army of the Light. He was apparently being given a "new prime directive", as watching over the Conservatory of the Arcane on Eredath was no longer deemed an effective use of his time.
+
+                Decades after the downfall of the Burning Legion on alternate Draenor, Lightbound Vigilants accompanied the Lightbound armies as they invaded Gorgrond.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            text = [=[
+                By the Year 40 ADP, the draenei in Shattrath City, Auchindoun, and the Exodar were seen using vigilants again.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            text = [=[
+                During the War in Khaz Algar in 42 ADP, Exodar Vigilants were seen amongst the forces that arrived to aid the Arathi when the nerubians of Azj-Kahet launched an all-out assault on Hallowfall.
+            ]=],
+        },
+    },
+})
+-- === END: vigilant ===
+
+-- === ENTRY: void_god ===
+-- generated: 18effb27774e
+NS.RegisterSpecies("void_god", {
+    kind = "species",
+    title = "Void god",
+    subtitle = "Species",
+    source = "Void god",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "void god" },
+    facts = {},
+    summary = [=[
+        Void gods are a powerful type of void creature and the natural end result of a naaru losing its Light. Some believe they can be powerful enough to bring destruction upon entire planets if left unchecked. A void god can be turned back into a naaru through great effort, as seen with Saraka.
+
+        The rune Igannok is one of the many marks of the Void Gods, and using it is said to beckon their attention to you. While most practitioners would prefer to avoid the gaze of these beings, their attention can be beneficial when a great amount of void magic needs to be called upon. Therefore, it is wise to only use such marks when the benefits outweigh the potential pitfalls.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: void_god ===
+
+-- === ENTRY: voidstalker ===
+-- generated: f62ab1db8763
+NS.RegisterSpecies("voidstalker", {
+    kind = "species",
+    title = "Voidstalker",
+    subtitle = "Species",
+    source = "Voidstalker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "voidstalker" },
+    facts = {},
+    summary = [=[
+        Voidstalkers are warp stalkers that have been corrupted by the Void, giving them a distinctive purple appearance. They can be found in Void-corrupted areas, such as in Eredath on Argus and on the world of Telogrus Rift. Some Shadowguard ethereals and void elf rangers use them as pets.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Voidstalkers are tameable by hunters as part of the Warp Stalker pet family.]=],
+        },
+    },
+})
+-- === END: voidstalker ===

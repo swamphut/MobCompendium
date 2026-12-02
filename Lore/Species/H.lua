@@ -1495,3 +1495,343 @@ NS.RegisterSpecies("hyena", {
     },
 })
 -- === END: hyena ===
+
+-- === ENTRY: harpy ===
+-- generated: c55d5a1cafd9
+NS.RegisterSpecies("harpy", {
+    kind = "species",
+    title = "Harpy",
+    subtitle = "Species",
+    source = "Harpy",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "harpy" },
+    facts = {
+        { "Leader", "Various matriarchs" },
+        { "Organization", "Solitary, pair, or flight" },
+    },
+    summary = [=[
+        Harpies are vicious, flying creatures that resemble a cross between a night elf female and a hunting bird, with long talons for feet and large graceful wings for arms. Despite the similarity, they have little in common with the elves. Harpies employ nature-based magic like night elves, but they destroy the environments in which they settle, killing every creature they encounter and despoiling the land to build nests noted for their noxious odor. Harpies originally hail from the Stonetalon Mountains, but have since spread out across Kalimdor, Northrend, the Broken Isles, Alterac Valley, and the Exile's Reach island. The harpies in Thaldraszus only arrived recently, flying in from Kalimdor when the Dragon Isles awakened.
+
+        The cackling bird-women are capable of powerful elemental storm magic. Little is known about the source of their power, as they attack invaders on sight, few can discern any meaning behind their shrill cries, and none can tolerate the smell of their nests. They only get more beautiful as they age.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                According to Brann Bronzebeard's research, harpies are descended from Aviana. Other legends about harpies claim that they are descended from a group of female night elves who betrayed Queen Azshara, and were cursed as punishment, but those have been dismissed as mere stories and they truly come from Aviana.
+
+                After the death of Aviana and the destruction of the Mother Tree G'Hanir, many mourned it and some succumbed to the temptation of serving dark forces in Aviana's absence. The remaining branch of the tree was hidden away in order to protect it, for many of Aviana's children had been lost to chaos, and they might be driven to claim the remnant of Aviana's legacy for their new masters. These vile, unscrupulous winged women live only to cause mischief and sorrow. In World of Warcraft, harpies are found in Teldrassil, the Stonetalon Mountains, Feralas, Mulgore, the Thousand Needles, Alterac Valley, the Dragonblight, the Storm Peaks, the Barrens, Durotar, Highmountain, Suramar, and Val'sharah.
+
+                Once content to confine themselves to their ancestral home in the peaks of the Stonetalon Mountains, the feral and vicious harpies of Kalimdor have spread their influence across the length and breadth of the continent. The vicious winged women have taken to raiding unsuspecting caravans and savaging any who cross into their territories. Their nests, littered with the gruesome remains of their victims, are now a common sight from the arid mesas of Durotar, to the lush forests of Teldrassil, to the icy reaches of the Dragonblight and the Storm Peaks.
+            ]=],
+        },
+        {
+            title = "Broken Isles harpies",
+            text = [=[
+                Harpies that dwell on the Broken Isles are much larger and more powerful than their cousins in Kalimdor. Long ago the harpies of Highmountain lived with respect for the area and its inhabitants, but quickly gave that up to practice their dark rituals no matter who it harmed. The Highmountain tauren used to keep the harpies at bay with the Hammer of Khaz'goroth—until it was stolen by the drogbar. Now, the harpies have been emboldened. The kobolds of Highmountain offer stolen and scavenged trinkets, oftentimes items that would be broken and worthless to anyone else, to the local harpies, and the harpies provide protection for their offerings of obedience.
+
+                During the third invasion of the Burning Legion, the Burning Legion stole the Idol of Aviana from the Shrine of Aviana on Mount Hyjal, cutting druids off from their Flight Form, and used the idol to corrupt harpies with fel. The idol was retrieved by Thisalee Crow and the Archdruid of the Dreamgrove, and cleansed by the Cenarion Circle. Fel-corrupted Deadwood Felcasters and Deadwood Featherblades can be found at Deadwood Landing on the Broken Shore, not far from Varian Wrynn's crashed airship. They carry a terrible contagion.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                The road to becoming a queen of a group of harpies is not a simple or easy one. A harpy must be willing to kill, betray and torment countless enemies and allies alike to attain and maintain the title for herself.
+
+                Harpies seem to take interest in rare gems and ore, and actively trade their ear wax with kobold to attain them. They love anything shiny.
+
+                If not driven out, they quickly range out attacking anything and everything they can get. Harpies are clearly very intelligent, since they are able to communicate with other races when they wish to. The common echelons of harpy society attack with crude weapons or simply with their razor-sharp talons.
+
+                The kiss of a harpy is poisonous. There are ones that have lured the unknowing into kissing them. A known side effect is a very high fever.
+
+                Harpies are said to be allies with kobolds.
+            ]=],
+        },
+        {
+            title = "Harpy groups",
+            text = [=[
+                Kalimdor
+
+                - Bloodfeather - Found around the Oracle Glade in Teldrassil, they were led by Fury Shelda. The group was wiped out following the destruction of the great tree during the War of the Thorns.
+                - Bloodfury - Found in the Charred Vale in the Stonetalon Mountains, they were led by Bloodfury Ripper. The group was the source of the increasing number of harpies in Kalimdor, until they were presumably wiped out by the erupting volcano in the vale.
+                - Dustwind - Found in both the Drygulch Ravine and Razorwind Canyon in Durotar. They have been menacing the Horde's supply caravan routes' safety in the region.
+                - Highfeather - Found around the Shrine of Aviana in Mount Hyjal, leader unknown. Last few followers of Aviana, they try to protect the Ancient's shrine against the Wormwing harpies who have almost wiped them out.
+                - Northspring - Found at the Ruins of Ravenwind in Feralas, they are led by Edana Hatetalon.
+                - Screeching - Found in the Screeching Canyon of the Thousand Needles, they are led by Grenka Bloodscreech. Every three or four nights, they attack Freewind Post after sundown.
+                - Windfury - Found in the Windfury Ridge of Mulgore, they are led by Sister Hatelash. They are one of the natural enemies of the tauren.
+                - Witchwing - Found in the Dry Hills in the Northern Barrens and led by Serena Bloodfeather. They hold a deep grudge against the Horde for the death of their previous leader, Bloodfeather.
+                - Wormwing - Found on the Rim of the World on Mount Hyjal and led by Marion Wormwing. They were once allies of the Druids of the Talon, but allied with the black dragonflight and tried to prevent Aviana's return during the Cataclysm.
+
+                Eastern Kingdoms
+                - Snowblind - Found in both the Icewing Cavern and Icewing Pass of Alterac Valley. They are a threat in the region, and do not hesitate to rip the throats of the unwary.
+
+                Northrend
+                - Coldwind - Found in the Coldwind Heights of Dragonblight, they are led by Mistress of the Coldwind. They dislike the presence of the goblins of Nozzlerust Post, and have become a real nuisance for them.
+                - Frostfeather - Found in both the Bor's Breath and Rohemdal Pass of the Storm Peaks, they are led by Sirana Iceshriek. They are aggressive towards the Frostborn.
+
+                Broken Isles
+
+                - Cliffclutch - Found in the Cliffclutch Roost of Suramar, they are led by the Cliffclutch Matriarch. They were drawn by the Cliffthorn, and destroyed the buildings of Tel'anor with their foul nests.
+                - Coven - Found in Highmountain, they led multiple attacks against Thunder Totem and druids in the region.
+                - Cragtalon / Feltalon - Found in Val'sharah and Azsuna, a number of them were corrupted by the Burning Legion and became the "Feltalon".
+                - Crawliac - Found in the Haglands of Highmountain, they are led by High Crawliac. They fight against the Skyhorn tribe living in Skyhorn, assisted by the Skywhisker kobolds.
+                - Deadwood - Found in the Deadwood Landing of the Broken Shore, they are led by Witchmatron Magora. They joined the ranks of the Burning Legion.
+                - Stoneblood - Found in the Wretched Hollow of Val'sharah, they are led by Magula. They planned to take the sacred grove of Thas'talah.
+                - Vilewing - Found in Highmountain, they are led by Hexweaver Akara. They tried to corrupt wildlife in the Screeching Crag.
+                - Wormtalon - Found in Val'sharah, they are led by Grelda the Hag. They invaded Shadowfen, attempting to claim the land.
+
+                Dragon Isles
+                - Screechflight - Found in Thaldraszus, they have been terrorizing the local roc population at the Bluefeather Cliffs. Guessed by Professor Harleen Chirpsnide to have come from Kalimdor when the Dragon Isles revealed themselves.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                The harpies (Anc. Greek: ἅρπυια/harpuia, "snatcher") are described as vile birds with the chest and head of women in many sources. They are not prominent figures in Greek mythology; they are a minor part of the high-profile tale of Jason and the Argonauts. They were bird-women who worked for the Olympians, and were assigned to punish the seer-King Phineas for revealing too much of the future. Every day, as Phineas would sit down to a great feast, the harpies would fly down and gobble up all the food. When Jason finally arrived, the sons of the North Wind (as a favor to Iris, a goddess who supported Jason) drove the harpies away to Crete, never to bother Phineas again. The physical appearance of Warcraft harpies is quite consistent with the original descriptions put forward by Ovid and Virgil.
+            ]=],
+        },
+    },
+})
+-- === END: harpy ===
+
+-- === ENTRY: hermit_crab ===
+-- generated: 4450d8c1b8e0
+NS.RegisterSpecies("hermit_crab", {
+    kind = "species",
+    title = "Hermit crab",
+    subtitle = "Species",
+    source = "Hermit crab",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "hermit crab" },
+    facts = {},
+    summary = [=[
+        Hermit crabs are a type of crab found on the beaches of Azeroth. They occupy scavenged, empty shells to protect their vulnerable abdomen. Cave crabs and bombshell crabs are types of hermit crabs.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Hermit crabs are tameable by hunters as part of the Crab pet family.]=],
+        },
+    },
+})
+-- === END: hermit_crab ===
+
+-- === ENTRY: haranir ===
+-- generated: b93c97feb383
+NS.RegisterSpecies("haranir", {
+    kind = "species",
+    title = "Haranir",
+    subtitle = "Species",
+    source = "Haranir",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "haranir" },
+    facts = {
+        { "Leader", "Elders:, Hagar, Ter'kova, Gnarla, Ran'hune, Nye'rangi" },
+    },
+    summary = [=[
+        The haranir ( ) are a reclusive humanoid race that resides in Harandar, a primordial jungle that lies where the roots of the World Trees converge. The haranir have been described as subterranean guardians of sacred and hidden lands. Ancient and ferocious hunters, they were first encountered during the war against Xal'atath in parts of Azj-Kahet where they live in secrecy and protect the great roots growing into the area. They were described as "not really elves, not really trolls"—with tapered, bat-like ears, small tusks, clawed feet with four digits in the front, and one protruding from the heel, and grayish-purple skin partially covered in dark fur and quills. The haranir wear clothing made out of leaves and thorns and can shapeshift into bats.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                A deeply spiritual race connected to the earth, the haranir understand the tapestry of life like no other and guard it with their lives. They can read the history of an ancient by reading the rings of wood in their roots.
+
+                The haranir's traditions are "private and sacred", and not meant for the ears of strangers. They are bound by oaths which strictly forbid them from making their existence known to other races, let alone interacting with or talking to them. They are meant to stay unseen, keep to the brush, and hide in their "other forms" as much as possible. They are not allowed to show their true forms or interfere with the matters of other races, even for the purpose of protecting the great roots. If they do move in the open, they must cover their tracks by "dealing" with anyone who sees them and using special scythes to collect the traces of nature magic they leave behind so as not to reveal their existence.
+
+                Even haranir individuals who are willing to speak to curious adventurers avoid going into detail about who they are or the significance of what they're doing, claiming that it is none of the outsiders' concern and that they are not at liberty to divulge information about the roots they protect. The ancient Goehi says that the haranir are "worth more than you know" and that adventurers should "take care with them".
+
+                The Shul'ka are a group of powerful haranir warriors who carry a heavy weight of honor. They are a secretive and isolated group that lives near the Rift of Aln and sever their connection to the goddess so that they can enter the Rift without losing themselves to its splintered, mutated song. They do so so that they may remember themselves as they battle the Alnscorned, the broken nightmares that dwelt in the Rift, and protect Harandar.
+
+                The Zur'ashar are the haranir's historians and artists, both painting records of history on the walls of Harandar. Through Alndust, the paintings can bring visions of history to life.
+
+                Haranir druids use animal forms based not on Harandar's own native fauna (which consists mostly of florafaun and fungal creatures) but rather on the predators that their distant ancestors hunted in their original home on Mount Hyjal, such as wolverines, quill-bears, and razorquill bats.
+
+                Haranir wrap their meals in saptor fronds before steaming them over boiling water.
+            ]=],
+        },
+        {
+            title = "Evolution",
+            text = [=[
+                Initial depictions of the Haranir seemed to imply a different strain of evolution than has been presented in game. A pre-release artbook claimed that the haranir evolved from the night elves, which turned out to be an error.
+
+                The alpha of Midnight moved away from this philosophy to a more direct line of evolution, a mural could be found in which the haranir posit themselves as the progenitors of all trollkind. Once Midnight launched, the text on the mural was changed to remove this explicit confirmation, but the haranir seemingly still take an elder tone when speaking of those they left behind on the surface. Another mural in the alpha build seemingly depicts the evolution of trolls into night elves, observed over by the haranir, but this was changed at launch to depict a "split" in haranir society.
+
+                In Patch 12.0.7, Orwenya and Hagar gather the leaders of troll and elvenkind to show them visions through the Haranir murals. These visions confirm that the elves, trolls, and haranir all descended from one core people -- the ancient haranir. The visuals of the cinematic seemed to depict Haranir evolving separately into elves and trolls themselves, though it was later clarified that a great deal of these visions were shown from a 'haranir perspective'; and as a result certain details could be incorrectly depicted. Keith Riley, Senior Quest Designer for Blizzard on World of Warcraft, attempted to provide clarity on the haranir's genealogical revelation, after mass confusion among some players. Although the haranir believe that both trolls and night elves descend directly from the ancient haranir, their visions may contain missing or inaccurate details. As such, their understanding of these peoples' origins does not necessarily contradict the established account of the night elves' evolution from dark trolls, as the visions may have omitted intermediate stages in their evolutionary history.
+
+                Riley reiterated at the end of his posts that what the haranir presented is solid proof for the characters in-game that they are all definitively descended from the same core ancestors, and where the dark trolls fit in is "more up for debate" as the visions did not cover such a topic. He further noted that ancient haranir may not be identical to modern haranir, as the ancient haranir may have referred to themselves differently; with the term 'troll' coming about at an unknown point in their evolution.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Ancient past",
+            -- Mentioned: Mount Hyjal, Freya, Wild God, Echoes and Memories, BDP, Down the Rootways
+            -- zones = { "" },
+            text = [=[
+                The haranir once lived on Mount Hyjal, hiding in the forests and unknown even to Freya, who dwelt on the mountain with the Wild Gods. At some point after 16,000 BDP, the haranir grew restless and searched for a new purpose. Some turned their gazes upwards, towards the stars and the moon. But others, such as the Hara'ti, heard a call from deep within the world. Those haranir would travel to Harandar and discover a new purpose. When they got there after a long journey, they realized Aln'hara was gone, and they were only hearing an echo of her song. They found chaos, creatures like the fungarians and ruutani fighting against each other. Tired and discouraged, they started fighting as well, even amongst each other. Eventually, when the chaos settled down, they were too afraid to go back to the surface, so they decided to stay, and the elders forbade them to go back up.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Aln'hara, Orweyna, Azj-Kahet, Song of Restoring, roots, Black Blood
+            -- zones = { "" },
+            text = [=[
+                Following the song of Aln'hara, Orweyna led a small group of them to Azj-Kahet against their better judgment. She worked to protect the area's roots by containing the spread of Black Blood and was willing to work with foreign adventurers despite the disapproval of the rest of her people, who for the most part did not believe that the blood was a threat to Azeroth since it had sat dormant for ages. She summoned roots to help defend the Arathi airship Reckoning when it was ambushed by Kaheti webs upon entry to Azj-Kahet. Adventurers sought her out in the hopes of finding allies in the hostile region, and she showed them the threat posed by Black Blood in the Breathing Pit, eliciting criticism from the other haranir for revealing herself to strangers, before parting ways with them outside the City of Threads.
+
+                A group of Arathi later took shelter in an empty haranir camp, Wildcamp Or'lay. The camp's owners, Ney'leia and On'hiea, arrived shortly after and allowed the Arathi to stay, albeit while refusing to speak to them and ignoring their offer to share supplies. The Arathi were unsettled and took the haranir's silence as a sign of offense, until Ney'leia clarified that it was only because the haranir were restricted by their oaths; Ney'leia only spoke to the strangers at all because of Orweyna's word. The Arathi subsequently stayed in the camp and offered use of their transports as thanks instead.
+
+                Other Arathi found Orweyna and Hannan setting up Wildcamp Ul'ar near the City of Threads and offered to help them with supplies. Orweyna invited adventurers to join her and the reluctant Hannan in trying to disrupt the Kaheti's Black Blood harvesting operation in the Twitching Gorge. In the process, she detected a dissonance in the Radiant Song and followed the corruption to its source in the hopes of cleansing it. The area in question, the Maddening Deep, proved too tainted to save, forcing Orweyna and Hannan to return to the Wildcamp to regroup.
+
+                Another haranir, Greenspeaker Na'layro, enlisted adventurers to intervene where he was forbidden to and protect the roots from an infestation of cave borers in the Wormlands. He made it clear that he did not want the other haranir to find out about his collaboration with outsiders.
+
+                Orweyna and her group continued their investigation of the Black Blood in Hallowfall, but the creatures there overwhelmed them. She asked for the aid of adventurers to help rescue her people. Heavily wounded, the other Haranir grew tired of breaking tradition and decided to return to Harandar, leaving Orweyna to follow her visions alone. Orweyna volunteered to take the blame when they faced judgment from the Elders and parted on good terms with her friends. As she followed her visions, it led to her working with Monte Gazlowe and Renzik "The Shiv" and uncovered an operation by Jastor Gallywix in the Ringing Deeps. She formally revealed herself to Alleria Windrunner and Magni Bronzebeard, with the latter encouraging her to find others to walk this path beside her.
+
+                Orweyna later accompanied Monte Gazlowe and Renzik "The Shiv" to Undermine to help stem the spread of Black Blood. After destroying Gallywix's Black Blood stockpile and aiding Gazlowe in overthrowing Gallywix's rule over the city, her visions guided her elsewhere.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: World Tree, Chonon, Nordrassil, Fuunid, Amirdrassil, Kawayn
+            -- zones = { "" },
+            text = [=[
+                Several haranir made their way to the surface to commune with the World Trees. Chonon went to Nordrassil, Fuunid went to Amirdrassil, Kawayn went to Vordrassil, Or'jan went to Teldrassil, and Zhakir went to Shaladrassil. After the events pertaining to the Sunwell had been rectified, the haranir hosted a gathering for the trolls and elves of Azeroth. Elder Hagar revealed that trolls and elves all descend from the haranir that remained on the surface of the world. Individual haranir are called by their goddess to join both the Alliance and the Horde.
+            ]=],
+        },
+    },
+})
+-- === END: haranir ===
+
+-- === ENTRY: helsquid ===
+-- generated: a141c15f4fee
+NS.RegisterSpecies("helsquid", {
+    kind = "species",
+    title = "Helsquid",
+    subtitle = "Species",
+    source = "Helsquid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "helsquid" },
+    facts = {},
+    summary = [=[
+        The helsquid is a jellyfish-like creature that appears to be from Helheim and have also leaked from that realm into Stormheim on the Broken Isles.
+
+        When a helsquid has devoured most of the food in any area, it can return to its polyp form and begin life anew.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Fleshripper Helsquid",
+        },
+        {
+            name = "Bleakwater Helsquid",
+        },
+        {
+            name = "South Sea Stinger",
+        },
+        {
+            name = "Undersea Custodian",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Items",
+            text = [=[- Helsquid Ink - a blueish colored ink]=],
+        },
+    },
+})
+-- === END: helsquid ===
+
+-- === ENTRY: harrower ===
+-- generated: 91b3e0b9626c
+NS.RegisterSpecies("harrower", {
+    kind = "species",
+    title = "Harrower",
+    subtitle = "Species",
+    source = "Harrower",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "harrower" },
+    facts = {},
+    summary = [=[
+        Harrowers are otherworldly flying aberrations found in the Voidstorm. The domanaar and the Devouring Host often use them as ariel support and vanguard assault beasts. They are brutal aerial predators known for their terrifying appearance and hunting prowess. Some of the fiercest harrowers of Predacea have been twisted by the Void and bound to Xal'atath's will.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: harrower ===
+
+-- === ENTRY: healing_ward ===
+-- generated: 0d1e989e46c3
+NS.RegisterSpecies("healing_ward", {
+    kind = "species",
+    title = "Healing ward",
+    subtitle = "Species",
+    source = "Healing ward",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "healing ward" },
+    facts = {},
+    summary = [=[Healing wards are totems that can be used for healing. They are most commonly used by trolls.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In Warcraft III",
+            text = [=[
+                In Warcraft III, healing wards are mainly employed by troll witch doctors, although can be bought by Hero units.
+            ]=],
+        },
+        {
+            title = "In World of Warcraft",
+            text = [=[
+                - Amani Healing Ward
+                - Greater Healing Ward
+                - Gurubashi Healing Ward
+                - Healing Ward (Dagger in the Dark)
+                - Healing Ward (Dazar'alor)
+                - Healing Ward
+                - Healing Ward IV
+                - Healing Ward V
+                - Horde Healing Ward
+                - Mennu's Healing Ward
+                - Powerful Healing Ward
+                - Superior Healing Ward
+            ]=],
+        },
+    },
+})
+-- === END: healing_ward ===
+
+-- === ENTRY: hobgoblin ===
+-- generated: afdc19468dec
+NS.RegisterSpecies("hobgoblin", {
+    kind = "species",
+    title = "Hobgoblin",
+    subtitle = "Medium Humanoid",
+    source = "Hobgoblin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "hobgoblin" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Medium Humanoid" },
+        { "Leader", "Trade Princes, - Monte Gazlowe, - Marin Noggenfogger, - Baron Revilgaz" },
+        { "Faction", "Bilgewater Cartel (Horde), Trade Coalition, Steamwheedle Cartel, Venture Company" },
+    },
+    summary = [=[
+        Hobgoblins, sometimes known simply as brutes, oafs, or mooks, are large, mutated goblins most commonly found guarding goblin settlements, acting as bodyguards or even serving as mounts. They are employed by every single cartel within the Undermine. They were once regular goblins, but have been altered by some foul alchemy to become tough, powerful, and "dumber than an ogre with a hangover".
+
+        Despite this put down of their intelligence, they appear to have a wide range of intellect -- with some acting akin to ogres while others are fully capable. In the Undermine, most hobgoblins are largely able to string together normal sentences. Hobgoblins are fully capable of understanding engineering, akin to their average goblin counterparts, with some excelling to a great degree. Others have been seen handling or cleaning alchemical solutions. Some have also shown aptitude for magic. Several have also been seen interested in artistic pursuits. Outside of this, hobgoblins are typically used for hard labor.
+
+        The sweat of hobgoblins is considered acidic. They are shown to be affected by kaja'mite just like normal goblins. According to Sky Admiral Rogers, the Dominance Offensive brought in Heavy Mooks in order to hide behind their bodies during the battles in the Krasarang Wilds.
+
+        Hobgoblins made their first appearance in World of Warcraft with the Cataclysm expansion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: hobgoblin ===

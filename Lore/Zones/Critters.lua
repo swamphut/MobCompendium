@@ -589,3 +589,869 @@ NS.RegisterNamedMob(44338, {
     },
 })
 -- === END: 44338 ===
+
+-- === ENTRY: 48802 ===
+-- generated: 0dacddcd7ef7
+NS.RegisterNamedMob(48802, {
+    name = "Sea Cucumber",
+    subtitle = "Sea cucumber",
+    species = "sea_cucumber",
+    source = "Sea Cucumber",
+    facts = {
+        { "Race", "Sea cucumber" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Briny Sea Cucumbers are critters that can be found in Shimmering Expanse and Abyssal Depths. Make sure you select the Sea Cucumber and /love the little grub to fulfill one of the requirements for the achievement To All the Squirrels Who Cared for Me.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 48802 ===
+
+-- === ENTRY: 48841 ===
+-- generated: bea6fcd0075b
+NS.RegisterNamedMob(48841, {
+    name = "Eel Larva",
+    subtitle = "Eel",
+    species = "eel",
+    source = "Eel Larva",
+    facts = {
+        { "Race", "Eel" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Eels Larvae are critters found in Abyssal Depths and Shimmering Expanse.]=],
+    sections = {
+    },
+})
+-- === END: 48841 ===
+
+-- === ENTRY: 48838 ===
+-- generated: ff1f353bf687
+NS.RegisterNamedMob(48838, {
+    name = "Rift Elver",
+    subtitle = "Eel",
+    species = "eel",
+    source = "Rift Elver",
+    facts = {
+        { "Race", "Eel" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Rift Elvers are critters found in Abyssal Depths and Shimmering Expanse.]=],
+    sections = {
+    },
+})
+-- === END: 48838 ===
+
+-- === ENTRY: 49778 ===
+-- generated: fdbc93ee8cea
+NS.RegisterNamedMob(49778, {
+    name = "Red-Tailed Chipmunk",
+    subtitle = "Squirrel",
+    aliasIDs = { 61757 },
+    species = "squirrel",
+    source = "Red-Tailed Chipmunk",
+    facts = {
+        { "Race", "Squirrel" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Red-Tailed Chipmunks are squirrel critters found in Teldrassil, Desolace, Hillsbrad Foothills, Arathi Highlands, and Talador.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                According to the tales of the night elves, the first red-tailed chipmunk was colored so after the theft and consumption of a sacred apple.
+            ]=],
+        },
+    },
+})
+-- === END: 49778 ===
+
+-- === ENTRY: 15475 ===
+-- generated: 2851218eb5cd
+NS.RegisterNamedMob(15475, {
+    name = "Beetle",
+    subtitle = "Beetle",
+    aliasIDs = { 61319 },
+    species = "beetle",
+    source = "Beetle (critter)",
+    facts = {
+        { "Race", "Beetle" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Beetles are neutral critters found mainly in the Badlands, the Drak'Tharon Keep, the Eastern Plaguelands, Felwood, Silithus, the Utgarde Keep and the Utgarde Pinnacle.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                A hardy insect that can dwell in just about any climate, the beetle is known to thrive on battlefields after the fighting has ended.
+            ]=],
+        },
+    },
+})
+-- === END: 15475 ===
+
+-- === ENTRY: 49840 ===
+-- generated: 3f4e5599ca4e
+NS.RegisterNamedMob(49840, {
+    name = "Spiky Lizard",
+    subtitle = "Lizard",
+    aliasIDs = { 61441 },
+    species = "lizard",
+    source = "Spiky Lizard",
+    facts = {
+        { "Race", "Lizard" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Spiky Lizards are lizards located throughout the Badlands and Silithus.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                The coloration of the spiky lizard allows it to blend in seamlessly with the desert sands of Silithus.
+            ]=],
+        },
+    },
+})
+-- === END: 49840 ===
+
+-- === ENTRY: 61384 ===
+-- generated: 1b0fec9ff2ad
+NS.RegisterNamedMob(61384, {
+    name = "Cockroach",
+    subtitle = "Roach",
+    species = "roach",
+    source = "Cockroach",
+    facts = {
+        { "Race", "Roach" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Cockroaches are critters found throughout Azeroth, primarily in cities and inhospitable places. They're also found in small numbers on alternate Draenor.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[They were here long before us and will be here long after we are gone.]=],
+        },
+    },
+})
+-- === END: 61384 ===
+
+-- === ENTRY: 9700 ===
+-- generated: 8d5bd5a1a297
+NS.RegisterNamedMob(9700, {
+    name = "Lava Crab",
+    subtitle = "Crab",
+    aliasIDs = { 61383 },
+    species = "crab",
+    source = "Lava Crab",
+    facts = {
+        { "Race", "Crab" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Lava Crabs are crab critters that can be found in the Searing Gorge and Burning Steppes.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[The thick exoskeleton of this adaptable arthropod allows it to thrive in harsh environments.]=],
+        },
+    },
+})
+-- === END: 9700 ===
+
+-- === ENTRY: 49928 ===
+-- generated: 9636a2176d27
+NS.RegisterNamedMob(49928, {
+    name = "Crimson Moth",
+    subtitle = "Moth",
+    aliasIDs = { 61314 },
+    species = "moth",
+    source = "Crimson Moth",
+    facts = {
+        { "Race", "Moth" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Crimson Moths are moths found in Northern Stranglethorn and the Cape of Stranglethorn.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Prefers to dwell in humid, tropical areas and feed on Kingsblood nectar.]=],
+        },
+    },
+})
+-- === END: 49928 ===
+
+-- === ENTRY: 50487 ===
+-- generated: eec7daa5db48
+NS.RegisterNamedMob(50487, {
+    name = "Forest Spiderling",
+    subtitle = "Spider",
+    aliasIDs = { 61320 },
+    species = "spider",
+    source = "Forest Spiderling",
+    facts = {
+        { "Race", "Spider" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Forest Spiderlings are spiders found throughout Stranglethorn Vale, alternate Shadowmoon Valley, Spires of Arak, Highmountain, and Drustvar.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[This vicious species weaves elaborate webs throughout the dense jungles of Stranglethorn Vale.]=],
+        },
+    },
+})
+-- === END: 50487 ===
+
+-- === ENTRY: 9600 ===
+-- generated: d9d0820cba0c
+NS.RegisterNamedMob(9600, {
+    name = "Parrot",
+    subtitle = "Parrot",
+    aliasIDs = { 61313 },
+    species = "parrot",
+    source = "Parrot (critter)",
+    facts = {
+        { "Race", "Parrot" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Parrots are neutral parrot critters found mainly in the Un'Goro Crater. They can also be found in Stranglethorn Vale and in the Swamp of Sorrows.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Parrots can mimic speech, but have difficulty with meaningful conversation.]=],
+        },
+        {
+            title = "Achievements",
+            text = [=[
+                - Typing /love while targeting one of these is necessary for the To All The Squirrels I've Loved Before achievement.
+            ]=],
+        },
+    },
+})
+-- === END: 9600 ===
+
+-- === ENTRY: 6827 ===
+-- generated: 1f5049b152d3
+NS.RegisterNamedMob(6827, {
+    name = "Strand Crab",
+    subtitle = "Crab",
+    aliasIDs = { 61312 },
+    species = "crab",
+    source = "Strand Crab",
+    facts = {
+        { "Race", "Crab" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Strand Crabs are crabs located in various zones.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                "The low tide reveals the colonies of strand crabs and the sound of their clicking dance as they feed upon small creatures hidden in the sand."
+            ]=],
+        },
+        {
+            title = "Achievements",
+            text = [=[- /love-ing one of these is necessary for the To All The Squirrels I've Loved Before achievement.]=],
+        },
+    },
+})
+-- === END: 6827 ===
+
+-- === ENTRY: 47667 ===
+-- generated: 5e8bc0796f48
+NS.RegisterNamedMob(47667, {
+    name = "Wharf Rat",
+    subtitle = "Rat",
+    aliasIDs = { 61323 },
+    species = "rat",
+    source = "Wharf Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Wharf Rat can be found at Booty Bay in the Cape of Stranglethorn, and Rustberg Village on Tol Barad Peninsula.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                "Just like the rough and tumble sailors who live dockside, the wharf rats are feral, violent creatures."
+            ]=],
+        },
+    },
+})
+-- === END: 47667 ===
+
+-- === ENTRY: 53568 ===
+-- generated: c57b155f0372
+NS.RegisterNamedMob(53568, {
+    name = "Dun Morogh Chicken",
+    subtitle = "Chicken",
+    aliasIDs = { 80889 },
+    species = "chicken",
+    source = "Dun Morogh Chicken",
+    facts = {
+        { "Race", "Chicken" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Dun Morogh Chickens are chicken critters that wander just outside of Ironforge in Dun Morogh.
+
+        One can also be found in Chelie Coldanvil's menagerie of "exotic" creatures at Arbor Glen in Shadowmoon Valley.
+    ]=],
+    sections = {
+        {
+            title = "Objective of",
+            text = [=[- A Fowl Shortage: Dun Morogh Chicken (item) collected (6)]=],
+        },
+    },
+})
+-- === END: 53568 ===
+
+-- === ENTRY: 49690 ===
+-- generated: 192ad9af06d9
+NS.RegisterNamedMob(49690, {
+    name = "Dusk Spiderling",
+    subtitle = "Spider",
+    aliasIDs = { 61253, 114620 },
+    species = "spider",
+    source = "Dusk Spiderling",
+    facts = {
+        { "Race", "Spider" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Dusk Spiderlings are spiders found in Duskwood, Azsuna, and Val'sharah.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Native to Duskwood, these eight-legged critters are often used as ingredients in alchemy potions.]=],
+        },
+    },
+})
+-- === END: 49690 ===
+
+-- === ENTRY: infected_fawn ===
+-- generated: 2f9841b32e3b
+NS.RegisterNamedMob("infected_fawn", {
+    name = "Infected Fawn",
+    subtitle = "Deer",
+    species = "deer",
+    source = "Infected Fawn",
+    facts = {
+        { "Race", "Deer" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Infected Fawns are deer located in the Eastern Plaguelands, in Silverpine Forest and on Bloodmyst Isle.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Only the dimwitted or insane would mount an infected deer head on their wall. The good news is they'll fit right in with their new undead friends.
+            ]=],
+        },
+    },
+})
+-- === END: infected_fawn ===
+
+-- === ENTRY: 10779 ===
+-- generated: ce339a407160
+NS.RegisterNamedMob(10779, {
+    name = "Infected Squirrel",
+    subtitle = "Squirrel",
+    aliasIDs = { 61828 },
+    species = "squirrel",
+    source = "Infected Squirrel",
+    facts = {
+        { "Race", "Squirrel" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Infected Squirrels are squirrels located in the Eastern Plaguelands, Silverpine Forest, Hillsbrad Foothills, on Bloodmyst Isle, and on the Broken Shore.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                More horrifying than its appearance is that the infected squirrels of the Plaguelands no longer hoard nuts, instead collecting rotten, decaying flesh.
+            ]=],
+        },
+    },
+})
+-- === END: 10779 ===
+
+-- === ENTRY: 890 ===
+-- generated: 92f7710cd06c
+NS.RegisterNamedMob(890, {
+    name = "Fawn",
+    subtitle = "Deer",
+    aliasIDs = { 61165 },
+    species = "deer",
+    source = "Fawn",
+    facts = {
+        { "Race", "Deer" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Fawns are deer critters found in Elwynn Forest and Teldrassil.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Pay attention to deer crossings. Even a fawn will total a goblin trike.]=],
+        },
+    },
+})
+-- === END: 890 ===
+
+-- === ENTRY: 47194 ===
+-- generated: 16eac4922a3f
+NS.RegisterNamedMob(47194, {
+    name = "Docile Sheep",
+    subtitle = "Sheep",
+    aliasIDs = { 36714 },
+    species = "sheep",
+    source = "Docile Sheep",
+    facts = {
+        { "Race", "Sheep" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Docile Sheep are sheep located at Agee Tyler's farm in Elwynn Forest, Allen Farmstead, Headlands, and Northern Headlands of Gilneas, and near the isolated farm in the Wetlands.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 47194 ===
+
+-- === ENTRY: 241180 ===
+-- generated: 8eafbdaf8805
+NS.RegisterNamedMob(241180, {
+    name = "Coy Sunwhisker",
+    subtitle = "Named Creature",
+    aliasIDs = { 256531 },
+    source = "Coy Sunwhisker",
+    facts = {
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Coy Sunwhiskers are nae'dra found around Eversong Woods and at the Bazaar in Silvermoon City.]=],
+    sections = {
+    },
+})
+-- === END: 241180 ===
+
+-- === ENTRY: 16068 ===
+-- generated: d57444c4038a
+NS.RegisterNamedMob(16068, {
+    name = "Larva",
+    subtitle = "Larva",
+    aliasIDs = { 62022 },
+    species = "larva",
+    source = "Larva (critter)",
+    facts = {
+        { "Race", "Larva" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Larvae are critters found mainly in the Ghostlands and Naxxramas.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                This new arrival to Azeroth was spawned a short time ago. It seeks to thrive while awaiting its next phase of evolution.
+            ]=],
+        },
+        {
+            title = "Achievements",
+            text = [=[Killing one of these is required for Pest Control.]=],
+        },
+    },
+})
+-- === END: 16068 ===
+
+-- === ENTRY: 50260 ===
+-- generated: 6112960f5415
+NS.RegisterNamedMob(50260, {
+    name = "Gilnean Crow",
+    subtitle = "Crow",
+    species = "crow",
+    source = "Gilnean Crow",
+    facts = {
+        { "Race", "Crow" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Gilnean Crows are critters found in Gilneas City and other places of Gilneas, seen in small flocks, often around corpses. They are notable because they take more than one hit to kill (one must be fast with ranged attacks to slay one), and upon dropping out of the sky, they can be looted like how critters used to be. However, they do not yield any loot.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 50260 ===
+
+-- === ENTRY: 37892 ===
+-- generated: 5886dae3a457
+NS.RegisterNamedMob(37892, {
+    name = "Putrescent Maggot",
+    subtitle = "Carrion grub",
+    aliasIDs = { 211277 },
+    species = "carrion_grub",
+    source = "Putrescent Maggot",
+    facts = {
+        { "Race", "Carrion grub" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Putrescent Maggots are critters found in the tunnels beneath Gilneas City leading into Aderic's Repose in Gilneas and during the Reclamation of Gilneas.
+    ]=],
+    sections = {
+        {
+            title = "Objective of",
+            text = [=[- Knee-High]=],
+        },
+    },
+})
+-- === END: 37892 ===
+
+-- === ENTRY: 37889 ===
+-- generated: 08e5da5ffb82
+NS.RegisterNamedMob(37889, {
+    name = "Graveyard Rat",
+    subtitle = "Rat",
+    aliasIDs = { 211275 },
+    species = "rat",
+    source = "Graveyard Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Graveyard Rats are rat critters found in the tunnels beneath Gilneas City leading into Aderic's Repose in Gilneas and during the Reclamation of Gilneas.
+    ]=],
+    sections = {
+        {
+            title = "Objective of",
+            text = [=[- Knee-High]=],
+        },
+    },
+})
+-- === END: 37889 ===
+
+-- === ENTRY: 4953 ===
+-- generated: 0b7b28cde2e2
+NS.RegisterNamedMob(4953, {
+    name = "Water Snake",
+    subtitle = "Snake",
+    aliasIDs = { 61367 },
+    species = "snake",
+    source = "Water Snake",
+    facts = {
+        { "Race", "Snake" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Water Snakes are snakes.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Brought to Orgrimmar aboard merchant ships, these short-lived reptiles are considered pests by the city's residents.
+            ]=],
+        },
+    },
+})
+-- === END: 4953 ===
+
+-- === ENTRY: 49996 ===
+-- generated: 7ec14dd2628c
+NS.RegisterNamedMob(49996, {
+    name = "Mountain Cottontail",
+    subtitle = "Rabbit",
+    aliasIDs = { 61167 },
+    species = "rabbit",
+    source = "Mountain Cottontail",
+    facts = {
+        { "Race", "Rabbit" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Mountain Cottontails are rabbits located throughout the Redridge Mountains.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Mountain cottontails can leap up a steep incline with speed you would not believe.]=],
+        },
+    },
+})
+-- === END: 49996 ===
+
+-- === ENTRY: crab_critter ===
+-- generated: ac4b8c78baca
+NS.RegisterNamedMob("crab_critter", {
+    name = "Crab",
+    subtitle = "Crab",
+    species = "crab",
+    source = "Crab (critter)",
+    facts = {
+        { "Race", "Crab" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Crabs are critters located on the Lost Isles, Waking Shores, Forbidden Reach, Ruins of Gilneas, and in delves.
+    ]=],
+    sections = {
+    },
+})
+-- === END: crab_critter ===
+
+-- === ENTRY: 48848 ===
+-- generated: 3d866b06f0fe
+NS.RegisterNamedMob(48848, {
+    name = "Rockchewer Whelk",
+    subtitle = "Snail",
+    species = "snail",
+    source = "Rockchewer Whelk",
+    facts = {
+        { "Race", "Snail" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Shimmershell Snails are snails found in all over the Shimmering Expanse.]=],
+    sections = {
+    },
+})
+-- === END: 48848 ===
+
+-- === ENTRY: 191809 ===
+-- generated: 0d2fda4fc3dc
+NS.RegisterNamedMob(191809, {
+    name = "Tiny Butterfly",
+    subtitle = "Butterfly",
+    aliasIDs = { 257543 },
+    species = "butterfly",
+    source = "Tiny Butterfly",
+    facts = {
+        { "Race", "Butterfly" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Tiny Butterflies are butterfly critters found all over the Waking Shores and in Silvermoon Harbor in Silvermoon City.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 191809 ===
+
+-- === ENTRY: 49965 ===
+-- generated: 0a411e16464d
+NS.RegisterNamedMob(49965, {
+    name = "Undercity Rat",
+    subtitle = "Rat",
+    aliasIDs = { 61889 },
+    species = "rat",
+    source = "Undercity Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Undercity Rats are found in Undercity.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                "Even the rats of Lordaeron fell to the apothecaries' plague, chewing upon the tainted flesh of the dead."
+            ]=],
+        },
+    },
+})
+-- === END: 49965 ===
+
+-- === ENTRY: 31889 ===
+-- generated: 7d887a6d5a92
+NS.RegisterNamedMob(31889, {
+    name = "Grizzly Squirrel",
+    subtitle = "Squirrel",
+    aliasIDs = { 62818 },
+    species = "squirrel",
+    source = "Grizzly Squirrel",
+    facts = {
+        { "Race", "Squirrel" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Grizzly Squirrels are critters found all over Grizzly Hills and are one of the most common critters there. They are also found in Twilight Highlands, Azsuna, and Stormheim.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[In the deep forest, even the small creatures must have the ferocity to fend for themselves.]=],
+        },
+        {
+            title = "Achievements",
+            text = [=[
+                - A /love emote must be done to this squirrel for the achievement To All The Squirrels Who Shared My Life.
+            ]=],
+        },
+    },
+})
+-- === END: 31889 ===
+
+-- === ENTRY: 48689 ===
+-- generated: 96bcd11655de
+NS.RegisterNamedMob(48689, {
+    name = "Highlands Mouse",
+    subtitle = "Mouse",
+    aliasIDs = { 62905 },
+    species = "mouse",
+    source = "Highlands Mouse",
+    facts = {
+        { "Race", "Mouse" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Highlands Mice are mice located in the Twilight Highlands and Stormheim.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                The mice of the highlands, perhaps twisted by the Twilight's Hammer, are aggressive and fight for dominance between each other.
+            ]=],
+        },
+    },
+})
+-- === END: 48689 ===
+
+-- === ENTRY: 48692 ===
+-- generated: 4e3f229092a0
+NS.RegisterNamedMob(48692, {
+    name = "Twilight Spider",
+    subtitle = "Spider",
+    aliasIDs = { 62117 },
+    species = "spider",
+    source = "Twilight Spider",
+    facts = {
+        { "Race", "Spider" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Twilight Spiders are spiders found in the Twilight Highlands, Deepholm; and Azshara.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Twisted by the Twilight Hammer's dark magic, these sinister critters are known to feed on their own young.
+            ]=],
+        },
+    },
+})
+-- === END: 48692 ===
+
+-- === ENTRY: 10441 ===
+-- generated: 6516c1b3f4ac
+NS.RegisterNamedMob(10441, {
+    name = "Plagued Rat",
+    subtitle = "Rat",
+    aliasIDs = { 120540 },
+    species = "rat",
+    source = "Plagued Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Plagued Rats can be found in Stratholme.]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 16448,
+            name = "Black Rot",
+            text = [=[Reduces an enemy's chance to dodge by 10% for 20 sec.]=],
+        },
+    },
+    sections = {
+    },
+})
+-- === END: 10441 ===
+
+-- === ENTRY: 10461 ===
+-- generated: d862f4aed0a2
+NS.RegisterNamedMob(10461, {
+    name = "Plagued Insect",
+    subtitle = "Named Creature",
+    aliasIDs = { 38228 },
+    source = "Plagued Insect",
+    facts = {
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Plagued Insects can spawn out of the Supply Crates in Stratholme if they have no loot. Occasionally, they will glitch and spawn even if the box wasn't opened. These too can appear at one of the gates, and in Icecrown Citadel.
+    ]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 16460,
+            name = "Festering Bite",
+            text = [=[
+                Reduces an enemy's chance to critically hit with a melee attack by 2%, and reduces its chance to critically hit with a spell attack by 2%. Lasts 15 sec.
+            ]=],
+        },
+    },
+    sections = {
+    },
+})
+-- === END: 10461 ===
+
+-- === ENTRY: 194269 ===
+-- generated: 53f24f19fba0
+NS.RegisterNamedMob(194269, {
+    name = "Spiderling",
+    subtitle = "Bone spider",
+    species = "bone_spider",
+    source = "Spiderling (critter)",
+    facts = {
+        { "Race", "Bone spider" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Spiderlings are bone spider critters located in Uldaman: Legacy of Tyr and Ara-Kara, City of Echoes.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 194269 ===
+
+-- === ENTRY: 15010 ===
+-- generated: e5c131059769
+NS.RegisterNamedMob(15010, {
+    name = "Jungle Toad (Zul'Gurub)",
+    subtitle = "Toad",
+    species = "toad",
+    source = "Jungle Toad (Zul'Gurub)",
+    facts = {
+        { "Race", "Toad" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Jungle Toads are critters summoned by Hakkari Witch Doctors. They were also summoned by the original Hakkari Witch Doctors in the raid version of Zul'Gurub.
+    ]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 24063,
+            name = "Toad Explode",
+            text = [=[Deals 12 to 16% of maximum health as damage.]=],
+        },
+    },
+    sections = {
+    },
+})
+-- === END: 15010 ===

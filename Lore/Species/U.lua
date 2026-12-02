@@ -270,3 +270,53 @@ NS.RegisterSpecies("undead_raptor", {
     },
 })
 -- === END: undead_raptor ===
+
+-- === ENTRY: unicorn ===
+-- generated: ee86e62968a7
+NS.RegisterSpecies("unicorn", {
+    kind = "species",
+    title = "Unicorn",
+    subtitle = "Species",
+    source = "Unicorn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "unicorn" },
+    facts = {},
+    summary = [=[
+        Unicorns are horse-like animals native to Azeroth and the Shadowlands, characterized by the horn growing from their foreheads. Unicorns native to the Shadowlands are called Cloudrunners and Valerunners. Ephemeral Runners are ghostly unicorns living in the world of Bonich.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The Quel'dorei steeds are descended from a fine line of horses that once grazed near the shores of the Well of Eternity. Before the Great Wars, they were bestowed by King Anasterian only upon those of high rank or exceptional distinction. Conspicuously absent in the wake of the Scourge invasion of Quel'Thalas, unicorns have since returned to Eversong Woods, roaming the healed woodlands of the elven kingdom. The spirit of Lake Elrendar, one of several noted to have vanished since the Fall, reappeared before Arcanist Taemin in the form of a unicorn. Unicorns are among the wildlife of Eversong protected by the conservators at Brightwing Estate.
+
+                Many unicorns live on the Broken Isles and are unmatched among the steeds of Azeroth in ferocity and strength. The majority of the nightborne refer to zhevras as "monohorns" (although there is some discussion within the zoological community to name them "unicorns"), claiming that it is a much more fitting name. They consider them a rare breed, their distinctive hides being used for all manner of fashion, including hats, coat linings, and other fine apparel. At least some unicorns are tied to the Emerald Dream, such as the Dreamrunners who are capable of traveling between Azeroth and the Dream at will. Pureheart Coursers have long been known to exist but only befriend those who have gone to great lengths for friendship.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Unicorns are tameable by hunters as part of the courser pet family. They were originally made tameable as stags in patch 8.1.0 but were reclassified with the release of patch 9.0.1.
+            ]=],
+        },
+    },
+})
+-- === END: unicorn ===
+
+-- === ENTRY: ultradon ===
+-- generated: e29ef3424085
+NS.RegisterSpecies("ultradon", {
+    kind = "species",
+    title = "Ultradon",
+    subtitle = "Species",
+    source = "Ultradon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ultradon" },
+    facts = {},
+    summary = [=[Ultradons, also known as behemoths, are bipedal reptilian beasts originating from the Voidstorm.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ultradon ===

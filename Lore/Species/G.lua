@@ -1921,3 +1921,579 @@ NS.RegisterSpecies("gemstone_colossus", {
     },
 })
 -- === END: gemstone_colossus ===
+
+-- === ENTRY: gilgoblin ===
+-- generated: a4c23a768dde
+NS.RegisterSpecies("gilgoblin", {
+    kind = "species",
+    title = "Gilgoblin",
+    subtitle = "Small amphibious humanoid",
+    source = "Gilgoblin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gilgoblin" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Small amphibious humanoid" },
+        { "Leader", "King Gurboggle (Vashj'ir), Neri Sharpfin (Unshackled)" },
+        { "Environment", "Underwater" },
+        { "Faction", "Independent, Unshackled, Horde, Venture Company, Nazjatar Empire" },
+    },
+    summary = [=[
+        The gilgoblins, sometimes called gilblins, gill goblins, water-goblins, or kelfin are a species of aquatic goblin that live within the ocean. They were first introduced in the Cataclysm expansion and can mainly be found in the deep sea in areas like Vashj'ir and Nazjatar, though other groups have invaded the coasts of the Swamp of Sorrows, Azsuna, and Stormsong Valley as well.
+
+        King Gurboggle is the self-proclaimed king of at least Gurboggle's Ledge.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                Gilgoblins have many similarities to goblins but also many differences. Their skin is blue or red with tiny dots. They possess gills on their necks, allowing them to breathe underwater. Gilgoblins have fins on the ends of their arms, with webbed hands and feet for swimming. Their ears resemble fins and their hair is a dark blue color. Their skin is also adorned with inky tattoos.
+
+                The adaptations that allow gilgoblins to survive the aquatic life has apparently drained some of their higher brain functions. and both note that the gilgoblins are quite primitive, and that they seem intensely curious about their advanced equipment, sometimes suicidally so. The gilgoblins of Vashj'ir hold the naga sea witch Lady La-La in high regard. Most gilgoblins speak with broken grammar, but the Unshackled of Nazjatar speak fluently.
+
+                Gilgoblins live in big clams and caves, which they decorate with their new-found treasure, including cannons, cannonballs, and other things.
+
+                The gilblins in Azsuna will occasionally refer to a "great kraken" when attacked. The identity of this creature and its role in their culture (what little of it there is) is unknown, though it may be Ozumat.
+
+                A group of kelfin is the bulk of the faction named the Unshackled. They are starkly contrasted to the rest of their brethren, showing great intelligence like their land-based counterparts and have a strong sense of community. Unlike the goblins of the land, they are extremely altruistic and selfless, living communally and looking out for one another; though this may have been a result of their former enslavement under Queen Azshara. The Unshackled have befriended Gral, a shark loa.
+
+                Hobart Grapplehammer lists the gilgoblins as one of his creations, despite being advised not to due to an ongoing negligence suit. This was revealed to be a lie by the gilgoblin Lenu Gillbrack, who found the idea of people believing him to be hilarious.
+            ]=],
+        },
+        {
+            title = "Organizations",
+            text = [=[
+                - Bitterbrine
+                - Brackfin
+                - Deepfin
+                - Gilblin
+                - Muckskin
+                - Murkmouth
+                - Unshackled
+            ]=],
+        },
+    },
+})
+-- === END: gilgoblin ===
+
+-- === ENTRY: golem ===
+-- generated: eac41785a665
+NS.RegisterSpecies("golem", {
+    kind = "species",
+    title = "Golem",
+    subtitle = "Species",
+    source = "Golem",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "golem" },
+    facts = {},
+    summary = [=[
+        Golems are constructs, magically wrought automatons of bones, flesh, metal, or stone and are generally thought to be mindless. They are built generally as guardians or protectors of a person, place, or thing.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Arcane golem",
+        },
+        {
+            name = "Fel golem",
+        },
+        {
+            name = "Nightborne construct",
+        },
+        {
+            name = "Abomination",
+        },
+        {
+            name = "Blood golem",
+        },
+        {
+            name = "Bone golem",
+        },
+        {
+            name = "Flesh golem",
+        },
+        {
+            name = "Skeleton",
+        },
+        {
+            name = "Homunculi",
+        },
+        {
+            name = "Infernal",
+        },
+        {
+            name = "Abyssal",
+        },
+        {
+            name = "Apexis guardian",
+        },
+        {
+            name = "Harvest golem",
+        },
+        {
+            name = "Sky Golem",
+        },
+        {
+            name = "Stone golem (often known as a \"golem,\" or \"war golem\")",
+        },
+        {
+            name = "Iron golem",
+        },
+        {
+            name = "Dwarven golem",
+        },
+        {
+            name = "Titanic watchers",
+        },
+        {
+            name = "Stone Golem",
+        },
+        {
+            name = "Mud Golem",
+        },
+        {
+            name = "Rock Golem",
+        },
+        {
+            name = "Granite Golem (Moss Covered)",
+        },
+        {
+            name = "River Golem",
+        },
+        {
+            name = "Enchanted tiki",
+        },
+        {
+            name = "Troll golem",
+        },
+        {
+            name = "Dragon golem",
+        },
+        {
+            name = "Fire golem",
+        },
+        {
+            name = "Totem golem",
+        },
+        {
+            name = "Vigilant",
+        },
+        {
+            name = "Mawsworn construct",
+        },
+        {
+            name = "War golem",
+        },
+        {
+            name = "Sinstone golem",
+        },
+        {
+            name = "Drust construct",
+        },
+        {
+            name = "Wicker construct",
+        },
+        {
+            name = "Stoneborn",
+        },
+        {
+            name = "Centurion",
+        },
+        {
+            name = "Aquilon",
+        },
+        {
+            name = "Phalynx",
+        },
+        {
+            name = "Wax golem",
+        },
+        {
+            name = "Skyborne constructs",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In Warcraft III",
+            text = [=[
+                The golems of the Third War were magically wrought automatons of varying types of stone. Most golems could be found in and around Dalaran, for the mages there created them to perform manual labor and guard their mystical holdings. Certain renegade wizards were also known to create their own golems to protect their secret dens and lairs. Most golems were magically protected from spells, so that enemy mages couldn't turn them against their creators. Golems were generally thought to be mindless, however there were documented cases of golems roaming freely, without their masters to control them. Where these vagabond constructs went or what they sought was a complete mystery.
+            ]=],
+        },
+    },
+})
+-- === END: golem ===
+
+-- === ENTRY: green_dragon ===
+-- generated: b51fe5ecb853
+NS.RegisterSpecies("green_dragon", {
+    kind = "species",
+    title = "Green dragon",
+    subtitle = "Species",
+    source = "Green dragon",
+    aliases = { "green_drake", "green_whelp" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "green dragon" },
+    facts = {},
+    summary = [=[
+        Green dragons are a race of dragons whose scales are green in color. During the ordering of Azeroth, the titan Eonar charged Ysera and her flight with the protection of the natural world and the Emerald Dream, a pristine realm of nature and magic. Thus, green dragons have an affinity for animals and nature. Like red dragons, green dragons are generally more approachable than those of other flights, primarily coming into conflict only with those who attempt to corrupt or destroy nature. They occasionally sought the help of druids to aid in this task, having worked many times with the Cenarion Circle.
+
+        Tragically, the green dragons are susceptible to corruption of nature, making them a primary target of the Emerald Nightmare. The corruption was stemmed after the end of the war Against the Nightmare; though Nightmare Lord Xavius did eventually return during the third invasion of the Burning Legion, corrupting Ysera, who had to be slain. The green dragons eventually rallied behind Merithra, the daughter of Ysera, though the process was arduous. Following the defeat of Fyrakk and the blooming of Amirdrassil, Merithra was empowered as the Green Aspect by Azeroth herself.
+
+        Their breath weapons can consist of a variety of nature-based attacks, including corrosive acid, noxious gas, and emerald-colored fire.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Life cycle and appearance",
+            text = [=[
+                Green dragons, as with all other dragons, go through various life stages before they are fully grown. These stages are divided into whelps, drakes and dragons. Whelps are the children of their kind, while drakes are adolescents and young adults. The oldest of their kind become dragons, though they appear to still grow in some capacity as far older dragons are usually larger than their younger kindred. Traditional dragons look largely the same, akin to an immense lizard with four legs and wings sprouting along their spine. In their youthful stages, whelps seem to exclusively travel by way of flight, with older dragons flying or walking depending on their whims. The wyrm denotation usually signifies a mature dragon more than 500 years old, or simply refers to the adult stage of the dragon life cycle.
+
+                Some green dragons, as evidenced by the Tangled Dreamweaver, grow foliage and overgrowth upon their bodies; a sign of their ties to the natural world.
+
+                Several of these dragons also take unorthodox forms to those traditionally found; such as the wylderdrake and velocidrake. As these are specified as drakes, it is unknown what their 'dragon' forms or whelp forms would look like; though they are presumably just smaller and larger variations of these appearances. After Zaralek Cavern was discovered, slitherdrakes have also been found baring green scales.
+            ]=],
+        },
+        {
+            title = "As a toy or item",
+            text = [=[
+                - Dragon's Call is an item that drops from Shade of Eranikus, it has a chance on the hit of calling forth an Emerald Dragon Whelp to protect you in battle for a short period of time.
+            ]=],
+        },
+    },
+})
+-- === END: green_dragon ===
+
+-- === ENTRY: gargoyle ===
+-- generated: ff8b7146b7af
+NS.RegisterSpecies("gargoyle", {
+    kind = "species",
+    title = "Gargoyle",
+    subtitle = "Species",
+    source = "Gargoyle",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gargoyle" },
+    facts = {
+        { "Faction", "Scourge, Knights of the Ebon Blade, Forsaken (Horde)" },
+    },
+    summary = [=[
+        Gargoyles are large, vicious bat-like creatures from Northrend who have the ability to temporarily turn to stone. Most of them serve the Undead Scourge.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                The gargoyles of Northrend are voracious flying creatures who revel in slaughter and mayhem. Although they are beasts of flesh and blood, they have rough, crystalline hides which protect them from attacks and make them look like animated stone. When in danger, they can land and quickly condense their hides into a stone-like surface to make themselves almost impervious to damage. They must remain motionless while in this stone form, but it gives them time to replenish their energies. They can use this ability to pose as statues until an enemy gets close, at which point they come to life and attack.
+
+                Gargoyles make effective scouts and can be deadly if left to rain attacks from the air, but they have an obvious weakness: most of them have to go through long periods resting in stone form to maintain the energy needed to carry their heavy bodies through the air. During this time, they are vulnerable and can be easily destroyed. While in stone form, they can be shattered into fragments. In combat, gargoyles use their claws and teeth or kill their enemies by picking them up and dropping them from tall heights. Some can spit acid or poison.
+
+                Gargoyles serve as scouts, sentries, and powerful shock troopers in the Scourge. Scourge gargoyles are "made animate" and given deadly attack capabilities at crypts. Smaller gargoyles called grotesques are used to divert the flow of rainwater on Scourge buildings to prevent mausoleum flooding. The Scourge brought gargoyles with them from Northrend for the invasion of Quel'Thalas during the Third War. The creatures wheeled above Arthas' marching army like buzzards and notably intercepted the runners that Sylvanas Windrunner sent to Silvermoon. During the attack on the capital, swarms of gargoyles clashed with and eventually outnumbered the elven dragonhawk riders, while another flock attacked and sank three ships—the Morn'danel, the Fellovar, and the Varillian—trying to evacuate elven children.
+
+                Some gargoyles have left the Scourge and serve the Knights of the Ebon Blade. Some death knights can summon them using special collars. Forsaken gargoyles participated in the Battle for Darkshore.
+            ]=],
+        },
+    },
+})
+-- === END: gargoyle ===
+
+-- === ENTRY: gnarldin ===
+-- generated: abbe95582dee
+NS.RegisterSpecies("gnarldin", {
+    kind = "species",
+    title = "Gnarldin",
+    subtitle = "Species",
+    source = "Gnarldin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gnarldin" },
+    facts = {},
+    summary = [=[
+        The gnarldin are a race of giants found in Zul'Aman, primarily around Bitterbark and Akil'zon's Reach. They are not originally from Zul'Aman, and came from elsewhere. A fierce, nomadic people, they normally keep to themselves and dwell in the forest caves to the north, but they have recently been pushed into Amani territory by the Twilight's Blade.
+
+        Gnarldin collect various items as trophies, which they see as proof of strength. As a form of trial, some prospective Amani warriors travel to Bitterbark to claim trophies from the gnarldin. Not all are successful.
+
+        Within the Maisara Caverns, the spirits of Restless Gnarldin are among the undead guardians raised by the Vilebranch tribe.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: gnarldin ===
+
+-- === ENTRY: grovecrawler ===
+-- generated: a701435f86c8
+NS.RegisterSpecies("grovecrawler", {
+    kind = "species",
+    title = "Grovecrawler",
+    subtitle = "Species",
+    source = "Grovecrawler",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "grovecrawler" },
+    facts = {},
+    summary = [=[
+        Grovecrawlers are serpentine florafaun found in Harandar. They feed on plants. Some haranir keep them as pets, and young grovecrawlers are known to curl up around the ankles of their protectors for rest.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Grovecrawlers are tameable by hunters as part of the Serpent pet family. They require Trials of the Florafaun Hunter to tame; Haranir hunters have the ability by default.
+            ]=],
+        },
+    },
+})
+-- === END: grovecrawler ===
+
+-- === ENTRY: gryphon ===
+-- generated: d29096667d1f
+NS.RegisterSpecies("gryphon", {
+    kind = "species",
+    title = "Gryphon",
+    subtitle = "Species",
+    source = "Gryphon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gryphon" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Gryphons (aka griffons or griffins) are powerful and highly intelligent winged beasts with the forequarters of an eagle and the hindquarters of a lion. Native to the Aerie Peak and the Hinterlands, they have long shared an inseparable bond with the dwarves of the Wildhammer clan, who later introduced them to the rest of the Alliance.
+
+        Gryphon riders are mostly dwarves of the Wildhammer clan, but more recently Ironforge dwarves and humans alike have started deploying gryphon riders of their own. Trained gryphons can be called through a special whistle. Medivh's own whistle was a thin golden cylinder carved with dwarven runes.
+
+        Domesticated gryphons are bred and raised at special aviaries, but wild gryphons are also numerous.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Alpine Gryphon",
+        },
+        {
+            name = "Aerie Gryphon",
+        },
+        {
+            name = "Armored Snowy Gryphon",
+        },
+        {
+            name = "Dawnfeather Gryphon",
+        },
+        {
+            name = "Enraged Gryphon",
+        },
+        {
+            name = "Fordragon Armored Gryphon",
+        },
+        {
+            name = "Onslaught Gryphon",
+        },
+        {
+            name = "Gilnean Gryphon",
+        },
+        {
+            name = "Razorbeak Gryphon",
+        },
+        {
+            name = "Razorbeak Skylord",
+        },
+        {
+            name = "Soaring Razorbeak",
+        },
+        {
+            name = "Theramore Gryphon",
+        },
+        {
+            name = "Trained Razorbeak",
+        },
+        {
+            name = "Untamed Gryphon",
+        },
+        {
+            name = "Wild Gryphon",
+            location = "Hillsbrad Foothills",
+            zones = { "Hillsbrad Foothills" },
+        },
+        {
+            name = "Wild Gryphon",
+            location = "Tiragarde Sound",
+            zones = { "Tiragarde Sound" },
+        },
+        {
+            name = "Wintergarde Gryphon",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Gryphons are majestic creatures of the skies, and are, much like hippogryphs and wyverns, more than just beasts; they're both intelligent and cunning. They are descended from elementals, and share a common ancestry with wyverns and dragons. Gryphons were first befriended by the Wildhammer dwarves when the Wildhammers settled in the Hinterlands in the years following the War of the Three Hammers, roughly 230 years before the First War. The creatures became emblematic of the clan and an inseparable part of their culture. The ancient Wildhammer shamans who first encountered gryphons believed them to be elemental spirits in mortal form. This encounter would forever imprint on the Wildhammer clan for generations to come.
+
+                Ever since, the Wildhammers have revered the gryphon as a sacred animal. While some say that the dwarves keep them, it's more of a friendship, and to befriend the Wildhammers one must first befriend their gryphons. During the Second War, gryphon riders from Northeron came to the aid of the Alliance to fight back against the marauding Horde, and during the Third War the wild dwarves responded to the call once more by bringing their proud, implacable beasts — noble symbols of the Alliance's fortitude — to keep the skies of Lordaeron free from enemy forces.
+
+                The dwarves have since introduced their noble steeds to the rest of the Alliance, with some hatchlings even being descendants from the same gryphons ridden by Falstad Wildhammer and his entourage into Grim Batol after the Second War.
+
+                Gryphons' keen eyesight allows them to see over vast distances and warn their riders of any dangers that lie ahead. The breed known as the armored snowy gryphon has proven capable of weathering the harsh winds of Northrend, and according to Mei Francis, when they attack, blood almost never stains their feathers.
+
+                The gryphons of Aerie Peak are trained by the Wildhammers to kill forest trolls, their ancient enemy. The dwarves also train young gryphons by sending them out to hunt rattlesnakes in the Twilight Highlands. According to Huntsman Markhor, the elder gryphons known as razorbeak skylords are a much rarer breed than the rest of their kin, and are responsible for mating and "creating murderous offspring".
+
+                The gryphons of the Northrend peaks are the most resilient of the species.
+
+                According to the Ironforge gryphon master Gryth Thurden, the steeds of the Wildhammer dwarves may be fast, but they cannot stand the heat of Ironforge's Great Forge, unlike Ironforge's own gryphons.
+
+                The mangy silvermane wolves of the Hinterlands prowl the woods where Aerie Peak's gryphons range and have been known to kill gryphons that stray too low. The Dragonmaw orcs of the Twilight Highlands use gryphon carcasses as bait when wrangling black drakes, but only carcasses from wild animals; drakes hate the stink of dwarf on their food.
+
+                The Roughnecks provide all gryphon mounts for Kul Tiras. They are led by Boss Tak, a Wildhammer dwarf from the Twilight Highlands who taught them how to tame and ride gryphons instead of hunting them for meat and pelts.
+
+                When finding abandoned gryphon eggs, a female gryphon might choose to adopt them.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Gryphons are tamable by hunters as part of the Feathermane family, added in patch 7.2.0. In order to tame Feathermanes, hunters must purchase the Tome of the Hybrid Beast from Pan the Kind Hand at Trueshot Lodge at a cost of .
+            ]=],
+        },
+        {
+            title = "Film universe",
+            text = [=[
+                Gryphons seem to be fairly rare; at the time of the arrival of orcs in Azeroth, possessed only a handful, and these were seldom ridden except for official business.
+
+                Gryphons are able to understand humanoid speech, or at least a few words - a person can verbally command a gryphon to fly to a certain location and it will do so, without further instruction, or need of a rider. Gryphons often express affection to familiar riders, and respond to subtler instructions such as the position of their rider on their back. Command of a gryphon does not require great experience, at least as long as the gryphon knows its destination.
+            ]=],
+        },
+    },
+})
+-- === END: gryphon ===
+
+-- === ENTRY: grell ===
+-- generated: 015e7c6df67c
+NS.RegisterSpecies("grell", {
+    kind = "species",
+    title = "Grell",
+    subtitle = "Species",
+    source = "Grell",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "grell" },
+    facts = {
+        { "Environment", "Temperate forest" },
+    },
+    summary = [=[
+        The grell, also pluralized as grells and grellkin, are forest spirits that resemble imps but are generally larger in size and lack the characteristic horns. They are actually embodiments of the wild side of nature, and so tame ones are very rare. Brann Bronzebeard believes they may come from Aessina, though when he asked her she simply said, "maybe".
+
+        The misty grell that dwell in the Misty Valley in the Swamp of Sorrows move as one with the wind and can summon gusts of breeze at their whim.
+
+        In Teldrassil, many grell and grellkin moved into Shadowglen and infested the abandoned furbolg camps, threatening Shadowglen's residents. Like the furbolgs, the grell had been corrupted by Fel Moss.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Crazed Undergrell (Humanoid)",
+        },
+        {
+            name = "Grell (Demon)",
+        },
+        {
+            name = "Grellkin (Demon)",
+        },
+        {
+            name = "Misty Grell (Demon)",
+        },
+        {
+            name = "Vicious Grell (Demon)",
+        },
+        {
+            name = "Vile Grell (Humanoid)",
+        },
+        {
+            name = "Wild Grell (Humanoid)",
+        },
+        {
+            name = "Wildeyed Undergrell (Humanoid)",
+        },
+        {
+            name = "Dark Sprite (Demon)",
+        },
+        {
+            name = "Poison Sprite (Demon)",
+        },
+        {
+            name = "Rascal Sprite (Demon)",
+        },
+        {
+            name = "Shadow Sprite (Demon)",
+        },
+        {
+            name = "Vile Sprite (Humanoid)",
+        },
+        {
+            name = "Alzzin's Minion (Demon)",
+        },
+        {
+            name = "Corrupted Minion (Demon)",
+        },
+        {
+            name = "Corruptor (Demon)",
+        },
+        {
+            name = "Mad Servant (Demon)",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Creature type",
+            text = [=[
+                There are some conflicting information regarding the status of grell. According to Anchorite Avuun, even though grell resemble imps, he found no demonic traces among the ones he had studied. They were, as far as he could tell, uncorrupted.
+
+                World of Warcraft, however, generally depicts many grell as having the "Demon" creature type. While some of them could be explained by Fel Moss corruption, even those that Avuun refers to as supposedly uncorrupted are classified as demons. It is also not just a matter of in-game mechanics. The novel Cycle of Hatred identified grell as demons. In Darkshore, Thundris Windweaver referred to the grell and satyrs inhabiting Bashal'Aran as "demonic minions", and after the Cataclysm, a number of grell could be found serving the satyr Zenn Foulhoof in Cliffspring Hollow. Demonic grells could also be summoned by the satyr corruptor Alzzin the Wildshaper.
+            ]=],
+        },
+    },
+})
+-- === END: grell ===
+
+-- === ENTRY: gnomebot ===
+-- generated: 2eba784b746d
+NS.RegisterSpecies("gnomebot", {
+    kind = "species",
+    title = "Gnomebot",
+    subtitle = "Species",
+    source = "Gnomebot",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gnomebot" },
+    facts = {},
+    summary = [=[
+        Gnomebots are types of robots manufactured by the mechagnomes on Mechagon Island. They have a one-eyed or two-eyed head, others have a tesla coil instead of a head, and some malfunctioning ones don't have a head at all.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: gnomebot ===
+
+-- === ENTRY: geist ===
+-- generated: 3ac06a974757
+NS.RegisterSpecies("geist", {
+    kind = "species",
+    title = "Geist",
+    subtitle = "Species",
+    source = "Geist",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "geist" },
+    facts = {
+        { "Faction", "Scourge, Knights of the Ebon Blade, Forsaken (Horde)" },
+    },
+    summary = [=[
+        Geists are hideous crawling, gangrel creatures of the Scourge. Geists have hangman's ropes around their necks and at least some of them are executed criminals reborn as undead. Agile and quick despite their crawling gait, they are one of the lower-ranking forms of undead. Aside from use in combat, geists see a lot of service as manual labor. Despite their gagged, hooded faces (dominated by only one eye) and muffled, harsh cackling, geists are capable of coherent speech after clearing their throats.
+
+        After being freed from the grasp of the Lich King, some geists have regrouped against him under the banner of Highlord Darion Mograine as members of the Knights of the Ebon Blade.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: geist ===

@@ -593,3 +593,200 @@ NS.RegisterSpecies("lava_worm", {
     },
 })
 -- === END: lava_worm ===
+
+-- === ENTRY: lava_elemental ===
+-- generated: 2fd0b50df219
+NS.RegisterSpecies("lava_elemental", {
+    kind = "species",
+    title = "Lava elemental",
+    subtitle = "Species",
+    source = "Lava elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lava elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Lava elementals are a type of elemental conglomerate composed of fire and earth. They are primarily encountered in volcanic environments and among the forces of the Firelands. Their magma cores are said to provide an endless supply of heat, while their obsidian power cores can be put to use as whetstones to easily hone blades. They use a combination of stone, fire, and magma-based attacks.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                When Ragnaros was summoned to Azeroth, many lava elementals came to serve him within the Molten Core, deep beneath Blackrock Mountain. Among them were Garr, a lieutenant of the Firelord who fought in the Elemental Sundering, and Lord Roccor, who deliberately sought exile in the Blackrock Depths as he loathed the scheming and backstabbing of his fellow fire elementals.
+
+                Beneath Orgrimmar, the Searing Blade's warlocks once enslaved the Ragefire Chasm's lava elementals, using searing bindings to control them.
+
+                As a token of "gratitude" for recruiting them, a group of goblin mercenaries bound Magma Lord Kolob and brought him to Blackrock Stronghold, where it was defeated by the adventurers.
+
+                In their efforts to decimate Mount Hyjal, the Twilight's Hammer had lava elementals scouring the earth in the wake of the fire, pulverizing the soil, rooting around in the ash, digging up any scrap of plantlife that survived and destroying it. Rayne Feathersong eventually sent heroes to destroy them before the region was devoid of life.
+
+                On the Waking Shores, Caretaker Ventraz has spent years tending to lava elementals. Should they become hostile, he uses bottled water elementals, their natural enemies, to keep them in check. The djaradin are also known to bind fire and lava elementals through the use of enchanted rings. The Grand Flame was able to bind a large lava elemental to her will using rocks from a molten giant and hoped, with practice, to bind the molten giant itself eventually.
+            ]=],
+        },
+    },
+})
+-- === END: lava_elemental ===
+
+-- === ENTRY: lion ===
+-- generated: 8c337384e08f
+NS.RegisterSpecies("lion", {
+    kind = "species",
+    title = "Lion",
+    subtitle = "Species",
+    source = "Lion",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lion" },
+    facts = {},
+    summary = [=[
+        Lions are large, carnivorous cats. They are common predatory beasts found mainly in central Kalimdor, while some can be found in the Eastern Kingdoms and even in Outland. As predators, lions tend to be hostile and will attack adventurers who approach them.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                They are the fiercest of predators in the Barrens. The lions that stalk amongst the tall grass do so with cunning, stealth, and power.
+
+                The noble and fearless lion is one of the traditional, bestial emblems of humanity. For generations, it has adorned prominently the crests of Stormwind and the Alliance (as well as being a popular motif in Stormwind's sister-kingdom of Lordaeron).
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Lions are tameable by hunters part of the Cat pet family.]=],
+        },
+    },
+})
+-- === END: lion ===
+
+-- === ENTRY: lava_spider ===
+-- generated: 9367f43b109c
+NS.RegisterSpecies("lava_spider", {
+    kind = "species",
+    title = "Lava spider",
+    subtitle = "Species",
+    source = "Lava spider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lava spider" },
+    facts = {},
+    summary = [=[
+        Lava spiders are fire tarantulas, seemingly similar in nature to fire spiders. They're only found in the Searing Gorge, the Burning Steppes, and the Waking Shores.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Lava spiders are tameable by hunters as part of the Spider pet family. Only the smaller ones are tameable.
+            ]=],
+        },
+    },
+})
+-- === END: lava_spider ===
+
+-- === ENTRY: lightforged_draenei ===
+-- generated: a78e6c440857
+NS.RegisterSpecies("lightforged_draenei", {
+    kind = "species",
+    title = "Lightforged draenei",
+    subtitle = "Species",
+    source = "Lightforged draenei",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lightforged draenei" },
+    facts = {
+        { "Leader", "Captain Fareeya" },
+        { "Faction", "Alliance, Army of the Light, Lightbound, Purified, Kirin Tor, Ebon Blade, Blacktalon, Timewalkers" },
+    },
+    summary = [=[
+        Lightforged draenei are a large faction of draenei who serve the Army of the Light and the Alliance. For untold millennia, they waged war against the Burning Legion throughout the Twisting Nether under the lead of the Prime naaru Xe'ra. The draenei most committed to their long crusade would undergo a ritual to become Lightforged, infusing their bodies with the very essence of the Holy Light. After finally achieving victory on Argus, the Lightforged draenei have undertaken a new mission under the command of High Exarch Turalyon and Captain Fareeya: protecting Azeroth from rising threats, and helping their kin from the Alliance push back against Horde aggression. They became an allied race and pledged their loyalty to King Anduin Wrynn.
+
+        They were introduced in Legion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Alternate Draenor",
+            text = [=[
+                After Archimonde's fall on alternate Draenor, the orcs and draenei worked together to drive the Burning Legion from alternate Draenor. During this time, more naaru arrived on Draenor and, without demons to fight, the draenei became fixated upon the Light. At some point, Draenor began to deteriorate for unknown reasons. The Lightbound and the alternate Mag'har blamed each other. Having received visions from the Light Mother, the High Exarch Yrel knew that the Army of the Light would bring order to countless worlds in the Great Dark Beyond.
+
+                The naaru reforged the draenei in the Light, becoming the Lightbound, then compelled them to spread their influence among the orcs in a more antagonistic organization, seeking to spread the Light's influence across the planet; by force if necessary. A few orcs converted to the Light willingly, but others had the Light forced upon them. Some orcs even sided with the draenei against their own kin. War followed, until the two sides found themselves in a stalemate in Gorgrond, where the Lightbound refused to attack Hellsreach Citadel.
+
+                While the Mag'har were dealing with Kor'gall, Greatson of Kor'gall and his followers, Lightbound forces led by alternate Exarch Orelis captured Evermorn Hold and used it as a staging ground for an attack against Beastwatch. As the Mag'har celebrated their victory after repelling the assault, High Exarch Yrel and her entire army arrived on the field. With her vastly superior numbers, the High Exarch offered Hellscream and the Mag'har one last chance to embrace the Light by joining the Lightbound. However, Grommash refused her offer and stayed behind with alternate Lantresor of the Blade to push back the Lightbound while the Mag'har fled to Azeroth.
+            ]=],
+        },
+        {
+            title = "Biology",
+            text = [=[
+                The Lightforged draenei possess alabaster-colored skin and white hair. Unlike other draenei, they have radiant golden eyes, and their bodies are marked with glowing golden tattoos. Their Gift of the Naaru likewise manifests as a golden sigil. Their blood can be sensed by demons because of the holy energy within it.
+
+                Although infused with the Light, they keep a few mortal characteristics: their souls still pass into the Shadowlands upon death, and their children are non-Lightforged.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: draenei, Genedar, Argus, Xe'ra, Burning Legion, Holy Light
+            -- zones = { "" },
+            text = [=[
+                Originally part of the draenei who boarded the Genedar and left Argus, the survivors split into two different ships and went their separate ways. Among them, the draenei's most elite warriors followed Xe'ra aboard the Xenedar to wage war on the Burning Legion. The most committed to their long crusade would undergo a ritual to become Lightforged, infusing their bodies with the very essence of the Holy Light.
+
+                For millennia, the Army of the Light waged battles, skirmishes, and sabotage against the Burning Legion. They all knew they might not survive their final assault on Argus. They engaged in tactical guerrilla strikes on the world of Argus using their warships. While outnumbered, they continued to fight with cunning, striking at points of opportunity quickly and moving on.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, naaru, Xe'ra, High Exarch Turalyon, Grand Vindicator Sorvos, paladin
+            -- zones = { "" },
+            text = [=[
+                By the time of the third invasion of the Burning Legion, the Lightforged draenei were led by the Prime naaru Xe'ra and High Exarch Turalyon. They also had several champions, including Grand Vindicator Sorvos (paladin), Baraat the Longshot (hunter), Archmage Y'mera (mage), and Blademaster Telaamon (blademaster) under the command of Captain Fareeya.
+
+                When Balnazzar and his forces attacked the Conclave and Knights of the Silver Hand at Netherlight Temple, the nathrezim opened countless portals to summon in more demons and finish them off, until Lothraxion and the Army of the Light arrived and helped the forces of Azeroth to defeat Balnazzar.
+
+                Having battled the Burning Legion for thousands of years, the Army of the Light united with the heroes of Azeroth during their Argus Campaign. Despite the Xenedar being shot down, the Lightforged rallied under their champions and fought demons across Krokuun and the Antoran Wastes. The Army later laid siege to Antorus, the Burning Throne, hoping to end the Burning Crusade once and for all. Their forces battled the Legion's endless armies while the heroes and leaders destroyed the Legion's commanders, war machines, and access to reinforcements. They ultimately witnessed Sargeras' imprisonment at the Seat of the Pantheon, their grand mission finally accomplished.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Burning Crusade, High Exarch Turalyon, Alliance, Army of the Light, A Choice of Allies (Alliance), High King
+            -- zones = { "" },
+            text = [=[
+                Following the end of the Burning Crusade, High Exarch Turalyon advocated for the inclusion of the Lightforged draenei into the Alliance, as he believed upholding its ideals would be a worthy cause for the Army of the Light's services. With the endorsement of High King Anduin Wrynn, Turalyon and a fellow Alliance champion headed to the Vindicaar to address his troops. Since Captain Fareeya was in the middle of recruiting more Lightforged, he allowed the Alliance champion to bear witness to the process of becoming Lightforged by undergoing the trials as T'paartos' second. After successfully completing the trials in the Forge of Aeons, Turalyon officially inducted T'paartos as a member of the Lightforged, and Fareeya announced that from this day forward, the Army of the Light fights for the Alliance. He then returned to King Anduin to give the Lightforged draenei's official pledge of loyalty to the Alliance. Captain Fareeya later tasked new Lightforged draenei to go forth into Azeroth and fulfill their new mandate: spread the Light's justice and uphold the ideals of the Alliance.
+
+                During the Faction Assault on Drustvar, the Lightforged aided the Alliance in defending the region from the Horde as members of the Purified, an Alliance contingent of human, draenei, dwarf, and Lightforged draenei soldiers empowered by the Light.
+
+                The Lightforged also joined the ranks of the 7th Legion, composed of the Alliance's most seasoned veteran fighters, and fought in the Faction Assaults and during the battle at the Gates of Orgrimmar.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: Lich King, Bolvar Fordragon, Four Horsemen, Horde, Alliance, Azeroth
+            -- zones = { "" },
+            text = [=[
+                Under the Lich King Bolvar Fordragon's command, the Four Horsemen acquired fallen champions of both the Horde and Alliance through the battlefields and graveyards of Azeroth, including the Lightforged draenei. Thus, the Knights of the Ebon Blade welcomed a new generation of death knights in preparation for times ahead. They were later sent by Highlord Darion Mograine to Stormwind, in order to join the Alliance once more and help protect the world.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Dragon Isles, Zuraan, Zuronar, Dragonscale Expedition, Melinor, Timewalkers
+            -- zones = { "" },
+            text = [=[
+                With the return of the Dragon Isles, several Lightforged draenei, including Zuraan and Zuronar, joined the Dragonscale Expedition. Melinor joined the ranks of the Timewalkers in order to help the bronze dragonflight in their charge of protecting the timeways. Yries Lightfingers joined the Blacktalon to aid Wrathion claim the title of Earth-Warder. At some point, Valunei was recruited by Travard and Watcher Koranos as the Exemplar of Compassion in the reformed Tyr's Guard.
+
+                The first known Lightforged draenei warlock was Ph'el Oman, who had become disillusioned with the Light after constant losses. He sought the strength of fel magic, not in opposition to the Light, but alongside it in combination. He swore to spread his newfound power along with the other survivors of Lord Banehollow's treachery, hoping one day to teach other Lightforged how to be warlocks.
+
+                Even after the war against the Primalists, the Army of the Light continued to fight the Burning Legion on Argus, and the Penitents have provided them aid. Various members of the Army attended the Tishamaat celebrations in the Exodar, among them Captain Fareeya expressed that though despite all the Lightforged had gained in their fight against the Legion, they had lost so much more. While reconnecting with the non-Lightforged draenei would be difficult, many of the Lightforged still wanted to do so.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Army of the Light, Sunwell, Xal'atath, Devouring Host, A Voice from the Light, Vanguard of the Light
+            -- zones = { "" },
+            text = [=[
+                The Lightforged draenei and the Army of the Light were among those summoned to defend the Sunwell from Xal'atath and the Devouring Host. They made up a sizeable portion of the Vanguard of the Light, but many fell in battle or sustained major injuries during the failed siege of the Voidspire. Following Turalyon's disappearance, the Lightforged continued to be led by Fareeya. When Riftblade Maella tracked the Hal'hadar to the former Legion worlds of Val and Naigtal, she enlisted the Lightforged in her counterattack for their experience in combating the Shadowguard.
+            ]=],
+        },
+    },
+})
+-- === END: lightforged_draenei ===

@@ -26,6 +26,7 @@ import { fileURLToPath } from "node:url";
 import {
     API_URL,
     USER_AGENT,
+    INVALID_SPECIES_NAMES,
     ROOT_DIR,
     SPECIES_DIR,
     ZONES_XML_FILE,
@@ -57,16 +58,6 @@ const BATCH_DELAY_MS = 350;
 
 const SKIP_MOB_CATEGORY_RE =
     /removed from world of warcraft|removed npc|unimplemented|unused|in beta|in alpha|ptr only|warcraft iii|hearthstone|season of discovery|world of warcraft: forever|forever npc|forever mobs|plunderstorm/i;
-
-const INVALID_SPECIES_NAMES = new Set([
-    "unknown",
-    "uncategorized",
-    "none",
-    "various",
-    "n/a",
-    "not specified",
-    "other",
-]);
 
 function sleep(ms) {
     return new Promise((resolve) => setTimeout(resolve, ms));

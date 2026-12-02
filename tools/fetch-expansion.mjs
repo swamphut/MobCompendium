@@ -41,6 +41,7 @@ function sleep(ms) {
 function parseArgs(argv) {
     const opts = {
         expansion: null,
+        continent: null,
         bucket: "all",
         critters: false,
         events: false,
@@ -59,6 +60,8 @@ function parseArgs(argv) {
         const a = argv[i];
         if ((a === "--expansion" || a === "-e") && argv[i + 1]) {
             opts.expansion = argv[++i];
+        } else if ((a === "--continent" || a === "-c") && argv[i + 1]) {
+            opts.continent = argv[++i];
         } else if ((a === "--bucket" || a === "-b") && argv[i + 1]) {
             opts.bucket = argv[++i].toLowerCase();
         } else if (a === "--critters") {
@@ -89,7 +92,7 @@ function parseArgs(argv) {
         }
     }
 
-    if (!opts.status && !opts.expansion && !opts.critters && !opts.events && !opts.all) {
+    if (!opts.status && !opts.expansion && !opts.continent && !opts.critters && !opts.events && !opts.all) {
         printHelp();
         process.exit(1);
     }
@@ -103,12 +106,14 @@ MobCompendium Resumable Expansion Batch Importer
 Usage:
   node tools/fetch-expansion.mjs --status
   node tools/fetch-expansion.mjs --expansion "<Expansion>" [options]
+  node tools/fetch-expansion.mjs --continent "<ContinentFolder>" [options]
   node tools/fetch-expansion.mjs --critters [options]
   node tools/fetch-expansion.mjs --events [options]
   node tools/fetch-expansion.mjs --all [options]
 
 Options:
   -e, --expansion <name>   Import categories matching expansion (e.g. "Burning Crusade", "Classic")
+  -c, --continent <name>   Import categories matching continent folder (e.g. "EasternKingdoms", "Kalimdor")
   -b, --bucket <type>      Filter bucket: openworld, merge, instance, event, or all (default: all)
       --critters           Import Category:Critters into Lore/Zones/Critters.lua
       --events             Import all World Events categories into Lore/Zones/WorldEvents.lua
@@ -229,16 +234,27 @@ async function main() {
         });
     }
 
+    const normalizeFolderKey = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    const continentNeedle = opts.continent ? normalizeFolderKey(opts.continent) : null;
+
     const activeEntries = manifest.entries.filter((e) => {
         if (e.action === "skip" || e.action === "review") return false;
-        if (opts.events && !opts.all && !opts.expansion) {
+        if (opts.events && !opts.all && !opts.expansion && !opts.continent) {
             return e.action === "event";
+        }
+        if (!opts.all && !opts.expansion && !opts.continent) {
+            return false;
         }
         if (opts.expansion) {
             const needle = opts.expansion.toLowerCase();
             if (!e.expansion.toLowerCase().includes(needle)) return false;
-        } else if (!opts.all) {
-            return false;
+        }
+        if (continentNeedle) {
+            const effectiveContinent =
+                (e.action === "merge" && e.mergeInto && targetByZoneName.get(e.mergeInto.toLowerCase())?.continentFolder) ||
+                e.continentFolder ||
+                "";
+            if (normalizeFolderKey(effectiveContinent) !== continentNeedle) return false;
         }
         if (opts.bucket !== "all" && e.action !== opts.bucket) return false;
         return true;

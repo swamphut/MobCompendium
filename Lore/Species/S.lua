@@ -2708,3 +2708,815 @@ NS.RegisterSpecies("scourge_troll", {
     },
 })
 -- === END: scourge_troll ===
+
+-- === ENTRY: sea_cucumber ===
+-- generated: 633b92e63b96
+NS.RegisterSpecies("sea_cucumber", {
+    kind = "species",
+    title = "Sea cucumber",
+    subtitle = "Species",
+    source = "Sea cucumber",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sea cucumber" },
+    facts = {},
+    summary = [=[Sea cucumber are underwater creatures making their first appearance as critters in Cataclysm.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Types",
+            text = [=[- -]=],
+        },
+    },
+})
+-- === END: sea_cucumber ===
+
+-- === ENTRY: serpent_ward ===
+-- generated: f94f69ed7e37
+NS.RegisterSpecies("serpent_ward", {
+    kind = "species",
+    title = "Serpent ward",
+    subtitle = "Species",
+    source = "Serpent ward",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "serpent ward" },
+    facts = {},
+    summary = [=[
+        Serpent wards (also known as serpent totems and searing totems) are totems used primarily by trolls to deal damage.
+
+        The Darkspear tribe used them during the Attack on Theramore Isle, as well as during the events of Battlefield: Barrens.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In Warcraft III",
+            text = [=[In The Frozen Throne, serpent wards are mainly employed by troll Shadow Hunters.]=],
+        },
+        {
+            title = "In World of Warcraft",
+            text = [=[
+                - The Totem of Tikti uses the early serpent ward model, yet it is unknown if it actually is a serpent ward.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            text = [=[
+                - During the Dagger in the Dark scenario, Vol'jin summons serpent wards to aid him and the adventurers accompanying him.
+                - Serpent wards were deployed during the world event Battlefield: Barrens.
+                  - Although this world event happened after Patch 5.1.0 – where the serpent ward model was updated – the ones seen in the Northern Barrens used the old model.
+            ]=],
+        },
+        {
+            title = "Legion",
+            text = [=[
+                - Shaman characters have access to the Vol'jin's Serpent Totem toy, summoning a scaled down version of Vol'jin's serpent ward that attacks critters for 1 minute. It is sold by Flamesmith Lanying located at the Heart of Azeroth or by Elementalist Sharvak found at the Throne of the Elements in Nagrand.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            text = [=[- Serpent Wards can be summoned by enemies in the Battle for Stromgarde.]=],
+        },
+    },
+})
+-- === END: serpent_ward ===
+
+-- === ENTRY: stone_golem ===
+-- generated: 24532abb7e6d
+NS.RegisterSpecies("stone_golem", {
+    kind = "species",
+    title = "Stone golem",
+    subtitle = "Species",
+    source = "Stone golem",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stone golem" },
+    facts = {},
+    summary = [=[
+        Stone golems, often just called golems, are a type of golem made by the titans, and then copied by the Dark Iron dwarves. Not all stone golems are actually made of "stone".
+
+        The term "war golem" may be used by both the dark irons and the iron dwarves for various types of their golems. The exact context, beyond that they are golems made for war, is unknown.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Stone golems were created by the titans or Keepers at an unknown point in time, and were left to guard their facilities across Azeroth.
+
+                At some point in their history, the Dark Iron clan found the way to produce them, and the construction process can be seen throughout Blackrock Depths and The Cauldron. Cannon-wielding stone golems also exist, which the dark iron dwarves seem to have expanded on the initial titan design, replacing their hands with cannons and adding a cannonball magazine to their backs. However, the existence of one titan-made version was revealed in Sholazar Basin, such as the titanic Stormwatchers, calling the assumption that the dark irons invented this modification into question.
+
+                Following his summoning on Azeroth during the War of the Three Hammers, the Firelord Ragnaros eventually uncovered the secret to creating life from stone and plans to build an army of unstoppable golems to aid him in conquering the whole of Blackrock Mountain.
+
+                A few years after the Third War, the dark iron dwarves plumbed the secrets of Uldaman to make their golems more powerful, seeking after the Discs of Norgannon.
+            ]=],
+        },
+    },
+})
+-- === END: stone_golem ===
+
+-- === ENTRY: siegemaker ===
+-- generated: 9e0c86adbfb5
+NS.RegisterSpecies("siegemaker", {
+    kind = "species",
+    title = "Siegemaker",
+    subtitle = "Species",
+    source = "Siegemaker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "siegemaker" },
+    facts = {},
+    summary = [=[
+        Siegemakers are war machines used by the Iron Horde. They were built by the orcs in the furnaces of the Blackrock Foundry using designs taken from the Blackfuse Company. Powered by iron stars, they are made to kill and destroy with little thought put into defense. Covered in soot, oil, and spikes, they are intimidating machines purpose-built using metal, wood, and leather.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: siegemaker ===
+
+-- === ENTRY: snow_leopard ===
+-- generated: eb4cf0f42066
+NS.RegisterSpecies("snow_leopard", {
+    kind = "species",
+    title = "Snow leopard",
+    subtitle = "Species",
+    source = "Snow leopard",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "snow leopard" },
+    facts = {},
+    summary = [=[
+        Snow leopards are big cats that have adapted to the cold climate of the mountainous landscape of Dun Morogh and Zul'Drak. They sometimes threaten isolated dwarf outposts in the region.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Most snow leopards are tameable by hunters as part of the Cat pet family. With the exception of Loque'nahak, who is part of the spirit beast family instead.
+            ]=],
+        },
+    },
+})
+-- === END: snow_leopard ===
+
+-- === ENTRY: snapdragon ===
+-- generated: 65b149cc0e35
+NS.RegisterSpecies("snapdragon", {
+    kind = "species",
+    title = "Snapdragon",
+    subtitle = "Species",
+    source = "Snapdragon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "snapdragon" },
+    facts = {},
+    summary = [=[
+        Snapdragons (also written snap dragons) are lizardlike predators able to spit painful acid. Snapdragons are not a natural species: ten thousand years ago, on order of Queen Azshara, they were created by the mage Professor Elryna and her students in Nar'anan by modifying wolves. Mainly found on Nazjatar, they are captured at a young age by the naga and raised to serve their hunters as loyal and fierce companions. While quiet hunters in the water, they are far less stealthy on land. When a snapdragon bites you, the worry isn't about the bite itself, but the poison that will begin to eat away at the wound. Snapdragons will eat anything, including your arm if you don't move it away quick enough. The claws of a mature snapdragon are razor-sharp and more durable than steel.
+
+        During the period following the Third War, Illidan's Naga used snapdragons in battle and bred them at Spawning Grounds.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Snapdragons are tamable by hunters as part of the lizard pet family.]=],
+        },
+    },
+})
+-- === END: snapdragon ===
+
+-- === ENTRY: shadow_elemental ===
+-- generated: 2aefee701461
+NS.RegisterSpecies("shadow_elemental", {
+    kind = "species",
+    title = "Shadow elemental",
+    subtitle = "Species",
+    source = "Shadow elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shadow elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Shadow elementals (also known as Void elementals) are a type of elemental composed of shadow. They can manifest in areas saturated with Void energies, as seen in Hallowfall when Beledar turns to its shadow state. The Order of Night and Twilight's Blade cultists are known to summon them as familiars. Their ashes, described as cold to the touch, are useful for shadow magic rituals.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: shadow_elemental ===
+
+-- === ENTRY: saptor ===
+-- generated: 02279cc171c6
+NS.RegisterSpecies("saptor", {
+    kind = "species",
+    title = "Saptor",
+    subtitle = "Species",
+    source = "Saptor",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "saptor" },
+    facts = {},
+    summary = [=[Saptors are raptor-like florafaun found in Harandar.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Saptors are tameable by hunters as part of the Raptor pet family. Haranir hunters can tame them by default, while other races require the Trials of the Florafaun Hunter.
+            ]=],
+        },
+    },
+})
+-- === END: saptor ===
+
+-- === ENTRY: sea_slug ===
+-- generated: 671b8dcd4424
+NS.RegisterSpecies("sea_slug", {
+    kind = "species",
+    title = "Sea slug",
+    subtitle = "Small animal (aquatic)",
+    source = "Sea slug",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sea slug" },
+    facts = {
+        { "Type", "Small animal (aquatic)" },
+        { "Environment", "Aquatic" },
+    },
+    summary = [=[
+        Sea slugs (or water slugs) are snail-like invertebrates found in Nazjatar. They have been released in Battle for Azeroth mostly as battle pets. They come in grey and orange colorations.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Damplight Slug is purchased from Atolia Seapearl for at with Unshackled.
+                - Muck Slug can be caught from pet battles in Nazjatar.
+                - Slimy Sea Slug has a chance to be looted from Slimy Cocoon.
+                - Trench Slug can be caught from pet battles in the Eternal Palace.
+                - Wriggler is a rare drop from Mirecrawler in Nazjatar.
+            ]=],
+        },
+    },
+})
+-- === END: sea_slug ===
+
+-- === ENTRY: spore ===
+-- generated: 00261da0f64e
+NS.RegisterSpecies("spore", {
+    kind = "species",
+    title = "Spore",
+    subtitle = "Species",
+    source = "Spore",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "spore" },
+    facts = {},
+    summary = [=[
+        Were you looking for:
+        - The spore in Howling Fjord, see Spore (Howling Fjord).
+        - The spore in Naxxramas, see Spore (Naxxramas).
+        - The spore in Halls of Origination, see Spore (Halls of Origination).
+        - Any of the following spore battle pets:
+          - Brilliant Spore
+          - Crimson Spore
+          - Emerald Sporbit
+          - Hemospore
+          - Seaborne Spore
+          - Umbrafen Spore
+          - Violet Sporbit
+          - Zangar Spore
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: spore ===
+
+-- === ENTRY: slime_giant ===
+-- generated: 01622af77b91
+NS.RegisterSpecies("slime_giant", {
+    kind = "species",
+    title = "Slime giant",
+    subtitle = "Species",
+    source = "Slime giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "slime giant" },
+    creatureTypes = { "Giant" },
+    facts = {},
+    summary = [=[
+        Slime giants are mindless beings of animated slime found in Maldraxxus. They were formed after the destruction of the House of Plagues when some of the house's most wretched experiments congealed into animated creatures. Same can be seen being created by the survivors of the House of Plagues in Plague Watch.
+
+        Margrave Stradama was transformed into a monstrous new form and driven mad by the explosion instead of being a mindless being like the others.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: slime_giant ===
+
+-- === ENTRY: sludge_beast ===
+-- generated: 80cf34ba4cb4
+NS.RegisterSpecies("sludge_beast", {
+    kind = "species",
+    title = "Sludge beast",
+    subtitle = "Species",
+    source = "Sludge beast",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sludge beast" },
+    facts = {},
+    summary = [=[
+        Sludge beasts, also known as sludge monsters, are the oozes of Warcraft III.
+
+        These strange creatures share an elemental heritage but have been corrupted by the powers of chaos. Now they exist as tortured masses of semi-sapient goo. No one knows what their motivations are or if there is any specific ecology behind their existence. They are noted to be native to Kalimdor.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Sludge Minion",
+        },
+        {
+            name = "Sludge Flinger",
+        },
+        {
+            name = "Sludge Monstrosity",
+        },
+        {
+            name = "Slime Hurler",
+        },
+        {
+            name = "Jacobs Reject",
+        },
+        {
+            name = "Dalaran Reject",
+        },
+        {
+            name = "Sludge Anomaly",
+        },
+        {
+            name = "Iron Sludge",
+        },
+        {
+            name = "Green Sludge",
+        },
+        {
+            name = "Rotting Sludge",
+        },
+        {
+            name = "Sludge Face",
+        },
+        {
+            name = "Creeping Sludge",
+        },
+        {
+            name = "Sludgerax",
+        },
+        {
+            name = "Oily Sludge",
+        },
+        {
+            name = "Volatile Sludge",
+        },
+        {
+            name = "Bile Sludge",
+        },
+        {
+            name = "Toxic Sludge",
+        },
+        {
+            name = "Sewer Sludge",
+        },
+        {
+            name = "Reanimated Sludge",
+        },
+        {
+            name = "Viscous Sludge",
+        },
+        {
+            name = "Sanguine Sludge",
+        },
+        {
+            name = "Jade Sludge",
+        },
+        {
+            name = "Animated Sludge",
+        },
+        {
+            name = "Caustic Mechaslime",
+        },
+        {
+            name = "Toxic Monstrosity",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: sludge_beast ===
+
+-- === ENTRY: siege_engine ===
+-- generated: 6208f1db5077
+NS.RegisterSpecies("siege_engine", {
+    kind = "species",
+    title = "Siege engine",
+    subtitle = "Species",
+    source = "Siege engine",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "siege engine" },
+    facts = {},
+    summary = [=[
+        Dwarven siege engines (or siege tanks) are tanks constructed and usually manned by dwarves.
+
+        Siege engines were replacements to the dwarven steam tanks of the Third War. The siege engine prototype was invented by Gelbin Mekkatorque, the current High Tinker of the gnomes. The stalwart dwarven pilots have even been known to ram enemy structures at high speeds and reduce whole fortifications to dust under the siege engines' steel treads. Some siege engines were upgraded with anti-air rockets to take out enemy fliers.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In Warcraft III",
+            text = [=[
+                Siege engines were used as an upgraded replacement in Warcraft III: The Frozen Throne replacing the older dwarven steam tank model in Warcraft III: Reign of Chaos. The new vehicle included upgraded weapons and rockets that could damage enemy air units.
+            ]=],
+        },
+        {
+            title = "In World of Warcraft",
+            text = [=[
+                In World of Warcraft, siege engines can be seen guarding Alliance lands and outposts. These vehicles were never seen firing or in motion.
+
+                Steam tonks are a remote-controlled toy version available at the Darkmoon Faire, which can be used by adventurers to fight other steam tonks.
+
+                Some siege engines that appear to belong to higher-ranked individuals, like Pilot Stonegear of the Ironforge Siege Brigade, have more exhaust pipes, different pistons on the sides, and wolf heads in the place of the standard eagle. A "drag" version also exists which has wheels in place of the front roller and a sleeker body, though the removal of the crushing roller makes it more of a steam tank. Pilot Bellowfiz advocates for the latter type.
+
+                Wrath of the Lich King introduced playable siege engines, which quickly became some of the most common entities to be drivable using the mountable vehicle interface. The most common characteristics of these siege vehicles are that they are extraordinarily durable, have a front ramming plate featuring oversized bolts, and have a top mounted cannon, sometimes operated by someone other than the driver. Not all siege vehicles share these characteristics though. Some have, instead, quest-specific abilities.
+
+                The Tank is a siege engine, with a ram's head on it, created by the Dark Iron dwarf Thaelin Darkanvil.
+
+                Abandoned Siege Engine can be found in Tol Barad.
+            ]=],
+        },
+        {
+            title = "As vehicles",
+            text = [=[
+                Siege engines that can be operated by players appear in a number of locations:
+                - Wintergrasp Siege Engine
+                - Salvaged Siege Engine
+                - Siege Engine (Isle of Conquest)
+                - Siege Engine (Legion Invasion)
+            ]=],
+        },
+        {
+            title = "Known siege engine pilots",
+            text = [=[
+                - Pilot Bellowfiz
+                - Pilot Hammerfoot
+                - Mori Hildelve
+                - Ironforge Siege Brigade
+                - Pilot Stonegear
+                - Captain Stormwall
+                - Siege Tank Driver
+            ]=],
+        },
+    },
+})
+-- === END: siege_engine ===
+
+-- === ENTRY: siege_tower ===
+-- generated: 72daccfe9600
+NS.RegisterSpecies("siege_tower", {
+    kind = "species",
+    title = "Siege tower",
+    subtitle = "Species",
+    source = "Siege tower",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "siege tower" },
+    facts = {},
+    summary = [=[
+        Siege towers are siege vehicles used by the Alliance.
+
+        Siege towers were used by the Sons of Lothar during the battles in Hellfire Peninsula during the invasion of Draenor. One is the entrance to Blood Furnace.
+
+        Siege towers were also used by the modern Alliance during the time of the Battle for Lordaeron. Several were used in the siege of Capital City against the defending Horde forces. These constructs were several stories tall, and armed with multiple cannons and a top-mounted trebuchet that could launch flaming projectiles over fortifications.
+
+        Two were used to defend Stromgarde Keep during the Battle for Stromgarde.
+
+        One War Machine was sent by the Horde to Drustvar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As companion pets",
+            text = [=[
+                - Lil' Siege Tower is purchased with 200 Polished Pet Charms at with the 7th Legion.
+                - Toy Siege Tower drops from Doom's Howl in the level 120 Arathi Highlands.
+                - Lil' War Machine is purchased with 200 Polished Pet Charms at with The Honorbound.
+                - Toy War Machine drops from The Lion's Roar in the level 120 Arathi Highlands.
+            ]=],
+        },
+    },
+})
+-- === END: siege_tower ===
+
+-- === ENTRY: stone ===
+-- generated: 7c0e4087cc13
+NS.RegisterSpecies("stone", {
+    kind = "species",
+    title = "Stone",
+    subtitle = "Species",
+    source = "Stone",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stone" },
+    facts = {},
+    summary = [=[
+        Stones are simple mineral items usually gathered from mineral veins or deposits and often usable as a crafting reagent for professions (usually blacksmithing, engineering, or jewelcrafting). Stones are also a drop from earth elementals, fire elementals, and infernals, corresponding in quality to the mob's level.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Uses for stone",
+            text = [=[
+                From each stone can be made the correspondent blasting powder (with engineering); and the correspondent grinding stone, sharpening stone, and weightstone (with blacksmithing), or the corresponding Statue (with jewelcrafting)
+
+                - Blasting powder is used mostly for dynamite, bombs, ammo, and products like that.
+                - Grinding stones are used in recipes for crafting weapons.
+                - Sharpening stones are used to temporarily buff an edged weapon such as a sword or axe.
+                - Weightstones are used to temporarily buff a blunt weapon such as a mace.
+                - Statues (such as Rough Stone Statue, Heavy Stone Statue, etc.) create temporary healing golems.
+            ]=],
+        },
+    },
+})
+-- === END: stone ===
+
+-- === ENTRY: steam_elemental ===
+-- generated: 36d6bb33b612
+NS.RegisterSpecies("steam_elemental", {
+    kind = "species",
+    title = "Steam elemental",
+    subtitle = "Species",
+    source = "Steam elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "steam elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Steam elementals are a type of elemental conglomerate composed of steam found on both Azeroth and alternate Draenor. Their abilities revolve around the use of scalding water and the control of steam in its various forms. During encounters with Vapors in the Deadmines, condensation from the moisture in the surrounding fog allowed them to grow in size, gradually evolving into increasingly colder states until they exploded. Their essence is a source of heat that can be used for various things such as keeping a bath warm.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Angered Steams",
+        },
+        {
+            name = "Blistering Steamragers",
+        },
+        {
+            name = "Steam Elementals",
+        },
+        {
+            name = "Steam Elementals",
+        },
+        {
+            name = "Steam Ragers",
+        },
+        {
+            name = "Steam Surgers",
+        },
+        {
+            name = "Steaming Furies",
+        },
+        {
+            name = "Sulfurous Furies",
+        },
+        {
+            name = "Subdued Steamdrops",
+        },
+        {
+            name = "Tormented Steams",
+        },
+        {
+            name = "Subdued Ventwrath",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Erosian the Violent
+                - Geothermus
+                - Vapor
+            ]=],
+        },
+    },
+})
+-- === END: steam_elemental ===
+
+-- === ENTRY: skeletal_hound ===
+-- generated: b2adc05c8a56
+NS.RegisterSpecies("skeletal_hound", {
+    kind = "species",
+    title = "Skeletal hound",
+    subtitle = "Species",
+    source = "Skeletal hound",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skeletal hound" },
+    facts = {},
+    summary = [=[
+        Skeletal hounds are undead wolves and dogs risen through death, fel, or void magic. In Alternate Draenor, the necrophytes summoned demons to inhabit wolf corpses in the Icescar Boneyard in Frostfire Ridge.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Skeletal hounds are tamable by hunters as part of the Hound pet family family. They are classed as undead beasts; only undead hunters can tame them by default, while hunters of other races must first learn the skill from the Simple Tome of Bone-Binding.
+            ]=],
+        },
+    },
+})
+-- === END: skeletal_hound ===
+
+-- === ENTRY: skeletal_orc ===
+-- generated: 420ec3da0576
+NS.RegisterSpecies("skeletal_orc", {
+    kind = "species",
+    title = "Skeletal orc",
+    subtitle = "Species",
+    source = "Skeletal orc",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skeletal orc" },
+    facts = {},
+    summary = [=[
+        Skeletal orcs are orcs raised as undead skeletons. They are a category for creeps found in The Frozen Throne and were added to World of Warcraft in Warlords of Draenor.
+
+        Some skeletons of deceased orcs already existed before Warlords of Draenor and used normal skeleton models, such as Mordresh Fire Eye and Shadowmoon Fallens.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Captain Bonerender
+                - Salty Dreg
+                - Captain Ironbeard
+                - Jagganath
+                - Tsimonh
+                - Ariok (when failed to be rescued)
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                They are first introduced in The Broken Isles in a sidequest by Drak'Thul, with the optional quest "Silence the Ghosts".
+
+                - Skeletal Orc
+                - Skeletal Orc Grunt
+                - Skeletal Orc Champion
+                - Skeletal Orc Archer (doesn't appear on multiplayer maps)
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Tomb of Sargeras, demonic guardians, The Tomb of Sargeras (WC2x Orc), The Tomb of Sargeras (WC3 Night Elf)
+            -- zones = { "" },
+            text = [=[
+                Many of the orcs killed during the battle for the Tomb of Sargeras were raised by the vile magics of its demonic guardians, and kept reliving it in their undeath.
+            ]=],
+        },
+    },
+})
+-- === END: skeletal_orc ===
+
+-- === ENTRY: skeletal_troll ===
+-- generated: d1ab01724742
+NS.RegisterSpecies("skeletal_troll", {
+    kind = "species",
+    title = "Skeletal troll",
+    subtitle = "Species",
+    source = "Skeletal troll",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skeletal troll" },
+    facts = {},
+    summary = [=[Skeletal trolls are undead troll skeletons appearing on Zandalar, mostly at Nazmir and Vol'dun.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: skeletal_troll ===
+
+-- === ENTRY: stone_guardian ===
+-- generated: ce7f582c9845
+NS.RegisterSpecies("stone_guardian", {
+    kind = "species",
+    title = "Stone guardian",
+    subtitle = "Species",
+    source = "Stone guardian",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stone guardian" },
+    facts = {},
+    summary = [=[
+        Stone guardian is a label applied to two groups, or types, of titanic construct. Both are stone constructs that guard things. Stone guardians come in many forms.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Uldaman",
+            text = [=[
+                Archaedas, Stone Guardian of the Vault, is one of the ancient servants of the titans, a giant of stone crafted to guard the vault of Uldaman. When threatened, he calls on other stone guardians as often as possible.
+
+                The other stone guardians that Archaedas calls on likely include the Animated Statues of Archaedas, Earthen Guardians, and Vault Warders that he brings to the fight. Due to the above wording, the term "stone guardian" may possibly be a broad term referring to many types of titanic creations.
+            ]=],
+        },
+        {
+            title = "Un'Goro Crater",
+            text = [=[
+                The Stone Guardians in Un'Goro Crater are carved with the same sort of runes found on the Crystal Pylons and the hovering pylons that guard the entrance to the crater.
+            ]=],
+        },
+    },
+})
+-- === END: stone_guardian ===
+
+-- === ENTRY: stone_keeper ===
+-- generated: db713bc343c8
+NS.RegisterSpecies("stone_keeper", {
+    kind = "species",
+    title = "Stone keeper",
+    subtitle = "Medium Construct",
+    source = "Stone keeper",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stone keeper" },
+    facts = {
+        { "Type", "Medium Construct" },
+        { "Environment", "Any" },
+        { "Organization", "Solitary or gang (2-4)" },
+        { "Faction", "Titan" },
+    },
+    summary = [=[
+        A stone keeper appears to be an animated stone statue. A stone keeper has a humanoid body, although it is otherwise nearly featureless. It is made from a smooth, grey marble alien to Azeroth. It stands 7 feet tall and weighs 1,300 pounds. Stone keepers have relatively plain features, as though their creators could not be bothered with the details of appearance. They are functional, and nothing more. Only a few colored crystals embedded in its left forearm are particularly distinguished.
+
+        The titans created stone keepers to be servants and assistants. These constructs were granted an almost sapient intelligence, though little of the brute strength of the stone watcher. While stone watchers served as guardians of the titans’ property, stone keepers often served as companions; one might even think as pets. Stone keepers possess a programmed intelligence so sophisticated that observers have a difficult time distinguishing one from a sentient being. A stone keeper is able to communicate in the ancient language of the titans. However, few creatures (if any) are alive who understand this language. Not all is lost. The constructs can use powerful magic to analyze languages, and are able to communicate with any intelligent being capable of speech.
+
+        A stone keeper is generally not programmed to fight, but is usually programmed to defend itself. Stone keepers tactics often include simple frontal assaults, but some employ tactics when necessary. A stone keeper can manipulate the crystals on its forearm to generate any number of spell-like abilities, such as tongues. Further, a stone keeper can activate its crystals to retrieve archived information. Most of the stone keeper's knowledge tends to be millennia out of date. A transmute rock to mud spell slows a stone keeper, while transmute mud to rock heals it completely. A stone to flesh spell does not actually change the keeper's structure.
+
+        The secrets of constructing a stone keeper were lost long ago with the titans. Today, those who have located and studied stone keepers may try to replicate these masterpieces; but they succeed only in replicating basic traits, not its programmed intelligence.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Known stone keepers",
+            text = [=[- Archeras the Custodian]=],
+        },
+        {
+            title = "Golems",
+            text = [=[
+                - Ancient Stone Keeper
+                - Stone Keeper
+                - Obsidian Sentinel (a corrupted Ancient Stone Keeper)
+            ]=],
+        },
+        {
+            title = "Related types",
+            text = [=[- Stone watcher]=],
+        },
+    },
+})
+-- === END: stone_keeper ===
+
+-- === ENTRY: serpent_of_nzoth ===
+-- generated: e97f203daec7
+NS.RegisterSpecies("serpent_of_nzoth", {
+    kind = "species",
+    title = "Serpent of N'Zoth",
+    subtitle = "Species",
+    source = "Serpent of N'Zoth",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "serpent of n'zoth" },
+    facts = {},
+    summary = [=[
+        Serpents of N'Zoth are huge, flying, worm-like aberrations associated with the Old God N'Zoth. The black serpents of N'Zoth are the harbingers of the Old God's ultimate vision becoming reality.
+
+        Despite the name, these creatures are not unique to Azeroth: several massive serpents were among the Void forces that invaded the Shadowlands realm of Bastion in the past. The Curious Slime Serpent is a similar-looking but probably unrelated creature found in Maldraxxus.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: serpent_of_nzoth ===
+
+-- === ENTRY: spitter ===
+-- generated: 1eea241e6c50
+NS.RegisterSpecies("spitter", {
+    kind = "species",
+    title = "Spitter",
+    subtitle = "Species",
+    source = "Spitter",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "spitter" },
+    facts = {},
+    summary = [=[
+        Spitters are large carnivorous plants capable of spitting poisons first introduced in World of Warcraft: Cataclysm and are classified as elementals in-game. The fruits of the Wailing Weed corrupted by the demon Tyrus Blackhorn's demonic essence are called Bileberry and have a pus-like ichor bursting from its leathery skin.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: spitter ===

@@ -1806,3 +1806,734 @@ NS.RegisterSpecies("maghar_orc", {
     },
 })
 -- === END: maghar_orc ===
+
+-- === ENTRY: mountain_giant ===
+-- generated: 713c7b21c530
+NS.RegisterSpecies("mountain_giant", {
+    kind = "species",
+    title = "Mountain giant",
+    subtitle = "Species",
+    source = "Mountain giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mountain giant" },
+    creatureTypes = { "Giant" },
+    facts = {
+        { "Faction", "Kaldorei, Titans, Elemental Lords, Independent" },
+    },
+    summary = [=[Mountain giants are colossal creatures, crafted by the titans when the world was young.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Mountain giants are composed of living stone and stout flora. Crafted epochs ago by the titans from massive sections of stone, these creatures seek to protect the natural environment from any who would cause it harm. Benevolent and solitary by nature, the mountain giants have awakened to find that the tranquil world they once helped to shape has become a hectic battlefield of fire and sorrow. Now the mountain giants have pledged their courage and strength to the night elves' cause — and stand ready to banish the last remnants of the Burning Legion from the world. These giants can take incredible amounts of punishment from attackers.
+
+                The mountain giants awoke from their "timeless slumber" when the Burning Legion attacked in the Third War, apparently having helped the night elves long ago. They seem to have started sleeping when Loken initiated stasis of the giants. The mountain giants assisted the night elves not due to a desire to help them in particular, but because the night elves were the largest local force who opposed the Burning Legion. Short of a planetary threat, it is rare to see mountain giants, faerie dragons, or chimaera fighting with a mortal army. However, mountain giants helped the night elves after the Battle of Mount Hyjal. When the Watchers were fighting against Illidan's Naga on the Broken Isles, Malfurion Stormrage brought mountain giants from Ashenvale to the isles to aid Maiev Shadowsong.
+
+                Later, mountain giants were rallied in Feralas and aided the night elves once again, although Horde adventurers were in turn sent to kill some of them and capture their spirits. Rockbiter also served as an Alliance quest-giver in Feralas.
+
+                A healthy giant eats three square meals a decade, and they relieve themselves every fifteen to twenty-five years. The ancient cliff giants of the southern region of Azshara consume the rock and buildings of the land for sustenance. The excrement from their consumption is a highly malleable and extremely strong crystal known as Azsharite. The formations litter the southern arc, but few are ever recovered due to the extremely violent nature of the giants. The giants devour trespassers, and their organic bodies are also transformed into Azsharite. Many heroes recover enough of the Azsharite for the creation of powerful weapon's body.
+
+                The cliff giants of Feralas are extensions of the earth itself. When nature thrives, they are benevolent protectors and peaceful guardians. But when the forest is tainted, so too are they. When the mountain giants are distraught, they rage in frustration and weep, and their tears fall upon the stones as shining crystals known as Stonetears. The mountain giants are the night elves' most powerful allies of the forest. They're carved from the land itself. The mountain giants left the mountains to aid the night elves when the burning legion appeared in the world.
+
+                Despite being creations of the titans, some mountain giants, like Baron Kazum, serve the Elemental Lieutenants of the Old Gods. Theradras enthralled the behemoth known as Landslide when she took up residence in Maraudon. It is unknown what the story is behind the others.
+            ]=],
+        },
+        {
+            title = "Appearance",
+            text = [=[
+                The mountain giants of stone have northwestern Feralas as their main area, where they go under the names of Cliff Giant and Land Walker. Mountain giants appear to adapt to their surrounding environment and take on characteristics, such as taking on a differing coloration than their standard grey and green. Mountain giants found in desert regions and other places where the soil is naturally red-tinted take on a sandy-colored appearance, but their mossy covering usually remains greenish. Mountain giants found in particularly rocky areas without much greenery can carry mossy covering with a decidedly gray or silvery appearance.
+            ]=],
+        },
+    },
+})
+-- === END: mountain_giant ===
+
+-- === ENTRY: mountain_lion ===
+-- generated: ff1b67a0414e
+NS.RegisterSpecies("mountain_lion", {
+    kind = "species",
+    title = "Mountain lion",
+    subtitle = "Species",
+    source = "Mountain lion",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mountain lion" },
+    facts = {},
+    summary = [=[
+        Mountain lions (sometimes referred to as cougars) are a variety of big cats that can be found across Azeroth, notably in the Badlands, Highmountain, Hillsbrad Foothills, Mulgore, Northern Stranglethorn, and Thousand Needles. Despite their name they are not a type of lion.
+
+        A mountain lion's blood can be used in certain alchemy to create a death-brew. Their claws can be used in tauren cleansing rituals, and their femur, when combined with a wolf's heart, a plainstrider's scale and a swoop's gizzard, can be used in a ritual to cure deadly infections.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Mountain lions are tameable by hunters part of the Cat pet family.]=],
+        },
+    },
+})
+-- === END: mountain_lion ===
+
+-- === ENTRY: mechanized_animal ===
+-- generated: 0421fcd575c1
+NS.RegisterSpecies("mechanized_animal", {
+    kind = "species",
+    title = "Mechanized animal",
+    subtitle = "Species",
+    source = "Mechanized animal",
+    aliases = { "mechanical_rabbit" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechanized animal" },
+    facts = {},
+    summary = [=[Mechanical or robotic animals are mechanical creatures. Some can be crafted by engineering.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Mechanical axebeakes",
+        },
+        {
+            name = "Mechanical bears",
+        },
+        {
+            name = "Mechanical boars",
+        },
+        {
+            name = "Mechanical beetles",
+        },
+        {
+            name = "Mechanocats",
+        },
+        {
+            name = "Phalynx",
+        },
+        {
+            name = "Mechanical chickens",
+        },
+        {
+            name = "Mechanical Cockroach",
+        },
+        {
+            name = "Mechanical dogs",
+        },
+        {
+            name = "Mechanical frogs",
+        },
+        {
+            name = "Mechanical gorillas",
+        },
+        {
+            name = "Mechanical parrots",
+        },
+        {
+            name = "Mechanical rabbits",
+        },
+        {
+            name = "Mechanical raptors",
+        },
+        {
+            name = "Mechanical scorpids",
+        },
+        {
+            name = "Iron juggernaut",
+        },
+        {
+            name = "Mechanical sheep",
+        },
+        {
+            name = "Mechanical spiders",
+        },
+        {
+            name = "Mechanical squirrels",
+        },
+        {
+            name = "Mechanical ground squirrels",
+        },
+        {
+            name = "Mechanical wolves",
+        },
+        {
+            name = "Mechanostriders",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Engineering",
+            text = [=[
+                - De-Weaponized Mechanical Companion
+                - Gnomish Battle Chicken
+                - Lifelike Mechanical Toad
+                - Lifelike Mechanical Frostboar
+                - Mechanical Scorpid
+                }}
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                Mechanical Critter is a consumable item that creates a controlled critter that can be used to scout enemies.
+            ]=],
+        },
+    },
+})
+-- === END: mechanized_animal ===
+
+-- === ENTRY: monkey ===
+-- generated: 1ee051e82bbe
+NS.RegisterSpecies("monkey", {
+    kind = "species",
+    title = "Monkey",
+    subtitle = "Species",
+    source = "Monkey",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "monkey" },
+    facts = {},
+    summary = [=[
+        Monkeys are a species of primate and infamous tricksters. They are primarily found at the Cape of Stranglethorn, in Northern Stranglethorn, and the Lost Isles.
+
+        Marmoni are monkeys found primarily on the Dragon Isles. The hozen are an intelligent monkey-like race found in Pandaria and on the Wandering Isle. Arboons are giant winged monkeys also found in Pandaria.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Some monkeys are found within the Deadmines, as they have been forced by the Defias Brotherhood to mine the caverns for them. They had been enslaved by the pygmy race on the Lost Isles to mine kaja'mite, and because they came in contact with this ore, it had the same effect on them as it had on the goblins: it made them smarter. Because of this, they made up a plan to take over the Kaja'mite Cavern on the Lost Isles.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Gorillas are tameable by hunters as part of the Gorilla pet family.]=],
+        },
+    },
+})
+-- === END: monkey ===
+
+-- === ENTRY: mole ===
+-- generated: 8f647dd98c5b
+NS.RegisterSpecies("mole", {
+    kind = "species",
+    title = "Mole",
+    subtitle = "Species",
+    source = "Mole",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mole" },
+    facts = {},
+    summary = [=[
+        Moles are beasts and critters found in underground areas of Azeroth. They're most commonly found in Khaz Algar. Frequently used by kobolds as mounts, they are capable of sensing vibrations and tremors nearly a mile away. Hard sediment poses little challenge to their digging claws. They also have a nose for sweets.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Guacamole can be bought from Waxmonger Squick for 6,500 Resonance Crystals. Requires Renown Rank 17 with the Assembly of the Deeps.
+                - Long-tailed Mole can be captured as a wild pet in Dun Morogh, Stranglethorn Vale and Un'Goro Crater.
+                - Pinkskin Burrower can be captured as a wild pet in the Ringing Deeps and Azj-Kahet.
+                - Skittish Sniffler can be captured as a wild pet in the Ringing Deeps and Azj-Kahet.
+                - Sneef can drop from kobold delve's Bountiful Heavy Trunk.
+                - Snuffling can be captured as a wild pet in the Ringing Deeps.
+                - Wobbles is sold by Gnawbles for 1 Firelight Ruby.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Moles can be tamed by hunters as part of the Rodent pet family.]=],
+        },
+    },
+})
+-- === END: mole ===
+
+-- === ENTRY: moarg_brute ===
+-- generated: ebc494655c1e
+NS.RegisterSpecies("moarg_brute", {
+    kind = "species",
+    title = "Mo'arg brute",
+    subtitle = "Species",
+    source = "Mo'arg brute",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mo'arg brute" },
+    facts = {},
+    summary = [=[Mo'arg brutes are a sub-type of mo'arg that focus on melee combat.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: moarg_brute ===
+
+-- === ENTRY: mechanocat ===
+-- generated: da4b7b3f3f74
+NS.RegisterSpecies("mechanocat", {
+    kind = "species",
+    title = "Mechanocat",
+    subtitle = "Species",
+    source = "Mechanocat",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechanocat" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Mechanocats are mechanized cats found mostly on Kul Tiras. A tiger and a house cat variation exist.
+
+        The original mechanocat prototype was designed by Head Machinist Sparkflux himself when Mechagon was first founded. The cat's superior speed and handling far outclassed all other vehicles available at the time. Yet despite its unparalleled performance, the mechanocat was never mass produced, as the less expensive mechanocrawler was widely considered a more cost effective mode of transportation for King Mechagon's military forces. Cogheads and recyclers, however, soon acquired Sparkflux's schematics and began production of the mechanocats on a smaller scale. Today, any mechagnome worth their grease has built a custom mechanocat of their very own. Customization options are everywhere with the mechanocats. Raised shocks, Long tails, Variable claws, and of course custom paint jobs. Fireball red still remains the most popular color for new cats.
+
+        A mechanocat delivers raw power with reliability. A little cog grease and a hydro spanner will keep a mechanocat riding well for years.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mechanocat ===
+
+-- === ENTRY: mandragora ===
+-- generated: 47ea3d4c9d18
+NS.RegisterSpecies("mandragora", {
+    kind = "species",
+    title = "Mandragora",
+    subtitle = "Species",
+    source = "Mandragora",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mandragora" },
+    facts = {},
+    summary = [=[
+        Mandragoras, also called plant hydras, are hydra mimicking florafaun found in the worlds of Azeroth and Draenor as well as the Shadowlands's realm of Ardenweald.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                On Draenor, draenei explorers are unsure if these multi-headed plant beasts are a natural species or if they were created by the botani to defend their lands. Adventurers are warned that these enormous, mindless creatures should only be engaged with extreme care, as each of a mandragora’s multiple heads is lined with serrated teeth, and the heads that aren’t busy chomping adventurers assault them with toxic spit or poisonous breath. They can be found in Draenor's many overgrown jungles or bodies of stagnant water. The botani are able to infest other living creatures, such as the riverbeasts on Draenor with Blooming Mandragoras.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Plant hydras are tameable by hunters as part of the hydra pet family through Trials of the Florafaun Hunter.
+            ]=],
+        },
+    },
+})
+-- === END: mandragora ===
+
+-- === ENTRY: mechagon_mechagnome ===
+-- generated: 960bb52966d9
+NS.RegisterSpecies("mechagon_mechagnome", {
+    kind = "species",
+    title = "Mechagon mechagnome",
+    subtitle = "Small semi-mechanical humanoid; or robot",
+    source = "Mechagon mechagnome",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechagon mechagnome" },
+    creatureTypes = { "Humanoid", "Mechanical" },
+    facts = {
+        { "Type", "Small semi-mechanical humanoid; or robot" },
+        { "Leader", "Gelbin Mekkatorque, - Prince Erazmin" },
+        { "Faction", "Arcforged, Rustbolt Resistance, Kingdom of Gnomeregan, Alliance" },
+    },
+    summary = [=[
+        Mechagnomes (aka Mechagon mechagnome, and referred to by Blizzard as junker gnomes but not in-game) are a race of partially mechanical to fully mechanical gnomes that inhabit the island of Mechagon. Descending from the regular gnomes of Gnomeregan, they are followers of King Mechagon who left Khaz Modan four hundred years ago, searching for a mysterious land of technology. Under the rule of King Mechagon, they experimented with ancient technology to reverse the Curse of Flesh, and the more robot parts one had, the higher one's social standing was in their society.
+
+        Having lived for centuries in relative peace, a group of mechagnomes rejected King Mechagon's vision of a mechanical world, as his ambitions turned from invention and advancement to mechanizing the entire planet. Known as the Rustbolt Resistance, they were led by Prince Erazmin and settled in the town of Rustbolt, from where they sought to end their monarch's tyrannical reign. The Rustbolt had fewer mechanical parts and tended to be partially deteriorating. As the Alliance and Horde arrived on Mechagon, they befriended the resistance in an effort to break into Mechagon City and stop King Mechagon.
+
+        Following Operation: Mechagon, the mechagnomes re-joined the kingdom of Gnomeregan under High Tinker Gelbin Mekkatorque, and later joined the Alliance after the Fourth War. After the ascension of Gelbin as King of Gnomes, with Prince Erazmin serving as his advisor, the goal of the Mechagnomes shifted from mechanization and removal of flesh to finding harmony between flesh and metal.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                King Mechagon saw the Curse of Flesh as a condemnation to obsolescence for gnomanity. His people originally mechanized themselves to escape the Old Gods' corruption and restore the perfection of their original titan-forged design. Mechanization is accomplished through surgical removal of a body part and replacement with a desired mechanical equivalent. Within Mechagon, this process has been streamlined so that it can largely be automated with machines and completed within a short period of time. At least when it comes to arms or legs, no form of sedation or anesthesia is bothered with presumably because such replacement pretty much takes no time at all. However, that doesn't mean that the patient doesn't experience any pain - far from it, in fact.
+
+                The mechagnomes have advanced techniques in biomechanical repair and improvements.
+
+                Some mechagnomes seem to have a mechanocat racing and customizing subculture inspired by the American greasers, complete with sweet pompadours.
+
+                Based on the dialogue between Mechagnomes, their speech patterns are less casual than other races. They often speak imperatively, akin to stereotypes concerning robots in fiction. Their society has an extreme emphasis on upgrading and innovating, similar to regular gnomes.
+            ]=],
+        },
+        {
+            title = "Appearance",
+            text = [=[
+                Mechagnomes were originally physically similar to their gnomish brethren, but they heavily mechanized themselves over time. It is now usual for them to have replaced all their limbs and most of their sensory organs with upgraded robotic replacements.
+
+                Due to these replacements, mechagnomes are virtually immortal, or at least ageless. Lynnish Hardmode considered herself "80 years young".
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Early history",
+            -- Mentioned: Arcforged, BDP, King Mechagon, gnome, Gnomeregan, mysterious island
+            -- zones = { "" },
+            text = [=[
+                Around 400 BDP, King Mechagon and his faction of zealous gnomes left Gnomeregan to find a mythical vault on a mysterious island, only to never be heard from again. In truth, they had excavated Keeper Mimiron's fantastical technology, and it was Chief Architect Walton Cogfrenzy who built Mechagon City, making it his chief achievement and most marvelous creation. As they aged, the gnomes replaced their failing organs with mechanical wonders from the vault, reversing the Old Gods' Curse of Flesh to become the Mechagon mechagnomes.
+
+                Centuries later, King Mechagon decided that the time had come to remove the Curse of Flesh from all titan creations, and was busy creating the Mechoriginator to achieve his goal. Not wanting to see his father's plan come to fruition, Prince Erazmin began to secretly plan a revolt against him, however, his plans were unfortunately discovered when the elderly gnome adventurer, Kervo Cogpipe, discovered the legendary lost island and told the king of his betrayal. With no other choice, Prince Erazmin fled to Rustbolt with all those who supported him, beginning the civil war between the Rustbolt Resistance and the Arcforged loyalists.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Tinkmaster Overspark, Gazlowe, Alliance, Horde, Mechagon Island
+            -- zones = { "" },
+            text = [=[
+                Concurrently with the Fourth War in 33 ADP, Tinkmaster Overspark and Gazlowe respectively led the Alliance and Horde to Mechagon Island, where Prince Erazmin accepted their aid, but only if they put aside their differences to fight together. As he worked with the heroes, the prince revealed that his father had secretly mechanized the bodies of those who resisted him, a process that left nothing left of the original gnomes. He then warned that if King Mechagon wasn't stopped everyone would share their fate.
+
+                In an alternate future, King Mechagon successfully activated the Mechoriginator, but instead of reversing the Curse of Flesh from the races of Azeroth, the activation of the device ignited the skies and burned the flesh of most every living thing. According to Christy Punchcog, his research was corrupted and his device flawed, and only those with enough mechanization survived. Rustbolt was largely in ruins with most of its citizens slain after Bondo Bigblock sold them out in exchange for full mechanization. Among the survivors, Izira Gearsworn and Christy Punchcog managed to escape, while Prince Erazmin was taken alive and fully mechanized. The bronze dragon Chromie eventually sent an adventurer to this alternate reality to scan the memory banks of the Clockwork Giants there, in order to use the data to ensure that reality does not occur. Likewise, the alternate Izira - who recognized that the adventurer was there due to a time anomaly - told them to deliver a Visual Holo Sphere to her main universe counterpart to also ensure that the Rustbolt Resistance could prevent the reality from coming to pass.
+
+                During Operation: Mechagon, Mechagon City came under siege by the Rustbolt Resistance who defeated the Arcforged, ultimately reuniting the mechagnome society. They also destroyed the Mechoriginator to prevent the mad king from reversing the Curse of Flesh across the entirety of Azeroth. Remarking on the burden of leadership, Erazmin revealed that he planned to lead his people with wisdom, ingenuity, and humility.
+
+                After the armistice in 34 ADP, a Spark Reactor recovered from King Mechagon's Annihilo-tron 5000 was delivered from Mechagon City to jump-start Gelbin's heart, who at last awakened. Grateful to Prince Erazmin and his people, the High Tinker and his allies teleported into Mechagon City, where they cleared out the last of the Arcforged's loyalist machines. With the city liberated, the prince asked Gelbin to lead them; the latter accepted on the condition that Erazmin stood with him as both counselor and friend. Addressing the crowd at the High Tinkertory, Kelsey Steelspark announced the reunification of Gnomeregan and Mechagon, and proclaimed Gelbin as the new king of an undivided gnomekind.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: death knights, Bolvar Fordragon, Defender of Azeroth (Alliance)
+            -- zones = { "" },
+            text = [=[
+                In Year 35 ADP, some mechagnomes who perished during the recent war were later raised as death knights by Bolvar Fordragon and sent to Stormwind to fight for the Alliance once again.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Dragon Isles, Dragonscale Expedition, LOU-C Fitzcog, Tellywin Sharpfizzle, A.Z.E.R.O.T.H., Curse of Flesh
+            -- zones = { "" },
+            text = [=[
+                With the return of the Dragon Isles in 40 ADP, several mechagnomes joined the Dragonscale Expedition, including LOU-C Fitzcog and Tellywin Sharpfizzle among many others.
+
+                In another timeline known as A.Z.E.R.O.T.H., King Mechagon succeeded in purging the Curse of Flesh and mechanize the entire world, now ruling over it as Overlord Mechagon.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: war in Khaz Algar, Walton Cogfrenzy, Isle of Dorn, Xal'atath, The Fleet Arrives, Tinkmaster Overspark
+            -- zones = { "" },
+            text = [=[
+                During the war in Khaz Algar in 42 ADP, Walton Cogfrenzy accompanied the Alliance fleet when they sailed to the Isle of Dorn to aid in the war against Xal'atath. When Tinkmaster Overspark planned to be the first gnome to set foot in Undermine with his own private tramline, the mechagnomes Waren Gearhart, Pristy Quickcharge, and Flip Quickcharge helped him excavate the Fungal Folly to build the tram.
+            ]=],
+        },
+    },
+})
+-- === END: mechagon_mechagnome ===
+
+-- === ENTRY: mercury_elemental ===
+-- generated: 13318bd6f217
+NS.RegisterSpecies("mercury_elemental", {
+    kind = "species",
+    title = "Mercury elemental",
+    subtitle = "Species",
+    source = "Mercury elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mercury elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Mercury elementals are a type of elemental comprised of pure mercury introduced in cata. There are two types of mercury elementals, those that form an ooze and those that take an unbound water elemental form.
+
+        In Deepholm, the Twilight's Hammer cultist Maziel performed a ritual of ascendancy by feeding on Mercurial Oozes, transfiguring his body into one of pure quicksilver.
+
+        Within Durnholde Keep, the Forsaken dubbed an imprisoned mercury elemental the D-1000, which was able to change its form into a yeti, gargoyle, or frostwyrm.
+
+        In Stormsong Valley, the corrupted Tidesages and K'thir were seen summoning mercury elementals to fight at their side.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mercury_elemental ===
+
+-- === ENTRY: mechanical_chicken ===
+-- generated: f582f8082923
+NS.RegisterSpecies("mechanical_chicken", {
+    kind = "species",
+    title = "Mechanical chicken",
+    subtitle = "Species",
+    source = "Mechanical chicken",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechanical chicken" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Mechanical chickens are robotic chickens. Crafted by gnomes and those skilled in gnomish engineering, these programmed poultry units are used for combat, homing, data analysis retrieval-even all three at once!
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a combat item",
+            text = [=[- Gnomish Battle Chicken]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Mechanical chickens are tamable by hunters as part of the Mechanical family.]=],
+        },
+        {
+            title = "Warcraft Adventures: Lord of the Clans",
+            text = [=[
+                In the canceled Warcraft Adventures, the idea of chickens outfitted with machinery was first invented by a group of gnomish inventors who wanted to create revolutionary communication devices. These "Homing Chickens" appeared at several points during the game.
+            ]=],
+        },
+    },
+})
+-- === END: mechanical_chicken ===
+
+-- === ENTRY: mechanostrider ===
+-- generated: f514462537cf
+NS.RegisterSpecies("mechanostrider", {
+    kind = "species",
+    title = "Mechanostrider",
+    subtitle = "Species",
+    source = "Mechanostrider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechanostrider" },
+    facts = {},
+    summary = [=[
+        The mechanostrider (or mechano-strider) is the mechanical mount used by the gnomes and Mechagon mechagnomes. They were invented by a young Gelbin Mekkatorque, launching the young gnome's fame and setting him on the path of leadership as High Tinker.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                A young Gelbin Mekkatorque envisioned the first mechanostrider in Sector 17, his Gnomeregan quarters, which had allowed his diminutive people to match pace with the mighty human chargers. This creation was the one that launched his fame and set him on the path to leadership and the position of High Tinker. Mekkatorque's first working prototype still exists, stored as the centerpiece of his trophy case in Sector 17. All end models still echo the avian gait and kettle-bellied form of the prototype. These features are referred to as the Mekkatorque designs.
+
+                The gnomes' revolutionary mechanostrider represents yet another marvel of their engineering prowess. Each strider is specifically designed with the individual rider in mind. They are constructed using state-of-the-art steam compression, servo-motor dynamics, and duro-steel plating. This offers the rider a reliable and durable means of transportation. Some claim that the mechanostrider's lack of true sentience makes for a very dumb mount. However, the gnomes counter that under a skilled rider, the mechanostrider is more responsive than even the best trained live mount.
+
+                It is interesting to note that mechagnomes, some of whom would become progenitors of the gnomish race, have been found in Northrend, and riding what appears to be White Mechanostrider Mod B's. The enigmatic mechagnomes have adopted Gelbin Mekkatorque's invention for their own mysterious purposes. Mekkatorque considered it to be quite flattering that a race of machines would see fit to use his machine to get around.
+
+                The Mechagon mechagnomes are also known to have developed their own version of the mechanostrider.
+            ]=],
+        },
+        {
+            title = "Mechanostrider mounts",
+            text = [=[
+                Mechanostrider mounts are available to all Alliance races. Initially for gnomes, gaining status with will allow players to buy and use them. Most can be purchased at Steelgrill's Depot.
+            ]=],
+        },
+        {
+            title = "Patch 3.0.8",
+            text = [=[
+                In patch 3.0.8, the racial size restriction on mounts was lifted, with the mechanostrider becoming available to all Alliance races when exalted with Gnomeregan. Before this, only gnomes and dwarves were allowed to ride mechanostriders due to the physical size of these races. The RPG information for these mounts was probably an inspiration for making such a restriction in the first place.
+            ]=],
+        },
+        {
+            title = "Quotes about mechanostriders",
+            text = [=[
+                - "When you absolutely, positively have to be there right now." - Rillie Spindlenut
+                - "The mirror's not so you can look back, but so your foes can see something besides your tailpipes." - Rillie Spindlenut
+                - "We have made a lot of improvements, but they are still based on the Mekkatorque designs." - Milli Featherwhistle
+                - "The terradynamic exo-plotters are conjoined by hydraulic imaging to the equilibrium enhancers..." - Binjy Featherwhistle
+            ]=],
+        },
+    },
+})
+-- === END: mechanostrider ===
+
+-- === ENTRY: mana_surge ===
+-- generated: 448e187c9d20
+NS.RegisterSpecies("mana_surge", {
+    kind = "species",
+    title = "Mana surge",
+    subtitle = "Species",
+    source = "Mana surge",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mana surge" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Mana surges are a type of arcane elementals originating from another dimension. To collect the power of the Mana Surges, Tabetha opened a mana rift and tasked the adventurer with defeating the emerging entities. After a mana rift formed at the Blue Recluse, Jennea Cannon tasked a mage hero with capturing invisible creatures in containment coffers, so that their presence on Azeroth could be investigated. When Malygos redirected Azeroth's ley lines to the Nexus, the influx of arcane energies is tore a
+        rift between dimensions, allowing the Crazed Mana-Surges to enter the physical plane.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mana_surge ===
+
+-- === ENTRY: mortar ===
+-- generated: aac3e6d7cf8a
+NS.RegisterSpecies("mortar", {
+    kind = "species",
+    title = "Mortar",
+    subtitle = "Species",
+    source = "Mortar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mortar" },
+    facts = {},
+    summary = [=[
+        Mortars are a type of siege weapon that resembles a cannon. They are operated by mortar teams. They use mortar shells as ammunition.
+
+        Armed with their innovative exploding shells, the stalwart mortar teams of Ironforge are capable of blasting apart enemy ranks from long range. These fearless dwarves of Khaz Modan are masters of explosive devices and relish in pounding fortified enemy emplacements to dust. The mortars were thus extensively used as siege weapons by the Alliance of Lordaeron during the Third War.
+
+        In wow, Goblin Mortar and Portable Bronze Mortar are explosive weapons crafted by engineers. These are ground-targeted items; when used, they place a targeting reticle under the cursor, prompting the user to pick a location within range.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mortar ===
+
+-- === ENTRY: mechano_tank ===
+-- generated: caf8621c4afe
+NS.RegisterSpecies("mechano_tank", {
+    kind = "species",
+    title = "Mechano-tank",
+    subtitle = "Species",
+    source = "Mechano-tank",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechano-tank" },
+    facts = {},
+    summary = [=[
+        Mechano-tanks, often called spider tanks and sometimes mechaspiders, mechanospiders, or spiderbots, are mechanical tanks with a spider-like design. Making their first appearance in World of Warcraft, these tanks were designed by the gnomes of Gnomeregan to help defend their city and aid their allies. The leper gnomes, having taken control of parts of the city after Gnomeregan was irradiated by Mekgineer Thermaplugg, now pilot the ones left behind. The tanks are often either equipped with machine guns or a flame thrower. They are also capable of jumping great heights.
+
+        They are used by the gnomes liberally, having made appearances in major battles such as the Battle for Lordaeron. They became mounts with the introduction of Mechagon Island, where it was revealed that the Mechagon mechagnomes had also created mechano-tanks of their own. There's evidence of mechano-tanks in Mechagon being able to reproduce by laying eggs. It's unclear if this is something King Mechagon programmed them to do, or if they're evolving on their own.
+
+        Goblins made their own part-shredder version, such as The Junkmaker.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mechano_tank ===
+
+-- === ENTRY: mechanical_wolf ===
+-- generated: f1f0c4e2743b
+NS.RegisterSpecies("mechanical_wolf", {
+    kind = "species",
+    title = "Mechanical wolf",
+    subtitle = "Species",
+    source = "Mechanical wolf",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechanical wolf" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Mechanical wolves or mechanowolves are mechanical creatures introduced in World of Warcraft: Legion. Isaac Blastimov and Bamm Megabomb jointly invented them.
+
+        There are four of them that can be tamed, each a different color. In order for hunters to tame this creature, they must be at least level 100 and have used the Mecha-Bond Imprint Matrix or be a gnome/goblin.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mechanical_wolf ===
+
+-- === ENTRY: meat ===
+-- generated: e8f00e73738e
+NS.RegisterSpecies("meat", {
+    kind = "species",
+    title = "Meat",
+    subtitle = "Species",
+    source = "Meat",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "meat" },
+    facts = {},
+    summary = [=[
+        Meat is one of World of Warcrafts six main types of food. Meat in WoW represents the edible flesh of beasts and similar animals. The edible flesh of fully aquatic animals falls under fish.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Types of meat",
+            text = [=[
+                Meat items come in two types: consumables and crafting reagents. Consumable meat can be eaten by player characters and certain hunter pets; when eaten by a player character, consumable meat restores health and (depending on the item) can grant a well fed buff. Meat crafting reagents are a type of trade good and cannot be eaten by player characters without first being turned into consumables through cooking. Most meat-eating hunter pets can eat meat crafting reagents.
+
+                Some items have meat-themed names and visuals, but do not actually function as meat. These are often quest items such as Fresh Crawler Meat or Basilisk Meat. There are also two maces, purchasable with Darkmoon Faire Tickets, that resemble legs of meat: Last Month's Mutton and Last Year's Mutton.
+            ]=],
+        },
+        {
+            title = "Raw meat",
+            text = [=[
+                World of Warcraft: The Burning Crusade introduced raw meat as a food type that could be eaten by dragonhawks, nether rays, ravagers, and serpents. Raw meat was separate from uncooked meat crafting reagents; it included items like Squashed Rabbit Carcass and Partially Digested Meat, allowing hunters to make use of them despite their usual status as vendor trash.
+
+                Raw meat as a food type was removed in Patch 3.0.2, and pets will no longer eat these items.
+            ]=],
+        },
+        {
+            title = "Uses",
+            text = [=[
+                - Player characters can eat meat to recover health. Many cooked meat items also provide a well fed buff.
+                - Hunters can feed meat to certain pets; some of the more popular pets eat only meat.
+                - Many meat items are used as crafting reagents for foods that can be created by cooking.
+            ]=],
+        },
+        {
+            title = "Consumable meat",
+            text = [=[
+                - Looted from dead humanoid mobs.
+                - Looted from chests.
+                - Purchased from meat vendors.
+                - Created by cooking.
+                - Occasionally received as quest rewards.
+                - Can be purchased on the auction house.
+            ]=],
+        },
+        {
+            title = "Crafting reagent meats",
+            text = [=[
+                - Commonly looted from animal mobs, especially beasts.
+                - Can be purchased cheaply on the auction house.
+            ]=],
+        },
+    },
+})
+-- === END: meat ===
+
+-- === ENTRY: motorcycle ===
+-- generated: b1cdc2b96be2
+NS.RegisterSpecies("motorcycle", {
+    kind = "species",
+    title = "Motorcycle",
+    subtitle = "Species",
+    source = "Motorcycle",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "motorcycle" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[Motorcycles (also known as choppers and hogs) were first introduced in wotlk.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Vendor",
+            text = [=[
+                - Goblin Trike Key and Goblin Turbo-Trike Key can be purchased from Kall Worthaton, in the Goblin Slums of Orgrimmar so long as your character has riding skill of 75/150 and you either are a goblin or have Exalted reputation with the Bilgewater Cartel.
+                - Vicious War Trike is sold by Deathguard Netharian in Orgrimmar.
+            ]=],
+        },
+        {
+            title = "Achievement",
+            text = [=[- Chauffeured Chopper is rewarded from Heirloom Hoarder.]=],
+        },
+        {
+            title = "[[Engineering]]",
+            text = [=[
+                - Mekgineer's Chopper &mdash; the schematic can be learned from Schematic: Mekgineer's Chopper which requires the player to be with the Alliance Vanguard.
+                - Mechano-Hog &mdash; the schematic can be learned from Schematic: Mechano-Hog which requires the player to be with the Horde Expedition.
+            ]=],
+        },
+        {
+            title = "Promotion",
+            text = [=[
+                - Two mounts were part of a promotion for Azeroth Choppers, a web-series competition. The Warlord's Deathwheel was the winner, granted to players who logged in during August and September 2014. Champion's Treadblade remains in the game, sold by Paulie in Stormwind City for .
+                  - Due to legal issues, the Horde motorcycle ironically cannot be obtained by Horde players that were not online during the original run of the mount; whereas the Alliance mount is openly available.
+                - The Hateforged Blazecycle was part of the Mountain Dew Gaming promotion.
+            ]=],
+        },
+        {
+            title = "Secret",
+            text = [=[
+                - Incognitro, the Indecipherable Felcycle is obtainable through a series of secret objectives. The puzzle and mount were introduced during the Guest Relations event as part of WoW's 20th Anniversary but remain available beyond the event.
+                - The Voidfire Deathcycle is obtained by "building" the bike after obtaining its frame from the Horrific Visions Revisited.
+            ]=],
+        },
+        {
+            title = "Not yet available",
+            text = [=[
+                The following mounts were never made available:
+                - Deathbringer's Shadowcycle
+            ]=],
+        },
+    },
+})
+-- === END: motorcycle ===

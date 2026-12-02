@@ -1176,3 +1176,567 @@ NS.RegisterSpecies("eye", {
     },
 })
 -- === END: eye ===
+
+-- === ENTRY: elemental_ascendant ===
+-- generated: b9c95aa0f800
+NS.RegisterSpecies("elemental_ascendant", {
+    kind = "species",
+    title = "Elemental ascendant",
+    subtitle = "Species",
+    source = "Elemental ascendant",
+    aliases = { "earth_ascendant" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "elemental ascendant" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Leader", "The Farseer" },
+        { "Faction", "Twilight's Hammer (Old Gods' forces), Earthen Ring, 7th Legion" },
+    },
+    summary = [=[
+        Elemental ascendants (also simply called ascendants, Ascended, or elemental ascended) are former mortals who have been transformed into powerful elementals. They were first and mainly created by the Twilight's Hammer during the Cataclysm, and are therefore also called twilight ascendants.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Air ascendant",
+        },
+        {
+            name = "Earth ascendant",
+        },
+        {
+            name = "Fire ascendant",
+        },
+        {
+            name = "Water ascendant",
+        },
+        {
+            name = "Ice ascendant",
+        },
+        {
+            name = "Elementium/Primal ascendant",
+        },
+        {
+            name = "Mercury/Quicksilver ascendant",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Twilight's Hammer",
+            text = [=[
+                The highest echelon of Twilight's Hammer cultists may be granted the honor of becoming one with the elements and thereby granted immortality. Through a dark ritual known as "ascension", they are infused with elemental powers and transformed into monstrosities. The Ascendant Council—Arion, Feludius, Ignacious, and Terrastra—were the most powerful of the cult's ascendants, and were responsible for overseeing the selection of new ascension candidates from within the Sanctum of the Ascended in the Bastion of Twilight.
+
+                During the Elemental Unrest, the Twilight's Hammer unsuccessfully tried to steal the Tablets of the Earth and the Tablets of Fire—titan relics from Ulduar—for their ascendants.
+
+                In the Abyssal Depths, the Hammer attempted to drain the energy of the ancient L'ghorek to create large numbers of ascendants for their war against Neptulon. In the Silvermarsh in Deepholm, High Cultist Maziel developed a ritual to transform himself into an ascendant made of pure mercury by feeding on local mercury elementals.
+
+                By the end of the Cataclysm, Horde and Alliance assaults against the Twilight's Hammer had killed many of the cult's ascendants.
+            ]=],
+        },
+        {
+            title = "Other shaman",
+            text = [=[
+                Multiple shaman are seen to be capable of temporarily taking the form of an ascendant, but it is unknown if this method has any differences from a permanent transformation.
+
+                The Dark Shaman in Ragefire Chasm tried to mimic the creation of Twilight's Hammer ascendants by having one of their shaman, Gordoth, act as a living conduit for energies from the Firelands, but the ritual failed and Gordoth was instead mutated into an insane dire orc.
+
+                During the third invasion of the Burning Legion, the ascendant Alexor joined the Earthen Ring in the Heart of Azeroth. At the Farseer's request, Alexor beseeched the elements to Ascend selected shaman who had dedicated their lives to air, water, and fire, turning them into a powerful—if short-lived—force to deploy against the Burning Legion. Alexor noted that the ascension ritual was not to be requested lightly and that the resulting ascended could not be commanded, only unleashed.
+
+                Ascended shaman of the 7th Legion participated in Faction Assaults on Vol'dun.
+            ]=],
+        },
+        {
+            title = "Unnamed",
+            text = [=[
+                - Ascended Flameseeker
+                - Ascended Rockbreaker
+                - Ascended Waterlasher
+                - Ascended Windwalker
+                - Ascended Zealot
+                - Shadow of Obsidius
+            ]=],
+        },
+    },
+})
+-- === END: elemental_ascendant ===
+
+-- === ENTRY: egg ===
+-- generated: cc419f591ccf
+NS.RegisterSpecies("egg", {
+    kind = "species",
+    title = "Egg",
+    subtitle = "Species",
+    source = "Egg",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "egg" },
+    facts = {},
+    summary = [=[
+        Dragons are known to lay their eggs in dragon roosts.
+
+        Were you looking for:
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Red",
+            text = [=[- -]=],
+        },
+        {
+            title = "Green",
+            text = [=[-]=],
+        },
+        {
+            title = "Blue",
+            text = [=[- -]=],
+        },
+        {
+            title = "Bronze",
+            text = [=[-]=],
+        },
+        {
+            title = "Black",
+            text = [=[
+                - - *
+                -
+            ]=],
+        },
+        {
+            title = "Twilight",
+            text = [=[- - - -]=],
+        },
+        {
+            title = "Proto-drake",
+            text = [=[- - -]=],
+        },
+        {
+            title = "Egg related items",
+            text = [=[
+                - Egg Sac Robes
+                - Eggtender's Safety Mitts
+                - Egg Tender's Leggings
+                - Assimilated Eggshell Slippers
+                - Egg-Shard Grips
+                - Three-Egg Pendant Necklace
+                - Kelox's Eggbeater
+                - Egg-Warming Blanket
+                - Scale Cord of the Eggeater
+                - Corrupted Eggshell Drape
+                - Egg Smasher
+                - Thermotastic Egg Timer
+                - Egg-Warming Boots
+                - Egg-Lift Talisman
+                - Junji's Egg Timer
+                - Eggscilloscope
+                  - Eggscilloscope Prototype
+                - Wildfowl Egg Recipes
+                - Winter Veil Eggnog (Classic)
+                - Egg Crate
+                - Eggnog
+                - Green Ham & Eggs
+                - Recipe: Fine Egg Powder
+                  - Fine Egg Powder
+                - Recipe: Winter Veil Eggnog
+                  - Winter Veil Eggnog
+                - Recipe: Fel Eggs and Ham
+                  - Fel Eggs and Ham
+                - Recipe: Scrambled Basilisk Eggs
+                  - Scrambled Basilisk Eggs
+                - Ratcipe: Deviously Deviled Eggs
+                  - Deviously Deviled Eggs
+            ]=],
+        },
+    },
+})
+-- === END: egg ===
+
+-- === ENTRY: ettin ===
+-- generated: 5d785f070cc4
+NS.RegisterSpecies("ettin", {
+    kind = "species",
+    title = "Ettin",
+    subtitle = "Species",
+    source = "Ettin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ettin" },
+    facts = {
+        { "Faction", "Independent, Twilight's Hammer (Old Gods' forces), Horde, Forsaken" },
+    },
+    summary = [=[
+        Ettins are a race of two-headed giants found in several highland areas around the Eastern Kingdoms, mostly in the Twilight Highlands, the Redridge Mountains and the hills and forests of Gilneas and Silverpine. They are also found in Highmountain on the Broken Isles and in Kul Tiras.
+
+        The ettins of Silverpine came from Gilneas, and now wander the land searching for their next juicy meal, though the Forsaken have managed to subjugate and utilize some of them to haul their wagons throughout the forest. Many ettins have also been enslaved or recruited by the Twilight's Hammer cult.
+
+        The ettins of Highmountain seem to operate under some sort of hierarchy above their already existing tribal network, as Hill Prince Urgo, like his father before him, was destined to be the lord of all the hill ettin tribes in Highmountain. They build armor from stolen Gilneas houses and Suramar ruins, and some forge their own armor. The ettin of Highmountain eat tauren that have been cooked over bonfires.
+
+        The skin of an ettin is thicker than that of a dragon, and half as pliable.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bloodgorged Ettin",
+        },
+        {
+            name = "Canyon Ettin",
+        },
+        {
+            name = "Subdued Canyon Ettin",
+        },
+        {
+            name = "Ettin Earthcrusher",
+        },
+        {
+            name = "Ettin Stoneflinger",
+        },
+        {
+            name = "Forest Ettin",
+        },
+        {
+            name = "Subdued Forest Ettin",
+        },
+        {
+            name = "Hill Ettin",
+        },
+        {
+            name = "Horde Coffin Hauler",
+        },
+        {
+            name = "Horde Hauler",
+        },
+        {
+            name = "Koralune Ettin",
+        },
+        {
+            name = "Starving Ettin",
+        },
+        {
+            name = "Twilight Ettin",
+        },
+        {
+            name = "Koralune",
+        },
+        {
+            name = "Bloodeye clan",
+        },
+        {
+            name = "Bilge Rats",
+        },
+        {
+            name = "Irontide Raiders",
+        },
+        {
+            name = "Servants of Koroth",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ettin ===
+
+-- === ENTRY: enchanted_tiki ===
+-- generated: 823898e82ce8
+NS.RegisterSpecies("enchanted_tiki", {
+    kind = "species",
+    title = "Enchanted tiki",
+    subtitle = "Species",
+    source = "Enchanted tiki",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "enchanted tiki" },
+    facts = {
+        { "Faction", "Horde, Zandalari Empire, Darkspear tribe, Jambani, Gurubashi Tribe, Blood trolls, Vilebranch tribe, Formerly:, Atal'zul, Drakkari Empire" },
+    },
+    summary = [=[
+        Enchanted tikis are magically animated masks created by trolls of almost all tribes and their loa by using voodoo magic or by placing a soul inside of it. Trolls usually use these masks as guardians, warriors, and messengers, while some use them to strengthen their bonds with the spirit world. And seemingly they are easy enough to mass produce to pose a serious threat.
+
+        Creators of enchanted tikis are able to see, hear, and speak through them while they are far away from them.
+
+        Unfinished rush'kahs can come to life and turn hostile to everyone around them.
+
+        During the Fourth War, Rokhan, Master Gadrin and Madam Konawla conducted a ritual that imbued Horde adventurers with the ancient power of the trolls, which was contained inside tiki masks, in order to fight against the Alliance's Purified forces in Drustvar.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Vilebranch Mask",
+        },
+        {
+            name = "Enchanted Tiki Dervish",
+        },
+        {
+            name = "Enchanted Tiki Warrior",
+        },
+        {
+            name = "Tiki Warrior",
+        },
+        {
+            name = "Ritual Tiki Mask",
+        },
+        {
+            name = "Tiki Target",
+        },
+        {
+            name = "Dance Tiki",
+        },
+        {
+            name = "Baleful Guardian Spirit",
+        },
+        {
+            name = "Furious Guardian Spirit",
+        },
+        {
+            name = "Mighty Guardian Spirit",
+        },
+        {
+            name = "Necropolis Hexguard",
+        },
+        {
+            name = "Powerless Hexguard",
+        },
+        {
+            name = "Guardian of Zo'bal",
+        },
+        {
+            name = "Mask of Power",
+        },
+        {
+            name = "Mask of Shadows",
+        },
+        {
+            name = "Mask of Spirits",
+        },
+        {
+            name = "Voodoo Vengeance",
+        },
+        {
+            name = "Inert Voodoo Mask",
+        },
+        {
+            name = "Fury of Vol'jamba",
+        },
+        {
+            name = "Spite of Vol'jamba",
+        },
+        {
+            name = "Befouled Spirit",
+        },
+        {
+            name = "Ritual Mask",
+        },
+        {
+            name = "Unfinished Rush'kah",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: enchanted_tiki ===
+
+-- === ENTRY: extractor ===
+-- generated: ba351b06c533
+NS.RegisterSpecies("extractor", {
+    kind = "species",
+    title = "Extractor",
+    subtitle = "Species",
+    source = "Extractor",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "extractor" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Extractor is a machine used to mine materials. It comes in several versions, most notably the goblin, gnome, and mogu ones.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: extractor ===
+
+-- === ENTRY: earthen ===
+-- generated: b92b9fd2d2ab
+NS.RegisterSpecies("earthen", {
+    kind = "species",
+    title = "Earthen",
+    subtitle = "Species",
+    source = "Earthen",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "earthen" },
+    facts = {
+        { "Leader", "Council of Dornogal (Khaz Algar), (Storm Peaks), (Deepholm), (Grizzly Hills)" },
+        { "Organization", "Clans, Awakened, Oathsworn, Unbound, Machine Speakers, Freysworn, Stormriders" },
+        { "Faction", "Nation of Dornogal, Ulduar (Titan-forged), Kurun, Alliance, Horde, Independent" },
+    },
+    summary = [=[
+        The earthen (sometimes referred to as earthen dwarves or early dwarves) are stony titan-forged beings that were created by the titanic keepers to help shape the subterranean regions of the world during the ordering of Azeroth. Succumbing to the curse of flesh, most of the earthen became mortal creatures of flesh and blood known as dwarves. There remains a sizable population of earthen in Deepholm, Uldaman, Ulduar, and Khaz Algar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Physiology",
+            text = [=[
+                Earthen are imbued with the essence of Azeroth's worldsoul. Their design maximizes strength and stamina without sacrificing cognitive processing power. The earthen's physical features are that of a smaller stature humanoid, though their composition is that of Azeroth's various stone core compounds. As such, they do not bleed, and nor do they eat. Food preparation is not part of earthen culture, and their cities are similarly bereft of food preparation facilities. They do, however, have a sense of smell and taste, and they can consume organic food and intoxicants for enjoyment. Their skin and musculature are nearly impervious to physical damage, and with very minor modifications the earthen display a remarkable resiliency to unwanted magical forces. Despite this, they are still capable of being mortally wounded. Their beards are actually an intricate series of mineral growths. Though their "hair" is randomized by the Awakening Machine and doesn't normally grow on its own, the earthen of Khaz Algar have found that consuming certain minerals can increase its length or change its color. Some earthen like to smoke pipes. Earthen can stay underwater for some time before any permanent damage is done to their breathing apparatuses.
+
+                Earthen like to stay warm, and their stone beds are placed above coals. Every earthen has access to a memory crystal.
+
+                Algari earthen don't have children. The earthen of Deepholm seem to have found some method around this, as Stonefather Oremantle has a son, Flint Oremantle.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Earthen politics are said to be complicated. Sitting in warm baths and being in warm areas is important to earthen.
+
+                The earthen of Khaz Algar lay their dead to rest in cemeteries such as Mourning Rise for the Unbound. These sites are seen as windows to the past and as places of self-reflection where the earthen can commune with those who are no longer here. Desecrating a memorial site is one of the greatest taboos in earthen society. It is frowned upon by everyone in earthen society and is considered an insult to earthen culture.
+            ]=],
+        },
+        {
+            title = "Ulduar",
+            text = [=[
+                Ulduar is one of the ancient titan cities where the earthen first took shape and form. It is said that after the War of the Ancients, earthen reeled with the pain of the earth itself and lost much of their identity and sealed themselves within the city's stone chambers. The earthen of Ulduar are currently led by Bouldercrag the Rockshaper. They seem to be a subrace of earthen made of Enchanted Earth (which may give them their unique look). These earthen are incapable of bleeding. They were forced out of their home by the iron dwarves, with whom they are at war. Kurun, a stone giant leads the earthen in Grizzly Hills in their war.
+            ]=],
+        },
+        {
+            title = "Uldum",
+            text = [=[
+                Uldum is one of the ancient titan cities where the earthen first took shape and form. It is said that after the War of the Ancients earthen reeled with the pain of the earth itself and lost much of their identity and sealed themselves within the city's stone chambers. Earthen, like the Sandstone Earthen, exist in its Tanaris section, but no others can be found in the zone. See the Deepholm section below.
+
+                Besides the ones near Uldum, only Goggeroc has been seen in Kalimdor. The Resonite Crystals from Boulderslide Ravine in Stonetalon contain earthen magic.
+            ]=],
+        },
+        {
+            title = "Deepholm",
+            text = [=[
+                Earthen, appearing similar to the Ulduar type, can be found in Deepholm, the elemental plane of earth. They are led by Stonefather Oremantle, and are battling the stone troggs. The earthen and the stone troggs somehow found their way to Deepholm through Uldum more than fifteen thousand years ago. They've been warring ever since. They may have come through the portal to Uldum there.
+            ]=],
+        },
+        {
+            title = "Uldaman",
+            text = [=[
+                The Uldaman facility is one of the facilities that the earthen were sealed in. It came to contain destabilized earthen, and the original stony variant. The stone earthen remain there to this day. The facility also contains the Stonevault troggs.
+            ]=],
+        },
+        {
+            title = "Khaz Algar",
+            text = [=[
+                A contingent of earthen was sent by the keepers to investigate a geological anomaly in a fissure detected on Sector AR-938. In time, these earthen began to display behaviors similar to those who had fallen under the influence of the flesh, despite being separated by a great distance and sharing no cultural ties whatsoever. To the keepers, the similarities were uncanny. Although both groups remained physiologically distinct, the earthen had started to refer to Sector AR-938 as Khaz Algar, and their behaviors, language, and demeanor showed many similarities to other former earthen groups.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origins",
+            -- Mentioned: Ulduar, Old God, titan keepers, Forge of Wills, titan-forged, troggs
+            -- zones = { "" },
+            text = [=[
+                Following the war with the Old Gods, the titan keepers used the Forge of Wills to create new titan-forged races to help them reshape and order the world. Yet their first designs proved too complex and overambitious. Rather than making the perfect servants, they had created stone-skinned savages known as troggs. The keepers quickly refined and perfected their designs. The craggy, kindhearted earthen were the next generation of titan-forged to emerge from the Forge of Wills, created from magical, living stone. The keepers were troubled by the troggs, but they could not bear to destroy them. Instead, the titanic watcher Ironaya built a small subterranean vault known as Uldaman that would act as a stasis chamber for them. Other new titan-forged races were the clockwork mechagnomes, the stone-skinned mogu, the iron-skinned vrykul and the chiseled tol'vir. The earthen would specialize in crafting mountains and carving out the deep places of the world.
+
+                Created by the titans themselves, Val'anyr, Hammer of Ancient Kings was given to the first earthen king, Urel Stoneheart. With the hammer, he was to create and give life to the rest of his brethren. And so after the Pantheon of Order's departure, the earthen were largely unconcerned with the affairs of the surface-dwelling races and longed only to plumb the dark depths of the earth.
+            ]=],
+        },
+        {
+            title = "Sector AR-938",
+            -- Mentioned: Khaz Algar, Keeper Archaedas, titan watcher, Dornic, Galan, Reconstructed Ledger
+            -- zones = { "" },
+            text = [=[
+                At some point, a contingent of earthen was sent by the Keepers to investigate a geological anomaly in a fissure detected on Sector AR-938. In the region that would later be known as Khaz Algar, Keeper Archaedas appointed the titan watchers Dornic and Galan to oversee the earthen that were deployed there. However, in the keeper's absence, Dornic became a tyrannical ruler which eventually led to the earthen rebelling and deactivating him. When Archaedas returned, he confronted Galan, who had also become oppressive after Dornic's disappearance, and punished her, stating that both she and Dornic had defied directives and misused their power and that Dornic had earned his fate.
+
+                The earthen of this sector were assigned to build the Worldcore to protect the nascent Worldsoul from the corrupting influences of the Old God. However, as they worked closer towards the worldsoul, some began to behave erratically. While most were repaired, those that could not were physically changed and crystallized, becoming Thraegar. The worldsoul had changed their core directives, leading them to rebel against the Titans and attack the Worldcore. Seeing the threat they posed to their plans, Aman'Thul ordered the rebellion quashed and the thraegar hunted down. In order to prevent the creation of more thraegars, the earthen were required to relinquish their memories to the Archive and be purged of the Worldsoul's influence. To ensure their compliance, they enacted the Edicts to regulate and enforce their discreet functions.
+
+                When the clash between the mighty ramoliths, Durzan and Belzt, caused the storm above Dhar Oztan to summon the first stormrooks in Khaz Algar, the rooks attacked earthen holdings. The earthen sent word to Archaedas for help, who in turn called on Highkeeper Ra. The two ascended the mountain together, and while the earthen are unaware of what transpired atop the mountain, when they returned the skies had cleared. The keepers brought bound stormrooks back down with them and declared that the creatures would serve as guardians and weapons for the earthen from then on.
+            ]=],
+        },
+        {
+            title = "Loken's betrayal",
+            -- Mentioned: Pantheon of Order, Sargeras, Nihilam, Yogg-Saron, Old God, Forge of Wills
+            -- zones = { "" },
+            text = [=[
+                By the time the Pantheon of Order was defeated by Sargeras on Nihilam, Yogg-Saron had devised a plan to weaken its jailors and escape imprisonment. The Old God corrupted the Forge of Wills in Ulduar, tainting its creation matrix with a strange malady known as the curse of flesh. Any titan-forged created by the machine thereafter would fall victim to this affliction, and some would even spread it to previous generations of titan-forged, gradually transforming them into mortal beings of flesh and blood. Keeper Loken later fell under Yogg-Saron's sway and took control of Ulduar and its titan-forged servants. For many ages after Loken's betrayal, the titan-forged who were exiled from Ulduar spread across northern Kalimdor, with the earthen tunneled into the deep places of the world, where they fought for dominance against the misshapen and brutish troggs.
+
+                During the Winterskorn War, the massive Winterskorn army marched first against the good-natured earthen, storming their underground lairs. The earthen foes were led by fire giants Volkhan and Ignis and consisted of the Winterskorn clan vrykul and newly molded, powerful molten golems and iron constructs designed by the fire giants. The earthen were unprepared for such an organized force, entire caverns were massacred to the last living creature. A small group of survivors escaped and sought out Tyr, Archaedas, and Ironaya, who had eluded Loken's wrath. Tyr and his allies immediately journeyed in aid to the earthen's cavernous home, and in time the earthen and their allies drove back the Winterskorn. The fire giants next enslaved entire flights of proto-dragons with enchanted snares with which the Winterskorn army shattered the earthen's defenses and scattered them across the icy mountain passes. The earthen were hunted by vrykul and golems on the ground and proto-dragons from the sky. Even Tyr was forced to flee, knowing that he and his allies could not defeat the Winterskorn alone, he called on the Dragon Aspects for help. Enraged by these events, they unleashed their power on the Winterskorn's iron ranks and brought a decisive end to the conflict.
+            ]=],
+        },
+        {
+            title = "Hibernation in Uldaman",
+            -- Mentioned: Discs of Norgannon, Tirisfal Glades, C'Thrax, Uldaman, Northrend, Kaldorei Empire
+            -- zones = { "" },
+            text = [=[
+                With the Winterskorn defeated the titan, titan-forged were still divided. Tyr and his allies Archaedas and Ironaya stole the Discs of Norgannon from Loken and gathered great numbers of titan-forged who dwelled around Ulduar and whom they saw as innocent victims of Loken's treachery. Most of the surviving earthen, a large group of peaceful vrykul afflicted by the curse of flesh, and many of the mechagnomes agreed to flee with them southward in preparation for their next move. They traveled for weeks until they reached what would one day become known as the Tirisfal Glades. It is here that Tyr sacrificed himself fighting a C'Thrax monstrosity in order to allow the rest of the titan-forged to flee further south. The vrykul were so moved by the keeper's deeds that they decided to settle at the battle site and stand vigil over his grave until the end of days, while the earthen with Archaedas, Ironaya, and mechagnomes continued south until they reached the easternmost titan-forged vault on Kalimdor, Uldaman. The keeper and the giantess expanded the site, carving out new chambers.
+
+                As years passed, some of the earthen in Uldaman exhibited signs of the curse of flesh. Fearing that the effects would only worsen, they asked to be placed in hibernation until a cure could one day be found. Archaedas agreed, promising to rouse them at some time in the future. He sealed his followers within the vast subterranean vaults. The mechagnomes, however, remained awake. Even though they knew the curse would one day overtake them as well, they heroically vowed to watch over the facility and maintain its wondrous machineries. A small number of the earthen had chosen not to be placed in stasis as well, deciding that they would watch over and maintain the facility alongside their mechagnomes companions.
+
+                The earthen largely kept to themselves. They were unconcerned with the activities of the world's other races as new civilizations arose across Azeroth. Some earthen remained isolated underneath the icy mountains of Northrend. Those who came south with Keeper Archaedas and the watcher Ironaya continued to dwell or slumber within the catacomb vaults of Uldaman. Some of the earthen came to conflict against the Kaldorei Empire but were defeated by the military power of the House of Ravencrest. The night elves came to use the derogatory term of "dwarf" to refer to those earthen.
+            ]=],
+        },
+        {
+            title = "War of the Ancients",
+            -- Mentioned: War of the Ancients, demon, Azeroth, Dungard Ironcutter, Kaldorei Resistance, Burning Legion
+            -- zones = { "" },
+            text = [=[
+                Ten thousands years ago, when the demons invaded Azeroth, many clans of earthen led by Dungard Ironcutter were convinced to join the Kaldorei Resistance against the Burning Legion by Jarod Shadowsong, or alternately by the dragon-mage Krasus when he traveled in time, even while night elves looked down upon other races. It was a reluctant truce, as the earthen were called in by Krasus in defiance of the xenophobic commander Desdel Stareye. The earthen were initially put to the outskirts of the host, but after Stareye's demise, their warriors were put to their best use under the new commander, Jarod.
+
+                As the Great Sundering tore through Azeroth, many of the active earthen reeled from the catastrophe. They felt the pain of the broken world as their own. They tunneled deep within Uldaman and locked themselves away within the hibernation chambers alongside their sleeping brethren. Only the mechagnomes remained to watch over the facility. Yet they, too, eventually succumbed to the curse of flesh, causing them to turn into fleshy beings later known as gnomes. Physically and mentally debilitated, they lost all sense of purpose and left the halls of Uldaman. Only a handful of mechagnomes stayed in the facility, still driven by their titan-forged imperative. They gradually succumbed to the degradations of time until only one was left. This lone clockwork servant did her best to maintain Uldaman until the curse of flesh began to chip away at her metallic form as well. Aware that she did not have much time left, the gnome worked to free the still-slumbering earthen. With her dying breath, she activated the hibernation chambers.
+            ]=],
+        },
+        {
+            title = "Awakening as dwarves",
+            -- Mentioned: dwarves, Dun Morogh, Khaz Modan, Khaz'goroth, Ironforge, Ironforge - the Awakening of the Dwarves
+            -- zones = { "" },
+            text = [=[
+                The awakened earthen found that they had changed dramatically. Their rocky hides had softened and become smooth skin; they had become mortal creatures of flesh and blood. Calling themselves dwarves, the last of the earthen left the halls of Uldaman and ventured out into the waking world. They found themselves drawn to the west, where a range of majestic stone mountains towered into the clouds. Settling in the snowy region of Dun Morogh, and still lulled by the safety and wonders of the deep places, they founded a vast kingdom under the highest mountain in the land and named their land Khaz Modan, or "Mountain of Khaz", in honor of the titan Khaz'goroth. They delved into the heart of Khaz Modan's tallest mountain and crafted an immense forge, around which they built a proud city called Ironforge.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Yogg-Saron, Old God, Keeper, Loken, Ulduar, iron dwarves
+            -- zones = { "" },
+            text = [=[
+                After thousands of years, Yogg-Saron's chains began to weaken, and the Old God truly took control of the prison. Under his orders, the corrupted Keeper Loken attacked Ulduar, took its control from the resident earthen, and created iron dwarves and iron vrykul in the Forge of Wills; these new creations then drove the remaining earthen and mechagnomes from the titan complex.
+
+                During the war against the Lich King in 27 ADP, the stone giant Kurun and his earthen forces launched an assault on Thor Modan, unwilling to let the iron dwarves reclaim their ruined capital. When the Alliance and Horde adventurers arrived in support, the earthen and giants had succeeded in pushing back the iron dwarves inside their city, though their forces were not numerous enough to win the battle. Before their allies could be overwhelmed, the adventurers entered the city and confronted its ruler, Iron Thane Argrum, breaking their defenses enough for the earthen to deal with the remaining survivors.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, King Magni Bronzebeard, World of Warcraft: Exploring Azeroth: The Eastern Kingdoms, :Tablets of the Earth, Old Ironforge, Azeroth
+            -- zones = { "" },
+            text = [=[
+                Prior to the Cataclysm in 28 ADP, King Magni Bronzebeard sought answers to the troubling state of the elementals and of the world, he selflessly underwent a mystic titan ritual to commune with the earth by activating the Tablets of the Earth. In Old Ironforge, he drank a potion and spoke the words to activate the ritual in the earthen's language. Though he initially thought his plan was working, the ritual was actually a process for earthen (and thus dwarves, descended from earthen) to once again become part of the very material they had been crafted from by the titans: the very crust of Azeroth. Magni was instead turned into a diamond, his statue-like form fused into the diamond heart of Ironforge itself before the stunned onlookers.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Ulduar, mechagnome, Keeper, Ulduar's Oath
+            -- zones = { "" },
+            text = [=[
+                At the time of the third invasion of the Burning Legion in 32 ADP, Ulduar had been cleansed of the corruption that previously infested it, with the earthen and mechagnomes resuming command of the facility under the eyes of their Keepers.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Dragon Queen Alexstrasza, Uldaman, Keeper Tyr, Uldaman: Legacy of Tyr#Narrative, report, Watcher Melenia
+            -- zones = { "" },
+            text = [=[
+                In Year 40 ADP, at the behest of Dragon Queen Alexstrasza, mortal champions ventured into a previously unexplored wing of Uldaman to recover a memory disc from Keeper Tyr. Inside, they battled the earthen guarding the facility and found a report from Watcher Melenia. She noted that while observing the effects of the curse of flesh on the afflicted titan-forged, none showed more variance in their transformations than the earthen. While those who fully succumbed to the curse eventually became the dwarves, others were able to resist it, either partially or completely. A notable group of earthen sent to investigate a fissure in Sector AR-938 even began to manifest behaviors similar to dwarves, despite being completely separated.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Dalaran, Isle of Dorn, Stormward Baelgrim, Stormriders, nerubians, Secure the Beach
+            -- zones = { "" },
+            text = [=[
+                After Dalaran was destroyed in 42 ADP, the survivors were stranded on the Isle of Dorn, where Stormward Baelgrim and his Stormriders drove back nerubians attacking them. After Dornogal was saved from the nerubians, despite the destruction of the Coreway, Councilward Merrix thanked the outsiders for their aid and welcomed them to the city as his guests. He explained that he and Baelgrim were part of the Council of Dornogal, the four wards uplifted by the Titans to maintain the Edicts and build the Coreway and its fortress, Dornogal itself. They consisted of the Stoneward, leader of the Stonebound; the Stormward, leader of the Stormriders; the High Speaker, leader of the Machine Speakers; and the Councilward, leader of the Council. However, the Stoneward had abandoned the Edicts, and the High Speaker had retreated to the Ringing Deeps, and with the Coreway destroyed, they had no way of reaching the Machine Speakers. In order to stop Xal'atath, Moira Thaurissan believed they had to unite the earthen and find Adelgonn to repair the Coreway.
+
+                Upon discovering that High Speaker Eirich had secretly made a deal with Xal'atath, who promised him the power to restart the Hall of Awakening, but at the cost of transforming all the newly awakened earthen into skardyn, Speaker Brinthe gathered her allies to halt his plans. However, Eirich had already corrupted the Awakening Machine, and only Magni Bronzebeard was able to channel Azeroth's power and cleanse the machine, allowing new earthen to awaken for the first time in millenia. In the aftermath of Eirich's betrayal, the Machine Speakers elected Brinthe as their new High Speaker, while Eirich fled to the Stonevault, transformed into a skardyn, and met his end.
+
+                After the Horde and Alliance armies arrived on the Isle of Dorn, they began training the earthen for the coming war against Xal'atath. Shortly after, Merrix and Adelgonn decided that in order to fully help their new allies, the earthen had to abandon the Edicts. They gathered at the Proscenium and destroyed a titan console to symbolize their emancipation, however, their actions awakened a titanic construct programmed to punish the earthen for their defiance. When the nerubians launched an all-out assault against the Arathi, the earthen supported their defense. After the battle, the Council of Dornogal thanked the outlanders for uniting the earthen again and helping them see that tradition can evolve and change.
+
+                With new earthen awakening once more, they were now able to choose their own directives and explore Azeroth. To protect them on their journeys, Stormward Lufsela commissioned a new branch of Stormriders called the Stormrangers. The earthen also established diplomatic relations with the Horde and Alliance, sending representatives to Orgrimmar and Ironforge.
+            ]=],
+        },
+    },
+})
+-- === END: earthen ===

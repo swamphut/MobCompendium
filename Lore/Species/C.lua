@@ -1039,12 +1039,13 @@ NS.RegisterSpecies("caterpillar", {
 -- === END: caterpillar ===
 
 -- === ENTRY: condor ===
--- generated: 78591c6dcc82
+-- generated: b722cfad8734
 NS.RegisterSpecies("condor", {
     kind = "species",
     title = "Condor",
     subtitle = "Species",
     source = "Condor",
+    aliases = { "dire_condor" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "condor" },
     facts = {},
@@ -1291,3 +1292,655 @@ NS.RegisterSpecies("category_barrels", {
     },
 })
 -- === END: category_barrels ===
+
+-- === ENTRY: crowd_pummeler ===
+-- generated: a8652c0ec141
+NS.RegisterSpecies("crowd_pummeler", {
+    kind = "species",
+    title = "Crowd pummeler",
+    subtitle = "Construct (Mechanical)",
+    source = "Crowd pummeler",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crowd pummeler" },
+    creatureTypes = { "Mechanical" },
+    facts = {
+        { "Type", "Construct (Mechanical)" },
+    },
+    summary = [=[
+        Crowd pummelers, also called mechanical pummelers or (if goblin-made) goblin pummelers, are a type of gnomish and goblin mechanical constructs, of which different models exist.
+
+        The RPG uses the Crowd Pummeler 9-60 encounter as the main example of this type of robot, and seems to derive their race name from that. XM-024 Pummellers use the name. The Lil' Smoky pet implies that "crowd pummelers" are a type of armament that a robot can have. Goblins of Kezan have built the Coin-Operated Crowd Pummeler.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: crowd_pummeler ===
+
+-- === ENTRY: coyote ===
+-- generated: 17e35842a620
+NS.RegisterSpecies("coyote", {
+    kind = "species",
+    title = "Coyote",
+    subtitle = "Species",
+    source = "Coyote",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "coyote" },
+    facts = {},
+    summary = [=[
+        In Azeroth coyotes are canines which look just like wolves except for size and coloration. Various types of coyotes are found in Westfall and the Badlands.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Notable coyote",
+            text = [=[- Guerrero]=],
+        },
+        {
+            title = "Coyote mobs in World of Warcraft",
+            text = [=[
+                - Coyote
+                - Coyote Packleader
+                - Crag Coyote (extinct)
+                - Elder Crag Coyote
+                - Feral Crag Coyote
+                - Rabid Crag Coyote
+                - Shaggy Desert Coyote
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[es:Coyote]=],
+        },
+    },
+})
+-- === END: coyote ===
+
+-- === ENTRY: cheetah ===
+-- generated: c2034168cdf6
+NS.RegisterSpecies("cheetah", {
+    kind = "species",
+    title = "Cheetah",
+    subtitle = "Species",
+    source = "Cheetah",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cheetah" },
+    facts = {},
+    summary = [=[
+        Cheetahs are a species of big cat found in the Barrens, the Badlands, and Thousand Needles characterized by their slender bodies, black "tear marks," and spotted coats, built for speed in open grasslands. Cheetah cubs practice their hunting skills by stalking each other through the Barrens.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Cheetahs are tameable by hunters part of the Cat pet family.]=],
+        },
+    },
+})
+-- === END: cheetah ===
+
+-- === ENTRY: corrupted_ancient ===
+-- generated: 87980ff7ae28
+NS.RegisterSpecies("corrupted_ancient", {
+    kind = "species",
+    title = "Corrupted ancient",
+    subtitle = "Species",
+    source = "Corrupted ancient",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "corrupted ancient" },
+    facts = {
+        { "Environment", "Forest" },
+        { "Faction", "Emerald Nightmare, Burning Legion, Independent" },
+    },
+    summary = [=[
+        Corrupted ancients are ancients and Draenor ancients that have been twisted by dark magic. Although it originally referred specifically to ancients corrupted by the fel of the Burning Legion, ancients have also been corrupted by the Emerald Nightmare, Decay, the arcane, shadowflame, and the Lightbloom.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Desecrated Ancients",
+        },
+        {
+            name = "Tormented Protectors",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Corrupted Caretaker
+                - Tendris Warpwood
+                - Old Ironbark, corrupted before being redeemed
+                - Nightmare Aberration
+                - Blackleaf, rare ancient found in Blasted Lands
+                - Ancient of War
+                - Father of the Glade
+                - Treemouth
+                - Gnarlroot
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                The Corrupted Ancients were a group of satyrs, corrupted ancients, corrupted treants and skeletons in service of the Burning Legion commanded by the dreadlord Tichondrius.
+
+                Corrupted ancients also later appeared in the Beast Den alongside satyrs.
+
+                - Corrupted Tree of Life
+                - Corrupted Tree of Ages
+                - Corrupted Tree of Eternity
+                - Corrupted Ancient Protector
+                - Corrupted Ancient of War
+            ]=],
+        },
+    },
+})
+-- === END: corrupted_ancient ===
+
+-- === ENTRY: crawdad ===
+-- generated: d4b1a5f2372c
+NS.RegisterSpecies("crawdad", {
+    kind = "species",
+    title = "Crawdad",
+    subtitle = "Species",
+    source = "Crawdad",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crawdad" },
+    facts = {},
+    summary = [=[
+        Crawdads (also known as crawfishes and crayfishes) are a type of crustacean found in the cold waters of Azeroth and Outland.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Cold Water Crayfish",
+        },
+        {
+            name = "Muddy Crawfish",
+        },
+        {
+            name = "Stonebull Crayfish",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[- Mr. Pinchy]=],
+        },
+        {
+            title = "As a companion",
+            text = [=[- Magical Crawdad Box - a small pet reward from Mr. Pinchy.]=],
+        },
+        {
+            title = "Items",
+            text = [=[
+                - Furious Crawdad
+                - Muddy Crawfish
+                - Stonebull Crayfish
+            ]=],
+        },
+    },
+})
+-- === END: crawdad ===
+
+-- === ENTRY: carrion_grub ===
+-- generated: 62727bb6e796
+NS.RegisterSpecies("carrion_grub", {
+    kind = "species",
+    title = "Carrion grub",
+    subtitle = "Species",
+    source = "Carrion grub",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "carrion grub" },
+    creatureTypes = { "Beast", "Critter" },
+    facts = {},
+    summary = [=[
+        Carrion grubs (also called carrion worms and maggot beasts) are carrion-eating larvae living in plagued areas of Azeroth. They are especially living in the scourged zones of Loradaeron.
+
+        These worms are notable for rarely dropping Larval Acid.
+
+        Note that sometimes this model is used for the young of other creatures that are not carrion grubs.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Blood Maggot",
+        },
+        {
+            name = "Bore Worm",
+        },
+        {
+            name = "Carrion Devourer",
+        },
+        {
+            name = "Carrion Grub",
+        },
+        {
+            name = "Devouring Maggot",
+        },
+        {
+            name = "Diseased Maggot",
+        },
+        {
+            name = "Festering Maggot",
+        },
+        {
+            name = "Mutated Grub",
+        },
+        {
+            name = "Plagued Maggot",
+        },
+        {
+            name = "Putrescent Maggot",
+        },
+        {
+            name = "Ravager Grub",
+        },
+        {
+            name = "Rotting Maggot",
+        },
+        {
+            name = "Rot Worm",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                The meat of a carrion grub is suitable for consuming. While rather bland in taste, it can easily be preserved to last for months.
+            ]=],
+        },
+    },
+})
+-- === END: carrion_grub ===
+
+-- === ENTRY: carrion_beetle ===
+-- generated: ae5a19ecdf5b
+NS.RegisterSpecies("carrion_beetle", {
+    kind = "species",
+    title = "Carrion beetle",
+    subtitle = "Species",
+    source = "Carrion beetle",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "carrion beetle" },
+    facts = {},
+    summary = [=[
+        Carrion beetles are carrion-eating beetles living in a few areas of Azeroth. Most of them serve the nerubians as part of the Scourge. These creatures use their fierce mandibles to rip the flesh from the Crypt Lord's foes. Higher-skilled Crypt Lords can use these beetles to burrow into the ground and use them to scout the battlefield
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Carrion beetles are tameable by hunters as part of the Beetle pet family.]=],
+        },
+    },
+})
+-- === END: carrion_beetle ===
+
+-- === ENTRY: crypt_lord ===
+-- generated: 6064757b8a39
+NS.RegisterSpecies("crypt_lord", {
+    kind = "species",
+    title = "Crypt lord",
+    subtitle = "Species",
+    source = "Crypt lord",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crypt lord" },
+    facts = {
+        { "Faction", "Scourge" },
+    },
+    summary = [=[
+        Crypt lords are undead nerubian spiderlords of the subterranean spider kingdom of Azjol-Nerub. Crypt lords are adept at summoning insect minions and crushing enemies. Betraying the nerubian people, the crypt lords have sacrificed the lifeblood of thousands to bolster the undead armies of Ner'zhul, winning an eternal life of servitude in his name.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                These ancient, evil behemoths were once the mighty kings of the subterranean spider kingdom of Azjol-Nerub. Though the nerubians fell before the wrath of the Lich King during the fabled War of the Spider, the insidious crypt lords were swayed over to the Lich King's ranks and granted considerable power and the immortality of undeath. Now the giant, thundering beasts serve as the Lich King's mightiest warriors and the guardians of the Scourge's holdings in Northrend. Covered in mummification bandages like the lesser crypt fiends, crypt lords can protect themselves by enclosing their bodies in layers of spiked, chitinous armor and impale enemies by slamming the ground and shooting out lines of spiked tendrils. They can summon carrion beetles from enemy corpses and create swarms of locusts, which chew enemy flesh and convert it into a substance that heals the crypt lord. In combat, each of their legs work separately, grabbing and impaling victims while their pincers shear off enemy limbs.
+            ]=],
+        },
+    },
+})
+-- === END: crypt_lord ===
+
+-- === ENTRY: cthrax ===
+-- generated: 937c66611c51
+NS.RegisterSpecies("cthrax", {
+    kind = "species",
+    title = "C'Thrax",
+    subtitle = "Species",
+    source = "C'Thrax",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "c'thrax" },
+    facts = {
+        { "Leader", "The Old Gods" },
+        { "Faction", "Old Gods' forces (Black Empire)" },
+    },
+    summary = [=[
+        C'Thraxxi (singular C'Thrax) are monstrous warbringers far larger and more resilient than other lesser n'raqi. They seem to usually serve as protectors within places of great importance to the Old Gods, and as commanders and generals of the Old Gods' forces. The C'Thrax Warlord Zon'ozz was one of the two faceless generals that led the assault on Wyrmrest Temple during the final battle against Deathwing.
+
+        C'Thraxxi possess arthropod-like features, along with great strength and brutal intellect. Their dark powers can drive even titan-forged to madness. Even after what mortals might consider death, C'Thraxxi can still slowly regain their energy and return to life through external help. The Twilight's Hammer made one such attempt to awaken Zakajz, and trolls have in the past succeeded to do so via blood rituals such as those that awakened Kith'ix and Mythrax.
+
+        They exist between the material plane and the Void.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: cthrax ===
+
+-- === ENTRY: centaur ===
+-- generated: 60e7256ab580
+NS.RegisterSpecies("centaur", {
+    kind = "species",
+    title = "Centaur",
+    subtitle = "Species",
+    source = "Centaur",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "centaur" },
+    facts = {
+        { "Leader", "Dragon Isles:, Khanam Matra Sarest, Kalimdor:, Numerous khans" },
+        { "Organization", "Tribes and clans" },
+        { "Faction", "Dragon Isles:, Maruuk Centaur, Primalists, Kalimdor:, Independent clans" },
+    },
+    summary = [=[
+        The centaur (sometimes pluralized as centaurs) are a warlike humanoid race with human-like upper bodies and the lower bodies of horses. Two discrete centaur civilizations exist. The first, the Maruuk Centaur, date back to before the War of the Ancients and rule the Ohn'ahran Plains on the Dragon Isles, where they worship the wind god Ohn'ahra and hunt the wild game of the region. Although split into many different clans ruled by various khans, they share a single culture. The Maruuk's ancestors forged a pact with the green dragonflight, but were cut off from the rest of the world when the Dragon Isles were hidden after the Great Sundering.
+
+        Millennia later, a separate, more cruel and primitive centaur civilization was born on Kalimdor from the union of Zaetar and Theradras. These centaur roam the plains of Central Kalimdor (primarily Desolace and the Barrens) and are the mortal enemies of the tauren, whom they hunted for centuries until the arrival of the Horde. Although their clans have historically warred among themselves, Horde and Alliance efforts to unite the tribes against common foes have met with some success.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Clans",
+    subgroups = {
+        {
+            name = "Nokhud",
+            text = [=[
+                A clan that values brute strength over all else. They are the newest clan to rise to power, and the one that maintains the largest military force. Led by Balakar Khan, the Nokhud allied with the Primalists and turned against the rest of the Maruuk. Their capital is Nokhudon Hold in the western highlands
+            ]=],
+        },
+        {
+            name = "Ohn'ir",
+            text = [=[
+                A clan of mystics who hone a special connection to Ohn'ahra. Its members are initiated from the other clans and are spread throughout the plains, but they make their main home at the Ohn'iri Springs and other villages in the south. Led by Tigari Khan
+            ]=],
+        },
+        {
+            name = "Shikaar",
+            text = [=[
+                The strongest hunters of the Maruuk. Their camps are spread throughout the plains, mainly in the eastern Shikaar Highlands. Led by Sansok Khan
+            ]=],
+        },
+        {
+            name = "Teerai",
+            text = [=[
+                A clan that upholds the traditions of the Maruuk's ancestors and guides the other centaur according to their ways. They are led by the Khanam Matra (currently Khanam Matra Sarest), who serves as the cultural khan of all Maruuk. Their home is Teerakai in the southwestern plains
+            ]=],
+        },
+        {
+            name = "Aylaag",
+            text = [=[
+                A small clan of nomads who travel across the plains, regularly setting up and taking down camp wherever the wind guides them. Led by Hadari Khan
+            ]=],
+        },
+        {
+            name = "Kaighan",
+            text = [=[A small hostile clan found at the Kaighan Camp]=],
+        },
+        {
+            name = "Toghus",
+            text = [=[
+                Formerly one of the most powerful clans, until they were defeated and replaced by Jhakan Khan of Clan Nokhud
+            ]=],
+        },
+        {
+            name = "Ukhel",
+            text = [=[A clan of necromancers who have sided with the Nokhud]=],
+        },
+        {
+            name = "Galak",
+            text = [=[
+                Founded by Veng and currently led by khans Ablinh and Blizh. Found in the Thousand Needles and formerly Mulgore. They formerly inhabited Splithoof Crag and Camp E'thok in the Thousand Needles, but moved to the Splithoof Heights after the Cataclysm
+            ]=],
+        },
+        {
+            name = "Gelkis",
+            text = [=[
+                Founded by Gelk and currently led by Khan Shodo. Found in Gelkis Village in southwestern Desolace. They specialize in earth magic and were formerly mortal enemies of the Magram. They allied with the Kolkar and Magram to take back Shok'Thokar from the Burning Blade after the Cataclysm
+            ]=],
+        },
+        {
+            name = "Kolkar",
+            text = [=[
+                Founded by Kolk and currently led by Khan Leh'Prah. Native to Desolace, but have spread to the oases of the Northern Barrens. They also formerly had a foothold in the Kolkar Crag in Durotar. After the Cataclysm, the Magram took over the Kolkar Village and turned it into the Magram Territory, but Khan Leh'Prah and the other Kolkar subsequently united with the Magram and Gelkis to take back Shok'Thokar from the Burning Blade
+            ]=],
+        },
+        {
+            name = "Magram",
+            text = [=[
+                Founded by Magra and currently led by Khan Kammah. They formerly lived in the Magram Village (now Shok'Thokar) in southeastern Desolace and were mortal enemies of the Gelkis. Brutal and warlike, they were the only clan not loyal to Princess Theradras, and the Horde allied with them and their leader Warug to suppress the other tribes. After the Cataclysm, the Burning Blade pushed the Magram out of their lands, forcing them to take over the Kolkar's territory, but they later allied with the Kolkar and Gelkis to take back Shok'Thokar from the Burning Blade
+            ]=],
+        },
+        {
+            name = "Maraudine — Founded by Maraudos. Found",
+            location = "The Valley of Spears in Desolace, where they protect the entrance to Maraudon.",
+            zones = { "Valley of Spears", "Maraudon" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                Centaur are very large creatures, with a body resembling a horse's and with a humanoid's torso, arms, and head. Their equine lower bodies give them great speed that is unmatched upon the plains, while their burly humanoid torsos give them incredible physical strength.
+
+                Kalimdorian centaur are considered very ugly by other races and are notorious for their stench. Bony protrusions and growths mar their every visage. They commonly adorn themselves with body paint of henna and thick dried mud, signifying their social role, rank, or the clan they hail from. Many of their khans have large tusks on the sides of their mouths, and the women always wear veils covering the lower part of their face.
+
+                The centaur of the Ohn'ahran Plains have a wider variety in appearance, though some still resemble Kalimdorian centaur—though none of them have tusks. Their skin and hides range from relatively fair to dark brown, including shades of grey. All have short, pointed ears. They can generally be categorized into two phenotypes: some look somewhat more human- or elf-like with cleaner features, and some of them have a distinctly larger and heavier build, with shaggier fur and deeper voices. The smaller centaur most often have little or no body hair on their humanoid torsos, though they have full heads of hair, usually worn long, and males wear a variety of facial hair. Their equine bodies are close to the size of a natural hourse, though they stand taller than a mounted human. The larger centaur have a more pronounced dental arch and smaller, flatter noses, giving a somewhat orcish appearance. They are approximately the same size as Kalimdorian centaur and stand more than twice as tall as a human. The larger centaur notably also only have three fingers and a thumb, while the smaller ones have four fingers.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                The Maruuk centaur of the Ohn'ahran Plains are a society of hunters, nomads, and storytellers. They are a proud and territorial people who do not suffer insult lightly. They are organized into many individual clans, led by chieftains known as khans. Though each clan has its own strengths and weaknesses, they share a single culture and all consider themselves Maruuk. Clans rise and fall in power, and it is commonplace for clans to seize territory and power from their rivals by force, but they maintain relative peace among themselves and with the neighboring green dragonflight. Each season, clans large and small gather in the city of Maruukai for the Khural, a time of truce and discussion during which they share resources and stories. The Maruuk frequently trade with the tuskarr, with whom they share many values and hobbies. The Maruuk centaur are known far and wide for their drums, and they have been honing their drum-making skills for generations.
+
+                In contrast, the centaur of Kalimdor are nomadic marauders known for their brutality, savagery, and cruelty. According to Regthar Deathgate, most of them are "low, brutish creatures", and they cannot "focus their rage" as the orcs can. However, a few of them have the intelligence and vision required to lead. Centaur leadership relies on a core of disciplined warriors to keep the others in line and prevent them from killing each other out of jealousy, rage, and personal conflict. Their camps are often littered with important communications, but these can look more like barely-legible, angry scrawls than war plans. In battle, centaur tend to use simple tactics and attack their enemies head first. A great show of respect among centaur is smacking a fist on one's own chest. Like the centaur of the Ohn'ahran Plains, the horse-men of Kalimdor are organized into clans (or tribes) led by khans, but they are much more fractured than the Maruuk. Each clan has its own agenda, and the things they share are a hatred for their progenitors, a hatred for the tauren, and an all-consuming hatred for other centaur clans. The clans would be an unstoppable threat if united into a single force, but most of the time they instead bicker and war among themselves. Cliffwatcher Longhorn observed that "nothing could penetrate the pure hatred [the centaur] have... even of each other".
+
+                Centaur children are called "foals". They refer to other humanoid races as "two-foot" or "two-legs". Maruuk centaur wear horseshoes, and farriers are found in many of their settlements. The Maruuk have skilled weavers who make soft and elaborate rugs and quilts from argali wool and the vivid natural dyes found in the Ohn'ahran Plains.
+
+                Some Kalimdor centaur show fascination for advanced technology. When the goblin Salzhigh created a penguin squeak-toy, the centaur (who had never seen a penguin before) purchased them as idols and worshipped them at altars. Warug of the Magram clan considered target dummies and other gnomish inventions to be strange and entertaining.
+            ]=],
+        },
+        {
+            title = "Companions",
+            text = [=[
+                The Maruuk keep a variety of domesticated animals:
+                - Bakar serve as hunting companions and guard dogs. It is said that there are few bonds stronger than that of a Maruuk centaur and their bakar. It is a cause for celebration when one's bakar loses their baby teeth. The occasion has been commemorated for thousands of years by using the baby teeth to make jewelry, modern craftsmanship of which has become more intricate. All manner of bangles or circlets are made from these teeth. They are even used to make musical instruments, it is said the teeth have a lovely percussive quality when bunched together. Leather shoes, lined with fleece, are made for bakars to protect their bare paws from the cold.
+                - Ohuna, eagles descended from Ohn'ahra herself, serve as hunting companions. Their relationship to the centaur is transient and built on mutual respect: each spring, the ohuna choose a new centaur to hunt alongside, and each winter they return to their kin.
+                - Argali are domesticated for their milk and wool.
+                - Bruffalon are domesticated for their milk.
+                - Musken serve as beasts of burden that pull the clans' caravan wagons.
+                - Thunder lizards have in rare cases been known to bond with centaur and their close allies.
+
+                The Kalimdor clans use domesticated hyenas (often called "packhounds") as pets.
+            ]=],
+        },
+        {
+            title = "Cuisine",
+            text = [=[
+                The Maruuk mainly eat game meat from the various wildlife of the Ohn'ahran Plains. They also eat fish, cheese and milk from argali and bruffalon, and sweets like tarts, puddings, and sliced honey plum with chilled cream. Centaur prefer their meat and fish roasted to the point of being charred black and drenched in so much spice that it numbs the tongue. Even foals have plenty of spice on their food. That said, the centaur of Clan Teerai can also enjoy a hearty fish stew like their Iskaara tuskarr neighbors. Some, but not all, tuskarr dislike centaur cooking, arguing that it dishonors the fish and that eating blackened fish with so much spice is akin to "eating ash".
+
+                Kalimdor's centaur hunt for meat whenever they are not at war. Excess meat is crudely dried and stored to allow them to fight for longer between hunts. Unlike the Maruuk, they are also cannibals who cook and eat humanoids they capture. They consider orc meat to be tastier than tauren.
+            ]=],
+        },
+        {
+            title = "Maruuk",
+            text = [=[
+                The Maruuk worship the eagle spirit Ohn'ahra, the Windmother. She originally guided the Maruuk's ancestors to the Ohn'ahran Plains during the War of the Ancients, and has watched over them ever since. Foals with an innate connection to Ohn'ahra leave their clans to join the mystics of Clan Ohn'ir, who interpret her songs to advise the other centaur. Ohn'ahra does not speak in language but instead through the winds themselves, and the Ohn'ir are trained to feel her presence and interpret her messages. Windsong Rise is considered hallow ground for the Maruuk, being the place where their connection to the wind and Ohn'ahra is strongest. The Maruuk make a sharp distinction between "wind magic" and "storm magic". Storms are considered an affront to Ohn'ahra's gift and her most dire omen, and storm magic is therefore viewed as a sacrilege to her gift of winds.
+
+                The Maruuk believe that the spirits of dead centaur live with Ohn'ahra in the sky and run alongside her on the winds. When a mystic of Clan Ohn'ir dies, a sacred ohuna known as a Child of Ohn'ahra carries their spirit to Windsong Rise, were they may become one with the wind and sky. The ancestors always walk beside their living descendants, guiding and protecting them, to the point where the Khural is considered a gathering for not only the living Maruuk, but the dead as well. The Khural begins when Clan Teerai invite the ancestors to Maruukai by giving them an offering in the form of a meal. They intentionally overchar and overspice the food to ensure that the scent is strong enough to reach the spirits in the sky. They bury their most esteemed dead in underground chambers known as kurgans. They also practice cremation.
+
+                Maruuk tales are handed down through the generations through storytellers, a sacred role rooted in tradition. They tell these stories to pay respect to the ancestors and remind themselves of what's important.
+            ]=],
+        },
+        {
+            title = "Kalimdor",
+            text = [=[
+                Among Kalimdor's centaur, the females tend to use a dark, perverted form of shamanism, while magic use among males is quite rare. All Kalimdorian clans have practitioners of air magic, often called "stormers" or "windchasers". The Gelkis clan specializes in earth magic. The centaur view the tauren's traditions of shamanism and ties to nature as weak.
+
+                The centaur of Desolace consider the temple of Maraudon—the resting place of their father Zaetar—to be holy and protect it with their lives. It is used as a combination of ancient centaur burial grounds, as well as a primal temple dedicated to the elemental earth. Only spirits and the most sacred priests and priestesses are allowed to enter its halls. At least one centaur, Khan Shodo of the Gelkis, acknowledges the Earth Mother. The Galak of the Splithoof Heights worship an air elemental, Whrrrl.
+
+                The centaur claim that a white kodo is a harbinger of doom.
+            ]=],
+        },
+        {
+            title = "Marriage",
+            text = [=[
+                The Maruuk practice betrothal. There are various traditions associated with marriage, but different individuals and clans seem to hold different views of them. Elder Odgerel believes that it's irrelevant if partners love each other and that it is more important to keep to tradition, which involves giving sweets to a matchmaker who will find a partner for the bachelor, an exchange of offerings between families, and many other ceremonies. Matchmaker Osila believes that true compatibility between lovers comes from seeking guidance from one of the ancestors and asking them to bless the relationship. According to Ohn Arasara, tradition suggests that the centaur making the proposal should gift sweets to their intended partner's family. These sweets are then shared with the rest of the clan. Tradition also dictates that the proposer should receive a blessing from both their own and their intended partner's clan before they make their proposal.
+
+                There is no greater sign of intimacy and trust between Maruuk centaur than mutual grooming.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                Centaurs are half-man, half-horse creatures from Greek mythology, known for their wild and untamed nature.
+
+                The culture of Warcraft's centaur is loosely based on that of Eurasian steppe peoples, such as the Mongols and Huns. This is evident in their use of the title "khan", of architecture that resembles yurts, the design of their armor, and—arguably—their extensive use of archery and storm-based shamanism.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Dragon Isles",
+            -- Mentioned: ancient Kalimdor, War of the Ancients, Storykeeper Jaru#Quotes, Burning Legion, Azeroth, Maruuk
+            -- zones = { "" },
+            text = [=[
+                The earliest known centaur lived on ancient Kalimdor prior to the War of the Ancients. Their origin has not been explained.
+
+                When the Burning Legion invaded Azeroth, the ancient centaur clans fought and died until the hero Maruuk emerged and slaughtered the invaders. However, the other clan leaders feared Maruuk's strength and betrayed him, leading to him and his partner Teera rejecting the clans and setting out across Kalimdor in search of a new home. Many centaur were inspired by their honor and followed them, forming a new clan. Ohn'ahra, the Wild God of the Wind, guided the centaur on their journey until, after months of wandering, they reached what is now the Ohn'ahran Plains on the Dragon Isles. Maruuk died, and his people renamed themselves the Maruuk centaur in his honor.
+
+                The Ohn'ahran Plains were inhabited by gnolls when the centaur first arrived, they fought fiercely but the Maruuk managed to push the gnolls from the plains.
+
+                The Emerald Gardens bordering the plains were already inhabited as well, but by the green dragonflight, who were initially hostile toward their new neighbors and fought with the centaur over territory. Teera—who had taken up leadership of the Maruuk—met the dragons' leader Merithra in battle, but they soon realized that they were evenly matched and instead allied with each other against hostile proto-dragons that threatened both of their peoples. Teera and Merithra then made a pact, promising that the Maruuk and the dragons would stay out of each others' way but come to the aid of the other in times of need, a vow symbolized by the Horn of Drusahl. Afterward, the centaur hunted the plains while the dragons tended the gardens. The green dragons left the Isles after the Great Sundering, leaving the Maruuk to develop their culture in isolation.
+
+                It is presumed that the other centaur clans that refused to follow Maruuk to the Dragon Isles had perished.
+            ]=],
+        },
+        {
+            title = "Kalimdor",
+            -- Mentioned: Zaetar, Kalimdor, Wild God, Cenarius, Princess Theradras, Elemental Lord
+            -- zones = { "" },
+            text = [=[
+                Millennia after the Sundering, a separate centaur civilization arose on Kalimdor as a result of the relationship between Zaetar, son of the Wild God Cenarius, and Princess Theradras, daughter of the Elemental Lord Therazane. 1,100 years BDP, tauren shaman accidentally awakened Theradras from her slumber beneath the plains of Mashan'she in western Kalimdor. She immediately drained Mashan'she's life energies to restore her power, turning the region into a barren desert later called Desolace. Zaetar emerged from the Emerald Dream to investigate this immense loss of life, but when he encountered Theradras, he fell in love with her and became her mate. From their forbidden union, the centaur of Kalimdor were born. As such, the race has shared ancestry with other descendants of Cenarius and have been called the "cursed cousins" of dryads. The first of Zaetar and Theradras' children were Kolk, Gelk, Magra, Maraudos, and Veng, who became the first five khans. The Cloven Hoof artifact is said to come from the time of the centaur's creation.
+
+                Because of the unnaturalness of their parents' relationship, the centaur were born cursed, misshapen, and hateful. Upon seeing his children, Zaetar immediately realized his sin. He tried to connect with his offspring, but the centaur saw the disgust in their father's eyes. This drove them into a blind rage, and they lashed out and murdered him. A heartbroken Theradras harshly chastised them for their actions. Realizing that they had wounded their beloved mother, the centaur begged for forgiveness and promised to always revere their late father. Theradras entombed Zaetar's spirit in her lair, which the centaur named Maraudon and would forever treat as holy ground. The centaur quickly proliferated and spread out across Kalimdor, driving the tauren of Desolace from their homes and igniting a long and dark period of war between the two races. The centaur essentially had sole control of Desolace after the night elves left the region.
+            ]=],
+        },
+        {
+            title = "Rivalry with the tauren",
+            -- Mentioned: Third War, Tauren mythology, Mulgore, Barrens, Hatred of the Centaur, Annual 2015
+            -- zones = { "" },
+            text = [=[
+                For over a thousand years, the centaur and tauren were at war. Tauren mythology tells of how the centaur emerged like a plague from the "black lands of the west" and pushed the tauren out of their ancestral home of Mulgore, forcing them to forever roam the plains of the Barrens as nomads. The centaur ceaselessly terrorized central Kalimdor by raiding the settlements of other indigenous peoples, such as the quilboar. They hunted the tauren for sport and launched intermittent attacks on the latter race. This took a heavy toll on both sides, as the tauren made the centaur pay for every unprovoked attack. However, the tauren had no love for war and always opted to find a new home rather than throw their lives away whenever the horse-men appeared. As such, they lived in a constant state of upheaval, and a year of peace was always followed by a year of war.
+
+                By the Third War, the centaur were threatening to drive the tauren to extinction. The tauren were saved by the arrival of the orcish Horde, as the tauren chieftain Cairne Bloodhoof and his Bloodhoof tribe befriended the Horde's Warchief Thrall. Their two peoples joined forces and their combined power crashed down on the centaur warbands, sending the horse-men limping out of the Barrens in defeat. This allowed the tauren to permanently settle in Mulgore, ending their existence as nomads. Most of the centaur retreated to their homeland of Desolace. The Horde harshly punished any centaur who defied their borders, which kept them in check for several years with some exceptions: during the invasion of Durotar, the Kolkar clan enslaved an orc village in Dustwallow Marsh, while another group led by the khan Khiragg threatened the tauren in Mulgore and kidnapped Cairne's son Baine until he was rescued by Rexxar.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Princess Theradras, Durotar, Thwarting Kolkar Aggression, Barrens, Regthar Deathgate, Deathgate's Reinforcements
+            -- zones = { "" },
+            text = [=[
+                The respite created by the Horde's defeat of the centaur didn't last long. Princess Theradras, who loved the centaur, worried that the Horde's rise to power might eventually drive them to extinction. She acted to save her children by infusing them with her power, driving their warbands to storm out of Desolace and claim new territories. In Durotar, the Kolkar plotted to take over the orc lands. In the Barrens, new leaders rallied the disorganized Kolkar and turned them into a real threat against the Horde. Regthar Deathgate led Horde operations against them. In the Thousand Needles, the Galak increased their attacks on tauren caravans. Cliffwatcher Longhorn reported that they were more of an annoyance than a real threat, but that there were rumors of centaur clans uniting.
+
+                Thrall sent Horde adventurers to Desolace to handle the centaur threat. They quickly discovered that the centaur were slaughtering each other just as much as they were attacking outsiders. When they investigated further, they met Warug of the Magram clan, who told them of Theradras' recent actions and that Desolace had been corrupted. The Horde allied with the Magram—who held no loyalty to Theradras, unlike the other clans—and helped them suppress the other tribes in Desolace: the Kolkar, Gelkis, and Maraudine. The adventurers then entered Maraudon and defeated Theradras, ending the spreading corruption in Desolace and easing the centaur's violent bloodlust. This also freed the captive spirit of Zaetar, but he chose to remain in Maraudon since he believed that the centaur had need of their father, despite their crimes against him. With the Horde's blessing, Warug and the Magram became the rulers of the united centaur and led them to an age of tranquility. Yet none knew how long they would stay on the path of peace.
+
+                Separately, an exile called the Centaur Pariah wanted adventurers to help him craft an Amulet of Union, which would make him powerful enough to unite the centaur into one great tribe and reform them into being "as our ancestors wanted us to be".
+
+                At some point before the Cataclysm, a centaur warband attacked and burned down Camp Narache in Mulgore. The Earthen Ring rescued the camp's survivors and tried to put out the fire, but were forced to flee from the centaur after the elements refused to aid them. Soon after, the centaur were massacred by the rogue shaman Shotoa.
+            ]=],
+        },
+        {
+            title = "Bloodsworn",
+            -- Mentioned: Desolace, Cataclysm, powerful earth elemental, perfect ones, Aratas, Kolkar
+            -- zones = { "" },
+            text = [=[
+                In the wake of the Cataclysm, Maraudon saw the emergence of a powerful earth elemental who held Azeroth's mortal races responsible for the Cataclysm. He created a new, "pure" race of centaur called the perfect ones, free of the flaws of the "older breed", who would spread over the world and reclaim it from those who had "defiled" it. Their leader, the High Khan Aratas, united the Kolkar, Magram, Maraudine, Gelkis, and Galak tribes into a massive army in Desolace with the promise that he would usher in a new age in which the centaur would claim the lands that were rightfully theirs from the "mongrel" races and reign over Azeroth. The perfect ones discriminated against the older centaur by forbidding them from entering Maraudon and, in at least one case, trying to kill a member of the older breed who was deemed too weak to fit in Aratas' vision of a strong, "pure" race.
+
+                The centaur capitalized on the Cataclysm and began to attack Horde settlements all over Kalimdor, enslaving large numbers of orcs in the process, in order to keep the Horde distracted until Aratas could invade and destroy the Horde capitals of Thunder Bluff and Orgrimmar with slave-built siege weapons and the power of his elemental father. The Horde sent its newly-formed Garad'kra militia to counter the threat. They received help from the drifter Malgar and from the centaur outcast Dorthar, who informed them of Aratas' plans. Together they attacked Maraudon, defeated the perfect ones, and killed Aratas and his father, giving the Horde enough time to move their forces into position and break up the centaur army. Dorthar subsequently became the first centaur to join the Horde.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Leh'Prah, Kammah, Shok'Thokar, Northern Barrens, Warchief's Command: Northern Barrens!, Kolkar Leaders
+            -- zones = { "" },
+            text = [=[
+                After the Cataclysm, the Kolkar continued to encroach on the Horde in the Northern Barrens. In the Thousand Needles, the Galak centaur survived the flooding of the region by moving to the Splithoof Heights, which happened to be rich in oil. The inhabitants of Fizzle & Pozzik's Speedbarge tried to trick the Galak into giving them pumping rights, then resorted to taking the oil and land by force after negotiations failed.
+
+                In Desolace, the Burning Blade cult and their demon masters pushed the Magram clan out of their home and renamed it Shok'Thokar. The Magram, in turn, defeated the Kolkar clan and took over their lands. The Kolkar leader Khan Leh'Prah escaped to Karnum's Glade to ask for help from adventurers. Leh'Prah had seen visions of the future and believed that centaur lands would be corrupted forever if the Burning Blade weren't stopped. Through shows of force, adventurers convinced Khan Kammah of the Magram and Khan Shodo of the Gelkis to join forces with Leh'Prah and the Kolkar against their common enemy. Together, the three clans attacked the Burning Blade at Shok'Thokar, and the three khans killed the pit lord Agogridon to win the day. Leh'Prah, Kammah, Shodo, and their clans then took up residence in the reclaimed Shok'Thokar as united "sons of Cenarion".
+
+                After the Argus Campaign, Magni Bronzebeard traveled to Desolace to warn the centaur about the world-soul's distress and the emergence of Azerite.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Maruuk Centaur, Ohn'ahran Plains, Dragon Isles, Maruuk, Great Sundering, dragonflight
+            -- zones = { "" },
+            text = [=[
+                After the Dragon Isles reawakened, the Maruuk centaur of the Ohn'ahran Plains—who had been isolated since the Great Sundering—became embroiled in the conflict between the dragonflights and the Primalists. Shortly after the green dragonflight and their leader Merithra returned to their Emerald Gardens, Primalists led by Koroleth attacked the area in an attempt to reach the dragons' portal to the Emerald Dream. The dragons repelled them, and the Primalists resorted to recruiting the help of the centaur of Clan Nokhud and introducing them and their power-hungry khan, Balakar, to forbidden storm magic. The Primalists tried to recruit at least Clan Shikaar as well, but this was unsuccessful.
+
+                Adventurers traveled to the Ohn'ahran Plains and established diplomacy with the centaur so that they could cross their lands, reach the Emerald Gardens, and help Merithra and her flight empower the Emerald Oathstone. They befriended the Clan Shikaar and accompanied them to Maruukai for the Khural gathering, where the clans planned to discuss the dragons' return. The green flight itself sent an emissary, Gemisath, to the Khural to ask Khanam Matra Sarest to uphold her ancestor Teera's pact with the dragons by providing military aid against the Primalists. Sarest agreed to do so, but the gathering was disrupted by Balakar Khan and the Nokhud, who revealed their alliance with the Primalists, killed Gemisath, and launched an attack on Maruukai, starting off a war between them and the other clans. This was unlike any conflict the Maruuk had seen for generations. While Clan Ukhel and Clan Kaighan sided with Balakar, the other clans sided with Khanam Matra Sarest.
+
+                While Balakar marshaled his army to conquer the entirety of the Ohn'ahran Plains, Sarest planned to blow the Horn of Drusahl to answer the green dragons' call for an alliance. However, with the Nokhud's aid, the Primalists were able to capture Ohn'ahra herself. With Ohn'ahra as their captive, the Primalist and Nokhud were able to blow the horn in order to lure the green dragonflight into a trap. However they failed in their objective in killing Merithra and the other centaur were able to prove they had no part in Clan Nokhud's betrayal. Rallying together the green dragonflight and the centaur were able to thwart the Primalists and kill their leader, Koroleth.
+
+                With Koroleth's death, Balakar retreated to his stronghold with the captive Ohn'ahra, even as he had his raiders storm across the plains to wreak havoc, with the remaining Primalists in the region aiding him in his endeavors, and Clan Ukhel (one of the only centaur clans to have sided with him) using their necromantic magics to resurrect their ancestors Maruuk and Teera to serve as tools of war against their enemies. However as the centaur clashed against one another on the field, adventures struck out against Balakar's allies, defeating the Primalists, soothing the angered ancestors (who had swiftly killed the necromancer responsible for their rebirth), and ultimately invaded the stronghold, killing Balakar and freeing Ohn'ahra.
+            ]=],
+        },
+    },
+})
+-- === END: centaur ===
+
+-- === ENTRY: cook_o_tron ===
+-- generated: 6f7878cc8638
+NS.RegisterSpecies("cook_o_tron", {
+    kind = "species",
+    title = "Cook-o-tron",
+    subtitle = "Species",
+    source = "Cook-o-tron",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cook-o-tron" },
+    facts = {},
+    summary = [=[Cook-o-trons are small robotic stoves that serve as a cooking station and as a companion to some.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Companions",
+            text = [=[- Pierre]=],
+        },
+    },
+})
+-- === END: cook_o_tron ===
+
+-- === ENTRY: clockwork_robot ===
+-- generated: 19efaff5c31b
+NS.RegisterSpecies("clockwork_robot", {
+    kind = "species",
+    title = "Clockwork robot",
+    subtitle = "Species",
+    source = "Clockwork robot",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "clockwork robot" },
+    facts = {},
+    summary = [=[Clockwork robots are mechanical clockwork creatures found in a few areas of Northrend.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: clockwork_robot ===

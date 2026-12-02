@@ -392,8 +392,554 @@
       "mobsAdded": 151,
       "mobsExisting": 2,
       "speciesAdded": 6
+    },
+    "Abyssal Depths mobs": {
+      "completedAt": "2026-12-02T20:20:41.385Z",
+      "targetFile": "AbyssalDepths.lua",
+      "mobsAdded": 56,
+      "mobsExisting": 0,
+      "speciesAdded": 6
+    },
+    "Alterac Valley mobs": {
+      "completedAt": "2026-12-02T20:20:43.485Z",
+      "targetFile": "AlteracValley.lua",
+      "mobsAdded": 25,
+      "mobsExisting": 1,
+      "speciesAdded": 4
+    },
+    "Arathi Highlands mobs": {
+      "completedAt": "2026-12-02T20:20:50.275Z",
+      "targetFile": "ArathiHighlands.lua",
+      "mobsAdded": 131,
+      "mobsExisting": 6,
+      "speciesAdded": 7
+    },
+    "Badlands mobs": {
+      "completedAt": "2026-12-02T20:20:54.039Z",
+      "targetFile": "Badlands.lua",
+      "mobsAdded": 68,
+      "mobsExisting": 1,
+      "speciesAdded": 10
+    },
+    "Blackrock Mountain mobs": {
+      "completedAt": "2026-12-02T20:20:55.282Z",
+      "targetFile": "BlackrockMountain.lua",
+      "mobsAdded": 10,
+      "mobsExisting": 1,
+      "speciesAdded": 1
+    },
+    "Blasted Lands mobs": {
+      "completedAt": "2026-12-02T20:21:01.185Z",
+      "targetFile": "BlastedLands.lua",
+      "mobsAdded": 122,
+      "mobsExisting": 4,
+      "speciesAdded": 4
+    },
+    "Burning Steppes mobs": {
+      "completedAt": "2026-12-02T20:21:05.397Z",
+      "targetFile": "BurningSteppes.lua",
+      "mobsAdded": 76,
+      "mobsExisting": 1,
+      "speciesAdded": 3
+    },
+    "Cape of Stranglethorn mobs": {
+      "completedAt": "2026-12-02T20:21:09.753Z",
+      "targetFile": "CapeOfStranglethorn.lua",
+      "mobsAdded": 82,
+      "mobsExisting": 5,
+      "speciesAdded": 5
+    },
+    "Deadwind Pass mobs": {
+      "completedAt": "2026-12-02T20:21:12.528Z",
+      "targetFile": "DeadwindPass.lua",
+      "mobsAdded": 52,
+      "mobsExisting": 2,
+      "speciesAdded": 2
+    },
+    "Deeprun Tram mobs": {
+      "completedAt": "2026-12-02T20:21:13.500Z",
+      "targetFile": "DeeprunTram.lua",
+      "mobsAdded": 2,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Dun Morogh mobs": {
+      "completedAt": "2026-12-02T20:21:17.977Z",
+      "targetFile": "DunMorogh.lua",
+      "mobsAdded": 79,
+      "mobsExisting": 6,
+      "speciesAdded": 6
+    },
+    "Duskwood mobs": {
+      "completedAt": "2026-12-02T20:21:22.796Z",
+      "targetFile": "Duskwood.lua",
+      "mobsAdded": 79,
+      "mobsExisting": 8,
+      "speciesAdded": 1
+    },
+    "Eastern Plaguelands mobs": {
+      "completedAt": "2026-12-02T20:21:29.382Z",
+      "targetFile": "EasternPlaguelands.lua",
+      "mobsAdded": 129,
+      "mobsExisting": 4,
+      "speciesAdded": 8
+    },
+    "Elwynn Forest mobs": {
+      "completedAt": "2026-12-02T20:21:34.055Z",
+      "targetFile": "ElwynnForest.lua",
+      "mobsAdded": 78,
+      "mobsExisting": 11,
+      "speciesAdded": 2
+    },
+    "Eversong Woods mobs": {
+      "completedAt": "2026-12-02T20:21:44.410Z",
+      "targetFile": "EversongWoods.lua",
+      "mobsAdded": 228,
+      "mobsExisting": 2,
+      "speciesAdded": 26
+    },
+    "Founder's Point mobs": {
+      "completedAt": "2026-12-02T20:21:46.405Z",
+      "targetFile": "FoundersPoint.lua",
+      "mobsAdded": 26,
+      "mobsExisting": 0,
+      "speciesAdded": 5
+    },
+    "Ghostlands mobs": {
+      "completedAt": "2026-12-02T20:21:50.285Z",
+      "targetFile": "Ghostlands.lua",
+      "mobsAdded": 75,
+      "mobsExisting": 7,
+      "speciesAdded": 0
+    },
+    "Gilneas mobs": {
+      "completedAt": "2026-12-02T20:21:53.701Z",
+      "targetFile": "Gilneas.lua",
+      "mobsAdded": 53,
+      "mobsExisting": 7,
+      "speciesAdded": 3
+    },
+    "Gilneas City mobs": {
+      "completedAt": "2026-12-02T20:21:55.339Z",
+      "targetFile": "GilneasCity.lua",
+      "mobsAdded": 16,
+      "mobsExisting": 8,
+      "speciesAdded": 0
+    },
+    "Hillsbrad Foothills mobs": {
+      "completedAt": "2026-12-02T20:22:00.300Z",
+      "targetFile": "HillsbradFoothills.lua",
+      "mobsAdded": 88,
+      "mobsExisting": 13,
+      "speciesAdded": 4
+    },
+    "Hinterlands mobs": {
+      "completedAt": "2026-12-02T20:22:04.306Z",
+      "targetFile": "Hinterlands.lua",
+      "mobsAdded": 57,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Ironforge mobs": {
+      "completedAt": "2026-12-02T20:22:05.210Z",
+      "targetFile": "Ironforge.lua",
+      "mobsAdded": 3,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Isle of Quel'Danas mobs": {
+      "completedAt": "2026-12-02T20:22:08.071Z",
+      "targetFile": "IsleOfQuelDanas.lua",
+      "mobsAdded": 50,
+      "mobsExisting": 4,
+      "speciesAdded": 7
+    },
+    "Kelp'thar Forest mobs": {
+      "completedAt": "2026-12-02T20:22:09.841Z",
+      "targetFile": "KelptharForest.lua",
+      "mobsAdded": 33,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Loch Modan mobs": {
+      "completedAt": "2026-12-02T20:22:13.303Z",
+      "targetFile": "LochModan.lua",
+      "mobsAdded": 64,
+      "mobsExisting": 7,
+      "speciesAdded": 2
+    },
+    "Northern Stranglethorn mobs": {
+      "completedAt": "2026-12-02T20:22:18.807Z",
+      "targetFile": "NorthernStranglethorn.lua",
+      "mobsAdded": 117,
+      "mobsExisting": 11,
+      "speciesAdded": 0
+    },
+    "Plaguelands: The Scarlet Enclave mobs": {
+      "completedAt": "2026-12-02T20:22:21.380Z",
+      "targetFile": "PlaguelandsTheScarletEnclave.lua",
+      "mobsAdded": 38,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Redridge Mountains mobs": {
+      "completedAt": "2026-12-02T20:22:25.519Z",
+      "targetFile": "RedridgeMountains.lua",
+      "mobsAdded": 83,
+      "mobsExisting": 7,
+      "speciesAdded": 3
+    },
+    "Ruins of Gilneas mobs": {
+      "completedAt": "2026-12-02T20:22:27.830Z",
+      "targetFile": "RuinsOfGilneas.lua",
+      "mobsAdded": 35,
+      "mobsExisting": 8,
+      "speciesAdded": 0
+    },
+    "Ruins of Lordaeron mobs": {
+      "completedAt": "2026-12-02T20:22:29.374Z",
+      "targetFile": "RuinsOfLordaeron.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Searing Gorge mobs": {
+      "completedAt": "2026-12-02T20:22:32.823Z",
+      "targetFile": "SearingGorge.lua",
+      "mobsAdded": 58,
+      "mobsExisting": 2,
+      "speciesAdded": 3
+    },
+    "Shimmering Expanse mobs": {
+      "completedAt": "2026-12-02T20:22:36.851Z",
+      "targetFile": "ShimmeringExpanse.lua",
+      "mobsAdded": 77,
+      "mobsExisting": 5,
+      "speciesAdded": 1
+    },
+    "Silvermoon City mobs": {
+      "completedAt": "2026-12-02T20:22:37.793Z",
+      "targetFile": "SilvermoonCity.lua",
+      "mobsAdded": 13,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Silverpine Forest mobs": {
+      "completedAt": "2026-12-02T20:22:42.446Z",
+      "targetFile": "SilverpineForest.lua",
+      "mobsAdded": 79,
+      "mobsExisting": 11,
+      "speciesAdded": 0
+    },
+    "Stormwind City mobs": {
+      "completedAt": "2026-12-02T20:22:45.083Z",
+      "targetFile": "StormwindCity.lua",
+      "mobsAdded": 29,
+      "mobsExisting": 12,
+      "speciesAdded": 2
+    },
+    "Stranglethorn Vale mobs": {
+      "completedAt": "2026-12-02T20:22:46.001Z",
+      "targetFile": "StranglethornVale.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Swamp of Sorrows mobs": {
+      "completedAt": "2026-12-02T20:22:49.304Z",
+      "targetFile": "SwampOfSorrows.lua",
+      "mobsAdded": 49,
+      "mobsExisting": 8,
+      "speciesAdded": 1
+    },
+    "Tirisfal Glades mobs": {
+      "completedAt": "2026-12-02T20:22:55.639Z",
+      "targetFile": "TirisfalGlades.lua",
+      "mobsAdded": 122,
+      "mobsExisting": 8,
+      "speciesAdded": 1
+    },
+    "Tol Barad mobs": {
+      "completedAt": "2026-12-02T20:22:57.276Z",
+      "targetFile": "TolBarad.lua",
+      "mobsAdded": 19,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Tol Barad Peninsula mobs": {
+      "completedAt": "2026-12-02T20:22:59.276Z",
+      "targetFile": "TolBaradPeninsula.lua",
+      "mobsAdded": 37,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Twilight Highlands mobs": {
+      "completedAt": "2026-12-02T20:23:05.573Z",
+      "targetFile": "TwilightHighlands.lua",
+      "mobsAdded": 137,
+      "mobsExisting": 4,
+      "speciesAdded": 5
+    },
+    "Undercity mobs": {
+      "completedAt": "2026-12-02T20:23:06.735Z",
+      "targetFile": "Undercity.lua",
+      "mobsAdded": 3,
+      "mobsExisting": 4,
+      "speciesAdded": 1
+    },
+    "Western Plaguelands mobs": {
+      "completedAt": "2026-12-02T20:23:10.712Z",
+      "targetFile": "WesternPlaguelands.lua",
+      "mobsAdded": 76,
+      "mobsExisting": 6,
+      "speciesAdded": 2
+    },
+    "Westfall mobs": {
+      "completedAt": "2026-12-02T20:23:13.834Z",
+      "targetFile": "Westfall.lua",
+      "mobsAdded": 58,
+      "mobsExisting": 9,
+      "speciesAdded": 0
+    },
+    "Wetlands mobs": {
+      "completedAt": "2026-12-02T20:23:18.546Z",
+      "targetFile": "Wetlands.lua",
+      "mobsAdded": 77,
+      "mobsExisting": 11,
+      "speciesAdded": 2
+    },
+    "Alterac Mountains mobs": {
+      "completedAt": "2026-12-02T20:23:20.473Z",
+      "targetFile": "HillsbradFoothills.lua",
+      "mobsAdded": 21,
+      "mobsExisting": 7,
+      "speciesAdded": 1
+    },
+    "Battle for Stromgarde mobs": {
+      "completedAt": "2026-12-02T20:23:26.129Z",
+      "targetFile": "ArathiHighlands.lua",
+      "mobsAdded": 109,
+      "mobsExisting": 27,
+      "speciesAdded": 5
+    },
+    "Baradin Hold mobs": {
+      "completedAt": "2026-12-02T20:23:27.048Z",
+      "targetFile": "BaradinHold.lua",
+      "mobsAdded": 6,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Bastion of Twilight mobs": {
+      "completedAt": "2026-12-02T20:23:29.639Z",
+      "targetFile": "BastionOfTwilight.lua",
+      "mobsAdded": 43,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Blackrock Caverns mobs": {
+      "completedAt": "2026-12-02T20:23:31.516Z",
+      "targetFile": "BlackrockCaverns.lua",
+      "mobsAdded": 25,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Blackrock Depths mobs": {
+      "completedAt": "2026-12-02T20:23:36.499Z",
+      "targetFile": "BlackrockDepths.lua",
+      "mobsAdded": 112,
+      "mobsExisting": 1,
+      "speciesAdded": 5
+    },
+    "Blackrock Depths (pet battle) mobs": {
+      "completedAt": "2026-12-02T20:23:37.431Z",
+      "targetFile": "BlackrockDepthsPetBattle.lua",
+      "mobsAdded": 2,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Blackrock Depths (raid) mobs": {
+      "completedAt": "2026-12-02T20:23:40.723Z",
+      "targetFile": "BlackrockDepthsRaid.lua",
+      "mobsAdded": 70,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Blackwing Descent mobs": {
+      "completedAt": "2026-12-02T20:23:43.332Z",
+      "targetFile": "BlackwingDescent.lua",
+      "mobsAdded": 43,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Blackwing Lair mobs": {
+      "completedAt": "2026-12-02T20:23:46.007Z",
+      "targetFile": "BlackwingLair.lua",
+      "mobsAdded": 36,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Deadmines mobs": {
+      "completedAt": "2026-12-02T20:23:48.764Z",
+      "targetFile": "Deadmines.lua",
+      "mobsAdded": 54,
+      "mobsExisting": 2,
+      "speciesAdded": 2
+    },
+    "Gnomeregan mobs": {
+      "completedAt": "2026-12-02T20:23:51.342Z",
+      "targetFile": "Gnomeregan.lua",
+      "mobsAdded": 37,
+      "mobsExisting": 1,
+      "speciesAdded": 3
+    },
+    "Lower Blackrock Spire mobs": {
+      "completedAt": "2026-12-02T20:23:54.432Z",
+      "targetFile": "LowerBlackrockSpire.lua",
+      "mobsAdded": 59,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Molten Core mobs": {
+      "completedAt": "2026-12-02T20:23:56.804Z",
+      "targetFile": "MoltenCore.lua",
+      "mobsAdded": 30,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Return to Karazhan mobs": {
+      "completedAt": "2026-12-02T20:24:01.027Z",
+      "targetFile": "ReturnToKarazhan.lua",
+      "mobsAdded": 69,
+      "mobsExisting": 20,
+      "speciesAdded": 4
+    },
+    "Scarlet Halls mobs": {
+      "completedAt": "2026-12-02T20:24:02.730Z",
+      "targetFile": "ScarletHalls.lua",
+      "mobsAdded": 28,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Scarlet Monastery mobs": {
+      "completedAt": "2026-12-02T20:24:05.220Z",
+      "targetFile": "ScarletMonastery.lua",
+      "mobsAdded": 54,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Scholomance mobs": {
+      "completedAt": "2026-12-02T20:24:08.581Z",
+      "targetFile": "Scholomance.lua",
+      "mobsAdded": 57,
+      "mobsExisting": 3,
+      "speciesAdded": 1
+    },
+    "Shadowfang Keep mobs": {
+      "completedAt": "2026-12-02T20:24:10.582Z",
+      "targetFile": "ShadowfangKeep.lua",
+      "mobsAdded": 37,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Southshore vs Tarren Mill mobs": {
+      "completedAt": "2026-12-02T20:24:11.468Z",
+      "targetFile": "SouthshoreVsTarrenMill.lua",
+      "mobsAdded": 1,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Stormwind Stockade mobs": {
+      "completedAt": "2026-12-02T20:24:12.478Z",
+      "targetFile": "StormwindStockade.lua",
+      "mobsAdded": 19,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Stratholme mobs": {
+      "completedAt": "2026-12-02T20:24:13.386Z",
+      "targetFile": "Stratholme.lua",
+      "mobsAdded": 1,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Stratholme Main Gate mobs": {
+      "completedAt": "2026-12-02T20:24:15.257Z",
+      "targetFile": "StratholmeMainGate.lua",
+      "mobsAdded": 40,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Stratholme Service Entrance mobs": {
+      "completedAt": "2026-12-02T20:24:17.849Z",
+      "targetFile": "StratholmeServiceEntrance.lua",
+      "mobsAdded": 38,
+      "mobsExisting": 7,
+      "speciesAdded": 2
+    },
+    "Sunwell Plateau mobs": {
+      "completedAt": "2026-12-02T20:24:20.463Z",
+      "targetFile": "SunwellPlateau.lua",
+      "mobsAdded": 47,
+      "mobsExisting": 1,
+      "speciesAdded": 2
+    },
+    "Tainted Scar mobs": {
+      "completedAt": "2026-12-02T20:24:21.363Z",
+      "targetFile": "TaintedScar.lua",
+      "mobsAdded": 1,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Temple of Atal'Hakkar mobs": {
+      "completedAt": "2026-12-02T20:24:23.867Z",
+      "targetFile": "TempleOfAtalHakkar.lua",
+      "mobsAdded": 24,
+      "mobsExisting": 5,
+      "speciesAdded": 1
+    },
+    "Throne of the Tides mobs": {
+      "completedAt": "2026-12-02T20:24:25.758Z",
+      "targetFile": "ThroneOfTheTides.lua",
+      "mobsAdded": 37,
+      "mobsExisting": 1,
+      "speciesAdded": 1
+    },
+    "Uldaman mobs": {
+      "completedAt": "2026-12-02T20:24:28.517Z",
+      "targetFile": "Uldaman.lua",
+      "mobsAdded": 40,
+      "mobsExisting": 4,
+      "speciesAdded": 3
+    },
+    "Uldaman: Legacy of Tyr mobs": {
+      "completedAt": "2026-12-02T20:24:30.523Z",
+      "targetFile": "UldamanLegacyOfTyr.lua",
+      "mobsAdded": 25,
+      "mobsExisting": 1,
+      "speciesAdded": 3
+    },
+    "Upper Blackrock Spire mobs": {
+      "completedAt": "2026-12-02T20:24:32.307Z",
+      "targetFile": "UpperBlackrockSpire.lua",
+      "mobsAdded": 37,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Vision of Stormwind mobs": {
+      "completedAt": "2026-12-02T20:24:35.620Z",
+      "targetFile": "VisionOfStormwind.lua",
+      "mobsAdded": 67,
+      "mobsExisting": 0,
+      "speciesAdded": 4
+    },
+    "Zul'Gurub mobs": {
+      "completedAt": "2026-12-02T20:24:38.930Z",
+      "targetFile": "ZulGurub.lua",
+      "mobsAdded": 63,
+      "mobsExisting": 0,
+      "speciesAdded": 1
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-02T20:09:48.132Z"
+  "updatedAt": "2026-12-02T20:24:38.930Z"
 }

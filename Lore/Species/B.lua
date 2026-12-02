@@ -119,12 +119,13 @@ NS.RegisterSpecies("basilisk", {
 -- === END: basilisk ===
 
 -- === ENTRY: bat ===
--- generated: 0b9a4def5d0f
+-- generated: 1bb218988885
 NS.RegisterSpecies("bat", {
     kind = "species",
     title = "Bat",
     subtitle = "Species",
     source = "Bat",
+    aliases = { "vampire_bat" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "bat" },
     facts = {},
@@ -199,13 +200,13 @@ NS.RegisterSpecies("beetle", {
 -- === END: beetle ===
 
 -- === ENTRY: black_dragon ===
--- generated: ea5bd87de85b
+-- generated: 6fd402eb37a4
 NS.RegisterSpecies("black_dragon", {
     kind = "species",
     title = "Black dragon",
     subtitle = "Species",
     source = "Black dragon",
-    aliases = { "black_whelp" },
+    aliases = { "black_whelp", "black_drake", "black_wyrm" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "black dragon" },
     facts = {},
@@ -1268,12 +1269,13 @@ NS.RegisterSpecies("bloodworm", {
 -- === END: bloodworm ===
 
 -- === ENTRY: bear ===
--- generated: 9b92e5ca6c26
+-- generated: fd7f080e68da
 NS.RegisterSpecies("bear", {
     kind = "species",
     title = "Bear",
     subtitle = "Species",
     source = "Bear",
+    aliases = { "black_bear", "plagued_bear", "gray_bear", "grizzly_bear", "brown_bear" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "bear" },
     facts = {},
@@ -1661,3 +1663,300 @@ NS.RegisterSpecies("blood_orb", {
     },
 })
 -- === END: blood_orb ===
+
+-- === ENTRY: bound_elemental ===
+-- generated: 0b0cd2e85d3e
+NS.RegisterSpecies("bound_elemental", {
+    kind = "species",
+    title = "Bound elemental",
+    subtitle = "Species",
+    source = "Bound elemental",
+    aliases = { "bound_water_elemental", "bound_fire_elemental", "bound_earth_elemental", "bound_air_elemental" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bound elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Leader", "Elemental Lords" },
+        { "Faction", "Elemental Lords, Independent, Formerly:, Twilight's Hammer" },
+    },
+    summary = [=[
+        Bound elementals are elementals restrained through magical means. The Twilight's Hammer notably used elementium to bind their elementals. Freeing one makes them an "unbound elemental".
+
+        Amongst the rudest of the Twilight's Hammer's corrupting activities was binding the elements of small streams and brooks.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bound air elemental",
+        },
+        {
+            name = "Bound earth elemental",
+        },
+        {
+            name = "Bound fire elemental",
+        },
+        {
+            name = "Bound water elemental",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Designing",
+            text = [=[
+                World of Warcraft Art Director Chris Robinson explained that during the development of Cataclysm, the art team was sick of seeing the old elemental models in the game, so they wanted people to look at new content. Throughout the process, they also started working with the Twilight's Hammer art heavily keyed into the Elementium vibe. Since the Twilight's Hammer needed to subjugate elementals, the art team wanted to integrate the elementium vibe to the new look of the elementals. The solution was that the Twilight's Hammer literally caged them in a physical elementium structure around the elementals to control them, meaning that all the different new elemental models got the same cage holding them.
+
+                The purpose of the cages comes up in quests like Twilight Extermination, Mercy for the Bound, and Unbinding, but not all elementals that use these models are enslaved by the Twilight's Hammer.
+            ]=],
+        },
+    },
+})
+-- === END: bound_elemental ===
+
+-- === ENTRY: boar ===
+-- generated: d0f1c6d78fc6
+NS.RegisterSpecies("boar", {
+    kind = "species",
+    title = "Boar",
+    subtitle = "Species",
+    source = "Boar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "boar" },
+    facts = {},
+    summary = [=[
+        Boars (aka wild boars) are a common, usually furry, cloven-hoofed, four-legged beast that is the wild ancestor of the domesticated pig. They can be found across Azeroth, Outland and alternate Draenor.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Generally omnivorous, they start at around two feet high and two feet wide and get larger from there.
+
+                Boars are revered within quilboar culture, and particularly large and tenacious ones are seen as a favor from Agamaggan.
+
+                Boar meat, snouts, kidneys and livers are all suitable for consumption. Boar meat is the staple diet of the orcs.
+
+                In the Blasted Lands, there are two types of boars - the ash-mane and the helboar. The stamina of these beasts renders them nearly immune to harm, as the other animals find them too difficult to kill and consequently, not worth the effort.
+
+                The great greytusks shed their tusks once a year and are extremely shy until they grow back.
+
+                Frostboars subsist on a diet almost entirely of frozen berries, though they find slow adventurers equally tasty. As part of the rite of passage into adulthood, a Frostwolf orc must slay a frostboar and carve their family genealogy as far back as will fit on the creature's largest tusk. Family history and tradition are of great importance to the Frostwolf clan, so the largest frostboars are hunted each season to preserve clan lineage.
+            ]=],
+        },
+        {
+            title = "Subtypes",
+            text = [=[
+                - Helboar, fel-corrupted boars.
+                - Pig, a breed of domesticated boars.
+                - Quilbeast, a breed of quilled boars.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Boars are tameable by hunters as part of the Boar pet family.]=],
+        },
+    },
+})
+-- === END: boar ===
+
+-- === ENTRY: banner ===
+-- generated: 33b9868f4056
+NS.RegisterSpecies("banner", {
+    kind = "species",
+    title = "Banner",
+    subtitle = "Species",
+    source = "Banner",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "banner" },
+    facts = {},
+    summary = [=[
+        A banner is a flag or object bearing a symbol, logo, slogan or other message. It can be attached to a stationery structure or a vehicle, or be carried by a bannerman. Blademasters are notable flagbearers. Banner items can usually be planted in the ground.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: banner ===
+
+-- === ENTRY: butterfly ===
+-- generated: 47104723a45a
+NS.RegisterSpecies("butterfly", {
+    kind = "species",
+    title = "Butterfly",
+    subtitle = "Species",
+    source = "Butterfly",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "butterfly" },
+    facts = {},
+    summary = [=[
+        Butterflies are insects with delicate, vibrantly colored wings. Glimmerflies are butterfly-like creatures found in the realm of Bastion inside the Shadowlands.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Butterflies are tameable by hunters as part of the Moth pet family.]=],
+        },
+    },
+})
+-- === END: butterfly ===
+
+-- === ENTRY: badger ===
+-- generated: e93225e43d33
+NS.RegisterSpecies("badger", {
+    kind = "species",
+    title = "Badger",
+    subtitle = "Species",
+    source = "Badger",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "badger" },
+    facts = {},
+    summary = [=[
+        Badgers are sturdy, short-legged, nocturnal mammals similar to wolverines found in Azeroth and the Emerald Dream.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: badger ===
+
+-- === ENTRY: blue_dragon ===
+-- generated: ecfdfeaeaace
+NS.RegisterSpecies("blue_dragon", {
+    kind = "species",
+    title = "Blue dragon",
+    subtitle = "Species",
+    source = "Blue dragon",
+    aliases = { "blue_drake", "blue_whelp" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "blue dragon" },
+    facts = {},
+    summary = [=[
+        Blue dragons are dragons that have blue-white scales and can breathe frost or arcane magic. During the ordering of Azeroth, the titan Norgannon blessed Malygos and his flight with power over the arcane and the duty of ensuring it would never be abused. Along with his prime consort Sindragosa, Malygos ruled over his brood until the War of the Ancients, when the crazed Deathwing used the Demon Soul to wipe out the majority of the flight, leaving only Malygos both weakened and depressed with precious few eggs left. The flight then slowly but surely recovered over the millennia.
+
+        When Malygos recovered his sanity, he was appalled at what he saw as the overuse of magic in the world. Rallying his flight and all the mages supporting his cause, he began the Nexus War, seeking to subjugate or wipe out all magic usage on Azeroth. After the death of Malygos, the flight debated for a new leader, which ultimately narrowed between Malygos' son, Arygos, and Kalecgos. Chosen by his kind and empowered by the Embrace, Kalecgos became the new Steward of Magic among the Dragon Aspects. Following the Cataclysm and the destruction of Deathwing, the blue dragons were left in a state of disarray. More and more left their home at the Nexus daily, until finally Kalecgos declared the flight disbanded and all blue dragons free to follow their own individual desires.
+
+        Several years later, during the awakening of the Dragon Isles, Kalecgos realized his error and pledged himself to reunite his flight. He set out with the aid of his allies to bring the various blue dragons of the world back together, aided primarily by Senegos, Stellagosa, and the simulacrum of Sindragosa. This led to a resurgence of blue dragons in the world, reunited as a family once more.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Life cycle and appearance",
+            text = [=[
+                Blue dragons, as with all other dragons, go through various life stages before they are fully grown. These stages are divided into whelps, drakes and dragons. Whelps are the children of their kind, while drakes are adolescents and young adults. The oldest of their kind become dragons, though they appear to still grow in some capacity as far older dragons are usually larger than their younger kindred. Traditional dragons look largely the same, akin to an immense lizard with four legs and wings sprouting along their spine. In their youthful stages, whelps seem to exclusively travel by way of flight, with older dragons flying or walking depending on their whims. The wyrm denotation usually signifies a mature dragon more than 500 years old, or simply refers to the adult stage of the dragon life cycle.
+
+                Some blue dragons have their wings connected along their tail, giving a sort of webbed look, a trait unique to their kind. Some older blue dragons are also laid with arcane runes, a trait found on Malygos, Kalecgos, Senegos, and the various dragons that fought under Malygos during the Nexus war. Some blue dragons have deeper blue scales, a trait that was common on the dragons serving under Malygos during the Nexus War, extending even to their whelps and dragonkin serving with them. "Azure" and "cobalt" are usually associated with the blue dragons.
+
+                Several of these dragons also take unorthodox forms to those traditionally found, such as the wylderdrake and velocidrake. As these are specified as drakes, it is unknown what their 'dragon' forms or whelp forms would look like, though they are presumably just smaller and larger variations of these appearances. After Zaralek Cavern was discovered, slitherdrakes have also been found bearing blue scales.
+            ]=],
+        },
+    },
+})
+-- === END: blue_dragon ===
+
+-- === ENTRY: bush_chicken ===
+-- generated: d5db139a8855
+NS.RegisterSpecies("bush_chicken", {
+    kind = "species",
+    title = "Bush chicken",
+    subtitle = "Species",
+    source = "Bush chicken",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bush chicken" },
+    creatureTypes = { "Critter" },
+    facts = {},
+    summary = [=[
+        Bush chickens are a species of small, flightless birds, found on Azeroth. Following their introduction to the mainland by the goblins, bush chickens have become the entrée-du-jour for Pilgrim's Bounty due to their high deliciousness and low intelligence.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ash Chicken",
+            location = "Searing Gorge",
+            zones = { "Searing Gorge" },
+        },
+        {
+            name = "Highlands Clucker",
+            location = "Twilight Highlands",
+            zones = { "Twilight Highlands" },
+        },
+        {
+            name = "Mutant Bush Chicken",
+            location = "Silverpine Forest",
+            zones = { "Silverpine Forest" },
+        },
+        {
+            name = "Pygmy Cockatrice",
+            location = "Darkmoon Island",
+            zones = { "Darkmoon Island" },
+        },
+        {
+            name = "Wild Clucker",
+            location = "Lost Isles",
+            zones = { "Lost Isles" },
+        },
+        {
+            name = "Piqua",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: bush_chicken ===
+
+-- === ENTRY: bronze_dragon ===
+-- generated: cc0a2e5a00a9
+NS.RegisterSpecies("bronze_dragon", {
+    kind = "species",
+    title = "Bronze dragon",
+    subtitle = "Species",
+    source = "Bronze dragon",
+    aliases = { "bronze_whelp" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bronze dragon" },
+    facts = {},
+    summary = [=[
+        Bronze dragons are dragons who have yellow-bronze scales and can breathe superheated sand. The titan Aman'Thul blessed the wise Nozdormu and his brood with the mastery of temporal magic. Generally stoic and detached from 'current' events, they are rare to interact with mortals unless they require help in safeguarding the one true timeline. They are the leading members of the eponymous bronze dragonflight. Their nemeses are the infinite dragonflight who seek to rewrite the timeline. The Temporal Conflux is their seat of power and home on the Dragon Isles, while the Caverns of Time is the their home in Kalimdor.
+
+        Bronze dragons exist to keep the time stream inviolate and the order of events progressing as the fates intended. They are very sensitive to the flow and ebb of the time stream. All bronze dragons know how they eventually die. Though many mortals judge the visions of the titan Aman'Thul as a curse, the bronzes see such knowledge as a mere consequence of serving the one true timeline. Trying to prevent this for personal reasons would be an abuse of their powers and goes against everything the flight stands for.
+
+        Prior to the fall of Deathwing, they could see the past and future with perfect clarity, as well as all the countless tributaries of alternate universes and timelines. When the Lord of Time sacrificed his powers, the bronze dragons could still travel the timeways, but didn't had that perfect knowledge anymore, and lost the ability to control the flow of time. After the blooming of Amirdrassil, Nozdormu was empowered once more as the Aspect of Time by Azeroth herself, while the bronze dragons seemingly recovered their long-lost powers.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Life cycle and appearance",
+            text = [=[
+                Bronze dragons, as with all other dragons, go through various life stages before they are fully grown. These stages are divided into whelps, drakes and dragons. Whelps are the children of their kind, while drakes are adolescents and young adults. The oldest of their kind become dragons, though they appear to still grow in some capacity, as far older dragons are usually larger than their younger kindred. Traditional dragons look largely the same, akin to an immense lizard with four legs and wings sprouting along their spine. In their youthful stages, whelps seem to exclusively travel by way of flight, with older dragons flying or walking depending on their whims. The wyrm denotation usually signifies a mature dragon more than 500 years old, or simply refers to the adult stage of the dragon life cycle.
+
+                Several of these dragons also take unorthodox forms to those traditionally found, such as the wylderdrake and velocidrake. As these are specified as drakes, it is unknown what their 'dragon' forms or whelp forms would look like, though they are presumably just smaller and larger variations of these appearances. After Zaralek Cavern was discovered, slitherdrakes have also been found bearing bronze scales.
+            ]=],
+        },
+    },
+})
+-- === END: bronze_dragon ===
+
+-- === ENTRY: bone_wraith ===
+-- generated: 076d6dd5d0c5
+NS.RegisterSpecies("bone_wraith", {
+    kind = "species",
+    title = "Bone wraith",
+    subtitle = "Species",
+    source = "Bone wraith",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bone wraith" },
+    facts = {},
+    summary = [=[
+        A bone wraith is a skeletal monstrosity fused together from the bones of the undead.
+
+        Similar creatures known as boneguards are found in the Shadowlands.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: bone_wraith ===

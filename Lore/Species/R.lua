@@ -4,12 +4,13 @@
 local _, NS = ...
 
 -- === ENTRY: rabbit ===
--- generated: 738603d81762
+-- generated: adaf528eb157
 NS.RegisterSpecies("rabbit", {
     kind = "species",
     title = "Rabbit",
     subtitle = "Critter",
     source = "Rabbit",
+    aliases = { "hare" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "rabbit", "hare", "cottontail" },
     creatureTypes = { "Critter", "Beast" },
@@ -472,3 +473,137 @@ NS.RegisterSpecies("raccoon", {
     },
 })
 -- === END: raccoon ===
+
+-- === ENTRY: ram ===
+-- generated: ac657aca6095
+NS.RegisterSpecies("ram", {
+    kind = "species",
+    title = "Ram",
+    subtitle = "Species",
+    source = "Ram",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ram" },
+    facts = {},
+    summary = [=[
+        Rams are male sheep. They are rugged, horned beasts and the racial mount for dwarves. Wild rams roam Loch Modan, Dun Algaz, many areas of Northrend, Stonetalon Mountains, and even Bastion in the Shadowlands.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Distinguished by their shaggy coats and massive horns, Barak Tor'ol mountain rams are simple yet proud animals whose fearlessness is matched only by that of their dwarven masters. While these good-natured animals lack ferocity, they compensate with uncommon durability and strength. The thickness of their fur helps them withstand the biting winds of Khaz Modan and the sharp claws of the mountain beasts that populate the region. The dwarves value them for their fearlessness charging into battle. Their thick bony skulls and massive horns make them the ideal mounts for charging through groups of armored enemies.
+
+                Male rams will often smash their thick skulls against each other for hours to impress a female. In that way, they're very similar to dwarves. The Ironforge Ram breed was the first species of ram to be domesticated by the dwarves when they arrived in Dun Morogh, according to the Wildhammer Fact Checker. The Black Ram and Frost Ram breeds haven't been seen in ages, though Veron Amberstill insists they're strong enough to survive.
+
+                Despite their docile appearance, the Battle Rams of Alterac are among the hardiest and fearless mounts in existence. The Stormpike clan's mount trainers have a tradition of etching their names onto the left horn of every battle ram they raise.
+
+                Brewfest is known for its ram mounts. Brewers retired the Brewfest Ram from active advertising service after complaints that the beasts were "too temperamental" to control in major cities. Dwarves attribute the Swift Brewfest Ram breed's even temperament to rigorous training, but other races argue that a daily diet of strong ale has something to do with it.
+
+                During thunderstorms, rams will hide behind anything larger than themselves.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Rams are tameable by hunters as part of the Gruffhorn pet family.]=],
+        },
+    },
+})
+-- === END: ram ===
+
+-- === ENTRY: rutaani ===
+-- generated: 2b4e9d25f2c6
+NS.RegisterSpecies("rutaani", {
+    kind = "species",
+    title = "Rutaani",
+    subtitle = "Species",
+    source = "Rutaani",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "rutaani" },
+    facts = {
+        { "Faction", "Lightbloom, Independent" },
+    },
+    summary = [=[The rutaani are a race of plant-like humanoids native to Harandar.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                During the War of Light and Shadow, as the Sunwell erupted to repel the Voidstorm, the Lightbloom suddenly expanded with great speed, bringing with it Light-imbued life in the form of florafaun and rutaani to launch an assault on Fairbreeze Village. It was soon discovered that the Lightbloom had become a hostile overgrowth bursting forth from Lightbloom Ath'Ran, its growth barely held back by the nearby Runestone, which was unable to repel the hostile florafaun and rutaani emerging from within.
+
+                During their exploration of Harandar, the adventurer and Ranger-General Halduron Brightwing visited the village of Har'mara, where the haranir, fungarians, and rutaani untouched by the Lightbloom lived together in peace. When Har'mara fell under attack, the heroes fought back against the Lightbloom, including the vast majority of the infected rutaani merchants. Only Eonka had not been afflicted as she was carrying Alndust, which had likely protected her from the infection that had overtaken her kind.
+            ]=],
+        },
+    },
+})
+-- === END: rutaani ===
+
+-- === ENTRY: retriever ===
+-- generated: b7388f099ae9
+NS.RegisterSpecies("retriever", {
+    kind = "species",
+    title = "Retriever",
+    subtitle = "Species",
+    source = "Retriever",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "retriever" },
+    facts = {},
+    summary = [=[
+        A retriever is a type of dog mostly found as pets of the humans of Kul Tiras. Retrievers are workers that aid the Kul Tirans in their hunting ventures. The Kul Tirans use bolas to shoot down their flying prey, then their retrievers go and bring them the kill.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: retriever ===
+
+-- === ENTRY: red_dragon ===
+-- generated: f25b87c1ae4e
+NS.RegisterSpecies("red_dragon", {
+    kind = "species",
+    title = "Red dragon",
+    subtitle = "Species",
+    source = "Red dragon",
+    aliases = { "red_drake", "red_whelp" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "red dragon" },
+    facts = {},
+    summary = [=[
+        Red dragons are dragons that have red scales and breath fire that gives both life and death. They are led by Alexstrasza the Life-Binder; with most of their race being part of the eponymous red dragonflight. The titan Eonar charged Alexstrasza with protecting life, and her brood wishes to do so, often battling those who wish to do the world harm. A red dragon would never hurt a soul, unless they tried to hurt them first. To mistake their benevolent charge for weakness is unwise; the red dragons have a capacity for destruction that is tempered only by the spring of abundant life that emerges in the wake of their cleansing flames. They are considered the most noble and trusting of the five flights, but it is also true that such virtues have led these dragons to suffer some of the deepest losses among their kind.
+
+        Following the betrayal of Deathwing during the War of the Ancients, the red dragonflight slowly recovered from its losses and continued to fulfill its duty of protecting the world. However, many red dragons were enslaved by the Dragonmaw clan to serve the Old Horde during the Second War. During the Cataclysm, the red dragons spearheaded the war against Deathwing and his black dragonflight, culminating with the Dragon Aspects sacrificing their powers to destroy the Destroyer. For years, the red dragonflight continued to help the mortal races against the enemies of Azeroth until the Dragon Isles were uncovered. Following the defeat of Fyrakk and the blooming of Amirdrassil, the Dragonqueen was once again empowered as the Red Aspect, but this time by Azeroth herself.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Life cycle and appearance",
+            text = [=[
+                Red dragons, as with all other dragons, go through various life stages before they are fully grown. These stages are divided into whelps, drakes and dragons. Whelps are the children of their kind, while drakes are adolescents and young adults. The oldest of their kind become dragons, though they appear to still grow in some capacity, as far older dragons are usually larger than their younger kindred. Traditional dragons look largely the same, akin to an immense lizard with four legs and wings sprouting along their spine. In their youthful stages, whelps seem to exclusively travel by way of flight, with older dragons flying or walking depending on their whims. The wyrm denotation usually signifies a mature dragon more than 500 years old, or simply refers to the adult stage of the dragon life cycle.
+
+                Several of these dragons also take unorthodox forms to those traditionally found, such as the wylderdrake and velocidrake. As these are specified as drakes, it is unknown what their 'dragon' forms or whelp forms would look like; though they are presumably just smaller and larger variations of these appearances. With the advent of Zaralek Cavern being discovered, slitherdrakes have also been found bearing red scales.
+            ]=],
+        },
+    },
+})
+-- === END: red_dragon ===
+
+-- === ENTRY: refti ===
+-- generated: 405bac76f5b7
+NS.RegisterSpecies("refti", {
+    kind = "species",
+    title = "Refti",
+    subtitle = "Species",
+    source = "Refti",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "refti" },
+    facts = {},
+    summary = [=[
+        Refti are a titan-forged race crafted by Keeper Tyr to work in harmony with dragonkind, built in the image of the dragons themselves. Fiercely loyal to their maker, the refti were sometimes sent to distant shores to carry out important missions.
+
+        In Thaldraszus, they are under the command of Mara through her personal attendant Zuttiki.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: refti ===

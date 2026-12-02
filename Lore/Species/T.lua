@@ -1745,3 +1745,1022 @@ NS.RegisterSpecies("teroclaw", {
     },
 })
 -- === END: teroclaw ===
+
+-- === ENTRY: trogg ===
+-- generated: 2ab9bdcaf8c1
+NS.RegisterSpecies("trogg", {
+    kind = "species",
+    title = "Trogg",
+    subtitle = "Species",
+    source = "Trogg",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "trogg" },
+    facts = {
+        { "Leader", "Tribal chieftains" },
+        { "Environment", "Caverns, mines, and quarries" },
+        { "Faction", "Independent, Tunnel Rats, Old Gods' forces" },
+    },
+    summary = [=[
+        The troggs are a race of brutish, cave-dwelling humanoids, originally descendants of the first type of titan-forged manufactured by the Forge of Wills. Known for their low intelligence, troggs often come into conflict with their distant dwarven relatives. Some troggs that somehow managed to make their way into Deepholm were not afflicted by the Curse of Flesh, unlike their cousins on Azeroth, and are therefore known as stone troggs, the "true form" of troggs.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Bonegnasher",
+            leader = "Cragg the Stoneshaker",
+            location = "North Pass Caverns, Drustvar",
+            zones = { "Pass Caverns", "Drustvar" },
+        },
+        {
+            name = "Caverndeep",
+            leader = "Grubbis",
+            location = "Gnomeregan",
+            zones = { "Gnomeregan" },
+        },
+        {
+            name = "Gravelflint",
+            leader = "Unknown",
+            location = "Remtravel's Excavation, Darkshore",
+            zones = { "Remtravel's Excavation", "Darkshore" },
+        },
+        {
+            name = "Grimestone",
+            leader = "Unknown",
+            location = "Mistfall Cleft, Tiragarde Sound",
+            zones = { "Mistfall Cleft", "Tiragarde Sound" },
+        },
+        {
+            name = "Ironbound",
+            leader = "Telzo Sparkspanner",
+            location = "Halls of Stone, Storm Peaks",
+            zones = { "Halls of Stone", "Storm Peaks" },
+        },
+        {
+            name = "Irondeep",
+            leader = "Morloch",
+            location = "Irondeep Mine, Alterac Valley",
+            zones = { "Irondeep Mine", "Alterac Valley" },
+        },
+        {
+            name = "Pebblestone",
+            leader = "Gravelspine",
+            location = "Skittering Hollow",
+            zones = { "Skittering Hollow" },
+        },
+        {
+            name = "Ragefire",
+            leader = "Oggleflint",
+            location = "Ragefire Chasm, Durotar",
+            zones = { "Ragefire Chasm", "Durotar" },
+        },
+        {
+            name = "Rockjaw",
+            leader = "Boss Bruggor",
+            location = "Dun Morogh",
+            zones = { "Dun Morogh" },
+        },
+        {
+            name = "Scrapbone",
+            leader = "King Gobbamak",
+            location = "Scrapbone Den, Mechagon Island",
+            zones = { "Scrapbone Den", "Mechagon Island" },
+        },
+        {
+            name = "Stonesplinter",
+            leader = "Boss Galgosh",
+            location = "Loch Modan",
+            zones = { "Loch Modan" },
+        },
+        {
+            name = "Stonevault",
+            leader = "Grimlok",
+            location = "Badlands",
+            zones = { "Badlands" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Troggs are powerfully built, with muscular arms hanging almost to the ground. They have some vague similarities to dwarves in their shaggy beards, stout forms, and thick bands of muscle that appear to have been carved from granite. However, that is where the similarities end, for they also tend to have a sloped, apelike posture as well as the heavy browridges and pronounced canines of a predator. Troggs have jagged, bony growths on their shoulders and elbows, a testament to their rocky heritage. They also have heavy minerals in their physiology. Troggs are known for their foul smell, which resembles a mixture of mold, mange, and sour monkey.
+
+                Troggs are much larger and physically stronger than gnomes and can be easily twice the size of a gnome. One trogg is usually a match for four or five gnomes, assuming they are armed and experienced in subterranean warfare.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Force of will and a strong sense of cunning are the only driving factors in the psyche of the trogg. Troggs are known to engage in cannibalism; they consume stone and anything else they can acquire — including other troggs. Troggs value strength over anything else, and so the biggest, strongest, and most vicious trogg often becomes chieftain through displays of power.
+
+                Though they are cunning in battle, troggs usually do not possess high intelligence. Instead, they depend on their ferocity and tough hides to see them through. Most are vicious fighters, though some slightly more intelligent troggs have become spell casters as well.
+
+                Most troggs loathe traveling aboveground and instead prefer using their jagged claws to dig tunnels through the earth. Some troggs are known to hoard titan artifacts, and some luminaries in Ironforge's prestigious Explorers' League have pointed to this behavior as a reflection of the dwarves' own reverence for such wondrous devices. Exquisite specimens of trogg engineering are nearly indistinguishable from simple rocks, and their most advanced craftsmanship apparently takes the form of using rocks as tools. However, troggs are also known to have developed axes, arrows, and even rudimentary spoons.
+
+                According to High Examiner Tae'thelan Bloodwatcher, one must not be so hasty as to overlook the troggs. While they may be simple, they know things about the deep, hidden places of the world.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Old God, titan-forged, keeper, Forge of Wills, earthen, Ironaya
+            -- zones = { "" },
+            text = [=[
+                Following their war with the Old Gods, the titan-forged keepers set to work creating a new generation of titan-forged by using the Forge of Wills. However, their initial designs proved too complex, and the result was a race of stone-skinned brutes known thereafter as "troggs". Distressed by the savage creatures, the keepers refined their design, resulting in the earthen race. The keepers could not bring themselves to destroy their already-existing defective creations, and instead the giantess Ironaya created the vault of Uldaman to serve as a stasis chamber for the troggs. However, some troggs later managed to escape the vault and began wandering the world. One group somehow managed to make their way into Deepholm via Uldum more than 15,000 years ago. These troggs were not afflicted by the Curse of Flesh, unlike their cousins on Azeroth, and are therefore known as stone troggs, the "true form" of troggs.
+
+                During the reign of the mogu empire, Emperor Tian encountered troggs. The emperor, who needed messengers and deliverymen, warped the troggs using flesh-shaping, enhancing their strength, smell, and sense of direction, creating the first grummles.
+
+                Troggs have also been present in Kul Tiras for a long time, as the grandfather of the elderly Lord Aldrius Norwington was known to have fought them off the lands that would become Norwington Estate.
+            ]=],
+        },
+        {
+            title = "Fall of Gnomeregan",
+            -- Mentioned: titan, Ultimate Visual Guide, Ironforge, gnomish, Gnomeregan, High Tinker Gelbin Mekkatorque
+            -- zones = { "" },
+            text = [=[
+                Buried deep within the earth, the troggs slept undisturbed for thousands of years until the dwarves excavated titan strongholds, such as Uldaman. Once disturbed, the troggs poured out of the ground, eager to take out their aggression on their distant dwarven cousins. The troggs gleefully slaughtered the dwarven explorers, forcing the survivors to flee back to Ironforge. The dwarves were relieved to find that the troggs didn't pursue them, but in truth, the troggs were hunting them from underground by carving tunnels through the earth. As they neared their prey in Ironforge, the artificial noises produced by the great factories in the gnomish capital of Gnomeregan caught the troggs' attention.
+
+                The troggs burrowed into the lowest levels of Gnomeregan, encountering no resistance from the physically smaller and weaker gnomes. High Tinker Gelbin Mekkatorque organized defenses to hold the invaders at bay, but the troggs repeatedly burrowed through the earth to bypass the defenses. The troggs continued besieging Gnomeregan throughout the Third War. Despite their ingenuity, the gnomes were heavily outnumbered and couldn't hold back the invaders. The troggs eventually dug into Gnomeregan's engineering quarters, cutting the gnomes off from their best inventions and placing dangerous and unstable materials in the hands of the simpleminded creatures. The traitorous Sicco Thermaplugg convinced Mekkatorque to bathe the overrun sections of the city in lethal radiation to kill off the troggs. In truth, however, the radiation was meant to anger the troggs and kill the gnomes, and in a few days the radiation wiped out nearly eighty percent of the gnomish population, forcing the survivors to flee to Ironforge.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, ADP, Rockjaw tribe, Coldridge Valley, Give 'em What-For, Anvilmar
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm in 28 ADP, an earthquake destroyed the home of the Rockjaw tribe of troggs in Coldridge Valley. Believing the dwarves to be responsible for the earthquake, the Rockjaws came to the surface in numbers never seen before and lashed out in anger at the nearby dwarves of Anvilmar. The hordes of troggs also forced the Frostmane tribe of ice trolls to move east, causing the trolls to come into conflict with Kharanos.
+
+                A large amount of troggs in Loch Modan were also enslaved by Tunnel Rat kobolds loyal to the Mosshide tribe. The kobold geomancers managed to create some kind of parlor trick to control the brutes, as the troggs are ultimately "creatures of the earth".
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Grimestone, Tiragarde Sound, Mistfall Cleft, Azerite elemental, Winterdeep Mine
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War, trogg activity across southern Kul Tiras surged. The Grimestone tribe of Tiragarde Sound invaded Norwington Estate from their new home of Mistfall Cleft and an infestation of Azerite elementals in Winterdeep Mine was caused by Earthshaper Brugaw eating Azerite and gaining some form of control over the elementals. The Bonegnasher troggs of Drustvar raided camps and caravans near the North Pass Caverns. The Pebblestone tribe was also encountered by adventurers prospecting for Azerite on the island of Skittering Hollow.
+
+                Scrapbone troggs were discovered on Mechagon Island around the time of the Nazjatar Campaign. Some of these troggs watched the Mechagon mechagnomes pouring oil into various machines and steal the oil and drink it, believing this would transform themselves into machines. Their leader, King Gobbamak, proved an obstacle during Operation: Mechagon, as one of the remote power nodes protecting the HK-8 Aerial Oppression Unit was hidden within Scrapbone Den, and Gobbamak defended it to his death.
+            ]=],
+        },
+    },
+})
+-- === END: trogg ===
+
+-- === ENTRY: tarantula ===
+-- generated: 604770d9c594
+NS.RegisterSpecies("tarantula", {
+    kind = "species",
+    title = "Tarantula",
+    subtitle = "Species",
+    source = "Tarantula",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tarantula" },
+    facts = {},
+    summary = [=[
+        Tarantulas are a type of large, hairy spider that can be found in various regions of Azeroth. Lava spiders are a type of elemental fire tarantula.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Tarantulas are tameable by hunters as part of the Spider pet family.]=],
+        },
+    },
+})
+-- === END: tarantula ===
+
+-- === ENTRY: technology ===
+-- generated: 239ff393bd21
+NS.RegisterSpecies("technology", {
+    kind = "species",
+    title = "Technology",
+    subtitle = "Species",
+    source = "Technology",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "technology" },
+    facts = {},
+    summary = [=[
+        Technology refers to inventions, machinery, and equipment developed from the application of scientific, magical, and technical knowledge in the field of engineering. Azeroth itself was crafted by technology, and the titans left evidence of their prowess all over the world. Titan ruins often hide gigantic engines of creation, and sometimes, weapons capable of mass destruction. Nowadays, technology can commonly be observed as machines and devices created by the gnomes and goblins. Their engineers take advantage of their inventiveness to create an immense variety of helpful items, which they use to solve problems and make life easier, faster, and better for everyone. Some of the most common pieces of technology are the firearms and siege engines, among many others.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                During the ordering of Azeroth by the Pantheon of Order, various complexes and technologies were created to protect the planet from any type of threat, such as the Old Gods. Among them, the Forge of Origination was created by the titan-forged to fortify and regulate Azeroth's slumbering worldsoul, but also to eradicate all life if the planet became corrupted, allowing it to start anew. Its twin, the Forge of Wills, was built to infuse the worldsoul with cosmic energies and shape its sentience. A peerless example of techno-magical engineering, Titanstrike was designed by the brilliant inventor Keeper Mimiron as Azeroth's first firearm.
+
+                Over the years after the Third War, not only did the traditional goblin and gnomish technology expand, but various other nations made their own advances. Nonetheless, despite the accelerated development of technology, some races still avoid most contact with modern inventions due to living in close relationship with nature. For example, the night elves are uncomfortable with the Alliance's technology, and rather rely on a primal form of warfare, like the tauren and jungle trolls within the Horde.
+
+                The Alliance and the Horde are unions of races spanning vast stretches of territory, making transportation of paramount importance. While both rely on traditional beasts of burden, each has also developed its own methods of mass transportation through technological advances. The Horde prefers to travel by air in goblin-engineered zeppelins, while the Alliance prefers to travel by sea, in great ships. The Alliance also possesses one of the greatest achievements of gnomish technology: the Deeprun Tram.
+            ]=],
+        },
+        {
+            title = "Alliance",
+            text = [=[
+                Many Alliance races have embraced technology. The two most fervent in their pursuit have origins that lead back to the titans themselves. The gnomes, who are descended from robotic creatures called mechagnomes, display remarkable intelligence, strong engineering skills, and a zest for using those skills to improve the quality of life wherever they see fit. The dwarves, descendants of an early stone-built race known as earthen, tend to focus their technological prowess on the manufacturing of weapons and armor. Perhaps the most technologically advanced of the Alliance are the draenei, who use highly advanced, naaru-based technology, enhanced by magic, to cross dimensions. Although not all of the Alliance races are obsessed with technology, all reap its benefits in one way or another. During the Fourth War, the recruitment of the Mechagon mechagnomes and the Lightforged draenei brought many varieties of technologies to the Alliance.
+
+                Various Alliance machineries
+            ]=],
+        },
+        {
+            title = "Horde",
+            text = [=[
+                The many races of the Horde are far more primitive than those of the Alliance and thus are not nearly as technologically advanced. Most advances have taken place in the field of war machines and weaponry, and the Horde had to employ technological "consultants" - goblins - to create the city of Orgrimmar. The introduction of the blood elves into the Horde sparked an increase in technological knowledge, although the technology of the blood elves is greatly augmented by their vast skills in the magical arts. However, the permanent inclusion of goblins, with their emphasis on engineering and mechanical development, into the Horde has opened up tremendous technological potential. Today, the Horde is slowly realizing real gains through technology, both for military and domestic purposes. During the Alliance-Horde war on Pandaria and the war in Draenor, Garrosh Hellscream ordered the Blackfuse Company to create new machineries and weapons for the True Horde and Iron Horde. By the time of the Fourth War, the Horde made use of the technologies developed under its former warchief's rule, such as the dreadnaughts and iron stars.
+
+                Various Horde machineries
+            ]=],
+        },
+        {
+            title = "Others",
+            text = [=[
+                Recent contacts with alien races, and the discovery of titan facilities across the world, have revealed technologies far beyond the imagination and capabilities of any mortal.
+
+                At the other end of the Great Dark Beyond, the eredar of Argus developed long ago a vast, wondrous, advanced society in which art, science, magic, and technology were all as one. The dimensional ships they used to flee the Burning Legion were naaru vessels that can travel between worlds and dimensions, traversing the Twisting Nether just as normal ships traverse the air and sea, and warp time itself. The Lightforged draenei of the Army of the Light also developed their own technology during their millennial war against the Legion, using Argunite crystals to power their weapons such as the Light's Judgment and Lightforged Warframes.
+
+                The Arathi Empire's army commands the skies through airships, a marvel of magic and technology powered by the Sacred Flame.
+
+                In the ranks of the Burning Legion, the highly resourceful and industrious mo'arg were recruited to serve as armorers, forging fel-infused weaponry and constructs to besiege the worlds of the cosmos. Used to transport and deploy troops directly on the field, the Legion ships are spaceships that can teleport and travel between planes. Each ship requires multiple power cores, which are standard hyper-injection fel matter anti-matter devices, charged with the energy of fel geysers.
+
+                Tucked away in the fabric of the Shadowlands itself, Zereth Mortis is a realm crafted by the First Ones to act as their workshop to create afterlives. This process is carried out by the enormous Forge of Afterlives left in the care of the automa, a mechanical race ensuring that it fulfills its purpose. The realm's most notable feature is the Sepulcher of the First Ones, which contains the Machine of Origination that could rewrite reality.
+            ]=],
+        },
+    },
+})
+-- === END: technology ===
+
+-- === ENTRY: tauren ===
+-- generated: 974c19f617e4
+NS.RegisterSpecies("tauren", {
+    kind = "species",
+    title = "Tauren",
+    subtitle = "Species",
+    source = "Tauren",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tauren" },
+    facts = {
+        { "Leader", "Baine Bloodhoof, Magatha Grimtotem" },
+        { "Organization", "Clans, tribes" },
+        { "Faction", "United tauren tribes, Horde, Grimtotem tribe, Cenarion Circle, Earthen Ring, Argent Crusade, Twilight's Hammer, Pirate groups, Independent" },
+    },
+    summary = [=[
+        The tauren ( ) (sometimes pluralized as taurens), or shu'halo ( ) in their native language of Taur-ahe, are a race of large bovine humanoids who dwell on the great plains of central Kalimdor. For countless generations, they were constantly harassed by the violent centaur, who forced the tauren into a nomadic lifestyle in the harsh Barrens. During the Third War, the tauren received support from Warchief Thrall and the New Horde in driving off the centaur from the sacred lands of Mulgore. As the High Chieftain of the united tauren tribes, Cairne Bloodhoof established the capital city of Thunder Bluff, and to this day, the tauren remain one of the most stalwart allies of the Horde under the leadership of his son, Baine Bloodhoof.
+
+        Despite their enormous size, the tauren are a peaceful and honorable people who nonetheless are fierce fighters when roused. Hunting and shamanism are held in high regard in their culture, as is their worship of the Earth Mother and respect for the land and nature. They live honorable lives and value peace over the warmongering ways of their allies.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                The tauren are a noble race that embrace the natural world. They have shed their nomadic roots and united in their ancestral lands. Their race may be one of spirituality, reverence for nature, and respect for elders, but it also possesses powerful warriors that willingly fight when the situation demands it. A calm and steady people, the shu'halo strive to live honorable and dignified lives filled with respect for nature and the Earth Mother. Although strong and capable warriors when roused in battle, most tauren reserve combat for when all other options are exhausted. They prefer the course of wise discussion and careful rumination before embarking on any great endeavor, and they have great respect for the wise, spiritual, and elderly among their people. The tauren are not wrathful by nature, but sometimes a thirst for justice causes them to take up arms in anger.
+
+                Though the noble tauren are peaceful in nature, the rites of the Great Hunt are venerated as the heart of their spiritual culture. Every tauren, warrior or otherwise, seeks identity as both a hunter and as a child of the Earthmother. Tauren, young or otherwise, seek to prove their bravery by setting themselves against the creatures of the wild. Hunting is a tauren's greatest honor; at times they hunt for food, at times for honor, and at times to earn the Earthmother's teachings. Hunters are important to the tribes as a strong part of tauren tradition and history, and are respected and revered if they serve their people well. Young gazelles quickly learn to flee when they hear the war cries of tauren hunters in Mulgore. They don't hear the good hunters, unfortunately. While mighty warriors defend the tauren's homes, shamans show the ancestors' past and druids discover the Earthmother's will, hunters learn many aspects of those roles and blend them together. They represent the heart of the tauren people, and are looked to for guidance and protection. Despite killing the animals, the tauren are taught never to waste anything given to them by nature and to give back what they can. They learn the fine balance that exists in nature and that if they honor the Earthmother, she will bless them in return.
+
+                Many tribes claim that it is a gift to be blessed with the aptitude to use magic or to talk to the ancestors, but tauren warriors are taught that they are just as gifted. They are a special breed also, not unlike the druids and shaman, and are just as important. They are the ones called upon to defend the borders, to hunt the centaur, and to go to war. Every warrior plays a role in their tribe, and they must all go through the same rites.
+
+                Despite their enormous size and brute strength, the remarkably peaceful tauren cultivate a quiet, tribal society. However, when roused by conflict, tauren are implacable enemies who will use every ounce of their strength to smash their enemies under hoof. They are noble and proud and have never, despite significant adversity in the past, succumbed to their enemies. Like the orcs, the tauren now struggle to retain their sense of tradition and noble identity.
+
+                Their buildings are called long houses and great tents.
+            ]=],
+        },
+        {
+            title = "Faith",
+            text = [=[
+                The tauren worship the Earth Mother as their creator. According to the tauren myth Sorrow of the Earthmother, when the Earth Mother saw her children falling to the corrupting whispers from below the earth, (the work of the Old Gods) she tore out her eyes and set them spinning endlessly across the sky. Her left eye became Mu'sha, the moon, and her right eye became An'she, the sun. Neither of them is better than the other, and together they see with balanced vision - they are the tauren's own "Light".
+
+                The earliest history of the tauren is recorded in a series of myths. These chronicle the period of time from the creation of the world to the appearance of the centaur, speaking of the creation of the tauren by the Earthmother, their meeting with Cenarius, and the coming of the centaur.
+
+                Due to night elven influence, tauren druids long revered only Mu'sha, as Mu'sha is considered to be the tauren equivalent of the kaldorei moon goddess, Elune. During the War against the Lich King, the warrior Aponi Brightmane engaged in a theological discussion about this matter with Tahu Sagewind. Aponi pointed out that in all else, the tauren strived for balance, and she wondered if they had neglected a key aspect of balance in all things. As a result of these discussions, following the Cataclysm, the Sunwalkers, an order of tauren paladins, and the Seers, an order of tauren priests, arose, wielding the power of the Light through An'she.
+
+                Besides the Earthmother and her two eyes, an entity known as the Sky Father is also worshipped.
+
+                - The tauren are a simple people, and as a result, their rites tend not to be particularly complex. They have no need for elaborate words or rare items in their ceremonies. What the good earth provides is almost always sufficient.
+                - Corn pollen is used in ceremonies that involve life, whereas the dust from cremated tauren is used in rituals of the dead.
+                - The tauren believe that the Earth Mother weaves the strands of fate.
+                - Darkness is not considered evil by the tauren, for it is a naturally occurring thing, and therefore right.
+                - Believed to be the ill omen of a coming age, white tauren are held in near reverence by their people, often becoming reclusive priests who wander the land in search of kindred spirits.
+                - Tauren legends abound regarding the great horned kodos of Kalimdor's Barrens. Some myths tell of rare kodos that are bound to the spirits of the sky and storm, thus allowing the colossal beasts to harness the powers of lightning itself.
+                - Sun rocs feature prominently in primitive tauren mythological cycles.
+                - Shu'halo ancient myth tells of three powerful artifacts — the Rattle of Bones, the Drums of War and the Writ of History. If the tales are to be believed, they were gifts from the Earth Mother herself.
+                - The tauren chieftains hold such sacred bonds with their Earthmother that they can actually be reincarnated after they die in combat. Though this ability is very rare, it makes the wise, benevolent chieftains a dangerous foe to threaten.
+            ]=],
+        },
+        {
+            title = "Last rites",
+            text = [=[
+                The tauren consider death to merely be the shadow of life and hold that the ending of things is as natural as the birth of them.
+
+                Despite now having a permanent home in Thunder Bluff, the tauren choose not bury their dead, as they keep many traditions they held during their travels across Kalimdor. Rather, they prepare the body for its return to the elements and place it at one of their sacred grave sites. Only the most valiant tauren are laid to rest at Red Rocks, the tauren's sacred burial ground. It is an honor bestowed upon the great warriors who helped found and defend Thunder Bluff and those who have given their lives for the greater good of their tribes and chieftains.
+
+                When a tauren is cremated, it is done with ceremony and ritual. The body of the deceased is ritually bathed and wrapped in a ceremonial blanket before being placed atop a pyre, after which a fire is lit beneath them. The ashes are offered to the winds and rivers, to become one with Earth Mother and Sky Father. As the ashes fall to the earth and the smoke rises to the sky, both the Earth Mother and Sky Father welcome the honored dead, and An'she and Mu'sha witness their passing. This death ritual speaks of the tauren's origins as nomads, and if their loved ones are freed to the wind and fire, they can wander in death as they did in life if they so choose.
+
+                Each tauren tribe has its own rites to honor their dead, but nearly all perform their rituals at Red Rocks. The tribes differ in their sacred tinder for the funeral pyre. The Eagletalon tribe uses earthroot, the Bloodhoof tribe prefers peacebloom. The ceremonies themselves are focused on the same thing: sending off beloved family and braves to be reunited with their gods, the Earth Mother and Sky Father.
+
+                Once the proper rites have been performed, the spirits of the deceased join the Earth Mother to find peace, and deceased tauren ancestors are welcomed at the "hearth of the ancestors". It is believed that the spirits of dead tauren walk in the shadow of the Spirit of Life.
+
+                It is customary for a widow, child, or grandchild to keep a pyrestone from the funeral pyre of an especially loved one. These stones are carried in a pocket and rubbed for courage, comfort, or in remembrance of a lost companionship.
+
+                The Dawnchaser tribe believes that honored ancestors who gave their own lives to save, or create, other lives become yeena'e ("those who herald the dawn" in Taur-ahe) — spirits who aid An'she in announcing the coming of dawn.
+            ]=],
+        },
+        {
+            title = "The Feast of Winter Veil",
+            text = [=[
+                The tauren and their shamanistic understanding of winter, along with their recent emergence into druidic endeavors, fit in well with the legend of Winter Veil. They focus almost entirely on the renewing aspects of the lore however, leaving legend worship to those races (as they view it) less in tune with the nature of things. Many tauren choose this time as the right time to give thanks for the blessings of their new home in Mulgore. Some tauren disapprove of the modern Winter Veil celebrations, claiming that the goblins have "polluted" the true meaning of the holiday.
+            ]=],
+        },
+        {
+            title = "Customs",
+            text = [=[
+                - The totem poles of the tauren people represent a link to their past. The carvings provide a focus for shamanic arts or illustrate stories of famous events or heroic tales.
+                - Tauren halberds are used by tauren chieftains.
+                - Tauren villages use smoke signals to coordinate hunts over great distances, or, occasionally, to signal distress.
+                - One respectful greeting gesture of the tauren is to touch one's heart, then forehead. A tauren salute is carried out by placing their hand on their chest, over their heart, and stamping on the ground. Another respectful gesture is to incline one's head (though this might look to other races as if the tauren is about to charge).
+                - An ancient tauren custom at the beginning of peace talks is to share a ceremonial pipe among the participants. The pipe is filled with herbs, lit, and subsequently passed from person to person, with each individual being encouraged to think on what they hope to achieve with the meeting. During one meeting with fellow Horde members, Baine Bloodhoof advocated the use of a speaking stick — a branch with feathers, beads, and bits of bone tied around it. Only the person holding the stick was allowed to speak.
+                - Young tauren perform the Rites of the Earthmother in order to become braves and gain the respect of elders in Thunder Bluff. These Rites consist of the following:
+                  - Rite of Strength: the first ceremony, proving physical strength.
+                  - Rite of Courage: to prove bravery in the face of the enemy.
+                  - Rite of Honor: to uphold the honor of your people.
+                  - Rite of the Winds: willingness to seek the unknown.
+                  - Rite of Vision: willingness to follow the guidance of the spirits.
+                  - Rite of Wisdom: to honor one's ancestors.
+                  - After completing the Rites, the brave must continue proving their worth in order to retain their status.
+                - One ceremony apparently involves a tauren presenting themselves before the High Chieftain whilst wearing a special feathered headdress. At least one of their siblings is required to witness the ceremony.
+
+                It is likely that each tribe has their own unique traditions, as the Dawnchaser tribe is known to have customs rarely found in other tribes.
+            ]=],
+        },
+        {
+            title = "Cuisine",
+            text = [=[
+                The shu'halo use pine nuts in most dishes: meat, fish, vegetables, even baked into breads or sprinkled over sweet pastries. The very best pine nuts come from the trees upon the very mesas of Thunder Bluff. The fine and noble spice bread of Thunder Bluff is traded in countless settlements in the most far-away lands, even by the tauren's staunchest foes. One of Thunder Bluff's most important staples is cornmeal; bowls of corn may be found in nearly every home, and cornmeal biscuits, once merely a staple food among the tauren tribes in Mulgore, have traveled along various trade routes and are now enjoyed in many regions across Azeroth. One of the great delicacies of Mulgore is the crayfish that dwell in lakes and streams. They are particularly popular during weddings or the celebration of a birth.
+
+                When the Alliance allied with the Grimtotem tribe in Stonetalon Mountains, Force Commander Valen asked "Cookie" McWeaksauce to cook up the finest of tauren cuisine; an offering no tauren, "not even a grim tauren", could refuse. It consisted of eagle eggs, ram meat and a special cheese kept by the local kobolds.
+
+                Thunder Bluff Marzipan is a traditional tauren Hallow's End treat.
+            ]=],
+        },
+        {
+            title = "Mounts and pets",
+            text = [=[
+                The kodos are the racial mount of the tauren. Swifter and slightly smaller than their wild cousins, kodo mounts nevertheless demonstrate the same resilience and fearlessness found in their untamed brethren, traits that serve them well when bearing their equally resolute riders. When the tauren settled in Mulgore, they also brought the kodos with them. Many kodos hold a special bond with the benevolent tauren race.
+
+                Like rest of the Horde in Kalimdor, the tauren use wyverns, which they consider sacred, as their flying mounts.
+
+                Brown Prairie Dogs are their racial pets.
+            ]=],
+        },
+        {
+            title = "Languages and naming",
+            text = [=[
+                Tauren speak taur-ahe and orcish.
+
+                Here follows a sampling of tauren names taken from World of Warcraft and the World of Warcraft Trading Card Game.
+                - Sample male names: Motah, Ahul, Varg, Dezco, Turak, Helaku, Hurnahet, Torwa, Huum
+                - Sample female names: Tamaala, Winnoa, Chepi, Hahrana, Kamu, Torra, Jyn, Isashi, Tawn
+                - Sample last names: Ragetotem, Huntsworn, Lighthoof, Hawkseye, Dawnchaser, Thunderhorn, Winterbluff
+
+                The Dawnchaser tribe have a rare tradition of giving their newborn "weaning names" until they are old enough to receive a true name.
+            ]=],
+        },
+        {
+            title = "Appearance",
+            text = [=[
+                Tauren are large bipedal ungulates, described as half-bovine beings. On average, tauren are towering, with females standing at 9 feet in height while males reach 10 feet. Tauren are roughly a foot shorter in-game, likely due to game limitations such as too small doorways. Females and males alike are known to have a very large bulk and weight, long tails, large hooves, and three fingers (two fingers, one thumb) per hand. Both males and females have horns of varying size and shape. Tauren are a mostly diurnal race.
+
+                Tauren are large, muscular humanoids and bovine in appearance, complete with hooves and horns. They weigh anywhere from 400 to 800 pounds. Their immense bodies are covered with fine, short fur that ranges in color from black to gray to white to red to brown to tan and any mottled combinations or variations thereof. When tauren grow old, their pelts start to become dotted with gray. During the summer months, tauren use their ears and tails to flick off flies.
+
+                Fleet Master Seahorn remarks that most non-tauren find them indistinguishable from one another. In fact, most non-tauren find them indistinguishable from a certain four-legged farm creature.
+
+                Tauren can see in the dark better than humans.
+            ]=],
+        },
+        {
+            title = "Tauren tribes and organizations",
+            text = [=[
+                Unnamed
+                - Tribemother Torra's tribe whose members perished during the Siege of Orgrimmar and the Battle for Broken Shore.
+
+                Potential tribes
+                Note: These may not all represent tribes, but only special names given later in life or surnames.
+                - Clawhoof
+                - Darkmane
+                - Longstride
+                - Mistrunner
+                - Skyseer
+                - Wheathoof
+                - Whitecloud
+                - Wildrunner
+                - Younghoof
+            ]=],
+        },
+        {
+            title = "Organizations",
+            text = [=[
+                - Earthen Ring — A worldwide organization of the most powerful shaman on Azeroth, originally founded by tauren shaman.
+                  - Elder Council — Ruling council of the Earthen Ring. Also functions as a governing council in Thunder Bluff.
+                - Longwalkers — Scouts and messengers who serve only Baine, and before him, Cairne.
+                - Outrunners — An organization dedicated to ensuring the safety of all who travel through Mulgore's plains.
+                - Seers — An order of tauren priests formed in the wake of the Cataclysm. Led by Tahu Sagewind.
+                - Sunwalkers — An order of tauren paladins formed in the wake of the Cataclysm. They are the most militant branch of the tauren armies within the Horde. Led by Aponi Brightmane.
+
+                Tauren are found as members in a multitude of independent organizations, most notably the Cenarion Circle and the Twilight's Hammer cult. Some individuals are adventuring explorers such as Trag Highmountain (who was one of the first tauren to appear in Lordaeron and the Eastern Kingdoms) and the ancient Watcher Xarantaur, who is assisting the bronze dragonflight. Over the years, some pirates had journeyed to Kalimdor and recruited or impressed various tauren into their crews, and shu'halo pirates can be found as members of the Blackwater Raiders, Bloodsail Buccaneers, Northsea Freebooters and the Dread Crew, just to name a few. As such, these criminal tauren were among the first to appear in the Eastern Kingdoms, and some even call Rustberg Village of Tol Barad home, becoming fishermen. A sole tauren was also a member of the infamous Defias Brotherhood.
+            ]=],
+        },
+        {
+            title = "The Horde",
+            text = [=[
+                "The world is torn, and our Horde allies have turned down dark paths. We must guide them. Even in the darkest hour, we will bravely hold our heads high, and honor the Earth Mother in all we do."
+                — Baine Bloodhoof
+
+                The tauren remain stalwart allies of the Horde, even after Cairne's death. The Grimtotem tribe, is, in fact, the only tribe to have never formally joined the Horde. When a great drought struck Horde-controlled lands in Kalimdor and quilboar raids became frequent, Garrosh demanded that the tauren deliver water from Mulgore to Durotar. The Farwanderers tribe, who were not used to remaining static, disapproved of Garrosh's rule and Baine's passive obedience at the Warchief's every command, and so considered leaving Mulgore. However, they were eventually convinced to remain in Mulgore, and the Horde, after Baine dealt with the quilboar problem.
+
+                Following the destruction of Camp Taurajo, a group of tauren were unsatisfied with Baine's rule, and so the High Chieftain banished them from Thunder Bluff but did not take further action. Despite this, the tauren tribes retain respect for their High Chieftain.
+
+                The Forsaken
+                When Sylvanas Windrunner sent out emissaries to various factions in order to protect her budding nation, the Forsaken, the kind-hearted tauren of Thunder Bluff proved to be the most promising contact. Specifically, Archdruid Hamuul Runetotem saw the potential for redemption in Sylvanas' people, even though he was fully aware of the Forsaken's sinister nature. Thus, the tauren convinced Warchief Thrall, despite his misgivings, to forge an alliance of convenience between the Forsaken and the Horde. There are some tauren, such as the Elder Council, that wish to cure the Forsaken, and Bena Winterhoof, who wept when first seeing the undead, claims that she was given a mission by the Earth Mother herself to save their new undead allies from their curse. Magatha Grimtotem herself was one of the original proponents of the alliance between the tauren and the Forsaken, and she, more than anyone among the elders, felt the tauren and their ways could help the Forsaken find a path back to being human. She claimed that to heal the land, the tauren had to first remove the disease upon it. She pointed out that the Forsaken know much of disease, and claimed that by aiding one another, the trust between the two peoples would be strengthened.
+            ]=],
+        },
+        {
+            title = "The Alliance",
+            text = [=[
+                The tauren are not as hostile to the Alliance as some of the other races that comprise the Horde, though many Alliance members consider them to be little more than beasts. Varian Wrynn notes that the tauren are the only Horde race that do not make him want to immediately reach for his weapon, but they, too, have made themselves untrustworthy by siding with the orcs.
+
+                Tauren have poor relations with the dwarves of Ironforge, as the dwarves' constant digging in the earth has caused them to come into conflict with the tauren. The tauren see their digging as scarring the Earth Mother, and that the dwarves are hollowing and defiling the land. The Stonespire tribe of tauren were nearly wiped out by the dwarves of Bael'dun Keep, and as a result Gann Stonespire, one of the few survivors, severed all ties with the Horde and went rogue to exact vengeance or die trying. The tauren don't seem to get along well with the Wildhammer clan, either, as it was their gryphon riders that firebombed Camp Taurajo. Roon Wildmane and Hemet Nesingwary is one of the few cases of friendship despite the enmity between the two races.
+
+                Of all the Alliance races, the night elves are the ones with the best relations to the tauren, due to their shared druidic tradition and connection to nature. Arch Druid Hamuul Runetotem strives for diplomacy and willingly works side by side with the night elf druids in the Cenarion Circle. The tauren have shown an incredible propensity to the tenets of Cenarius, and by their proxy the Horde is welcomed within the safety of Moonglade. The preservation of Azeroth is a common goal that the two races both share. One notable example of close friendship between shu'halo and kaldorei is that of Tholo Whitehoof and Anren Shadowseeker. However, despite the bond between the two races, there are some tauren who believe that the night elves' pride still limits their sight. Prior to the War of the Shifting Sands, the night elves and the tauren had apparently been involved in a blood feud dating back centuries. Some of the kaldorei during the War of the Ancients, such as Desdel Stareye, also seemed to regard the tauren who came to their aid as barbaric and uncivilized in nature, although this attitude seems to have considerably lessened over the millennia.
+
+                The Grimtotem tribe, after being driven from Mulgore, briefly allied with the Alliance in the Stonetalon Mountains, but the pact was broken shortly afterwards.
+            ]=],
+        },
+        {
+            title = "The Grimtotem",
+            text = [=[
+                "Some see our people as gentle giants, or noble savages. They have never seen us fight against our own kind... against betrayers from within.
+                The Grimtotem were offered mercy in exile, and they have scarred their own home to spite us. They will no longer be tolerated in Mulgore."
+                — Baine Bloodhoof
+
+                The Grimtotem tribe stand as an aggressive extreme of the usually pacifistic tauren, wishing to eradicate the "lesser races" from Kalimdor and to retake the tauren's long lost ancestral holdings. Even before their exile, the Grimtotem showed open hostility towards the other tribes, going so far as to attack the settlement of Freewind Post and almost eradicate an entire village in Stonetalon.
+
+                After the battle for Thunder Bluff and the exile of the treacherous Grimtotem, they sought to ruin Mulgore itself as they were driven out, sending a force led by Orno Grimtotem through the Stonetalon Pass and poisoning several sacred tauren water wells throughout Mulgore.
+            ]=],
+        },
+        {
+            title = "Other",
+            text = [=[
+                The centaur
+
+                Tauren and centaur tribes have long feuded with each other over the lands that the two nomadic races shared. The centaur are known for their brutality and savagery, but support from the Horde has turned the conflict in the tauren's favor, allowing them not only to survive but also to prosper. The barbaric centaur over-hunted giraffes for decades, but it was the tauren who saved them from extinction. The tauren claim that the centaur have always existed to scourge the land, even though the shu'halo were actually indirectly responsible for the centaur's creation by awakening Theradras.
+
+                Despite this, friendship between a tauren and a centaur can be made as seen with Ironhoof and Dorthar.
+
+                The quilboar
+                The vicious, boar-like quilboar have long clashed with both the centaur and the tauren over land and food. One tauren group inhabited the southern parts of the Barrens for decades and considered the land to be holy, but they were driven off by the quilboar. While some tauren were able to forgive being driven from their ancestral lands, others, such as Auld Stonespire, were not and considered the quilboar's actions to be a sin worthy of the most severe revenge.
+
+                The Bristleback tribe have long been at war with the tauren of Red Cloud Mesa, ambushing hunting parties and stealing from the village by dark. For years they encroached on Camp Narache, and the great Cataclysm finally drove them from their dens to spread like locusts across the land. Chief Squealer Thornmantle set upon Greatmother Hawkwind and took her life. The thorncallers began calling up great roots to choke out all other life in the mesa, and the Bristlebacks began training wild boars to be used against the tauren. A band of Bristleback quilboar also began ravaging the Red Rocks, the holy burial ground of the tauren.
+
+                Due to a drought that struck Central Kalimdor shortly after the Shattering, a group of quilboar began raiding Horde caravans and water shipments. Though Warchief Garrosh and his Kor'kron tried to put an end to the quilboar with force, it was Baine and Hamuul who resolved the conflict by creating a new river for the quilboar to take their water from.
+
+                Although centaur, tauren, and quilboar all hate each other, the three races come together to do trade at Flayers' Point in Desolace. But there is no love lost between them, and brawls erupt like clockwork every five minutes, earning the trading post the nickname "Slayers' Point".
+
+                The harpies
+                Harpies have clashed with the tauren on several occasions. During the Third War, a group of harpies from the Stonetalon Mountains started poaching the tauren's precious kodo herds, slaughtering them mercilessly and leaving the beasts to rot in the sun. The threat was only dealt with once Rexxar set out to kill the witches. The Windfury harpies are one of the tauren's natural enemies in Mulgore, and the shu'halo collect their feathers for ceremonial headdresses. The tauren take pride as the protector of the Stonetalon Mountains, which unsurprisingly caused them to come into conflict with the nearby Bloodfury harpies.
+
+                The furbolgs
+                The furbolgs formed positive relations with the tauren after the War of the Ancients.
+            ]=],
+        },
+        {
+            title = "Yaungol",
+            text = [=[
+                Though previously indicated to be an ancient offshoot of the tauren race, the yaungol are actually the ancestors of both the tauren and the taunka. Unlike the two offshoot groups, the yaungol remained in the land later known as Pandaria, even after the Great Sundering separated them from their northern cousins. As a result of living in the harsh Townlong Steppes, a land they are forced to share with the dreaded mantid, the yaungol are a much more violent people than their tauren or taunka descendants, using oil and fire to succeed in battle. They were introduced in World of Warcraft: Mists of Pandaria.
+            ]=],
+        },
+        {
+            title = "Taunka",
+            text = [=[
+                An ancient offshoot of the yaungol race dwelling in Northrend, the taunka were thought to have been lost forever but were rediscovered by orcish forces based in Warsong Hold. Due to dwelling in the unforgiving frozen wastes of Northrend, the taunka have taken to commanding the elements by force rather than asking them for aid. However, much like the tauren, the taunka have chosen to ally themselves with the Horde. They were introduced in World of Warcraft: Wrath of the Lich King.
+            ]=],
+        },
+        {
+            title = "Highmountain tauren",
+            text = [=[
+                Direct descendants of the tauren led by Huln Highmountain who fought in the War of the Ancients, the Highmountain tauren have lived in peace in the region of Highmountain on the Broken Isles for millennia, until the shamanistic drogbar rose up and stole the Hammer of Khaz'goroth, shattering their unity. They were introduced in World of Warcraft: Legion.
+            ]=],
+        },
+        {
+            title = "Inspirations",
+            text = [=[
+                - The tauren are based upon the Minotaur, a part man, part bull monster from Greek mythology, and the tauren were originally referred to as minotaurs during the early stages of development for Warcraft III: Reign of Chaos. The name "Minotaur" is either derived from Ancient Greek ταῦρος/taûros or Latin taurus, both meaning "bull". (See the article about myth references for more information.)
+                - The way their culture and architecture are depicted in-game is based on North American Natives. A few of these obvious connections are below:
+                  - the Thunderbird appears notably as the design of both Mulgore and Highmountain totems having the eagle at the top.
+                  - the use of Tipi, prominent for the Sioux among others
+                  - the direct lift of How as a greeting, something that originates with the Lakota
+                  - how within the Anishinaabe clan system animal totems are used to correspond to tribes, such as the bear for the Rivermane tribe.
+                  - the use of the War bonnet of the Plains Indians, such as the Cheyenne and Cree; most notably depicted on Tauren Chieftains.
+                  - The role of spiritwalkers resembles the importance of the Vision quest common to many peoples, in particular the Lakota. Spirit quests have been depicted several times amongst the tauren already, typically overseen by one of them.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origins and early history",
+            -- Mentioned: Earthmother, The White Stag and the Moon, dwarf, Brann Bronzebeard, Ancient, Emerald Dream
+            -- zones = { "" },
+            text = [=[
+                The intrepid dwarf explorer Brann Bronzebeard believes that the tauren may ultimately be descended from an unknown bull Ancient, or some kind of animal spirit predating the Emerald Dream.
+
+                The tauren are the descendants of a bovine race known as the yaungol. Several millennia before the First War, the yaungol roamed central Kalimdor and lived in peace with the demigod Cenarius, but were eventually driven south due to not wanting to share hunting grounds with the trolls. There, the yaungol were enslaved by the mogu empire and twisted by the mogu flesh-shapers. Though they eventually regained their freedom along with the other slave races during the pandaren revolution, much of their ancient cultural heritage had been lost. Heated arguments led many yaungol to migrate back north. While one group traveled as far north as the Storm Peaks, where they took up the name taunka, the other group settled in the balmy areas surrounding the Well of Eternity. There, they reunited with Cenarius and rediscovered their ancient traditions. Those who studied with Cenarius learned the druidic magic of the natural world, while others mastered the art of wielding shamanic powers. The energies of the Well soon began to change these yaungol into a new race, who would later take up the name "tauren". The taunka, tauren, and yaungol retained some contact with one another for many years, but the Great Sundering finally shattered the connections between the tribes.
+            ]=],
+        },
+        {
+            title = "War of the Ancients",
+            -- Mentioned: War of the Ancients, Highmountain, night elves, Korialstrasz, Huln Highmountain, eagle spear
+            -- zones = { "" },
+            text = [=[
+                The tauren of Highmountain were convinced to join an alliance with the night elves and other races against the Burning Legion by the dragon-mage Korialstrasz, and the tauren tribes were led by Huln Highmountain, wielder of the eagle spear. The xenophobic night elf commander, Desdel Stareye, refused to use the tauren to their abilities, namely heavy melee fighters, on the grounds that they were apparently as likely to kill night elves and earthen as demons. After the "tragic" loss of the commander, the tauren were redeployed to extreme effectiveness by his replacement, Jarod Shadowsong. The tauren who survived the war maintained fairly good, or at least cordial, relations with the Sentinels.
+
+                Due to a blessing bestowed upon Huln by Cenarius, the tauren under Huln — the Rivermane, Bloodtotem, Skyhorn, and Highmountain tribes — were given the Horns of Eche'ro: moose-like antlers. After the war, these tribes would rename their home region Highmountain in honor of Huln's heroism during the war.
+            ]=],
+        },
+        {
+            title = "Rise of the centaur",
+            -- Mentioned: Dark Portal, Mashan'she, Earth Mother, elemental, shaman, earth elemental
+            -- zones = { "" },
+            text = [=[
+                1,100 years before the opening of the Dark Portal, the tauren wandered Kalimdor's forests and plains, living in harmony with nature. One region in particular was especially sacred: the verdant grassland of Mashan'she, or "Loom of the Earth Mother". Drawn by faint elemental whisperings, the tauren became convinced that somewhere beneath the meadows, the Earth Mother herself dwelled. After decades of attempting to rouse her from her slumber, the tauren shaman eventually succeeded, but to their horror they realized that what they had awakened was not the benevolent Earth Mother, but the enormous earth elemental Princess Theradras, daughter of Therazane the Stonemother. The newly awakened Theradras reached out to the verdant surroundings for sustenance and consumed their energies in order to regenerate her weakened form. The tauren would later name this now barren land "Desolace".
+
+                The sudden monumental loss of life sent ripples throughout all of Azeroth and even the Emerald Dream. Zaetar, son of the forestlord Cenarius, traveled to Desolace to investigate, but though he had decided to imprison Theradras, he instead fell in love with her. Theradras requited Zaetar's affection, and the two became mates. From this forbidden and unnatural union, the centaur were born. After having brutally murdered their father, the half-horse creatures quickly proliferated and spread out across Kalimdor, driving the tauren of Desolace from their homes and igniting a long and dark period of war that would come to last for many centuries.
+
+                For countless generations, the tauren roamed the plains of the Barrens hunting the mighty kodo, and sought the wisdom of their eternal goddess, the Earth Mother. Their tent settlements were scattered across the landscape and changed with the seasons and the weather. The wandering tribes were united only by a common hatred for their sworn enemy, the marauding centaur. For generations, the tauren had weathered intermittent attacks by the centaur, with the centaur seeing the tauren as weak for their mystical beliefs and hunted them for sport. The battles took a heavy toll on both sides. The tauren did not shy away from combat and made the centaur pay for every unprovoked attack, but they had no love for war and always opted to find a new home rather than throw their lives away whenever the horse men appeared. As such, the tauren lived in a constant state of upheaval, and a year of peace was always followed by a year of war. The shu'halo accepted this cycle of conflict as inescapable as it was the only life they knew, but that would eventually change.
+
+                The Earthen Ring was originally founded by tauren shaman some time before the War of the Three Hammers to lead their people with wisdom and maintain the harmony between the elemental spirits.
+            ]=],
+        },
+        {
+            title = "Third War",
+            -- Mentioned: Thunder Bluff, Warcraft III: Reign of Chaos Game Manual, Cairne Bloodhoof, Warchief Thrall, orc, Darkspear trolls
+            -- zones = { "" },
+            text = [=[
+                The mighty tauren of the Kalimdor plains have pledged their allegiance to the new Horde out of respect for their courage and honor. The bold Tauren seek only to safeguard their quiet culture from the deathly fires of the Burning Legion. When roused, tauren are fierce fighters and use their flails, horns, and their mighty totems to smash their enemies into the dust of the plains.
+
+                At the brink of extinction, the chieftain Cairne Bloodhoof, desperate for help, turned to the strange green-skinned warriors from over the sea. Cairne quickly befriended Warchief Thrall and the other orcs, and recognized that they shared a love for honor and battle. For their part, the orcs and the Darkspear trolls that composed the Horde found much in common with the tauren. Each of these races wanted to achieve a more shamanistic culture, and the tauren, long versed in the lore of spirit and nature, were well-prepared to provide counsel and support to the budding shamanism within the Horde.
+
+                With the orcs' help, Cairne and his Bloodhoof tribe were able to drive back the centaur and claim the grasslands of Mulgore for themselves. For the first time in millennia, the tauren had a land to call their own. For this alone, they were forever indebted to their orcish allies. Upon the windswept mesa of Thunder Bluff, Cairne built a refuge for his people, where tauren of every tribe were welcome.
+
+                Owing a blood-debt to the orcs for their assistance, the tauren joined Thrall on Mount Hyjal to defend Kalimdor from an invasion by the demonic Burning Legion. Following the Legion's defeat, the tauren who helped defend Hyjal returned to their new home in Mulgore.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Archdruid Hamuul Runetotem, Magatha Grimtotem, Grimtotem tribe, Bristleback, quilboar, Emerald Dream
+            -- zones = { "" },
+            text = [=[
+                Over time, the scattered tauren tribes united under Cairne's rule. There were but a few tribes who disagreed about the direction their new nation should take, but all agreed that Cairne was the wisest and best suited to lead them toward the future. Helping the mighty Cairne in the duties of ruling his race were the Archdruid Hamuul Runetotem and the elder crone Magatha Grimtotem.
+
+                Although the tauren had reclaimed their lands and battled alongside the Horde, not all was peaceful. The Grimtotem tribe tried to usurp the rule of Cairne, plotting to overthrow his leadership. In Mulgore, they had problems with the Bristleback quilboar. At the same time, the Emerald Dream, realm of the green dragonflight, was tainted with a strange evil. Malfurion Stormrage was trapped inside, and the green dragons acted strangely as they attacked all who passed near. Both elven and tauren druids were researching these events since the Emerald Dream, home of Ysera the Dreamer (the Green Aspect), had to be kept safe.
+
+                Several tauren individuals have joined organizations like the Twilight's Hammer cult, Shadow Council, or Undermarket. Other individuals took up piracy, becoming members of the Bloodsail Buccaneers or Blackwater Raiders.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Mak'gora, Twilight's Hammer, Horde, Warchief, Garrosh Hellscream, Magatha Grimtotem
+            -- zones = { "" },
+            text = [=[
+                When a peaceful meeting between tauren and night elf druids was sabotaged by Twilight's Hammer cultists posing as members of the Horde, Cairne mistakenly thought that the new Warchief, Garrosh Hellscream, was responsible. As a result, Cairne challenged Garrosh to a mak'gora for the title of Warchief. The duel ended in Cairne's death, as the treacherous Magatha Grimtotem poisoned Garrosh's axe, Gorehowl. After Cairne's death, the Grimtotem quickly seized control of Thunder Bluff and other major tauren settlements. Cairne's son, Baine Bloodhoof became High Chieftain of the tauren and led an attack against the Grimtotem, retaking Thunder Bluff. He then banished the Grimtotem to Stonetalon Mountains.
+
+                Despite their banishment, Grimtotem forces were able to corrupt several water wells within Mulgore, but their efforts were stopped by tauren adventurers and Baine personally killed Orno Grimtotem, the leader of the Grimtotem forces invading Mulgore. The Grimtotem, hunted by the Horde, were forced into an uneasy truce with the Alliance in Stonetalon Mountains, the likes of which was broken shortly after.
+
+                Within Mulgore, the quilboar began attacking tauren caravans. While many tauren and Garrosh Hellscream wished to confront the attackers, Baine looked towards diplomatic measures to find a compromise. Several of the tauren began to express dissatisfaction with Baine's compromising attitude toward Garrosh. Viewing his willingness to bow down to every demand made of him as an affront to their peoples' interests, they considered walking away from the Horde. Led by Greyhoof Farwanderer, these tauren prepared to leave both the Horde and Mulgore. When yet another caravan was attacked, Garrosh and his Kor'kron personally assaulted the quilboar, only to be nearly overrun. Baine, Hamuul, and the Sunwalkers arrived to relieve the battle and help the orcs escape. Hamuul then demonstrated the power of the Earth Mother to Garrosh as he called upon a river. Baine stood over the defeated quilboar and instructed them that this river would provide them with all the water they needed - provided that no more attacks were made on the tauren people. The quilboar anxiously returned to their tunnels. Later on, Baine was approached by Greyhoof Farwanderer and the tauren that had prepared to leave Mulgore prior, and having witnessed Baine's victory over the quilboar, apologized for doubting the high chieftain's ability to lead and requested a pardon for this rash action. Baine granted it and urged them to remain strong and steadfast in these trying times for the good of their people.
+
+                When Alliance forces invaded the Barrens, Camp Taurajo was burned to the ground. The survivors fled to Camp Una'fe and Vendetta Point. To protect Mulgore from being invaded, the tauren created a mighty wall named the Great Gate.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Cairne, Orgrimmar, destroy, Theramore, Vol'jin, Darkspear
+            -- zones = { "" },
+            text = [=[
+                When the Warchief issued a call for the leaders of the Horde to gather for a meeting in Orgrimmar, Baine answered the summons despite not feeling right within the "new Orgrimmar." Garrosh then informed them of his plan to destroy the Alliance port of Theramore. While Baine and other leaders protested against such a plan, they all agreed in the end. Despite his personal misgivings, Baine ultimately resolves to join Garrosh's cause in an attempt to protect his people. Baine led his tauren forces from the Great Gate and then joined up with Vol'jin and his Darkspear forces. Baine then co-led the combined tauren and Darkspear army as it marched from the Gate to Northwatch Hold, killing any Alliance that got in their way. Baine ordered his forces to attend to the bodies of the fallen. He further ordered that his people not desecrate any of the fallen Alliance soldiers. After they finally arrived at Theramore, Baine led his tauren in battle. When the battle was won with Theramore's destruction, Baine and the tauren returned to Thunder Bluff.
+
+                During a period, Baine and several tauren of Thunder Bluff had dreams of a valley, golden with blossoms, filled with the hope of peace. Baine Bloodhoof ordered Sunwalker Dezco and his Dawnchaser tribe to sail into uncharted waters in search of this mysterious place. Guided by the visions of Dezco's pregnant wife, Leza, the last vessel was able to find Pandaria, and landed on the southern shore of Krasarang Wilds. After heading inland by canoe, the group set up camp at Thunder Cleft. The tribe continued on in their search for weeks until they finally discovered the Vale of Eternal Blossoms. They moved into the vale and settled at the Shrine of Two Moons.
+
+                When Vol'jin declared open rebellion against Garrosh, Baine and the tauren pledged their support. The two forces, along with the rest of the Horde and the Alliance, then marched upon Orgrimmar, where Garrosh was ultimately defeated.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Battle for Broken Shore, Warchief, Vol'jin, Horde, Broken Shore, The Battle for Broken Shore (Horde)
+            -- zones = { "" },
+            text = [=[
+                During the Battle for Broken Shore in 32 ADP, tauren forces supported the Warchief Vol'jin and the Horde on the Broken Shore, and had to retreat when the battle was lost. During the Legion Invasions, Mulgore and Thunder Bluff were targeted by the Burning Legion, which were ultimately repeled with the support of adventurers and Illidari demon hunters. Many later tauren joined various class orders and fought against the demons during the course of Legion's third invasion.
+
+                Following the Argus Campaign, the tauren of Mulgore reunited with the Highmountain tauren and brought them to the Horde.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, War of the Thorns, Teldrassil, A Good War, Alliance, Tirisfal Glades
+            -- zones = { "" },
+            text = [=[
+                At the start of the Fourth War in 33 ADP, the tauren alongside their Horde allies took part in the War of the Thorns, which ended with the burning of Teldrassil. In retaliation, the Alliance invaded Tirisfal Glades and subsequently began the Battle for Lordaeron. High Chieftain Baine Bloodhoof led his people during the defense of the Undercity, though friction erupted between him and Warchief Sylvanas Windrunner when Varok Saurfang was captured by the Alliance.
+
+                As the war unfolded across Azeroth, Baine grew more disillusioned with Sylvanas' leadership, especially when she raised the corpse of Derek Proudmoore. After rescuing Derek and delivering him to Jaina Proudmoore, Baine was arrested and imprisoned within the Underhold. He was eventually freed by a strike team consisting of Saurfang, Thrall, Jaina, and Mathias Shaw, and delivered to Thunder Bluff.
+
+                Soon after these events, the tauren spiritwalkers became plagued with visions of chaos and turmoil, while calling upon champions of their people. When Thunder Bluff came under attack by a Malevolent Spirit, Baine rallied the tauren in defending the city and called for their aid. After the spirit was defeated, Baine ordered its death, only for the spirits of his father and mother to appear before. Cairne told his son that the tauren way was not destruction but harmony, that they need both the light and shadow to see what lies before them. The former high chieftain then pointed out that Baine helped the champion restore balance to the spirit realm and that balance was what the tauren strive for.
+
+                The majority of the tauren later sided with Varok during the battle at the Gates of Orgrimmar. While Tauren Earthshakers joined Varok in the field, the rest of the tauren, aided by their Highmountain kin and the pandaren defended Thunder Bluff in case of a counterattack by the Banshee Loyalists. In time, they received word that Saurfang had challenged Sylvanas to Mak'gora, which ended with his death and the Banshee Queen abandoning the Horde.
+
+                After the defeat of N'Zoth in 34 ADP, the leaders of the Horde gathered together within the Orgrimmar Embassy with Baine representing the tauren and subsequently joining the Horde Council, a conglomerate of leaders who would represent their people's interests, which was created to lead the Horde.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Dragon Isles, Bovan Windtotem, Ohn'ahra, Windtotem tribe, Ohn'ahran Plains, centaur
+            -- zones = { "" },
+            text = [=[
+                After the Dragon Isles awakened in 40 ADP, Bovan Windtotem received a vision he believed from Ohn'ahra and led the Windtotem tribe to the Ohn'ahran Plains to figure out its meaning. The centaur of Clan Nokhud feigned friendship when they arrived and betrayed them in an ambush. Bovan and a group of braves lured them away from civilians, but many were killed and Bovan captured. Baine Bloodhoof searched for the missing tauren with the aid of an adventurer and Scout Tomul, but was highly wary of the Maruuk Centaur due to his bloody history with centaur of Kalimdor. With help from Boku, he saw a vision of a wounded Bovan being held captive by Jamoku at Nokhudon Hold and demanded they go immediately to rescue him.
+
+                However, Tomul thought it too dangerous to assault the Nokhud with their forces spread so thin. Baine's prejudice against the centaur led him to go on without them, and he snuck into Nokhudon Hold with the adventurer. They arrived too late and found Bovan tortured to death. In his rage and grief, Baine lashed out against the Nokhud, killing many centaur. He eventually drew the attention of Jamoku and swore to avenge his friend. Jamoku gained the upper hand in their duel and was about to strike down Baine, until Tomul arrived with reinforcements and turned the tide of battle. In the aftermath, Tomul revealed that several of her rangers died in the conflict. They then collected the bodies of the fallen and held a funeral honoring both the centaur and the tauren. Baine apologized to Tomul for letting his hatred cloud his judgment, to which she extended an offer of friendship.
+
+                A number of tauren joined the Primalists and launched an attack across the Dragon Isles. After the war against the Primalists, Kotori Lightningstride tried to repair the damage caused by the Primal Incarnates' followers.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: War in Khaz Algar, Thrall, Isle of Dorn, Xal'atath, The Fleet Arrives, Sunwalker Dezco
+            -- zones = { "" },
+            text = [=[
+                During the War in Khaz Algar in 42 ADP, the tauren were amongst the Horde forces that Thrall brought to the Isle of Dorn for the fight against Xal'atath. Tauren leaders like Sunwalker Dezco of the Dawnchaser tribe, Aponi Brightmane of the Sunwalkers, and Tahu Sagewind of the Seers could be found in the Tranquil Strand. Tauren Plainswalkers later arrived to aid the Arathi when the nerubians of Azj-Kahet launched an all-out assault on Hallowfall.
+            ]=],
+        },
+    },
+})
+-- === END: tauren ===
+
+-- === ENTRY: turkey ===
+-- generated: 2b25a09c9061
+NS.RegisterSpecies("turkey", {
+    kind = "species",
+    title = "Turkey",
+    subtitle = "Species",
+    source = "Turkey",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "turkey" },
+    facts = {},
+    summary = [=[
+        Turkeys are a species of bird. They are mainly known for their use as food: roasted turkey is the traditional main dish during Pilgrim's Bounty, and they are also eaten during the Feast of Winter Veil. Wild turkeys are normally found in the Howling Fjord and the Twilight Highlands, but during Pilgrim's Bounty they also appear in various other zones across Azeroth. Wild turkeys can fly, while domesticated types cannot. Some abnormally large turkeys can be used as mounts. Some such fierce giant turkeys are occasionally seen roaming the deep forests of Tirisfal Glades after the blighting during the Fourth War.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Generic turkey critters and Fjord Turkeys",
+            location = "The Howling Fjord",
+            zones = { "Howling Fjord" },
+        },
+        {
+            name = "Highlands Turkeys",
+            location = "The Twilight Highlands",
+            zones = { "Twilight Highlands" },
+        },
+        {
+            name = "Wild Turkeys appear",
+            location = "Elwynn Forest, Tirisfal Glades, the Ohn'ahran Plains, and the Isle of Dorn during Pilgrim's Bounty",
+            zones = { "Elwynn Forest", "Tirisfal Glades", "Ohn'ahran Plains", "Isle of Dorn", "Pilgrim's Bounty" },
+        },
+        {
+            name = "Lonely Turkeys can be summoned using the Turkey Caller",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[- Gobbles is a friend of Commander Schnottz, transformed by an ancient curse.]=],
+        },
+        {
+            title = "As a companion",
+            text = [=[
+                - Highlands Turkeys can be captured in pet battles in the Twilight Highlands.
+                - Plump Turkey is an achievement reward from Pilgrim, the Pilgrim's Bounty meta-achievement.
+                - Turkeys can be captured in pet battles in the Howling Fjord.
+            ]=],
+        },
+    },
+})
+-- === END: turkey ===
+
+-- === ENTRY: thornmaw ===
+-- generated: 9b1867978d5f
+NS.RegisterSpecies("thornmaw", {
+    kind = "species",
+    title = "Thornmaw",
+    subtitle = "Species",
+    source = "Thornmaw",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "thornmaw" },
+    facts = {},
+    summary = [=[
+        Thornmaws are quadrupedal florafaun predators native to Harandar. They are characterized by their sharp claws, thorn-studded limbs and tails, and a distinct bifurcated jaw lined with jagged barbs. They are normally very calm but can be quite dangerous when agitated.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Thornmaws are tameable by hunters as part of the scalehide pet family. Haranir hunters can tame them by default, while other races require the Trials of the Florafaun Hunter.
+            ]=],
+        },
+    },
+})
+-- === END: thornmaw ===
+
+-- === ENTRY: thunder_lizard ===
+-- generated: ef0ef31be615
+NS.RegisterSpecies("thunder_lizard", {
+    kind = "species",
+    title = "Thunder lizard",
+    subtitle = "Species",
+    source = "Thunder lizard",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "thunder lizard" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Thunder lizards are large, heavy-set reptiles with lightning abilities. They can be found in the Barrens, Desolace, Durotar, and the Stonetalon Mountains in Kalimdor. Vol'dun in Zandalar was once a lush jungle and the home of many great and powerful thunder lizards. Now their bones rest around the Temple of Akunda. They can also be found in the Forbidden Reach, Ohn'ahran Plains and Waking Shores on the Dragon Isles.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                According to tauren legends, thunder lizards are said to be rare kodos bound to the spirits of the sky and storm. The Guardian of Tirisfal, Aegwynn, has also claimed that the word "kodo" was used to refer to thunder lizards in the past. If this is true, thunder lizards would also be related to salamanders who are said to share a common ancestry with kodos. Thunder lizards might also be related to stegodons with whom they share many similarities, though what, if any, connection they have remains unknown.
+
+                Thunder lizards prefer canyons, plains, jungles, and forests. When in combat, they are capable of shooting lightning from their horn at a distance and dole out harsh headbutts at close range. Thunder lizards come in a wide variety of colors, including black, blue, gray, pink, and red.
+
+                Unlike most reptiles, thunder lizards have a herd mentality akin to that of cattle, so most of them tend to stay together. Their minds are usually focused on one of three things: eating, drinking, or sleeping. In addition to running very fast, those activities are generally all that occupy a thunder lizard's mind, except during mating season. They are, as such, either docile or stampeding, not having much of a middle ground between them. When enough of them run together, the sound resembles a raging thunderstorm. Thunder lizards are grazing animals, feeding on grass and other plants. They also enjoy fish if they get the opportunity; the thunder lizards of the dragon isles particularly like piranhas. They like to make their bedding out of grass.
+
+                Thunder lizards are capable of generating electricity even some time after death. Drowned thunder lizards in Thunder Ridge continue to regularly emit bursts of electricity strong enough to stun anyone nearby, long after their deaths. Thunder lizard tail also appears to hold some innate electricity-generating properties, even after death. If the tail is cut off a dead thunder lizard, it is possible to use it to send out a blast of electricity strong enough to instantly kill smaller creatures nearby.
+
+                Thunder lizards are among the apex predators of the Ohn'ahran Plains that the early Maruuk hero Rellen taught the centaur to fight, though in rare cases they have been known to bond with centaur and their close allies. The tauren of the Barrens have also long hunted thunder lizards, along with kodos, cheetahs, and zhevra. The Maruuk centaur make thunder lizard tenders, which contain residual electricity that tingles the tongue.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Thunder lizards are tameable by hunters as part of the Scalehide family.]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                Thunder lizards are creeps that can be found in the Ashenvale, Barrens, Felwood, Dungeon, and Underground tilesets. A large number of them appear in the Founding of Durotar mission; notably, Monsoon Wyrms appear near the Stonemaul clan village in the Old Hatreds mission of the Founding of Durotar campaign. Furthermore, an Ancient Storm Wyrm could be found in The Druids Arise. Eastern Kingdoms thunder lizards appeared in The Culling and The Crossing. Enraged thunder lizards native to Thunder Ridge also appear in the Founding of Durotar campaign, driven mad by a Kul Tiran lumber operation.
+            ]=],
+        },
+    },
+})
+-- === END: thunder_lizard ===
+
+-- === ENTRY: treasure_goblins_pack ===
+-- generated: a6a04f6f4956
+NS.RegisterSpecies("treasure_goblins_pack", {
+    kind = "species",
+    title = "Treasure Goblin's Pack",
+    subtitle = "Species",
+    source = "Treasure Goblin's Pack",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "treasure goblin's pack" },
+    creatureTypes = { "Humanoid" },
+    facts = {},
+    summary = [=[
+        Treasure Goblin's Pack is a companion, rewarded by the Diablo III: Reaper of Souls Collector's Edition.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Source",
+            text = [=[
+                Similar to past companions rewarded through purchasing the Collector's Editions, this item will be mailed to all characters on the account. It wast first shipped out on 28th of February 2014 (EU).
+            ]=],
+        },
+        {
+            title = "Pet Journal",
+            text = [=[Watch your coin purse.]=],
+        },
+        {
+            title = "Mail",
+            text = [=[Players are mailed this pet by The WoW Dev Team:]=],
+        },
+    },
+})
+-- === END: treasure_goblins_pack ===
+
+-- === ENTRY: twilight_dragonflight ===
+-- generated: 3cde8ac6a172
+NS.RegisterSpecies("twilight_dragonflight", {
+    kind = "species",
+    title = "Twilight dragonflight",
+    subtitle = "Species",
+    source = "Twilight dragonflight",
+    aliases = { "twilight_drake", "twilight_whelp", "twilight_dragon" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "twilight dragonflight" },
+    facts = {},
+    summary = [=[
+        The twilight dragonflight is a dragonflight created by the results of magical experiments carried out by Sintharia upon dragon eggs. Using ancient dragon artifacts and the powers of the nether dragons, Sintharia created a new breed of dragons that feed vampirically on all forms of mystical energy. The first encounter of these dragons with the outside world was by Krasus, Kalec, and Iridi. The draenei priestess thought of their appearance not as a shadow, but more akin to the day turning to night, like twilight as experienced on Azeroth. She thus dubbed them twilight dragons.
+
+        While Sintharia's experiments resulted in very unstable twilight drakes, and Nefarian's experiments resulted in infertile or deformed chromatic dragons, their efforts paved the way for Deathwing to perfect the process of breeding and artificially aging twilight dragons. These draconic aberrations were first seen in-game in Wrath of the Lich King, and became major antagonists in Cataclysm.
+
+        The twilight dragonflight was thought nearly extinct, most being killed in the war against Deathwing. During the third invasion of the Burning Legion, it was discovered that the twilight dragonflight survived, with a mature drake named Zeryxia leading them. After Zeryxia was killed, more twilight dragons were discovered within Grim Batol and elsewhere, as stone troggs unearthed deeper caverns wherein thousands more eggs had been laid. The flight was later led by the void dragon Vexiona during the Black Empire Campaign, until she was defeated in Ny'alotha, the Waking City.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Twilight dragon (mature)",
+        },
+        {
+            name = "Twilight drake",
+        },
+        {
+            name = "Twilight whelp",
+        },
+        {
+            name = "Twilight dragonspawn",
+        },
+        {
+            name = "Twilight drakonid",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                Twilight dragons resemble black dragons, but they glow with a greenish, red, or, more commonly, amethyst light. The earliest twilight dragons created by Sintharia had the ability to feed off of magical energy, particularly enemy dragons. The later dragons, those raised by Deathwing, may have similar abilities.
+
+                Twilight dragons also possess the ability to turn incorporeal at will, allowing attacks to pass through their bodies without harming them, though they cannot remain incorporeal indefinitely. This incorporeality is caused by them shifting into another plane known as the Twilight Realm. Strong twilight dragons such as Ultraxion, Halion, and Valiona and Theralion are also able to pull other people into the Twilight Realm with them.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Novel Lore",
+            -- Mentioned: Sintharia, Deathwing, nether dragon, Zzeraku, chrysalun chamber, dragonflight
+            -- zones = { "" },
+            text = [=[
+                The twilight dragonflight was first created by Sintharia, the prime-consort of Deathwing, who had been secretly manipulated to do so by the dark aspect. Eager to succeed where her hated mate had failed and create a new breed of dragon that would rule the world, Sintharia used a nether dragon named Zzeraku, which she captured with a chrysalun chamber, together with two draconic artifacts, to alter several dragon eggs from various dragonflights. The artifacts were an ancient blue dragon relic known as Balacgos's Bane, and shards of the infamous Demon Soul. Thought destroyed by the human mage Rhonin, Sintharia gathered several fragments of the Demon Soul and used the power within them to carry out her designs.
+
+                Sintharia's earliest creations proved unstable and were destroyed by Krasus and Kalec. However, they still displayed considerable power, having the ability to vampirically drain magical energy from any source. Sintharia's subsequent creation, Dargonax, proved even more powerful and far more cunning. Dargonax proved too ambitious and strong for Sintharia to completely control, even with fragments of the Demon Soul in her possession. Only the sacrifice of the nether dragon Zzeraku enabled Dargonax to be defeated, and in his death throes he seemingly destroyed Sintharia as well.
+
+                Although Sintharia and her creations were all slain, several of her unhatched twilight dragon eggs were taken from her lair in Grim Batol by Deathwing himself. Hiding in tunnels deep beneath Grim Batol, caverns older than any the dwarves had ever constructed, Deathwing had whispered his urgings to the unsuspecting former consort, making her believe that everything was according to her own designs. Even the name "twilight dragonflight" had been suggested to her by Deathwing, who actually got the idea from his Old God masters. He safely stored the twilight dragon eggs and began his plans to perfect the new dragonflight, intending to erase the failures of his family and use the newest breed of dragon for his own designs.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Ruby Sanctum, ADP, Nexus War, Obsidian Sanctum, Sartharion, Malygos
+            -- zones = { "" },
+            text = [=[
+                By the Year 27 ADP, Deathwing's continued absence led many to assume that Sintharia had been acting alone at Grim Batol, and that all her eggs had been destroyed. However, during the Nexus War a clutch of twilight eggs was discovered within the black dragonflight's volcanic chamber, the Obsidian Sanctum, protected by the black dragon Sartharion. With the red dragonflight already committed heavily to battling Malygos and the Scourge, Korialstrasz sent word of the twilight eggs to the Council of Six in Dalaran in the hope that adventurers could be found to deal with the situation. As he had hoped, a band of heroes was deployed in short order. After reaching the Sanctum, they had to fight not only Sartharion but also three twilight drakes: , , and . They were able to vanquish all the guardians, and the twilight eggs were destroyed. The incident went without fanfare, mention, or acknowledgment; and for a time, seemingly without retribution.
+
+                In order to shatter the Wyrmrest Accord and to crush those that would stand in the way of their master's reemergence into Azeroth, a powerful war party of the Black dragonflight, led by the fearsome twilight dragon Halion and his lieutenants Saviana Ragefire, Baltharus the Warborn and General Zarithrian, launched an assault upon the Ruby Sanctum beneath Wyrmrest Temple. A survivor of the initial attack, Sanctum Guardian Xerestrasza believed the true focus of their interest seemed to be the eggs kept there in the Sanctum. However, the heroes stopped them before they were allowed to succeed.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Grim Batol, Cataclysm, Sinestra (tactics), Sintharia, Twilight Caverns, Bastion of Twilight
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm in 28 ADP, it was further revealed that more dragons of the Twilight Brood were being created by a reanimated Sintharia in Twilight Caverns under the Bastion of Twilight. Twilight dragons are usually raised from stolen eggs from other dragonflights, which are then modified through dark magic. However, a "natural" egg found in Mount Hyjal revealed that one of their matriarchs, Desperiona, has become a viable broodmother.
+
+                At some point, twilight dragons led by Thyrinar attacked the Nexus in Coldarra. The dragons were defeated, and a vision of Arygos' betrayal was shown.
+
+                During the Siege of Wyrmrest Temple, the twilight dragonflight appeared to be nearly extinct. Though once vast in number, only a few dozen twilight dragons remained. Astride these hardened survivors are the last vestiges of the Twilight's Hammer's army: the elite drake riders of Deathwing's personal escort. Led by the insidious Warmaster Blackhorn, they moved with unholy purpose, driven to protect their dark master. Though adventurers seemingly brought down these last vestiges of the flight while pursuing Deathwing, some like Goriona managed to escape.
+
+                Heroes who proved their might in the gladiatorial arenas during the Cataclysm were awarded the most exceptional of the twilight drake broods.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Twilight Depths, Deepholm, Zeryxia, Sintharia, The Twilight Master
+            -- zones = { "" },
+            text = [=[
+                By the time of the third invasion of the Burning Legion in 32 ADP, the remnants of the twilight dragonflight rejoined the Twilight's Hammer in the Twilight Depths of Deepholm. They were led by the dragon Zeryxia, who answered to Sintharia's whispers from beyond the grave. Zeryxia had stored a huge cache of Twilight dragon eggs in the tunnels, which were also filled with young whelps and drakes. However, they were defeated by an attack led by the Farseer and Muln Earthfury, where Zeryxia was killed.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Alexstrasza, Kalecgos, Fourth War, Island Expedition, Azerite, adventurer
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War in 33 ADP, numerous twilight dragons, drakes, and dragonkin can appear on Island Expeditions, apparently drawn by the Azerite being mined by the Horde and Alliance. An adventurer brought a Battered Twilight Scale to an agent of the red dragonflight, Eryna, who revealed that the troggs had dug too deep and disturbed a previously-unknown massive cache of twilight dragon eggs below Grim Batol. Eryna claimed that she could sense thousands of heartbeats below Grim Batol, but she had no idea how many were truly down there, or where other caches might exist. She also saw them coming out of the citadel, being mobilized by someone.
+
+                At the Vermillion Redoubt in the Twilight Highlands, Void-twisted twilight dragonkin surrounded Alexstrasza, but a champion and Kalecgos arrived and helped subdue the invaders. A twilight dragon Vexiona was confronted in front of Grim Batol who before fleeing stated "Your pathetic dragonflights will fall. If you will not serve the master, then I will find one who will". Twilight Whelplings re-emerged outside of Grim Batol.
+            ]=],
+        },
+        {
+            title = "Visions of N'Zoth",
+            -- Mentioned: Black Empire Campaign, Velinaria, Dreliana, Darkwhisper, Blackwing Descent, Wrathion
+            -- zones = { "" },
+            text = [=[
+                During the Black Empire Campaign in 34 ADP, Vexonia, accompanied by Velinaria and Dreliana, led a band of Darkwhisper cultists in an assault on Blackwing Descent in an attempt to lure in and capture Wrathion, with the hopes of using his essence in a ritual to raise Onyxia and Nefarian as servants of N'Zoth. Not all Twilight Drakes seemed to hold their master's favor, as when Wrathion descended into Blackwing Descent, he found a drake, nearly dead from maiming by the Old Gods' forces by their experiments to augment them. This drake later aided the group against their former masters, going as far as to ferry the bearer of the Heart of Azeroth back to the Chamber of the Heart after they had destroyed the remains of Onyxia and Nefarian and forced Vexiona and Dark Inquisitor Xanesh to retreat to Ny'alotha.
+
+                The twilight dragonflight has had a fractured past and now has an uncertain future. Vexiona's clutch of eggs was kept in a chamber inside the Carapace of N'Zoth, exposing them to N'Zoth's corruption from a young age and driving them even more mad than other twilight dragons. After N'Zoth's defeat, one of them had their mind cleared by Wrathion.
+            ]=],
+        },
+    },
+})
+-- === END: twilight_dragonflight ===
+
+-- === ENTRY: threshadon ===
+-- generated: f4785945360c
+NS.RegisterSpecies("threshadon", {
+    kind = "species",
+    title = "Threshadon",
+    subtitle = "Species",
+    source = "Threshadon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "threshadon" },
+    facts = {},
+    summary = [=[
+        A threshadon or thresher is a large, long-necked aquatic reptile. They are found in the watery areas of Darkshore, Sholazar Basin, Dustwallow Marsh, the Wailing Caverns, the Wetlands, the Grizzly Hills and other areas. They produce ambergris. The threshers of Dustwallow Marsh produce a type of oil that was formerly used to fuel the Theramore lighthouse.
+
+        Threshadon meat is apparently tastier than crocolisk meat.
+
+        They can also be found in the waters of Kul Tiras. The Anglepoint Packing District processes them into food.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Darkshore Thresher (removed)",
+        },
+        {
+            name = "Deep Pool Threshfin (removed)",
+        },
+        {
+            name = "Deep Sea Threshadon (removed)",
+        },
+        {
+            name = "Deviate Lurker",
+        },
+        {
+            name = "Displaced Threshadon",
+        },
+        {
+            name = "Elder Darkshore Thresher (removed)",
+        },
+        {
+            name = "Elder Murk Thresher",
+        },
+        {
+            name = "Lake Thresher (removed)",
+        },
+        {
+            name = "Murk Thresher",
+        },
+        {
+            name = "River Thresher",
+        },
+        {
+            name = "Stranded Thresher",
+        },
+        {
+            name = "Subterranean Thresher",
+        },
+        {
+            name = "Young Murk Thresher",
+        },
+        {
+            name = "Young Threshadon (removed)",
+        },
+        {
+            name = "Mud Thresh",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Threshadon-related items",
+            text = [=[
+                - Piece of Threshadon Carcass is looted from a Fresh Threshadon Carcass in the Marshlands of Un'Goro Crater and is the favored food of Lar'korwi. Torwa Pathfinder wonders where Lar'korwi managed to find a threshadon, as it is quite odd for one to be found in Un'Goro.
+                  - Preserved Threshadon Meat is provided for The Bait for Lar'korwi.
+                - Thresher Eye formerly dropped from Darkshore Threshers and Elder Darkshore Threshers in Darkshore.
+                - Threshadon Ambergris and Threshadon Fang are world drops from various threshadon mobs.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                The threshadon resembles a plesiosauroid, a clade consisting of long-necked plesiosaurs that lived in the late Triassic and Cretaceous periods. They were likely inspired by fictionalized depictions of them, such as the Loch Ness Monster, due to shared inaccuracies like the highly flexible neck. In real life, plesiosauroids were unable to raise their neck over the water and could not form the swan-like pose seen in several in-game animations.
+            ]=],
+        },
+    },
+})
+-- === END: threshadon ===
