@@ -10,6 +10,10 @@
  *   5. Missing Species references (named.species and [[species:...]] links)
  *   6. Spoiler hygiene (no static Habitat facts on Species, no Notes and trivia)
  *   7. Species keyword collisions & overly generic keywords
+ *   8. Full parse of the data-only Lua subset (missing commas, stray tokens, non-register calls)
+ *   9. Field schema per entry, ability, section, sub-group and history item: duplicate fields
+ *      (error), unknown/misspelled fields and wrong value types (warnings)
+ *  10. Abilities with neither spellID nor name, and aliasIDs claimed twice or clashing with an entry
  *
  * Usage:
  *   node tools/validate-lore.mjs
@@ -20,6 +24,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseLuaData } from "./lua-data-parser.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
@@ -215,6 +220,176 @@ function checkLuaSyntax(filePath, src) {
     return errors;
 }
 
+// Fields the addon reads, per context. Type "records:<ctx>" is a list of tables checked against
+// that context; "facts" is a list of { "Label", "Value" } pairs. Runtime-only optional fields
+// (minKills, excludeKeywords, ...) are listed so using them never trips the typo check.
+const LORE_SCHEMA = {
+    "NS.RegisterNamedMob": {
+        name: "string", subtitle: "string", species: "string", zone: "string", source: "string",
+        facts: "facts", summary: "string", sections: "records:section", abilities: "records:ability",
+        aliasIDs: "number[]", history: "records:history", exactIDOnly: "boolean",
+    },
+    "NS.RegisterSpecies": {
+        kind: "string", title: "string", subtitle: "string", source: "string", keywords: "string[]",
+        excludeKeywords: "string[]", creatureTypes: "string[]", npcIDs: "number[]", aliases: "string[]",
+        facts: "facts", summary: "string", subgroupLabel: "string", subgroups: "records:subgroup",
+        sections: "records:section", history: "records:history",
+    },
+    ability: { spellID: "number", name: "string", text: "string", requireObservation: "boolean", unlockKills: "number" },
+    section: { title: "string", text: "string", minKills: "number", zones: "string[]" },
+    history: { title: "string", text: "string", minKills: "number", zones: "string[]" },
+    subgroup: { name: "string", text: "string", location: "string", leader: "string", zones: "string[]", requireName: "boolean" },
+};
+
+function editDistance(a, b) {
+    const dp = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+    for (let j = 1; j <= b.length; j++) dp[0][j] = j;
+    for (let i = 1; i <= a.length; i++) {
+        for (let j = 1; j <= b.length; j++) {
+            dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        }
+    }
+    return dp[a.length][b.length];
+}
+
+function suggestField(key, known) {
+    let best = null;
+    let bestDist = 3;
+    for (const k of known) {
+        const d = editDistance(key.toLowerCase(), k.toLowerCase());
+        if (d < bestDist) {
+            best = k;
+            bestDist = d;
+        }
+    }
+    return best ? ` (did you mean "${best}"?)` : "";
+}
+
+function luaTypeOf(value) {
+    return value.type === "vararg" ? "..." : value.type;
+}
+
+/**
+ * Parses a lore file for real and checks every registered entry against LORE_SCHEMA.
+ * aliasClaims collects { aliasID -> [owner] } across files for the cross-file collision check.
+ */
+function checkLoreStructure(rel, src, out, aliasClaims, primaryMobIDs) {
+    let parsed;
+    try {
+        parsed = parseLuaData(src);
+    } catch (err) {
+        out.errors.push(`${rel}:${err.line ?? "?"} Lua syntax error: ${err.message.replace(/^line \d+: /, "")}`);
+        out.stats.grammarErrors++;
+        return;
+    }
+
+    const checkTable = (table, ctxName, where) => {
+        const schema = LORE_SCHEMA[ctxName];
+        const seen = new Map();
+        for (const field of table.fields) {
+            const at = `${rel}:${field.line}`;
+            if (seen.has(field.key)) {
+                out.errors.push(
+                    `${at} Duplicate field "${field.key}" in ${where} (also on line ${seen.get(field.key)}); Lua silently keeps only the last one`
+                );
+                out.stats.duplicateFields++;
+                continue;
+            }
+            seen.set(field.key, field.line);
+
+            const expected = schema[field.key];
+            if (!expected) {
+                out.warnings.push(`${at} Unknown field "${field.key}" in ${where}${suggestField(String(field.key), Object.keys(schema))}`);
+                out.stats.unknownFields++;
+                continue;
+            }
+            checkValue(field.value, expected, `${where}.${field.key}`, at);
+        }
+        if (table.array.length > 0) {
+            out.warnings.push(`${rel}:${table.line} ${where} has ${table.array.length} unnamed value(s); every entry here should be "field = value"`);
+            out.stats.typeMismatches++;
+        }
+    };
+
+    const typeWarning = (at, where, expected, value) => {
+        out.warnings.push(`${at} ${where} should be ${expected}, found ${luaTypeOf(value)}`);
+        out.stats.typeMismatches++;
+    };
+
+    const checkValue = (value, expected, where, at) => {
+        if (expected === "string" || expected === "number" || expected === "boolean") {
+            if (value.type !== expected) typeWarning(at, where, `a ${expected}`, value);
+            return;
+        }
+        if (value.type !== "table") {
+            typeWarning(at, where, "a table", value);
+            return;
+        }
+        if (expected === "string[]" || expected === "number[]") {
+            const itemType = expected.slice(0, -2);
+            value.array.forEach((item, i) => {
+                if (item.type !== itemType) typeWarning(`${rel}:${item.line}`, `${where}[${i + 1}]`, `a ${itemType}`, item);
+            });
+            return;
+        }
+        if (expected === "facts") {
+            value.array.forEach((item, i) => {
+                const ok = item.type === "table" && item.array.length === 2 && item.fields.length === 0
+                    && item.array.every((v) => v.type === "string");
+                if (!ok) typeWarning(`${rel}:${item.line}`, `${where}[${i + 1}]`, 'a { "Label", "Value" } pair', item);
+            });
+            return;
+        }
+        if (expected.startsWith("records:")) {
+            const ctxName = expected.slice("records:".length);
+            value.array.forEach((item, i) => {
+                if (item.type !== "table") {
+                    typeWarning(`${rel}:${item.line}`, `${where}[${i + 1}]`, "a table", item);
+                    return;
+                }
+                checkTable(item, ctxName, `${where}[${i + 1}]`);
+                if (ctxName === "ability") {
+                    const hasID = item.fields.some((f) => f.key === "spellID" && f.value.type === "number");
+                    const hasName = item.fields.some((f) => f.key === "name" && f.value.type === "string" && f.value.value.trim() !== "");
+                    if (!hasID && !hasName) {
+                        out.warnings.push(
+                            `${rel}:${item.line} ${where}[${i + 1}] has neither spellID nor name: it can never be observed or unlocked by a Field Insight`
+                        );
+                        out.stats.anonymousAbilities++;
+                    }
+                }
+            });
+        }
+    };
+
+    for (const call of parsed.calls) {
+        const at = `${rel}:${call.line}`;
+        if (!LORE_SCHEMA[call.callee] || !call.callee.startsWith("NS.")) {
+            out.errors.push(`${at} Unexpected call ${call.callee}(): lore files may only register entries`);
+            continue;
+        }
+        const [keyArg, tableArg] = call.args;
+        const isMob = call.callee === "NS.RegisterNamedMob";
+        const keyOK = keyArg && (keyArg.type === "string" || (isMob && keyArg.type === "number"));
+        if (!keyOK || call.args.length !== 2 || !tableArg || tableArg.type !== "table") {
+            out.errors.push(`${at} ${call.callee} needs (${isMob ? "npcID or key" : '"id"'}, { ... }); this call is ignored by the addon`);
+            continue;
+        }
+        const label = `${isMob ? "mob" : "species"} ${JSON.stringify(keyArg.value)}`;
+        checkTable(tableArg, call.callee, label);
+
+        if (isMob) {
+            if (keyArg.type === "number") primaryMobIDs.set(keyArg.value, label);
+            const aliasField = tableArg.fields.find((f) => f.key === "aliasIDs");
+            for (const item of aliasField?.value.array || []) {
+                if (item.type !== "number") continue;
+                if (!aliasClaims.has(item.value)) aliasClaims.set(item.value, []);
+                aliasClaims.get(item.value).push({ label, at: `${rel}:${item.line}`, ownKey: keyArg.value });
+            }
+        }
+    }
+}
+
 function splitEntryBlocks(src) {
     const blocks = [];
     const re = /^-- === ENTRY: ([^\r\n]+?) ===\r?\n([\s\S]*?)^-- === END: \1 ===/gm;
@@ -240,7 +415,16 @@ function main() {
         duplicateKeywords: 0,
         riskyKeywords: 0,
         totalBytes: 0,
+        grammarErrors: 0,
+        duplicateFields: 0,
+        unknownFields: 0,
+        typeMismatches: 0,
+        anonymousAbilities: 0,
+        aliasCollisions: 0,
     };
+    const structureOut = { errors, warnings, stats };
+    const aliasClaims = new Map(); // aliasID -> [{ label, at, ownKey }]
+    const primaryMobIDs = new Map(); // npcID -> label
 
     // 1. Check Zones.xml manifest sync (recursively supports continent subfolders)
     const diskZoneFiles = [];
@@ -288,7 +472,13 @@ function main() {
     if (fs.existsSync(SPECIES_FILE)) {
         const spSrc = fs.readFileSync(SPECIES_FILE, "utf8");
         stats.totalBytes += Buffer.byteLength(spSrc, "utf8");
-        errors.push(...checkLuaSyntax(SPECIES_FILE, spSrc));
+        const spSyntaxErrors = checkLuaSyntax(SPECIES_FILE, spSrc);
+        errors.push(...spSyntaxErrors);
+        // The full parse only runs on files whose brackets and strings are sound, so one broken
+        // string is reported once instead of cascading into parser noise.
+        if (spSyntaxErrors.length === 0) {
+            checkLoreStructure("Lore/Species.lua", spSrc, structureOut, aliasClaims, primaryMobIDs);
+        }
 
         // Direct RegisterSpecies scan (works for both generated and hand-authored entries)
         for (const m of spSrc.matchAll(/NS\.RegisterSpecies\(\s*"([^"]+)"\s*,/g)) {
@@ -376,7 +566,11 @@ function main() {
         stats.zoneFiles++;
         stats.totalBytes += Buffer.byteLength(src, "utf8");
 
-        errors.push(...checkLuaSyntax(fullPath, src));
+        const zoneSyntaxErrors = checkLuaSyntax(fullPath, src);
+        errors.push(...zoneSyntaxErrors);
+        if (zoneSyntaxErrors.length === 0) {
+            checkLoreStructure(rel.replace(/\\/g, "/"), src, structureOut, aliasClaims, primaryMobIDs);
+        }
 
         // Registered mob keys (numeric or string)
         for (const m of src.matchAll(/NS\.RegisterNamedMob\(\s*(\d+|"[^"]+")\s*,/g)) {
@@ -442,6 +636,25 @@ function main() {
         warnings.push(`Unresolved [[species:${target}]] link (${cnt} ref${cnt === 1 ? "" : "s"})`);
     }
 
+    // aliasIDs fold extra npcIDs into one entry; a second claimant or a clash with another
+    // entry's own npcID makes the in-game lookup depend on file load order.
+    for (const [aliasID, claims] of aliasClaims.entries()) {
+        for (const claim of claims) {
+            if (claim.ownKey === aliasID) {
+                warnings.push(`${claim.at} ${claim.label} lists its own npcID ${aliasID} in aliasIDs`);
+                stats.aliasCollisions++;
+            } else if (primaryMobIDs.has(aliasID)) {
+                warnings.push(`${claim.at} ${claim.label} claims aliasID ${aliasID}, which is already its own entry (${primaryMobIDs.get(aliasID)})`);
+                stats.aliasCollisions++;
+            }
+        }
+        const owners = [...new Set(claims.map((c) => c.label))];
+        if (owners.length > 1) {
+            warnings.push(`aliasID ${aliasID} claimed by several entries: ${claims.map((c) => `${c.label} (${c.at})`).join(", ")}`);
+            stats.aliasCollisions++;
+        }
+    }
+
     for (const link of npcLinksToCheck) {
         if (!namedMobOwners.has(link.target)) {
             stats.unresolvedNpcLinks++;
@@ -455,11 +668,17 @@ function main() {
     console.log(`  Named mobs:              ${stats.namedMobs}`);
     console.log(`  Species (+ aliases):     ${stats.species} (+ ${stats.speciesAliases} aliases)`);
     console.log(`  Syntax / hard errors:    ${errors.length}`);
+    console.log(`    Lua grammar errors:    ${stats.grammarErrors}`);
+    console.log(`    Duplicate fields:      ${stats.duplicateFields}`);
     console.log(`  Warnings:                ${warnings.length}`);
     console.log(`    Unresolved species:    ${missingSpeciesCounts.size} unique (${stats.brokenSpeciesRefs} mobs)`);
     console.log(`    Unresolved sp. links:  ${missingLinkTargets.size} unique (${stats.brokenSpeciesLinks} refs)`);
     console.log(`    Duplicate keywords:    ${stats.duplicateKeywords}`);
     console.log(`    Risky short keywords:  ${stats.riskyKeywords}`);
+    console.log(`    Unknown fields:        ${stats.unknownFields}`);
+    console.log(`    Wrong value types:     ${stats.typeMismatches}`);
+    console.log(`    Abilities w/o id/name: ${stats.anonymousAbilities}`);
+    console.log(`    aliasID conflicts:     ${stats.aliasCollisions}`);
     if (stats.unresolvedNpcLinks > 0) {
         console.log(`    Unimported npc links:  ${stats.unresolvedNpcLinks} (expected until all zones imported)`);
     }
