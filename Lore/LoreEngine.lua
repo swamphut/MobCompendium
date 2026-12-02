@@ -14,7 +14,9 @@ local allSpeciesStatsBuilt = false
 local mobToSpeciesCache = {}
 local speciesScheduleCache = {}
 local mobCompletionCache = {}
+local speciesCompletionCache = {}
 local speciesMatchCache = {}
+local lowerSpellNameCache = {}
 
 -- =========================================================================
 -- Normalization Helpers
@@ -109,6 +111,7 @@ function LoreEngine.InvalidateCache(fullReset)
     speciesStatsCache = {}
     allSpeciesStatsBuilt = false
     mobCompletionCache = {}
+    speciesCompletionCache = {}
     if fullReset then
         mobToSpeciesCache = {}
     end
@@ -1254,6 +1257,25 @@ local function IsAbilityUnlockedByInsight(mobData, ability)
     return false
 end
 
+-- Spell names are static for the session; only successful lookups are cached so spells whose
+-- data is not loaded yet are retried later.
+local function GetLowerSpellName(spellID)
+    local cached = lowerSpellNameCache[spellID]
+    if cached then
+        return cached
+    end
+    if not (C_Spell and C_Spell.GetSpellInfo) then
+        return nil
+    end
+    local info = C_Spell.GetSpellInfo(spellID)
+    if info and type(info.name) == "string" then
+        cached = info.name:lower()
+        lowerSpellNameCache[spellID] = cached
+        return cached
+    end
+    return nil
+end
+
 -- Checks whether a wiki-documented ability is unlocked for a creature.
 -- Returns: isUnlocked (boolean), method ("observed" | "insight" | "studied" | nil)
 function LoreEngine.IsAbilityObserved(npcID, ability, abilityIndex)
@@ -1271,11 +1293,8 @@ function LoreEngine.IsAbilityObserved(npcID, ability, abilityIndex)
         if type(ability.name) == "string" and ability.name ~= "" and C_Spell and C_Spell.GetSpellInfo then
             local targetName = ability.name:lower()
             for recordedID, _ in pairs(spells) do
-                if type(recordedID) == "number" then
-                    local info = C_Spell.GetSpellInfo(recordedID)
-                    if info and type(info.name) == "string" and info.name:lower() == targetName then
-                        return true, "observed"
-                    end
+                if type(recordedID) == "number" and GetLowerSpellName(recordedID) == targetName then
+                    return true, "observed"
                 end
             end
         end
@@ -1310,11 +1329,8 @@ function LoreEngine.HasSpellOrSameName(spells, spellID, fallbackName)
     if type(targetName) == "string" and targetName ~= "" and C_Spell and C_Spell.GetSpellInfo then
         local lowerTarget = targetName:lower()
         for existingID, _ in pairs(spells) do
-            if type(existingID) == "number" then
-                local info = C_Spell.GetSpellInfo(existingID)
-                if info and type(info.name) == "string" and info.name:lower() == lowerTarget then
-                    return true
-                end
+            if type(existingID) == "number" and GetLowerSpellName(existingID) == lowerTarget then
+                return true
             end
         end
     end
@@ -1820,6 +1836,45 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
     }
 end
 
+-- Zone filters only reorder species rows (matchesCurrentZone), never change what is unlocked,
+-- so one evaluation per species serves every mob and encounter until the next InvalidateCache.
+function LoreEngine.GetSpeciesCompletion(species)
+    if not species or not species.id then
+        return nil
+    end
+    local cached = speciesCompletionCache[species.id]
+    if cached then
+        return cached
+    end
+
+    local stats = LoreEngine.GetSpeciesStats(species.id)
+    local summary = LoreEngine.EvaluateSpeciesSummary(species, stats)
+    local _, subDiscovered, subTotal = LoreEngine.EvaluateSubgroups(species, stats, nil, nil)
+    local _, histUnlocked, histTotal = LoreEngine.EvaluateHistory(species, stats, nil, nil)
+    subDiscovered, subTotal = subDiscovered or 0, subTotal or 0
+    histUnlocked, histTotal = histUnlocked or 0, histTotal or 0
+
+    local complete = not (summary and summary.hasMore)
+        and subDiscovered >= subTotal
+        and histUnlocked >= histTotal
+    if complete then
+        for _, item in ipairs(LoreEngine.EvaluateSections(species, stats, nil, nil) or {}) do
+            if not item.fullyUnlocked then
+                complete = false
+                break
+            end
+        end
+    end
+
+    cached = {
+        complete = complete,
+        subgroupsDiscovered = subDiscovered,
+        historyUnlocked = histUnlocked,
+    }
+    speciesCompletionCache[species.id] = cached
+    return cached
+end
+
 -- Evaluates how completely a creature's Lore entry has been discovered for list indicators:
 --   "complete"     -> Creature entry AND its Species lore (summary, sections, subgroups, history) are 100% unlocked.
 --   "mob_complete" -> This creature's own abilities & notes are 100% unlocked, but its Species still has locked lore.
@@ -1835,48 +1890,43 @@ function LoreEngine.GetMobCompletionStatus(npcID, filterParent, filterZone)
         return cached
     end
 
-    local bundle = LoreEngine.ResolveMobLore(npcID, filterParent, filterZone)
-    if not bundle or not bundle.hasAnyLore then
+    -- Same resolution as ResolveMobLore, minus the display text and Field Insight lookups the
+    -- status never needs; species-level completeness comes from the per-species cache.
+    local mobData, resolvedID = LoreEngine.FindDBEntryForNpcID(npcID)
+    local effectiveID = resolvedID or npcID
+    local named = LoreEngine.GetNamedMob(effectiveID, mobData and mobData.name, filterParent, filterZone)
+    local species = LoreEngine.ResolveSpeciesForMob(effectiveID, mobData and mobData.name or (named and named.name))
+    if not named and not species then
         mobCompletionCache[cacheKey] = "none"
         return "none"
     end
 
-    local mobComplete = true
-    if bundle.named then
-        if (bundle.namedAbilitiesObserved or 0) < (bundle.namedAbilitiesTotal or 0) then
-            mobComplete = false
-        else
-            for _, item in ipairs(bundle.namedSections or {}) do
+    local mobComplete = false
+    if named then
+        local _, observed, total = LoreEngine.EvaluateAbilities(named, npcID)
+        mobComplete = (observed or 0) >= (total or 0)
+        if mobComplete then
+            local insightSections = mobData and mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
+            local sections = LoreEngine.EvaluateSections(named, LoreEngine.GetMobSectionStats(mobData), filterParent, filterZone, insightSections)
+            for _, item in ipairs(sections or {}) do
                 if not item.fullyUnlocked then
                     mobComplete = false
                     break
                 end
             end
         end
-    else
-        mobComplete = false
     end
 
     local speciesComplete = true
-    if bundle.species then
-        if (bundle.speciesSummary and bundle.speciesSummary.hasMore)
-            or (bundle.speciesSubgroupsDiscovered or 0) < (bundle.speciesSubgroupsTotal or 0)
-            or (bundle.speciesHistoryUnlocked or 0) < (bundle.speciesHistoryTotal or 0) then
-            speciesComplete = false
-        else
-            for _, item in ipairs(bundle.speciesSections or {}) do
-                if not item.fullyUnlocked then
-                    speciesComplete = false
-                    break
-                end
-            end
-        end
+    if species then
+        local completion = LoreEngine.GetSpeciesCompletion(species)
+        speciesComplete = completion ~= nil and completion.complete
     end
 
     local result = "incomplete"
-    if (bundle.named and mobComplete and speciesComplete) or (not bundle.named and bundle.species and speciesComplete) then
+    if (named and mobComplete and speciesComplete) or (not named and species and speciesComplete) then
         result = "complete"
-    elseif bundle.named and mobComplete then
+    elseif named and mobComplete then
         result = "mob_complete"
     end
     mobCompletionCache[cacheKey] = result

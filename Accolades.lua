@@ -1443,6 +1443,13 @@ local function EvaluateSpeciesProgress(species, precomputedStats)
         return false, 0, 0
     end
 
+    if NS.LoreEngine.GetSpeciesCompletion then
+        local completion = NS.LoreEngine.GetSpeciesCompletion(species)
+        if completion then
+            return completion.complete, completion.subgroupsDiscovered, completion.historyUnlocked
+        end
+    end
+
     local isMastered = true
     local subDiscovered = 0
     local histUnlocked = 0
@@ -2085,7 +2092,11 @@ local function RunEvaluateNow(opts)
     end
 
     local silent = opts and opts.silent == true
+    local debugStart = NS.Core and NS.Core.debugMode and debugprofilestop and debugprofilestop() or nil
     local stats = Accolades.ComputeStats()
+    if debugStart then
+        print(string.format("|cff00ffffMobCompendium:|r Accolade stats pass took %.1f ms", debugprofilestop() - debugStart))
+    end
     local newlyUnlocked = {}
 
     local function TryUnlock(def)
@@ -2146,24 +2157,61 @@ local function RunEvaluateNow(opts)
     return newlyUnlocked
 end
 
+local deferredUntilCombatEnd = false
+
+local function IsPlayerInCombat()
+    if InCombatLockdown then
+        return InCombatLockdown() == true
+    end
+    return NS.Core and NS.Core.inCombat == true
+end
+
+local function ScheduleEvaluate()
+    if pendingEvaluateTimer then
+        pendingEvaluateTimer:Cancel()
+    end
+    pendingEvaluateTimer = C_Timer.NewTimer(0.35, function()
+        pendingEvaluateTimer = nil
+        -- A new pull may have started during the debounce window.
+        if IsPlayerInCombat() then
+            deferredUntilCombatEnd = true
+            return
+        end
+        RunEvaluateNow()
+    end)
+end
+
 -- Evaluates all unearned accolades against the current database.
--- By default debounces by 0.35s so mob kills and AoE pulls never hitch the kill frame and
--- coalesce into a single pass. Pass { silent = true } or { immediate = true } to run synchronously.
+-- By default debounces by 0.35s and waits until combat ends, so kills never hitch mid-fight and
+-- a whole pull coalesces into one pass. Pass { silent = true } or { immediate = true } to run synchronously.
 function Accolades.Evaluate(opts)
     if (opts and (opts.silent or opts.immediate)) or not (C_Timer and C_Timer.NewTimer) then
         if pendingEvaluateTimer then
             pendingEvaluateTimer:Cancel()
             pendingEvaluateTimer = nil
         end
+        deferredUntilCombatEnd = false
         return RunEvaluateNow(opts)
     end
 
-    if pendingEvaluateTimer then
-        pendingEvaluateTimer:Cancel()
+    if IsPlayerInCombat() then
+        deferredUntilCombatEnd = true
+        if pendingEvaluateTimer then
+            pendingEvaluateTimer:Cancel()
+            pendingEvaluateTimer = nil
+        end
+        return {}
     end
-    pendingEvaluateTimer = C_Timer.NewTimer(0.35, function()
-        pendingEvaluateTimer = nil
-        RunEvaluateNow(opts)
-    end)
+
+    ScheduleEvaluate()
     return {}
 end
+
+local combatWatcher = CreateFrame("Frame")
+combatWatcher:RegisterEvent("PLAYER_REGEN_ENABLED")
+combatWatcher:SetScript("OnEvent", function()
+    if deferredUntilCombatEnd then
+        deferredUntilCombatEnd = false
+        ScheduleEvaluate()
+    end
+end)
