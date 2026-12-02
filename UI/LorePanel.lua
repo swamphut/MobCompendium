@@ -720,7 +720,7 @@ function LorePanel.Render(resetScroll)
             NS.Accolades.Evaluate()
         end
         if currentView and currentView.kind == "mob" and NS.UpdateUI then
-            NS.UpdateUI()
+            NS.UpdateUI(true)
         else
             if NS.UI and NS.UI.List and NS.UI.List.Update then
                 NS.UI.List.Update()

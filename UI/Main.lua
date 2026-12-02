@@ -306,13 +306,11 @@ function NS.SetActiveTab(tabKey)
     end
 end
 
--- Refreshing both the list and the active selection ensures live kill increments, loot drops,
--- and post-combat harvested spells appear immediately if the window is already open.
--- When the window is closed, skip expensive list/panel rebuilds (re-opening calls UpdateUI).
-function NS.UpdateUI()
-    if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
-        NS.LoreEngine.InvalidateCache()
-    end
+local UPDATE_COALESCE_DELAY = 0.1
+local refreshScheduled = false
+
+local function RefreshVisibleUI()
+    refreshScheduled = false
     if not mainFrame or not mainFrame:IsShown() then
         return
     end
@@ -327,6 +325,30 @@ function NS.UpdateUI()
     end
     if NS.UI.List and NS.UI.List.RefreshSelected then
         NS.UI.List.RefreshSelected()
+    end
+end
+
+-- When the window is closed, skip expensive list/panel rebuilds (re-opening calls UpdateUI).
+-- Data events (kills, loot, harvests) share one rebuild per UPDATE_COALESCE_DELAY so an AoE pull
+-- does not rebuild the whole window once per mob; pass immediate = true for user actions.
+function NS.UpdateUI(immediate)
+    if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
+        NS.LoreEngine.InvalidateCache()
+    end
+    if not mainFrame or not mainFrame:IsShown() then
+        return
+    end
+    if immediate or not (C_Timer and C_Timer.After) then
+        RefreshVisibleUI()
+        return
+    end
+    if not refreshScheduled then
+        refreshScheduled = true
+        C_Timer.After(UPDATE_COALESCE_DELAY, function()
+            if refreshScheduled then
+                RefreshVisibleUI()
+            end
+        end)
     end
 end
 
@@ -514,14 +536,14 @@ end
 function NS.ToggleUI()
     if not mainFrame then
         NS.CreateUI()
-        NS.UpdateUI()
+        NS.UpdateUI(true)
         return
     end
     if mainFrame:IsShown() then
         mainFrame:Hide()
     else
         mainFrame:Show()
-        NS.UpdateUI()
+        NS.UpdateUI(true)
     end
 end
 
@@ -545,7 +567,7 @@ function NS.OpenToMob(npcID, rightTabKey)
     if npcID and NS.UI.List and NS.UI.List.SelectMob then
         NS.UI.List.SelectMob(npcID)
     else
-        NS.UpdateUI()
+        NS.UpdateUI(true)
     end
 end
 
