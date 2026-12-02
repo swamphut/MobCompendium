@@ -1419,11 +1419,12 @@ local function EarliestEncounterTimestamp(mobData)
     return earliest or 0
 end
 
-local function EvaluateSpeciesProgress(species)
+local function EvaluateSpeciesProgress(species, precomputedStats)
     if not species or not species.id or not NS.LoreEngine then
         return false, 0, 0
     end
-    local speciesStats = NS.LoreEngine.GetSpeciesStats and NS.LoreEngine.GetSpeciesStats(species.id)
+    local speciesStats = precomputedStats
+        or (NS.LoreEngine.GetSpeciesStats and NS.LoreEngine.GetSpeciesStats(species.id))
     if not speciesStats or (speciesStats.totalKills or 0) <= 0 then
         return false, 0, 0
     end
@@ -1490,27 +1491,34 @@ local function HasSpentInsightOnMob(mobData)
 end
 
 local function IsPatientObserverCandidate(npcID, mobData)
-    if not NS.LoreEngine or not NS.LoreEngine.ResolveMobLore or HasSpentInsightOnMob(mobData) then
+    local le = NS.LoreEngine
+    if not le or not le.GetNamedMob or HasSpentInsightOnMob(mobData) then
         return false
     end
     if type(mobData.encounters) ~= "table" then
         return false
     end
+    local mobStats = nil
+    local insightSections = mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
     for _, enc in pairs(mobData.encounters) do
         if type(enc) == "table" and not (NS.IsInstanceType and NS.IsInstanceType(enc.instType)) then
-            local bundle = NS.LoreEngine.ResolveMobLore(npcID, enc.parentMap, enc.zoneName, false)
-            if bundle and bundle.named
-                and (bundle.namedAbilitiesTotal or 0) >= 3
-                and (bundle.namedAbilitiesObserved or 0) >= (bundle.namedAbilitiesTotal or 0) then
-                local sectionsDone = true
-                for _, item in ipairs(bundle.namedSections or {}) do
-                    if not item.fullyUnlocked then
-                        sectionsDone = false
-                        break
+            local named = le.GetNamedMob(npcID, mobData.name, enc.parentMap, enc.zoneName)
+            if named and type(named.abilities) == "table" and #named.abilities >= 3 then
+                local _, observed, total = le.EvaluateAbilities(named, npcID)
+                if (total or 0) >= 3 and (observed or 0) >= total then
+                    local sectionsDone = true
+                    if type(named.sections) == "table" and #named.sections > 0 then
+                        mobStats = mobStats or le.GetMobSectionStats(mobData)
+                        for _, item in ipairs(le.EvaluateSections(named, mobStats, enc.parentMap, enc.zoneName, insightSections) or {}) do
+                            if not item.fullyUnlocked then
+                                sectionsDone = false
+                                break
+                            end
+                        end
                     end
-                end
-                if sectionsDone then
-                    return true
+                    if sectionsDone then
+                        return true
+                    end
                 end
             end
         end
@@ -1961,19 +1969,23 @@ function Accolades.ComputeStats()
         end
     end
 
-    if NS.Lore and type(NS.Lore.Species) == "table" then
-        local seenSpecies = {}
-        for _, species in pairs(NS.Lore.Species) do
-            if type(species) == "table" and species.id and not seenSpecies[species.id] then
-                seenSpecies[species.id] = true
-                local isSpeciesMastered, subDiscovered, histUnlocked = EvaluateSpeciesProgress(species)
-                stats.discoveredSubgroupsCount = stats.discoveredSubgroupsCount + subDiscovered
-                stats.unlockedHistoryCount = stats.unlockedHistoryCount + histUnlocked
-                if isSpeciesMastered then
-                    stats.masteredSpeciesCount = stats.masteredSpeciesCount + 1
-                    local spTitle = species.title or species.id
-                    if not stats.firstMasteredSpeciesName or spTitle < stats.firstMasteredSpeciesName then
-                        stats.firstMasteredSpeciesName = spTitle
+    -- Only evaluate species the player has actually encountered (from the single-pass stats index)
+    -- instead of scanning every registered species across all expansions on every evaluation.
+    if NS.LoreEngine and NS.LoreEngine.GetAllSpeciesStats and NS.LoreEngine.GetSpecies then
+        local allSpeciesStats = NS.LoreEngine.GetAllSpeciesStats()
+        for spID, spStats in pairs(allSpeciesStats) do
+            if spStats and (spStats.totalKills or 0) > 0 then
+                local species = NS.LoreEngine.GetSpecies(spID)
+                if species then
+                    local isSpeciesMastered, subDiscovered, histUnlocked = EvaluateSpeciesProgress(species, spStats)
+                    stats.discoveredSubgroupsCount = stats.discoveredSubgroupsCount + subDiscovered
+                    stats.unlockedHistoryCount = stats.unlockedHistoryCount + histUnlocked
+                    if isSpeciesMastered then
+                        stats.masteredSpeciesCount = stats.masteredSpeciesCount + 1
+                        local spTitle = species.title or species.id
+                        if not stats.firstMasteredSpeciesName or spTitle < stats.firstMasteredSpeciesName then
+                            stats.firstMasteredSpeciesName = spTitle
+                        end
                     end
                 end
             end
@@ -2029,9 +2041,9 @@ function Accolades.GetSummary()
     return earned, total
 end
 
--- Evaluates all unearned accolades against the current database.
--- Pass { silent = true } on login for retroactive credit without firing toast spam.
-function Accolades.Evaluate(opts)
+local pendingEvaluateTimer = nil
+
+local function RunEvaluateNow(opts)
     local store = EnsureStore()
     if not store then
         return {}
@@ -2105,5 +2117,33 @@ function Accolades.Evaluate(opts)
         end
     end
 
+    if #newlyUnlocked > 0 and NS.IsMainWindowShown and NS.IsMainWindowShown()
+        and NS.UI and NS.UI.activeView == NS.VIEW_ACCOLADES
+        and NS.UI.Accolades and NS.UI.Accolades.Update then
+        NS.UI.Accolades.Update()
+    end
+
     return newlyUnlocked
+end
+
+-- Evaluates all unearned accolades against the current database.
+-- By default debounces by 0.35s so mob kills and AoE pulls never hitch the kill frame and
+-- coalesce into a single pass. Pass { silent = true } or { immediate = true } to run synchronously.
+function Accolades.Evaluate(opts)
+    if (opts and (opts.silent or opts.immediate)) or not (C_Timer and C_Timer.NewTimer) then
+        if pendingEvaluateTimer then
+            pendingEvaluateTimer:Cancel()
+            pendingEvaluateTimer = nil
+        end
+        return RunEvaluateNow(opts)
+    end
+
+    if pendingEvaluateTimer then
+        pendingEvaluateTimer:Cancel()
+    end
+    pendingEvaluateTimer = C_Timer.NewTimer(0.35, function()
+        pendingEvaluateTimer = nil
+        RunEvaluateNow(opts)
+    end)
+    return {}
 end

@@ -134,6 +134,9 @@ function Core.MergeEntryInto(sourceID, targetID)
     if (not dst.name or dst.name == "Unknown (Looted)") and src.name and src.name ~= "Unknown (Looted)" then
         dst.name = src.name
     end
+    if (not dst.displayID or dst.displayID <= 0) and type(src.displayID) == "number" and src.displayID > 0 then
+        dst.displayID = src.displayID
+    end
 
     if type(src.spells) == "table" then
         dst.spells = dst.spells or {}

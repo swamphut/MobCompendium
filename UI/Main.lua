@@ -308,9 +308,13 @@ end
 
 -- Refreshing both the list and the active selection ensures live kill increments, loot drops,
 -- and post-combat harvested spells appear immediately if the window is already open.
+-- When the window is closed, skip expensive list/panel rebuilds (re-opening calls UpdateUI).
 function NS.UpdateUI()
     if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
         NS.LoreEngine.InvalidateCache()
+    end
+    if not mainFrame or not mainFrame:IsShown() then
+        return
     end
     if NS.UI.activeView == NS.VIEW_ACCOLADES then
         if NS.UI.Accolades and NS.UI.Accolades.Update then
@@ -328,7 +332,7 @@ end
 
 function NS.ResetUI()
     if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
-        NS.LoreEngine.InvalidateCache()
+        NS.LoreEngine.InvalidateCache(true)
     end
     if NS.UI.FilterBar and NS.UI.FilterBar.Reset then
         NS.UI.FilterBar.Reset()

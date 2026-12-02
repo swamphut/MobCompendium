@@ -2,10 +2,42 @@ local _, NS = ...
 NS.UI = NS.UI or {}
 NS.UI.Details = {}
 
-local parentFrame, headerFrame, nameText, countText, typeText, lastKillText, rankIcon, modelView, rankText, mapPinBtn, voiceBtn
+local parentFrame, headerFrame, nameText, countText, typeText, lastKillText, rankIcon, modelView, rankText, mapPinBtn, voiceBtn, modelFallbackText
 local lastEncounterState = nil
 local currentNpcID = nil
 local currentVoiceState = nil
+local lastModelNpcID = nil
+local modelLoadToken = 0
+local modelLoadedForToken = false
+local userAdjustedCamera = false
+local captureModelFrame = nil
+
+-- Captures and caches a creature's local DisplayID in MobCompendiumDB while the creature is
+-- warm in the client cache (e.g., on kill), so future Compendium views can use SetDisplayInfo()
+-- reliably even after WoW patches or restarts wipe creaturecache.wdb.
+function NS.CaptureCreatureDisplayID(npcID)
+    if type(npcID) ~= "number" or not MobCompendiumDB then
+        return
+    end
+    local canonical = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+    local entry = MobCompendiumDB[canonical]
+    if not entry or (type(entry.displayID) == "number" and entry.displayID > 0) then
+        return
+    end
+    if not captureModelFrame then
+        captureModelFrame = CreateFrame("PlayerModel", nil, UIParent)
+        captureModelFrame:SetSize(1, 1)
+        captureModelFrame:SetAlpha(0)
+        captureModelFrame:Hide()
+    end
+    pcall(captureModelFrame.SetCreature, captureModelFrame, npcID)
+    if captureModelFrame.GetDisplayInfo then
+        local ok, dispID = pcall(captureModelFrame.GetDisplayInfo, captureModelFrame)
+        if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
+            entry.displayID = dispID
+        end
+    end
+end
 
 local HEADER_HEIGHT = 82
 
@@ -355,11 +387,13 @@ function NS.UI.Details.Init(mainFrame)
 
         if button == "LeftButton" then
             self.isRotating = true
+            userAdjustedCamera = true
             self.startX = cx
             self.startRotation = self:GetFacing() or 0
 
         elseif button == "RightButton" then
             self.isPanning = true
+            userAdjustedCamera = true
             self.startX = cx
             self.startY = cy
             self.startPanX = self.panX
@@ -407,13 +441,39 @@ function NS.UI.Details.Init(mainFrame)
 
     modelView:EnableMouseWheel(true)
     modelView:SetScript("OnMouseWheel", function(self, d)
+        userAdjustedCamera = true
         self.currentZoom = math.max(-15, math.min(4, self.currentZoom + (d * 0.5)))
         self:SetPosition(self.currentZoom, self.panX, self.panY)
     end)
 
-    modelView:SetScript("OnModelLoaded", function()
+    modelView:SetScript("OnModelLoaded", function(self)
+        modelLoadedForToken = true
+        if modelFallbackText then
+            modelFallbackText:Hide()
+        end
+        if currentNpcID and MobCompendiumDB and MobCompendiumDB[currentNpcID] and self.GetDisplayInfo then
+            local ok, dispID = pcall(self.GetDisplayInfo, self)
+            if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
+                MobCompendiumDB[currentNpcID].displayID = dispID
+            end
+        end
+        if not userAdjustedCamera then
+            if self.RefreshCamera then
+                pcall(self.RefreshCamera, self)
+            end
+            self:SetFacing(0)
+            self:SetPosition(0, 0, 0)
+        end
         RefreshVoiceButton()
     end)
+
+    modelFallbackText = modelFrame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    modelFallbackText:SetPoint("CENTER", modelFrame, "CENTER", 0, 0)
+    modelFallbackText:SetWidth(240)
+    modelFallbackText:SetJustifyH("CENTER")
+    modelFallbackText:SetTextColor(0.62, 0.56, 0.46, 0.85)
+    modelFallbackText:SetText("Model not cached in this session.\nEncounter this creature in-world to cache its appearance.")
+    modelFallbackText:Hide()
 
     -- SetAnimation() stops on the final frame once an animation completes; return to Stand (0)
     -- on the next frame (avoiding same-frame OnAnimFinished re-entry quirks) so the model keeps
@@ -650,27 +710,142 @@ function NS.UI.Details.ShowMob(npcID, filterParent, filterZone, isInstance)
         rankText:SetPoint("BOTTOMLEFT", headerFrame, "BOTTOMLEFT", 14, 11)
     end
 
-    -- Reset camera transforms before loading a new creature so zoom/pan from a previous model
-    -- does not push the newly selected mob out of frame. pcall protects against retired or
-    -- unsupported creature IDs that could otherwise throw in Midnight's model pipeline.
-    if NS.CreatureSounds and NS.CreatureSounds.Stop then
-        NS.CreatureSounds.Stop()
-    end
-    currentNpcID = npcID
-    currentVoiceState = nil
-    if voiceBtn then
-        voiceBtn:Hide()
-    end
+    -- Reset camera transforms and clear the previous mesh before loading a new creature.
+    -- Deferring SetDisplayInfo/SetCreature to the next frame avoids WoW's async ClearModel()
+    -- race condition where clearing and loading in the same tick can leave the viewport blank.
+    local isSameMob = (npcID == lastModelNpcID and modelLoadedForToken)
+    if not isSameMob then
+        if NS.CreatureSounds and NS.CreatureSounds.Stop then
+            NS.CreatureSounds.Stop()
+        end
+        currentNpcID = npcID
+        currentVoiceState = nil
+        if voiceBtn then
+            voiceBtn:Hide()
+        end
+        if modelFallbackText then
+            modelFallbackText:Hide()
+        end
 
-    modelView.voiceAnimActive = false
-    modelView.voiceAnimToken = (modelView.voiceAnimToken or 0) + 1
-    modelView.currentZoom = 0
-    modelView.panX = 0
-    modelView.panY = 0
-    modelView:SetFacing(0)
-    modelView:SetPosition(0, 0, 0)
-    pcall(modelView.SetCreature, modelView, npcID)
-    RefreshVoiceButton()
+        lastModelNpcID = npcID
+        modelLoadToken = modelLoadToken + 1
+        local myToken = modelLoadToken
+        modelLoadedForToken = false
+        userAdjustedCamera = false
+
+        modelView.voiceAnimActive = false
+        modelView.voiceAnimToken = (modelView.voiceAnimToken or 0) + 1
+        modelView.currentZoom = 0
+        modelView.panX = 0
+        modelView.panY = 0
+        if modelView.SetPaused then
+            pcall(modelView.SetPaused, modelView, false)
+        end
+        modelView:ClearModel()
+
+        local function HasLoadedModel()
+            if modelLoadedForToken then
+                return true
+            end
+            if modelView.GetModelFileID then
+                local ok, fileID = pcall(modelView.GetModelFileID, modelView)
+                if ok and NS.IsSafe(fileID) and type(fileID) == "number" and fileID > 0 then
+                    return true
+                end
+            end
+            if modelView.GetDisplayInfo then
+                local ok, dispID = pcall(modelView.GetDisplayInfo, modelView)
+                if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
+                    return true
+                end
+            end
+            return false
+        end
+
+        local function PrimeCreatureCache(idToPrime)
+            if C_TooltipInfo and C_TooltipInfo.GetHyperlink and type(idToPrime) == "number" then
+                pcall(C_TooltipInfo.GetHyperlink, "unit:Creature-0-0-0-0-" .. tostring(idToPrime) .. "-0")
+            end
+        end
+
+        local function ApplyModel(attemptIndex)
+            if modelLoadToken ~= myToken or modelLoadedForToken or not modelView or not modelView:IsShown() then
+                return
+            end
+
+            -- Fast path: persisted displayID loads directly from local CreatureDisplayInfo.db2
+            -- and never depends on Blizzard's volatile creaturecache.wdb.
+            if type(data.displayID) == "number" and data.displayID > 0 and modelView.SetDisplayInfo then
+                pcall(modelView.SetDisplayInfo, modelView, data.displayID)
+            else
+                pcall(modelView.SetCreature, modelView, npcID)
+            end
+
+            if HasLoadedModel() then
+                modelLoadedForToken = true
+                if modelFallbackText then
+                    modelFallbackText:Hide()
+                end
+                if not userAdjustedCamera then
+                    if modelView.RefreshCamera then
+                        pcall(modelView.RefreshCamera, modelView)
+                    end
+                    modelView:SetFacing(0)
+                    modelView:SetPosition(0, 0, 0)
+                end
+                if (not data.displayID or data.displayID <= 0) and modelView.GetDisplayInfo then
+                    local ok, dispID = pcall(modelView.GetDisplayInfo, modelView)
+                    if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
+                        data.displayID = dispID
+                    end
+                end
+                RefreshVoiceButton()
+                return
+            end
+
+            -- On the final retry, try any merged alias npcIDs before showing the uncached notice.
+            if attemptIndex == 3 then
+                if data and type(data.aliasIDs) == "table" then
+                    for aliasID, _ in pairs(data.aliasIDs) do
+                        if type(aliasID) == "number" and aliasID ~= npcID then
+                            pcall(modelView.SetCreature, modelView, aliasID)
+                            if HasLoadedModel() then
+                                modelLoadedForToken = true
+                                if modelFallbackText then
+                                    modelFallbackText:Hide()
+                                end
+                                RefreshVoiceButton()
+                                return
+                            end
+                        end
+                    end
+                end
+                if modelFallbackText and not modelLoadedForToken then
+                    modelFallbackText:Show()
+                end
+            end
+        end
+
+        -- Prime the server creature cache immediately if this entry doesn't have a saved displayID yet.
+        if not (type(data.displayID) == "number" and data.displayID > 0) then
+            PrimeCreatureCache(npcID)
+            if data and type(data.aliasIDs) == "table" then
+                for aliasID, _ in pairs(data.aliasIDs) do
+                    if type(aliasID) == "number" and aliasID ~= npcID then
+                        PrimeCreatureCache(aliasID)
+                    end
+                end
+            end
+        end
+
+        if C_Timer and C_Timer.After then
+            C_Timer.After(0, function() ApplyModel(1) end)
+            C_Timer.After(0.5, function() ApplyModel(2) end)
+            C_Timer.After(1.4, function() ApplyModel(3) end)
+        else
+            ApplyModel(1)
+        end
+    end
 end
 
 function NS.UI.Details.Reset()
@@ -683,6 +858,13 @@ function NS.UI.Details.Reset()
     lastEncounterState = nil
     currentNpcID = nil
     currentVoiceState = nil
+    lastModelNpcID = nil
+    modelLoadToken = modelLoadToken + 1
+    modelLoadedForToken = false
+    userAdjustedCamera = false
+    if modelFallbackText then
+        modelFallbackText:Hide()
+    end
     if modelView then
         modelView.voiceAnimActive = false
         modelView.voiceAnimToken = (modelView.voiceAnimToken or 0) + 1

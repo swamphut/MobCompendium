@@ -10,8 +10,11 @@ local LoreEngine = NS.LoreEngine
 -- Cached per-species stats derived from MobCompendiumDB; invalidated whenever
 -- a new kill is recorded or the database is reset.
 local speciesStatsCache = {}
+local allSpeciesStatsBuilt = false
 local mobToSpeciesCache = {}
 local speciesScheduleCache = {}
+local mobCompletionCache = {}
+local speciesMatchCache = {}
 
 -- =========================================================================
 -- Normalization Helpers
@@ -100,9 +103,21 @@ end
 -- Cache Management
 -- =========================================================================
 
-function LoreEngine.InvalidateCache()
+-- Clears dynamic kill/progress caches. By default preserves `mobToSpeciesCache` because
+-- a creature's resolved Species does not change on normal kills (pass fullReset=true on DB reset).
+function LoreEngine.InvalidateCache(fullReset)
     speciesStatsCache = {}
-    mobToSpeciesCache = {}
+    allSpeciesStatsBuilt = false
+    mobCompletionCache = {}
+    if fullReset then
+        mobToSpeciesCache = {}
+    end
+end
+
+function LoreEngine.InvalidateMobSpecies(npcID)
+    if npcID ~= nil then
+        mobToSpeciesCache[npcID] = nil
+    end
 end
 
 -- =========================================================================
@@ -262,6 +277,81 @@ local function MatchesAnyKeyword(lowerName, keywordList)
     return false
 end
 
+local function GetSpeciesMatchCache(species)
+    local cached = speciesMatchCache[species]
+    if cached then
+        return cached
+    end
+
+    local entry = {
+        allowedTypes = nil,
+        excludes = nil,
+        keywords = nil,
+        subgroups = nil,
+    }
+
+    if type(species.creatureTypes) == "table" and #species.creatureTypes > 0 then
+        local map = {}
+        for _, allowed in ipairs(species.creatureTypes) do
+            if type(allowed) == "string" and allowed ~= "" then
+                map[allowed:lower()] = true
+            end
+        end
+        if next(map) then
+            entry.allowedTypes = map
+        end
+    end
+
+    if type(species.excludeKeywords) == "table" and #species.excludeKeywords > 0 then
+        local list = {}
+        for _, kw in ipairs(species.excludeKeywords) do
+            if type(kw) == "string" and kw ~= "" then
+                local lkw = kw:lower()
+                table.insert(list, {
+                    lower = lkw,
+                    pattern = "%f[%w]" .. EscapePattern(lkw) .. "%f[%W]",
+                })
+            end
+        end
+        if #list > 0 then
+            entry.excludes = list
+        end
+    end
+
+    if type(species.keywords) == "table" and #species.keywords > 0 then
+        local list = {}
+        for _, kw in ipairs(species.keywords) do
+            if type(kw) == "string" and kw ~= "" then
+                local lkw = kw:lower()
+                table.insert(list, {
+                    lower = lkw,
+                    len = #kw,
+                    pattern = "%f[%w]" .. EscapePattern(lkw) .. "%f[%W]",
+                })
+            end
+        end
+        if #list > 0 then
+            entry.keywords = list
+        end
+    end
+
+    if type(species.subgroups) == "table" and #species.subgroups > 0 then
+        local map = {}
+        for _, sg in ipairs(species.subgroups) do
+            local coreName = type(sg) == "table" and StripSubgroupSuffix(sg.name) or ""
+            if coreName ~= "" then
+                map[coreName] = #coreName
+            end
+        end
+        if next(map) then
+            entry.subgroups = map
+        end
+    end
+
+    speciesMatchCache[species] = entry
+    return entry
+end
+
 -- Resolves a creature to its Species/Faction lore entry:
 --   1. Explicit link from Lore/Zones/*.lua (`named.species`, including alias/name-matched entries)
 --   2. Explicit `npcIDs` list on a Species entry
@@ -272,7 +362,8 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
         return nil
     end
 
-    if npcID and not creatureTypeOverride and mobToSpeciesCache[npcID] ~= nil then
+    if npcID and mobToSpeciesCache[npcID] ~= nil
+        and (not creatureTypeOverride or (MobCompendiumDB and MobCompendiumDB[npcID])) then
         return Normalize(mobToSpeciesCache[npcID] or nil)
     end
 
@@ -294,6 +385,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
     end
     local lowerName = type(resolvedName) == "string" and resolvedName:lower() or ""
     local mobType = creatureTypeOverride or GetMobCreatureType(npcID)
+    local lowerType = (type(mobType) == "string" and mobType ~= "") and mobType:lower() or nil
 
     local bestSpecies = nil
     local bestScore = 0
@@ -312,27 +404,37 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
 
             -- Tier 3: Keyword match against creature name (longest keyword wins),
             -- guarded by optional creatureTypes and excludeKeywords to avoid false positives.
-            if lowerName ~= ""
-                and SpeciesAllowsCreatureType(species, mobType)
-                and not MatchesAnyKeyword(lowerName, species.excludeKeywords) then
-                if type(species.keywords) == "table" then
-                    for _, kw in ipairs(species.keywords) do
-                        if type(kw) == "string" and #kw > bestScore then
-                            if MatchesKeyword(lowerName, kw:lower()) then
-                                bestSpecies = species
-                                bestScore = #kw
+            if lowerName ~= "" then
+                local mc = GetSpeciesMatchCache(species)
+                local typeOK = (not mc.allowedTypes) or (not lowerType) or (mc.allowedTypes[lowerType] == true)
+                if typeOK then
+                    local excluded = false
+                    if mc.excludes then
+                        for _, ex in ipairs(mc.excludes) do
+                            if lowerName == ex.lower or lowerName:find(ex.pattern) ~= nil then
+                                excluded = true
+                                break
                             end
                         end
                     end
-                end
-                -- Also allow an exact full-name match against a species' documented sub-types/sub-groups
-                -- (e.g. "Lake Strider" or "Water Pincer" matching Water strider's Types list).
-                if type(species.subgroups) == "table" then
-                    for _, sg in ipairs(species.subgroups) do
-                        local coreName = type(sg) == "table" and StripSubgroupSuffix(sg.name) or ""
-                        if coreName ~= "" and #coreName > bestScore and lowerName == coreName then
-                            bestSpecies = species
-                            bestScore = #coreName
+
+                    if not excluded then
+                        if mc.keywords then
+                            for _, kw in ipairs(mc.keywords) do
+                                if kw.len > bestScore and (lowerName == kw.lower or lowerName:find(kw.pattern) ~= nil) then
+                                    bestSpecies = species
+                                    bestScore = kw.len
+                                end
+                            end
+                        end
+                        -- Also allow an exact full-name match against a species' documented sub-types/sub-groups
+                        -- (e.g. "Lake Strider" or "Water Pincer" matching Water strider's Types list).
+                        if mc.subgroups then
+                            local subLen = mc.subgroups[lowerName]
+                            if subLen and subLen > bestScore then
+                                bestSpecies = species
+                                bestScore = subLen
+                            end
                         end
                     end
                 end
@@ -430,44 +532,52 @@ function LoreEngine.IsMobDiscovered(npcID)
     return LoreEngine.FindDBEntryForNpcID(npcID) ~= nil
 end
 
-function LoreEngine.GetSpeciesStats(speciesID)
-    if not speciesID then
-        return {
-            totalKills = 0,
-            uniqueMobs = 0,
-            mobIDs = {},
-            zones = {},
-            killsByZone = {},
-            zoneDisplayNames = {},
-            discovered = false,
-        }
+local EMPTY_SPECIES_STATS = {
+    totalKills = 0,
+    uniqueMobs = 0,
+    mobIDs = {},
+    zones = {},
+    killsByZone = {},
+    zoneDisplayNames = {},
+    discovered = false,
+}
+
+-- Builds per-species kill/zone stats for ALL encountered species in ONE single pass over
+-- MobCompendiumDB, turning O(TotalSpecies * SlainMobs) lookups into O(SlainMobs) + O(1) reads.
+local function EnsureAllSpeciesStats()
+    if allSpeciesStatsBuilt then
+        return speciesStatsCache
     end
 
-    if speciesStatsCache[speciesID] then
-        return speciesStatsCache[speciesID]
-    end
-
-    local stats = {
-        totalKills = 0,
-        uniqueMobs = 0,
-        mobIDs = {},
-        zones = {},
-        killsByZone = {},
-        zoneDisplayNames = {},
-        discovered = false,
-    }
-
-    local seenDisplayZones = {}
+    speciesStatsCache = {}
+    local seenDisplayBySpecies = {}
 
     if MobCompendiumDB then
         for id, mobData in pairs(MobCompendiumDB) do
             if type(id) == "number" and type(mobData) == "table" then
                 local matched = LoreEngine.ResolveSpeciesForMob(id, mobData.name)
-                if matched and matched.id == speciesID then
+                if matched and matched.id then
+                    local spID = matched.id
+                    local stats = speciesStatsCache[spID]
+                    if not stats then
+                        stats = {
+                            totalKills = 0,
+                            uniqueMobs = 0,
+                            mobIDs = {},
+                            zones = {},
+                            killsByZone = {},
+                            zoneDisplayNames = {},
+                            discovered = true,
+                        }
+                        speciesStatsCache[spID] = stats
+                        seenDisplayBySpecies[spID] = {}
+                    end
+
                     stats.uniqueMobs = stats.uniqueMobs + 1
                     stats.mobIDs[id] = true
 
                     if mobData.encounters then
+                        local seenDisplayZones = seenDisplayBySpecies[spID]
                         for _, enc in pairs(mobData.encounters) do
                             local encKills = enc.kills or 0
                             stats.totalKills = stats.totalKills + encKills
@@ -497,10 +607,24 @@ function LoreEngine.GetSpeciesStats(speciesID)
         end
     end
 
-    table.sort(stats.zoneDisplayNames)
-    stats.discovered = (stats.uniqueMobs > 0 or stats.totalKills > 0)
-    speciesStatsCache[speciesID] = stats
-    return stats
+    for _, stats in pairs(speciesStatsCache) do
+        table.sort(stats.zoneDisplayNames)
+    end
+
+    allSpeciesStatsBuilt = true
+    return speciesStatsCache
+end
+
+function LoreEngine.GetAllSpeciesStats()
+    return EnsureAllSpeciesStats()
+end
+
+function LoreEngine.GetSpeciesStats(speciesID)
+    if not speciesID then
+        return EMPTY_SPECIES_STATS
+    end
+    EnsureAllSpeciesStats()
+    return speciesStatsCache[speciesID] or EMPTY_SPECIES_STATS
 end
 
 function LoreEngine.IsSpeciesDiscovered(speciesID)
@@ -1705,8 +1829,15 @@ function LoreEngine.GetMobCompletionStatus(npcID, filterParent, filterZone)
     if not npcID then
         return "none"
     end
+    local cacheKey = tostring(npcID) .. "\0" .. tostring(filterParent or "") .. "\0" .. tostring(filterZone or "")
+    local cached = mobCompletionCache[cacheKey]
+    if cached ~= nil then
+        return cached
+    end
+
     local bundle = LoreEngine.ResolveMobLore(npcID, filterParent, filterZone)
     if not bundle or not bundle.hasAnyLore then
+        mobCompletionCache[cacheKey] = "none"
         return "none"
     end
 
@@ -1742,10 +1873,12 @@ function LoreEngine.GetMobCompletionStatus(npcID, filterParent, filterZone)
         end
     end
 
+    local result = "incomplete"
     if (bundle.named and mobComplete and speciesComplete) or (not bundle.named and bundle.species and speciesComplete) then
-        return "complete"
+        result = "complete"
     elseif bundle.named and mobComplete then
-        return "mob_complete"
+        result = "mob_complete"
     end
-    return "incomplete"
+    mobCompletionCache[cacheKey] = result
+    return result
 end

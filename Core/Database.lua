@@ -65,7 +65,7 @@ function Core.ResetDatabase()
     NS.InitSettings()
     if NS.LoreEngine then
         if NS.LoreEngine.InvalidateCache then
-            NS.LoreEngine.InvalidateCache()
+            NS.LoreEngine.InvalidateCache(true)
         end
         if NS.LoreEngine.EnsureFieldInsightsInitialized then
             NS.LoreEngine.EnsureFieldInsightsInitialized()
@@ -205,6 +205,10 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
         Core.MarkGUIDKilled(sourceGUID)
     end
 
+    if NS.CaptureCreatureDisplayID then
+        NS.CaptureCreatureDisplayID(npcID)
+    end
+
     local deferCreatureToast = Core.DispatchKillDiscoveries({
         npcID = npcID,
         entry = entry,
@@ -293,6 +297,9 @@ function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
         entry.name = name
         changed = true
         upgradedName = true
+        if NS.LoreEngine and NS.LoreEngine.InvalidateMobSpecies then
+            NS.LoreEngine.InvalidateMobSpecies(npcID)
+        end
     end
 
     if entry.encounters then
