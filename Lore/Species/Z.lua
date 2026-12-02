@@ -217,3 +217,26 @@ NS.RegisterSpecies("zandalari_troll", {
     },
 })
 -- === END: zandalari_troll ===
+
+-- === ENTRY: zhevra ===
+-- generated: 70ccf939a349
+NS.RegisterSpecies("zhevra", {
+    kind = "species",
+    title = "Zhevra",
+    subtitle = "Species",
+    source = "Zhevra",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "zhevra" },
+    facts = {},
+    summary = [=[
+        Zhevra are striped unicorn- or zebra-like beasts that are found in the Barrens. They hold a lot of strength in their legs and can even knock a tauren on its haunches. Zhevras are rarely used as mounts in Azeroth due to their stubborn nature and tendency to bite. The nightborne classify zhevra as unicorns; or rather, as monohorns, which they claim is a much more fitting name.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Zhevra are tameable by hunters as part of the Courser pet family.]=],
+        },
+    },
+})
+-- === END: zhevra ===

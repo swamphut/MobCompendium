@@ -3980,7 +3980,7 @@ NS.RegisterNamedMob(22898, {
 -- === END: 22898 ===
 
 -- === ENTRY: 22947 ===
--- generated: 78a26e0dbc80
+-- generated: 87ca9039f4b5
 NS.RegisterNamedMob(22947, {
     name = "Mother Shahraz",
     subtitle = "Shivarra",
@@ -4051,7 +4051,7 @@ NS.RegisterNamedMob(22947, {
             ]=],
         },
         {
-            title = "{{Alert|Deadly}} [[file:Dps_icon.png]] Damage Dealers",
+            title = "[[file:Dps_icon.png]] Damage Dealers",
             text = [=[
                 - Break the demonic link of Fatal Attraction by running away from allies.
                 - Avoid Interrupting Shriek by staying away from Mother Shahraz.

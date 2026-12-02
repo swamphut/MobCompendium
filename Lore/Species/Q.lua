@@ -4,12 +4,13 @@
 local _, NS = ...
 
 -- === ENTRY: qiraji ===
--- generated: 40ac3fa5f300
+-- generated: 0f03d514bfb2
 NS.RegisterSpecies("qiraji", {
     kind = "species",
     title = "Qiraji",
     subtitle = "Species",
     source = "Qiraji",
+    aliases = { "qiraji_battleguard", "qiraji_gladiator" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "qiraji" },
     facts = {

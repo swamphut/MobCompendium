@@ -105,13 +105,13 @@ NS.RegisterSpecies("yak", {
 -- === END: yak ===
 
 -- === ENTRY: yeti ===
--- generated: 10a2cd8f84f1
+-- generated: e5852f5c70dc
 NS.RegisterSpecies("yeti", {
     kind = "species",
     title = "Yeti",
     subtitle = "Species",
     source = "Yeti",
-    aliases = { "wendigo" },
+    aliases = { "wendigo", "sasquatch" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "yeti" },
     facts = {},

@@ -1246,3 +1246,106 @@ NS.RegisterSpecies("pink_elekk", {
     },
 })
 -- === END: pink_elekk ===
+
+-- === ENTRY: primal_elemental ===
+-- generated: fbe9a3106cb9
+NS.RegisterSpecies("primal_elemental", {
+    kind = "species",
+    title = "Primal elemental",
+    subtitle = "Species",
+    source = "Primal elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "primal elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        A primal elemental or "complete elemental" is an elemental consisting of all four basic elements (air, earth, fire, water). They speak all the dialects of Kalimag: Terran, Ignan, Aquan, and Auran.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In World of Warcraft",
+            text = [=[
+                Known
+                - Animus
+                - Elementium Monstrosity
+
+                Possible
+                The Prismatic Exiles that Myzrael can summon may be primal elementals, as they can shift between all four elemental types.
+            ]=],
+        },
+    },
+})
+-- === END: primal_elemental ===
+
+-- === ENTRY: pygmy ===
+-- generated: f318d1c21c26
+NS.RegisterSpecies("pygmy", {
+    kind = "species",
+    title = "Pygmy",
+    subtitle = "Species",
+    source = "Pygmy",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "pygmy" },
+    facts = {
+        { "Leader", "(Lost Isles), (Uldum, presumed)" },
+        { "Faction", "Independent, Neferset tribe" },
+    },
+    summary = [=[
+        Pygmies are a race of small, primitive humanoids found on the Lost Isles and in Uldum. According to Brann Bronzebeard, pygmies share an unknown common ancestor with goblins.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Oomgut",
+        },
+        {
+            name = "Oomlot tribe",
+        },
+        {
+            name = "Unnamed tribe — found",
+            location = "Uldum, led by Sultan Oogah, and consists of scouts and thieves",
+            zones = { "Uldum", "Sultan Oogah" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance and culture",
+            text = [=[
+                Pygmies are small humanoid creatures, about the size of goblins. Their skin ranges in many tones of peach to dark brown.
+
+                Pygmies on the Lost Isles can be seen riding turtles, and many wear helmets fashioned from turtle shells. Turtle shells can also be seen in their architecture, ranging from giant shells serving as huts to relatively small ones adorning torches.
+
+                Pygmies appear to have their own language.
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                Pygmy witch doctors use necromancy, shadow as well as elemental magic. However, pygmy shaman use only elemental magic.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "On the Lost Isles",
+            -- Mentioned: Bilgewater Cartel, goblins, Kezan, kaja'mite, Volcanoth, zombies
+            -- zones = { "" },
+            text = [=[
+                The pygmies on the Lost Isles are found by the Bilgewater Cartel goblins after the goblins' escape from Kezan. The pygmies have enslaved the monkeys on the island to mine kaja'mite. They worship Volcanoth, and transform some goblins into zombies by sucking out their life-force, while others are sacrificed to their "god". The pygmies also planned to release Volcanoth upon the Town-In-A-Box, but were unable to do so.
+            ]=],
+        },
+        {
+            title = "In Uldum",
+            -- Mentioned: Adarrah, Budd Nedreck, Neferset, tol'vir
+            -- zones = { "" },
+            text = [=[
+                In Uldum, after the player follows Adarrah, Budd Nedreck and the others on a camel caravan into Uldum to help them steal ancient artifacts, the caravan is ambushed by pygmy mercenaries. The pygmies bring the prisoners to the Neferset tol'vir, who pay the pygmies with coconuts.
+            ]=],
+        },
+    },
+})
+-- === END: pygmy ===

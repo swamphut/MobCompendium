@@ -129,7 +129,7 @@ NS.RegisterNamedMob(116563, {
 -- === END: 116563 ===
 
 -- === ENTRY: 114262 ===
--- generated: 28edc7ac1c55
+-- generated: 22ffe0f64e73
 NS.RegisterNamedMob(114262, {
     name = "Attumen the Huntsman (Return to Karazhan tactics)",
     subtitle = "Human",
@@ -157,7 +157,7 @@ NS.RegisterNamedMob(114262, {
             ]=],
         },
         {
-            title = "{{alert|Dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Attumen is untargetable while riding Midnight.
                 - Mighty Stomp will interrupt all spellcasting.
@@ -165,7 +165,7 @@ NS.RegisterNamedMob(114262, {
             ]=],
         },
         {
-            title = "{{alert|Healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Pay close attention to which player truly has the Intangible Presence haunting them and dispel that player.
                 - Mighty Stomp will interrupt all spellcasting.
@@ -173,7 +173,7 @@ NS.RegisterNamedMob(114262, {
             ]=],
         },
         {
-            title = "{{alert|Tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - While on foot, Attumen will constantly hit you with Mortal Strike.
                 - Reposition Attumen so you and your Melee Damage Dealers can easily avoid Midnight's Mezair.
@@ -1038,7 +1038,7 @@ NS.RegisterNamedMob(115488, {
 -- === END: 115488 ===
 
 -- === ENTRY: 116494 ===
--- generated: d92d49eddac1
+-- generated: 1c766036dca2
 NS.RegisterNamedMob(116494, {
     name = "Mana Devourer",
     subtitle = "Mana wyrm",
@@ -1109,21 +1109,21 @@ NS.RegisterNamedMob(116494, {
             ]=],
         },
         {
-            title = "{{alert|Dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Absorb Loose Mana before it gets to the Mana Devourer to keep the Mana Devourer from reaching full mana and casting Decimating Essence.
                 - Use Energy Void to remove stacks of Unstable Mana.
             ]=],
         },
         {
-            title = "{{alert|Healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Absorb Loose Mana before it gets to the Mana Devourer to keep the Mana Devourer from reaching full mana and casting Decimating Essence.
                 - Use Energy Void to remove stacks of Unstable Mana.
             ]=],
         },
         {
-            title = "{{alert|Tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Absorb Loose Mana before it gets to the Mana Devourer to keep the Mana Devourer from reaching full mana and casting Decimating Essence.
                 - Use Energy Void to remove stacks of Unstable Mana.
@@ -1171,7 +1171,7 @@ NS.RegisterNamedMob(190174, {
 -- === END: 190174 ===
 
 -- === ENTRY: 113971 ===
--- generated: 846e3def2433
+-- generated: 0f3d86c85931
 NS.RegisterNamedMob(113971, {
     name = "Maiden of Virtue (Return to Karazhan tactics)",
     subtitle = "Titanic watcher",
@@ -1236,7 +1236,7 @@ NS.RegisterNamedMob(113971, {
             ]=],
         },
         {
-            title = "{{alert|Dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Avoid standing near other players to minimize Holy Bolt chaining.
                 - Stand near a growing patch of Sacred Ground when Maiden of Virtue casts Mass Repentance.
@@ -1244,7 +1244,7 @@ NS.RegisterNamedMob(113971, {
             ]=],
         },
         {
-            title = "{{alert|Healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Holy Shock will deal increasing damage to the tank if not interrupted.
                 - Avoid standing near other players to minimize Holy Bolt chaining.
@@ -1252,7 +1252,7 @@ NS.RegisterNamedMob(113971, {
             ]=],
         },
         {
-            title = "{{alert|Tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Holy Shock will deal increasing damage if not interrupted.
                 - Stand near a growing patch of Sacred Ground when Maiden of Virtue casts [Mass Repentance].
@@ -1693,7 +1693,7 @@ NS.RegisterNamedMob(114264, {
 -- === END: 114264 ===
 
 -- === ENTRY: 114261 ===
--- generated: c412c4c85e68
+-- generated: dce9f6db79e9
 NS.RegisterNamedMob(114261, {
     name = "Opera Hall: Westfall Story",
     subtitle = "Named Creature",
@@ -1719,21 +1719,21 @@ NS.RegisterNamedMob(114261, {
             ]=],
         },
         {
-            title = "{{alert|Dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Defeat the Gang Ruffians and Shoreline Tidespeakers first to reduce the danger to your party.
                 - Move away from other party members when Thunder Ritual is about to expire.
             ]=],
         },
         {
-            title = "{{alert|Healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Players struck by Poisonous Shank will require extra attention.
                 - Move away from other party members when Thunder Ritual is about to expire.
             ]=],
         },
         {
-            title = "{{alert|Tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Back up when Toe Knee casts Burning Leg Sweep to avoid being stunned.
                 - Move away from other party members when Thunder Ritual is about to expire.
@@ -2054,7 +2054,7 @@ NS.RegisterNamedMob(114895, {
 -- === END: 114895 ===
 
 -- === ENTRY: 114312 ===
--- generated: 7a89e3ec227c
+-- generated: 7a5c7ffad3f8
 NS.RegisterNamedMob(114312, {
     name = "Moroes (Return to Karazhan tactics)",
     subtitle = "Human",
@@ -2113,14 +2113,14 @@ NS.RegisterNamedMob(114312, {
             ]=],
         },
         {
-            title = "{{alert|Dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Kill the additional dinner guests before Moroes uses Ghastly Purge to make them immune to stuns and bonds.
                 - Use Ghost Traps on Moroes' dinner guests.
             ]=],
         },
         {
-            title = "{{alert|Healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Tanks take increased damage when effected by Coat Check.
                 - Moroes uses Garrote to spread damage throughout the party.
@@ -2128,11 +2128,11 @@ NS.RegisterNamedMob(114312, {
             ]=],
         },
         {
-            title = "{{alert|Tank}} Tanks",
+            title = "Tanks",
             text = [=[- Use cooldowns when effected by Coat Check.]=],
         },
         {
-            title = "Moroes' Dinner Guests {{alert|Important}}",
+            title = "Moroes' Dinner Guests",
             text = [=[
                 - Dinner Party: Increases the damage and attack speed of nearby dinner guests.
                 - Baroness Dorothea Millstipe
@@ -2206,7 +2206,7 @@ NS.RegisterNamedMob(114312, {
 -- === END: 114312 ===
 
 -- === ENTRY: 114350 ===
--- generated: ecb6a6ba95e4
+-- generated: 297ac3882d8d
 NS.RegisterNamedMob(114350, {
     name = "Shade of Medivh",
     subtitle = "Human",
@@ -2255,18 +2255,18 @@ NS.RegisterNamedMob(114350, {
             ]=],
         },
         {
-            title = "{{alert|Dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Guardian's Image must be killed quickly.
                 - Interrupt Frostbite whenever possible.
             ]=],
         },
         {
-            title = "{{alert|Healer}} Healers",
+            title = "Healers",
             text = [=[- Guardian's Image inflicts heavy groupwide damage until all 3 images are killed.]=],
         },
         {
-            title = "{{alert|Tank}} Tanks",
+            title = "Tanks",
             text = [=[- Piercing Missiles inflicts significant damage to the tank.]=],
         },
         {
@@ -2783,7 +2783,7 @@ NS.RegisterNamedMob(114794, {
 -- === END: 114794 ===
 
 -- === ENTRY: 114247 ===
--- generated: ae1c163ac7d6
+-- generated: 7ed50ead957a
 NS.RegisterNamedMob(114247, {
     name = "The Curator (Return to Karazhan tactics)",
     subtitle = "Arcane golem",
@@ -2812,18 +2812,18 @@ NS.RegisterNamedMob(114247, {
             ]=],
         },
         {
-            title = "{{alert|Dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Focus fire Volatile Energy before its Arc Lightning becomes unmanageable for healers.
                 - The Curator is at its most vulnerable when it casts Evocation.
             ]=],
         },
         {
-            title = "{{alert|Healer}} Healers",
+            title = "Healers",
             text = [=[- The Curator inflicts heavy damage with Overload after finishing Evocation.]=],
         },
         {
-            title = "{{alert|Tank}} Tanks",
+            title = "Tanks",
             text = [=[- The Curator targets you with Power Discharge. Place damaging area effects strategically.]=],
         },
         {
@@ -3176,7 +3176,7 @@ NS.RegisterNamedMob(114796, {
 -- === END: 114796 ===
 
 -- === ENTRY: 114790 ===
--- generated: 2ab489ebfd17
+-- generated: 493538089b0e
 NS.RegisterNamedMob(114790, {
     name = "Viz'aduum the Watcher",
     subtitle = "Darkglare",
@@ -3204,7 +3204,7 @@ NS.RegisterNamedMob(114790, {
             ]=],
         },
         {
-            title = "{{alert|Dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - During the initial phase, lead the Fel Beam away from your allies.
                 - Avoid taking damage from the Legion Command Ship's Bombardment.
@@ -3213,7 +3213,7 @@ NS.RegisterNamedMob(114790, {
             ]=],
         },
         {
-            title = "{{alert|Healer}} Healers",
+            title = "Healers",
             text = [=[
                 - During the initial phase, lead the Fel Beam away from your allies.
                 - Avoid taking damage from the Legion Command Ship's Bombardment.
@@ -3221,7 +3221,7 @@ NS.RegisterNamedMob(114790, {
             ]=],
         },
         {
-            title = "{{alert|Tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Avoid taking damage from the Legion Command Ship's Bombardment.
                 - While on a Legion Command Ship, avoid being knocked off by Disintegrate.

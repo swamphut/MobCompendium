@@ -4,12 +4,13 @@
 local _, NS = ...
 
 -- === ENTRY: cat ===
--- generated: fc66318ff161
+-- generated: 4c5baac5ac76
 NS.RegisterSpecies("cat", {
     kind = "species",
     title = "Cat",
     subtitle = "Species",
     source = "Cat",
+    aliases = { "jaguar" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "cat" },
     facts = {},
@@ -48,13 +49,13 @@ NS.RegisterSpecies("category_projections", {
 -- === END: category_projections ===
 
 -- === ENTRY: category_web_cocoons ===
--- generated: 9c3b4f78637f
+-- generated: c8bddf26ebaf
 NS.RegisterSpecies("category_web_cocoons", {
     kind = "species",
     title = "Category:Web cocoons",
     subtitle = "Species",
     source = "Category:Web cocoons",
-    aliases = { "web_cocoon" },
+    aliases = { "web_cocoon", "cocoon" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "category:web cocoons" },
     facts = {},
@@ -1944,3 +1945,167 @@ NS.RegisterSpecies("clockwork_robot", {
     },
 })
 -- === END: clockwork_robot ===
+
+-- === ENTRY: chimaera ===
+-- generated: 56ab4d85fc04
+NS.RegisterSpecies("chimaera", {
+    kind = "species",
+    title = "Chimaera",
+    subtitle = "Species",
+    source = "Chimaera",
+    aliases = { "chimera" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "chimaera" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Chimaeras are large, two-headed flying beasts found on Azeroth. Draenor was home to its own species of chimaeras called rylaks, who became mutated following its destruction and the creation of Outland. Skyfiends are flying two-headed serpents resembling chimaeras created by Ula'tek. Flayedwings are chimaera-like flying beasts native to the realm of Maldraxxus in Shadowlands.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Chimaeras are territorial beasts that fly above forests and use powerful breath attacks. Each of their two heads can use a different breath attack, as described in the Albino Chimaeraling pet journal. Chimaeras have an empathic bond with the night elfs, who train them at chimaera roosts. During the Third War, the kaldorei used them to attack enemy structures, as described in the Ashenvale Chimaera mount journal. They also fought alongside the night elves against the Burning Legion. They are not part of the Sentinels' military hierarchy, however, and generally do not fight alongside mortal armies unless facing a planetary threat.
+
+                Chimaeras include the Mistwing Cliffdwellers and Mistwing Ravagers of Azshara, and the Chillwind Chimaeras of Winterspring. Young Chimaeras lived in the Charred Vale of the Stonetalon Mountains before the Cataclysm. Chimaeroks once inhabited the Isle of Dread off the coast of Feralas, before the island sank during the Cataclysm. Frostwing chimaeras live on the Isle of Spears in the Howling Fjord; their horns are sharp and can be made into spear tips. Chillwind chimaeras can wield frost magic, and their horns are a concentrated source of cold.
+
+                Chimaera meat is used as food. Chimaeras lay eggs, including the hard Chillwind eggs. Jez Goodgrub describes their eggs as "the richest, most buttery eggs you'll find this side of Orgrimmar."
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Chimaeras are part of the Chimaera exotic pet family.]=],
+        },
+    },
+})
+-- === END: chimaera ===
+
+-- === ENTRY: category_crates ===
+-- generated: a4d1bd01ef5a
+NS.RegisterSpecies("category_crates", {
+    kind = "species",
+    title = "Category:Crates",
+    subtitle = "Species",
+    source = "Category:Crates",
+    aliases = { "crate" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "category:crates" },
+    facts = {},
+    summary = [=[]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: category_crates ===
+
+-- === ENTRY: corrupted_treant ===
+-- generated: cec0749e1475
+NS.RegisterSpecies("corrupted_treant", {
+    kind = "species",
+    title = "Corrupted treant",
+    subtitle = "Species",
+    source = "Corrupted treant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "corrupted treant" },
+    facts = {},
+    summary = [=[
+        Corrupted treants are wretched tree-creatures who were once proud, immortal defenders of Ashenvale forest. Yet, when the Burning Legion invaded the world in ages past, its demonic energies corrupted many of the ancient tree-men and drove them into shadow. Now these tortured creatures live only to spread their corruption and hatred of all living things. They can also be corrupted by the arcane magic and the Emerald Nightmare.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In Warcraft III",
+            text = [=[
+                - Corrupted Treant
+                - Poison Treant
+                - Plague Treant
+            ]=],
+        },
+        {
+            title = "In World of Warcraft",
+            text = [=[
+                They appear as Withered Ancients in northern Ashenvale and Felwood. Corrupt Forces of Nature are found in Maraudon.
+
+                Many corrupted treants and ancients could be found in the Warpwood Quarter of Dire Maul.
+
+                Some of the treants of Eversong Woods were withered and corrupted, such as Old Whitebark and the Withered Green Keeper.
+
+                The Emerald Nightmare corrupted some treants in Val'sharah.
+            ]=],
+        },
+    },
+})
+-- === END: corrupted_treant ===
+
+-- === ENTRY: crawling_hand ===
+-- generated: 42aacd17fa27
+NS.RegisterSpecies("crawling_hand", {
+    kind = "species",
+    title = "Crawling hand",
+    subtitle = "Species",
+    source = "Crawling hand",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crawling hand" },
+    facts = {},
+    summary = [=[
+        Crawling hands are undead or mechanical creatures. The animated gauntlets used by the Mawsworn are used in the recapture of escaping prisoners. The mechanical varations are used by the Mechagon mechagnomes to perform everyday tasks.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: crawling_hand ===
+
+-- === ENTRY: camel ===
+-- generated: d8d2a7ff3ab7
+NS.RegisterSpecies("camel", {
+    kind = "species",
+    title = "Camel",
+    subtitle = "Species",
+    source = "Camel",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "camel" },
+    facts = {},
+    summary = [=[
+        Camels are herbivorous mammals native to Uldum and Tanaris. The ettin Dormus the Camel-Hoarder in Feralas is known for keeping numerous camels at his disposal.
+
+        Fennimore Quigley is credited with milking the first camel and breaking the record for "longest unintentional flight", all in the same afternoon.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Camels are tameable by hunters as part of the camel pet family.]=],
+        },
+    },
+})
+-- === END: camel ===
+
+-- === ENTRY: carrion_bird ===
+-- generated: 42ae254677df
+NS.RegisterSpecies("carrion_bird", {
+    kind = "species",
+    title = "Carrion bird",
+    subtitle = "Species",
+    source = "Carrion bird",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "carrion bird" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Carrion birds is is a hunter pet family that consists primarily of large, carnivorous, scavenger birds. Their default specialization is Ferocity, and their special ability is Bloody Screech.
+
+        This family includes the following beasts:
+        - Crow / Raven
+        - Peafowl
+        - Petalwing (requires haranir or Trials of the Florafaun Hunter)
+        - Teroclaw
+        - Vulture
+          - Condor
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: carrion_bird ===

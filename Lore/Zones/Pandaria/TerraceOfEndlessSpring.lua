@@ -140,7 +140,7 @@ NS.RegisterNamedMob(62995, {
 -- === END: 62995 ===
 
 -- === ENTRY: 60583 ===
--- generated: 3db82b04d3fe
+-- generated: 7f480d4d1361
 NS.RegisterNamedMob(60583, {
     name = "Protectors of the Endless",
     subtitle = "Jinyu",
@@ -203,7 +203,7 @@ NS.RegisterNamedMob(60583, {
             ]=],
         },
         {
-            title = "[[Minion of Fear|Minions of Fear]] {{Alert|Heroic}}",
+            title = "[[Minion of Fear|Minions of Fear]]",
             text = [=[
                 Minions of Fear pour from the Terrace of Endless Spring, pursuing the Protector with the lowest remaining health.
                 - Corrupted Essence: When a Minion of Fear dies, it fills the 2 closest players with Corrupted Essence, increasing their damage done by 10% for 45 sec. This effect stacks up to 10 times. If Corrupted Essence ever reaches 10 stacks, it is removed and the Essence of Fear is unleashed. In 25 player Difficulty, Corrupted Essence fills the 5 closest players.
@@ -713,7 +713,7 @@ NS.RegisterNamedMob(62969, {
 -- === END: 62969 ===
 
 -- === ENTRY: 60999 ===
--- generated: e2131091c608
+-- generated: eb7822b76ddf
 NS.RegisterNamedMob(60999, {
     name = "Sha of Fear",
     subtitle = "Sha",
@@ -796,7 +796,7 @@ NS.RegisterNamedMob(60999, {
             ]=],
         },
         {
-            title = "{{Alert|Heroic}}The Dread Expanse",
+            title = "The Dread Expanse",
             text = [=[
                 On heroic difficulty the Sha of Fear retreats to the Dread Expanse at 66% remaining health, dragging players along with him. This watery wasteland is a place of the Sha's making where he has access to a new set of abilities.
 

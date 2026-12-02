@@ -1455,3 +1455,396 @@ NS.RegisterNamedMob(15010, {
     },
 })
 -- === END: 15010 ===
+
+-- === ENTRY: 49842 ===
+-- generated: f7f8fbf95df9
+NS.RegisterNamedMob(49842, {
+    name = "Forest Moth",
+    subtitle = "Moth",
+    aliasIDs = { 62177, 147695 },
+    species = "moth",
+    source = "Forest Moth",
+    facts = {
+        { "Race", "Moth" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Forest Moths are critters found in Ashenvale, Darnassus, Desolace, Moonglade, Mount Hyjal, and Teldrassil.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Prefers to dwell in cool, forested areas and feed on Mageroyal nectar.]=],
+        },
+    },
+})
+-- === END: 49842 ===
+
+-- === ENTRY: frog_critter ===
+-- generated: 1706c7555dac
+NS.RegisterNamedMob("frog_critter", {
+    name = "Frog",
+    subtitle = "Frog",
+    species = "frog",
+    source = "Frog (critter)",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Frogs are critters found in Ashenvale, the Lost Isles, Waking Shores, Thaldraszus, the Forbidden Reach, and the Isle of Dorn.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[For every frog, a prince and princess in waiting.]=],
+        },
+    },
+})
+-- === END: frog_critter ===
+
+-- === ENTRY: 49774 ===
+-- generated: 0e262379a869
+NS.RegisterNamedMob(49774, {
+    name = "Rabid Nut Varmint 5000",
+    subtitle = "Mechanical squirrel",
+    aliasIDs = { 62120 },
+    species = "mechanical_squirrel",
+    source = "Rabid Nut Varmint 5000",
+    facts = {
+        { "Race", "Mechanical squirrel" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Rabid Nut Varmint 5000 are mechanical squirrels.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Considered by most to be a significant improvement to the 4000 series, there were nonetheless serious concerns about the amount of heat they produced.
+            ]=],
+        },
+    },
+})
+-- === END: 49774 ===
+
+-- === ENTRY: 49858 ===
+-- generated: d34729d23e6b
+NS.RegisterNamedMob(49858, {
+    name = "Amethyst Shale Hatchling",
+    subtitle = "Shale spider",
+    aliasIDs = { 62182 },
+    species = "shale_spider",
+    source = "Amethyst Shale Hatchling",
+    facts = {
+        { "Race", "Shale spider" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Amethyst Shale Hatchlings are shale spider critters located in Deepholm and the Wicked Tunnels in Maraudon of Desolace.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Adult amethyst shale spiders prefer to create their nests against the outer walls of Deepholm.]=],
+        },
+    },
+})
+-- === END: 49858 ===
+
+-- === ENTRY: 49839 ===
+-- generated: 137e08961c3e
+NS.RegisterNamedMob(49839, {
+    name = "Horny Toad",
+    subtitle = "Lizard",
+    aliasIDs = { 62185 },
+    species = "lizard",
+    source = "Horny Toad",
+    facts = {
+        { "Race", "Lizard" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Horny Toads are lizards located in Desolace and Tanaan Jungle.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[There are many scholars who question whether it is a toad or not.]=],
+        },
+    },
+})
+-- === END: 49839 ===
+
+-- === ENTRY: 49859 ===
+-- generated: c25e9e51b794
+NS.RegisterNamedMob(49859, {
+    name = "Topaz Shale Hatchling",
+    subtitle = "Shale spider",
+    aliasIDs = { 62181 },
+    species = "shale_spider",
+    source = "Topaz Shale Hatchling",
+    facts = {
+        { "Race", "Shale spider" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Topaz Shale Spiders are shale spider critters located in Deepholm and the Stonecore.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Prized by gem crafters, the undamaged carapace of a topaz hatchling can be used to create stunning inlays for rings and bracelets.
+            ]=],
+        },
+    },
+})
+-- === END: 49859 ===
+
+-- === ENTRY: 49743 ===
+-- generated: ef48b43db1b8
+NS.RegisterNamedMob(49743, {
+    name = "Dung Beetle",
+    subtitle = "Beetle",
+    aliasIDs = { 62115 },
+    species = "beetle",
+    source = "Dung Beetle",
+    facts = {
+        { "Race", "Beetle" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Dung Beetles are critters found in Durotar, Orgrimmar, and Uldum.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[A desert dwelling forager attracted to areas rich with dung.]=],
+        },
+    },
+})
+-- === END: 49743 ===
+
+-- === ENTRY: 49837 ===
+-- generated: 63ad2313a1c6
+NS.RegisterNamedMob(49837, {
+    name = "Spiny Lizard",
+    subtitle = "Lizard",
+    aliasIDs = { 62114 },
+    species = "lizard",
+    source = "Spiny Lizard",
+    facts = {
+        { "Race", "Lizard" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Spiny Lizards are lizards located throghout Durotar and Orgrimmar.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                The children of Orgrimmar frequently capture these lizards as pets. The adults of Orgrimmar frequently step on them.
+            ]=],
+        },
+    },
+})
+-- === END: 49837 ===
+
+-- === ENTRY: 10685 ===
+-- generated: 9b0ddcdd5e60
+NS.RegisterNamedMob(10685, {
+    name = "Swine",
+    subtitle = "Boar",
+    species = "boar",
+    source = "Swine",
+    facts = {
+        { "Race", "Boar" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Swine are critters found in pig farms in Durotar (Rocktusk Farm, Jaggedswine Farm and Tor'kren Farm) and in the Northern Barrens (Grol'dom Farm).
+    ]=],
+    sections = {
+    },
+})
+-- === END: 10685 ===
+
+-- === ENTRY: 49844 ===
+-- generated: e651343ec6fe
+NS.RegisterNamedMob(49844, {
+    name = "Silky Moth",
+    subtitle = "Moth",
+    aliasIDs = { 62373 },
+    species = "moth",
+    source = "Silky Moth",
+    facts = {
+        { "Race", "Moth" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Silky Moths are critters found around Lake Edunel in Mount Hyjal.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Prefers to dwell in the shadow of Nordrassil and feed on Stormvine nectar.]=],
+        },
+    },
+})
+-- === END: 49844 ===
+
+-- === ENTRY: 49779 ===
+-- generated: 5c8f230ece03
+NS.RegisterNamedMob(49779, {
+    name = "Alpine Chipmunk",
+    subtitle = "Squirrel",
+    aliasIDs = { 62189 },
+    species = "squirrel",
+    source = "Alpine Chipmunk",
+    facts = {
+        { "Race", "Squirrel" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Alpine Chipmunks are small critters, found in Drustvar, Highmountain, Mount Hyjal, Tiragarde Sound, Stonetalon Mountains, and Winterspring.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Many an explorer has been entranced by the adorable nature of the alpine chipmunk, failing to notice its small teeth on frostbitten digits.
+            ]=],
+        },
+    },
+})
+-- === END: 49779 ===
+
+-- === ENTRY: 3835 ===
+-- generated: 73ba1f3581c7
+NS.RegisterNamedMob(3835, {
+    name = "Biletoad",
+    subtitle = "Toad",
+    aliasIDs = { 62815 },
+    species = "toad",
+    source = "Biletoad",
+    facts = {
+        { "Race", "Toad" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Biletoads are toad critters found in the Wailing Caverns, Sholazar Basin, and Northern Barrens. The little toad can cast Biletoad Infection, which sacrifices itself and reduces the size of nearby enemies for 3 minutes.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                The rumors of the medicinal uses of the biletoad were believed to have been started by a particularly mischievous apothecary.
+            ]=],
+        },
+    },
+})
+-- === END: 3835 ===
+
+-- === ENTRY: 49727 ===
+-- generated: c1ffb3d03534
+NS.RegisterNamedMob(49727, {
+    name = "Sidewinder",
+    subtitle = "Snake",
+    aliasIDs = { 62523 },
+    species = "snake",
+    source = "Sidewinder",
+    facts = {
+        { "Race", "Snake" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Sidewinders are snakes located in Silithus, Uldum and Vol'dun.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Native to Azeroth's desert regions, these resilient reptiles can survive for weeks without water.]=],
+        },
+    },
+})
+-- === END: 49727 ===
+
+-- === ENTRY: 49732 ===
+-- generated: 1505bfb783e1
+NS.RegisterNamedMob(49732, {
+    name = "Horned Lizard",
+    subtitle = "Lizard",
+    aliasIDs = { 62894, 137406 },
+    species = "lizard",
+    source = "Horned Lizard",
+    facts = {
+        { "Race", "Lizard" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Horned Lizards are lizards found in Uldum and Vol'dun.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Not only is it quick, it's loud too!]=],
+        },
+    },
+})
+-- === END: 49732 ===
+
+-- === ENTRY: 50496 ===
+-- generated: b8812172c2ab
+NS.RegisterNamedMob(50496, {
+    name = "Oasis Moth",
+    subtitle = "Moth",
+    aliasIDs = { 62895 },
+    species = "moth",
+    source = "Oasis Moth",
+    facts = {
+        { "Race", "Moth" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Oasis Moths are critters found in Uldum and Lost City of the Tol'vir.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Prefers to dwell along desert streams, wells or watering holes and feed on Whiptail nectar.]=],
+        },
+    },
+})
+-- === END: 50496 ===
+
+-- === ENTRY: 32261 ===
+-- generated: 5ecf8a82e7b7
+NS.RegisterNamedMob(32261, {
+    name = "Crystal Spider",
+    subtitle = "Crystal spider",
+    aliasIDs = { 62435 },
+    species = "crystal_spider",
+    source = "Crystal Spider",
+    facts = {
+        { "Race", "Crystal spider" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Crystal Spiders are crystal spider critters found in Winterspring, The Nexus and The Oculus.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[These strange critters glimmer like ice, allowing them to hide among Winterspring's snowy expanses.]=],
+        },
+        {
+            title = "Achievement",
+            text = [=[
+                Killing these are a criterion of the achievement . Easiest way to find these are by entering Nexus and just walking straight into Keristrasza's room and these should be found.
+            ]=],
+        },
+    },
+})
+-- === END: 32261 ===
+
+-- === ENTRY: 49772 ===
+-- generated: 71814044e5f0
+NS.RegisterNamedMob(49772, {
+    name = "Rabbot",
+    subtitle = "Mechanical rabbit",
+    species = "mechanical_rabbit",
+    source = "Rabbot",
+    facts = {
+        { "Race", "Mechanical rabbit" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Rabbots are mechanical rabbit critters found in Winterspring and Kezan.]=],
+    sections = {
+    },
+})
+-- === END: 49772 ===

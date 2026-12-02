@@ -1036,13 +1036,13 @@ NS.RegisterSpecies("dragonhawk", {
 -- === END: dragonhawk ===
 
 -- === ENTRY: dragonspawn ===
--- generated: 880b018e41d3
+-- generated: 431fcd702217
 NS.RegisterSpecies("dragonspawn", {
     kind = "species",
     title = "Dragonspawn",
     subtitle = "Species",
     source = "Dragonspawn",
-    aliases = { "black_dragonspawn", "infinite_dragonspawn", "green_dragonspawn", "twilight_dragonspawn" },
+    aliases = { "black_dragonspawn", "infinite_dragonspawn", "green_dragonspawn", "twilight_dragonspawn", "blue_dragonspawn" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "dragonspawn" },
     facts = {
@@ -2740,3 +2740,400 @@ NS.RegisterSpecies("darkglare", {
     },
 })
 -- === END: darkglare ===
+
+-- === ENTRY: dryad ===
+-- generated: 79679f4fdd89
+NS.RegisterSpecies("dryad", {
+    kind = "species",
+    title = "Dryad",
+    subtitle = "Species",
+    source = "Dryad",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dryad" },
+    facts = {
+        { "Leader", "Cenarius" },
+        { "Environment", "Temperate forests" },
+        { "Faction", "Cenarion Circle, Alliance, Independent" },
+    },
+    summary = [=[
+        Dryads are the enchanted daughters of the demigod Cenarius. The playful, frolicking creatures vaguely resemble a female night elf for the upper part of their bodies, while the lower part is more akin to woodland fawns. They are swift and sure and are at peace with all of the children of the forest. Like the keepers of the grove, while they prefer peace and abhor unnecessary violence, the dryads will defend the wildlands of Kalimdor with their lives if need be. They are curious, but only a few leave the forests. They can enter the Emerald Dream by shifting their bodies between the planes.
+
+        Being the children of Cenarius, they have shared ancestry with the centaurs. Some are the children of Remulos rather than Cenarius.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                The first known encounters with the dryads were almost 15,000 years ago when they were encountered by the dark trolls that eventually evolved into night elves. Following the Great Sundering, the woodland dryads emerged from the secluded Moonglade, traveling to other areas such as Ashenvale and being revered by the night elves as an omen of good times. When dragons left the Dragon Isles after the Sundering, green dragons left dryads among those that were left to care over the isles.
+
+                Notably, they assisted the Kaldorei Resistance and the Wild Gods during the War of the Ancients, the Sentinels during the Third War as well as the dreamform army in the War Against the Nightmare.
+
+                They also appear in Val'sharah, and a group of dryads lives in the Verdant Wilds.
+            ]=],
+        },
+        {
+            title = "Description",
+            text = [=[
+                Dryads, when first grown, stand at around 5'5". They first begin their lives as enchanted acorns, cared for and tended to by experienced druids who consider them sacred. These druids whisper in various languages to the acorn to teach them about the world before they're grown, and at the first touch of water, sprout into their normal appearance in a matter of seconds. Once grown, they immediately imprint on the first person they see, meant to be a druid, who will teach them to control and utilize their powers for the good of nature. Dryads do not consume animal products, and instead enjoy various vegetables and fruits. They can converse with any living beings, such as bee hives, can grow plants at their will, and are largely immune to all forms of magic. Although they grow from an acorn, they do seem to have normal biology once done growing, as they're capable of bleeding. Melyrine Petalshade dodges the question about if they are plants or mammals.
+
+                Loa and night elves hold dryads in very high regard. Shadra bowed her head to Taryndrella out of either respect--or fear.
+
+                It is said that the knowledge of the Ancients of Lore is necessary also to enable communion with the enigmatic, free-spirited dryads.
+            ]=],
+        },
+        {
+            title = "Nymphs",
+            text = [=[
+                The term nymph is interchangeable with dryad. Nymphs are a wilder variation. Two types are known to exist: the frost nymphs and forest nymphs. Frost nymphs were first discovered in Howling Fjord during Wrath of the Lich King, when they started revealing themselves in order to ask for help. A few forest nymphs have also been seen in Mount Hyjal helping the Guardians of Hyjal during Cataclysm.
+            ]=],
+        },
+        {
+            title = "Crystal dryads",
+            text = [=[
+                Crystal dryads can be found in Crystalsong Forest. Unlike other dryads, their coloration is not like that of woodland trees. They are most likely this way as a result of the same dragon magic that overtook much of the forest.
+            ]=],
+        },
+    },
+})
+-- === END: dryad ===
+
+-- === ENTRY: dragonkin ===
+-- generated: 39b079abf994
+NS.RegisterSpecies("dragonkin", {
+    kind = "species",
+    title = "Dragonkin",
+    subtitle = "Species",
+    source = "Dragonkin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dragonkin" },
+    creatureTypes = { "Dragonkin" },
+    facts = {},
+    summary = [=[
+        Dragonkin (or dragonkind) are all creatures descended from and including dragons. Nearly all dragonkin belong to one of the main or lesser dragonflights.
+
+        Many in Azeroth erroneously believe that the many physical similarities shared by dragonspawn, drakonids, dracthyr, and ordered dragons mean that they hold a shared lineage. However, the warriors and servants who aid the dragonflights bear no direct descendance from dragons themselves. Instead, they are humanoids who were altered to serve the needs of their respective flights. So while the same type of Order magic may have been the catalysts for their startling transformations, abilities, and longevity, these devoted guardians of the dragonflights are still of mortal birth. There are also various dragonlike species drawn from the Emerald Dream and the vibrant titan enclaves that gave rise to the vast diversity of life on Azeroth. Though creatures such as faerie dragons and dragonhawks also bear many striking similarities to ordered dragons, neither is truly related to dragonkind.
+
+        The blood of the dragon has touched many creatures on the Dragon Isles, and that kin became related.
+
+        In World of Warcraft, the term dragonkin can also refer to a category that includes specifically dragonspawn and drakonid. See dragonspawn speculation.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Dragon",
+            text = [=[The adult stage of the dragon race]=],
+        },
+        {
+            name = "Aspect",
+            text = [=[Leaders of the dragonflights empowered by Azeroth (formerly the Pantheon of Order)]=],
+        },
+        {
+            name = "Drake",
+            text = [=[The adolescent stage of the dragon race]=],
+        },
+        {
+            name = "Whelp",
+            text = [=[The infant stage of the dragon race]=],
+        },
+        {
+            name = "Elemental dragon",
+        },
+        {
+            name = "Proto-dragon - Ancestors of the dragon race",
+        },
+        {
+            name = "Primal Incarnates",
+        },
+        {
+            name = "Slitherdrake",
+        },
+        {
+            name = "Velocidrake",
+        },
+        {
+            name = "Wylderdrake",
+        },
+        {
+            name = "Dracthyr",
+            text = [=[Dragonkin created by Neltharion]=],
+        },
+        {
+            name = "Dragonman",
+            text = [=[Dragonkin found among the black dragonflight]=],
+        },
+        {
+            name = "Aberration",
+        },
+        {
+            name = "Dragonspawn",
+            text = [=[Servants of the dragonflights]=],
+        },
+        {
+            name = "Scalebane",
+        },
+        {
+            name = "Wyrmkin",
+        },
+        {
+            name = "Drakonid",
+            text = [=[Servants of the dragonflights]=],
+        },
+        {
+            name = "Tarasek",
+        },
+        {
+            name = "Corporeal",
+        },
+        {
+            name = "Not-living proto-dragons - Raised by Galakrond",
+        },
+        {
+            name = "Reanimated black dragons",
+            text = [=[Dragons reanimated by Deathwing during the Cataclysm]=],
+        },
+        {
+            name = "Plagued",
+        },
+        {
+            name = "Plagued Proto-Drake",
+        },
+        {
+            name = "Plagued whelp",
+        },
+        {
+            name = "Skeletal",
+        },
+        {
+            name = "Bloodbrood",
+        },
+        {
+            name = "Bloodbrood Whelpling",
+        },
+        {
+            name = "Bone Drake",
+            text = [=[Undead storm drakes]=],
+        },
+        {
+            name = "Emberwyrm",
+        },
+        {
+            name = "Fel dragon",
+            text = [=[Dragon raised by fel magic]=],
+        },
+        {
+            name = "Frost wyrm",
+        },
+        {
+            name = "Frostbrood",
+        },
+        {
+            name = "Frostbrood Drake",
+        },
+        {
+            name = "Frostbrood Whelp",
+        },
+        {
+            name = "Frostbrood Whelpling",
+        },
+        {
+            name = "Magmawyrm",
+        },
+        {
+            name = "Vilebrood",
+        },
+        {
+            name = "Vilebrood Whelpling",
+        },
+        {
+            name = "Chimaera",
+        },
+        {
+            name = "Cloud serpent",
+        },
+        {
+            name = "Drakeadon",
+            text = [=[Dragonkin experiments of Nefarian]=],
+        },
+        {
+            name = "Faerie dragon",
+        },
+        {
+            name = "Hornswog",
+        },
+        {
+            name = "The Lanticore",
+        },
+        {
+            name = "Lanticore Spawnling",
+        },
+        {
+            name = "Pseudo-dragon",
+        },
+        {
+            name = "Veilwing",
+        },
+        {
+            name = "Vorquin",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                - Reptilian and almost always have a tail.
+                - Scaly skin that is usually skinnable.
+                  - Dragon scales often have magical properties and are highly valuable to craftsmen.
+                - Have sharp claws.
+                - Semi-intelligent to very intelligent.
+                - Some can fly and usually have bat-like wings in that case.
+                - Some have a breath-weapon.
+                - Some have special abilities and can cast spells.
+                - Most are susceptible to the druid's Hibernate ability.
+            ]=],
+        },
+        {
+            title = "Major",
+            text = [=[
+                - Black dragonflight
+                - Blue dragonflight
+                - Bronze dragonflight
+                - Green dragonflight
+                - Red dragonflight
+            ]=],
+        },
+        {
+            title = "Other",
+            text = [=[
+                - Chromatic dragonflight
+                - Infinite dragonflight
+                - Twilight dragonflight
+                - Void dragon
+                - Netherwing dragonflight
+                - Storm dragon
+            ]=],
+        },
+    },
+})
+-- === END: dragonkin ===
+
+-- === ENTRY: devastator ===
+-- generated: 331f975735ea
+NS.RegisterSpecies("devastator", {
+    kind = "species",
+    title = "Devastator",
+    subtitle = "Species",
+    source = "Devastator",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "devastator" },
+    facts = {},
+    summary = [=[
+        Devastators are Burning Legion siege weapons. They were used by the Legion during the Assault on Broken Shore.
+
+        During the landing on Krokuun, several devastators were protected by anchors.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: devastator ===
+
+-- === ENTRY: drake ===
+-- generated: 69dfea3226f3
+NS.RegisterSpecies("drake", {
+    kind = "species",
+    title = "Drake",
+    subtitle = "Medium quadruped dragon",
+    source = "Drake",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "drake" },
+    facts = {
+        { "Type", "Medium quadruped dragon" },
+        { "Leader", "Varies" },
+        { "Faction", "Dragonflights (Kingdom of dragons)" },
+    },
+    summary = [=[
+        Drakes are dragons that are still relatively young in comparison to their ancient brethren. Though not as strong as their parents, they are still dangerous. Drakes can be around the weight and size of horses, roughly six feet long but with a wingspan wider than that. They are distinguishable from fully grown dragons by their smaller heads and by having only a few spikes along their back. Drakes are almost always flying while moving, while nether drakes tend to walk. Fully grown dragons typically walk while moving.
+
+        Drakes can be found throughout Azeroth, but are especially prevalent in some areas, such as the Burning Steppes, the Swamp of Sorrows, Winterspring, and in many dungeons. Many other drakes can be found in the Dragonblight, at the Wyrmrest Temple or in the dragonshrines. Some new drakes were also added in Cataclysm.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Types of drakes",
+            text = [=[
+                Drakes come in a variety of colors and are all found in different locations.
+
+                - Albino Drakes
+                - Azure drakes
+                - Black drakes
+                - Blue drakes
+                - Bronze drakes
+                - Chromatic drakes
+                - Green drakes
+                - Infinite drakes
+                - Mottled drakes
+                - Netherwing drakes
+                - Nexus drakes
+                - Proto-drakes
+                - Red drakes
+                - Twilight drakes
+            ]=],
+        },
+    },
+})
+-- === END: drake ===
+
+-- === ENTRY: dark_phoenix ===
+-- generated: 7064d3e9d392
+NS.RegisterSpecies("dark_phoenix", {
+    kind = "species",
+    title = "Dark phoenix",
+    subtitle = "Species",
+    source = "Dark phoenix",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dark phoenix" },
+    facts = {},
+    summary = [=[
+        Dark phoenixes are, as the name suggests, a type of shadowy phoenix. While fire hatchlings are born from the ashes of a phoenix, dark hatchlings emerge from their shadows. Despite their name, dark phoenixes are known to have a warm and cheerful disposition. High Prophet Barim summoned a dark phoenix, the Harbinger of Darkness, when he was fought by adventurers inside the Lost City of the Tol'vir.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: dark_phoenix ===
+
+-- === ENTRY: djinn ===
+-- generated: 4d76cc286972
+NS.RegisterSpecies("djinn", {
+    kind = "species",
+    title = "Djinn",
+    subtitle = "Species",
+    source = "Djinn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "djinn" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Leader", "Thunderaan, - Conclave of Wind" },
+        { "Faction", "Skywall, Firelands, Independent, Formerly:, Old Gods' forces" },
+    },
+    summary = [=[
+        Djinn are a type of powerful air elemental at the service of the Windlord within the air domain of Skywall. Fire elemental djinn have also been witnessed.
+
+        It was the djinn that gave the tol'vir back their immortality as creatures of stone, in exchange for their allegiance to Deathwing. The only tribe of tol'vir to accept the offer was the Neferset. When the Orsis tribe refused to serve Deathwing, Al'Akir's djinn buried the city beneath a mighty sandstorm. A minor djinn also appeared trapped in the Magical Brazier inside the Vortex Pinnacle.
+
+        A legend among the tol'vir tells of a wicked djinn whom the Ramkahen sought to destroy. In an attempt to prevent his own death, the djinn tried to transfer his spirit into the body of a monkey. He was slain right in the middle of the transference, and only a fraction of his essence had moved over - only enough to possess the monkey's paw.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Inspiration",
+            text = [=[
+                The jinn, also known as djinn or genies, are powerful supernatural creatures in Arabic mythology. This culture of origin is reflected by their in-game models, which include a turban. Notably, they are not associated with wind or lightning, and the Quran describes them as originating from "smokeless fire". However, Dungeons and Dragons links jinn (spelled djinn) with the element of air, depicting them as one of many genie subgroups. In contrast to demons, the jinn of Arabic myth possess free will like humans, and can act cruelly or benevolently.
+            ]=],
+        },
+    },
+})
+-- === END: djinn ===

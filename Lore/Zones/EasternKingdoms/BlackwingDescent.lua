@@ -1451,7 +1451,7 @@ NS.RegisterNamedMob(43125, {
 -- === END: 43125 ===
 
 -- === ENTRY: 41378 ===
--- generated: cb359e45ed05
+-- generated: ffba75bedc96
 NS.RegisterNamedMob(41378, {
     name = "Maloriak",
     subtitle = "Dragonman",
@@ -1512,7 +1512,7 @@ NS.RegisterNamedMob(41378, {
             ]=],
         },
         {
-            title = "Dark Magic {{alert|heroic}}",
+            title = "Dark Magic",
             text = [=[
                 Lord Victor Nefarius throws Dark Magic into the cauldron, causing Vile Swill to spew from the cauldron. The effects of the Dark Magic last for 90 seconds. The Dark Magic also grants Maloriak immunity to Taunt effects.
                 - Shadow Imbued: Maloriak is immune to taunt for the duration.

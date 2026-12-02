@@ -790,3 +790,73 @@ NS.RegisterSpecies("lightforged_draenei", {
     },
 })
 -- === END: lightforged_draenei ===
+
+-- === ENTRY: lion_seal ===
+-- generated: 8332de6a04e8
+NS.RegisterSpecies("lion_seal", {
+    kind = "species",
+    title = "Lion seal",
+    subtitle = "Species",
+    source = "Lion seal",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lion seal" },
+    facts = {},
+    summary = [=[
+        The lion seal is a bulky, aggressive species of seal that first appeared in Wrath of the Lich King. They have short, jagged teeth, a large snout, and a fluffy mane. A plaque in the Suramar Menagerie claims that lion seals are named for their fearsome roar, "similar to that of the common Land Lion". However, the lion seals in the Menagerie have supposedly become shy due to captivity and thus no longer roar.
+
+        Lion seals seem to be distinct from sea lions, which have a much more streamlined appearance and are rarely, if ever, seen out of water.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Azsuna Lion Seal",
+        },
+        {
+            name = "Bilgewater Seal",
+        },
+        {
+            name = "Bull Lion Seal",
+        },
+        {
+            name = "Captive Lion Seal",
+        },
+        {
+            name = "Frostwall Seal",
+        },
+        {
+            name = "Icecrest Seal",
+        },
+        {
+            name = "Isle Lion Seal",
+        },
+        {
+            name = "Lion Seal",
+        },
+        {
+            name = "Lion Seal Whelp",
+        },
+        {
+            name = "Reef Bull",
+        },
+        {
+            name = "Reef Cow",
+        },
+        {
+            name = "Salthide Seal",
+        },
+        {
+            name = "Surly Calf",
+        },
+        {
+            name = "Surly Seal",
+        },
+        {
+            name = "Well-Fed Lion Seal",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: lion_seal ===

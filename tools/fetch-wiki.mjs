@@ -438,13 +438,21 @@ function renderInlineTemplate(name, args) {
         return desc ? `${abilityName}: ${desc}` : abilityName;
     }
     if (name === "npc" || name === "mob") {
-        // {{NPC|Combat|Raggis|Title|Display|icon=Virmen}} or {{mob|Darkmoon Rabbit|icon=Rabbit}}
-        const hasFactionArg = positional.length >= 2 && /^(?:alliance|horde|neutral|combat|friendly|hostile|boss)$/i.test(positional[0] || "");
+        // {{NPC|Combat|Raggis|Title|Display|icon=Virmen}} or {{NPC||Lord Sakrasis|icon=Naga Male}} or {{mob|Darkmoon Rabbit|icon=Rabbit}}
+        const hasFactionArg =
+            positional.length >= 2 &&
+            (positional[0] === "" || /^(?:alliance|horde|neutral|combat|friendly|hostile|boss)$/i.test(positional[0] || ""));
         const rawName = hasFactionArg ? positional[1] : positional[0];
         const npcTitle = hasFactionArg ? positional[2] : positional[1];
         const displayOverride = hasFactionArg ? positional[3] : positional[2];
         const npcName = displayOverride || formatLinkedLabel(rawName || "", "");
         return npcTitle ? `${npcName} <${npcTitle}>` : npcName;
+    }
+    if (name === "columns" || name === "col") {
+        // {{columns|2|\n* Item 1\n* Item 2}} -> keep the wrapped content
+        return positional.length >= 2 && /^\d+$/.test(positional[0])
+            ? positional[1]
+            : (positional[0] || "");
     }
     if (name === "au") {
         return positional[0] ? `alternate ${positional[0]}` : "";
@@ -484,8 +492,95 @@ function renderInlineTemplate(name, args) {
     return "";
 }
 
+function unwrapBalancedColumns(raw) {
+    const text = String(raw || "");
+    let result = "";
+    let i = 0;
+    while (i < text.length) {
+        if (text[i] === "{" && text[i + 1] === "{") {
+            let depth = 1;
+            let j = i + 2;
+            while (j < text.length - 1 && depth > 0) {
+                if (text[j] === "{" && text[j + 1] === "{") {
+                    depth++;
+                    j += 2;
+                } else if (text[j] === "}" && text[j + 1] === "}") {
+                    depth--;
+                    j += 2;
+                } else {
+                    j++;
+                }
+            }
+            if (depth === 0) {
+                const inner = text.slice(i + 2, j - 2);
+                const parts = splitTopLevelPipes(inner);
+                const tplName = (parts[0] || "").trim().toLowerCase();
+                if (tplName === "columns" || tplName === "col") {
+                    const positional = parts.slice(1).filter((a) => !/^[a-z0-9_-]+\s*=/i.test(a.trim()));
+                    const body =
+                        positional.length >= 2 && /^\d+$/.test(positional[0].trim())
+                            ? positional[1]
+                            : (positional[0] || "");
+                    result += body;
+                    i = j;
+                    continue;
+                }
+            }
+        }
+        result += text[i++];
+    }
+    return result;
+}
+
+function stripOrphanColumnBraces(text) {
+    // Only called AFTER balanced templates ({{Infobox}}, {{wod-inline}}, etc.) have been resolved.
+    return String(text || "")
+        .replace(/^\s*\{\{\s*(?:columns|col)\s*\|[^\n]*$/gim, "")
+        .replace(/^\s*\}\}\s*$/gm, "")
+        .replace(/\}\}+\s*$/gm, (m, offset, str) => {
+            const lineStart = str.lastIndexOf("\n", offset) + 1;
+            const linePrefix = str.slice(lineStart, offset);
+            return linePrefix.includes("{{") ? m : "";
+        });
+}
+
+function splitTopLevelDelim(str, delim) {
+    const parts = [];
+    let current = "";
+    let braceDepth = 0;
+    let bracketDepth = 0;
+    let i = 0;
+    while (i < str.length) {
+        if (str[i] === "{" && str[i + 1] === "{") {
+            braceDepth++;
+            current += "{{";
+            i += 2;
+        } else if (str[i] === "}" && str[i + 1] === "}" && braceDepth > 0) {
+            braceDepth--;
+            current += "}}";
+            i += 2;
+        } else if (str[i] === "[" && str[i + 1] === "[") {
+            bracketDepth++;
+            current += "[[";
+            i += 2;
+        } else if (str[i] === "]" && str[i + 1] === "]" && bracketDepth > 0) {
+            bracketDepth--;
+            current += "]]";
+            i += 2;
+        } else if (braceDepth === 0 && bracketDepth === 0 && str.startsWith(delim, i)) {
+            parts.push(current);
+            current = "";
+            i += delim.length;
+        } else {
+            current += str[i++];
+        }
+    }
+    parts.push(current);
+    return parts;
+}
+
 function cleanWikitext(raw) {
-    let text = raw || "";
+    let text = unwrapBalancedColumns(raw || "");
 
     // Strip invisible Unicode bidi marks / BOM that occasionally leak from MediaWiki articles.
     text = text.replace(/[\u200E\u200F\u202A-\u202E\uFEFF]/g, "");
@@ -504,6 +599,9 @@ function cleanWikitext(raw) {
     // Resolve or strip templates (run twice in case of one level of nesting).
     text = cleanTemplates(text);
     text = cleanTemplates(text);
+
+    // Strip any unmatched {{columns|... or orphan }} left behind when a column wrapper spans headings.
+    text = stripOrphanColumnBraces(text);
 
     // Replace remaining [[Target|Label]] and [[Target]] wiki links with readable text.
     text = text.replace(/\[\[:?([^|\]]+)\|([^\]]+)\]\]/g, "$2");
@@ -697,7 +795,8 @@ function cleanTableCellText(rawCell) {
 }
 
 function parseSubgroupsSection(lines) {
-    const rawText = lines.join("\n");
+    const rawText = unwrapBalancedColumns(lines.join("\n"));
+    const unwrappedLines = rawText.split(/\r?\n/);
     const subgroups = [];
 
     // 1. MediaWiki table format ({| ... |}), e.g. Hozen ==Tribes==.
@@ -738,12 +837,12 @@ function parseSubgroupsSection(lines) {
                 continue;
             }
             if (trimmed.startsWith("!")) {
-                const cols = trimmed.slice(1).split("!!").map((c) => cleanTableCellText(c).toLowerCase());
+                const cols = splitTopLevelDelim(trimmed.slice(1), "!!").map((c) => cleanTableCellText(c).toLowerCase());
                 headers = headers.concat(cols);
                 continue;
             }
             if (trimmed.startsWith("|")) {
-                const cols = trimmed.slice(1).split("||").map((c) => c.trim());
+                const cols = splitTopLevelDelim(trimmed.slice(1), "||").map((c) => c.trim());
                 currentRow = currentRow.concat(cols);
             }
         }
@@ -774,7 +873,7 @@ function parseSubgroupsSection(lines) {
         return cleaned;
     };
 
-    for (const line of lines) {
+    for (const line of unwrappedLines) {
         if (!/^\s*\*/.test(line)) continue;
         const body = line.replace(/^\s*\*+\s*/, "").trim();
         if (!body) continue;
@@ -981,7 +1080,7 @@ function parseArticle(page, opts) {
             if (currentSection) rawSections.push(currentSection);
             currentSection = {
                 level: headingMatch[1].length,
-                title: headingMatch[2].replace(/'''|''/g, "").trim(),
+                title: cleanWikitext(headingMatch[2]).trim(),
                 lines: [],
             };
         } else if (currentSection) {

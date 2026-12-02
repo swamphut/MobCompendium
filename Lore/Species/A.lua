@@ -1443,3 +1443,275 @@ NS.RegisterSpecies("azerite_elemental", {
     },
 })
 -- === END: azerite_elemental ===
+
+-- === ENTRY: ancient_protector ===
+-- generated: 0b4caf0d5ed8
+NS.RegisterSpecies("ancient_protector", {
+    kind = "species",
+    title = "Ancient protector",
+    subtitle = "Species",
+    source = "Ancient protector",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ancient protector" },
+    facts = {
+        { "Faction", "Cenarion Circle, Darnassus" },
+    },
+    summary = [=[
+        Ancient protectors are green, leafy ancients with a beard of thick leaves and moss.
+
+        The early purpose of these primeval guardians was to defend the resting places of the druids as they slept. Called into service for the Third War, these wardens dedicate their existence to the defense of their brethren and the forested lands of Ashenvale. These mighty ancients can also hurl enormous boulders at any enemies who threaten the tranquility of the night elves' villages.
+
+        Valuable ancient, critical in the security of night elf civic areas and groves. The owl-faced ancients hurl massive boulders at all interlopers who dare desecrate the sacred groves of the night elves. They are also the quickest ancients on root-foot.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ancient_protector ===
+
+-- === ENTRY: air_revenant ===
+-- generated: 839a38138b8a
+NS.RegisterSpecies("air_revenant", {
+    kind = "species",
+    title = "Air revenant",
+    subtitle = "Species",
+    source = "Air revenant",
+    aliases = { "lightning_revenant" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "air revenant" },
+    facts = {
+        { "Faction", "Thunderaan's forces, Primalists, Independent, Formerly:, Al'Akir' forces (Old Gods' forces)" },
+    },
+    summary = [=[
+        Air revenants, also known as lightning revenants, are elemental revenants based on the element of air.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Air Revenant",
+        },
+        {
+            name = "Altar Warden",
+        },
+        {
+            name = "Armored Mistral",
+        },
+        {
+            name = "Confusion Manifest",
+        },
+        {
+            name = "Fiend of Air",
+        },
+        {
+            name = "Primal Stormsentry",
+        },
+        {
+            name = "Primal Stormshield",
+        },
+        {
+            name = "Scion of Al'Akir",
+        },
+        {
+            name = "Scion of Storm",
+        },
+        {
+            name = "Storm Revenant",
+        },
+        {
+            name = "Stormfury Revenant",
+        },
+        {
+            name = "Stormrider",
+        },
+        {
+            name = "Tempest Minion",
+        },
+        {
+            name = "Tempest Revenant",
+        },
+        {
+            name = "Tempest Warder",
+        },
+        {
+            name = "Unleashed Storm",
+        },
+        {
+            name = "Lightning Revenant",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Aetherion
+                - Az'Barin, Prince of the Gust
+                - Galestorm
+                - Halefnir the Windborn
+                - Ionar
+                - Nader
+                - The North Wind
+            ]=],
+        },
+    },
+})
+-- === END: air_revenant ===
+
+-- === ENTRY: ancient_of_lore ===
+-- generated: 20524beef67c
+NS.RegisterSpecies("ancient_of_lore", {
+    kind = "species",
+    title = "Ancient of Lore",
+    subtitle = "Species",
+    source = "Ancient of Lore",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ancient of lore" },
+    facts = {},
+    summary = [=[
+        Ancients of Lore are a type of ancient, they are the keepers of wisdom, and the living keys necessary to unlock nature’s most guarded secrets. Contact with the venerated Druids of the Claw is only made possible through the existence of this enlightened sentinel. The knowledge of this ancient is necessary also to enable communion with the enigmatic, free-spirited dryads. They are made entirely of Ironwood trees.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[- Broot can be looted from the Grove Vine in the Dreamgrove.]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                The Ancient of Lore is a night elf building that functions as the keeper of ground-based spellcasters. Trains Druids of the Claw, Dryads, and Mountain Giants. Also contains the upgrades for Druids of the Claw, Mark of the Claw, Abolish Magic, Hardened Skin, and Resistant Skin. Attacks land units.
+            ]=],
+        },
+    },
+})
+-- === END: ancient_of_lore ===
+
+-- === ENTRY: armadillo ===
+-- generated: a3237b979c47
+NS.RegisterSpecies("armadillo", {
+    kind = "species",
+    title = "Armadillo",
+    subtitle = "Species",
+    source = "Armadillo",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "armadillo" },
+    facts = {},
+    summary = [=[
+        Armadillos are small mammals with leathery armor shells and two protruding tusks. They roll into protective balls when they feel threatened, or when their mothers call. When not sleeping, they use their massive claws to dig for insects to eat.
+
+        They were introduced with World of Warcraft: Cataclysm and are mainly found in Desolace and Uldum.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Armadillo",
+        },
+        {
+            name = "Hairy Armadillo",
+        },
+        {
+            name = "Pangolin",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: armadillo ===
+
+-- === ENTRY: anubisath ===
+-- generated: 97df214cf2a9
+NS.RegisterSpecies("anubisath", {
+    kind = "species",
+    title = "Anubisath",
+    subtitle = "Titan-forged giant",
+    source = "Anubisath",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "anubisath" },
+    creatureTypes = { "Giant" },
+    facts = {
+        { "Type", "Titan-forged giant" },
+        { "Leader", "Unknown" },
+        { "Faction", "Pantheon of Order, Qiraji empire (Old Gods' forces)" },
+    },
+    summary = [=[
+        Anubisaths are titan-forged giants who are made of obsidian and have heads in the shape of jackals. They were originally assigned by Highkeeper Ra to safeguard the fortress of Ahn'Qiraj, but were later enslaved by the qiraji to serve the cause of the Old God C'Thun. Years later, the anubisaths were once more enslaved and corrupted, this time under the command of N'Zoth and his Black Empire.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Guardians of Ahn'Qiraj",
+            -- Mentioned: titan-forged, Forge of Wills, Ulduar, tol'vir, mogu, Highkeeper Ra
+            -- zones = { "" },
+            text = [=[
+                Like most other titan-forged, the anubisaths were created by the Forge of Wills in Ulduar. Along with the majority of the tol'vir and mogu, they accompanied Highkeeper Ra on the expedition to install the Forge of Origination in Uldum and assisted him in constructing the fortress of Ahn'Qiraj around the prison of C'Thun, before being assigned by the Highkeeper to watch over the two areas. Ahn'Qiraj's anubisath guards wore enchanted armor forged by tol'vir smiths. After Ra's disappearance, his titan-forged servants developed distinct cultures. While the mogu stayed in the east and most of the tol'vir congregated around Uldum, the anubisaths continued their sacred charge of watching over Ahn'Qiraj. Many among the southern titan-forged races were later infected by the curse of flesh when Loken's servants traveled south in search of the missing Ra.
+            ]=],
+        },
+        {
+            title = "Enslavement",
+            -- Mentioned: Aqir and Troll War, BDP, aqir, Gurubashi, trolls, qiraji
+            -- zones = { "" },
+            text = [=[
+                During the Aqir and Troll War, circa 16,000 BDP, a group of aqir overran Ahn'Qiraj and enslaved the anubisaths. The giants aided the aqir in their battles against the Gurubashi trolls until the trolls contained the aqir within Ahn'Qiraj.
+
+                After the war, the aqir in Ahn'Qiraj evolved into a new race, the qiraji. During the War of the Shifting Sands in 975 BDP, the qiraji used their anubisath slaves against the night elves. The colossal warriors proved to be efficient killing machines, with a lone anubisath often smashing through an entire unit of Sentinels. While the strongest anubisaths served as elite shock troops, General Rajaxx placed most of them on the front line to strike fear in the elves. However, once the bronze dragonflight entered the war, the tide of battle turned. As the few anubisaths capable of spellcasting were far from the front lines, the dragons could concentrate their attacks on the giants with little threat of being countered, and destroyed nearly all of the giants in the initial assault.
+
+                A single anubisath, Ossirian, found a way to counter the dragons. He threw his sword through the wing of one of the dragons' leaders, Grakkarond, sending him falling to the ground. The dragon nearly mauled Ossirian to death, but the remaining anubisaths and qiraji could now overwhelm and kill the grounded wyrm. The wounded Ossirian was dragged back to Ahn'Qiraj, where C'Thun saved his life by granting him a new "horusath" form and binding him to a set of crystals in the city. As the anubisaths learned of Ossirian's survival, they began calling him the "Unscarred" and revering him as a near-invincible hero. The Bones of Grakkarond became a sacred site to the anubisaths, a testimony to their ability to defeat even the most powerful of enemies.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Scarab Wall, Ahn'Qiraj War, ADP, Might of Kalimdor, Silithus, Kalimdor
+            -- zones = { "" },
+            text = [=[
+                The qiraji once again released their armies of anubisaths after the reopening of the Scarab Wall during the Ahn'Qiraj War in 25 ADP, this time against the Might of Kalimdor in Silithus and the rest of Kalimdor.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Ny'alotha, Black Empire Campaign, N'Zoth, aqir, obsidian destroyer, Uldum
+            -- zones = { "" },
+            text = [=[
+                During the Black Empire Campaign, N'Zoth used corrupted anubisaths alongside aqir and newly-forged obsidian destroyers among its forces in Uldum and Ny'alotha. These anubisaths appear significantly different from those who served the qiraji: their heads appear to be missing, replaced with a hood filled with blackness and several small glowing eyes, their skin is changed to a dark purple, and their feet are replaced with claws.
+            ]=],
+        },
+    },
+})
+-- === END: anubisath ===
+
+-- === ENTRY: avatar_of_vengeance ===
+-- generated: 1318adc0b80f
+NS.RegisterSpecies("avatar_of_vengeance", {
+    kind = "species",
+    title = "Avatar of Vengeance",
+    subtitle = "Species",
+    source = "Avatar of Vengeance",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "avatar of vengeance" },
+    facts = {},
+    summary = [=[
+        Avatars of Vengeance are created by wardens using "Vengeance". They are immune to magic. They are bent on avenging the death of fallen comrades by summoning Spirit of Vengeances.
+
+        During the Burning Legion's third invasion, avatars of vengeance appeared during the fight against Cordana Felsong in the Vault of the Wardens.
+
+        During the Battle for Darkshore, Maiev Shadowsong could summon Avatars of Smoldering Vengeance, representing the victims of the Burning of Teldrassil. Conversely, the Dark Warden Sira Moonwarden summoned Avatars of Suffering.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Known avatars",
+            text = [=[
+                - Avatar of Vengeance
+                - Avatars of Vengeance
+                - NightElf Avatars of Smoldering Vengeance
+                - Avatars of Suffering
+            ]=],
+        },
+    },
+})
+-- === END: avatar_of_vengeance ===

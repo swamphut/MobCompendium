@@ -4,16 +4,17 @@
 local _, NS = ...
 
 -- === ENTRY: naga ===
--- generated: ecc20b31a446
+-- generated: 4655d804859c
 NS.RegisterSpecies("naga", {
     kind = "species",
     title = "Naga",
     subtitle = "Species",
     source = "Naga",
+    aliases = {  },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "naga" },
     facts = {
-        { "Leader", "(Nazjatar), (Illidari)" },
+        { "Leader", "Queen Azshara (Nazjatar), Lady S'theno (Illidari)" },
         { "Organization", "Tribes" },
         { "Faction", "Nazjatar Empire, Illidan's Naga (Illidari), Old Gods' forces, Burning Legion, Neptulon, Independent" },
     },
@@ -34,9 +35,9 @@ NS.RegisterSpecies("naga", {
         },
         {
             name = "Blackscale",
-            leader = "{{NPC",
-            location = "Fathom-Lord Heth'Jatar|icon=Naga Male}}",
-            zones = { "Fathom-Lord Heth'Jatar|icon=Naga Male}}" },
+            leader = "Fathom-Lord Heth'Jatar",
+            location = "Twilight Highlands",
+            zones = { "Twilight Highlands" },
         },
         {
             name = "Bloodwash",
@@ -46,9 +47,9 @@ NS.RegisterSpecies("naga", {
         },
         {
             name = "Daggerspine",
-            leader = "{{NPC",
-            location = "Prince Nazjak|icon=Naga Male}}",
-            zones = { "Prince Nazjak|icon=Naga Male}}" },
+            leader = "Prince Nazjak",
+            location = "Hillsbrad Foothills, Arathi Highlands",
+            zones = { "Hillsbrad Foothills", "Arathi Highlands" },
         },
         {
             name = "Darkspine",
@@ -58,27 +59,30 @@ NS.RegisterSpecies("naga", {
         },
         {
             name = "Idra'kess",
-            leader = "{{NPC",
-            location = "Overseer Idra'kess|icon=NagaLord}}",
-            zones = { "Overseer Idra'kess|icon=NagaLord}}" },
+            leader = "Overseer Idra'kess",
+            location = "Shimmering Expanse",
+            zones = { "Shimmering Expanse" },
+            requireName = true,
         },
         {
             name = "Naga explorers",
-            leader = "{{NPC",
-            location = "Lord Sakrasis|icon=Naga Male}}",
-            zones = { "Lord Sakrasis|icon=Naga Male}}" },
+            leader = "Lord Sakrasis",
+            location = "Cape of Stranglethorn",
+            zones = { "Cape of Stranglethorn" },
         },
         {
             name = "Naz'jar",
-            leader = "{{NPC",
-            location = "Lady Naz'jar|icon=NagaSeaWitch}}",
-            zones = { "Lady Naz'jar|icon=NagaSeaWitch}}" },
+            leader = "Lady Naz'jar",
+            location = "Shimmering Expanse, Throne of the Tides",
+            zones = { "Shimmering Expanse", "Throne of the Tides" },
+            requireName = true,
         },
         {
             name = "Sira'kess",
-            leader = "{{NPC",
-            location = "Lady Sira'kess|icon=Naga Female}}",
-            zones = { "Lady Sira'kess|icon=Naga Female}}" },
+            leader = "Lady Sira'kess",
+            location = "Shimmering Expanse, Abyssal Depths",
+            zones = { "Shimmering Expanse", "Abyssal Depths" },
+            requireName = true,
         },
         {
             name = "Zin'jatar",
@@ -1989,3 +1993,23 @@ NS.RegisterSpecies("nightsaber", {
     },
 })
 -- === END: nightsaber ===
+
+-- === ENTRY: nian ===
+-- generated: 7abbc40542a9
+NS.RegisterSpecies("nian", {
+    kind = "species",
+    title = "Nian",
+    subtitle = "Species",
+    source = "Nian",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nian" },
+    creatureTypes = { "Beast", "Demon" },
+    facts = {},
+    summary = [=[
+        A nian is a huge, two-headed, dog-like beast. They tend to be categorized as beasts and demons. Nian belong to the core hound group due to their large, flaming roar. The name "nian" is taken from the game files, as no other name is known.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: nian ===

@@ -708,12 +708,13 @@ NS.RegisterSpecies("ethereal", {
 -- === END: ethereal ===
 
 -- === ENTRY: eye_of_kilrogg ===
--- generated: c6d66e592b53
+-- generated: f4ccd3dec9fb
 NS.RegisterSpecies("eye_of_kilrogg", {
     kind = "species",
     title = "Eye of Kilrogg",
     subtitle = "Species",
     source = "Eye of Kilrogg",
+    aliases = {  },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "eye of kilrogg" },
     facts = {},
@@ -792,7 +793,7 @@ NS.RegisterSpecies("eye_of_kilrogg", {
             name = "Sightless Eye",
         },
         {
-            name = "Witness of Doom}}",
+            name = "Witness of Doom",
         },
     },
     -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
@@ -1178,13 +1179,13 @@ NS.RegisterSpecies("eye", {
 -- === END: eye ===
 
 -- === ENTRY: elemental_ascendant ===
--- generated: b9c95aa0f800
+-- generated: f37f406d8836
 NS.RegisterSpecies("elemental_ascendant", {
     kind = "species",
     title = "Elemental ascendant",
     subtitle = "Species",
     source = "Elemental ascendant",
-    aliases = { "earth_ascendant" },
+    aliases = { "earth_ascendant", "water_ascendant", "ice_ascendant" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "elemental ascendant" },
     creatureTypes = { "Elemental" },
@@ -1740,3 +1741,326 @@ NS.RegisterSpecies("earthen", {
     },
 })
 -- === END: earthen ===
+
+-- === ENTRY: eyeball_jellyfish ===
+-- generated: e5827b239814
+NS.RegisterSpecies("eyeball_jellyfish", {
+    kind = "species",
+    title = "Eyeball jellyfish",
+    subtitle = "Species",
+    source = "Eyeball jellyfish",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "eyeball jellyfish" },
+    facts = {},
+    summary = [=[Eyeball jellyfish are flying jellyfish-like aberrations associated with the Old God N'Zoth.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: eyeball_jellyfish ===
+
+-- === ENTRY: elemental_dragon ===
+-- generated: 73d449da313c
+NS.RegisterSpecies("elemental_dragon", {
+    kind = "species",
+    title = "Elemental dragon",
+    subtitle = "Species",
+    source = "Elemental dragon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "elemental dragon" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Elemental dragons or elemental drakes are, as the name implies, elemental dragonkin from the Elemental Plane. Of these creatures, two types have been witnessed, being that of air and earth, with the former native to Skywall and the latter to Deepholm.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Storm Rider",
+        },
+        {
+            name = "Young Storm Dragons",
+        },
+        {
+            name = "Crystalspire Stone Drake",
+        },
+        {
+            name = "Crystalwing Stone Drake",
+        },
+        {
+            name = "Slate Dragon",
+        },
+        {
+            name = "Stone Drakes",
+        },
+        {
+            name = "Stonescale Drakes",
+        },
+        {
+            name = "Stonescale Matriarch",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                The origins of elemental dragons are largely shrouded in mystery, and the relationship between elemental dragons and proto-dragons has not yet been determined. Though Brann Bronzebeard uncovered evidence, corroborated by reports from adventurers in Deepholm, that proto-dragons and dragons may have origins in elemental dragons, the inhabitants of the Elemental Plane are less than talkative on these matters, and most of them were not around when the elemental prisons were created. A contrary theory holds that elemental dragons and possibly phoenixes evolved from proto-dragons that found their way into the Elemental Plane, the volatile forces of which altered their physiology.
+
+                The discovery of elemental dragons was only formally acknowledged after the Shattering opened a pathway into Deepholm, thus exposing the existence of its stone dragons. It appears they are quite tightly connected to the element of earth, although they are not aligned with Therazane. As stated by Kor the Immovable, the stone dragons are fickle and bend only to strength. They seem much like early primal dragons, in that they value raw strength and aggression over cunning or intelligence. When Deathwing arrived into Deepholm after suffering his defeat many years before the Shattering, he quickly gained control over the stone dragons. Therazane has shown little concern for the rebellious stone dragon Aeonaxx, even allowing his spawn to be taken from her realm.
+
+                Those known as storm dragons inhabit Skywall, defending it with the powers of wind and lightning, mostly found in Vortex Pinnacle. The storm wyrm Altairus guarded the Vortex Pinnacle alongside several others of his kind. Harnessing the elemental powers of the storm, these majestic beasts crackle like lightning and roar like thunder.
+
+                Both stone and storm dragons seem to be sapient beings, albeit most of them are not very talkative or friendly. Despite Archmage Khadgar's note about stone dragons not being capable of speech, instances of speaking are seen with the Slate Dragon and the Storm Rider from the Halfus Wyrmbreaker encounter, who both commend the adventurers on their bravery, offering to lend their aid in exchange for being freed.
+            ]=],
+        },
+        {
+            title = "Legion",
+            text = [=[
+                After Deathwing's destruction, the Deepholm stone dragons' leader and broodmother Aeosera was put firmly back in her place, under Therazane's protection. When the Burning Legion's invasion sent fel fire into the Needlerock Chasm, it drove the stone troggs to attack the stone drakes at the Pale Roost. As Aeosera refused to abandon her eggs, Therazane sent the new Farseer of the Earthen Ring to come to her aid and elementals to carry her eggs to safety. Once her clutch was safe, she and her brood took revenge on the troggs.
+            ]=],
+        },
+    },
+})
+-- === END: elemental_dragon ===
+
+-- === ENTRY: elementium ===
+-- generated: 43140f4746d5
+NS.RegisterSpecies("elementium", {
+    kind = "species",
+    title = "Elementium",
+    subtitle = "Species",
+    source = "Elementium",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "elementium" },
+    facts = {},
+    summary = [=[
+        Elementium is a form of metal related to the Elemental Plane. It is created from the volatility of the Old Gods in their conflict with their minions. It is warm to the touch. Pure elementium items, which require extremely skillful craftsmanship, are flawless and indestructible. Over 20,000 years ago, Neltharion had his drogbar slaves experiment with ways to merge the elements into a binding ore. He believed it would be the ultimate tool in his rise to power. There were at least fifty attempts.
+
+        The cultists of the Twilight's Hammer use their powers to draw elementium metal from deep beneath the earth. They coax it out into twisted spikes to form their buildings, rooted right into the defiled ground. Elementium spikes are still pliable and brittle shortly after being weaved from the ground and can be "plucked" before they harden. The model used for stacks of the bar imply that elementium bars are crudely wrought or hammered into a bar-shape, even though the ore is smelted.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Elementium items",
+            text = [=[The following is a list of items composed of Elementium or related to Elementium.]=],
+        },
+        {
+            title = "Elementium gear",
+            text = [=[The following is a list of notable gear made of Elementium.]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Cataclysm",
+            -- Mentioned: Twilight's Hammer, Deathwing, adamantine, Spine of Deathwing, Dragon Soul, adventurer
+            -- zones = { "" },
+            text = [=[
+                The Twilight's Hammer forged a new set of armor plates made of elementium for Deathwing (he previously used plates of adamantine). During the Spine of Deathwing fight in the Dragon Soul raid, adventurers had to remove these huge plates of elementium by blasting them off of Deathwing's back.
+
+                The Twilight's Hammer mined elementium at the Elementium Depths and used it to bind elementals. The members of the Ascendant Council could merge together into a single Elementium Monstrosity.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Burning Legion, third invasion, Deep Roads, Highmountain, Weapons of Deathwing
+            -- zones = { "" },
+            text = [=[
+                During the Burning Legion's third invasion, the drogbar found impure elementium in the Deep Roads of Highmountain.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Aberrus, the Shadowed Crucible, Kazzara, the Hellforged, Adventure Guide
+            -- zones = { "" },
+            text = [=[
+                In Aberrus, the Shadowed Crucible, the black dragon Kazzara, the Hellforged had an armor of elementium, which was a prototype of what Deathwing eventually donned himself as well. Deemed far too unstable for release and driven mad by the excruciating pain of her elementium plates, she served as the guardian of the Shadowed Crucible.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Twilight's Blade, Elementium Depths, Twilight Ascension, Too Deep and Too Dark
+            -- zones = { "" },
+            text = [=[
+                The Twilight's Blade was actively mining Elementium in the Elementium Depths during Twilight Ascension.
+            ]=],
+        },
+    },
+})
+-- === END: elementium ===
+
+-- === ENTRY: eredar ===
+-- generated: 147f7dc86c11
+NS.RegisterSpecies("eredar", {
+    kind = "species",
+    title = "Eredar",
+    subtitle = "Species",
+    source = "Eredar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "eredar" },
+    facts = {
+        { "Leader", "The Triumvirate, - - -" },
+        { "Faction", "Augari, Wakeners, Consulate, Vindicators, Independent" },
+    },
+    summary = [=[
+        The eredar ( ) were a race of supremely talented magic-wielders who arose on the planet Argus countless millennia ago. Exceptionally skilled in magic, their mastery of the arcane arts were renowned throughout the scattered worlds of the Great Dark Beyond. Led by a triumvirate of wise and powerful leaders — Kil'jaeden, Archimonde, and Velen — they built a vast civilization of wondrous cities and a peaceful way of life on their homeworld. Eredath was one of the most illustrious cities of Argus, the pinnacle of the eredar civilization, and the most sacred of all cities.
+
+        However, 13,000 years ago, the Dark Titan Sargeras shattered the tranquility of Argus by offering the eredar immeasurable knowledge and power. The eredar were a knowledge-seeking race, as such Kil'jaeden and Archimonde accepted Sargeras' offer. The titan bathed the eredar in his fel might and turned them into demonic members of the Burning Legion. Prophet Velen and his followers, however, managed to flee Argus with the help of the divine naaru, who would rename them draenei, or "Exiled Ones" in their own tongue.
+
+        The draenei refer to their corrupted brethren as man'ari (also known as man'ari eredar), or "unnatural beings". Although it is still the name of their race, they have stopped referring to themselves as "eredar" because of the negative connotation it now has, since the vast majority of the eredar were turned into demons.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Sub-species",
+    subgroups = {
+        {
+            name = "Man'ari",
+            text = [=[
+                The eredar that joined the Burning Legion became demons. While they still refer themselves as eredar, the draenei came to know them as man'ari
+            ]=],
+        },
+        {
+            name = "Wrathguard",
+            text = [=[Demonic eredar who serve as honor guard for the leaders of the Burning Legion]=],
+        },
+        {
+            name = "Demonic tyrant",
+            text = [=[The sub-type of eredar who undergo a transformation that grant them strength]=],
+        },
+        {
+            name = "Doommaiden",
+            text = [=[The sub-type of female eredar that have wings]=],
+        },
+        {
+            name = "Draenei",
+            text = [=[
+                A faction of eredar that refused to join the Burning Legion and instead sided with the forces of the Light under the wise prophet, Velen. This includes both those who fled Argus millennia ago and any descendants born afterward, such as on Draenor
+            ]=],
+        },
+        {
+            name = "Lightforged",
+            text = [=[
+                Some draenei, after separating from the main group, were infused with the light of Xe'ra becoming Lightforged
+            ]=],
+        },
+        {
+            name = "Broken",
+            text = [=[
+                Corrupted and mutated draenei transformed by a "red mist" unleashed by the Old Horde during the attack on Shattrath City, which cut them off from the Light
+            ]=],
+        },
+        {
+            name = "LostOne",
+            text = [=[The most severely mutated and devolved type of draenei]=],
+        },
+        {
+            name = "Broken of Argus",
+            text = [=[The eredar corrupted and mutated since the draenei flight from Argus]=],
+        },
+        {
+            name = "Voidscarred",
+            text = [=[The void-corrupted Broken located in Eredath on Argus]=],
+        },
+        {
+            name = "Ur'zul — The demonic creatures",
+            location = "Argus formed from the tormented bodies and souls of Krokul and fallen members of the Army of the Light",
+            zones = { "Argus formed from the tormented bodies", "souls of Krokul", "fallen members of the Army of the Light" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                The eredar had the habit of using tail jewelry, such as Delicate Tail Band or Small Tail Ring. The more decorative the cuff, the more prestigious the individual.
+
+                Back on Argus, the eredar held a yearly sacrament known as the Tishamaat. It is a time to reflect on the burdens of your past, learn from them, and commit to a path forward. Due to the draenei's need to focus on fleeing from the Legion and surviving it had not been celebrated in many years, but the draenei started observing it again shortly after the war against the Primalists. Traditionally, the Tishamaat was a solitary holiday, during which eredar inscribed a stone with a painful memory they carried. Once they had reflected on what it could teach them, the stones were gathered by a designated memory bearer, called the "tishataan", who dissolved them in the Flame of Reprieve to symbolically remove the weight from their souls.
+
+                The Ata'mal crystal was the most sacred artifact of the eredar, accessible only by their three leaders - Archimonde, Kil'jaeden, and Velen.
+
+                The Crown of the Triumvirate is an ancient relic of the eredar, which was crafted thousands of years ago by the Triumvirate to bring prosperity to all on Argus.
+
+                The Crest of Knowledge contained the vast sum of knowledge cultivated by the ancient eredar.
+
+                The eredar used to practice the ancient sport of Jed'hin, an ancient sport described as a "basic ritual", and which Councilor Othaar liked to think that it showed how far the eredar had come. One needed not to worry about competitors' heads, as only males with the thickest crests chose to compete.
+
+                According to Thal'kiel's whispers about Talixae Flamewreath, the vindicators existed on Argus as a police force.
+            ]=],
+        },
+        {
+            title = "Language",
+            text = [=[
+                The eredun was once the language of the eredar, however, after their corruption, the man'ari eredar declared that it would become the Burning Legion's common language, knowing that other sentient beings would inevitably join the ranks of the demons. The Draenei language is likely a dialect of Eredun, if not the exact same language. They use the same alphabet.
+
+                The eredar do not seem to use surnames.
+            ]=],
+        },
+        {
+            title = "Technology",
+            text = [=[
+                Since the draenei were extremely intelligent and had a natural affinity for magic in all of its forms, they used their gifts to develop a vast and wondrous society, in which art, science, magic, and technology were all as one. They were aided in this development by an ancient artifact known as the Ata'mal crystal, a triangular crystal whose origin was a mystery to the eredar, though their legends suggested it had been a gift bestowed upon them in ancient times.
+
+                The argunite crystals were once abundant on Argus and their magical properties helped eredar civilization thrive by powering their technology. One example of its use is the Argunite Keystone powering the Argunite Matrix that powered part of the city of Eredath. While the Artificers of the draenei excelled in working with arkonite crystals, the technology available now is only a shadow of what they had on Argus. The eredar crystalsmiths were organized into the Eredathi Crystalsmith Order.
+
+                Vigilants are armored mechanical constructs inhabited by the souls of the greatest warriors of the eredar. They were invented on Argus by High Wakener Aargon,and represented only a mere fraction of what the Wakeners could do as they delved deeply into the mysteries of soulbinding. Nobles in Eredath notably used household vigilants powered by crystals to protect their estates.
+            ]=],
+        },
+        {
+            title = "Biology",
+            text = [=[
+                The eredar and draenei being biologically the same race, the latter having just changed their name after fleeing Argus, they have the same physical characteristics. Eredar are bipedal ungulates, whose females are on average 7'1" tall while males tend to reach 7'5" in height. Their skin tone is generally blue but can range from white to dark violet. Their blood is also blue. Eredar possess hooves and a tail, which tends to be thinner on females and which can be reinforced with plates on males. Tail lengths vary in both males and females though they are often on the longer side. They can also have horns or forehead plates on their heads. While males have tendrils growing out from their chin and neck, female tendrils are thinner and grow from behind their ears. Their eyes glow many shades of blue or purple. When they die, the glow fades away.
+
+                The old eredar believed in the value of phrenology - the measurement of skull in order to divine mental aptitude. Believing that an eredar's mental faculties, such as willpower, memory, and perception, could be attributed to the shape and size of various protuberances on that individual's skull, it was theorized that skulls of proficient spellcasters could channel magical energies even after death.
+
+                Like the draenei, the eredar do not often have children because they are so long-lived.
+            ]=],
+        },
+        {
+            title = "Original lore",
+            text = [=[
+                Originally, before the invention of draenei as a concept, the race of demon was known as "the eredar warlocks".
+
+                Eredar were supreme sorcerers at the dawn of the universe. Some believe that they devoured their own world by using radical warlock magics. They consumed all life around them and set out to find more places of mystical power.
+
+                Over the eons, Sargeras encountered two powerful demonic races, both of which were bent on gaining power and dominance over the physical universe. One of them was the eredar, an insidious race of devilish sorcerers, who used their warlock magics to enslave a number of worlds that they had invaded. The indigenous races of those worlds were mutated by the eredar's chaotic powers and turned into demons themselves. Though Sargeras' nearly limitless powers were more than enough to defeat the vile eredar, he was greatly troubled by the creatures' corruption and all-consuming evil. Unable to fathom such depravity and spite, the great Titan began to slip into a brooding depression. Despite his growing unease, Sargeras rid the universe of the warlocks by trapping them within a corner of the Twisting Nether.
+
+                Still, Sargeras went mad and decided to undo the Titan's works throughout the universe, he set out to form an unstoppable army that would set the physical universe to the flame. In his fury and madness, Sargeras shattered the prisons of the eredar and the nathrezim and set the vile demons free. The cunning demons, bowing before the dark Titan's vast rage and power, offered themselves to him and swore to serve him in whatever malicious way they could. The eredar were Sargeras's first recruits in the Burning Legion, serving as tactical advisors and intelligence officers.
+
+                From the ranks of the powerful eredar, Sargeras chose two champions to lead his demonic army of destruction. Kil'jaeden the Deceiver was chosen to seek out the darkest races in the universe and recruit them into Sargeras's ranks. The second champion, Archimonde the Defiler, was chosen to lead Sargeras's vast armies into battle against any who might resist the Titan's will.
+            ]=],
+        },
+        {
+            title = "New lore",
+            text = [=[
+                The idea that eredar were previously mortal before being corrupted has existed long before The Burning Crusades release. Chris Metzen stands by the lore described in the history section, who for better or worse are among the primary antagonists, more firmly in the backstory.
+
+                In the newer lore, Sargeras' first battles with demons may not have been with the eredar; it is possible he may have fought some other demonic race from the Twisting Nether before his battles with the nathrezim.
+
+                This is confirmed in the WoW magazine which shows Sargeras also fought the ered'ruin, mo'arg, sayaad, and infernals.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Velen, Archimonde, Sargeras, The Burning Crusade Townhall/Draenei, Argus, Ultimate Visual Guide
+            -- zones = { "" },
+            text = [=[
+                Nearly 25,000 years ago, on the planet of Argus, the noble and enigmatic eredar race arose. They are one of the oldest known races in the universe. They were extremely intelligent and had a natural affinity for magic in all of its forms. Using their gifts, they developed a vast and wondrous society in which art, science, magic, and technology were all as one. Their society was powered by argunite. They were aided in this development by an ancient artifact known as the Ata'mal crystal, a triangular crystal whose origin was a mystery to the eredar, though it had been a gift bestowed upon them by the naaru in ancient times. The eredar hunted great horned beasts for sport.
+
+                The eredar were apparently ruled by political regimes under the rule of multiple capable persons. The Second Duumvirate consisted of Kil'jaeden and Velen. Velen was an exceptional master of holy magic, who once used T'uure, a holy artifact of the naaru, to cure a curse that robbed the eredar of their mental capabilities. An order of eredar mages called the Wakeners under the leadership of Thal'kiel first delved into the Void and summoned demons. Presenting this before the duumvirate, hoping to gain the acceptance of them. When denied, he secretly summoned even more demons to usurp the duumvirate and become the sole dictator of Argus. He was betrayed by his apprentice Archimonde, who decapitated Thal'kiel and his order was hunted and their scriptures burned.
+
+                13,000 years ago, the dark titan Sargeras, in order to create a great Legion, planned to bolster his ranks by creating demons. He was attracted by the eredar's magical affinity, and he contacted them under the guise of a benevolent being, promising their three leaders, Archimonde, Kil'jaeden, and Velen, vast powers and that he would use his power to transform their race into an even greater one so they may spread his universal union. A troubling vision soon came to Velen, who saw the eredar transformed into unspeakable demons. But despite Velen's misgivings, Archimonde and Kil'jaeden agreed to join Sargeras' Burning Legion. The eredar were the first sentient race to pledge their allegiance to Sargeras. Knowing that other sentient beings would inevitably join the Legion, the eredar declared that their primary language, Eredun, would be the Legion's common language. Argus became a demon world, and the stronghold of the Legion.
+
+                Over time, many man'ari eredar who loyally followed Kil'jaeden and Archimonde grew horrified by the bloodshed and ashes left in the Legion's wake. However, Kil'jaeden had a way of invading the mind, any doubt would be known to him immediately, and since doubt was betrayal in his eyes, they continued to serve due to fearing their own death more than their sin.
+
+                With his fellow eredar already becoming corrupted by demonic power, Velen, along with those who would follow him, split from the bulk of eredar society — who were, by now, a "twisted demonic reflection of" the original eredar — on Argus with the help of the naaru, renaming themselves the draenei, or "exiled ones" in Eredun. The man'ari (so called because of their transformation into demons) continued to call themselves "eredar" under Kil'jaeden and were infuriated with what they perceived as a betrayal. They hunted Velen and the draenei across dozens of worlds for thousands of years as the draenei used a massive naaru dimensional ship called the Genedar to escape.
+
+                The draenei traveled through most of the cosmos and eventually discovered another, safer world to settle down upon. They named this world Draenor, or "exiles' refuge". At first, there was peace with the native orcs living there, and they struck up trade and diplomacy with the shamanistic race. But soon the draenei's existence there was discovered by Kil'jaeden via his agent, Talgath. This time, however, Kil'jaeden decided that instead of launching a full invasion of the planet, from which the draenei had managed to escape in the past, he would use the native orcs to do his bidding for him; thus Velen and the draenei wouldn't realize the Legion was involved and flee until it was too late to do so. Kil'jaeden and the eredar then began to corrupt the orcs, turning them into a bloodthirsty, war-like race by granting them access to warlock magics. The orcs formed the Horde and subsequently hunted down the draenei, almost wiping out the entire race; indeed, they believed they had, but Velen and a few others had managed to escape the onslaught. The draenei then used the Exodar, a dimensional ship from the Tempest Keep to escape to Azeroth, where they allied with the Alliance.
+            ]=],
+        },
+    },
+})
+-- === END: eredar ===

@@ -1835,3 +1835,120 @@ NS.RegisterSpecies("hobgoblin", {
     },
 })
 -- === END: hobgoblin ===
+
+-- === ENTRY: hippogryph ===
+-- generated: 0344d8a5d3c5
+NS.RegisterSpecies("hippogryph", {
+    kind = "species",
+    title = "Hippogryph",
+    subtitle = "Species",
+    source = "Hippogryph",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "hippogryph" },
+    creatureTypes = { "Beast" },
+    facts = {
+        { "Faction", "Sentinels, Silver Covenant, Cenarion Circle, Argent Crusade, Moon Guard" },
+    },
+    summary = [=[
+        A hippogryph, also called a windgryph, is a beast with the hindquarters of a mighty black stag and the head, wings, and forelegs of a large raven. Antlers rise from its feathered head. They are frequently used as mounts by the night elves, the draenei, and the Gilneans. Hippogryphs are highly intelligent, sentient beings; far more than mere "mounts".
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Hippogryphs are ancient, magical beasts whose bodies resemble both stags and ravens. They patrol the skies above Kalimdor and viciously attack any enemies of the wilds that they encounter. Most hippogryphs are found in Kalimdor. While a few of them can be found in Ashenvale, the majority of hippogryphs inhabit the southwestern Feralas and Azshara. Recently it was also discovered that several hippogryphs live in the northern Howling Fjords. Hippogryphs are also found on the Broken Isles, particularly in Azsuna, Val'sharah, and the wilds of Suramar.
+
+                The intelligent hippogryphs have given their allegiance to the night elves in honor of Cenarius, who stands as the protector of nature and all its creatures. Some say they were created by Cenarius himself as a gift for the night elves. The hippogryphs are wary of other races, but they're intelligent enough to recognize a friend of a friend. In the heat of battle, Night Elf Archers can call upon the mighty Hippogryphs to carry them into the air. The Archers mount the flying beasts and are capable of firing their arrows from the hippogryphs' backs. The brave creatures respond to the female riders as if they shared an empathic bond. Perfectly capable of understanding sentences, they also respond to code sounds. There is also an established code system of tapping the hippogryph's neck, as it is far easier to communicate through touch in driving winds. They appear to take pride in successfully navigating difficult conditions, and having the rider commend or acknowledge them for it. Indeed, their intelligence means that they stand a chance in flying such dangerous weather that no mere bird could withstand.
+
+                One of the first night elves to speak to the hippogryphs was Dorendil Wildcaller of Suramar, now buried at Tel'anor. General Startalon, interred next to Dorendil, commanded the hippogryph riders during the War of the Ancients and was interred before the Sundering. The Moon Guard have a long tradition of training hippogryphs for battle.
+
+                The colors of a hippogryph's feathers may vary, and different hippogryphs inhabit different areas. Feralas hippogryphs seem to be the most colorful, with either dark blue or purple-pink feathers. Most hippogryphs in Azshara and Howling Fjord are white with brown wings, but Azshara also holds a number of green ones with orange wings. The green variant is also commonly chosen by night elves to be their mounts. The white-brown variant is mostly used as a mount within the Argent Crusade. A few hippogryphs are also nearly entirely white, and seem to be the preferred variant used by the Silver Covenant, high elves who apparently have won the respect of these hippogryphs.
+
+                After a harpy incursion in Feralas, several hippogryph nesting grounds were attacked. Hundreds of hatchlings were orphaned, and they were entrusted to the care of the druids on Sardor Isle. The evil effects of the Gordunni ogres affected them and their numbers began dwindling. Erelas Ambersky enlisted the help of Curgle Cranklehop and Alliance adventurers to help retrieve their eggs and move them to Teldrassil. White hippogryphs are very loyal to their riders and the Grand Alliance, while the brown-white ones owned by the Argent Crusade will pair up with the bravest and battle-tested champion.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Hippogryphs are tamable by hunters as part of the feathermane family. This requires reading the Tome of the Hybrid Beast, which in turn requires completion of the Broken Shore storyline (Legionfall campaign) and the hunter class mount storyline.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                The hippogriff or hippogryph is a legendary creature with the front quarters of an eagle and the hind quarters of a horse, said to be the offspring of a mare (female horse) and a gryphon. It is sometimes seen as a symbol of love, since gryphons and horses are said to be mortal enemies.
+
+                Note: Within Warcraft, the spelling is "hippogryph", but outside the World of Warcraft, the spelling "hippogriff" is also valid, as "gryphon" is also spelled "griffin" or "griffon."
+            ]=],
+        },
+    },
+})
+-- === END: hippogryph ===
+
+-- === ENTRY: hell_hound ===
+-- generated: c20c079bb7cf
+NS.RegisterSpecies("hell_hound", {
+    kind = "species",
+    title = "Hell hound",
+    subtitle = "Species",
+    source = "Hell hound",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "hell hound" },
+    facts = {},
+    summary = [=[
+        Hell hounds (also called flame hounds or charhounds) are fiery beasts from the Firelands. Shannox serves as the kennel master to these creatures.
+
+        These dogs fear nothing and will not stop until their lust for blood is satisfied.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Hell hounds are tameable by hunters as part of the Hound pet family. They are classed as undead beasts; only undead hunters can tame them by default, while hunters of other races must first learn the skill from the Simple Tome of Bone-Binding.
+            ]=],
+        },
+    },
+})
+-- === END: hell_hound ===
+
+-- === ENTRY: haunt ===
+-- generated: 7df47286df6e
+NS.RegisterSpecies("haunt", {
+    kind = "species",
+    title = "Haunt",
+    subtitle = "Species",
+    source = "Haunt",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "haunt" },
+    facts = {},
+    summary = [=[
+        Haunt is the model name used by certain unrelated creatures that can be sha, born from the Emerald Nightmare, fel, or the Void.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: haunt ===
+
+-- === ENTRY: horusath ===
+-- generated: db15345a2e9d
+NS.RegisterSpecies("horusath", {
+    kind = "species",
+    title = "Horusath",
+    subtitle = "Species",
+    source = "Horusath",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "horusath" },
+    facts = {},
+    summary = [=[
+        Horusaths are titan-forged giants. The most notable horusath is Ossirian the Unscarred. Ossirian was originally an anubisath who was transformed by C'Thun, who granted him increased power and bound his wounded head in the form of a hawk, as a reward for defeating the bronze dragon Grakkarond during the War of the Shifting Sands.
+
+        In sod, Khonsu is an horusath who travels under the guise of the the Wandering Swordsman in order to challenge warriors.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: horusath ===

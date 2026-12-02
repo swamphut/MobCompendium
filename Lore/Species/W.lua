@@ -1588,3 +1588,214 @@ NS.RegisterSpecies("wolf_eel", {
     },
 })
 -- === END: wolf_eel ===
+
+-- === ENTRY: wyvern ===
+-- generated: 4111765e0f7a
+NS.RegisterSpecies("wyvern", {
+    kind = "species",
+    title = "Wyvern",
+    subtitle = "Beast",
+    source = "Wyvern",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wyvern" },
+    creatureTypes = { "Beast", "Dragonkin" },
+    facts = {
+        { "Type", "Beast" },
+        { "Environment", "Any forest, hill, mountains, and plains" },
+        { "Faction", "Independent, Horde, Twilight's Hammer, Zandalar tribe, Taunka" },
+    },
+    summary = [=[
+        A wyvern, also known as a wind rider and war rider, is a sentient lionish creature with bat wings and a scorpion tail native to Kalimdor. They can speak and understand Orcish and Taur-ahe, but cannot understand Common. Both males and females have manes.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Wyverns share a common ancestry with both dragons and gryphons and hail from some of the most inhospitable regions of Kalimdor, making them masters of adapting to any environment. They can be found living in the harsh cliff-terraces of the Barrens, Stonetalon Mountains, and the Thousand Needles, as well as parts of Feralas. They hold great enmity for harpies, as the vile creatures like to capture them.
+
+                When Thrall first arrived on Kalimdor, Cairne Bloodhoof suggested enlisting the aid of the wyverns who dwelt nearby. Upon reaching their nesting grounds, the two leaders discovered that a band of harpies had captured and enslaved the wyverns. Encountering fierce local resistance, a force led by Thrall and Cairne fought their way to the harpies' lair and slaughtered the vile bird-women, freeing the wyverns. The sentient wyverns of Kalimdor were eager to ally themselves with the shamanistic Horde. Impressed by the orcs' commitment to honor and victory, the wyverns allowed the orcs to ride them into combat against those who would disturb the tranquility of Kalimdor and its denizens. The wyverns use their powerful claws and razor-like fangs against both airborne attackers and ground troops, while their riders may hurl envenomed spears at the enemy. Wyverns are today considered sacred by both orcs and tauren. Though no wild wyverns are seen in Northrend, they apparently exist in large enough quantities to have been domesticated by the taunka, as their various villages possess Wind Rider masters before the arrival of the Horde. Camp Winterhoof has an entire brigade of taunka trained to ride them.
+
+                Despite appearing mammalian, wyverns do lay eggs. They are very protective of them, forcing the Horde to take the eggs to raise the newborn wyvern. The average wyvern is usually about the size of a horse, but some have been known to grow up to three times that size. Wyverns of this larger breed tend to have cubs the size of full-grown bears. Once they are tamed, they revel in flight, dutifully carrying Horde riders along various routes surrounding Thunder Bluff and Orgrimmar for a small fee.
+
+                The venom of a wyvern, in some circles, is more valuable than the beast itself. The venom resides in two soft and sensitive venom sacs, resting just below the stinger. The Highperch wyverns have a potent and valuable venom. The sacs bursting with venom are normally only gathered from young wyverns or fertile females. An Alliance source on Theramore Isle at one point claimed that orc assassins collect venom from the pridewings of the Stonetalon Mountains in order to use the substance on secret death raids against the Alliance.
+
+                Thorg No-Legs never paid heed to the old orc saying, "Don't pull a wyvern's tail."
+
+                The Armored Blue Wind Riders are not native to Northrend, but they have adapted extremely well to the cold. The Grand Armored Wyvern, renowned among wyvern handlers, was one of the first mounts chosen to take part in the Horde's Dominance Offensive.
+            ]=],
+        },
+        {
+            title = "As a flying mount",
+            text = [=[
+                In The Burning Crusade, Armored Wyverns are the epic flying mount of the Horde in Outland. However, in some cases they were apparently trained to accept any rider, as seen by the bombing roosts around Halaa.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Wyverns are tamable by hunters as part of the Feathermane family, added in patch 7.2.0. In order to tame Feathermanes, hunters must purchase the Tome of the Hybrid Beast from Pan the Kind Hand at Trueshot Lodge at a cost of .
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                In Medieval Europe, "wyvern" was generally synonymous with "dragon", both words referring to a broad range of serpent-like creatures. It was only within 16th century British heraldry that the distinction between four-legged dragons and two-legged wyverns was established, but such distinction was rarely used outside of that context. Wyverns only separated from dragons in public imagination during the 20th century, when works such as Dungeons and Dragons depicted them as unique creatures, distinguished from dragons by their number of limbs, smaller size, scorpion-like tail, and lack of sapience.
+
+                The wyverns of the Warcraft universe share several similarities with the D&D depiction of them, but also adds elements of the mythological manticore. The manticore was a man-eating beast of Persian origin, possessing the face of a human, the body of a lion, a scorpion's tail, and three rows of teeth. Often, they could fire barbs from their tail to poison enemies from afar. However, they did not possess wings in mythological depictions; this was popularized by D&Ds depiction of them.
+            ]=],
+        },
+    },
+})
+-- === END: wyvern ===
+
+-- === ENTRY: wisp ===
+-- generated: f84975593abe
+NS.RegisterSpecies("wisp", {
+    kind = "species",
+    title = "Wisp",
+    subtitle = "Species",
+    source = "Wisp",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wisp" },
+    facts = {
+        { "Leader", "(presumed)" },
+        { "Environment", "Forests" },
+        { "Faction", "Night elves, Wild Gods, Cenarion Circle, Independent" },
+    },
+    summary = [=[
+        Wisps are ancient spirits of nature that inhabit the forestlands of Kalimdor. They are actually the disembodied spirits of deceased night elves who have become one with the forest, though their minds and the way they perceive things is very different than in life.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                Upon death, the souls of most night elves are brought to the Shadowlands like any other mortal race. However, some instead linger in the mortal realm as wisps. Ta'lora considers wisps to be a type of soulshape and believes that their existence is the result of the soul's intrinsic bond with their home forests creating a tether that allows them to remain among the living. However, he cannot entirely rule out the interference of Elune.
+
+                Wisps exist in tight connection with their forest homeland and night elves in general, performing such beneficial activities as construction, repair, and defense of elven communities. The wisps act in unison with the night elves and serve to strengthen the demigod-like trees known as the ancients. Beckoned by the night elves, wisps are capable of animating various trees and expanding themselves into rough-hewn structures of living wood and stone. In Warcraft III, wisps can gather resources for night elf forces without destroying trees and have the power to detonate, causing a backlash of mana. They are capable of navigating the spirit world much faster than normal spirits.
+
+                Wisps are mostly silent except for a low humming sound. Oddly enough, some are able to communicate with mortals through thoughts. Some wisps have the extraordinary ability to encourage the rapid maturation of saplings into trees.
+
+                While wisps are generally friendly in demeanor, they can cause small stings when making physical contact with those they don't like. When truly angered, they can burn people to nothing but charred skeletons or merely ash in just a few moments.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: final battle, Third War, Horn of Cenarius, demon lord, Archimonde, Azeroth
+            -- zones = { "" },
+            text = [=[
+                During the final battle of the Third War, thousands of wisps, known as Ancestral Spirits, gathered at the call of the Horn of Cenarius and sacrificed themselves to destroy the demon lord Archimonde and save Azeroth from the Burning Legion, so there are fewer wisps today than there once were.
+
+                During the Cataclysm, the spirits of the dead inhabitants of the Ruins of Auberdine were coaxed from their bodies and appeared as wisps.
+
+                During the Burning Legion's third invasion of Azeroth, the wisps summoned by G'Hanir, the Mother Tree destroyed the pit lord Destromath on Mount Hyjal.
+
+                During the War of the Thorns, not even the kaldorei civilians were spared, and loss of life was clearly visible by the abundance of wisps in Ashenvale. Despite the urgency of the situation, Delaryn Summermoon insisted that the bodies of the fallen soldiers be honored properly, allowing their wisps proper release. Malfurion Stormrage later summoned a wall of wisps to try and slow down the invading Horde forces, destroying some of their number and delaying them considerably for a while, though the Horde was ultimately able to break through their defenses.
+
+                After the blooming of Amirdrassil on the Dragon Isles, some of the Teldrassil's deceased returned to the new home of the night elves as wisps.
+            ]=],
+        },
+    },
+})
+-- === END: wisp ===
+
+-- === ENTRY: worm ===
+-- generated: 367e68b1b71b
+NS.RegisterSpecies("worm", {
+    kind = "species",
+    title = "Worm",
+    subtitle = "Species",
+    source = "Worm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "worm" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Worms are a type of invertebrate found on Azeroth, Outland, Draenor, and the Elemental Plane. They have long, tubular bodies, ranging in length from a few inches to several feet or more. Many species are segmented and have few or no limbs. Worms generally live underground, in deserts, or in places with plenty of carrion.
+
+        In World of Warcraft, worms tend to be classified as beasts or critters. Some species are skinnable, while others are not. Worm items are often useful as fishing bait, and some worms can be kept as companions.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Known species",
+            text = [=[
+                Item species
+
+                Other species
+                - Dune worm
+                - Tube worm
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Only rock borers, jormungar, rockworms, silkworms, tidal guardians, and jawcrawlers can be tamed by Beast Mastery Hunters. Worms have the exotic ability Burrow Attack which both does AoE and looks visually neat as the worm burrows underground.
+            ]=],
+        },
+    },
+})
+-- === END: worm ===
+
+-- === ENTRY: water ===
+-- generated: 41baecaca23f
+NS.RegisterSpecies("water", {
+    kind = "species",
+    title = "Water",
+    subtitle = "Species",
+    source = "Water",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "water" },
+    facts = {},
+    summary = [=[
+        Water comes in various forms in World of Warcraft:
+
+        # What you swim in.
+        # A form of drink used to generate mana while out of combat. Mages can conjure various levels of it.
+        # A crafting reagent for various recipes.
+        # A type of quest item.
+        # The element of water, alongside those of earth, fire and air.
+        # Water elemental, elemental creatures made of water.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Crafting reagents",
+            text = [=[
+                - Elemental Water
+                - Globe of Water
+                - Essence of Water
+            ]=],
+        },
+        {
+            title = "As quest items",
+            text = [=[
+                Too many to mention, but here are a few more interesting ones.
+                - Stratholme Holy Water (also damages undead)
+            ]=],
+        },
+        {
+            title = "As drinks",
+            text = [=[
+                - Refreshing Spring Water
+                - Bubbling Water (req level 15)
+                - Enchanted Water (req level 25)
+                - Bottled Winterspring Water (req level 35)
+                - Bottled Alterac Spring Water (req level 55; BoP)
+                - Conjured Water (from level 5 spell)
+                - Conjured Fresh Water (from level 15 spell; req level 5)
+                - Conjured Purified Water (from level 25 spell; req level 15)
+                - Conjured Spring Water (from level 35 spell; req level 25)
+                - Conjured Mineral Water (from level 45 spell; req level 35)
+                - Conjured Sparkling Water (from level 55 spell; req level 45)
+                - Conjured Crystal Water (from level 65 spell; req level 55)
+                - Conjured Glacier Water (from book, level 70 to make; req level 65)
+            ]=],
+        },
+    },
+})
+-- === END: water ===

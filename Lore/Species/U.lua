@@ -320,3 +320,109 @@ NS.RegisterSpecies("ultradon", {
     },
 })
 -- === END: ultradon ===
+
+-- === ENTRY: uldum_watcher ===
+-- generated: 5ef8e4ff20a3
+NS.RegisterSpecies("uldum_watcher", {
+    kind = "species",
+    title = "Uldum watcher",
+    subtitle = "Species",
+    source = "Uldum watcher",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "uldum watcher" },
+    facts = {},
+    summary = [=[
+        Uldum watchers are titanic watchers found throughout Uldum. They have three different appearances, mainly defined by their crowns. The model names for these appearances (center, left, right) are seemingly based on the placement of the inanimate statues at the Maker's Overlook. Many of them throughout Uldum are inanimate or broken.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: uldum_watcher ===
+
+-- === ENTRY: uncategorized_creature ===
+-- generated: 203338f073ed
+NS.RegisterSpecies("uncategorized_creature", {
+    kind = "species",
+    title = "Uncategorized creature",
+    subtitle = "Species",
+    source = "Uncategorized creature",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "uncategorized creature" },
+    facts = {},
+    summary = [=[
+        Uncategorized creatures are those that do not fall into one of the standard World of Warcraft creature types.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics in World of Warcraft",
+            text = [=[
+                - No spells that target a specific type (or types) of creature (such as polymorph and hibernate) work on uncategorized creatures.
+                - Some can be skinned.
+            ]=],
+        },
+        {
+            title = "Uncategorized creatures",
+            text = [=[
+                - Naaru
+                - Aqir
+                  - Living nerubians in Northrend
+            ]=],
+        },
+        {
+            title = "Non-creature NPCs",
+            text = [=[
+                Inanimate objects are sometimes represented in the game as NPCs rather than objects, either so that they can act as vendors or trainers or so that they can be destroyed in PvP. Their tooltips indicate that they too are uncategorized creatures. Examples include:
+                - Vend-O-Tron D-Luxe
+                - Snack-O-Matic IV
+                - Bookcases in Scryer's Tier
+                - Lightwell
+                - Shaman and NPC totems
+            ]=],
+        },
+        {
+            title = "Formerly uncategorized creatures",
+            text = [=[The following creatures were uncategorized before patch 5.1.0.]=],
+        },
+        {
+            title = "[[Humanoid]]s",
+            text = [=[
+                - Aqir
+                  - Qiraji
+                  - Qiraji emperors
+                  - Qiraji prophets
+                  - Qiraji battleguards
+                  - Qiraji gladiators
+            ]=],
+        },
+        {
+            title = "[[Aberration]]s",
+            text = [=[
+                - Old Gods
+                - Faceless one
+                - Fleshbeasts
+                - Oozes
+            ]=],
+        },
+        {
+            title = "[[Beast]]s",
+            text = [=[
+                - Aqir
+                  - Silithid
+                  - Sand reavers
+                  - Sand worms
+                  - Silithid colossi
+                  - Silithid reavers
+                  - Silithid scarabs
+                  - Silithid wasps
+                  - Silithid workers
+            ]=],
+        },
+        {
+            title = "[[Undead]]",
+            text = [=[- Wisps]=],
+        },
+    },
+})
+-- === END: uncategorized_creature ===

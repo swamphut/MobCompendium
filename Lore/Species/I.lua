@@ -377,13 +377,13 @@ NS.RegisterSpecies("infinite_dragon", {
 -- === END: infinite_dragon ===
 
 -- === ENTRY: infinite_dragonflight ===
--- generated: be08dfff2f66
+-- generated: 06482112b48c
 NS.RegisterSpecies("infinite_dragonflight", {
     kind = "faction",
     title = "Infinite dragonflight",
     subtitle = "Faction",
     source = "Infinite dragonflight",
-    aliases = { "infinite_whelp" },
+    aliases = { "infinite_whelp", "infinite_drake", "infinite_wyrm" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "infinite dragonflight" },
     facts = {
@@ -543,3 +543,83 @@ NS.RegisterSpecies("infinite_dragonflight", {
     },
 })
 -- === END: infinite_dragonflight ===
+
+-- === ENTRY: imp_mother ===
+-- generated: 8e3421008e1f
+NS.RegisterSpecies("imp_mother", {
+    kind = "species",
+    title = "Imp mother",
+    subtitle = "Species",
+    source = "Imp mother",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "imp mother" },
+    creatureTypes = { "Demon" },
+    facts = {
+        { "Faction", "Burning Legion" },
+    },
+    summary = [=[
+        Imp mothers are a type of demon loyal to the Burning Legion. First seen during the third invasion of the Burning Legion, very little is currently known about them, but their stomachs are known to operate as a kind of portal from which imps emerge.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ancient Brood Mother",
+        },
+        {
+            name = "Foul Mother",
+        },
+        {
+            name = "Daughter of Mo'ena",
+        },
+        {
+            name = "Vile Mother",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                Imp mothers are massive, bulbous demons that seem to be exclusively female. As is common with demons, they have wings, hooves, and horns. Their method of locomotion is restrained to using their wings to fly. Imp Mothers are often found floating in pools of fel-lava.
+            ]=],
+        },
+        {
+            title = "Abilities",
+            text = [=[
+                Due to their limited physical capabilities, imp mothers typically use magic in combat. While they have typically been observed using fel-fire, some use disease and poison spells as well.
+
+                Their true power lies in their power of manipulation. Imp mothers can shapeshift into other forms, charm their enemies, and turn them against each other. At least one imp mother, Agatha, showed enough power and authority to command the sayaad in their mission to tear apart the Kirin Tor from within.
+            ]=],
+        },
+    },
+})
+-- === END: imp_mother ===
+
+-- === ENTRY: ice_giant ===
+-- generated: b877eee52f37
+NS.RegisterSpecies("ice_giant", {
+    kind = "species",
+    title = "Ice giant",
+    subtitle = "Species",
+    source = "Ice giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ice giant" },
+    creatureTypes = { "Giant" },
+    facts = {
+        { "Environment", "Cold mountains" },
+        { "Faction", "Titans" },
+    },
+    summary = [=[The ice giants are a classification of mountain giants found in cold and snowy regions.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Kashoch the Reaver
+                - Ko'char the Unbreakable
+            ]=],
+        },
+    },
+})
+-- === END: ice_giant ===

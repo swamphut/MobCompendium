@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 231861 ===
--- generated: cf5abfbcfcb0
+-- generated: 9ed260c6fbf6
 NS.RegisterNamedMob(231861, {
     name = "Arcanotron Custos",
     subtitle = "Construct",
@@ -96,7 +96,7 @@ NS.RegisterNamedMob(231861, {
             ]=],
         },
         {
-            title = "{{alert|dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Arcane Expulsion inflicts a heavy amount of damage and knocks back all players.
                 - Arcane Residue inflicts heavy damage to players standing in the area.
@@ -104,7 +104,7 @@ NS.RegisterNamedMob(231861, {
             ]=],
         },
         {
-            title = "{{alert|healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Ethereal Shackles roots players and inflicts periodic damage.
                 - Arcane Residue inflicts heavy damage to players standing in the area.
@@ -112,7 +112,7 @@ NS.RegisterNamedMob(231861, {
             ]=],
         },
         {
-            title = "{{alert|tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Repulsing Slam inflicts a heavy amount of damage and knocks back its target.
                 - Arcane Residue inflicts heavy damage to players standing in the area.
@@ -139,7 +139,7 @@ NS.RegisterNamedMob(231861, {
 -- === END: 231861 ===
 
 -- === ENTRY: 231863 ===
--- generated: 083dd0327cf0
+-- generated: 04912088763a
 NS.RegisterNamedMob(231863, {
     name = "Seranel Sunlash",
     subtitle = "Blood elf · Spellbreakers, Magisters",
@@ -220,7 +220,7 @@ NS.RegisterNamedMob(231863, {
             ]=],
         },
         {
-            title = "{{alert|dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Wave of Silence inflicts heavy damage and silences players outside of Suppression Zones.
                 - Runic Mark inflicts moderate damage to nearby players.
@@ -228,7 +228,7 @@ NS.RegisterNamedMob(231863, {
             ]=],
         },
         {
-            title = "{{alert|healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Wave of Silence inflicts heavy damage and silences players outside of Suppression Zones.
                 - Runic Mark inflicts moderate damage to nearby players.
@@ -236,7 +236,7 @@ NS.RegisterNamedMob(231863, {
             ]=],
         },
         {
-            title = "{{alert|tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Hastening Ward increases Seranel's attack speed and causes his melee attacks to inflict additional Arcane damage.
                 - Wave of Silence inflicts heavy damage and silences players outside of Suppression Zones.
@@ -281,7 +281,7 @@ NS.RegisterNamedMob(231863, {
 -- === END: 231863 ===
 
 -- === ENTRY: 231865 ===
--- generated: ad041e78edd3
+-- generated: 6befb1b696ba
 NS.RegisterNamedMob(231865, {
     name = "Degentrius",
     subtitle = "Domanaar",
@@ -373,14 +373,14 @@ NS.RegisterNamedMob(231865, {
             ]=],
         },
         {
-            title = "{{alert|dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - If there are no players standing under Unstable Void Essence when it impacts, damage will be inflicted to all players.
                 - Void Torrent inflicts moderate damage and stuns any players that come into contact with it.
             ]=],
         },
         {
-            title = "{{alert|healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Devouring Entropy creates Entropy Orbs upon removal.
                 - If there are no players standing under Unstable Void Essence when it impacts, damage will be inflicted to all players.
@@ -388,7 +388,7 @@ NS.RegisterNamedMob(231865, {
             ]=],
         },
         {
-            title = "{{alert|tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Null Bomb will inflict massive damage to all players if it is not triggered by a player.
                 - If there are no players standing under Unstable Void Essence when it impacts, damage will be inflicted to all players.
@@ -435,7 +435,7 @@ NS.RegisterNamedMob(231865, {
 -- === END: 231865 ===
 
 -- === ENTRY: 231864 ===
--- generated: 8f8f9d51cc72
+-- generated: 950b4b62ff75
 NS.RegisterNamedMob(231864, {
     name = "Gemellus",
     subtitle = "Siphoid",
@@ -512,7 +512,7 @@ NS.RegisterNamedMob(231864, {
             ]=],
         },
         {
-            title = "{{alert|dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Gemellus maintains a damage absorb shield until its Neural Link is broken.
                 - Astral Grasp pulls players towards their respective Gemellus.
@@ -520,7 +520,7 @@ NS.RegisterNamedMob(231864, {
             ]=],
         },
         {
-            title = "{{alert|healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Gemellus maintains a damage absorb shield until its Neural Link is broken.
                 - Cosmic Sting inflicts heavy damage and creates Void Secretions.
@@ -528,7 +528,7 @@ NS.RegisterNamedMob(231864, {
             ]=],
         },
         {
-            title = "{{alert|tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Gemellus maintains a damage absorb shield until its Neural Link is broken.
                 - Astral Grasp pulls players towards their respective Gemellus.

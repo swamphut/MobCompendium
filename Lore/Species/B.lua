@@ -1665,13 +1665,13 @@ NS.RegisterSpecies("blood_orb", {
 -- === END: blood_orb ===
 
 -- === ENTRY: bound_elemental ===
--- generated: 0b0cd2e85d3e
+-- generated: d1ccb4f285d4
 NS.RegisterSpecies("bound_elemental", {
     kind = "species",
     title = "Bound elemental",
     subtitle = "Species",
     source = "Bound elemental",
-    aliases = { "bound_water_elemental", "bound_fire_elemental", "bound_earth_elemental", "bound_air_elemental" },
+    aliases = { "bound_water_elemental", "bound_fire_elemental", "bound_earth_elemental", "bound_air_elemental", "bound_lightning_elemental" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "bound elemental" },
     creatureTypes = { "Elemental" },
@@ -1715,12 +1715,13 @@ NS.RegisterSpecies("bound_elemental", {
 -- === END: bound_elemental ===
 
 -- === ENTRY: boar ===
--- generated: d0f1c6d78fc6
+-- generated: 062e19279a07
 NS.RegisterSpecies("boar", {
     kind = "species",
     title = "Boar",
     subtitle = "Species",
     source = "Boar",
+    aliases = { "dire_boar" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "boar" },
     facts = {},
@@ -1960,3 +1961,202 @@ NS.RegisterSpecies("bone_wraith", {
     },
 })
 -- === END: bone_wraith ===
+
+-- === ENTRY: bird_of_prey ===
+-- generated: bf59ff41b90c
+NS.RegisterSpecies("bird_of_prey", {
+    kind = "species",
+    title = "Bird of prey",
+    subtitle = "Species",
+    source = "Bird of prey",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bird of prey" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Birds of prey is a hunter pet family that consists primarily of predatory bird species. Their default specialization is Cunning, and their special ability is Talon Rend.
+
+        This family includes the following beasts:
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: bird_of_prey ===
+
+-- === ENTRY: bomber ===
+-- generated: b4897255c2a4
+NS.RegisterSpecies("bomber", {
+    kind = "species",
+    title = "Bomber",
+    subtitle = "Species",
+    source = "Bomber",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bomber" },
+    facts = {},
+    summary = [=[
+        Bombers are fixed-wing flying machines that were originally depicted as being of gnomish origin, but goblins have now been shown to use them too. Many crash sites can be found around Azeroth where these machines have succumbed to their delicate builds.
+
+        In Wrath of the Lich King, bombers were to be included as siege weapons in Wintergrasp. They were based on the gnomish model with tandem seating and the upper wing being removed, the second seat replacing the boiler. A fighter plane based on the dwarven flying machine was also planned. Both of these vehicles didn't make it out of the beta stage, although the edited model originally planned for the Wintergrasp bomber was reused in other occasions.
+
+        Sometimes the bomber models are also used for plain flying machines, as is the case with Vic's Flying Machine, and sometimes even for gyrocopters, as is the case with Bingles Blastenheimer's plane.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Fizzcrank Bomber",
+            text = [=[Borean Tundra]=],
+        },
+        {
+            name = "Harry's Bomber",
+            text = [=[Howling Fjord]=],
+        },
+        {
+            name = "Wintergrasp Bomber",
+            text = [=[Wintergrasp (removed since beta)]=],
+        },
+        {
+            name = "Spitzpatrick's Bomber",
+            text = [=[Icecrown]=],
+        },
+        {
+            name = "Alliance Infra-green Bomber - Icecrown",
+        },
+        {
+            name = "Horde Infra-green Bomber - Icecrown",
+        },
+        {
+            name = "Skybreaker Troop Transport",
+            text = [=[Icecrown]=],
+        },
+        {
+            name = "Kor'kron Troop Transport",
+            text = [=[Icecrown]=],
+        },
+        {
+            name = "Skybreaker Recon Fighter",
+            text = [=[Icecrown]=],
+        },
+        {
+            name = "Gnomeregan Multi-Bomber - Dun Morogh",
+        },
+        {
+            name = "Ironforge Bomber",
+            text = [=[Dun Morogh]=],
+        },
+        {
+            name = "Repaired Bomber",
+            text = [=[Dun Morogh]=],
+        },
+        {
+            name = "Pride of Kezan",
+            text = [=[Lost Isles]=],
+        },
+        {
+            name = "Gnomeregan Stealth Fighter",
+            text = [=[Lost Isles]=],
+        },
+        {
+            name = "Wings of Steel",
+            text = [=[Azshara]=],
+        },
+        {
+            name = "Gnomish Bomber",
+            text = [=[Stonetalon Mountains]=],
+        },
+        {
+            name = "Explorers' League Biplane",
+            text = [=[Cape of Stranglethorn]=],
+        },
+        {
+            name = "Schnottz Bomber",
+            text = [=[Uldum]=],
+        },
+        {
+            name = "Carrier Bomber",
+            text = [=[alternate Shadowmoon Valley, Frostfire Ridge]=],
+        },
+        {
+            name = "Goblin Bomber",
+            text = [=[Tanaris]=],
+        },
+        {
+            name = "Expedition Transport",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Airfields",
+            text = [=[
+                Examples of airfields or bomber launching pads can be found at the Ironforge Hall of Arms, Ironforge Airfield, Gnomeregan Launch Bay, Toxic Airfield, Fizzcrank Airstrip, Strongarm Airstrip, the Venture Co. Copter Pad, and Bael Modan. Many dwarven keeps possess a complement of these crafts in addition to their other amenities. Naval carriers can also transport full squadrons of gyrocopters and bombers.
+            ]=],
+        },
+    },
+})
+-- === END: bomber ===
+
+-- === ENTRY: bloodpetal ===
+-- generated: 5b8047df2f1f
+NS.RegisterSpecies("bloodpetal", {
+    kind = "species",
+    title = "Bloodpetal",
+    subtitle = "Species",
+    source = "Bloodpetal",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bloodpetal" },
+    facts = {
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Bloodpetals are lashers that live in Un'Goro Crater and some were seen in the Halls of Origination and the Nightmare version of Un'Goro.
+
+        They boast nasty poisons. They are under the observation from the Cenarion Circle.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bloodpetal Sprout",
+        },
+        {
+            name = "Bloodpetal",
+        },
+        {
+            name = "Bloodpetal Pest",
+        },
+        {
+            name = "Bloodpetal Lasher",
+        },
+        {
+            name = "Bloodpetal Flayer",
+        },
+        {
+            name = "Bloodpetal Thresher",
+        },
+        {
+            name = "Bloodpetal Trapper",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                Muigin tried to train them to obey commands as they have some minimal intelligence Bloodpetal sprouts are the plants that haven't fully sprouted yet. Within the bloodpetal sprouts grow bloodcap mushrooms used for a toxin to pacify great creatures.
+
+                The plant life reacts strangely to the bloodpetals in the Roiling Gardens. The trees are enveloped with more flowers and vines than usual. Large, sporous blossoms project themselves from the ground where they once did not. The bloodpetals destroy the balance. Upon death, they may leave pollen scent.
+            ]=],
+        },
+        {
+            title = "Life cycle",
+            text = [=[
+                The Bloodpetals have a fascinating life cycle. The trees in the southern Marshlands bear seeds that fall down into the river, when they mature, and then travel down the river to the north where the seed hatches. This life cycle is known as the waterborne seed. After they hatch their next phase begins, known as the pack of juveniles, these Bloodpetals after hatching quickly form gangs and travel together, offsetting their weakness with overwhelming numbers. During this time, while they normally keep to themselves, if one is agitated they all become agitated.
+
+                After hitting their adult stage, they split up and fend for themselves.
+            ]=],
+        },
+    },
+})
+-- === END: bloodpetal ===

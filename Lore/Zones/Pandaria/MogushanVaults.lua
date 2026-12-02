@@ -56,7 +56,7 @@ NS.RegisterNamedMob(60396, {
 -- === END: 60396 ===
 
 -- === ENTRY: 60009 ===
--- generated: 59d6bf41840d
+-- generated: 0bf1a5f8505a
 NS.RegisterNamedMob(60009, {
     name = "Feng the Accursed",
     subtitle = "Mogu",
@@ -126,7 +126,7 @@ NS.RegisterNamedMob(60009, {
             ]=],
         },
         {
-            title = "Spirit of the Shield {{Alert|Heroic}}",
+            title = "Spirit of the Shield",
             text = [=[
                 - Shadowburn: Feng burns his current target's soul, inflicting normal damage as Shadow plus 50,000 Shadow damage every 2 sec for 20 sec.
                 - Siphoning Shield: Feng's cursed shield draws the souls of 5 (10 Heroic) or 10 (25 Heroic) random enemies to it, healing him for 2% of his life per soul that is absorbed.
@@ -134,7 +134,7 @@ NS.RegisterNamedMob(60009, {
             ]=],
         },
         {
-            title = "Stolen Essences of Stone {{Alert|important}}{{Alert|tank}}",
+            title = "Stolen Essences of Stone",
             text = [=[
                 The heroic willpower of tank-specced players allows them access to the leftover essence shards from the awakened statues.
                 - Nullification Barrier: Friendly units standing inside the Nullification Barrier will have all harmful magical effects nullified.

@@ -6656,7 +6656,7 @@ NS.RegisterNamedMob(237496, {
 -- === END: 237496 ===
 
 -- === ENTRY: 244762 ===
--- generated: e277e9ca6bdc
+-- generated: f142808db25d
 NS.RegisterNamedMob(244762, {
     name = "Lu'ashal",
     subtitle = "Dragonhawk",
@@ -6727,21 +6727,21 @@ NS.RegisterNamedMob(244762, {
             ]=],
         },
         {
-            title = "{{alert|dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Dawncrazed Halo inflicts moderate damage in an area around afflicted players.
                 - Radiant Flare inflicts substantial damage and casues Radiant Embers to erupt from Blinding Fissures .
             ]=],
         },
         {
-            title = "{{alert|healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Dawncrazed Halo inflicts moderate damage in an area around afflicted players.
                 - Radiant Flare inflicts substantial damage and casues Radiant Embers to erupt from Blinding Fissures .
             ]=],
         },
         {
-            title = "{{alert|tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Dawnfire Breath inflicts heavy Radiant damage in a cone at the primary target.
                 - Radiant Flare inflicts substantial damage and casues Radiant Embers to erupt from Blinding Fissures .

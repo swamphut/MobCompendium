@@ -1427,12 +1427,13 @@ NS.RegisterSpecies("skunk", {
 -- === END: skunk ===
 
 -- === ENTRY: snake ===
--- generated: 396c7c485b28
+-- generated: bd287df4978a
 NS.RegisterSpecies("snake", {
     kind = "species",
     title = "Snake",
     subtitle = "Species",
     source = "Snake",
+    aliases = { "serpent" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "snake" },
     creatureTypes = { "Critter" },
@@ -2183,12 +2184,13 @@ NS.RegisterSpecies("saurid", {
 -- === END: saurid ===
 
 -- === ENTRY: shale_spider ===
--- generated: 55bbb878fb6c
+-- generated: a038914cd167
 NS.RegisterSpecies("shale_spider", {
     kind = "species",
     title = "Shale spider",
     subtitle = "Species",
     source = "Shale spider",
+    aliases = {  },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "shale spider" },
     creatureTypes = { "Beast" },
@@ -2231,7 +2233,7 @@ NS.RegisterSpecies("shale_spider", {
             name = "Greenstone Terror",
         },
         {
-            name = "[[Rock Borer (shale spider)|Rock Borer}}",
+            name = "[[Rock Borer (shale spider)|Rock Borer",
         },
         {
             name = "Topaz Shale Hatchling",
@@ -2619,12 +2621,13 @@ NS.RegisterSpecies("soul", {
 -- === END: soul ===
 
 -- === ENTRY: scourge_troll ===
--- generated: 46a1f556ba1d
+-- generated: a28884a2a570
 NS.RegisterSpecies("scourge_troll", {
     kind = "species",
     title = "Scourge troll",
     subtitle = "Species",
     source = "Scourge troll",
+    aliases = {  },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "scourge troll" },
     facts = {
@@ -2678,7 +2681,7 @@ NS.RegisterSpecies("scourge_troll", {
             name = "Servant of Drakuru, Zul'Drak",
         },
         {
-            name = "Withered Troll, Zul'Drak}}",
+            name = "Withered Troll, Zul'Drak",
         },
         {
             name = "Risen Drakkari Champion, Throne of Thunder",
@@ -3520,3 +3523,764 @@ NS.RegisterSpecies("spitter", {
     },
 })
 -- === END: spitter ===
+
+-- === ENTRY: silithid_reaver ===
+-- generated: c0e50a93bcb2
+NS.RegisterSpecies("silithid_reaver", {
+    kind = "species",
+    title = "Silithid reaver",
+    subtitle = "Species",
+    source = "Silithid reaver",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "silithid reaver" },
+    facts = {},
+    summary = [=[
+        Silithid reavers, also called battle tanks, are a silithid caste found in hives scattered all over southern Kalimdor. They are morphologically similar to silithid wasps, except with underdeveloped vestigial wings.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Reavers are found around the perimeter and tunnel entrances of nearly every silithid hive, from Un'Goro Crater and Tanaris to Thousand Needles and Silithus, including underwater hives such as the Sunken Dig Site. Some reavers evolve prematurely and never reach full size, though they are just as ferocious as their larger kin.
+
+                In combat they charge and trample their prey, knocking back or stunning those in their way, cleave their foes, pierce their enemies' armor, and wound with bleeding bites and poisonous toxins. Some harden their carapaces against attacks, while others stalk from stealth or burrow beneath the sand to surface beside a new victim, and some unnerve their enemies with terrifying screeches.
+
+                A resonating crystal emits a high-frequency sound that forces a reaver to burrow out from its home beneath the Temple of Ahn'Qiraj, after which it obeys the summoner. Although many varieties can still be found in the ruins of Ahn'Qiraj, the darkest were seen only on the day The Scarab Gong was rung.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Silithid reavers are tameable by hunters as part of the Aqiri exotic pet family.]=],
+        },
+    },
+})
+-- === END: silithid_reaver ===
+
+-- === ENTRY: sawtooth_shark ===
+-- generated: 57b3db93423a
+NS.RegisterSpecies("sawtooth_shark", {
+    kind = "species",
+    title = "Sawtooth shark",
+    subtitle = "Species",
+    source = "Sawtooth shark",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sawtooth shark" },
+    facts = {},
+    summary = [=[Sawtooth sharks are a type of shark with an elongated saw-like rostrum.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: sawtooth_shark ===
+
+-- === ENTRY: spectre ===
+-- generated: cd2abc4a2dce
+NS.RegisterSpecies("spectre", {
+    kind = "species",
+    title = "Spectre",
+    subtitle = "Undead (Incorporeal)",
+    source = "Spectre",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "spectre" },
+    creatureTypes = { "Undead" },
+    facts = {
+        { "Type", "Undead (Incorporeal)" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Spectres are a type of night elf and high elf ghosts. The male counterparts to banshees, they can be found in Azsuna, Val'sharah, and Suramar on the Broken Isles as well as in Darkshore.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ancient Flamewraith",
+        },
+        {
+            name = "Ancient Frostwhisperer",
+        },
+        {
+            name = "Ancient Spellweaver",
+        },
+        {
+            name = "Broken Soul",
+        },
+        {
+            name = "Disturbed Apparition",
+        },
+        {
+            name = "Drowned Magister",
+        },
+        {
+            name = "Eternal Guardian",
+        },
+        {
+            name = "Gravewalker",
+        },
+        {
+            name = "Haunting Protector",
+        },
+        {
+            name = "Lost Gatherer",
+        },
+        {
+            name = "Lost Laborer",
+        },
+        {
+            name = "Lost Tormenter",
+        },
+        {
+            name = "Phantom Officer",
+        },
+        {
+            name = "Spectral Student",
+        },
+        {
+            name = "Twilight Soul",
+        },
+        {
+            name = "Timeless Flamespeaker",
+        },
+        {
+            name = "Timeless Frostsoul",
+        },
+        {
+            name = "Timeless Spellshaper",
+        },
+        {
+            name = "Vengeful Soul",
+        },
+        {
+            name = "Vindictive Spirit",
+        },
+        {
+            name = "Weeping Wraith",
+        },
+        {
+            name = "Tormented Magister",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: spectre ===
+
+-- === ENTRY: spectral_saber ===
+-- generated: a687f40d3a52
+NS.RegisterSpecies("spectral_saber", {
+    kind = "species",
+    title = "Spectral saber",
+    subtitle = "Species",
+    source = "Spectral saber",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "spectral saber" },
+    facts = {},
+    summary = [=[
+        Spectral sabers are undead saber cats. The souls of the saber cats in Black Rook Hold were, like Lord Ravencrest's followers, brought back after alternate Gul'dan conducted a ritual to separate the soul of Illidan Stormrage from his body. According to Celestine of the Harvest, their spirits were cursed beyond redemption and had to be put down.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Certain spectral sabers are tameable as part of the spirit beast pet family.]=],
+        },
+    },
+})
+-- === END: spectral_saber ===
+
+-- === ENTRY: sea_elemental ===
+-- generated: 861425c5b2a9
+NS.RegisterSpecies("sea_elemental", {
+    kind = "species",
+    title = "Sea elemental",
+    subtitle = "Species",
+    source = "Sea elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sea elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Sea elementals are a type of water elemental that can be found on the shores of Azeroth. Their elemental core can be used as source of raw power.
+
+        In The Frozen Throne, they were light green, had pauldrons made of coral and could be summoned by Naga Royal Guards, Revenants of the Depths, and Admiral Proudmoore.
+
+        In World of Warcraft, they look like common water elementals and are encountered in Feralas, Durotar, and Nazjatar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: sea_elemental ===
+
+-- === ENTRY: steam_armor ===
+-- generated: e7ae21e99920
+NS.RegisterSpecies("steam_armor", {
+    kind = "species",
+    title = "Steam armor",
+    subtitle = "Species",
+    source = "Steam armor",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "steam armor" },
+    facts = {},
+    summary = [=[Steam armors are piloted mechanical humanoid-shaped suits or vehicles, used for work or battle.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Goblin shredders",
+        },
+        {
+            name = "Gnomish pounders",
+        },
+        {
+            name = "Earthen ironstriders",
+        },
+        {
+            name = "Harvest golem (Iron Rune Construct, Prototype Reaper)",
+        },
+        {
+            name = "Iron Reaver",
+        },
+        {
+            name = "Felsteel Annihilator",
+        },
+        {
+            name = "High Tinker Gelbin Mekkatorque has a unique type",
+        },
+        {
+            name = "Reaves with Reaves Module",
+            text = [=[Piloted Combat Mode]=],
+        },
+        {
+            name = "G.M.O.D",
+        },
+        {
+            name = "Omega Buster",
+        },
+        {
+            name = "Mogul Razdunk's steam armor",
+        },
+        {
+            name = "Nuji Kodosbreath's steam armor",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Possible types",
+            text = [=[
+                - There are warframes used by the Army of the Light, they could be steam armor or specific on their own.
+                - V-07-TR-0N that doesn't have legs but has treads could possibly be considered a steam armor.
+                - There are other robots such as arcane titans and crowd pummelers, some of which are named in a way that it implies that they could be piloted battle suits.
+            ]=],
+        },
+    },
+})
+-- === END: steam_armor ===
+
+-- === ENTRY: silithid_wasp ===
+-- generated: 6cfb52d79020
+NS.RegisterSpecies("silithid_wasp", {
+    kind = "species",
+    title = "Silithid wasp",
+    subtitle = "Species",
+    source = "Silithid wasp",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "silithid wasp" },
+    facts = {},
+    summary = [=[
+        Silithid wasps are the flying attack troops of the silithid. They are very aggressive and can often be found in swarms. There is also a much smaller version of them, always flying near the nests.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Silithid wasps are tameable by hunters as part of the Wasp pet family.]=],
+        },
+    },
+})
+-- === END: silithid_wasp ===
+
+-- === ENTRY: silithid_worker ===
+-- generated: e595ef1e6090
+NS.RegisterSpecies("silithid_worker", {
+    kind = "species",
+    title = "Silithid worker",
+    subtitle = "Species",
+    source = "Silithid worker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "silithid worker" },
+    facts = {},
+    summary = [=[
+        Silithid workers are the worker caste of the silithid. They are generally not aggressive unless they, or other nearby silithid, are attacked. Silithid workers are found in Feralas, Tanaris, Un'Goro Crater, Silithus, Southern Barrens, the Ahn'Qiraj.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Silithid workers are tameable by hunters as part of the Aqiri exotic pet family.]=],
+        },
+    },
+})
+-- === END: silithid_worker ===
+
+-- === ENTRY: salamanther ===
+-- generated: 45a44fb4995a
+NS.RegisterSpecies("salamanther", {
+    kind = "species",
+    title = "Salamanther",
+    subtitle = "Species",
+    source = "Salamanther",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "salamanther" },
+    facts = {},
+    summary = [=[
+        Salamanthers are a type of amphibian beasts found on the Dragon Isles and Khaz Algar. Their scales are a coveted crafting reagent used to make a variety of armor. Stalks of leapmaize can act as a feeding ground for small salamanthers, which are in turn preyed on by hornswogs. The mystics of Clan Ohn'ir use salamanther hearts in rituals to hear Ohn'ahra's voice more clearly or to ask her for guidance. Most salamanthers' attention jumps freely from one attraction to the next, and few are willing to be ridden. In combat, they fight by biting their enemies, dealing physical damage and also infecting them, reducing the target's stamina.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Salamanthers are tameable by hunters as part of the lizard pet family.]=],
+        },
+    },
+})
+-- === END: salamanther ===
+
+-- === ENTRY: silithid_colossus ===
+-- generated: ef91e44f3a1c
+NS.RegisterSpecies("silithid_colossus", {
+    kind = "species",
+    title = "Silithid colossus",
+    subtitle = "Species",
+    source = "Silithid colossus",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "silithid colossus" },
+    facts = {},
+    summary = [=[
+        Silithid colossi are huge silithid with brutal strength, four legs, two scythe-like arms, gouging horns, and large two-part bodies. Colossi have been encountered in silithid colonies in Silithus, Tanaris, Un'Goro Crater, and Thousand Needles. Their attacks include charges, armor-reducing strikes, venomous attacks, and powerful blows that knock enemies back.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Silithid colossi are tameable by hunters as part of the Aqiri exotic pet family.]=],
+        },
+    },
+})
+-- === END: silithid_colossus ===
+
+-- === ENTRY: silithid_scarab ===
+-- generated: ff796d1d3339
+NS.RegisterSpecies("silithid_scarab", {
+    kind = "species",
+    title = "Silithid scarab",
+    subtitle = "Species",
+    source = "Silithid scarab",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "silithid scarab" },
+    facts = {},
+    summary = [=[
+        Silithid scarabs are beetles part of a caste of the silithid. Often found in and outside the hives. Many of these silithid are not aggressive unless they or another nearby silithid is attacked.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Silithid scarabs are tameable by hunters as part of the Beetle pet family.]=],
+        },
+    },
+})
+-- === END: silithid_scarab ===
+
+-- === ENTRY: silithid ===
+-- generated: 50d5a39389da
+NS.RegisterSpecies("silithid", {
+    kind = "species",
+    title = "Silithid",
+    subtitle = "Species",
+    source = "Silithid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "silithid" },
+    facts = {},
+    summary = [=[
+        The silithid are an insectoid race created by the Old God C'Thun and found primarily in Kalimdor. Unlike the qiraji, the silithid are non-sentient, though they remain dangerous foes.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Silithid larva",
+        },
+        {
+            name = "Silithid colossus",
+        },
+        {
+            name = "Silithid reaver",
+        },
+        {
+            name = "Silithid wasp",
+        },
+        {
+            name = "Sand reaver",
+        },
+        {
+            name = "Silithid scarab",
+        },
+        {
+            name = "Silithid worker",
+        },
+        {
+            name = "Silithid swarmer",
+        },
+        {
+            name = "Silithid light",
+        },
+        {
+            name = "Silithid pill bug",
+        },
+        {
+            name = "Silithid tunneler",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Silithid can range in size from a normal insect to gigantic. Size seems to depend on how long the silithid are allowed to develop in their egg stage and is also directly correlated with colony size.
+
+                No creature yet encountered can adapt to changes in the environment as quickly as the silithid. The larvae, or broodlings, as they are often called, can evolve into a variety of silithid creature types based on the needs of the hive. Silithid hatchlings entertain themselves by clacking their mandibles together in increasingly complex rhythms.
+            ]=],
+        },
+        {
+            title = "Society",
+            text = [=[
+                Their society is divided into several castes, and each caste has a unique physical type, ranging in size from fairly small wasps to huge silithid colossi. Every caste has its function within their massive underground hives, which consist primarily of circuitous tunnels providing living space, as well as protection for their vulnerable eggs and larvae. Though not all silithid are innately hostile, all fiercely defend their hives when threatened.
+            ]=],
+        },
+        {
+            title = "Hives",
+            text = [=[
+                The silithid burrow their underground hives all over Southern Kalimdor. Prior to its destruction, most of Silithus was under the control of the silithid, and they currently have hives across Feralas, Tanaris, Un'Goro Crater, Thousand Needles, and in small numbers in the Barrens. Each of the three hives in Silithus has a crystalline prism in it. They are apparently a means for the qiraji and other unknown entities to communicate various messages to the silithid.
+            ]=],
+        },
+        {
+            title = "Major hives",
+            text = [=[
+                - Hive'Zora — Silithus
+                - Hive'Ashi — Silithus
+                - Hive'Regal — Silithus
+                - Hive'Zara — Ruins of Ahn'Qiraj
+                - Vekniss — Temple of Ahn'Qiraj
+            ]=],
+        },
+        {
+            title = "Minor hives",
+            text = [=[
+                - Gorishi — Un'Goro Crater
+                - Zukk'ash — Feralas
+                - Centipaar — Tanaris
+                - Hazzali — Tanaris
+                - Swarming Pillar Hive — Silithus
+                - Rustmaul Digsite — Thousand Needles
+                - Field of Giants Hives — The Barrens
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Silithid are tamable by hunters as part of several different families:
+
+                - Reavers, workers, and colossi are tamable as aqiri.
+                - Silithid wasps are tameable as wasps.
+                - Silithid scarabs are tamable as beetles.
+                - There are also some silithid that are similar in appearance to and are tameable as scorpids.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                Some believe the silithid's insect-like appearance is derived from the movie Starship Troopers, where a group of insectoids does battle with humans in space. Similar suggestions have been put forth about the from Blizzard's StarCraft series. Blizzard has also claimed that they derived some inspiration from Starship Troopers for StarCraft, most evident in the Brood War expansion pack. Warhammer 40ks Tyranids, another insect-like race, are another potential source for inspiration.
+
+                The silithid hives show similarities to the works of surrealist artist H. R. Giger, possibly being inspired by his work.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: C'Thun, qiraji, Old God, World of Warcraft: The Magazine Volume II Issue I, :File:Ancient offshoot and others official.jpg, aqir
+            -- zones = { "" },
+            text = [=[
+                The silithid were created from the qiraji by the Old God C'Thun. The qiraji, in turn, were an evolution of the aqir race that had been spawned by the Old Gods in the days of the Black Empire and then forced to hide in Ahn'Qiraj after the Aqir and Troll War, circa 16,000 BDP.
+            ]=],
+        },
+        {
+            title = "War of the Shifting Sands",
+            -- Mentioned: War of the Shifting Sands, Silithus, kaldorei, dragonflight, Scarab Wall, Ahn'Qiraj
+            -- zones = { "" },
+            text = [=[
+                During the War of the Shifting Sands in 975 BDP, the higher castes of qiraji society organized their silithid minions, then ordered them to engulf Silithus and to spread to all its neighboring regions as well. Occasionally, the kaldorei forces would gain the upper hand and manage to force the silithid qiraji back towards the dunes of Silithus, only for the insectoids to mount counterattacks with renewed strength and numbers and regain the initiative. Unable to defeat the qiraji empire, the kaldorei and dragonflights erected the Scarab Wall to seal the qiraji within the city of Ahn'Qiraj.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Twilight's Hammer, ADP, Ahn'Qiraj War, General Rajaxx, Might of Kalimdor, heroes
+            -- zones = { "" },
+            text = [=[
+                After the Twilight's Hammer freed C'Thun in 25 ADP, the Old God awakened the thousands of qiraji and silithid under his command, rallying them for war. Amid the Ahn'Qiraj War, an endless flow of silithid flooded Silithus under the command of General Rajaxx, facing the Might of Kalimdor who stood strong against the tides. C'Thun was eventually defeated by the heroes of Azeroth.
+
+                Although many varieties of Qiraji Battle Tank can still be found in the ruins of Ahn'Qiraj today, the darkest of the species were only seen on the day the Scarab Gong was rung.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, ADP, Sunken Dig Site, Hive Controller, adventurer, That Smart One's Gotta Go
+            -- zones = { "" },
+            text = [=[
+                In the wake of the Cataclysm in 28 ADP, a submerged colony of silithid could be found at the Sunken Dig Site, suggesting they are capable of living underwater for long periods or indefinitely. In addition, a silithid with a protruding brain-type feature, the Hive Controller, could be found here until it was targeted by the adventurers.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Tammy Tinkspinner, Sargeras, Azeroth's blood, The Source of Power
+            -- zones = { "" },
+            text = [=[
+                Research conducted by Tammy Tinkspinner revealed that after Sargeras impaled Silithus with his sword, the silithid became riled up and stronger than ever due to feeding on Azeroth's blood.
+            ]=],
+        },
+    },
+})
+-- === END: silithid ===
+
+-- === ENTRY: skytalon ===
+-- generated: 341580580ac3
+NS.RegisterSpecies("skytalon", {
+    kind = "species",
+    title = "Skytalon",
+    subtitle = "Species",
+    source = "Skytalon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skytalon" },
+    facts = {},
+    summary = [=[
+        Skytalons are a type of owl-like emerald bird associated with the green dragonflight and the Emerald Dream.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                During the war against the Lich King, when Ysera was asked by Nishera the Garden Keeper to aid in the fight against the Scourge in Dragonblight, she misunderstood, instead telling the defenders of the Emerald Dragonshrine, including skytalons, to treat those not of the green dragonflight as enemies. The Emerald Dragonshrine skytalons are led by Alystros the Verdant Keeper, an immense skytalon who is the one in charge of the Dragonshrine's aerial defenses. It appears that skytalons are reborn shortly after being killed.
+
+                Jade is naturally rich with life and color, making it the perfect raw material for the gentle jade owl. It is said the wind created by their wings can soothe the troubled mind.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Skytalons are tameable by hunters as part of the bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: skytalon ===
+
+-- === ENTRY: sand_reaver ===
+-- generated: 24d44556be5b
+NS.RegisterSpecies("sand_reaver", {
+    kind = "species",
+    title = "Sand reaver",
+    subtitle = "Species",
+    source = "Sand reaver",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sand reaver" },
+    facts = {},
+    summary = [=[
+        Sand reavers are a type of silithid that resembles a solifuge. Sand reavers associated with the silithid are found in Ahn'Qiraj and Tanaris. Kurinnaxx and Fankriss the Unyielding are found in Ahn'Qiraj, while Sarinexx came from the Noxious Lair.
+
+        On alternate Draenor, the same race classification is used for Sandreavers, Sandreaver Drones and Sandreaver Matriarchs at the Sunset Shore in Talador, Scavenging Crawlers at the Ruins of the First Bastion in Gorgrond, and Vent Scuttlers in Daggermaw Ravine in Frostfire Ridge.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Some sand reavers are tameable by hunters as part of the Aqiri exotic pet family.]=],
+        },
+    },
+})
+-- === END: sand_reaver ===
+
+-- === ENTRY: silithid_larva ===
+-- generated: 08374ca64efd
+NS.RegisterSpecies("silithid_larva", {
+    kind = "species",
+    title = "Silithid larva",
+    subtitle = "Species",
+    source = "Silithid larva",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "silithid larva" },
+    facts = {},
+    summary = [=[
+        Silithid larvae, also known as broodlings, are young silithid that as of yet have not been specialized for any role in the hive. Eventually the broodling encases itself in a cocoon and changes into its new form, such as a wasp, reaver, swarmer, or possibly any type of silithid found useful to the hive.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: silithid_larva ===
+
+-- === ENTRY: stegodon ===
+-- generated: e7e27cb62ba2
+NS.RegisterSpecies("stegodon", {
+    kind = "species",
+    title = "Stegodon",
+    subtitle = "Species",
+    source = "Stegodon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stegodon" },
+    facts = {},
+    summary = [=[
+        Stegodons are large quadrupedal dinosaurs native to the Un'Goro Crater, characterized by the distinctive kite-shaped upright plates along their backs and spikes on their tails. Their spikes are nearly as hard as diamonds. Similar to thunder lizards, some stegodon horns can hold electrical charges.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Stegodons are tameable by hunters as part of the Scalehide pet family.]=],
+        },
+    },
+})
+-- === END: stegodon ===
+
+-- === ENTRY: slag_elemental ===
+-- generated: e6bc7d30b4f9
+NS.RegisterSpecies("slag_elemental", {
+    kind = "species",
+    title = "Slag elemental",
+    subtitle = "Species",
+    source = "Slag elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "slag elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Slag elementals are a type of elemental conglomerate. They appear to be fire elementals and earth elementals forced and kept together with metal plates and/or crude pieces of slag. Because of their great strength, slag elementals tend to be employed by ogre shaman. However, they seem to be very unstable and have been seen turning on their masters.
+
+        Due to alternate Gordawg's absence from the alternate Throne of the Elements, the alternate Elemental Plateau grew unstable, causing the elemental spirits there to devolve and mutate, where normally the elements live in purity. This caused elementals consisting of both earth and fire to appear. As long as an earthen fury was absent from the throne, the imbalance in the elements of alternate Draenor worsened.
+
+        Some fragments of Deathwing's blood live on to this day, deep within the lost places of the world, forever seeking their lost host.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Animated Slag",
+        },
+        {
+            name = "Molten Ooze",
+        },
+        {
+            name = "Slag Elemental",
+        },
+        {
+            name = "Slag Elemental",
+        },
+        {
+            name = "Slag Elemental",
+        },
+        {
+            name = "Slag Elemental",
+        },
+        {
+            name = "Slag Shard",
+        },
+        {
+            name = "Unstable Irradiated Golem",
+        },
+        {
+            name = "Unstable Slag",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Magmire
+                  - Spawn of Magmire
+                  - Spawn of Spawn of Magmire
+                - Magmolatus
+                - Moghiea
+                - Roltall
+            ]=],
+        },
+        {
+            title = "Companion pets",
+            text = [=[
+                - Amalgam of Destruction is rewarded from Raiding with Leashes V: Cuteaclysm.
+                - Elementium Back Plate is a rare drop from Greater Cache of the Aspects in Dragon Soul.
+                - Emberlings can be caught from pet battles in the Waking Shores.
+            ]=],
+        },
+    },
+})
+-- === END: slag_elemental ===
+
+-- === ENTRY: stone_trogg ===
+-- generated: 6acade627204
+NS.RegisterSpecies("stone_trogg", {
+    kind = "species",
+    title = "Stone trogg",
+    subtitle = "Species",
+    source = "Stone trogg",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stone trogg" },
+    facts = {
+        { "Leader", "Borlock of the Deeps" },
+        { "Environment", "Underground" },
+        { "Faction", "Independent, Burning Legion" },
+    },
+    summary = [=[
+        Stone troggs (or rock troggs) are the original form of troggs before the Curse of Flesh turned many of them into fleshy, mortal creatures. They were created by the Titanic Keepers through the Forge of Wills, but proved to be a failed prototype for the titan-forged.
+
+        These stone troggs, like the earthen, found their way into Deepholm through Uldum more than fifteen thousand years ago. They've been warring against the earthen ever since, for thousands of years. They often are found working with fungus.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Felrock",
+            leader = "Borlock of the Deeps",
+            location = "Needlerock Slag, Needlerock Chasm\n & Pale Roost in Deepholm",
+            zones = { "Needlerock Slag", "Needlerock Chasm", "Pale Roost", "Deepholm" },
+            requireName = true,
+        },
+        {
+            name = "Verlok",
+            leader = "Fungalmancer Glop",
+            location = "Crimson Expanse & Verlok Stand\n in Deepholm",
+            zones = { "Crimson Expanse", "Verlok Stand", "Deepholm" },
+            requireName = true,
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Our, Earthbreaker Dolomite, We're Surrounded, Old Gods, titan-forged, keeper
+            -- zones = { "" },
+            text = [=[
+                "Our war has been waged for longer than your kind counts time."
+                —Earthbreaker Dolomite
+                Following their war with the Old Gods, the titan-forged keepers set to work creating a new generation of titan-forged by using the Forge of Wills. However, their initial designs proved too complex, and the result was a race of stone-skinned brutes known thereafter as "troggs". Distressed by the savage creatures, the keepers refined their design, resulting in the earthen race. The keepers could not bring themselves to destroy their already-existing defect creations, and instead the giantess Ironaya created the vault of Uldaman to serve as a stasis chamber for the troggs. However, some troggs later managed to escape the vault and began wandering the world. One group somehow managed to make their way into Deepholm via Uldum more than fifteen thousand years ago. These troggs were not afflicted by the Curse of Flesh, unlike their cousins on Azeroth, and are therefore known as stone troggs, the "true form" of troggs.
+            ]=],
+        },
+    },
+})
+-- === END: stone_trogg ===

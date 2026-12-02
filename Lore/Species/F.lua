@@ -1014,12 +1014,13 @@ NS.RegisterSpecies("flying_tome", {
 -- === END: flying_tome ===
 
 -- === ENTRY: forest_troll ===
--- generated: c2bbe0cc822d
+-- generated: bde618f62623
 NS.RegisterSpecies("forest_troll", {
     kind = "species",
     title = "Forest troll",
     subtitle = "Species",
     source = "Forest troll",
+    aliases = {  },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "forest troll" },
     facts = {
@@ -1034,7 +1035,7 @@ NS.RegisterSpecies("forest_troll", {
     subgroups = {
         {
             name = "Amani tribe",
-            leader = "{{NPC",
+            leader = "Zul'jarra",
         },
         {
             name = "Firetree tribe",
@@ -1058,7 +1059,7 @@ NS.RegisterSpecies("forest_troll", {
         },
         {
             name = "Vilebranch tribe",
-            leader = "{{NPC",
+            leader = "Kol'anji",
         },
         {
             name = "Witherbark tribe",
@@ -2696,3 +2697,554 @@ NS.RegisterSpecies("fel_dragon", {
     },
 })
 -- === END: fel_dragon ===
+
+-- === ENTRY: furbolg ===
+-- generated: 98273c2fabe7
+NS.RegisterSpecies("furbolg", {
+    kind = "species",
+    title = "Furbolg",
+    subtitle = "Species",
+    source = "Furbolg",
+    aliases = { "corrupted_furbolg" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "furbolg" },
+    facts = {
+        { "Leader", "Tribal chieftains" },
+        { "Faction", "Independent, Alliance, Burning Legion, Old Gods' forces, Primalists" },
+    },
+    summary = [=[
+        Furbolgs are a hulking, simple-minded race of bear-men who live in the northern regions of Kalimdor, in the continent of Northrend, in the Broken Isles, in the Dragon Isles, and in the Verdant Wilds island.
+
+        Though they have no special love for war or murder, their tribes have become increasingly hostile as of late, many tribes have fallen to multiple forms of corruption, including but not limited to the corruptions of the Burning Legion, the Old Gods and the Primalists. Some tribes and individuals aren't hostile and are tolerant of outsiders, with tribes such as the Timbermaw, Stillpine, and Longclaw.
+
+        In northern Kalimdor, the furbolgs were old allies of the night elves. The night elves, concerned by the once peaceful race's condition, have attempted to help the furbolgs settle their tensions, but the mighty bear-men retreat ever further into their territories and fall deeper into the rage that is overtaking their race, they turned into fearsome new enemies of the night elves.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                Ceremonial beads, decorated with shells and feathers, are worn by a clan's chieftain. Winterspring's furbolg prize the brilliant white feathers of the snowy owls for ritual purposes.
+
+                These days, it seems few furbolg ever become shaman. Shamanism is much more common among the free-willed furbolg tribes. Furthermore, some free-willed furbolg are even capable of basic shapeshifting, much like a trained druid.
+
+                Most furbolg tribes worship the twin bear Ancients, Ursoc and Ursol, as gods. The Spiritpaw tribe in Zul'Aman worships a different bear Wild God, Nalorakk, instead.
+
+                The Snowden dwarf family are specialists in furbolg language and culture.
+
+                Furbolgs have a long history of brewing, and tend to bees for honey.
+            ]=],
+        },
+        {
+            title = "Tribes and clans",
+            text = [=[
+                Kalimdor
+
+                Northrend
+
+                Broken Isles
+
+                Dragon Isles
+
+                Other
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                - Furbolg
+                - Furbolg Champion
+                - Furbolg Shaman
+                - Furbolg Elder Shaman
+                - Furbolg Tracker
+                - Furbolg Ursa Warrior
+            ]=],
+        },
+        {
+            title = "Polar furbolgs",
+            text = [=[
+                Polar furbolgs are white-furred furbolg who live in Northrend.
+
+                - Polar Furbolg
+                - Polar Furbolg Champion
+                - Polar Furbolg Shaman
+                - Polar Furbolg Elder Shaman
+                - Polar Furbolg Tracker
+                - Polar Furbolg Ursa Warrior
+
+                Note: Although polar furbolgs appeared in Warcraft III, the term is not used in World of Warcraft: Wrath of the Lich King.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                Furbolgs' origins were described by Chris Metzen as: "The initial idea was trying to spin a somewhat cool Ewok, some super-foresty badass furbolg kind of character, but make it hard. Back in the day we were playing tabletop role-playing games - the Teenage Mutant Ninja Turtles game was always the best. So we'd anthropomorphize. Animal characters and the wolverines were always badass. In a way we were trying to fuse a bear and a wolverine into some kind of badass forest race. Once we got the furbolg, which became much more bear-like than the wolvar, I think ultimately in Northrend we wound up developing, so it just shook out a number of ways."
+
+                The name "furbolg" is a pun on firbolg, a race of giants from Dungeons & Dragons which are in turn based on the Fir Bolg people from Irish mythology.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Ultimate Visual Guide, jalgar, Dragonflayer, vrykul, proto-dragon, Kalimdor
+            -- zones = { "" },
+            text = [=[
+                Furbolgs have oral traditions that say they have ancient origins. They descend from an ancient race of bear-men known as the jalgar. The jalgar warred with the Dragonflayer vrykul, but when the Dragonflayers gained the upper hand by learning to ride proto-dragons, the jalgar were pushed south into the central forests of Kalimdor.
+
+                The furbolgs were abundant before the Great Sundering.
+            ]=],
+        },
+        {
+            title = "War of the Ancients",
+            -- Mentioned: War of the Ancients, demon, Azeroth, Unng Ak, night elves, earthen
+            -- zones = { "" },
+            text = [=[
+                In the War of the Ancients, when the demons first invaded Azeroth, furbolg packs led by Unng Ak were convinced to join an alliance consisting of the night elves, the earthen, and the tauren by Jarod Shadowsong, or alternately by the dragon-mage Krasus when he traveled in time. It was a reluctant truce, since many night elves were xenophobic towards other races. During the war in the region that would later become Azshara, Unng Ak's Blackmaw tribe furbolgs were reinforced by Huln Highmountain and his tauren, also in the region, the demons were being fought by night elves including Malfurion Stormrage and Jarod Shadowsong, Eche'ro, Krasus, Cenarius and summoned dryads.
+            ]=],
+        },
+        {
+            title = "After the Sundering",
+            -- Mentioned: Great Sundering, titansteel, :Claws of Ursoc, Ursoc, Emerald Dream, Druids of the Claw
+            -- zones = { "" },
+            text = [=[
+                After the war, the furbolgs formed positive relations with the night elves and tauren, though they preferred to live in peaceful isolation. After the Great Sundering as the centuries passed the furbolgs reappeared and flourished in the land.
+
+                A young furbolg found the titansteel Claws of Ursoc recognizing whom they had belonged to he took them to his tribe, the claws were all that remained of the bear god Ursoc in the physical world after his death in the War of the Ancients. For generations, those furbolgs worshiped the claws as the final sign of their bear god. Few furbolgs had the courage to try to wield Ursoc's claws in battle, but every time they did, the results were horrifying. Ursoc had spent untold years mastering the claws' power and unlocking their potential; in the hands of an untrained mortal, they inspired an uncontrollable bloodlust that lashed out at friends as easily as enemies. After a number of attempts, the claws ceased to have any effect at all on the furbolgs, no matter what rituals they tried, as the power in the claws had become dormant as Ursoc's spirit standing guard in the Emerald Dream had simply seen enough, the furbolg tribe was not capable of controlling his power, so he withdrew it from the claws. Eventually, members of the Druids of the Claw brought the claws to Ursoc in the Emerald Dream.
+
+                4,500 years before the First War, night elf druids created a world tree in the Grizzly Hills that became corrupted and was cut down by the druids, but the stump that was left behind was eventually taken over by the furbolg tribes, who built the settlement that became Grizzlemaw.
+            ]=],
+        },
+        {
+            title = "Third War",
+            -- Mentioned: Battle of Mount Hyjal, Third War, Ashenvale, Grommash Hellscream, Warsong clan, Neeloc Greedyfingers
+            -- zones = { "" },
+            text = [=[
+                During the Third War, a tribe of furbolgs stationed near the borderline of Ashenvale was attacked by Grommash Hellscream and the Warsong clan sent by Neeloc Greedyfingers because they had been harassing the goblin. The orcs killed their chieftain and several members, and Neeloc hoped that the tribe would disperse by the death of their leader. In Ashenvale, in a clearing housing a pool that was surrounded by furbolgs had Tichondrius and Mannoroth teleport there, the furbolgs fleed at their approach, but one who was slow was killed, the furbolgs continued to inhabit the surrounding forests as the orcs came into that area.
+
+                In Ashenvale, a furbolg tribe was preparing to leave the place from the evil corrupting the lands, Tyrande Whisperwind located ten wandering tribesmen after which they were ready to evacuate their village with a furbolg champion given to serve her as a reward. In Winterspring, Tyrande encountered the furbolgs that left Ashenvale, but it seemed they did not escape the corruption after all, with Malfurion Stormrage never seeing furbolgs so aggressive before, so they killed them. Later in the Barrow Deeps, an ill furbolg shaman of a small band of cave-dwelling furbolgs was saved by Tyrande as she brought a vial from a fountain of life, the shaman gave a talisman that was able to summon furbolgs for aid in a fight. Also in the Barrow Deeps, a hidden trio of furbolgs was found that joined Malfurion's group.
+
+                During the Battle of Mount Hyjal, the Barkskin furbolgs that inhabited Mount Hyjal fought the Burning Legion.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: night elves, Sentinel, Burning Legion, Ashenvale Forest, The World of Warcraft Bestiary: Furbolg, Teldrassil
+            -- zones = { "" },
+            text = [=[
+                What once were believed to be only whispers and rumors of attacks by savage and cruel bands of furbolg in the night elves' enchanted forest have become an increasing concern for the Sentinels. It is thought that the passing of the Burning Legion and the vestiges of its demonic taint drove the simple and peaceful bear-men to madness. Their aged and wizened leaders have been replaced by ruthless firebrands who lead the crazed furbolgs to prey upon the denizens of Ashenvale Forest. Where the furbolgs coexisted peacefully with the night elves for ages, with claw and fang they now seek to carve out their own home in the endless forest.
+
+                In the hills and forests of Teldrassil where the peaceful furbolgs used to dwell, they deserted their homes and amassed under the name of the Gnarlpine tribe. Ursal the Mauler, the Gnarlpine chieftain, is using the evil powers of the fel moss to corrupt them and drive them mad. The Gnarlpines invaded Ban'ethil Barrow Den and Starbreeze Village, driving out or slaying the local inhabitants.
+
+                In Darkshore, a satyr Xabraxxis held sway over the Blackwood tribe furbolgs via talismans that channel magic that perverts the balance of nature. Xabraxxis was lured out and slain by an Alliance adventurer in a war to reclaim the forest from the forces of corruption.
+
+                In Ashenvale, the Thistlefur, Foulweald, and Bloodtooth tribes have been corrupted, but some furbolgs still live and try to protect the forest, as during their corruption, they weren't all corrupted, some of the furbolg fled, many were killed, and others were forced out of their tribes, such as uncorrupted Krolg who was cast out by the Foulweald. The furbolgs' corruption has caused Ashenvale to become a fraction of its former glory, with the night elves of Ashenvale being under constant threat from the furbolg. Thistlefur furbolgs had their numbers grow greatly over a few months which led an Alliance adventurer to cull their numbers so they wouldn't attack Astranaar directly. The Horde killed Thistlefur furbolgs to thin them out as their village was on a path that circumvents Alliance's Astranaar. Foulweald furbolgs had been attacking travelers along the road heading east before the Falfarren River. Issuing a challenge to the Foulwealds and defeating their leader Chief Murgut was a show of force by the Horde to remove them as a threat. The corruption had made the evil, power-hungry and lusting Ran Bloodtooth stronger, and the fiercest furbolg threat in Ashenvale.
+
+                In Felwood, the Deadwood tribe had been driven mad by the taint of the woods as their minds were polluted by the fel, they're found in Deadwood Village in the south and Felpaw Village in the north of Felwood. In Winterspring, the Winterfall tribe had fallen under the same corruptive sway as the furbolgs of Felwood, a hidden satyr Xandivious located in the tribe's leader's personal cave dominates the tribe and is responsible for their corruption, they're corrupted by Winterfall Firewater that's mainly made of elements from corrupted creatures in Felwood in the Deadwood Cauldron at Felpaw Village, with Winterfall Runners passing through Timbermaw Hold bringing the firewater to Winterspring.
+
+                In the interconnecting parts of Felwood, Moonglade, and Winterspring, the Timbermaw tribe remains uncorrupted and has a base of underground tunnels Timbermaw Hold, they've escaped the darkness that had fallen on Kalimdor in the safety of Timbermaw Hold and were only taking careful steps outside of the safety of their base, they become wary of all strangers fearing that any outsider may mistake them for their corrupted brethren and attack. The Timbermaw's main concerns became putting an end to their corrupted brethren's suffering and finding a cure to heal the wounds the corruption of Felwood has inflicted upon the land, with the threat of corruption for the Timbermaw coming from the Deadwood furbolgs to their south and the Winterfall furbolgs to the east. Adventurers who sought out Timbermaw Hold in northern Felwood and proved themselves as friends of the Timbermaw tribe by driving back the corrupted Deadwood furbolgs could then pass through the hold to Winterspring. Both the Alliance and Horde tried to make contact with Timbermaw furbolgs previously but were only able to broker a peace with them after valiant actions of adventurers in Winterspring, after the peace further diplomats were dispatched by both factions. In northern Azshara, in a separate region from the rest of their tribe there were Timbermaw furbolgs near the closed entrance to Blackmaw Hold and in the settlements of Bear's Head and Ursolan.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Azuremyst Isles, Stillpine, Bristlelimb, draenei, Kurz the Revelator, Exodar
+            -- zones = { "" },
+            text = [=[
+                On the Azuremyst Isles, there is a war between the Stillpine and the Bristlelimb furbolg tribes. A prophecy of the coming of the draenei and their alliance with the Stillpine tribe was foretold by Kurz the Revelator. During the crystal storm when the Exodar crashed, the wildkin invaded Stillpine Hold and brought a beast of myth The Kurken that laid waste to the village. The Exodar draenei aided the Stillpine tribe against their enemies freeing them.
+            ]=],
+        },
+        {
+            title = "The Comic",
+            -- Mentioned: Thistlefur Hold, Idol of Remulos, Broll Bearmantle, Lo'gosh, Thistlefur tribe, Balancing the Scales
+            -- zones = { "" },
+            text = [=[
+                The furbolgs of Thistlefur Hold retrieved the corrupted Idol of Remulos which corrupted them. Broll Bearmantle learning this flies with Lo'gosh to Ashenvale, fights the corrupted furbolgs and cleanses the corrupted idol of its fel energies. After the cleansing, the Thistlefur tribe furbolgs were released from corruption and gave the idol to Broll.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Grizzly Hills, Local human trappers, Venture Company, undead, Drakkari, ice troll
+            -- zones = { "" },
+            text = [=[
+                In the Grizzly Hills, although the gentle furbolgs have grown accustomed to living in relative peace, recent incursions have forced the ancient tribes to engage in battle. Local human trappers are encroaching upon furbolg hunting grounds, and the goblin Venture Company has begun large-scale deforesting operations throughout the region, but the most imminent threat comes from the north where undead Drakkari ice trolls have begun pouring from Drak'Tharon Keep. The two races had previously survived for centuries without conflict, but the furbolgs found themselves in a desperate struggle to hold their land against the steadily increasing numbers of undead trolls.
+
+                The furbolg deity Ursoc, who died in the War of the Ancients, was horribly twisted by a rebirth performed by the Grizzlemaw furbolgs. For centuries, the furbolgs who worshipped Ursoc tried to devise a way to resurrect him. Finally, they decided to attempt to regrow the failed world tree Vordrassil and use its magic to bring back Ursoc. For thousands of years prior, the furbolgs of the Grizzly Hills had been peaceful, but as the evil of Yogg-Saron which caused the ancient druids to tear down Vordrassil manifested itself in the new sapling it turned the furbolg of Grizzlemaw into monsters filled with bloodlust. Tribal war has broken out amongst them after years of peaceful coexistence. The best of intentions didn't count for much when the result was tainted by such strong a corruption. A Timbermaw tribe furbolg Tur Ragepaw came to Northrend and together with an adventurer was instrumental in defeating the incarnation of Ursoc and freeing his spirit of taint.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Ursal the Mauler (quest), Bough of Corruption, The Vengeance of Elune, Jadefire, Sharax the Defiler, What's Happening to the Blackwood Furbolg?
+            -- zones = { "" },
+            text = [=[
+                In Teldrassil, the Gnarlpine tribe's corruption has returned, even after the cleansing of Teldrassil. Ursal the Mauler the Gnarlpine furbolg leader seems to defy death itself in his pursuit of further corrupting Teldrassil. As Teldrassil purged itself of the corruption that has perverted its growth for years, a malevolent growth has formed near the tree's edge, the source of the fel moss the Bough of Corruption that has tainted the Gnarlpine, and everything else, which would be struck down by a hero.
+
+                In Darkshore, the Blackwood furbolgs have been sickened by Jadefire satyrs of Felwood who started to introduce their poison into Darkshore, an Alliance adventurer cleansed the afflicted Blackwood of corruption and killed the satyr responsible Sharax the Defiler. With most of their tribe losing their way to madness or corruption the uncorrupted parts of the Blackwood tribe had to ally to an Alliance adventurer to help in killing the fire elementals that attacked their village, and in return Elder Brownpaw assisted Malfurion Stormrage at the Eye of the Vortex to die down the elementals' anger to save Darkshore.
+
+                In Azshara, the furbolg Blackmaw tribe who have broken rank with their Timbermaw brethren tried to make an agreement with the night elves as the Horde began to aggressively settle Azshara. But the furbolgs' efforts were sabotaged by the Horde, as one of them doned an enchanted robe to take on the appearance of a night elven ambassador, deceiving and killing Blackmaw furbolgs and so turning them against the Alliance.
+
+                In Ashenvale, the Thistlefur furbolgs that have been through corruption before were now corrupted by troll charms, most of which they've hoarded in Thistlefur Hold above their village, the charms themselves have a property to their carving that slowly corrupt those that aren't trolls. There are conflicting stories whether the Thistlefur attacked and killed the trolls and stole their charms or whether the charms were gifted to the Thistlefur by the trolls as a sign of friendship. Thistlefur furbolgs had expanded to the neighboring Ruins of Ordil'Aran, attracted by three moonstones that the Cultist of the Dark Strand had uncovered, with the killed cultists corpses littering the area in the aftermath as victims of their own curiosity. Foulweald tribe allied with the Horde when they took Silverwind Refuge from the night elves, only for their Chief Murgut to sell his own people into slavery. Krolg who was cast out by the Foulweald had an Alliance adventurer slay Murgut and for the power of modifying Dartol's Rod also had them slay Ran Bloodtooth, who was the king of all of the Ashenvale furbolg and the chieftain of the Bloodtooth tribe, the most powerful tribe which keep themselves secluded in Bloodtooth Camp, after which Ran's skull with his tainted essence was fashion upon Dartol's Rod, giving the rod power to influence furbolgs, with Dartol's Rod's power the captured furbolgs penned in Silverwind Refuge by the orcs including Krolg's brother Ota Wen were convinced to rise up and break out of their cage and attack the Horde.
+
+                In Timbermaw Hold, the Timbermaw tribe stopped being hostile to unknown members of the Alliance and Horde allowing them free passage in their tunnels. In Felwood, the Deadwood tribe remains corrupted, in order to protect the Timbermaw tribe without slaughtering every last one of the Deadwood furbolgs piles of weapons are stolen from them to stop some bloodshed. In Winterspring, the Winterfall tribe was bringing ingredients from Felwood and was brewing corrupt firewater with in a cauldron near the Frostfire Hot Springs where they purify it, to the east High Chief Winterfall was then slain in Timbermaw Post because of his corrupt behavior, and in Winterfall Village in the absence of their chieftain their greatest warrior Grolnar the Berserk rose to a position of power, Grolnar gorged on enough corrupt firewater to become a bloated and horrible beast able to kill ten lesser furbolgs, but an adventurer was able to slay him.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Grizzly Hills, Dreamgrove, spirits, Ursol, :Claws of Ursoc
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion, in the Grizzly Hills, a druid champion of the Dreamgrove fought ancestor furbolg spirits in three trials in order to gain the blessing of Ursol for the Claws of Ursoc artifact, after which the druid entered the Emerald Dream seeking the claws and blessing of the spirit of Ursoc, but Ursoc's Lair in the Dream has been corrupted by the Emerald Nightmare where satyrs were tormenting ancestor furbolg spirits and attacking the spirit of Ursoc, while the druid was able to retrieve the claws in the battle the spirit of Ursoc was claimed by Xavius.
+
+                In Val'sharah, the Grizzleweald tribe were under attack by a group of grell, and members of the Smolderhide tribe have gone into a frenzied rage from a Nightmare Totem being the source of their madness, the Smolderhide started pushing into new territory including taking over Steelclaw Vale, cutting off sleeping druids in their barrow dens which led class champions to quell them.
+
+                In the Emerald Nightmare in a twisted version of the Grizzly Hills, class champions fought Nightmare-corrupted furbolgs, from who they freed a captive Timbermaw furbolg Tur Ragepaw who had come there to purge the foulness in the area after communing with nature. Tur aided the champions in defeating Ursoc who was consumed and compelled to serve by the Nightmare.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Blackwood tribe, Blackwood Den, invasion, Frenzied Blackwood Furbolg, The Blackwood Den
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War, the home of the Blackwood tribe furbolgs Blackwood Den was attacked and taken over by the Horde during their invasion of Darkshore, both Horde and Alliance slew Frenzied Blackwood Furbolgs as the ruin wrought by the Horde drove Blackwood furbolgs mad, but the Alliance would manage to rescue three Blackwood leaders that were captured by the Horde. During the invasion Horde poachers were able to take the furbolg's Blackwood Camp.
+
+                Wildlands tribe furbolgs inhabiting the Verdant Wilds, one of the islands that became rich in azerite, became involved in the fighting over the resource.
+
+                At the time of the Battle for Darkshore, the Horde had established their outpost of Kor'gar in place of the furbolg's Blackwood Den and continued to fight the Blackwoods in the region, the furbolgs were able to reclaim their Blackwood Camp, but in unknown events furbolg Gren Tornfur became corrupted and consumed by dark magic and the other furbolgs in the camp are found dead around him.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Dragon Isles, Azure Span, Longclaw Island, Longclaw tribe, Adday
+            -- zones = { "" },
+            text = [=[
+                On the Dragon Isles, the forest-dwelling furbolg of the Azure Span are dealing with conflicts that have splintered their clans. Many have been lured with the promise of being able to bend the elements to their will. With some furbolgs being transformed into stone-like forms.
+
+                On Longclaw Island, the Longclaw tribe furbolgs came seeking shelter from the elemental corruption taking hold of the mainland.
+            ]=],
+        },
+    },
+})
+-- === END: furbolg ===
+
+-- === ENTRY: flame_scorpion ===
+-- generated: 1c8736891793
+NS.RegisterSpecies("flame_scorpion", {
+    kind = "species",
+    title = "Flame scorpion",
+    subtitle = "Species",
+    source = "Flame scorpion",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "flame scorpion" },
+    facts = {},
+    summary = [=[Flame scorpions are a type of fire-scorpid found in the Firelands.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Flame scorpids are tameable by hunters as part of the Scorpid pet family.]=],
+        },
+    },
+})
+-- === END: flame_scorpion ===
+
+-- === ENTRY: fire_hawk ===
+-- generated: cf678e80bb17
+NS.RegisterSpecies("fire_hawk", {
+    kind = "species",
+    title = "Fire hawk",
+    subtitle = "Species",
+    source = "Fire hawk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fire hawk" },
+    facts = {
+        { "Leader", "(queen)" },
+        { "Faction", "Smolderon's forces, Independent, Formerly:, Ragnaros' forces" },
+    },
+    summary = [=[
+        Fire hawks are large fiery bird-like elemental creatures native to the Firelands. They share some similarities with not only birds but also dragons on Azeroth.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Blazing Broodmother",
+        },
+        {
+            name = "Blazing Monstrosity",
+        },
+        {
+            name = "Blazing Phoenix",
+        },
+        {
+            name = "Fire Hawk",
+        },
+        {
+            name = "Fire Hawk Hatchling",
+        },
+        {
+            name = "Fire Hawk Matriarch",
+        },
+        {
+            name = "Inferno Hawk",
+        },
+        {
+            name = "Smouldering Hatchling",
+        },
+        {
+            name = "Trained Fire Hawk",
+        },
+        {
+            name = "Voracious Hatchling",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Legends state that the pureblood line may be traced back to the very creation of the Firelands. While storm crows struggle to fly in the high-density air of the Molten Front, fire hawks seem to soar with ease. Known to swim in molten lava, they can withstand high temperatures. They make their home on Fireplume Peak, where the Fire Hawk Matriarch and her eggs can be found at the top.
+
+                Fire hawks are not birds. They fly, and their wings have the appearance of feathers, but they have more in common with dragons: an affinity with fire, a solitary nature, and some indications of intelligence. However, they differ from dragons when it comes to their lifespan. Whereas dragons can live for millennia on end, fire hawks live brief lives, passing quickly from egg to full maturity in less than two days to death. Fire hawk hatchlings imprint upon the first thing they see at birth, constantly pestering the target for food. Although fire hawks reproduce by laying eggs regardless of gender, at least in the case of Alysrazor they can be created from dragons.
+
+                Since the Guardians of Hyjal began stealing Fire Hawk Eggs and taking young Fire Hawk Hatchlings to train for their own uses, their matriarch had taken offense to them. Morthis Whisperwing wondered why Ragnaros and his minions had not made attempts to rally fire hawks against the Guardians of Hyjal, but in fact some fire hawks were loyal to Ragnaros, such as Millagazor.
+            ]=],
+        },
+    },
+})
+-- === END: fire_hawk ===
+
+-- === ENTRY: fire_turtle ===
+-- generated: cb8e0abe9067
+NS.RegisterSpecies("fire_turtle", {
+    kind = "species",
+    title = "Fire turtle",
+    subtitle = "Species",
+    source = "Fire turtle",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fire turtle" },
+    facts = {},
+    summary = [=[
+        Fire turtles are fiery turtles mostly found in the Firelands. A few notable ones have also been seen outside of the plane of fire and even been worshiped by pygmies on the Lost Isles.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Terrorpene can be tamed by hunters as part of the Turtle pet family.]=],
+        },
+    },
+})
+-- === END: fire_turtle ===
+
+-- === ENTRY: frostsaber ===
+-- generated: e96f76024425
+NS.RegisterSpecies("frostsaber", {
+    kind = "species",
+    title = "Frostsaber",
+    subtitle = "Species",
+    source = "Frostsaber",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "frostsaber" },
+    facts = {},
+    summary = [=[
+        Frostsabers (or wintersabers) are sabercats native to the cold regions of northern Kalimdor. Like nightsabers, they are often used as mounts by the night elves.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Before the War of the Ancients, Tyrande Whisperwind took the frostsaber cub Ash'alah as a companion. 4,000 years ago, Tyrande rescued the frostsaber queen Shy-Rotam from ice giants, granting an eternal alliance between the night elves and the frostsabers. Rivern Frostwind continues to protect her and the frostsabers from the frostmaul giants by sending Alliance heroes against them.
+
+                Their ferocious appetite earned them the nickname "Dragon Belly" in the night elf language. Night elves raise frostsaber cubs from infancy, forging lifelong bonds of trust between rider and beast. Taming this savage breed requires patience, strength, and a large supply of fake mice and twine. The lack of spots or stripes marks the Ancient Frostsaber as a descendant of the most ancient frostsaber line. Frostsabers are very long-lived since Ash'alah is over 10,000 years old and Shy-Rotam 4,000.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Frostsabers are tameable by hunters part of the Cat pet family. While spectral frostsabers are part of the Spirit beast family.
+            ]=],
+        },
+    },
+})
+-- === END: frostsaber ===
+
+-- === ENTRY: falcon ===
+-- generated: 89e7e78b086a
+NS.RegisterSpecies("falcon", {
+    kind = "species",
+    title = "Falcon",
+    subtitle = "Species",
+    source = "Falcon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "falcon" },
+    facts = {},
+    summary = [=[
+        Falcons are raptorial birds found on Azeroth, as well as among the arakkoa of Outland. Kestrels are a type of falcon.
+
+        Falconry, the art of using a bird of prey to hunt and catch game, is popular in Kul Tiras. House Waycrest has long been known as experts in the art of falconry. Vrykul, blood elves, and tol'vir are also known to practice falconry.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Falcons are tameable by hunters as part of the Bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: falcon ===
+
+-- === ENTRY: forest_nymph ===
+-- generated: 4253c230b98e
+NS.RegisterSpecies("forest_nymph", {
+    kind = "species",
+    title = "Forest nymph",
+    subtitle = "Species",
+    source = "Forest nymph",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "forest nymph" },
+    facts = {
+        { "Environment", "Temperate forests" },
+        { "Faction", "Independent, Guardians of Hyjal, Alliance" },
+    },
+    summary = [=[
+        Forest nymphs are a race that have apparently evolved from dryads and found in warm environments, usually in forests.
+
+        The term nymph is interchangeable with dryad. Nymphs are a wilder variation.
+
+        A few forest nymphs have joined the Alliance, where they work alongside the night elves.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: taunka, Northrend, night elf, druid, Cenarion Circle, World Tree
+            -- zones = { "" },
+            text = [=[
+                4,500 years prior to the First War, shockingly vicious and bloody battles erupted between the normally peaceful forest nymphs and taunka of Northrend. When word reached the night elf druids of the Cenarion Circle, the elves conducted an expedition to find the cause of the brutal conflict. To their immense horror, they discovered that the roots of the World Tree Andrassil had reached so far into the ground that they had come into contact with the prison of the Old God Yogg-Saron. The malevolent being's energies had spread through the tree, slowly driving all lifeforms in the area to madness. As a result, the Cenarion Circle were forced to fell Andrassil, killing it in order to stop its suffering. Forever after, it would be known as "Vordrassil", or "Broken Crown".
+            ]=],
+        },
+    },
+})
+-- === END: forest_nymph ===
+
+-- === ENTRY: frost_wyrm ===
+-- generated: e8be74d05d78
+NS.RegisterSpecies("frost_wyrm", {
+    kind = "species",
+    title = "Frost wyrm",
+    subtitle = "Species",
+    source = "Frost wyrm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "frost wyrm" },
+    facts = {},
+    summary = [=[
+        Frost wyrms, also spelled as frostwyrms, are the skeletal remains of adult blue dragons killed by the Scourge. These reanimated vessels of destruction do not fear death; they dispense it.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bone Drake",
+        },
+        {
+            name = "Frost Drake",
+        },
+        {
+            name = "Frost Wyrm",
+        },
+        {
+            name = "Frost Wyrm Raptor",
+        },
+        {
+            name = "Frostbrood Destroyer",
+        },
+        {
+            name = "Frostbrood Guardian",
+        },
+        {
+            name = "Frostbrood Matriarch",
+        },
+        {
+            name = "Frostbrood Sentry",
+        },
+        {
+            name = "Frostbrood Skytalon",
+        },
+        {
+            name = "Frostbrood Slayer",
+        },
+        {
+            name = "Frostbrood Spawn",
+        },
+        {
+            name = "Frostbrood Vanquisher",
+        },
+        {
+            name = "Both",
+        },
+        {
+            name = "Reanimated Frost Wyrm",
+        },
+        {
+            name = "Weakened Reanimated Frost Wyrm",
+        },
+        {
+            name = "Reconstructed Frost Wyrm",
+        },
+        {
+            name = "Reconstructed Wyrm",
+        },
+        {
+            name = "Spire Frostwyrm",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Ner'zhul, Warcraft III: Reign of Chaos Game Manual, boneyard, Warcraft III: Reign of Chaos, Relentless Gladiator's Frost Wyrm, Frostbrood
+            -- zones = { "" },
+            text = [=[
+                In ages past, venerable dragons nearing death flew to the land of Northrend to die. To this day there are entire dragon graveyards littered with massive petrified bones and skulls. When Ner'zhul, the Lich King, took control of Northrend, he used his powerful magics to raise the ancient dragon skeletons from the dead. These skeletal dragons radiate cold power and think of nothing other than serving their dark master.
+
+                Frost wyrms have a cold-based breath weapon that can shatter entire buildings and enemies both on the ground and in the air. They are also quite fond of devouring their hapless enemies whole. Ner'zhul's vicious frost wyrms hold the frosts of Northrend within their skeletal hearts. By inhaling a great deal of air, frost wyrms can expel blasts of freezing cold so extreme, that they pull all the moisture from the air around a building and freezes it solid. The boneyard is the home of the frost wyrms. They have a crippling ability to cast their freezing breath onto enemy forces and buildings. In large numbers, frost wyrms present a truly dominating force.
+
+                Necromancy and esoteric binding rituals combine to bend them to their riders' will. The most relentless of all frost wyrms are the Frostbrood vanquishers, which are raised from the depths of Icecrown. When it is determined that a frost wyrm died a particularly gruesome death, it is dubbed a "Bloodbathed Vanquisher". Many believe that some frost wyrms were forced to fight their own kind for others' amusement during their early lives, giving them a particularly combative temperament in undeath.
+
+                In the Alterac Mountains, there was at least one frost wyrm raised by the ghoul Ichor with the Orb of Ner'zhul.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Lich King, Sindragosa's Fall, Sindragosa, Malygos, whelps, Exploring Azeroth: Northrend
+            -- zones = { "" },
+            text = [=[
+                After the Lich King awoke from his long dormancy, he journeyed to Sindragosa's Fall where he raised the ancient dragon Sindragosa, the first consort to Malygos, as a frost wyrm. His final desecration of Sindragosa was to tear the spirits of her lost whelps into undeath in front of her skeletal form, as a final affront to the great dragon, and then ordered her to lead the Frostbrood into war. The Scourge reanimated a few particularly ancient and powerful proto-dragons to become members of the Frostbrood as well.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Knights of the Ebon Blade, storm drake, Daumyr, The Bonemother, Burning Legion
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion, the Knights of the Ebon Blade killed storm drakes in order to raise them as frost wyrms, including the powerful Daumyr. These wyrms were then used against the Burning Legion at the Broken Shore. The powerful red dragon Kyranastrasz was also found and raised by the Ebon Blade.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, death knight, Danir Emberlight, green dragon, Vadekius, Life Preserver
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War, another death knight called Danir Emberlight tried resurrecting a green dragon, Vadekius.
+            ]=],
+        },
+    },
+})
+-- === END: frost_wyrm ===

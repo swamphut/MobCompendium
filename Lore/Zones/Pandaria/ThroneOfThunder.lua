@@ -3519,7 +3519,7 @@ NS.RegisterNamedMob(69834, {
 -- === END: 69834 ===
 
 -- === ENTRY: 69712 ===
--- generated: 46f3867d37ca
+-- generated: abd984558315
 NS.RegisterNamedMob(69712, {
     name = "Ji-Kun",
     subtitle = "Teroclaw",
@@ -3551,7 +3551,7 @@ NS.RegisterNamedMob(69712, {
             ]=],
         },
         {
-            title = "{{Alert|Important}}Ji-Kun's Flock",
+            title = "Ji-Kun's Flock",
             text = [=[
                 Ji-Kun's young are located throughout the roost and progress through different stages of life. After a period of incubation Young Eggs of Ji-Kun will hatch into Hatchlings. When fed by Ji-Kun, the Hatchlings then mature into Fledglings. Both Fledgling Eggs and Mature Eggs will hatch into Juveniles.
 
@@ -4003,7 +4003,7 @@ NS.RegisterNamedMob(69153, {
 -- === END: 69153 ===
 
 -- === ENTRY: 68065 ===
--- generated: f6ae176ca898
+-- generated: 59cdfc114d3c
 NS.RegisterNamedMob(68065, {
     name = "Megaera",
     subtitle = "Named Creature",
@@ -4066,7 +4066,7 @@ NS.RegisterNamedMob(68065, {
             ]=],
         },
         {
-            title = "Arcane Head{{Alert|Heroic}}",
+            title = "Arcane Head",
             text = [=[
                 - Nether Tear: Megaera's Arcane Heads use this ability when they are within the Concealing Fog. Megaera's Arcane Heads open a tear into the nether, releasing a Nether Wyrm every 1 sec. for 6 seconds.
                   - Nether Wyrm

@@ -244,12 +244,13 @@ NS.RegisterSpecies("ray", {
 -- === END: ray ===
 
 -- === ENTRY: roach ===
--- generated: b47ecacd86bf
+-- generated: f8d06517c597
 NS.RegisterSpecies("roach", {
     kind = "species",
     title = "Roach",
     subtitle = "Species",
     source = "Roach",
+    aliases = { "cockroach" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "roach" },
     creatureTypes = { "Critter" },
@@ -607,3 +608,236 @@ NS.RegisterSpecies("refti", {
     },
 })
 -- === END: refti ===
+
+-- === ENTRY: rodent ===
+-- generated: eb91800b76e5
+NS.RegisterSpecies("rodent", {
+    kind = "species",
+    title = "Rodent",
+    subtitle = "Species",
+    source = "Rodent",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "rodent" },
+    facts = {},
+    summary = [=[
+        Rodents are a large and diverse group of small or medium mammals that are characterized by their sharp front teeth that never stop growing.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Beaver",
+        },
+        {
+            name = "Timbertooth",
+        },
+        {
+            name = "Kapara",
+        },
+        {
+            name = "Lemming",
+        },
+        {
+            name = "Mawrat",
+        },
+        {
+            name = "Mouse",
+        },
+        {
+            name = "Rock mouse",
+        },
+        {
+            name = "Rat",
+        },
+        {
+            name = "Skrat",
+        },
+        {
+            name = "Squirrel",
+        },
+        {
+            name = "Ardenweald squirrel",
+        },
+        {
+            name = "Flying squirrel",
+        },
+        {
+            name = "Ground squirrel",
+        },
+        {
+            name = "Marmot",
+        },
+        {
+            name = "Prairie dog",
+        },
+        {
+            name = "Mechanical squirrel",
+        },
+        {
+            name = "Porcupine",
+        },
+        {
+            name = "Crystalspine",
+        },
+        {
+            name = "Vole",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Timbertooths, kaparas, mawrats, rock mice, rats, porcupines, and crystalspines are tameable by hunters as part of the Rodent pet family.
+            ]=],
+        },
+    },
+})
+-- === END: rodent ===
+
+-- === ENTRY: riverbeast ===
+-- generated: 62e33e4bbaab
+NS.RegisterSpecies("riverbeast", {
+    kind = "species",
+    title = "Riverbeast",
+    subtitle = "Species",
+    source = "Riverbeast",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "riverbeast" },
+    facts = {},
+    summary = [=[
+        Riverbeast refers to two different types of large, hippototamus-like animals. The first type is native to alternate Draenor and is distinguished by their rocky plates and long, club-like tails. The second type is native to Azeroth and more closely resembles real-life hippos. It is not known if the two types are related to each other.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Draenor",
+            text = [=[
+                One version of riverbeasts (also called hippopotamuses or hippos) are native to the alternate Draenor and were first introduced in the Warlords of Draenor expansion. They can be found in lakes and rivers in almost every region of Draenor except for Frostfire Ridge.
+
+                Adventurers are often misled by the seemingly docile riverbeasts. Though slow to anger, once disturbed, a charging riverbeast is a ferocious sight: 4,000 pounds of fat and muscle storming toward its target like a runaway tram. Roaming draenei alternate rangari have long been astounded by how much damage a rampaging riverbeast can take before it's brought down, and draenei children are taught to keep a wide berth of shallow waters. Riverbeasts are characterized by their rock-like skin, likely developed during the early days of Draenor's prehistory, when creatures of stone dueled for supremacy against the chaotic flora. Those looking to take a riverbeast as a trophy should take note of their durable armored flesh and tendency to charge unexpectedly.
+
+                The sapphire riverbeast's color mimics the clear blue of Draenor's river shallows, making it almost invisible to aquatic predators. Riverwallows are one of the heartiest beasts on Draenor, resulting in their increased stamina and distinctive coloring. Aggressive and territorial, the mosshide is known for hiding in river-shore scrub and ambushing unwary passersby. Special webbing that grows on the soles of the mudback's feet gives them extra traction in mud and slick terrain.
+
+                Riverbeast calves are surprisingly quick when provoked, but easily calmed with a meal of Nagrand Arrowbloom. The playful periwinkle calves enjoy scooping up a large mouthful of water and then spitting it at one another.
+            ]=],
+        },
+        {
+            title = "Azeroth",
+            text = [=[
+                Another version of riverbeasts are native to Azeroth and were first introduced in the Battle for Azeroth expansion. These riverbeasts are more reminiscent of real-life hippopotamuses, with the exception of their sharp, protruding tusks and sparse manes of hair, and can mainly be found around bodies of water in Zuldazar, Nazmir, Vol'dun, and the Ohn'aran Plains.
+
+                Riverbeasts are actually one of the most dangerous animals on Azeroth, despite their appearance. Acorrding to Amaa, riverbeasts kill more centaurs than any other animal in the Ohn'aran Plains. Also, they are inexplicably driven to eat a type of white pellet.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Riverbeasts are tameable by hunters as part of the Riverbeast pet family.]=],
+        },
+    },
+})
+-- === END: riverbeast ===
+
+-- === ENTRY: ravasaur ===
+-- generated: 5d734bd8d04b
+NS.RegisterSpecies("ravasaur", {
+    kind = "species",
+    title = "Ravasaur",
+    subtitle = "Species",
+    source = "Ravasaur",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ravasaur" },
+    facts = {},
+    summary = [=[Ravasaurs are a type of raptor found primarily in Un'Goro Crater and Zandalar.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The ones in Un'Goro are highly intelligent and volatile and have a sense of or code of conduct. Lar'korwi is the most dangerous of them. In Taur-ahe, his name means "Sharp Claw," but that does not do him justice.
+
+                The females produce an awful smell from a gland in their heads that allows males to know they are ready to breed.
+
+                The venomhide ravasaurs are extremely deadly, with poisonous blood, poisonous spit, and even poisonous skin. Attempting to mount one without first building up a resistance to their toxins will result in death only a few hours later.
+
+                Baby ravasaurs apparently grow very quickly. Larger than other raptor infants, ravasaur hatchlings grow into towering reptilian beasts capable of massive devastation. Venomhide hatchlings are vicious and must be trained from the moment they hatch.
+
+                The ravasaurs of Zandalar, also called Zandalari raptors, are more distinct from raptors than the Un'Goro breed is, with crests of feathers on their heads and tails. The ravasaurs of Zandalar have strong stomach linings and are able to eat nearly anything.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Ravasaurs are tameable by hunters as part of the Raptor pet family.]=],
+        },
+    },
+})
+-- === END: ravasaur ===
+
+-- === ENTRY: rhino ===
+-- generated: 2e2198ca3439
+NS.RegisterSpecies("rhino", {
+    kind = "species",
+    title = "Rhino",
+    subtitle = "Species",
+    source = "Rhino",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "rhino" },
+    facts = {},
+    summary = [=[
+        Rhinoceroses, more commonly known as rhinos, are large, horned beasts found in Northrend and on the Dragon Isles, as well as in Winterspring in Kalimdor. In Northrend, they inhabit the Borean Tundra, Storm Peaks, and Sholazar Basin; on the Dragon Isles, they are found in the Ohn'ahran Plains.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The rhinos of Northrend have shaggy fur, while those of the Dragon Isles are hairless. In the Borean Tundra, woolly rhino herds wander in search of food.
+
+                Sholazar Tickbirds are frequently seen perched on Shardhorn Rhino horns or flying nearby. The Stormcrest Eagles of the Storm Peaks eat rhino meat, though proto-drakes nesting near rhino grazing grounds make hunting dangerous for the birds.
+
+                The Drakkari use rhinos as mounts, as do individual riders such as Nedar, Lord of Rhinos. At one point, Toby "Mother Goose" Ironbolt captured a rhino on the Borean Tundra. The shaggy beast carries an enormous grudge after being bridled by a gnome.
+
+                Wolvar hunt the ill-tempered rhinos of Sholazar Basin for their horns, which they carve into talismans and trinkets. Rhino meat is used in cooking and can also be fed to pets, and is an ingredient in dishes including Hearty Rhino, Mighty Rhino Dogs, Rhino Dogs, Rhinolicious Wormsteak, and Small Feast.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Rhinos are tameable by hunters as part of the Clefthoof pet family.]=],
+        },
+    },
+})
+-- === END: rhino ===
+
+-- === ENTRY: reindeer ===
+-- generated: 08b58e7f40a0
+NS.RegisterSpecies("reindeer", {
+    kind = "species",
+    title = "Reindeer",
+    subtitle = "Species",
+    source = "Reindeer",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "reindeer" },
+    facts = {},
+    summary = [=[
+        Reindeer are a type of deer that appear during the Feast of Winter Veil. According to Smokywood Pastures, Greatfather Winter owns a team of eight flying reindeer that pull his magical sleigh: Mercer, Chilton, Jordan, Kaplan, Nagle, Pardo, Goodman, and Metzen. They normally live in Greatfather Winter's stables and can fly on their own, but sometimes need help getting off the ground in the form of sprinkled reindeer dust. Greatfather Winter's Little Helpers ride miniature reindeer. Reindeer are usually dressed in festive equipment with wreaths and jingling bells, and some have glowing red noses.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As NPCs",
+            text = [=[
+                - Metzen the Reindeer, one of Greatfather Winter's reindeer, who needs to be rescued from the Abominable Greench at Growless Cave during the Feast of Winter Veil.
+                - Great Reindeer, led by a Red-Nosed Reindeer, pull Greatfather Winter's Sleigh around Ironforge and Orgrimmar during the Feast of Winter Veil.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                The Dreaming Festive Reindeer is a hidden mob in Old Hillsbrad Foothills that can only be seen and tamed by hunters wearing full holiday garb during the Feast of Winter Veil. It uses the modern model with festive equipment and can spawn with or without a red nose.
+
+                Non-festive caribou (Marsh Caribou and Oil-soaked Caribou), which use the same model as Metzen the Reindeer, can be tamed in the Borean Tundra year-round.
+            ]=],
+        },
+    },
+})
+-- === END: reindeer ===

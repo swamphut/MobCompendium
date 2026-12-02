@@ -890,3 +890,89 @@ NS.RegisterSpecies("kvaldir", {
     },
 })
 -- === END: kvaldir ===
+
+-- === ENTRY: keeper_of_the_grove ===
+-- generated: bd7103ccb446
+NS.RegisterSpecies("keeper_of_the_grove", {
+    kind = "species",
+    title = "Keeper of the grove",
+    subtitle = "Species",
+    source = "Keeper of the grove",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "keeper of the grove" },
+    facts = {
+        { "Leader", "Cenarius" },
+        { "Faction", "Darnassus (Alliance), Cenarion Circle, Independent" },
+    },
+    summary = [=[
+        The enchanted keepers of the grove (or keepers of the glade) are the male offspring of the demigod Cenarius who protect the woodlands of Azeroth.
+
+        Sometimes, the keepers make use of the Emerald Dream in their duties.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Blacksouled Keepers",
+        },
+        {
+            name = "Cenarion Vindicators",
+        },
+        {
+            name = "Mirkfallon Keepers",
+        },
+        {
+            name = "Nature's Blades",
+        },
+        {
+            name = "Sons of Cenarius",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Like their dryad sisters, the keepers appear to be half night elf and half stag. They have enormous antlers and manes of leaves that flow down their backs. One of their hands is disfigured and twisted — as if it had become like the gnarled root-claw of a treant. Keepers possess many strange powers over nature and can be counted among Azeroth's best healers. Though they typically remain within the sacred groves of Ashenvale, the keepers always heed the call to arms when the greater lands of Kalimdor are threatened.
+
+                During the Battle of Mount Hyjal in the Third War, many keepers of the forest joined the army and fought against the Burning Legion. They can also be found in Val'sharah as part of the Dreamweavers or as victims of the Emerald Nightmare.
+
+                Some Shadowglen Keepers fought in the War of the Thorns, holding portals from which Risen Grovewardens came to assist the night elves against the Horde in Lor'danel.
+
+                A group of keepers lives in the Verdant Wilds. They are powerfully attuned to nature and seek to preserve the balance above all things. Remulos shared that some keepers of the grove like them are more fanatical about maintaining the balance of nature than others, attacking mortals on sight due to seeing them as a threat to nature, and apologized that he did not have the influence to keep them from acting aggressively.
+            ]=],
+        },
+        {
+            title = "Parentage",
+            text = [=[
+                Keepers of the grove are thought to be descendants of Cenarius' sons Remulos and Zaetar.
+
+                While many sources refer to the keepers as the sons of Cenarius, there is some controversy over whether Cenarius fathered a number of keepers, or just two. Keeper Celebras speaks of the "Sons of Cenarius: Remulos and Zaetar", which some interpret to mean that Cenarius had no other sons. Others do not interpret this so strictly, suggesting it could refer to the two most important sons, or the two sons relevant to the tale. A major difficulty with strictly interpreting Celebras' speech is that he describes Remulos' children as including himself and his sisters, making no mention of any other sons. It is possible that night elves may be the offspring of Cenarius as well. Dryads, keepers, and night elves are sometimes referred to as "Cenarius' favored children". Dryads and Keepers are often described as having the upper bodies of night elves.
+            ]=],
+        },
+    },
+})
+-- === END: keeper_of_the_grove ===
+
+-- === ENTRY: kthir ===
+-- generated: 2f2f4a2ae73d
+NS.RegisterSpecies("kthir", {
+    kind = "species",
+    title = "K'thir",
+    subtitle = "Species",
+    source = "K'thir",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "k'thir" },
+    facts = {
+        { "Faction", "Black Empire (Old Gods' forces), Deepwarden Followers, Nazjatar Empire, Formerly:, House Stormsong" },
+    },
+    summary = [=[
+        The k'thir are a type of faceless one, first encountered on Kul Tiras by the Alliance and Horde. Though smaller than their brethren, they are no less dangerous as they manipulate in the shadows, bending the wills of their enemies and even reality itself. Before the Fourth War, most inhabitants of Kul Tiras thought them mere legend, stories used to warn of the dangers of peering too deep into the waters with tidesage magic, but they now walk among the inhabitants of Stormsong Valley. They look human, as their true appearance only shows upon death or when they want it. Hiding among the populace, they sowed the seeds of their dark masters and took control of the docks at Port Fogtide. They forcefully corrupted humans into k'thir, while other fanatic followers of Lord Stormsong willingly went through rituals to be transformed. The followers found at the inner quarters of the Shrine of the Storm have all become k'thir, with Stormsong himself having become one as well.
+
+        The transformation can be reversed, provided one acts quickly enough to save the person.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: kthir ===

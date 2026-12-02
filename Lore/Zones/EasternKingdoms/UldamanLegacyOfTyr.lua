@@ -92,7 +92,7 @@ NS.RegisterNamedMob(184134, {
 -- === END: 184134 ===
 
 -- === ENTRY: 184018 ===
--- generated: 97adee729ed0
+-- generated: 760dd15d7beb
 NS.RegisterNamedMob(184018, {
     name = "Bromach",
     subtitle = "Trogg · Stonevault",
@@ -173,21 +173,21 @@ NS.RegisterNamedMob(184018, {
             ]=],
         },
         {
-            title = "{{alert|dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Quaking Totem causes a Tremor when it is destroyed.
                 - Thundering Slam inflicts high damage to nearby players.
             ]=],
         },
         {
-            title = "{{alert|healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Quaking Totem inflicts damage to all players with Shocking Quake as long as it is alive.
                 - Thundering Slam inflicts high damage to nearby players.
             ]=],
         },
         {
-            title = "{{alert|tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Quaking Totem causes a Tremor when it is destroyed.
                 - Call of the Deep summons many troggs that can quickly overwhelm the party.
@@ -291,7 +291,7 @@ NS.RegisterNamedMob(186420, {
 -- === END: 186420 ===
 
 -- === ENTRY: 184125 ===
--- generated: 61ced748c205
+-- generated: a7683457d5c1
 NS.RegisterNamedMob(184125, {
     name = "Chrono-Lord Deios (Uldaman: Legacy of Tyr)",
     subtitle = "Infinite dragon",
@@ -386,14 +386,14 @@ NS.RegisterNamedMob(184125, {
             ]=],
         },
         {
-            title = "{{alert|dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Eternity Zone inflicts damage and absorbs the time of players within, reducing their haste.
                 - Temporal Zone returns lost time to players within, massively increasing their haste.
             ]=],
         },
         {
-            title = "{{alert|healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Rewind Timeflow inflicts high damage to all players over its duration.
                 - Eternity Zone inflicts damage and absorbs the time of players within, reducing their haste.
@@ -401,7 +401,7 @@ NS.RegisterNamedMob(184125, {
             ]=],
         },
         {
-            title = "{{alert|tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Eternity Zone inflicts damage and absorbs the time of players within, reducing their haste.
                 - Temporal Zone returns lost time to players within, massively increasing their haste.
@@ -502,7 +502,7 @@ NS.RegisterNamedMob(184020, {
 -- === END: 184020 ===
 
 -- === ENTRY: 184422 ===
--- generated: ab40ac231d51
+-- generated: 28c398e35244
 NS.RegisterNamedMob(184422, {
     name = "Emberon",
     subtitle = "Stone golem",
@@ -594,7 +594,7 @@ NS.RegisterNamedMob(184422, {
             ]=],
         },
         {
-            title = "{{alert|dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Purging Flames continues until all Vault Keepers are disabled.
                 - While Purging Flames is in effect, Emberon is protected by a Sacred Barrier.
@@ -602,14 +602,14 @@ NS.RegisterNamedMob(184422, {
             ]=],
         },
         {
-            title = "{{alert|healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Searing Clap hits all players in front of Emberon.
                 - Vault keepers cast Seeking Flame at players while active.
             ]=],
         },
         {
-            title = "{{alert|tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Searing Clap hits all players in front of Emberon.
                 - Purging Flames continues until all Vault Keepers are disabled.
@@ -963,7 +963,7 @@ NS.RegisterNamedMob(191311, {
 -- === END: 191311 ===
 
 -- === ENTRY: 184581 ===
--- generated: 7d9143ec7384
+-- generated: bbb38cdfe1ae
 NS.RegisterNamedMob(184581, {
     name = "The Lost Dwarves (Legacy of Tyr)",
     subtitle = "Dwarf",
@@ -1048,21 +1048,21 @@ NS.RegisterNamedMob(184581, {
             ]=],
         },
         {
-            title = "{{alert|dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Heavy Arrow inflicts high damage to players in front of Baelog.
                 - Defensive Bulwark protects The Lost Dwarves within while it is in effect.
             ]=],
         },
         {
-            title = "{{alert|healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Searing Cannofire increases in rate of fire for each Lost Dwarf crewing the magic longboat.
                 - Ricocheting Shield bounces between players that are too close to each other.
             ]=],
         },
         {
-            title = "{{alert|tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Heavy Arrow inflicts high damage to players in front of Baelog.
                 - Defensive Bulwark protects The Lost Dwarves within while it is in effect.
@@ -1104,7 +1104,7 @@ NS.RegisterNamedMob(184581, {
 -- === END: 184581 ===
 
 -- === ENTRY: 184124 ===
--- generated: 8aeb64d1b2a2
+-- generated: 2b4430e9fd81
 NS.RegisterNamedMob(184124, {
     name = "Sentinel Talondras",
     subtitle = "Refti",
@@ -1186,21 +1186,21 @@ NS.RegisterNamedMob(184124, {
             ]=],
         },
         {
-            title = "{{alert|dps}} Damage Dealers",
+            title = "Damage Dealers",
             text = [=[
                 - Resonating Orb will stun any unit it comes into contact with.
                 - Inexorable can be removed by Stun effects, causing the Ancient Dynamo to become vulnerable.
             ]=],
         },
         {
-            title = "{{alert|healer}} Healers",
+            title = "Healers",
             text = [=[
                 - Crushing Stomp inflicts high damage to all players.
                 - Earthen Shards causes one player to bleed for high damage over its duration.
             ]=],
         },
         {
-            title = "{{alert|tank}} Tanks",
+            title = "Tanks",
             text = [=[
                 - Resonating Orb will stun any player or monster it comes into contact with.
                 - Inexorable can be removed by Stun effects, causing the Ancient Dynamo to become vulnerable.

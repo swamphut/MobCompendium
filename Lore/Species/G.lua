@@ -74,12 +74,13 @@ NS.RegisterSpecies("ghost", {
 -- === END: ghost ===
 
 -- === ENTRY: ghoul ===
--- generated: 6e5fde7b8bdf
+-- generated: c502533713ca
 NS.RegisterSpecies("ghoul", {
     kind = "species",
     title = "Ghoul",
     subtitle = "Species",
     source = "Ghoul",
+    aliases = { "northrend_ghoul" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "ghoul" },
     facts = {
@@ -2497,3 +2498,232 @@ NS.RegisterSpecies("geist", {
     },
 })
 -- === END: geist ===
+
+-- === ENTRY: giraffe ===
+-- generated: a080b5a9d033
+NS.RegisterSpecies("giraffe", {
+    kind = "species",
+    title = "Giraffe",
+    subtitle = "Species",
+    source = "Giraffe",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "giraffe" },
+    facts = {},
+    summary = [=[
+        Giraffes are long-necked beasts that are found in the Barrens in central Kalimdor and Sholazar Basin in western Northrend. The barbaric centaur overhunted giraffes for decades, but the tauren saved the species from extinction. Giraffe meat is tender and succulent, making it suitable for eating.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Giraffes are tameable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: giraffe ===
+
+-- === ENTRY: gnomish_copter ===
+-- generated: 18d19a26b971
+NS.RegisterSpecies("gnomish_copter", {
+    kind = "species",
+    title = "Gnomish copter",
+    subtitle = "Species",
+    source = "Gnomish copter",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gnomish copter" },
+    facts = {},
+    summary = [=[
+        Gnomish copters are small gnomish flying machines, also used by goblins, capable of carrying goods with the grappling hook attached to their base. They were first seen in Ulduar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: gnomish_copter ===
+
+-- === ENTRY: giant_turtle ===
+-- generated: 70629f471116
+NS.RegisterSpecies("giant_turtle", {
+    kind = "species",
+    title = "Giant turtle",
+    subtitle = "Species",
+    source = "Giant turtle",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "giant turtle" },
+    creatureTypes = { "Giant" },
+    facts = {},
+    summary = [=[
+        Giant turtles (also known as giant sea turtles, great sea turtles, and sea turtles) are larger versions of the average species of sea turtles and are often used as means of transportation. They can be found both in the southern and northern seas of Azeroth, as indicated by those used as submarines during the Second War and those used currently as boats by the tuskarr. Giant turtles are known to live in the Veiled Sea as well.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The giant sea turtles captured by the Stormreaver clan and used as submarines were native to the southern seas. Pacified by potent spells of control, these lumbering monstrosities were fitted with watertight canopies strapped onto the backs of their shells and were used as submersible orcish craft. By submerging under the waves, the giant turtles could steal upon unsuspecting enemy craft and report their position to the Horde fleet, as they were visible solely to towers, creatures of the air, and other submersible vessels. The daring goblins of the Steamwheedle Cartel who controlled them were dedicated to destroying enemy ships by launching hazardous, steam-driven canisters containing highly volatile liquids that could shred even the strongest of armor. A deceased giant turtle submarine of the Second War can be found on Crestfall.
+
+                Sea turtles were once commonly found frolicking around the base of Nordrassil before its destruction. Following the birth of Teldrassil, however, they were seen in ever-decreasing numbers. Some may have been fleeing the area around Teldrassil, though the reason for their decline remained uncertain. Eventually, sea turtles began washing ashore along the coast of Darkshore in alarming and ever-increasing numbers. Their remains were found both along the coastline and in the surrounding waters, including a skeletal sea turtle west of Auberdine near a sunken vessel. Some of the turtles had beached themselves and died along the coast for unknown reasons. Not all of the turtles may have reached the shoreline of their own accord. The naga used sea turtles for transportation, and multiple beached turtles were found with abandoned naga carriages attached to their shells. Their presence raised the possibility that some turtles had been driven to the shoreline rather than beaching themselves. The carriages were used both in battle and to transport supplies onto land. One such turtle may have been killed while traveling farther south, perhaps toward Ashenvale. After the turtles died, Greymist murlocs scavenged several of their carcasses and sometimes made their homes among the remains.
+
+                In Northrend, giant turtles are used as a means of transportation in the form of tuskarr turtle boats. Tuskarr steer the turtles by the use of carrots on a fishing line. On the Dragon Isles, turtle boats are also used by the tuskarr of Iskaara.
+
+                The Wandering Isle is a massive island on the back of a giant turtle, known to the pandaren as Shen-zin Su. It is inhabited by curious pandaren who left their homeland of Pandaria centuries after the Great Sundering in order to discover the other lands and races of Azeroth. The Isle has been drifting on the ocean ever since.
+            ]=],
+        },
+        {
+            title = "In Warcraft II",
+            text = [=[
+                Giant Turtles are special naval units that are invisible to all enemy units except fliers, towers, and submarines. They are used to destroy enemy sea buildings and any unescorted ships that cannot see them. They cannot attack enemy land units or buildings.
+            ]=],
+        },
+    },
+})
+-- === END: giant_turtle ===
+
+-- === ENTRY: gorloc ===
+-- generated: 034dbbda3a10
+NS.RegisterSpecies("gorloc", {
+    kind = "species",
+    title = "Gorloc",
+    subtitle = "Species",
+    source = "Gorloc",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gorloc" },
+    facts = {
+        { "Leader", "Tribal chieftains" },
+        { "Faction", "Oracles, Independent" },
+    },
+    summary = [=[
+        Gorlocs are humanoid frog-like creatures distantly related to murlocs. They live in tribes scattered all around Azeroth from Northrend and the Dragon Isles in the north, to various islands in the Great Sea, and all the way down to the Isle of Dorn in the south. They are generally a primitive and hostile race, with the exception of the tribes that live in Sholazar Basin, known collectively as the Oracles, who are more intelligent due to the effect of the titan structures found in the region.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Burblegobble's tribe",
+            leader = "Chieftain Burblegobble",
+            location = "Flood Plains, Borean Tundra",
+            zones = { "Flood Plains", "Borean Tundra" },
+            requireName = true,
+        },
+        {
+            name = "Gurgleboggle's tribe",
+            leader = "Chieftain Gurgleboggle",
+            location = "Flood Plains, Borean Tundra",
+            zones = { "Flood Plains", "Borean Tundra" },
+            requireName = true,
+        },
+        {
+            name = "Mistwhisper tribe",
+            leader = "Mistcaller Soo-gan",
+            location = "Mistwhisper Refuge, Sholazar Basin",
+            zones = { "Mistwhisper Refuge", "Sholazar Basin" },
+            requireName = true,
+        },
+        {
+            name = "Mosswalker tribe",
+            leader = "Unknown",
+            location = "Formerly Mosswalker Village, Sholazar Basin",
+            zones = { "Mosswalker Village", "Sholazar Basin" },
+            requireName = true,
+        },
+        {
+            name = "Rainspeaker tribe",
+            leader = "High-Oracle Soo-say",
+            location = "Rainspeaker Canopy, Sholazar Basin",
+            zones = { "Rainspeaker Canopy", "Sholazar Basin" },
+            requireName = true,
+        },
+        {
+            name = "Sparktouched tribe",
+            leader = "Lightningcaller Soo-met",
+            location = "Sparktouched Haven, Sholazar Basin",
+            zones = { "Sparktouched Haven", "Sholazar Basin" },
+            requireName = true,
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                Gorlocs live in primitive, shamanistic societies. They are divided into tribes, led by chieftains who are usually powerful shamans. They live in little elevated houses, open-sided to encourage cool breezes and thatched with leaves to keep off the rain. Their villages are usually built near the coastline or some body of water. Gorlocs will often raid and steal supplies and whatever else they can get their hands on from other nearby settlements. Gorloc diet includes bugs and fish, such as Fatty Bluefins, among other things. They prepare their foods with noxious spices that would sicken any other creature.
+
+                Excluding the Oracles, gorlocs are generally hostile to outsiders; they are even known to go to war against other gorloc tribes, such as in the case of the Soggymaw and Windyfin. However, there are rare cases, such as that of the earthen Hagenbran where gorlocs have come together with an outsider for mutual benefit. They had trained crabs together to catch fish, dig up oysters, and even drag back a lobster every now and again. The gorlocs were keeping the meat, and Hagenbran was taking the shells and bones for other uses. They got along just fine, though the gorlocs would sometimes revert back to their feral ways.
+
+                Oracles
+
+                The Oracles, despite their more advanced intellect, still retain a very similar social system. Grunt work is done by the warriors, but their cultural leaders are nearly always great shamanic practitioners. They worship the titan watchers and the artifacts that granted them intelligence, though they don't really have an understanding of what they are guarding. These magical artifacts protect Sholazar Basin from both ill weather and foul creatures like the Scourge. The Oracles call these artifacts the "Great Stones" and believe the titan watchers, or the "Great Ones," as they call them, created the gorlocs. The Oracles use crystals, from the pillars in the basin, to power the shrines. If the wrong crystals are used, the shrines go haywire, creating chaotic weather effects. The Oracles also build wind chimes tipped with crystal fragments that they hang from their trees. They will often go out looking for "shiny treasures," which they use as offerings to the Great Stones. Some of the gorlocs in Sholazar Basin, such as Oracle Soo-rahm, also worship the ancient rhino spirit Nozronn.
+
+                Oracle leaders have the word "Soo" in their name, which appears to be an honorary title. They call the wolvar "puppy-men" and are in turn referred to as "big-tongues" by the wolvar. People from other races, meanwhile, are usually referred to as "dryskins".
+
+                The Oracles are also fond of animal parts. Twisted claws from the goretalon rocs are among their favorites. The gorlocs have a saying that the more gnarled a roc's talon, the more power it holds. Furthermore, the rare albino tickbird is revered amongst the Oracles. It is seen as a sign of heavy rainstorms, good grub harvests, and hibernating wolvar.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Oracles, murloc, Curious Oracle Hatchling, Brann Bronzebeard, frog, Wild God
+            -- zones = { "" },
+            text = [=[
+                Gorlocs are distant cousins to murlocs. Though according to Brann Bronzebeard they are the progenitors of murlocs. Furthermore, he has theorized that the gorlocs themselves might have been created by a frog Wild God. The gorlocs who inhabit the Borean Tundra, the Dragon Isles, or the Isle of Dorn act similar to murlocs: hostile and primitive. Those that inhabit Sholazar Basin, also known as the Oracles, have become more intelligent due to the effect of the titan structures in the basin. The Oracles are the sworn enemies of the Frenzyheart Tribe of wolvar that also inhabit Sholazar Basin. According to the gorlocs, they were there long before the wolvar came. The Oracles have tried to be nice and make peace with the Frenzyheart but to no avail.
+
+                In the Borean Tundra, the taunka tell the legends of Stormhoof and his battle with the North Wind on his journey to acquire the Horn of Elemental Fury. According to the legend, Stormhoof eventually succumbed to the North Wind, and the elemental broke the horn into two pieces, encased them in shiny baubles, and gave them to two powerful gorloc chieftains as tokens of their authority. As they were instructed by the North Wind, the gorloc chieftains passed down these precious relics to their sons and grandsons. To this day, the horn's pieces remain with Chieftain Burblegobble and Chieftain Gurgleboggle.
+
+                At some point, the Drakkari trolls experimented on gorlocs seeking to weaponize them. After multiple failed attempts, these gorlocs were sealed away in Gundrak. When the Scourge invaded Zul'Drak, Eck the Ferocious and his minions took the opportunity to liberate themselves.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Sholazar Basin, war against the Lich King, Mistwhisper tribe, Zepik the Gorloc Hunter, wolvar, Frenzyheart Tribe
+            -- zones = { "" },
+            text = [=[
+                During the war against the Lich King, the Mistwhisper tribe of gorlocs, part of the Oracles, came under attack by Zepik the Gorloc Hunter, a wolvar of the Frenzyheart Tribe, and adventurers that had been accompanying him. Zepik had adventurers smash the skyreach crystal clusters in front of the Mistwhisper "weather shrine," causing it to run amok and create a thunderstorm to rain destruction upon the gorlocs. They also slew many Mistwhisper gorlocs while they were at it.
+
+                Later, the Rainspeaker tribe came in contact with adventurers after they rescued an injured gorloc, causing the wolvar to turn on them, seeing the act as treason. The grateful gorloc, on the other hand, offered to bring adventurers back to Rainspeaker Canopy, where they met with High-Oracle Soo-say, the leader of the Rainspeaker tribe and the Oracles. To prove themselves, Soo-say tasked adventurers with slaying Venomtip and a group of Emperor Cobras nearby, which kept trying to eat their hatchlings. Adventurers were accompanied by Lafoo, who requested their aid in collecting offerings for the Great Rain Stone. Afterwards, the High-Oracle had the idea to send the adventurers to the Frenzyheart with an offering of peace, hoping the wolvar would listen to the adventurers due to their past friendly relations. However, the wolvar were not interested in peace and threw the adventurers out.
+
+                When Mistwhisper Refuge was once again attacked by the Frenzyheart tribe, Soo-say sent Jaloot and adventurers to Mistcaller Soo-gan and asked them to do whatever Soo-gan asked of them. Soo-gan directed them to slay the invading wolvar and the one leading them, Warlord Tartek who had stolen the Mistwhisper treasure from the Great Mist Stone. Adventurers were to retrieve the treasure and return back to the shrine.
+
+                When adventurers returned to Soo-say after having helped the Mistwhisper tribe, the High-Oracle told them to go with Moodle and check on the Mosswalker tribe, from whom they hadn't heard in a while. Near Mosswalker Village, they met with Moodle, who, unlike other gorlocs, had been out into the world a bit and had learned the adventurers' language and was not easily duped. Moodle knew that the Mosswalkers were dead before they arrived, though they didn't know that it had been because of the Scourge. The Scourge aren't allowed to enter Sholazar Basin normally, but the destruction of the Lifeblood Pillar had changed that. The five pillars scattered around Sholazar are the main reason for the weather in the region and seclusion from the undead. Not long ago, there was a great explosion, and the Lifeblood Pillar fell. The weather changed for the Mosswalkers almost immediately; it began to snow, something they had never seen. The Mosswalkers were able to stop the snow by bringing more lifeblood crystals to the Great Moss Stone for a while. Moodle hoped that by doing the same thing, it could help ward off the undead. They also asked adventurers to rescue any Mosswalker survivors they could find. Finally, adventurers were sent to deal with the leader of the undead there, Artruis the Heartless inside the Sundered Shard, while Moodle placed the shards gathered and brought news back to Soo-say. After defeating the lich, adventurers could choose to rescue Jaloot or Zepik the Gorloc Hunter. If Jaloot was chosen, they could go back to Rainspeaker Canopy and report what happened to the High-Oracle.
+
+                Later, adventurers were sent by Oracle Soo-dow to help the Sparktouched tribe in Sparktouched Haven, who were locked in battle against the Frenzyheart of Kartak's Hold. There, on different occasions, adventurers were instructed to retrieve the crystal defenses and use them to kill the nearby Frenzyheart wolvar. They had to obtain a tainted crystal from the wolvar, bring it to the Great Lightening Stone to call Soo-holu, and with the latter's shared powers, they killed the nearby wolvar. Finally, they had to charge a dormant polished crystal at the exposed Lifeblood Pillar, then travel to Sparktouched Haven and use the power the crystal bestows to slaughter the wolvar. On each occasion they reported their results to Lightningcaller Soo-met.
+
+                Meanwhile, Oracle Soo-nee enlisted adventurers to complete a few quests that were more musical in nature. They were to play the Cleansing Chime at Bittertide Lake, Wintergrasp River, and River's Heart and slay the evil spirits that plagued the waters there. Go to the Stormwright's Shelf, northwest of the Maker's Perch, and play the Horn of Fecundity near piles of Soaked Fertile Dirt. Use the Didgeridoo of Contemplation at the top of the Glimmering Pillar, the Suntouched Pillar, the Mosslight Pillar, and the Skyreach Pillar. And use the Drums of the Tempest at the Stormwright's Shelf to help Haiphoon, the Great Tempest, devour Storm Revenants and Aqueous Spirits.
+
+                Oracle Soo-rahm, found near the Bones of Nozronn, helped adventurers who sought to hunt the rhino patriarch Farunn. Soo-rahm made a special incense from cobra fangs collected by adventurers, which allowed them to speak with the spirit of Nozronn, an ancient rhino apparently worshipped by some of the gorlocs in Sholazar, including Soo-rahm, who kept a shrine in his honor. Nozronn, who was displeased with Farunn, told adventurers where they could find him.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Waking Shores, war against the Primalists, Soggymaw, Windyfin, Restless Wetlands, Forensic Ecology
+            -- zones = { "" },
+            text = [=[
+                In the Waking Shores, at the time of the war against the Primalists, the Soggymaw and Windyfin tribes of gorlocs found in the Restless Wetlands were locked into an elemental war with each other. Their elemental bickering was spilling out over the wetlands, causing water and wind elementals to rampage in the area. The gorlocs were using water-infused and wind-infused magic shells in their magic. When ecologists Tharu and Iskha learned of the situation, they asked adventurers to take the magic shells from the gorlocs and slay their leaders Sogglmoggl and Whirglgurgl, hoping that without anyone to rally the other gorlocs around, the fighting would dissipate and no longer threaten the wetlands.
+
+                Elsewhere in the Waking Shores, the Cliffdrip gorlocs in the Cliffdrip Camp were nurturing aggression in their crab pets, leading the crabs to an early demise. Crabtender Kad'irsza had led the crabs to the area after their previous habitat was ransacked by the Primalists, thinking they would be safe there, only for the gorlocs to invade. In order to save the crabs, Kad'irsza asked adventurers to defeat some of the gorlocs so the crabs could escape. While Ru'kroszk, a drakonid who was also trying to help Kad'irsza, instructed adventurers to take out Gurblbrblr the Invader the leader of the gorlocs who had been instructing them to take crabs prisoner. Some time later, adventurers returned to Cliffdrip Camp at the request of Naleidea Rivergleam, who asked them to recover items the gorlocs had stolen.
+
+                When gorlocs from the Mudfin tribe in the Ohn'ahran Plains stole from Farrier Roscha, adventurers were sent to retrieve the supplies and find Khasar, a Shikaar huntsman who went after them by himself. The gorlocs had captured Khasar and forced his bakar hunting companion, Baba, into a cave on the eastern side of Mudfin Village. They had also captured other bakars from the camp, which Khasar asked adventurers to rescue as well. The Mudfin shamans in the village were particularly vicious and were playing recklessly with storm magic, an act that the Maruuk centaurs find sacrilegious. The Mudfin gorlocs were once simple creatures. The nearby centaurs considered them pests but never raiders, thieves, or dog-eaters. It was their leader, Chief Grrlgllmesh, who led them away from their nature. Under him, they became strong enough to rise up against a mighty civilization like the Maruuk. Thus, in order to end the threat the Mudfin posed, Khasar requested adventurers to kill Grrlgllmesh.
+
+                The Mudfin were later attacked by another centaur, Ranger Bolor, whose bakar companion had been killed by the gorlocs, and Hadwin a paladin, who, having heard her story, accompanied Bolor to bring justice to the gorlocs. Bolor wanted to kill every gorloc in the camp, but Hadwin insisted they would only fight the gorloc chieftain and those gorlocs that stood in their way.
+
+                In Szar Skeleth, Reclaimer Makko, a magic-using dracthyr from the Sundered Flame, had found the stone of Insight and was using it to control gorlocs. The misuse of the stone drove Makko mad, and they started building an army of gorlocs. As the army grew, the gorlocs were bringing Makko treasures to "honor their majesty." Makko sought to depose Sarkareth and lead the Sundered Flame themselves using their gorloc army, but they were stopped by adventurers sent by the Dragonscale Expedition.
+
+                In the Azure Span, a group of Dragonscale Expedition researchers were swarmed by the Brinetooth gorlocs living in the Gorloc Shore. The Brinetooth pilfered parts from their equipment, causing the group to shut down the geological survey they were planning to do. When adventurers came to the researchers' aid, they were beseeched to recover the missing parts from the gorlocs, thin out their numbers, gather salt crystal flakes from the larger gorlocs and collect some saliva samples for further testing.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: war in Khaz Algar, Pearlfin tribe, Isle of Dorn, earthen, Glimmering Shore, Aggartha
+            -- zones = { "" },
+            text = [=[
+                While the war in Khaz Algar was going on, gorloc raiders from the Pearlfin tribe on the Isle of Dorn had been slaughtering earthen farmers in the Glimmering Shore and stealing their pearls. The farmers sought out Aggartha, a former Peacekeeper commander who had left Dornogal to protect the people outside its walls. Aggartha couldn't battle an entire tribe of gorlocs on her own, especially one as organized as the Pearlfin, so she enlisted adventurers to help her out by recruiting other earthen nearby, while she trained the farmers in combat. By the time adventurers arrived with help, most of the farmers were already in the field defending their positions against the gorlocs. Aggartha ordered them to distribute weapons to the farmers and retrieve the pearls the gorlocs had been pilfering at every opportunity. The Pearlfin, meanwhile, were bolstering their forces with summoned elementals, which is how they had been able to overrun the farmers so easily in the first place.
+
+                Aggartha later sent adventurers to eliminate the powerful gorloc shamans Burgle-gurgle, Purgle-lurgle, and Murgle-whurgle, who were summoning these elementals, hoping that would end the threat the gorlocs posed to the farmers. While adventurers were carrying out this task, the Pearlfin attempted to flank the earthen. With no one available, Aggartha split off alone to intercept them. Though vastly outnumbered, Aggartha held the line and defeated her foes. But her injuries were too grave, and she succumbed to her wounds. The Pearlfin were ultimately beaten back, for the time being, and the pearl farmers, having realized the tribe was a greater danger than they had thought, vowed to uphold Aggartha's legacy by defending themselves using what she had taught them.
+
+                In the Three Shields region of the isle, meanwhile, the Shimmerfin gorlocs were digging up still-functioning titan artifacts and using the heat they were emitting to warm their fins. When a small Algari Expedition team led by Rannan Korren seeking to research the artifacts discovered what the gorlocs were doing, he asked adventurers to deal with them so they could study in safety. Adventurers were also asked to slay Gramwharl, a huge gorloc that had killed others of its kind to obtain one of the artifacts and who might have posed a danger to the researchers.
+            ]=],
+        },
+    },
+})
+-- === END: gorloc ===

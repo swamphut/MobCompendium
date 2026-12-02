@@ -1259,3 +1259,375 @@ NS.RegisterSpecies("ottuk", {
     },
 })
 -- === END: ottuk ===
+
+-- === ENTRY: obsidian_destroyer ===
+-- generated: c3053c3c9d94
+NS.RegisterSpecies("obsidian_destroyer", {
+    kind = "species",
+    title = "Obsidian destroyer",
+    subtitle = "Species",
+    source = "Obsidian destroyer",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "obsidian destroyer" },
+    creatureTypes = { "Beast" },
+    facts = {
+        { "Leader", "The Lich King, C'Thun" },
+        { "Faction", "Scourge, Qiraji, Black Empire" },
+    },
+    summary = [=[Obsidian destroyers are enslaved titan-forged tol'vir who are made out of obsidian.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Origin",
+            text = [=[
+                The entities known as obsidian destroyers are actually enslaved stone tol'vir. The tol'vir were created to maintain titan lore repositories and titan machinery surrounding the titan cities of Ulduar and Uldum. Not long after the troll empires divided the insectoid kingdom of the aqir, the aqir that traveled north discovered and overthrew the tol'vir dwelling in a titan facility in Northrend. These aqir would eventually become the race we know as the nerubians today, having adapted the tol'vir's architecture for their own purposes. Similarly, the aqir that traveled south ransacked and overthrew a titan research station near Uldum, renaming themselves the qiraji and calling their new home Ahn'Qiraj.
+            ]=],
+        },
+        {
+            title = "The obsidian destroyers of Azjol-Nerub",
+            text = [=[
+                The Scourge eventually consumed the nerubian empire and threw its few remaining tol'vir slaves into the front lines. Now known as obsidian statues, the tol'vir were often used as figureheads at the forefront of many undead armies after the Third War, inspiring awe and fear in the enemy ranks. Obsidian Statues, however, were also able to break free of the obsidian stone that held them and fly into battle, swallowing magic to feed their insatiable hunger as they moved between battles and rained destruction down upon their foes. Although many of the few remaining tol'vir slaves died in the front lines, it's possible that more tol'vir still exist deep within the remnants of Azjol-Nerub.
+            ]=],
+        },
+        {
+            title = "The obsidian destroyers of Ahn'Qiraj",
+            text = [=[
+                The combined forces of the night elves had proven themselves a formidable enemy to the qiraji, but during the War of the Shifting Sands it was the bronze dragonflight that first taught the insect race the meaning of fear. As the dragons slaughtered wave after wave of silithid, losing few of their own in the process, the Twin Emperors realized their forces were ill-equipped to deal with such powerful creatures of magic. To combat this shortcoming, Emperor Vek'lor focused his efforts on designing a mechanism capable of fighting the ancient wyrms. These preliminary efforts, however, were wrought with failure. Aided by whisperings from his ancient master, Vek'lor pressed on and developed a new kind of construct. Though pleased with his progress, even the qiraji emperor could not guess what dark purpose lay in store for the machines. To Vek'lor's surprise, his inert creations were quickly imbued with limited sapience by his shadowy overseer, as well as a mysterious power — the ability to drain the magical energies of living creatures. In addition, these energies could be stored and then released in a tremendous burst of incendiary mana, making Vek'lor's latest creations among the deadliest in the qiraji arsenal. The first destroyers proved extremely effective; the dragons were not accustomed to fighting enemies that were capable of retaliating from a distance, and they never found an effective way to counter the mana-draining powers of these obsidian statues. And so Anachronos, child of Nozdormu, sought the aid of the remaining dragonflights and history tells us that the qiraji were sealed behind the Scarab Wall shortly thereafter. Those dragons who survived the war still dread the return of these magic-stealing monstrosities.
+
+                Though the wall prevented the qiraji from venturing out, the insect empire refused to remain idle. In preparation for their reemergence in the world, the shadowy master of Ahn'Qiraj commanded Emperor Vek'lor to create a new obsidian statue superior to all other Destroyers. Emperor Vek'lor named the finished construct Moam, and observed as the dark master infused it with life. He was pleased and surprised to find that the improved Obsidian Destroyer was far more versatile than its earlier counterparts.
+            ]=],
+        },
+        {
+            title = "The obsidian destroyers of the Black Empire",
+            text = [=[
+                After N'Zoth was freed from his prison, the aqir awoke in the deserts of southern Kalimdor. Aqiri prophets began constructing new obsidian destroyers and awakening and corrupting dormant ones to help their forces' efforts to merge Ny'alotha with Azeroth, thus bringing back the Black Empire.
+            ]=],
+        },
+    },
+})
+-- === END: obsidian_destroyer ===
+
+-- === ENTRY: old_god ===
+-- generated: 5ff0741f2c84
+NS.RegisterSpecies("old_god", {
+    kind = "species",
+    title = "Old God",
+    subtitle = "Species",
+    source = "Old God",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "old god" },
+    facts = {
+        { "Faction", "Old Gods' forces, Black Empire, Void lords, Independent" },
+    },
+    summary = [=[
+        Old Gods (also known as Shath'Yar in their own language, as well as various other names) are parasitic, eldritch horrors created by the void lords in order to find and corrupt slumbering titan Worldsouls. These immense mountains of flesh, physical manifestations of the Void, grow like cancers within the worlds of the Great Dark Beyond.
+
+        Four Old Gods — Y'Shaarj, C'Thun, Yogg-Saron, and N'Zoth — ruled the planet of Azeroth during its primordial age, forming what would become known as the Black Empire. When the titans arrived, they sent their armies, the titan-forged, to shatter the Old Gods' citadels and crumble their empire. Y'Shaarj, however, proved much too strong for the titan-forged to defeat, which prompted the Highfather of the Pantheon, Aman'Thul, to reach down his arm and tear Y'Shaarj apart. This created a giant gaping wound in the planet's crust from which the arcane lifeblood of Azeroth, the nascent titan, was hemorrhaging.
+
+        Realizing that the Old Gods had embedded themselves too deep in the world's surface to be removed without destroying Azeroth itself, they instead decided to have the Old Gods imprisoned deep below the surface of the world to contain their evil forever. The Pantheon of Order, in an attempt to study the eldritch monstrosities and find a solution to their existence, inadvertently created a fifth Old God, G'huun. It was subsequently sealed within the research facility of Uldir, located in modern-day Zandalar.
+
+        Though incapacitated and, until recently, forgotten, the Old Gods still to this day influence the very people and events of Azeroth. Along with the Burning Legion, they were one of the most powerful and reoccurring threats found in the Warcraft series of games and books, especially during the Cataclysm where they attempted to bring about the end of the world, the Hour of Twilight, and during the Fourth War, with the resurrection of the Black Empire in Ny'alotha, in an attempt to rewrite reality where Azeroth is corrupted and dominated by the Old Gods.
+
+        Following the defeat of N'Zoth and the destruction of Ny'alotha with the Heart of Azeroth, Magni Bronzebeard declared that Azeroth was made free of the grasp of the Old Gods. They were later confirmed all dead by Xal'atath. Nevertheless, their dark influence lingers like a blight in places where they once held power, such as Yogg-Saron's whispers, which can still be heard across Northrend.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Comparative strength",
+            text = [=[
+                - Based on ancient tales, Krasus incorrectly believed that should the Old Gods open the gates of their prison, even the titan Sargeras would find himself pleading for the peace of death. Krasus further thought that the Aspects were the most powerful creatures on all the mortal plane, so all five of the Aspects combined would represent a force capable of defeating the elder beings.
+                - However, Sargeras and Aman'Thul both demonstrated the ability to kill Old Gods with ease, mostly by taking advantage of their significant size difference. Sargeras killed numerous Old Gods simultaneously with a single stroke of his sword, destroying a nameless Worldsoul infested with Old Gods. Aman'Thul killed the most powerful of the Old Gods on Azeroth, Y'Shaarj, by tearing him from the surface of the planet. In doing so, he inadvertently wounded the sleeping Worldsoul due to how deeply Y'Shaarj had burrowed into the planet's crust. Though the titans could have easily destroyed the rest of the Old Gods in a similar fashion, it was avoided so as not to damage Azeroth any further.
+                - On the other hand, the Old Gods of Azeroth don't seem particularly concerned with the Legion or Sargeras, and Star Augur Etraeus considers these 'avatars of non-existence' to be the 'true horror of our reality'.
+            ]=],
+        },
+        {
+            title = "Powers",
+            text = [=[
+                One of the Old Gods' most notable abilities is their psychic power, being able to mentally twist the thoughts of most beings and take full control of them. Entire armies of titan-forged would turn against themselves under the influence of the Old Gods, and even the weakest of the Old Gods was able to completely corrupt one of the strongest of the Keepers. Even confined, their mental abilities can reach out to nearly anything around them in the form of dark whispers.
+
+                Old Gods also have immense power over Void and twilight magic and can spread a seeping miasma from their bodies. Their corruption is strong enough to transform a pure Worldsoul into a twisted abomination. They are so confident in their corruption that Xal'atath stated all things could be corrupted, and are willing to wait millennia for it to bear fruit, showing incredible patience. Only awakened titans are known to be able to fully resist the corruption of the Old Gods. Organic matter seeping from the Old Gods' blighted forms gives birth to hideous minions, such as the n'raqi and aqir, who serve their masters with fanatical loyalty.
+
+                They've also proven tricky to deal with on a permanent basis, particularly if they've already begun to burrow into a planet with a Worldsoul. Y'Shaarj has demonstrated that even killing an Old God is not necessarily an end to their evil, as even a single fragment of it became a curse on Pandaria for millennia. The Old God that attacked Fyzandi also illustrates this principle, as even after its death, the wasteland where it had dwelt remained, and the lingering power of the Void was sufficient enough to drive those who entered the wasteland to madness.
+            ]=],
+        },
+        {
+            title = "Whispers",
+            text = [=[
+                Since the dawn of life on Azeroth, the Old Gods have been whispering to the subconsciousness of beings at the surface, subverting their thoughts and feelings, and sometimes driving them to great malice, complete insanity, or both. The old whisperings urge one to do dark, terrible things. They are subtle whispers that eventually become indistinguishable from one's own thoughts.
+
+                The most notorious and tragic victim of the Old Gods' whispers is Neltharion the Earth-Warder, the once-mighty Dragon Aspect who had been empowered by the titan Khaz'goroth with dominion over the deep places of the world. Yet, not even Neltharion's great wisdom and power proved capable of breaking the grip the old whisperings had on his mind, causing the Earth-Warder to eventually lose all his sanity. Neltharion renamed himself Deathwing, seeking the genocide of all non-draconic life, the enslavement of the other dragonflights, and the release of his masters.
+
+                The night elves Malfurion Stormrage and Varo'then momentarily heard the whisperings when they held the Demon Soul in their grasp. Malfurion has since stated that "Ysera's noble brood had fallen victim to the old whisperings", as well. This was a reference to the Emerald Nightmare. The highborne Queen Azshara too heard the whispers moments before what would have been her death during the Great Sundering. She accepted the Three's offer: Azshara and her Highborne would be saved, but they would become servants of the Old Gods. They were subsequently transformed into the monstrous naga.
+
+                The most striking historic account of the old whisperings, however, is found in the myths of the tauren tribes. According to them, their goddess, the Earth Mother, heard the whispers of the "Old Ones" in the time before time but was unswayed by them. She created the world and the elements so she could give birth to her children, An'she and Mu'sha, in a place safe from the Old Ones' corruption, and for a time the elements kept the darkness of the depths at bay. However, after the creation of the tauren and while the Earth Mother slept, the Old Ones stretched their influence across the land and whispered to the tauren, teaching them of hatred, greed, sorrow, and war. A number of the tauren were swayed by the whispers and began unleashing the elements on each other, while others "lost their light" after the darkness invaded their minds and took from them their very selves. The Earth Mother ultimately sacrificed herself, embracing the land and giving all of herself, in order to keep her creations safe from the corrupting shadows, while An'she and Mu'sha took up a place in the skies where they could chase away any traces of shadow their mother could not hold. Ysera acknowledged that the beings the tauren stories speak of were the Old Gods, and that their whispers penetrate even into the Emerald Dream.
+
+                All the Old Gods encountered by adventurers to date have whispered to them throughout the fights, trying to convince the heroes of Azeroth to turn on their allies and give in to loneliness and despair. For all the mystical and military might the Old Gods command, it is perhaps these whispers, and their penchant for manipulation, that are their greatest ability.
+            ]=],
+        },
+        {
+            title = "The Hour of Twilight",
+            text = [=[
+                An ancient prophecy speaks of the Hour of Twilight, the final days of the world and if the Old Gods that were chained long ago had their way set in motion, this chain of events would enact their final vision to remake the world in their image.
+
+                This, however, may be one variation of the prophecy, as the Pale orcs of Draenor had also heard of an Hour of Twilight, one whispered to them by the Void lords themselves, stating that the Hour of Twilight is when the Void will consume all existence.
+            ]=],
+        },
+        {
+            title = "Other names",
+            text = [=[
+                The Old Gods have been called various different names by different individuals and organizations.
+
+                - Old-Gods
+                - Gods Below
+                - old lords of the earth
+                - Those Who Sleep
+                - Old Ones
+                - Gods of shadow
+                - Lords of twilight
+                - Elder Gods
+                - elder beings
+                - dark elders
+                - dread elders
+            ]=],
+        },
+        {
+            title = "Mortal worship",
+            text = [=[
+                The Old Gods' crazed worshipers seem to spring from all of the world's cultures and peoples. The Old Gods are asleep and imprisoned deep beneath the earth, yet their power is so vast that their maddening, destructive taint seeps out from their prisons and appears to tear away at the sanity of some of Azeroth's inhabitants. To what extent sentient beings can fall under the influence of the Old Gods in this manner is not well understood, but those who hear the Old Whisperings most clearly have joined together in a coalition that is known as the Twilight's Hammer.
+
+                Most of these followers and cultists have lost every ounce of their sanity and have become completely unpredictable and malevolent, or were forever changed, for example into faceless ones or elemental ascendants. Through the leadership of the ogre-mage Cho'gall, a powerful champion of the Old God C'Thun, the Twilight's Hammer became the focal point for mortal worship of the Old Gods. After weeks attuning himself to the Old Gods, Cho'gall branded the Twilight's Hammer's prophecies onto the skin of Pale orcs. He then cut off their flesh to form pages, making a book that codified teachings of the Void: the Twilight Canticle. The book would become a source of power and motivation for the followers of the Old Gods for decades.
+
+                The largest concentrations of the Twilight's Hammer, however, were located at Grim Batol and the Bastion of Twilight, within a region of the Eastern Kingdoms that is now referred to as the Twilight Highlands. The mantid, a race cousin to the qiraji and nerubians, still worship Y'Shaarj, an Old God killed by the Pantheon in ancient times. Large groups of the Twilight's Hammer have been observed to settle at or near sites where they believe the Old Gods or their minions are sealed away; many await C'Thun's awakening in Silithus, while others appear to serve Ragnaros in the Blackrock Depths alongside the Dark Iron dwarves.
+
+                The Lorgalis Manuscript is a book about worship of the Old Gods.
+            ]=],
+        },
+        {
+            title = "Quotes",
+            text = [=[See also: Whispers of C'Thun, Whispers of Yogg-Saron and Whispers of Y'Shaarj]=],
+        },
+        {
+            title = "Whispers to Neltharion",
+            text = [=[
+                - "The night elves will destroy the world..."
+                - "The Well is out of control..."
+                - "No one can be trusted... they want your secrets, your power..."
+                - "Malygos would take what is yours..."
+                - "Alexstrasza seeks dominion over you..."
+                - "They are no better than the demons..."
+                - "They must be dealt with like the demons..."
+            ]=],
+        },
+        {
+            title = "Whispers to Azshara",
+            text = [=[
+                - "There is a way... there is a way..."
+                - "You will become more than you ever were... more than you ever were..."
+                - "We can help... we can help..."
+                - "You will be more than you have ever been... and when the time comes, for what we grant you... you will serve us well..."
+            ]=],
+        },
+        {
+            title = "Ryun'eh",
+            text = [=[
+                Ryun'eh may be a Old God related creature. The former member of the Twilight Hammer, Theldurin the Lost, spoke of "a doom approaching" he was afraid of. He also said he "cannot utter their names or they may hear" him, though he mentioned one name - "Ryun'eh". He then asked to get the tablet of Ryun'eh, which was hidden in Uldaman, in an ancient chest crafted before the works of any dwarf. Like C'Thun and Yogg-Saron, this name appears to be based on the works of H. P. Lovecraft (a city R'lyeh).
+            ]=],
+        },
+        {
+            title = "Mosh'Ogg Bounty",
+            text = [=[
+                The artifact found within the Opened Mosh'Ogg Bounty is said to be some sort of piece of an unknown old god. It bears close resemblance to saronite, but lacks several key characteristics.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                The names and overall nature of the Old Gods are an homage to the various group of deities from the Cthulhu Mythos in the works of H.P. Lovecraft (first stage), Brian Lumley (third stage), and the Call of Cthulhu RPG. C'Thun and Yogg-Saron are named after Cthulhu and the Outer God Yog-Sothoth. N'Zoth's name is most likely derived from Zoth-Ommog of H.P. Lovecraft's shared Cthulhu Mythos. Furthermore, the story which concerns the titans' imprisoning of the Old Gods is an inspiration from the story August Derleth proposed as the ancient outcome of the war between the Elder Gods (represented in the titans) and the Outer Gods (represented in the Old Gods). An alternative name of the Old Gods is the Elder Gods.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origins",
+            -- Mentioned: Void, void lord, Pantheon, titan, Worldsoul, Great Dark Beyond
+            -- zones = { "" },
+            text = [=[
+                From the moment the universe came to be, dark spirits within the Void sought to twist reality into a realm of endless torment and chaos. These void lords, envious of the Pantheon's power, pooled their power and created the Old Gods to exert their influence over a titan in its most vulnerable state: before it had awakened. Not knowing which planets contained titan Worldsouls, the void lords then hurled their creations out through the Great Dark Beyond, hoping that some would smash into a nascent titan. The Old Gods began contaminating mortal worlds and everything else they touched in their blind search for a Worldsoul.
+
+                Being creations of the shadowy void lords and physical manifestations of the Void, the old gods are deeply intertwined with the dark force and can control it directly. Many mortal followers of the eldritch horrors make frequent use of shadow magic, and shadow priests who derive their power from the Void stray dangerously close to the domain of the Old Gods. The ritual dagger known as Xal'atath was used by dark priests of the Black Empire at its height.
+            ]=],
+        },
+        {
+            title = "The Black Empire",
+            -- Mentioned: Azeroth, Ultimate Visual Guide, C'Thun, Yogg-Saron, N'Zoth, Y'Shaarj
+            -- zones = { "" },
+            text = [=[
+                Long ago, the world of Azeroth became threatened by a group of Old Gods. These entities of chaos and destruction wreaked havoc on the world. Plummeting down from the Great Dark Beyond, C'Thun, Yogg-Saron, N'Zoth, and Y'Shaarj slammed into Azeroth's surface, embedding themselves in various locations of the world. A miasma of despair soon enveloped everything that lay in their writhing shadows as they spread their corruptive influence across the land, all the while sending their tendrils down through the world's crust, towards the planet's defenseless Worldsoul. Two races, the n'raqi (or "faceless ones") and the aqir, arose from the organic matter that seeped from the Old Gods' massive bodies, becoming fanatically loyal servants that built great citadels and temple cities around the colossal forms of their masters. The greatest of these structures was built around Y'Shaarj, the most powerful of the Old Gods, and the holdings of the Old Ones would soon spread over Azeroth, eventually forming the Black Empire. When they arrived, the Old Gods enslaved the elementals that had once raged freely on primordial Azeroth, though not before a brutal war in which the four Elemental Lords, who had previously been bitter rivals of one another, banded together in an attempt to fight the Old Gods' fledgling empire. Though the elementals were mighty, they could not stand against the constant swarm of n'raqi and aqir. Without the native spirits of Azeroth to counter the Old Gods' influence, the borders of the Black Empire crept over much of the world. As perpetual twilight descended, the world spiraled into an abyss of death and suffering.
+
+                After N'Zoth finished constructing Ny'alotha, Xal'atath betrayed them, launching a surprise attack against him. When faced with such blatant betrayal, even the Old Gods agreed to work together and provided N'Zoth reinforcements. Once Xal'atath was defeated, they imprisoned her within a blade for her treachery. Before she was sealed away, Xal'atath whispered to N'Zoth, offering him power and greatness should he wish to seek her out and claim it.
+
+                At some point during this period, the four Old Gods became aware of a temporal incursion by adventurers and two dragons from the distant future, but seemed to give the incident little mind, content to simply observe.
+
+                Ragnaros, Neptulon, Al'Akir, and Therazane, having now been enslaved by the Old Ones, led their respective armies in an eternal conflict that ravaged the world to no end. Meanwhile, the n'raqi servants of the Old God N'Zoth raged war with the combined forces of C'Thun and Yogg-Saron.
+
+                During their journey across the cosmos, the titans eventually made their way to Azeroth and encountered the elementals, who vowed to drive the Pantheon back in the name of their dark masters. Upon discovering the deep and insatiable hunger for destruction in the Old Gods and seeing them as immensely evil, the titans initiated a war with them. Fearing that their enormous forms would severely harm or even kill Azeroth's Worldsoul — the most powerful one yet encountered by the Pantheon — the titans instead created mighty servants to do battle in their stead. Known as the titan-forged, these beings waged war against the elemental servants of the Old Gods, eventually managing to defeat them and seal them within the newly-created Elemental Plane. Once the titan-forged started to make their way towards the bastion of Y'Shaarj, however, the titans feared that their servants would not be able to stand against the Old God's might. Thus, Aman'Thul, the Highfather himself, reached down through Azeroth's skies and heaved Y'Shaarj from the surface of the world. The Old God was instantly ripped apart, but in the wake of its death, the lifeblood of Azeroth's Worldsoul rushed to the surface in a great wound later known as the Well of Eternity. The Pantheon realized that the Old Gods had burrowed too deep to be excised from Azeroth without killing the nascent titan, and so they ordered their servants to instead imprison the vile gods, rather than killing them. The campaign of the titan-forged to contain the remaining three was long and brutal, but eventually they succeeded in containing the Old Ones below the surface of the world.
+
+                C'Thun was bound within the great fortress of Ahn'Qiraj, located close to the titan-forged stronghold of Uldum, and N'Zoth was imprisoned in a similar way, though it is not known exactly where (possibly deep below Azeroth's oceans). Yogg-Saron was the last Old God to be imprisoned, even unleashing its enormous C'Thraxxi generals in an attempt to halt the advance of the titan-forged, but eventually it was bound beneath the titan city of Ulduar under the watch of six keepers.
+            ]=],
+        },
+        {
+            title = "Early imprisonment",
+            -- Mentioned: Ulduar, Yogg-Saron, earthen, Curse of Flesh, mechagnome, tol'vir
+            -- zones = { "" },
+            text = [=[
+                Due to the influence of Yogg-Saron and the other Old Gods, the earthen, one of the many races created by the titans, began to succumb to the Curse of Flesh. The same thing happened to the mechagnomes, tol'vir, mogu, and vrykul, eventually resulting in their fleshy bodies, as opposed to their original stone composition or metal design. The vrykul, who had originally had iron skin, also began producing a smaller and weaker mutation of themselves. The Old Gods had presumably intended to subvert the titans' work from within, and to a great extent they succeeded; the titans were loath to unmake the world except as a last resort. Thus, many of the mortal races of Azeroth had their nature suspended between order and chaos, between their titanic birth and their Old God-originating corruption.
+
+                Knowing that they would soon depart a world full of deep corruption, the titans took several measures to contain it as much as possible. The Keepers created earthen to inhabit specific areas they had sealed off, and the Keeper Odyn was made Prime Designate of Azeroth. Through the keepers, they also created the five Dragon Aspects, designed to watch over and protect the world in their absence.
+
+                The great Galakrond, a monstrous proto-dragon who rampaged through what would later become known as Northrend, and who was stopped by Keeper Tyr and the future Dragon Aspects, was hinted to have been manipulated by the Old Gods. Though the Aspects were charged with protecting Azeroth, Neltharion's affinity with the depths of the world would eventually prove to be his undoing.
+
+                After the loss of most of his dragonflight during the War of the Ancients, Malygos hid in isolation for thousands of years, slowly going mad. Nozdormu believes that Malygos's insanity was caused by the Old Gods.
+            ]=],
+        },
+        {
+            title = "The fall of the Keepers",
+            -- Mentioned: Thorim, Sif, Loken, Arngrim, frost giant, Forge of Wills
+            -- zones = { "" },
+            text = [=[
+                After an affair with Keeper Thorim's wife Sif, Keeper Loken's guilt and fear made him susceptible to Yogg-Saron's corruption. Under its influence, he killed Sif and blamed Arngrim of the frost giants, resulting in a war between the frost giants and Thorim. Loken then stopped it with his own army from the Forge of Wills. This army was infected with the curse of flesh that Yogg-Saron had designed, and which began to spread rapidly through the titan-forged races. Afterwards, Thorim retreated to his throne and fell into a depressed stupor that would last millennia.
+
+                Driven further to desperation and madness by his own actions and fear of reprisal by Algalon the Observer or the Pantheon of Order, Loken began to willingly bow to Yogg-Saron's power, hoping to use it to selfishly save his own skin. He murdered Keeper Mimiron, who was about to find out the truth about Loken, though the mechagnomes transferred Mimiron's consciousness into a new mechanical body. With the power of Yogg-Saron, Loken was able to ensorcell Keeper Hodir and Keeper Freya into complacency. Loken then convinced Helya, the first Val'kyr, to seal off the Halls of Valor and managed to imprison Odyn and the Valarjar within. The last threat remaining was the constellar Algalon. Loken modified Ulduar's systems and appointed himself as the new Prime Designate, giving himself control over the titans' alert systems and damaging these to prevent anyone else from calling Algalon.
+
+                Highkeeper Ra, who had found out about the Pantheon's deaths, was driven into despair by the loss of his creators and locked himself away from the world. The remaining Keepers, Tyr and Archaedas, gathered earthen, mechagnomes, vrykul, and a watcher named Ironaya, and led an exodus to the south to escape Loken's wrath. They also stole the Discs of Norgannon, which had recorded the history of all the events that had unfolded, hoping to show them to the titans. Loken sent two of Yogg-Saron's C'Thraxxi minions to stop them, but Tyr sacrificed himself to allow the group to escape. The vrykul remained behind to honor the Keeper at the site of his death, while Archaedas successfully led the rest to refuge within Uldaman, where they secured the Discs and entered hibernation.
+
+                To maintain its hold on the Keepers in Northrend, Loken included, Yogg-Saron kept them all complacent and dormant within Ulduar, content to maintain the victory it had accomplished instead of risking losing it by overextending itself.
+            ]=],
+        },
+        {
+            title = "War of the Ancients",
+            -- Mentioned: Burning Legion, Queen Azshara, Highborne, Sargeras, Alexstrasza, Malygos
+            -- zones = { "" },
+            text = [=[
+                The Old Gods didn't expect that the Burning Legion would find and invade Azeroth in an event that threatened both their own destruction and that of the slumbering Worldsoul they sought to corrupt.
+
+                10,000 years ago, Queen Azshara and her Highborne wanted to open a portal for Sargeras that was powerful enough for him to manifest in his full glory. In turn, Alexstrasza contacted each of her fellow aspects. It was one of the most respected of these dragons, the black dragonflight's leader, Neltharion the Earth-Warder, who proposed a plan should the worst truly be coming to pass. Alongside his old friend Malygos, Neltharion proposed that a simple golden disc, imbued with the power of each of the Aspects in turn, could be created that would be so powerful that no force on Azeroth or indeed even from outside could possibly stand against it. Should all these strange portents really be true, dragonkin would be ready. Convinced by Neltharion's arguments, the other aspects agreed and the Dragon Soul was created.
+
+                Unknown by the other Aspects, Neltharion had found himself intrigued by the whispers of the Old Gods, who were pinned within the very earth he was assigned to watch over for an untold time. These entities knew full well who Sargeras was and what his appearance signified for Azeroth. Having worked over the course of thousands of years to subjugate Neltharion, they now sought to make use of their newest and most powerful weapon. The Old Ones wanted to divert the power of Sargeras' portal to themselves and crack Azeroth open, and after eons of imprisonment they would be free. However, Illidan Stormrage gained the Dragon Soul and used it alongside his brother Malfurion Stormrage to close the portal, unknowingly preventing the release of the Old Gods.
+
+                10,000 years later the Old Gods invaded Nozdormu's realm and managed to open a rift in time, that, as they had planned, tossed some beings back through time, beings that would change the way the War of the Ancients took place, and give Sargeras a new chance to enter the world, and therefore give them a new chance to set themselves free. Their plans were crushed yet again by Krasus, Rhonin, and Broxigar, who were sent back in time by Nozdormu.
+            ]=],
+        },
+        {
+            title = "The Emerald Nightmare",
+            -- Mentioned: First War, saronite, druid, Fandral Staghelm, Nordrassil, Grizzly Hills
+            -- zones = { "" },
+            text = [=[
+                4,500 years before the First War, an eerie greenish ore began to emerge across Azeroth. The ore, which would one day be named saronite, was extremely troubling to the night elves, particularly its dark properties and abrupt appearance. They sought to contain the outbreak, and the druid Fandral Staghelm conceived a plan to use branches of Nordrassil, the World Tree, to accomplish this. He planted the branches across the world, particularly focusing on a large deposit of saronite in the Grizzly Hills in Northrend. The branches grew into trees, which seemed to successfully contain the substance, and the tree in Northrend grew into a World Tree in its own right. Fandral named this tree Andrassil, or "Crown of the Snow".
+
+                For a time, Andrassil flourished. But its roots ran too deep, touching Yogg-Saron's prison. It drove the native taunka and forest nymphs of Northrend to violence and bloodthirst, and the Cenarion Circle realized that Andrassil itself had become corrupted. To stop the corruption's spread, they destroyed the tree and renamed it Vordrassil.
+
+                The full extent of the damage to Azeroth caused by Andrassil would not become apparent for many, many years. Unknown to the druids, Yogg-Saron's contact with a World Tree had allowed it access to the Emerald Dream. It spread this access to its fellow Old Gods, with N'Zoth taking particular interest in corrupting this new front. And so, the Emerald Nightmare was born.
+            ]=],
+        },
+        {
+            title = "War of the Shifting Sands",
+            -- Mentioned: Ahn'Qiraj: The Fallen Kingdom, qiraji, Silithus, Ahn'Qiraj, kaldorei, Kalimdor
+            -- zones = { "" },
+            text = [=[
+                Over vast stretches of time, C'Thun sought to subvert and corrupt. Its qiraji would come to C'Thun and conquer for it, the titan complex that lies today in the sands of Silithus, the fortress temple of Ahn'Qiraj. C'Thun waited until at last its forces had grown strong enough to contest the hated kaldorei for dominion over Kalimdor itself. Thus began the War of the Shifting Sands, which would see corrupted titan creations like the tol'vir battle side by side with silithid hordes and qiraji leaders to push the night elves out of Kalimdor. C'Thun's plan nearly succeeded. At first, the night elves held fast and defeated the qiraji in several battles, thanks to the brilliant leadership of the archdruid Fandral Staghelm. Following the death of Fandral's son, the kaldorei were driven out of Silithus by the qiraji, and victory for C'Thun seemed nigh. But the combined forces of night elves and the bronze, green, red, and blue dragonflights drove the frenzied qiraji back. Still, those forces could not hope to win out against the Old God itself in its den. Rather than risk such an apocalyptic conflict, a solution was enacted that sealed the qiraji and C'Thun up inside their very fortress, the city complex of Ahn'Qiraj itself, by a magical barrier called the "Scarab Wall". Fandral Staghelm, entrusted with the Scepter of the Shifting Sands used to seal Ahn'Qiraj, shattered it out of bitterness over the death of his son.
+            ]=],
+        },
+        {
+            title = "Recent history",
+            -- Mentioned: Broken Isles, Second War, Cho'gall, Twilight's Hammer, Garona, Shadow Council
+            -- zones = { "" },
+            text = [=[
+                After their defeat on the Broken Isles during the Second War, Cho'gall and his surviving minions of the Twilight's Hammer sailed west to the mysterious continent of Kalimdor, drawn in by the whispers of the Old Gods. They were followed by Garona, who was eager to hunt down the last members of the Shadow Council.
+
+                In the aftermath of the Third War, the Old Gods noticed Illidan, and his hunger for power intrigued them. Illidan cast a powerful spell to summon the naga, and they answered. A group led by Lady Vashj pledged themselves to him. They did not come because of their shared history, nor did they respect his demonic power. They came because the Old Gods willed it. They were aware that his quest to destroy the Lich King could spark a new war on Azeroth, one that would envelop the undead, demons, and world's nations. With this chaos, Cho'gall and his cultists could awaken the Old Gods relatively unopposed. They saw Illidan as useful in this regard, and they were confident that he could bring a new age of conflict. The Old Gods sent the naga to aid him in his campaign against the Lich King. If the former elf became troublesome, they could order the naga to cut out his fel-corrupted heart.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: bronze dragon, Anachronos, Alliance, Horde, Scepter of the Shifting Sands, Might of Kalimdor
+            -- zones = { "" },
+            text = [=[
+                The world of Azeroth, at large, first experienced the might of an Old God when C'Thun began to find ways to get qiraji past the Scarab Wall. This was noticed by the bronze dragon Anachronos who marshaled the Alliance and Horde to deal with the threat the Old God posed. After much preparation, the Scepter of the Shifting Sands was recreated, and the Scarab Wall was opened, and the Might of Kalimdor was forced to face the qiraji army. Ultimately, the combined Alliance and Horde forces succeeded in pushing the qiraji back into the city, after which Alliance adventurers ventured into the city itself and toppled the qiraji leadership and defeated C'Thun itself.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Yogg-Saron, Ulduar, War in Northrend, Halls of Lightning, earthen, vrykul
+            -- zones = { "" },
+            text = [=[
+                Shortly before the War in Northrend, Cho'gall entered Ulduar and sabotaged Yogg-Saron's prison. With a greater amount of its power restored, Yogg-Saron swiftly cemented its grip on the Keepers, including Loken who had resided in Ulduar's Halls of Lightning. Now fully under the Old God's sway, Loken sought to free Yogg-Saron completely. To this end, he used the Forge of Wills to create his own personal army made of iron, fashioned as a mockery of the earthen, vrykul, and giants.
+
+                The irons came into conflict with the invading Alliance and Horde forces who had come to destroy the Lich King and his Scourge. During the course of this conflict, Loken was able to enslave Thorim as well but was killed some time later by adventurers. This set off Algalon's alert systems, while Yogg-Saron's power reached a peak, leading Brann Bronzebeard to alert the Alliance and Horde in Dalaran of the dire situation in Ulduar. Adventurers were sent into Ulduar to deal with the disaster, and during the course of their assault they freed the Keepers and defeated Yogg-Saron, forcing it back into dormancy.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: satyr, Xavius, Rift of Aln, spirit
+            -- zones = { "" },
+            text = [=[
+                After the War in Northrend, the world of Azeroth became seized by an endless, cursed slumber. This state was brought on by a power within the Emerald Nightmare, and Malfurion Stormrage led a group to discover just what that power was. What they ultimately discovered was that the satyr Xavius, Malfurion's ancient nemesis, had been transformed by the Old Gods into the monstrous Nightmare Lord. Xavius sought to merge the Emerald Nightmare with Azeroth and thus gain control of both. Malfurion was able to stop his plans, and together with a group of his closest friends and allies, killed the satyr. The Nightmare retreated into the Rift of Aln, but Malfurion sensed great darkness within and realized Xavius had merely been a pawn to a much darker entity. Unable to purge the Nightmare within the Rift, and realizing they were needed elsewhere, Malfurion and Tyrande sealed off the area around the Rift, imprisoning Xavius' spirit within. They agreed that this matter would need to be dealt with another time.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Nozdormu, Malygos, Deathwing, Nightmare, timeway, twilight dragonflight
+            -- zones = { "" },
+            text = [=[
+                Nozdormu revealed that the Old Gods caused much of the suffering the Aspects experienced. The madness of Malygos and Deathwing, the Emerald Dream turned into a Nightmare, the altering of the timeways, the attack of the twilight dragonflight, the construction of a monster out of alternate alternate Aedelas Blackmoore, and the Twilight Cult were all intertwined into a dreadful conspiracy of the Old Gods to destroy the Aspects and the dragonflights forever, and with it all chance of order and stability. The Aspects were shocked by this.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Underhold, Warchief, Garrosh Hellscream, Pandaria, sha, Shaohao
+            -- zones = { "" },
+            text = [=[
+                When Warchief Garrosh Hellscream launched the Alliance and Horde into war, their conflict brought accompanying adventurers to the shores of the hidden land of Pandaria. There, the Alliance and Horde forces discovered a strange corruption known as sha that fed off negative emotions. Though believed to be tied to the land's last ruler, Shaohao, and his attempts to save his people from the Burning Legion and the Great Sundering, the true source of this corruption was not fully known at first.
+
+                As the war in Pandaria dragged on, Garrosh grew increasingly desperate to win and descended further into bloodlust and megalomania. To this end he had the Bilgewater Cartel excavate the Vale of Eternal Blossoms in search of a mysterious artifact. What they found was the still-beating heart of the deceased Old God Y'Shaarj itself; the true source of the Sha. Garrosh's lieutenant Malkorok claimed this terrifying relic for the Horde, and a short time later Garrosh used the waters of the Vale to fully rejuvenate the Heart. He then took the Heart with him to his new base, the Underhold, and hung it in his throne room. Garrosh intended to use the Heart to power his new organization, the True Horde, after it showed him a vision of his conquest of Azeroth using its power. Using the Heart, he transformed Malkorok into a twisted dire orc and forged a new axe for himself.
+
+                The Alliance and Horde, working together and led by a group of adventurers, laid siege to Orgrimmar to stop him. The adventurers were able to fight through the Underhold to confront Garrosh directly. During the battle with him, he drained the Heart's power in a desperate attempt to achieve victory. Even this act was not enough, and Garrosh was defeated, with the power of Y'Shaarj draining away and leaving nothing but a Fading Breath that soon vanished from existence.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion by the Burning Legion, Khadgar, The Diamond King, Class Order, Conclave, Mulgore
+            -- zones = { "" },
+            text = [=[
+                When an alternate Gul'dan traveled to Azeroth and ushered in a third invasion by the Burning Legion, Azeroth's defenders became desperate for anything that could help stop them. While an adventurer traveled with Khadgar and Brann to Ulduar as part of this search, they discovered that Yogg-Saron's influence still haunted Ulduar, though not enough to be anything more than a minor threat.
+
+                The newly formed Class Orders sent their greatest champion, and eventual leaders, to find ancient and powerful artifacts to use as weapons against the Legion. Some of these involved fighting ancient forces of the Old Gods. Of note, the dark blade Xal'atath was recovered during this period by the Conclave.
+
+                During the course of the Burning Legion's invasion, they received help from the resurgent Emerald Nightmare, which had successfully begun beyond the Rift of Aln once more. Leading the Nightmare was a resurrected Xavius, the Nightmare Lord, and under his control large parts of the Dream had already fallen to corruption, including the Dream's versions of Mulgore, Grizzly Hills, Un'Goro Crater, and Moonglade. While Xavius worked to aid the Legion, he and the Nightmare were still firmly under the control of the Old Gods. They seemingly aided the Legion as they delighted in the chaos the demons caused and hoped to keep their mutual enemies' attention focused on the Legion, allowing the Old Gods to work their manipulations in the background.
+
+                Ultimately, Xavius was killed once more, this time in the Rift of Aln, and the Nightmare dissipated almost completely. However, a small Remnant of the Void indicated that it still had not been completely destroyed.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Locus of Infinite Truths, open war, Kul Tiras, tidesages, k'thir, Dark Deceivers
+            -- zones = { "" },
+            text = [=[
+                After the Legion's defeat and the Alliance and Horde breaking out into open war, the Old Gods, particularly N'Zoth, sought to take complete advantage of the situation.
+
+                On Kul Tiras, N'Zoth and Azshara worked to corrupt the tidesages, transforming them into k'thir. In Drustvar, the Alliance emissary discovered an ancient power being used by the Heartsbane Coven that drew from a mysterious death realm called Thros. Unknown to them, this was an offshoot of the Emerald Nightmare.
+
+                Meanwhile, on Zandalar, the artificial Old God G'huun had forged a pact with the troll prophet Zul to escape its imprisonment in Uldir. In return, G'huun would become the loa of Zul's new troll empire. A C'Thrax named Mythrax was also resurrected, thanks to the hunger for power of the sethrak Korthek and his troll ally Jakra'zet. G'huun's forces sought to destroy the seals keeping it imprisoned in Uldir. Zul and Mythrax were ultimately successful in this, leading a massive army of G'huun's zealous blood troll worshippers in an attack on Dazar'alor. Though Zul was slain in the assault, Mythrax was able to launch an attack on the seal in Dazar'alor and destroy it.
+
+                Afterwards, G'huun's influence began to rapidly spread through the Shadowlands, corrupting spirits and throwing the plane into turmoil. When the Zandalari princess Talanji, the Horde emissary, Rokhan, and Master Gadrin discovered this from the spirit of Vol'jin, they decided the time to assault Uldir and put a stop to G'huun was now. A group of Horde adventurers, led by Talanji, descended into the depths of the titan complex and successfully defeated the so-called Blood God. To prove to the Zandalari that the monstrosity was dead, Vol'jin's glaive was dipped in its blood.
+
+                While Azeroth's chosen champion was trying to empower the Heart of Azeroth relic, the Old Gods attempted to interfere with the ritual, sending some n'raqi to attack the adventurer.
+
+                In time, Queen Azshara was able to use the Azerite collected by the Heart of Azeroth to break the chains binding N'Zoth after activating the titan device in the Last Prison. With the set staged for N'Zoth's release, an ancient corruption took root across Azeroth. Ny'alotha, the Sleeping City, has awakened. Under N'Zoth's command, the armies of the Black Empire threaten to engulf the world and reshape it according to their master's vision. Nightmares dwelled within Ny'alotha, the Waking City, the Void-shrouded heart of the ancient Black Empire. The champions of Azeroth ventured deep into the horrific realm to confront mad heralds and inscrutable horrors, and ultimately go eye-to-eyes with N'Zoth itself for one final confrontation against the Old God in a fateful battle for Azeroth's survival.
+
+                Ultimately, N'Zoth (along with Ny'alotha) was destroyed when the Heart of Azeroth fired the powers of the Forge of Origination, empowered by the Engine of Nalak'sha, upon it. In the aftermath, Magni Bronzebeard declared that Azeroth was finally made free of the grasp of the Old Gods.
+            ]=],
+        },
+    },
+})
+-- === END: old_god ===

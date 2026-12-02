@@ -335,3 +335,108 @@ NS.RegisterSpecies("jailer_demon", {
     },
 })
 -- === END: jailer_demon ===
+
+-- === ENTRY: jormungar ===
+-- generated: b378e2d2398c
+NS.RegisterSpecies("jormungar", {
+    kind = "species",
+    title = "Jormungar",
+    subtitle = "Species",
+    source = "Jormungar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "jormungar" },
+    facts = {
+        { "Environment", "Underground" },
+        { "Faction", "Independent, Formerly:, Old Gods' forces, Nerubian Empire" },
+    },
+    summary = [=[
+        Jormungar (sometimes called jormungar wyrms) are enormous worms native to Northrend. They have muscular, flattened bodies with rows of crystalline spines along either flank.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Deep Jormungar",
+        },
+        {
+            name = "Disembodied Jormungar",
+        },
+        {
+            name = "Hulking Jormungar",
+        },
+        {
+            name = "Hungry Jormungar",
+        },
+        {
+            name = "Ice Heart Jormungar Feeder",
+        },
+        {
+            name = "Infesting Jormungar",
+        },
+        {
+            name = "Jormungar Behemoth",
+        },
+        {
+            name = "Jormungar Tunneler",
+        },
+        {
+            name = "Jormungar Worm",
+        },
+        {
+            name = "Massive Jormungar",
+        },
+        {
+            name = "Ravenous Jormungar",
+        },
+        {
+            name = "Roaming Jormungar",
+        },
+        {
+            name = "Snowdrift Jormungar",
+        },
+        {
+            name = "Tamed Jormungar",
+        },
+        {
+            name = "Tundra Crawler",
+        },
+        {
+            name = "Winter Jormungar",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                The fiercely aggressive jormungar are a marvel of evolution, possessing rows of chisel-like teeth capable of boring through solid rock, as well as muscular, flattened bodies well adapted to rapid underground navigation. They have ice-cold, acidic blood which was once collected by the nerubians. The jormungar have perhaps the strangest diet; they grow strong by eating the eggs of their own kind, and the best eggs come from deep jormungar.
+
+                Each brood has a spawnmother living deep underground. The jormungar are a nuisance best dealt with quickly. If given any quarter, they breed like hares and spread like fire. There are multiple stages of jormungar: The egg sac, what the Jormungar Tunneler is, the regular jormungar (called a jormungar larva in the model files), and the jormungar wyrm (called just a jormungar in the model files). The wyrm stage is more ruggedly featured, and partially submerged at all times (with some exceptions). Before the above bestiary entry was added, the name of the unrevealed race as a whole was "jormungar wyrm".
+
+                The infamous saronite is vulnerable to the acid of the massive Jormungar.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                They are most likely inspired by the World Serpent of Nordic mythology, Jörmungandr, which was said to be so large that its tail had to be stuffed into its mouth to prevent it growing larger than the world. It was one of the three children of Loki, the mischievous Aesir God of Nordic mythology who inspired Loken, and frequently clashed with Thor, who is the basis of Thorim. According to Astrid Bjornrittar, the jormungar the children of Loki, and it is the duty of Thorim's followers to slay the beasts, likely reflecting connections between their mythological inspirations.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: frost vrykul, Astrid Bjornrittar, titanic watcher, Loken, The Slithering Darkness, nerubian
+            -- zones = { "" },
+            text = [=[
+                According to the frost vrykul Astrid Bjornrittar the Jormungar are the children of the titanic watcher Loken. Further legends tell of the nerubians' using the jormungar as creatures of labor, forcing them to carve massive tunnels through Northrend's subterranean ice and lay the groundwork for the nerubians' ancient civilization. With the fall of the nerubian empire, swarms of rogue jormungar ran amok, drilling through the region's permafrost, attacking surface dwellers, and devouring everything in their path. The jormungar no longer appear to serve the nerubians, undead or otherwise, in any capacity. However, Scourged Burrowers are similar creatures with a similar function for them.
+
+                A massive jormungar the size of Veranus attacked the group of Frostborn dwarves who had found Muradin Bronzebeard close to death. After swallowing a dwarf whole, the dwarves began to fear. Muradin, despite his wounds, became an Avatar and threw his hammer at the beast, killing it, and nearly taking its head off.
+
+                A group of jormungar is eating the mountain giants of the Crystal Vice. Some jormungar are tamed by the earthen to fight against the Iron Colossus.
+            ]=],
+        },
+    },
+})
+-- === END: jormungar ===

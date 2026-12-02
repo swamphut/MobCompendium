@@ -317,9 +317,17 @@ function checkLoreStructure(rel, src, out, aliasClaims, primaryMobIDs) {
         out.stats.typeMismatches++;
     };
 
+    const checkStringHygiene = (str, where, at) => {
+        if (typeof str === "string" && /\{\{|\}\}/.test(str)) {
+            out.warnings.push(`${at} Leaked wikitext template syntax ('{{' or '}}') in ${where}`);
+            out.stats.leakedTemplates++;
+        }
+    };
+
     const checkValue = (value, expected, where, at) => {
         if (expected === "string" || expected === "number" || expected === "boolean") {
             if (value.type !== expected) typeWarning(at, where, `a ${expected}`, value);
+            else if (expected === "string") checkStringHygiene(value.value, where, at);
             return;
         }
         if (value.type !== "table") {
@@ -330,6 +338,7 @@ function checkLoreStructure(rel, src, out, aliasClaims, primaryMobIDs) {
             const itemType = expected.slice(0, -2);
             value.array.forEach((item, i) => {
                 if (item.type !== itemType) typeWarning(`${rel}:${item.line}`, `${where}[${i + 1}]`, `a ${itemType}`, item);
+                else if (itemType === "string") checkStringHygiene(item.value, `${where}[${i + 1}]`, `${rel}:${item.line}`);
             });
             return;
         }
@@ -422,6 +431,7 @@ function main() {
         typeMismatches: 0,
         anonymousAbilities: 0,
         aliasCollisions: 0,
+        leakedTemplates: 0,
     };
     const structureOut = { errors, warnings, stats };
     const aliasClaims = new Map(); // aliasID -> [{ label, at, ownKey }]
@@ -715,6 +725,7 @@ function main() {
     console.log(`    Wrong value types:     ${stats.typeMismatches}`);
     console.log(`    Abilities w/o id/name: ${stats.anonymousAbilities}`);
     console.log(`    aliasID conflicts:     ${stats.aliasCollisions}`);
+    console.log(`    Leaked wiki templates: ${stats.leakedTemplates}`);
     if (stats.unresolvedNpcLinks > 0) {
         console.log(`    Unimported npc links:  ${stats.unresolvedNpcLinks} (expected until all zones imported)`);
     }

@@ -5432,3 +5432,47 @@ NS.RegisterNamedMob(42338, {
     },
 })
 -- === END: 42338 ===
+
+-- === ENTRY: 42359 ===
+-- generated: edf69e00d4da
+NS.RegisterNamedMob(42359, {
+    name = "Okril'lon Infantry",
+    subtitle = "Orc · Orgrimmar, Okril'lon",
+    species = "orc",
+    zone = "Nethergarde Supply Camp, Blasted Lands",
+    source = "Okril'lon Infantry",
+    facts = {
+        { "Race", "Orc" },
+        { "Creature Type", "Humanoid" },
+        { "Affiliation", "Orgrimmar, Okril'lon" },
+        { "Location", "Nethergarde Supply Camp, Blasted Lands" },
+    },
+    summary = [=[Okril'lon Infantries are orcs located in the Nethergarde Supply Camps of Blasted Lands.]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 81219,
+            name = "Battle Shout",
+            text = [=[Increases the attack power of nearby friendly targets for 15 sec.]=],
+        },
+        {
+            spellID = 15496,
+            name = "Cleave",
+            text = [=[Inflicts 110% of weapon damage to an enemy and its nearest ally.]=],
+        },
+        {
+            spellID = 13737,
+            name = "Mortal Strike",
+            text = [=[
+                Inflicts 130% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by 25% for 5 sec.
+            ]=],
+        },
+    },
+    sections = {
+        {
+            title = "Objective of",
+            text = [=[- Eliminate the Okril'lon]=],
+        },
+    },
+})
+-- === END: 42359 ===

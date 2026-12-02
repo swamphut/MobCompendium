@@ -1875,13 +1875,13 @@ NS.RegisterSpecies("mountain_lion", {
 -- === END: mountain_lion ===
 
 -- === ENTRY: mechanized_animal ===
--- generated: 0421fcd575c1
+-- generated: e56b1a89d06a
 NS.RegisterSpecies("mechanized_animal", {
     kind = "species",
     title = "Mechanized animal",
     subtitle = "Species",
     source = "Mechanized animal",
-    aliases = { "mechanical_rabbit" },
+    aliases = { "mechanical_rabbit", "mechanical_gorilla" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "mechanized animal" },
     facts = {},
@@ -1966,7 +1966,6 @@ NS.RegisterSpecies("mechanized_animal", {
                 - Lifelike Mechanical Toad
                 - Lifelike Mechanical Frostboar
                 - Mechanical Scorpid
-                }}
             ]=],
         },
         {
@@ -2537,3 +2536,346 @@ NS.RegisterSpecies("motorcycle", {
     },
 })
 -- === END: motorcycle ===
+
+-- === ENTRY: mechanical_squirrel ===
+-- generated: 61a91dd66e42
+NS.RegisterSpecies("mechanical_squirrel", {
+    kind = "species",
+    title = "Mechanical squirrel",
+    subtitle = "Species",
+    source = "Mechanical squirrel",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechanical squirrel" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Mechanical squirrels are, as the name suggests, small robots resembling squirrels. They can be crafted to serve as pets, combat devices, or scouting devices. Their logic centers tell them to collect and store mechanical nuts and bolts for the winter, like how actual squirrels store nuts. If uncontrolled, they can become annoying pests. In Mechagon City, mechanical squirrels have taken over back alleys and carry diseased programs, causing the inhabitants to refer to them as "alleyrats".
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                The only tamable mechanical squirrel is N.U.T.Z., a secret mob that can be summoned through a puzzle in the Secret Lab in Azshara.
+            ]=],
+        },
+    },
+})
+-- === END: mechanical_squirrel ===
+
+-- === ENTRY: mud_elemental ===
+-- generated: 5728669c6d8d
+NS.RegisterSpecies("mud_elemental", {
+    kind = "species",
+    title = "Mud elemental",
+    subtitle = "Species",
+    source = "Mud elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mud elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Mud elementals are a type of conglomerate elemental made up of water and earth. During the Heritage of Draenor questline, a number of Mud Elementals could be found at Thunder Ridge in Durotar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mud_elemental ===
+
+-- === ENTRY: mechanical_spider ===
+-- generated: 9d0e21584f00
+NS.RegisterSpecies("mechanical_spider", {
+    kind = "species",
+    title = "Mechanical spider",
+    subtitle = "Species",
+    source = "Mechanical spider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechanical spider" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Mechanical spiders are mechanical creatures introduced in World of Warcraft: Legion. The spiders are mainly associated with gnomish engineering, given their association with Doctor Weavil and the mechagnomes of Mechagon.
+
+        They can be ridden as mounts, like with Zillie Wunderwrench and Grizzwald.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mechanical_spider ===
+
+-- === ENTRY: magma_giant ===
+-- generated: b08e2c0877ab
+NS.RegisterSpecies("magma_giant", {
+    kind = "species",
+    title = "Magma giant",
+    subtitle = "Species",
+    source = "Magma giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "magma giant" },
+    creatureTypes = { "Giant" },
+    facts = {},
+    summary = [=[
+        Magma giants are massive fire elementals that are capable of volcanic eruptions and forging new elementals.
+
+        The magma giant Lord Rhyolith was one of the most ancient elementals in existence, having been born from the primordial fires that forged Azeroth itself.
+
+        Aside from the Firelands in the Elemental Plane, magma giants can also be found on the alternate Draenor.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Magma Giant",
+        },
+        {
+            name = "Molten Giant",
+        },
+        {
+            name = "Magma Giant",
+        },
+        {
+            name = "Manifestation of Taeshalach",
+        },
+        {
+            name = "Slag Behemoth",
+        },
+        {
+            name = "Unstable Magma",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: magma_giant ===
+
+-- === ENTRY: mammoth ===
+-- generated: 9b0737aa17a0
+NS.RegisterSpecies("mammoth", {
+    kind = "species",
+    title = "Mammoth",
+    subtitle = "Species",
+    source = "Mammoth",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mammoth" },
+    facts = {},
+    summary = [=[
+        Mammoths are large, shaggy beasts found in Northrend, the Dragon Isles, and the forests of Zul'Aman that resemble elekks. They can be found in the Borean Tundra, the Dragonblight, Sholazar Basin, and Zul'Drak in Northrend, and the Azure Span and Ohn'ahran Plains on the Dragon Isles. They are used as mounts by the frost giants of the Sons of Hodir, the tuskarr of the Dragon Isles, and the Amani of Zul'Aman.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Normally placid beasts, these intelligent animals form a strong bond with their riders, making them loyal and fearless in battle. Ancient manuscripts depict merchants traveling across the frozen tundra with these colossal beasts, leading scholars to believe they are the first domesticated mounts. Riders and merchants alike trust only the strong and steadfast tundra mammoth to carry them safely across the frigid tundra.
+
+                Directly descended from the original progenitor of the mammoth race, wooly mammoths are considered more feral and primal than their shorter-haired cousins. This wild variant of the mammoth is not bred for riding. Most wooly mammoths are captured in the wild and tamed by their riders, resulting in a fierce, cunning mount.
+
+                Rarely, a war mammoth is born stronger and more tractable than its peers. These mammoths are dubbed "grand" and carry more than one rider to the front lines. Once used by giants to carry heavily armored warriors, the grand black war mammoths can easily bear more than one rider of less-than-giant stature.
+
+                At home on the narrow, icy trails of the Storm Peaks, the grand ice mammoths are the only mounts the frost giants trust to carry large loads and multiple riders. The Sons of Hodir believe that riding an ice-white mammoth will protect the rider from frostbite and snow blindness. Many ice giants claim that they have trained their favored white mammoths to trigger avalanches with their trumpeting calls.
+
+                Sure-footed and unflappable, the dark-furred black war mammoths are prized for their steady temperament going into battle.
+
+                Mammoths are frequently hunted and slain by poachers, such as Kaw the Mammoth Destroyer, a member of Hemet Nesingwary's hunting party. Their skin is mainly used to make bags. Their milk is warm and frothy.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Mammoths are tameable by hunters as part of the Mammoth pet family.]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[Mammoths are creeps that can be encountered in the Icecrown Glacier tileset.]=],
+        },
+    },
+})
+-- === END: mammoth ===
+
+-- === ENTRY: magnataur ===
+-- generated: 2c665aece015
+NS.RegisterSpecies("magnataur", {
+    kind = "species",
+    title = "Magnataur",
+    subtitle = "Species",
+    source = "Magnataur",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "magnataur" },
+    facts = {
+        { "Leader", "See below" },
+        { "Organization", "Prides, herds, clans" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Magnataur are massive creatures with the torso of a giant attached to the body of a mammoth that live and hunt in the frozen wastes of Northrend. They are vicious, brutal, and uncaring.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Gammoth",
+            leader = "Gammothra the Tormentor",
+            location = "Gammoth, Borean Tundra",
+            zones = { "Gammoth", "Borean Tundra" },
+            requireName = true,
+        },
+        {
+            name = "Magmoth",
+            leader = "Magmothregar",
+            location = "Magmoth, Borean Tundra",
+            zones = { "Magmoth", "Borean Tundra" },
+            requireName = true,
+        },
+        {
+            name = "Grom'thar",
+            leader = "Grom'thar the Thunderbringer",
+            location = "Dragonblight",
+            zones = { "Dragonblight" },
+        },
+        {
+            name = "Garm",
+            leader = "Tormar Frostgut",
+            location = "Garm, Storm Peaks",
+            zones = { "Garm", "Storm Peaks" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                Magnataur are vicious, brutal, and uncaring; only the strongest and meanest survive. Despite their hostility towards all other races, they have become strangely tolerant of the arctic kobolds, who follow them for safety and mutual benefit during hunts. They are notoriously long-lived, though lacking in patience, and are rumored to engage in cannibalism when food is scarce.
+
+                Magnataur live in prides, herds, or clans: one or two dominant males and several females along with their offspring. Dominant magnataur are called lords or chieftains. Single males are known to control giant herds and produce sizable litters. However, magnataur are hideously violent creatures and rarely put aside their aggressive natures to cooperate with each other, which is the main reason they are rarely seen coming together in any real numbers without killing each other. When they do it means a powerful leader has stepped up and they are planning on raiding a large settlement.
+
+                The magnataur have little to no magical affinity. Casters are very rare and tend to follow a shamanic route if they practice at all. However, they won't go down without a fight, and their thick hides can withstand several of the most powerful frostbolts. Magnataur runemasters are known to exist, such as Dregmar Runebrand, however, they are a rare breed.
+
+                The Dens of Dying are a sacred place to the magnataur, where they go in their old age to die; if not all of them, at least the ones that live in the Borean Tundra.
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                Magnataurs are creeps that can be encountered in the Icecrown Glacier tileset. Magnataur Warriors can be hired in the Mercenary Camp.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: centaur, keepers of the grove, Cenarius, Brann Bronzebeard, World of Warcraft: The Magazine Volume 2 Issue 1
+            -- zones = { "" },
+            text = [=[
+                The magnataur's peculiar appearance has sparked speculation that their race might be related to centaur or even keepers of the grove. Many wonder if these races share a common ancestor, and some have even suggested Cenarius himself. The dwarf explorer Brann Bronzebeard claims to have gotten confirmation from Cenarius that that is indeed the case.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Trading Card Game, war against the Lich King, Borean Tundra, Garrosh Hellscream, Bloodmage Laurith, Primal Mighthorn
+            -- zones = { "" },
+            text = [=[
+                During the war against the Lich King, in the Borean Tundra, Garrosh Hellscream assigned Bloodmage Laurith and Primal Mighthorn the task of exterminating the Gammoth herd on the southern front of Warsong Hold. An entire platoon of seasoned Horde soldiers had accompanied them, but their initial foray into the nearby dens ended in failure when lair defenders wiped out the entire squad, leaving only Laurith and Mighthorn alive.
+
+                Elsewhere in the region, the Magmoth magnataur were a threat to both the Horde and the Alliance, who had built bases near their den. On the Horde side, in Bor'gorok Outpost, Farseer Grimwalker had gone missing while observing the magnataur alongside a small force of grunts. One of the grunts, Ortrosh, had returned with grim news that their group had been crushed and the Farseer had been dragged into the depths of the den. While on the Alliance side, in Fizzcrank Airstrip, the magnataur's snobold servants were stealing their supplies and Crafty Wobblesprocket had been assigned with finding "creative solutions" to dealing with the magnataur before they attacked and tore them limb from limb.
+
+                In the Dragonblight, the powerful magnataur, Grom'thar the Thunderbringer, had stepped up and gathered a number of magnataur clans in the region under his banner, presumably with the goal of attacking a large settlement.
+
+                In the Storm Peaks, the Garm herd came into conflict with the nearby goblin town of K3, which had been founded recently. To defend from the constant magnataur and snobold attacks, the goblins set up a minefield called Garm's Bane.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: war against Deathwing, an attack, night elves, Ashenvale, Northrend, Wolfheart
+            -- zones = { "" },
+            text = [=[
+                Around the time of the war against Deathwing, when Warchief Hellscream launched an attack against the night elves of Ashenvale, he had magnataur brought from Northrend by ships. They had been domesticated by holding their young hostage. The magnataur were unleashed against the unsuspecting Alliance troops.
+            ]=],
+        },
+    },
+})
+-- === END: magnataur ===
+
+-- === ENTRY: moknathal ===
+-- generated: 1235868b7e23
+NS.RegisterSpecies("moknathal", {
+    kind = "faction",
+    title = "Mok'nathal",
+    subtitle = "Faction",
+    source = "Mok'nathal",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mok'nathal" },
+    facts = {
+        { "Affiliation", "Horde" },
+        { "Faction", "Horde" },
+    },
+    summary = [=[
+        The mok'nathal (also spelled Mok'Nathal or Mok'Nathal Clan) are half-ogre, half-orc hybrids. Most mok'nathal are part of a clan found in Outland, though it is nearly defunct. Rexxar, the disowned son of chieftain Leoroxx, was the only remaining one left on Azeroth. Their last remaining settlement is Mok'Nathal Village in the eastern area of the Blade's Edge Mountains.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Name meaning",
+            text = [=[
+                - Leoroxx states that "being born a half-breed does not make you Mok'Nathal", implying that being Mok'Nathal may not be a racial designation, but rather a philosophy. It may also be related to the fact that not all mok'nathal are half-ogres.
+                - The name mok'nathal has been used to refer to as a race, and Mok'Nathal as well.
+            ]=],
+        },
+        {
+            title = "Members",
+            text = [=[
+                Other named beastmasters who may or may not be mok'nathal include Mag Bearmaul, Tagar Bearclaw, Gorsh Talonfang, Maxx Rocmane, Gaz Boartusk, Mok Rocksnout, and Gish Eagle Eye.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origins",
+            -- Mentioned: Reforged, Warsong clan, Shattered Hand clan, Gorian Empire, Draenor, Nagrand
+            -- zones = { "" },
+            text = [=[
+                After battles with the Warsong clan and the rebellion of the Shattered Hand clan, the Gorian Empire was losing power on Draenor, and their hold on Nagrand was broken forever. Imperator Kelgrok of the Bladespire clan was greatly troubled by these events and determined to keep his hold on Frostfire Ridge. He did not only mean to keep defenses up but to expand. To make up for the ogres' low numbers, Bladespire sorcerers had conducted cruel experiments to create new creatures that could be used as labor, and the greatest result came from selective breeding between ogres and enslaved orcs. The children of these forced unions were called mok'nathal, possessing the strength of ogres and the intelligence of orcs. The Bladespire kept the mok'nathal in chains and bred them together to create even more. To ensure their loyalty, the ogres threatened to kill entire families if even one of the members rebelled.
+
+                In Year 11 BDP, Imperator Kelgrok unshackled many of these mok'nathal and ordered them to make war on the orcs of Frostfire Ridge. The mok'nathal formed the bulk of the Bladespire army that rampaged across Frostfire, seizing many tracts of resource-rich land. Chieftain Garad of the Frostwolf clan called upon the Whiteclaw and Thunderlord clans that lived nearby to unite, but the Thunderlords - led by Garad's estranged son Fenris Wolfbrother - rejected the offer. Thunderlord orcs raided Bladespire settlements alone in the dead of night, slaughtering young and old alike. In the meantime, the united Frostwolf and Whiteclaw army fought the Bladespire and managed to capture a number of mok'nathal, including their elder Leoroxx.
+
+                Garad was surprised to learn that Leoroxx and the other mok'nathal were not willing servants but slaves. Garad and Leoroxx came to an agreement to help each other destroy the Bladespire clan forever. Leoroxx returned to Bladespire Hold and incited open rebellion among the mok'nathal. They rose up against their oppressors and set fire to the stronghold as the Frostwolves and Whiteclaws crashed into Bladespire's outer defenses. The Battle of Bladespire dragged on for a full bloody day before the orcs and mok'nathal drove the ogres out. In the heart of the fortress, Leoroxx strangled Imperator Kelgrok with the chains he had worn for so much of his life.
+
+                The orcs and mok'nathal had won but at the cost of many lives, including Garad's son, Ga'nar, who had sacrificed himself to let many young mok'nathal escape. Afterward, Garad offered Leoroxx and his people land in Frostfire, but Leoroxx declined because he knew the half-breeds would never truly be accepted by the orcs. The mok'nathal settled in a remote corner of Gorgrond. Resources were scarce, but they were able to live in peace. They swore off fighting, only taking up arms to defend their meager lands from threats. At some point, the mok'nathal pushed the Bladespire ogres to Bladespire Outpost. Whether this refers to this battle or another one is unclear.
+            ]=],
+        },
+        {
+            title = "Rise of the Horde",
+            -- Mentioned: Horde, Warchief, Blackhand, Warrith, draenei, The Dragons of Outland
+            -- zones = { "" },
+            text = [=[
+                Eventually, a force of orcs known as the Horde arose on Draenor. Warchief Blackhand offered ogres and mok'nathal a place in the Horde to increase his numbers. According to Warrith, the mok'nathal are bitter enemies of all draenei, having hunted them all but to extinction.
+
+                After the fall of Shattrath City and Auchindoun, Blackhand considered annihilating the mok'nathal in 2 BDP. Rexxar, son of Leoroxx, had joined the Horde and convinced Blackhand to spare his people. He had not agreed with his father's isolationist policies and longed for battle, as well as believing the Horde could help the mok'nathal find sources of water and food. However, in time Rexxar would learn the Horde's purpose was not noble.
+
+                Rexxar believed the rest of his people had perished on Draenor when the world ripped apart. In the novel Cycle of Hatred, Rexxar is described as "the last of the Mok'Nathal Clan", and it further says that he was "Born of orc and ogre blood both, as most of his now-defunct clan."
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Blade's Edge Mountains, invasion of Outland, ADP, Thunderlord Stronghold, Garm Wolfbrother, Mok'Nathal Village
+            -- zones = { "" },
+            text = [=[
+                During the invasion of Outland in 26 ADP, the Horde claimed Thunderlord Stronghold and from there Rexxar wished to find more of his people and perhaps make peace with his father. In time, Garm Wolfbrother revealed that the Mok'nathal were at Mok'Nathal Village within the eastern Blade's Edge Mountains, while warning that the Mok'nathal were in danger. Though Leoroxx had refused to cooperate with the Old Horde he was willing to work with the New Horde, provided that they proved their worth by slaying Vekh, Gnosh Brognat, and Dreadwing. Leoroxx congratulated them and remarked that slaying the chiefs of the three greatest threats the mok'nathal faced was something to be proud of.
+
+                Meanwhile, Rexxar had discovered that the gronn were directing the Ogres against the Mok'nathal, and with Horde champions by his side would eventually kill Gorgrom the Dragon-Eater and Goc. With their deaths, Rexxar declared the Mok'nathal free.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Kosh'harg, Azeroth, Razor Hill, Thrall, Leoroxx, Old Horde
+            -- zones = { "" },
+            text = [=[
+                In Year 40 ADP, the mok'nathal were invited to attend the first Kosh'harg festival held on Azeroth at Razor Hill by Thrall, which greatly surprised Leoroxx as the mok'nathal were considered half-breeds, lesser than true orcs, by the Old Horde. Seeing how times have changed, Leoroxx decided that the time had come to reconnect with his son, with Silmara hoping their inclusion to the festival would see the mok'nathal end their isolationist policy.
+            ]=],
+        },
+    },
+})
+-- === END: moknathal ===

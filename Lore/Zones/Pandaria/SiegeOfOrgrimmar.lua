@@ -1650,7 +1650,7 @@ NS.RegisterNamedMob(71482, {
 -- === END: 71482 ===
 
 -- === ENTRY: 71479 ===
--- generated: ae0ca4f6788f
+-- generated: 7856b73d828c
 NS.RegisterNamedMob(71479, {
     name = "Fallen Protectors",
     subtitle = "Pandaren",
@@ -1719,7 +1719,7 @@ NS.RegisterNamedMob(71479, {
             ]=],
         },
         {
-            title = "[[Rook Stonetoe]] {{alert|tank}}",
+            title = "[[Rook Stonetoe]]",
             text = [=[
                 - Desperate Measures: Rook Stonetoe calls upon the spirits of his closest friends, which form Embodied Misery, Embodied Sorrow, and Embodied Gloom. These spirits continue their attacks against players until all three are slain.
                 - Vengeful Strikes: Rook Stonetoe enters an offensive stance, stunning his target and inflicting 34% weapon damage in a frontal cone twice per second for 3 sec.
@@ -1729,7 +1729,7 @@ NS.RegisterNamedMob(71479, {
             ]=],
         },
         {
-            title = "[[Embodied Misery]] {{alert|tank}}",
+            title = "[[Embodied Misery]]",
             text = [=[
                 - Defiled Ground: Embodied Misery smashes the ground with fervor, inflicting 350,000 Physical damage to enemies within 7 yards of the current target. This column burns into the ground, inflicting 100,000 Shadow damage every second to enemies within 7 yards.
             ]=],
@@ -1750,7 +1750,7 @@ NS.RegisterNamedMob(71479, {
             ]=],
         },
         {
-            title = "[[He Softfoot]] {{alert|tank}}",
+            title = "[[He Softfoot]]",
             text = [=[
                 - Desperate Measures: He Softfoot calls upon the spirit of his brother, forming Embodied Anguish, a manifestation that fixates upon the raid member who has the Mark of Anguish. This spirit continues to attack players until it is slain.
                   - Mark of Anguish: Mark of Anguish periodically inflicts 50,000 Shadow damage every second and roots the target. The Marked player gains the ability to transfer the Mark to another friendly player. Embodied Angush's gaze moves to a random target upon killing his current target.
@@ -5665,7 +5665,7 @@ NS.RegisterNamedMob(72490, {
 -- === END: 72490 ===
 
 -- === ENTRY: 71967 ===
--- generated: 86c6a0465d39
+-- generated: 8eeaa1ed4e7f
 NS.RegisterNamedMob(71967, {
     name = "Norushen (tactics)",
     subtitle = "Titanic Watcher",
@@ -5843,7 +5843,7 @@ NS.RegisterNamedMob(71967, {
             ]=],
         },
         {
-            title = "Unleashed Corruption {{Alert|important}}",
+            title = "Unleashed Corruption",
             text = [=[
                 - Whenever players successfully defeat an element of corruption during the Test of Serenity it will be unleashed in the normal realm.
                 - Foul Link: The creatures released from the Test of Serenity copy their damage to the Amalgam of Corruption.
@@ -6712,7 +6712,7 @@ NS.RegisterNamedMob(71393, {
 -- === END: 71393 ===
 
 -- === ENTRY: 71161 ===
--- generated: 567479783451
+-- generated: 6d32b5089e44
 NS.RegisterNamedMob(71161, {
     name = "Paragons of the Klaxxi",
     subtitle = "Mantid",
@@ -6848,7 +6848,7 @@ NS.RegisterNamedMob(71161, {
             ]=],
         },
         {
-            title = "[[Xaril the Poisoned Mind]]{{Alert|tank}}",
+            title = "[[Xaril the Poisoned Mind]]",
             text = [=[
                 - Toxic Injection: When Xaril joins the encounter, he randomly injects all players with one of three different toxins: red, blue, or yellow.
                 - Caustic Blood: Successful melee strikes from Xaril inject a caustic poison into the victim. The injection inflicts 75,000 Nature damage per application to the target every second for 12 sec. If the injection is allowed to stack to 10, a Bloody Explosion occurs. Caustic Blood will fail to hit tanks who are using their Active Mitigation abilities.
@@ -7447,7 +7447,7 @@ NS.RegisterNamedMob(71603, {
 -- === END: 71603 ===
 
 -- === ENTRY: 71889 ===
--- generated: a027bfc38bd0
+-- generated: e1d24c9662b8
 NS.RegisterNamedMob(71889, {
     name = "Spoils of Pandaria",
     subtitle = "Chest",
@@ -7514,7 +7514,7 @@ NS.RegisterNamedMob(71889, {
             ]=],
         },
         {
-            title = "Massive Crate of Goods {{alert|tank}}",
+            title = "Massive Crate of Goods",
             text = [=[
                 These massive crates of goods carry monstrous war-torn creatures. A large amount of Titan Energy powers them, but it may take considerable effort to defeat them.
 
@@ -7537,7 +7537,7 @@ NS.RegisterNamedMob(71889, {
             ]=],
         },
         {
-            title = "Stout Crate of Goods {{alert|tank}}",
+            title = "Stout Crate of Goods",
             text = [=[
                 These hefty crates of goods carry seasoned enemies. A medium amount of Titan Energy fuels their animation and caution should be taken to defeat them.
 

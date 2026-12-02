@@ -1132,7 +1132,7 @@ NS.RegisterNamedMob(77180, {
 -- === END: 77180 ===
 
 -- === ENTRY: 76021 ===
--- generated: e4eb2257dfe3
+-- generated: df4bcd23ddcc
 NS.RegisterNamedMob(76021, {
     name = "Kyrak",
     subtitle = "Dragonman",
@@ -1185,7 +1185,7 @@ NS.RegisterNamedMob(76021, {
             ]=],
         },
         {
-            title = "[[Drakonid Monstrosity|Drakonid Monstrocity]]{{sic}}",
+            title = "[[Drakonid Monstrosity|Drakonid Monstrocity]]",
             text = [=[
                 - Monstrous Swipe: Attacks have a chance to cleave enemies for 34010 Physical damage.
                 - Eruption: Flames erupt in a line in front of the caster, inflicting 57000 to 63000 Fire damage instantly and disorienting enemies, inflicting an additional 5000 Fire damage every 1 sec for 3 sec.

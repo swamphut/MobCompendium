@@ -479,12 +479,13 @@ NS.RegisterSpecies("vulture", {
 -- === END: vulture ===
 
 -- === ENTRY: vine ===
--- generated: 69b370e4820b
+-- generated: 36c835eba0d3
 NS.RegisterSpecies("vine", {
     kind = "species",
     title = "Vine",
     subtitle = "Species",
     source = "Vine",
+    aliases = {  },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "vine" },
     facts = {},
@@ -544,7 +545,7 @@ NS.RegisterSpecies("vine", {
             name = "Weird Growth",
         },
         {
-            name = "Wild crops (many different types) }}",
+            name = "Wild crops (many different types)",
         },
         {
             name = "Bloodpetal Sprout",
@@ -562,7 +563,7 @@ NS.RegisterSpecies("vine", {
             name = "Warpwood Pod",
         },
         {
-            name = "Wyrmtail}}",
+            name = "Wyrmtail",
         },
     },
     -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
@@ -1285,12 +1286,13 @@ NS.RegisterSpecies("valkyr", {
 -- === END: valkyr ===
 
 -- === ENTRY: vigilant ===
--- generated: 416ebc16a889
+-- generated: 18ab7300c8e4
 NS.RegisterSpecies("vigilant", {
     kind = "species",
     title = "Vigilant",
     subtitle = "Species",
     source = "Vigilant",
+    aliases = {  },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "vigilant" },
     facts = {
@@ -1339,7 +1341,7 @@ NS.RegisterSpecies("vigilant", {
             name = "Soulbound Construct",
         },
         {
-            name = "Teluuna Vigilant}}",
+            name = "Teluuna Vigilant",
         },
     },
     -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).

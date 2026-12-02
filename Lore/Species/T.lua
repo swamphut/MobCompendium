@@ -72,12 +72,13 @@ NS.RegisterSpecies("tallstrider", {
 -- === END: tallstrider ===
 
 -- === ENTRY: tentacle ===
--- generated: 745450d60004
+-- generated: 820b73752d96
 NS.RegisterSpecies("tentacle", {
     kind = "species",
     title = "Tentacle",
     subtitle = "Species",
     source = "Tentacle",
+    aliases = {  },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "tentacle" },
     facts = {},
@@ -160,11 +161,7 @@ NS.RegisterSpecies("tentacle", {
     -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
     sections = {
         {
-            title = "Individuals tentacles",
-            text = [=[{{columns|2|]=],
-        },
-        {
-            title = "[[C'Thun]]'s tentacles",
+            title = "C'Thun's tentacles",
             text = [=[
                 - Claw Tentacle - spawned by C'Thun
                 - Eye Tentacle - spawned by C'Thun
@@ -174,7 +171,7 @@ NS.RegisterSpecies("tentacle", {
             ]=],
         },
         {
-            title = "[[Yogg-Saron]]'s tentacles",
+            title = "Yogg-Saron's tentacles",
             text = [=[
                 - Constrictor Tentacle - spawned by Yogg-Saron
                 - Corruptor Tentacle - spawned by Yogg-Saron
@@ -183,7 +180,7 @@ NS.RegisterSpecies("tentacle", {
             ]=],
         },
         {
-            title = "[[Go'rath]]'s tentacles",
+            title = "Go'rath's tentacles",
             text = [=[
                 - Claw of Go'rath
                 - Eye of Go'rath
@@ -191,7 +188,7 @@ NS.RegisterSpecies("tentacle", {
             ]=],
         },
         {
-            title = "[[Deathwing]]'s tentacles",
+            title = "Deathwing's tentacles",
             text = [=[
                 - Arm Tentacle
                 - Blistering Tentacle
@@ -202,7 +199,7 @@ NS.RegisterSpecies("tentacle", {
             ]=],
         },
         {
-            title = "[[Helya]]'s tentacles",
+            title = "Helya's tentacles",
             text = [=[
                 - Destructor Tentacle
                 - Grasping Tentacle
@@ -210,7 +207,7 @@ NS.RegisterSpecies("tentacle", {
             ]=],
         },
         {
-            title = "[[Il'gynoth]]'s tentacles",
+            title = "Il'gynoth's tentacles",
             text = [=[
                 - Corruptor Tentacle
                 - Deathglare Tentacle
@@ -220,21 +217,21 @@ NS.RegisterSpecies("tentacle", {
             ]=],
         },
         {
-            title = "[[Viq'Goth]]'s tentacles",
+            title = "Viq'Goth's tentacles",
             text = [=[
                 - Demolishing Terror
                 - Gripping Terror
             ]=],
         },
         {
-            title = "[[G'huun]] fight tentacles",
+            title = "G'huun fight tentacles",
             text = [=[
                 - Cyclopean Terror
                 - Blightspreader Tendril
             ]=],
         },
         {
-            title = "[[N'Zoth]]'s tentacles",
+            title = "N'Zoth's tentacles",
             text = [=[
                 - Growth-Covered Tentacle
                 - Thrashing Tentacle
@@ -249,7 +246,6 @@ NS.RegisterSpecies("tentacle", {
                 - Tentacle of Markaru - spawned by Markaru
                 - Moat Monster - Ruins of Lordaeron (with only tentacles shown)
                 - Mutant Tentacle - of the Mutant Goblin
-                }}
             ]=],
         },
         {
@@ -370,12 +366,13 @@ NS.RegisterSpecies("tigon", {
 -- === END: tigon ===
 
 -- === ENTRY: titanic_watcher ===
--- generated: 55c117a1e04c
+-- generated: e46a9698f4b4
 NS.RegisterSpecies("titanic_watcher", {
     kind = "species",
     title = "Titanic watcher",
     subtitle = "Species",
     source = "Titanic watcher",
+    aliases = { "titan_watcher" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "titanic watcher" },
     facts = {
@@ -1017,12 +1014,13 @@ NS.RegisterSpecies("target_dummy", {
 -- === END: target_dummy ===
 
 -- === ENTRY: troll ===
--- generated: 710001719ec4
+-- generated: 53bb2581f0c2
 NS.RegisterSpecies("troll", {
     kind = "species",
     title = "Troll",
     subtitle = "Species",
     source = "Troll",
+    aliases = {  },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "troll" },
     facts = {
@@ -1158,9 +1156,10 @@ NS.RegisterSpecies("troll", {
         },
         {
             name = "Vilebranch tribe",
-            leader = "{{NPC",
-            location = "Forest trolls",
-            zones = { "Forest troll" },
+            leader = "Kol'anji",
+            location = "Maisara Deeps, Zul'Aman",
+            zones = { "Maisara Deeps", "Zul'Aman" },
+            requireName = true,
         },
         {
             name = "Witherbark tribe",
@@ -2764,3 +2763,260 @@ NS.RegisterSpecies("threshadon", {
     },
 })
 -- === END: threshadon ===
+
+-- === ENTRY: troll_lich ===
+-- generated: 683cc0c5d12d
+NS.RegisterSpecies("troll_lich", {
+    kind = "species",
+    title = "Troll lich",
+    subtitle = "Species",
+    source = "Troll lich",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "troll lich" },
+    facts = {
+        { "Faction", "Independent, Mueh'zala, G'huun" },
+    },
+    summary = [=[
+        Troll liches are powerful undead trolls found on Zandalar and De Other Side. Their origin is unknown but most of the known ones were created by G'huun, Mueh'zala or their followers, Zul empowered by the power of the blood god was able to create a large number of liches and other types of undead from the trolls buried in Atal'Dazar. And unlike liches of the Scourge, troll liches rely more on shadow and blood magic rather than on death and ice magic, though the former is sometimes practiced by a select few of them. Some troll liches are even seen using up to three phylacteries at a time.
+
+        Some liches among troll kind are even treated as a sort of loa, as the blood trolls gave Kel'vax Deathwalker offerings of corpses, while Zardrax the Empowerer demanded captured Zandalari trolls and Adventurers to serve him in exchange for power.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bloodsworn Defilers",
+        },
+        {
+            name = "Shadow-Borne Witch Doctors",
+        },
+        {
+            name = "Death Speakers",
+        },
+        {
+            name = "Soulbound Spectres",
+        },
+        {
+            name = "Devotees of Mueh'zala",
+        },
+        {
+            name = "Bound Defenders",
+        },
+        {
+            name = "Hollow Soulrenders",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[- - - - - -]=],
+        },
+    },
+})
+-- === END: troll_lich ===
+
+-- === ENTRY: timberling ===
+-- generated: 250c18086e5f
+NS.RegisterSpecies("timberling", {
+    kind = "species",
+    title = "Timberling",
+    subtitle = "Species",
+    source = "Timberling",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "timberling" },
+    facts = {
+        { "Environment", "Temperate and warm forests and marshes" },
+        { "Organization", "Solitary, pair, clump (3–4), or patch (5–12)" },
+    },
+    summary = [=[
+        Timberlings are bog beast-like creatures found in Teldrassil and described as elementals of nature. In some ways they reflect the natural order of plants and animals on Teldrassil, but they have become corrupted and aggressive due to Fel Moss. Following the War of the Thorns, it is unknown if any of them survived the burning of the World Tree.
+
+        In World of Warcraft, they are classified as elementals.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: timberling ===
+
+-- === ENTRY: tolvir ===
+-- generated: e9af3aeda0d8
+NS.RegisterSpecies("tolvir", {
+    kind = "species",
+    title = "Tol'vir",
+    subtitle = "Species",
+    source = "Tol'vir",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tol'vir" },
+    facts = {
+        { "Leader", "(Ramkahen tribe), (Amathet)" },
+        { "Faction", "Pantheon of Order, Old Gods' forces, Scourge (as obsidian destroyers)" },
+    },
+    summary = [=[
+        The tol'vir are a race of feline humanoids found in Uldum. They were originally stone constructs created by the titans to maintain lore repositories and machinery surrounding that area, as well as the city of Ulduar. They possess feline lower bodies and heads, as well as human torsos, and are divided into three distinct tribes: the Ramkahen, the Neferset and the Orsis. Like many other titan-forged, the tol'vir succumbed to the Curse of Flesh, though the Neferset later regained their stone forms due to a pact with Siamat. There was once another society of tol'vir in Northrend, but they were overthrown by the nerubians and transformed into obsidian destroyers.
+
+        The tol'vir made their first named appearance with World of Warcraft: Cataclysm, when Uldum was expanded into a zone of its own. However, they appeared years earlier as the obsidian destroyers, though the connection between them was not made clear until Cataclysm.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                The tol'vir have humanoid upper torsos with a more leonine bottom half. Their faces are also very leonine, with sleek features and sharp fangs. Thick fur of various shading covers their body, with some tol'vir resembling tigers or jaguars, others having an appearance closer to that of lions or panthers.
+
+                Tol'vir children are referred to as cubs.
+
+                Before being afflicted with the Curse of Flesh, the tol'vir had stone bodies and gems encrusted in certain areas. Some Neferset tol'vir were gifted with stone wings.
+            ]=],
+        },
+        {
+            title = "Society",
+            text = [=[
+                In ancient times, the tol'vir were charged with guarding and keeping the structures and artifacts of the benevolent titans. All the combat protocols that the titans programmed into the tol'vir ancestors are still there, though some are part of their instincts, some get passed on as traditions. To this day, the tol'vir keep this charge, but have also established their own cultures and cities in the process. Tol'vir buildings are made of stone and mud, shaped into bricks and placed into cube-like structures. While simple, they are effective at blocking out the harsh sun on the Uldum desert, or cutting out the unforgiving winds.
+
+                Although the systems keeping Uldum hidden from the rest of the world worked flawlessly from the ordering of Azeroth up until the Cataclysm, the tol'vir inside did have some knowledge of what was going on outside their home: many of the titans' security devices in Uldum were in communication with the other titanic cities (Ulduar, Uldaman, etc.). The Halls of Origination were actually the system that Algalon the Observer intended to activate upon his arrival in Ulduar.
+
+                The tol'vir tribes are led by kings and live in what appears to be a monarch system of government. When the king passes on, the oldest living heir will take its place, and so on. Higher ranking members of tol'vir society, such as generals, kings, and high priests, wear headpieces that are shaped like rams or birds. It is known that the tol'vir revere the Titans and their guardians, so these may be shaped in honor of the titan guardians.
+
+                The tol'vir have many sacred areas around Uldum. While the prime religion and beliefs of these creatures are not known at this time (see speculation), it is clear that it is of importance to the Tol'vir, as High priests of the tribes are held in high standing. The Sun Priests, wielders of solar magic, are an ancient order who have walked among all tol'vir tribes. The tol'vir do have gods, which would presumably be either the titans or the watchers inside the Halls of Origination (Rajh and company). Statues of the watchers are a common sight across Uldum.
+
+                According to their beliefs, a crocolisk nest that hatches during the Festival of the Sun is said to be blessed by the river guardian, Sa'bak.
+
+                Tol'vir mummify their dead. They have a Festival of the Sun related to the being known as Sa'bak.
+            ]=],
+        },
+        {
+            title = "Language",
+            text = [=[
+                The tol'vir appear to have their own language, but they can also interact with both Horde and Alliance adventurers, perhaps through Common. It is also not outside the realm of possibility that they speak Titan, the language of their creators.
+            ]=],
+        },
+        {
+            title = "Tribes",
+            text = [=[
+                Three tribes exist in the present day named after the cities they live in: Ramkahen, Orsis (nearly wiped out by Al'Akir) and Neferset. The latter tribe has allied with Deathwing in order to regain the tol'vir's stone form. After Sargeras struck the planet, a fourth tribe known as the Amathet emerged, having been sleeping in underground tombs for thousands of years. The Amathet are comprised entirely of stone tol'vir, presumably having slept through the effects of the Curse of Flesh.
+            ]=],
+        },
+        {
+            title = "Organizations",
+            text = [=[
+                - High Council
+                - Sword of Ramkahen
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Early history",
+            -- Mentioned: titan-forged, Forge of Wills, Azeroth, anubisath, mogu, Highkeeper Ra
+            -- zones = { "" },
+            text = [=[
+                Like most other titan-forged, the tol'vir were created using the Forge of Wills during the ordering of Azeroth. Like the anubisaths and the mogu, many tol'vir accompanied Highkeeper Ra when he traveled south from Ulduar to install the Forge of Origination in the jungles of Uldum, far to the south. After the Forge had been embedded in the land, Ra assigned the tol'vir and anubisaths to watch over the area as he and the rest of his followers continued west to establish the fortress of Ahn'Qiraj. When Ra vanished many years later, most of the tol'vir congregated around Uldum and began developing their own culture, completely separate from that of their northern brethren. When the agents of the treacherous Loken traveled south in search of Ra, they unwittingly afflicted the tol'vir with the Curse of Flesh.
+
+                The tol'vir are described as ancient enemies of the air elementals.
+            ]=],
+        },
+        {
+            title = "Obsidian destroyers",
+            -- Mentioned: Drakkari tribe, troll, aqir, obsidian destroyer, Ulduar, World of Warcraft: Chronicle Volume 1
+            -- zones = { "" },
+            text = [=[
+                When the Drakkari tribe of trolls moved north to hunt down northern aqiri colonies during the war between the trolls and the aqir, they encountered something unexpected: enslaved tol'vir. These "obsidian destroyers", as they were called, had been dwelling outside of Ulduar until the aqir arrived and enslaved them. Despite their ferocious strength, the Drakkari were able to topple the destroyers and their aqiri masters. The northern aqir who survived the war would later evolve into a new race, known as the nerubians, and began adapting the tol'vir's architecture for their own purposes. Although the Scourge would eventually consume the nerubian empire and throw its few remaining tol'vir slaves into the front lines, it's possible that more tol'vir still exist in the hidden titan city of Uldum or deep within the remnants of Azjol-Nerub.
+            ]=],
+        },
+        {
+            title = "Lei Shen and the scouring of Uldum",
+            -- Mentioned: mogu, Lei Shen, new empire, Zandalari
+            -- zones = { "" },
+            text = [=[
+                Millennia later, the tol'vir of Uldum continued trying to endure the ravages of the Curse of Flesh, patiently waiting for instructions from Ra or his mogu followers in the east. Eventually, they received word from a mogu leader known as Lei Shen, the "Thunder King", and in response, they dispatched ambassadors to the east. Lei Shen showed the tol'vir the wonders of his new empire, the rise of which had gone unbeknownst to the western titan-forged. When the mogu announced that he had defeated Ra in battle and that he intended to claim the Forge of Origination for himself, the tol'vir became furious. Refusing the Thunder King's offer of a place of honor in his empire in return for their service, the tol'vir returned to Uldum. Confident that his armies would be able to claim the stronghold with ease, Lei Shen marched west, even inviting many of his Zandalari allies to join him in his impending victory. However, the tol'vir, knowing that they would not be able to face the mogu head-on, prepared a daring plan: to use the Forge of Origination against the Thunder King. When the mogu reached Uldum, the tol'vir activated the weapon, having configured it to only scour the surrounding region. The energies of the Forge instantly killed all life in the region — including a small number of tol'vir defenders who had remained outside the stronghold to act as a distraction — and turned the lush jungle into a barren desert. The tol'vir thereafter used magic to seal off the mountain passes leading into the region in order to ensure that no one would ever attempt to follow in the Thunder King's footsteps.
+            ]=],
+        },
+        {
+            title = "Kings and emperors",
+            -- Mentioned: Relics of the Sun King, Thieving Little Pluckers, Tomb of the Sun King, Seal of the Sun King, Tahret Dynasty Mallet, Pharaoh Tebhotep
+            -- zones = { "" },
+            text = [=[
+                The tol'vir appear to have a long and storied history of various pharaohs, kings, and emperors ruling over the tribes. "Sun King" or "sun-king" is a title mentioned at various places throughout Uldum, such as the Tomb of the Sun King and the Seal of the Sun King. It is unknown what meaning this title carries or carried. The "Tahret dynasty" is so far the only known tol'vir dynasty.
+
+                In the reign of Pharaoh Tebhotep, a plague of serpents struck the Vir'naal River. Nothing could drive away the reptiles. Then, a second plague appeared, this one of desert scarabs. The scarabs fought the serpents until not a one of either creature was left and peace returned to the land.
+
+                Emperor Ninjter was foretold to have a long and prosperous rule. The Ramkahen expected greatness from his reign and hoped that he would be able to end a famine that had apparently been plaguing the tribe, but ultimately Ninjter died young and accomplished little during his reign.
+
+                Unearthed recently in an ancient tomb, the Winged Guardian may have once served one of the ancient tol'vir princes.
+
+                The weaponsmith Irmaat, who worked tirelessly to arm his fellow tol'vir with fine instruments, is known to all tol'vir as one of the greatest minds to ever live in Uldum. Once, he bound four powerful djinn lords from Skywall within a set of scimitars. The weapons became highly coveted among tol'vir warriors, and messengers came from other tol'vir outposts to beg Irmaat for more wonders. Next, the weaponsmith crafted a pair of fist weapons and intended them to hold the power of the Elemental Lord of air, Al'Akir himself. However, Al'Akir set a trap for the weaponsmith: when Irmaat tried to heft his new weapons, they unleashed a great hurricane which destroyed both Irmaat and the city of Ahmtul and hurled the weapons miles away. Those who tried to recover the fists were similarly destroyed by their immense power, and the tol'vir decided to bury the weapons in the desert to prevent anyone from repeating the weaponsmith's folly.
+
+                A legend among the tol'vir tells of a wicked djinn whom the Ramkahen sought to destroy. In an attempt to prevent his own death, the djinn tried to transfer his spirit into the body of a monkey. He was slain right in the middle of the transference, and only a fraction of his essence had moved over - only enough to possess the monkey's paw.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Neferset tribe, Curse of Flesh, Cataclysm, Deathwing, Old God, Neferset
+            -- zones = { "" },
+            text = [=[
+                When the tol'vir were afflicted by the Curse of Flesh, they grieved for their weakened bodies, but there seemed to be nothing they could do to reverse it, so they accepted it and went on with their lives. Even so, many never stopped mourning the loss. As during the Cataclysm, Deathwing returned to the world, he aligned himself with Al'Akir as well as the Old Gods, who were the source of the curse. When Deathwing came to Uldum, he offered the tol'vir a deal: join him, and he would return their original stone forms to them - the curse would be reversed. The Neferset, led by Dark Pharaoh Tekahn, overwhelmingly agreed to the bargain. Menrim, one of the Neferset, felt differently and tried to convince other Neferset that it was a poor idea they would forever be indebted to Al'Akir and Deathwing. Neferset, however, were arrogant, believing they could overthrow them and regain their independence once their old forms had been restored. When the tol'vir of Orsis refused, Al'Akir buried the city beneath the sands in a great windstorm. The Ramkahen were also given the same choice but refused; they, however, have taken steps to ensure their safety after seeing the aftermath of the attack on Orsis.
+
+                With the help of valiant adventurers from both Horde and the Alliance, the Ramkahen has managed to take Neferset City and push the Neferset tribe back. The Ramkahen now control most of the tol'vir settlements in Uldum, while the Neferset still hold the southern part of the delta and their stronghold in the Lost City. More Neferset could be seen in the Vortex Pinnacle.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Cataclysm, Neferset tribe, Ramkahen tribe, Quest for Pandaria
+            -- zones = { "" },
+            text = [=[
+                Months after the Cataclysm, the last five remaining members of the Neferset tribe were captured and put on trial by the Ramkahen tribe. After none of them professed any regret for any of their crimes (in fact, quite the opposite), they were sentenced to death, and due to being stone tol'vir were executed by being crushed.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Li Li Stormstout, monk, Ramkahen, Fists of the Heavens, Broken Isles
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion, Li Li Stormstout and a monk adventurer visited Ramkahen and the tol'vir while searching for the Fists of the Heavens.
+
+                On the Broken Isles, Gharset the Aimtrue joined the Unseen Path and was present at the hunter class hall, Trueshot Lodge.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Zandalar, troll, Shakedown, Lost City of the Tol'vir, Lost and Tormented, Sargeras
+            -- zones = { "" },
+            text = [=[
+                After Zandalar opened its port to non-trolls for the first time in centuries, a group of tol'vir traders arrived to sell their wares. By this time, the Lost City of the Tol'vir had also been occupied by the Ramkahen.
+
+                When Sargeras struck Azeroth with his sword, it unearthed new tombs, and from one the Amathet emerged. They spoke little to other tol'vir, believing them to be betrayers of their sacred duties, and believed that they, stewards of the titans, should alone control the Azerite. When they realized that Rajh and his kin were slain, they somehow constructed their own new keepers. It was later revealed that the Forge they had was in fact the Forge of Origination - the Amathet began to assault the Halls of Origination and surrounding areas of Uldum in order to reoriginate the planet and free it from the Old Gods, bringing them in conflict with the Ramkahen as reorigination would also kill everyone else. The Ramkahen formed the Uldum Accord by allying with the Explorers' League and Wastewander. They defended Uldum and the Halls of Origination from both N'Zoth's forces and the Amathet.
+
+                During the conflict, N'Zoth's forces also constructed new obsidian destroyers, and awakened and corrupted dormant ones. They also reanimated the dead Neferset with the Void.
+            ]=],
+        },
+    },
+})
+-- === END: tolvir ===
+
+-- === ENTRY: tar_beast ===
+-- generated: 9f0ee4aa3ff3
+NS.RegisterSpecies("tar_beast", {
+    kind = "species",
+    title = "Tar beast",
+    subtitle = "Species",
+    source = "Tar beast",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tar beast" },
+    creatureTypes = { "Beast" },
+    facts = {
+        { "Environment", "Temperate marshes" },
+        { "Organization", "Solitary" },
+    },
+    summary = [=[
+        Tar beasts are bog beast-like creatures that live around the Lakkari Tar Pits in Un'Goro Crater. They are classified as elementals in wow.
+
+        Tara planned to get rich by creating glue from super-sticky tar, and asked adventurers to help her by scraping the substance from tar beast corpses.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: tar_beast ===
