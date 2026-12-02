@@ -21,6 +21,11 @@ local lastProcessedDMState = {
     rowsBySpell = {},
 }
 local lastHarvestedFoughtIDs = {} -- [npcID] = true; last combat segment's canonical enemies (for /mobcdm diagnostics)
+local lastAuraScanByGUID = {}     -- [guid] = GetTime(); throttles the out-of-combat buff scan per creature
+
+-- Ambient pre-combat buffs rarely change, but the scan is triggered by every UNIT_HEALTH/UNIT_FLAGS
+-- event (e.g. mobs other players are fighting), so rescanning the same creature is throttled.
+local AURA_SCAN_INTERVAL = 2
 
 -- C_DamageMeter DamageTaken includes melee swings and player self-damage mechanics (such as
 -- Brewmaster Stagger ticks) whose spell IDs do not appear in C_SpellBook.IsSpellKnownOrInSpellBook().
@@ -44,6 +49,7 @@ function Core.ResetSpellHarvesterSession()
     pendingNpcSpells = {}
     preCombatPlayerDebuffs = {}
     lastKnownPlayerDebuffs = {}
+    lastAuraScanByGUID = {}
     pendingHarvest = nil
     harvestSeq = harvestSeq + 1
     combatSessionHasUnknownSource = false
@@ -189,9 +195,15 @@ function Core.ScanPreCombatUnitAuras(unit, guid)
     if Core.inCombat or not guid or not C_UnitAuras or not C_UnitAuras.GetAuraDataByIndex then
         return
     end
+    local now = GetTime()
+    local lastScan = lastAuraScanByGUID[guid]
+    if lastScan and (now - lastScan) < AURA_SCAN_INTERVAL then
+        return
+    end
     if AreAurasSecret() then
         return
     end
+    lastAuraScanByGUID[guid] = now
     for i = 1, 20 do
         local ok, aura = pcall(C_UnitAuras.GetAuraDataByIndex, unit, i, "HELPFUL")
         if not ok or not aura then
@@ -312,13 +324,12 @@ local function IsSpellLikelyFromAnotherNearbyMob(singleNpcID, spellID)
 
     -- 3. Check any other mob registered in the exact same specific sub-zone (e.g. "Zeth'Gor, Hellfire Peninsula").
     local singleZone = type(singleNamed.zone) == "string" and singleNamed.zone or nil
-    if singleZone and singleZone:find(",", 1, true) and not singleZone:find(";", 1, true)
-        and NS.Lore and type(NS.Lore.NamedMobs) == "table" then
-        for otherID, otherNamed in pairs(NS.Lore.NamedMobs) do
-            if type(otherID) == "number" and otherNamed ~= singleNamed and otherNamed.zone == singleZone then
-                if NamedEntryOwnsSpell(otherNamed) then
-                    return true
-                end
+    local sameZoneNamed = singleZone and singleZone:find(",", 1, true) and not singleZone:find(";", 1, true)
+        and NS.Lore and NS.Lore.NamedMobsByZone and NS.Lore.NamedMobsByZone[singleZone]
+    if sameZoneNamed then
+        for _, otherNamed in pairs(sameZoneNamed) do
+            if otherNamed ~= singleNamed and NamedEntryOwnsSpell(otherNamed) then
+                return true
             end
         end
     end
@@ -698,6 +709,10 @@ function Core.OnUnitSpellCast(event, unitTarget, _, spellID)
         if Core.NotePlayerAction then
             Core.NotePlayerAction()
         end
+        return
+    end
+
+    if Core.IsGroupUnitToken(unitTarget) then
         return
     end
 

@@ -132,6 +132,7 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
             spells = {},
             encounters = {},
         }
+        Core.IndexEntryName(npcID, finalName)
         newMob = true
         if MobCompendiumDB.settings and MobCompendiumDB.settings.printNew then
             print("|cff00ffffMobCompendium:|r Discovered " .. finalName .. " (" .. (finalType or "Unknown") .. ")!")
@@ -156,6 +157,7 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
     -- Never overwrite a previously resolved creature name with the loot fallback placeholder.
     if finalName and finalName ~= "Unknown (Looted)" then
         entry.name = finalName
+        Core.IndexEntryName(npcID, finalName)
     end
 
     if not entry.encounters[location.encounterKey] then
@@ -297,6 +299,7 @@ function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
     local upgradedName = false
     if name and (not entry.name or entry.name == "Unknown (Looted)") then
         entry.name = name
+        Core.IndexEntryName(npcID, name)
         changed = true
         upgradedName = true
         if NS.LoreEngine and NS.LoreEngine.InvalidateMobSpecies then
@@ -319,11 +322,11 @@ function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
 
     -- If an AoE-looted placeholder resolves to the same name/rank/zone as an existing entry,
     -- merge it immediately and suppress any duplicate discovery toast.
-    if upgradedName and entry.encounters then
-        local lowerName = strlower(name)
-        for existingID, existingEntry in pairs(MobCompendiumDB) do
-            if type(existingID) == "number" and existingID ~= npcID and type(existingEntry) == "table"
-                and type(existingEntry.name) == "string" and strlower(existingEntry.name) == lowerName
+    local sameNameIDs = upgradedName and entry.encounters and Core.GetEntryIDsByName(name)
+    if sameNameIDs then
+        for existingID, _ in pairs(sameNameIDs) do
+            local existingEntry = MobCompendiumDB[existingID]
+            if existingID ~= npcID and type(existingEntry) == "table"
                 and Core.EntriesOverlapZoneAndRank(existingEntry, entry) then
                 Core.MergeEntryInto(npcID, existingID)
                 pendingCreatureToast[npcID] = nil

@@ -146,14 +146,19 @@ function Core.IsUnitEngagedWithGroup(unit)
     return false
 end
 
+-- Refreshed on every in-combat unit event, so the record is updated in place rather than
+-- reallocated each time (avoids constant garbage during fights).
 function Core.MarkEngaged(guid, npcID, meta)
-    engagedGUIDs[guid] = {
-        npcID = npcID,
-        name = meta and meta.name or nil,
-        rank = meta and meta.rank or "unknown",
-        type = meta and meta.type or nil,
-        time = GetTime(),
-    }
+    local rec = engagedGUIDs[guid]
+    if not rec then
+        rec = {}
+        engagedGUIDs[guid] = rec
+    end
+    rec.npcID = npcID
+    rec.name = meta and meta.name or nil
+    rec.rank = meta and meta.rank or "unknown"
+    rec.type = meta and meta.type or nil
+    rec.time = GetTime()
     if npcID and Core.RecordCombatNpc then
         Core.RecordCombatNpc(npcID)
     end
@@ -209,7 +214,7 @@ local function TryConfirmKillFromUnit(unit, guid, npcID, meta)
 end
 
 function Core.ObserveUnit(unit)
-    if not NS.IsSafe(unit) or type(unit) ~= "string" then
+    if not NS.IsSafe(unit) or type(unit) ~= "string" or Core.IsGroupUnitToken(unit) then
         return
     end
     if not Core.SafeVal(UnitExists(unit)) then

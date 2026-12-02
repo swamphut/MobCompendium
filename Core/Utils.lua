@@ -33,6 +33,18 @@ function Core.SafeUnitName(unit)
     return Core.SafeVal(UnitName(unit))
 end
 
+-- These tokens (and their pets) never carry a Creature GUID; rejecting them by name skips the
+-- GUID work they would otherwise cost on every UNIT_HEALTH/cast event in groups.
+function Core.IsGroupUnitToken(unit)
+    if type(unit) ~= "string" then
+        return false
+    end
+    return unit == "player"
+        or strfind(unit, "^party") ~= nil
+        or strfind(unit, "^raid") ~= nil
+        or strfind(unit, "^arena") ~= nil
+end
+
 -- Only Creature and Vehicle GUIDs represent NPCs with stable numeric npcIDs suitable for the compendium;
 -- players, pets, and game objects are excluded to avoid invalid model IDs or non-mob entries.
 function Core.SafeParseCreatureGUID(guid)

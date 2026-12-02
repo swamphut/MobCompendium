@@ -9,6 +9,7 @@ NS.Lore.SpeciesByAlias = NS.Lore.SpeciesByAlias or {}
 NS.Lore.NamedMobs = NS.Lore.NamedMobs or {}
 NS.Lore.NamedMobByAlias = NS.Lore.NamedMobByAlias or {}
 NS.Lore.NamedMobsByName = NS.Lore.NamedMobsByName or {}
+NS.Lore.NamedMobsByZone = NS.Lore.NamedMobsByZone or {} -- [exact zone string] = { [key] = data }, numeric npcID keys only
 
 -- Strips shared leading indentation from Lua multi-line [[ ... ]] blocks so lore files
 -- can stay cleanly indented in text editors while rendering flush-left in WoW FontStrings.
@@ -112,7 +113,16 @@ function NS.RegisterNamedMob(idOrKey, data)
     local key = (idType == "string") and idOrKey:lower() or idOrKey
     data.key = key
     data.npcID = (idType == "number") and idOrKey or nil
+
+    local previous = NS.Lore.NamedMobs[key]
+    if previous and type(previous.zone) == "string" and NS.Lore.NamedMobsByZone[previous.zone] then
+        NS.Lore.NamedMobsByZone[previous.zone][key] = nil
+    end
     NS.Lore.NamedMobs[key] = data
+    if idType == "number" and type(data.zone) == "string" and data.zone ~= "" then
+        NS.Lore.NamedMobsByZone[data.zone] = NS.Lore.NamedMobsByZone[data.zone] or {}
+        NS.Lore.NamedMobsByZone[data.zone][key] = data
+    end
 
     if type(data.aliasIDs) == "table" then
         for _, aliasID in ipairs(data.aliasIDs) do

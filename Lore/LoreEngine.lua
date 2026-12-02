@@ -489,12 +489,13 @@ function LoreEngine.FindDBEntryForNpcID(npcID)
     -- Fallback for cross-links like [[npc:53704|Corsac Fox]] or slug-keyed entries like
     -- [[npc:fe_feng_ruffian|Fe-Feng Ruffian]] when the player encountered a clone/phase npcID.
     local named = NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[lookupKey]
-    if named and type(named.name) == "string" and named.name ~= "" then
-        local lowerTarget = named.name:lower()
+    local sameNameIDs = named and type(named.name) == "string" and named.name ~= ""
+        and NS.Core and NS.Core.GetEntryIDsByName and NS.Core.GetEntryIDsByName(named.name)
+    if sameNameIDs then
         local fallbackData, fallbackID = nil, nil
-        for id, data in pairs(MobCompendiumDB) do
-            if type(id) == "number" and type(data) == "table" and type(data.name) == "string"
-                and data.name:lower() == lowerTarget then
+        for id, _ in pairs(sameNameIDs) do
+            local data = MobCompendiumDB[id]
+            if type(data) == "table" then
                 if type(named.zone) == "string" and named.zone ~= "" and type(data.encounters) == "table" then
                     local zoneSet = {}
                     for _, enc in pairs(data.encounters) do

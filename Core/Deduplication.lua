@@ -9,6 +9,60 @@ local Core = NS.Core
 
 local aliasToCanonical = {} -- [cloneNpcID] = canonicalNpcID; merges same-name/rank/zone Blizzard clone IDs
 
+-- [lowerName] = { [npcID] = true }; built lazily on first lookup. Writers only need to add names
+-- (Core.IndexEntryName); renamed or merged-away IDs are pruned when a lookup reads their bucket.
+local idsByLowerName = nil
+
+local function EnsureNameIndex()
+    if idsByLowerName then
+        return idsByLowerName
+    end
+    idsByLowerName = {}
+    if MobCompendiumDB then
+        for id, entry in pairs(MobCompendiumDB) do
+            if type(id) == "number" and type(entry) == "table" and type(entry.name) == "string" and entry.name ~= "" then
+                local key = strlower(entry.name)
+                idsByLowerName[key] = idsByLowerName[key] or {}
+                idsByLowerName[key][id] = true
+            end
+        end
+    end
+    return idsByLowerName
+end
+
+function Core.IndexEntryName(npcID, name)
+    if not idsByLowerName or type(npcID) ~= "number" or type(name) ~= "string" or name == "" then
+        return
+    end
+    local key = strlower(name)
+    idsByLowerName[key] = idsByLowerName[key] or {}
+    idsByLowerName[key][npcID] = true
+end
+
+-- Returns the live set { [npcID] = true } of DB entries named `name` (case-insensitive), or nil.
+-- Callers must not rename entries while iterating it (adding keys mid-pairs() is undefined).
+function Core.GetEntryIDsByName(name)
+    if type(name) ~= "string" or name == "" or not MobCompendiumDB then
+        return nil
+    end
+    local key = strlower(name)
+    local bucket = EnsureNameIndex()[key]
+    if not bucket then
+        return nil
+    end
+    for id, _ in pairs(bucket) do
+        local entry = MobCompendiumDB[id]
+        if type(entry) ~= "table" or type(entry.name) ~= "string" or strlower(entry.name) ~= key then
+            bucket[id] = nil
+        end
+    end
+    if next(bucket) == nil then
+        idsByLowerName[key] = nil
+        return nil
+    end
+    return bucket
+end
+
 function NS.ResolveCanonicalNpcID(npcID)
     if not npcID then
         return nil
@@ -30,6 +84,7 @@ end
 
 function Core.ResetAliases()
     aliasToCanonical = {}
+    idsByLowerName = nil
 end
 
 function Core.LinkAlias(rawNpcID, canonicalNpcID)
@@ -133,6 +188,7 @@ function Core.MergeEntryInto(sourceID, targetID)
 
     if (not dst.name or dst.name == "Unknown (Looted)") and src.name and src.name ~= "Unknown (Looted)" then
         dst.name = src.name
+        Core.IndexEntryName(targetID, dst.name)
     end
     if (not dst.displayID or dst.displayID <= 0) and type(src.displayID) == "number" and src.displayID > 0 then
         dst.displayID = src.displayID
@@ -254,14 +310,16 @@ local function MatchCanonicalDBEntry(excludeID, mobName, rank, creatureType, loc
         return nil
     end
 
-    local lowerName = strlower(mobName)
+    local candidates = Core.GetEntryIDsByName(mobName)
+    if not candidates then
+        return nil
+    end
     local bestID = nil
     local bestHasLore = false
 
-    for existingID, entry in pairs(MobCompendiumDB) do
-        if type(existingID) == "number" and existingID ~= excludeID and type(entry) == "table"
-            and type(entry.name) == "string" and strlower(entry.name) == lowerName
-            and type(entry.encounters) == "table" then
+    for existingID, _ in pairs(candidates) do
+        local entry = MobCompendiumDB[existingID]
+        if existingID ~= excludeID and type(entry) == "table" and type(entry.encounters) == "table" then
             for _, enc in pairs(entry.encounters) do
                 if EncounterMatchesLocation(enc, location)
                     and RanksCompatible(enc.rank, rank)
