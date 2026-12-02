@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 17281 ===
+-- generated: 87a559f8d09e
 NS.RegisterNamedMob(17281, {
     name = "Bonechewer Ripper",
     subtitle = "Fel orc · Bonechewer clan",
@@ -38,6 +39,7 @@ NS.RegisterNamedMob(17281, {
 -- === END: 17281 ===
 
 -- === ENTRY: 17306 ===
+-- generated: befce01126ca
 NS.RegisterNamedMob(17306, {
     name = "Watchkeeper Gargolmar",
     subtitle = "Fel orc · Shattered Hand clan, Illidari",
@@ -149,6 +151,7 @@ NS.RegisterNamedMob(17306, {
 -- === END: 17306 ===
 
 -- === ENTRY: 17264 ===
+-- generated: cfb569fcb0fe
 NS.RegisterNamedMob(17264, {
     name = "Bonechewer Ravener",
     subtitle = "Fel orc · Bonechewer clan",
@@ -177,6 +180,7 @@ NS.RegisterNamedMob(17264, {
 -- === END: 17264 ===
 
 -- === ENTRY: 17455 ===
+-- generated: eddd3c414aa1
 NS.RegisterNamedMob(17455, {
     name = "Bonechewer Beastmaster",
     subtitle = "Fel orc · Bonechewer clan, Fel Horde",
@@ -222,6 +226,7 @@ NS.RegisterNamedMob(17455, {
 -- === END: 17455 ===
 
 -- === ENTRY: 17259 ===
+-- generated: c869e825908f
 NS.RegisterNamedMob(17259, {
     name = "Bonechewer Hungerer",
     subtitle = "Fel orc · Bonechewer clan, Fel Horde",
@@ -276,6 +281,7 @@ NS.RegisterNamedMob(17259, {
 -- === END: 17259 ===
 
 -- === ENTRY: 17537 ===
+-- generated: fbd2c1768f9c
 NS.RegisterNamedMob(17537, {
     name = "Vazruden",
     subtitle = "Fel orc · Fel Horde, Illidari",
@@ -454,6 +460,7 @@ NS.RegisterNamedMob(17537, {
 -- === END: 17537 ===
 
 -- === ENTRY: 17540 ===
+-- generated: 5bbec73f02c0
 NS.RegisterNamedMob(17540, {
     name = "Fiendish Hound",
     subtitle = "Felhound",
@@ -476,6 +483,7 @@ NS.RegisterNamedMob(17540, {
 -- === END: 17540 ===
 
 -- === ENTRY: 17269 ===
+-- generated: 012b9b16fc68
 NS.RegisterNamedMob(17269, {
     name = "Bleeding Hollow Darkcaster",
     subtitle = "Fel orc · Bleeding Hollow, Fel Horde",
@@ -527,6 +535,7 @@ NS.RegisterNamedMob(17269, {
 -- === END: 17269 ===
 
 -- === ENTRY: 17308 ===
+-- generated: 257ec05c09f0
 NS.RegisterNamedMob(17308, {
     name = "Omor the Unscarred",
     subtitle = "Terrorguard · Illidari",
@@ -684,6 +693,7 @@ NS.RegisterNamedMob(17308, {
 -- === END: 17308 ===
 
 -- === ENTRY: 17536 ===
+-- generated: db52b46faf86
 NS.RegisterNamedMob(17536, {
     name = "Nazan",
     subtitle = "Nether drake",
@@ -729,6 +739,7 @@ NS.RegisterNamedMob(17536, {
 -- === END: 17536 ===
 
 -- === ENTRY: 17270 ===
+-- generated: 60f0bf4b118d
 NS.RegisterNamedMob(17270, {
     name = "Bleeding Hollow Archer",
     subtitle = "Fel orc · Bleeding Hollow clan",
@@ -756,6 +767,7 @@ NS.RegisterNamedMob(17270, {
 -- === END: 17270 ===
 
 -- === ENTRY: 17280 ===
+-- generated: 2bc6475aaede
 NS.RegisterNamedMob(17280, {
     name = "Shattered Hand Warhound",
     subtitle = "Wolf · Shattered Hand clan",
@@ -791,6 +803,7 @@ NS.RegisterNamedMob(17280, {
 -- === END: 17280 ===
 
 -- === ENTRY: 17517 ===
+-- generated: 1eacbd7d5dd4
 NS.RegisterNamedMob(17517, {
     name = "Hellfire Sentry",
     subtitle = "Fel orc · Fel Horde",
@@ -819,6 +832,7 @@ NS.RegisterNamedMob(17517, {
 -- === END: 17517 ===
 
 -- === ENTRY: 17309 ===
+-- generated: f67bd97648cf
 NS.RegisterNamedMob(17309, {
     name = "Hellfire Watcher",
     subtitle = "Fel orc",
@@ -847,6 +861,7 @@ NS.RegisterNamedMob(17309, {
 -- === END: 17309 ===
 
 -- === ENTRY: 17271 ===
+-- generated: f1f80d4f0e5f
 NS.RegisterNamedMob(17271, {
     name = "Bonechewer Destroyer",
     subtitle = "Fel orc · Bonechewer clan, Fel Horde",
@@ -905,6 +920,7 @@ NS.RegisterNamedMob(17271, {
 -- === END: 17271 ===
 
 -- === ENTRY: 17478 ===
+-- generated: e895a896435b
 NS.RegisterNamedMob(17478, {
     name = "Bleeding Hollow Scryer",
     subtitle = "Fel orc",

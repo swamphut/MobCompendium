@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 17722 ===
+-- generated: df4e4ee421e0
 NS.RegisterNamedMob(17722, {
     name = "Coilfang Sorceress",
     subtitle = "Naga · Coilfang tribe",
@@ -42,6 +43,7 @@ NS.RegisterNamedMob(17722, {
 -- === END: 17722 ===
 
 -- === ENTRY: 21696 ===
+-- generated: c11ae813fd55
 NS.RegisterNamedMob(21696, {
     name = "Steam Surger",
     subtitle = "Water elemental",
@@ -68,6 +70,7 @@ NS.RegisterNamedMob(21696, {
 -- === END: 21696 ===
 
 -- === ENTRY: 21338 ===
+-- generated: 14662792b477
 NS.RegisterNamedMob(21338, {
     name = "Coilfang Leper",
     subtitle = "Leper gnome · Coilfang tribe",
@@ -137,6 +140,7 @@ NS.RegisterNamedMob(21338, {
 -- === END: 21338 ===
 
 -- === ENTRY: 17797 ===
+-- generated: 84c9e76976a1
 NS.RegisterNamedMob(17797, {
     name = "Hydromancer Thespia",
     subtitle = "Naga · Coilfang tribe",
@@ -240,6 +244,7 @@ NS.RegisterNamedMob(17797, {
 -- === END: 17797 ===
 
 -- === ENTRY: 17798 ===
+-- generated: 3cfe5927b4a2
 NS.RegisterNamedMob(17798, {
     name = "Warlord Kalithresh",
     subtitle = "Naga · Illidan's Naga, Coilfang tribe, Illidari",
@@ -428,6 +433,7 @@ NS.RegisterNamedMob(17798, {
 -- === END: 17798 ===
 
 -- === ENTRY: 17801 ===
+-- generated: a079e3b7e34e
 NS.RegisterNamedMob(17801, {
     name = "Coilfang Siren",
     subtitle = "Naga · Coilfang tribe",
@@ -466,6 +472,7 @@ NS.RegisterNamedMob(17801, {
 -- === END: 17801 ===
 
 -- === ENTRY: 17721 ===
+-- generated: 84940be80d30
 NS.RegisterNamedMob(17721, {
     name = "Coilfang Engineer",
     subtitle = "Naga · Coilfang tribe",
@@ -507,6 +514,7 @@ NS.RegisterNamedMob(17721, {
 -- === END: 17721 ===
 
 -- === ENTRY: 17805 ===
+-- generated: d57f667d8fbe
 NS.RegisterNamedMob(17805, {
     name = "Coilfang Slavemaster",
     subtitle = "Naga · Coilfang tribe",
@@ -544,6 +552,7 @@ NS.RegisterNamedMob(17805, {
 -- === END: 17805 ===
 
 -- === ENTRY: 17796 ===
+-- generated: a1f6fb52ec7e
 NS.RegisterNamedMob(17796, {
     name = "Mekgineer Steamrigger",
     subtitle = "Leper gnome · Coilfang tribe (hired)",
@@ -659,6 +668,7 @@ NS.RegisterNamedMob(17796, {
 -- === END: 17796 ===
 
 -- === ENTRY: 17917 ===
+-- generated: 09fdf9976cf8
 NS.RegisterNamedMob(17917, {
     name = "Coilfang Water Elemental",
     subtitle = "Water elemental",
@@ -684,6 +694,7 @@ NS.RegisterNamedMob(17917, {
 -- === END: 17917 ===
 
 -- === ENTRY: 17803 ===
+-- generated: ecb1543868e9
 NS.RegisterNamedMob(17803, {
     name = "Coilfang Oracle",
     subtitle = "Naga · Coilfang tribe",
@@ -736,6 +747,7 @@ NS.RegisterNamedMob(17803, {
 -- === END: 17803 ===
 
 -- === ENTRY: 21695 ===
+-- generated: d4cb9bcb99cf
 NS.RegisterNamedMob(21695, {
     name = "Tidal Surger",
     subtitle = "Water elemental",
@@ -769,6 +781,7 @@ NS.RegisterNamedMob(21695, {
 -- === END: 21695 ===
 
 -- === ENTRY: 17954 ===
+-- generated: 972a935c5a53
 NS.RegisterNamedMob(17954, {
     name = "Naga Distiller",
     subtitle = "Named Creature",
@@ -797,6 +810,7 @@ NS.RegisterNamedMob(17954, {
 -- === END: 17954 ===
 
 -- === ENTRY: 21694 ===
+-- generated: 3f5030a27faa
 NS.RegisterNamedMob(21694, {
     name = "Bog Overlord",
     subtitle = "Fungal giant",
@@ -852,6 +866,7 @@ NS.RegisterNamedMob(21694, {
 -- === END: 21694 ===
 
 -- === ENTRY: 17802 ===
+-- generated: f32b8fca3ad7
 NS.RegisterNamedMob(17802, {
     name = "Coilfang Warrior",
     subtitle = "Naga · Coilfang tribe",
@@ -880,6 +895,7 @@ NS.RegisterNamedMob(17802, {
 -- === END: 17802 ===
 
 -- === ENTRY: 17799 ===
+-- generated: 0637201373c5
 NS.RegisterNamedMob(17799, {
     name = "Dreghood Slave",
     subtitle = "Broken · Dreghood tribe",
@@ -909,6 +925,7 @@ NS.RegisterNamedMob(17799, {
 -- === END: 17799 ===
 
 -- === ENTRY: 17800 ===
+-- generated: 37e694839c93
 NS.RegisterNamedMob(17800, {
     name = "Coilfang Myrmidon",
     subtitle = "Naga · Coilfang tribe",
@@ -969,6 +986,7 @@ NS.RegisterNamedMob(17800, {
 -- === END: 17800 ===
 
 -- === ENTRY: 17951 ===
+-- generated: ba8479793c65
 NS.RegisterNamedMob(17951, {
     name = "Steamrigger Mechanic",
     subtitle = "Leper gnome",

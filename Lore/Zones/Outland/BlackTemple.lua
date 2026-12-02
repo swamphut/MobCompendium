@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 22959 ===
+-- generated: b204d5af7dc1
 NS.RegisterNamedMob(22959, {
     name = "Ardent Host",
     subtitle = "Blood elf · Illidari",
@@ -39,6 +40,7 @@ NS.RegisterNamedMob(22959, {
 -- === END: 22959 ===
 
 -- === ENTRY: 23215 ===
+-- generated: 3a9f0be0b90e
 NS.RegisterNamedMob(23215, {
     name = "Ashtongue Sorcerer",
     subtitle = "Broken · Ashtongue tribe",
@@ -59,6 +61,7 @@ NS.RegisterNamedMob(23215, {
 -- === END: 23215 ===
 
 -- === ENTRY: 22846 ===
+-- generated: 1d4fac77dcbf
 NS.RegisterNamedMob(22846, {
     name = "Ashtongue Stormcaller",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -104,6 +107,7 @@ NS.RegisterNamedMob(22846, {
 -- === END: 22846 ===
 
 -- === ENTRY: 22883 ===
+-- generated: a0b04f18bb5e
 NS.RegisterNamedMob(22883, {
     name = "Aqueous Spawn",
     subtitle = "Water elemental",
@@ -143,6 +147,7 @@ NS.RegisterNamedMob(22883, {
 -- === END: 22883 ===
 
 -- === ENTRY: 23398 ===
+-- generated: 6d5998f4fa26
 NS.RegisterNamedMob(23398, {
     name = "Angered Soul Fragment",
     subtitle = "Wraith",
@@ -169,6 +174,7 @@ NS.RegisterNamedMob(23398, {
 -- === END: 23398 ===
 
 -- === ENTRY: 22847 ===
+-- generated: fb374b3125c4
 NS.RegisterNamedMob(22847, {
     name = "Ashtongue Primalist",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -224,6 +230,7 @@ NS.RegisterNamedMob(22847, {
 -- === END: 22847 ===
 
 -- === ENTRY: 23216 ===
+-- generated: 7b111f28be42
 NS.RegisterNamedMob(23216, {
     name = "Ashtongue Defender",
     subtitle = "Broken · Ashtongue tribe",
@@ -266,6 +273,7 @@ NS.RegisterNamedMob(23216, {
 -- === END: 23216 ===
 
 -- === ENTRY: 23523 ===
+-- generated: b2b39b965d5f
 NS.RegisterNamedMob(23523, {
     name = "Ashtongue Elementalist",
     subtitle = "Broken · Ashtongue tribe",
@@ -301,6 +309,7 @@ NS.RegisterNamedMob(23523, {
 -- === END: 23523 ===
 
 -- === ENTRY: 23421 ===
+-- generated: 5d931a67fe1a
 NS.RegisterNamedMob(23421, {
     name = "Ashtongue Channeler",
     subtitle = "Broken · Ashtongue tribe",
@@ -325,6 +334,7 @@ NS.RegisterNamedMob(23421, {
 -- === END: 23421 ===
 
 -- === ENTRY: 23318 ===
+-- generated: 7a0532b26eda
 NS.RegisterNamedMob(23318, {
     name = "Ashtongue Rogue",
     subtitle = "Broken · Ashtongue tribe",
@@ -364,6 +374,7 @@ NS.RegisterNamedMob(23318, {
 -- === END: 23318 ===
 
 -- === ENTRY: 23374 ===
+-- generated: 5dfdb49f3244
 NS.RegisterNamedMob(23374, {
     name = "Ashtongue Stalker (Black Temple)",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -413,6 +424,7 @@ NS.RegisterNamedMob(23374, {
 -- === END: 23374 ===
 
 -- === ENTRY: 22844 ===
+-- generated: 491edc0084c9
 NS.RegisterNamedMob(22844, {
     name = "Ashtongue Battlelord",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -455,6 +467,7 @@ NS.RegisterNamedMob(22844, {
 -- === END: 22844 ===
 
 -- === ENTRY: 22996 ===
+-- generated: 889f98617e38
 NS.RegisterNamedMob(22996, {
     name = "Blade of Azzinoth",
     subtitle = "Warglaive",
@@ -473,6 +486,7 @@ NS.RegisterNamedMob(22996, {
 -- === END: 22996 ===
 
 -- === ENTRY: 22878 ===
+-- generated: 8d4c74fe5b87
 NS.RegisterNamedMob(22878, {
     name = "Aqueous Lord",
     subtitle = "Water elemental",
@@ -509,6 +523,7 @@ NS.RegisterNamedMob(22878, {
 -- === END: 22878 ===
 
 -- === ENTRY: 22841 ===
+-- generated: 8f7d4feb2d03
 NS.RegisterNamedMob(22841, {
     name = "Shade of Akama (tactics)",
     subtitle = "Broken · Illidari",
@@ -663,6 +678,7 @@ NS.RegisterNamedMob(22841, {
 -- === END: 22841 ===
 
 -- === ENTRY: 22845 ===
+-- generated: 79a5fe3b1085
 NS.RegisterNamedMob(22845, {
     name = "Ashtongue Mystic (Black Temple)",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -733,6 +749,7 @@ NS.RegisterNamedMob(22845, {
 -- === END: 22845 ===
 
 -- === ENTRY: 22881 ===
+-- generated: e9a41d9dccb4
 NS.RegisterNamedMob(22881, {
     name = "Aqueous Surger",
     subtitle = "Water elemental",
@@ -760,6 +777,7 @@ NS.RegisterNamedMob(22881, {
 -- === END: 22881 ===
 
 -- === ENTRY: 23524 ===
+-- generated: 10393ce812f3
 NS.RegisterNamedMob(23524, {
     name = "Ashtongue Spiritbinder",
     subtitle = "Broken · Ashtongue tribe",
@@ -800,6 +818,7 @@ NS.RegisterNamedMob(23524, {
 -- === END: 23524 ===
 
 -- === ENTRY: 22849 ===
+-- generated: 018b63859670
 NS.RegisterNamedMob(22849, {
     name = "Ashtongue Feral Spirit",
     subtitle = "Spirit wolf",
@@ -820,6 +839,7 @@ NS.RegisterNamedMob(22849, {
 -- === END: 22849 ===
 
 -- === ENTRY: 23319 ===
+-- generated: b548ad8b98e4
 NS.RegisterNamedMob(23319, {
     name = "Ashtongue Broken",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -846,6 +866,7 @@ NS.RegisterNamedMob(23319, {
 -- === END: 23319 ===
 
 -- === ENTRY: 22877 ===
+-- generated: 54c23d192bc7
 NS.RegisterNamedMob(22877, {
     name = "Coilskar Wrangler",
     subtitle = "Naga · Coilskar tribe",
@@ -889,6 +910,7 @@ NS.RegisterNamedMob(22877, {
 -- === END: 22877 ===
 
 -- === ENTRY: 23239 ===
+-- generated: b6d09872a66d
 NS.RegisterNamedMob(23239, {
     name = "Bonechewer Combatant",
     subtitle = "Fel orc · Bonechewer clan",
@@ -914,6 +936,7 @@ NS.RegisterNamedMob(23239, {
 -- === END: 23239 ===
 
 -- === ENTRY: 22874 ===
+-- generated: 98d1c1a356d7
 NS.RegisterNamedMob(22874, {
     name = "Coilskar Harpooner (Black Temple)",
     subtitle = "Naga · Coilskar tribe",
@@ -949,6 +972,7 @@ NS.RegisterNamedMob(22874, {
 -- === END: 22874 ===
 
 -- === ENTRY: 22963 ===
+-- generated: 9a37b2fbad4e
 NS.RegisterNamedMob(22963, {
     name = "Bonechewer Worker",
     subtitle = "Fel orc · Bonechewer clan",
@@ -972,6 +996,7 @@ NS.RegisterNamedMob(22963, {
 -- === END: 22963 ===
 
 -- === ENTRY: 22876 ===
+-- generated: 89c8fc35dac2
 NS.RegisterNamedMob(22876, {
     name = "Coilskar Soothsayer",
     subtitle = "Naga · Coilskar tribe",
@@ -1004,6 +1029,7 @@ NS.RegisterNamedMob(22876, {
 -- === END: 22876 ===
 
 -- === ENTRY: 23030 ===
+-- generated: 445eebf6025a
 NS.RegisterNamedMob(23030, {
     name = "Dragonmaw Sky Stalker",
     subtitle = "Fel orc · Dragonmaw clan",
@@ -1032,6 +1058,7 @@ NS.RegisterNamedMob(23030, {
 -- === END: 23030 ===
 
 -- === ENTRY: 22885 ===
+-- generated: 724d38b04407
 NS.RegisterNamedMob(22885, {
     name = "Dragon Turtle (Black Temple)",
     subtitle = "Dragon turtle",
@@ -1064,6 +1091,7 @@ NS.RegisterNamedMob(22885, {
 -- === END: 22885 ===
 
 -- === ENTRY: 22948 ===
+-- generated: 9bc3ff283655
 NS.RegisterNamedMob(22948, {
     name = "Gurtogg Bloodboil",
     subtitle = "Dire orc · Illidari, Bonechewer clan",
@@ -1271,6 +1299,7 @@ NS.RegisterNamedMob(22948, {
 -- === END: 22948 ===
 
 -- === ENTRY: 23237 ===
+-- generated: 35ce34e04534
 NS.RegisterNamedMob(23237, {
     name = "Bonechewer Blood Prophet",
     subtitle = "Fel orc · Bonechewer clan, Fel Horde",
@@ -1304,6 +1333,7 @@ NS.RegisterNamedMob(23237, {
 -- === END: 23237 ===
 
 -- === ENTRY: 23235 ===
+-- generated: 7607cf37df59
 NS.RegisterNamedMob(23235, {
     name = "Bonechewer Blade Fury",
     subtitle = "Fel orc · Bonechewer clan",
@@ -1333,6 +1363,7 @@ NS.RegisterNamedMob(23235, {
 -- === END: 23235 ===
 
 -- === ENTRY: 22875 ===
+-- generated: 9849100222b8
 NS.RegisterNamedMob(22875, {
     name = "Coilskar Sea-Caller (Black Temple)",
     subtitle = "Naga · Coilskar tribe",
@@ -1370,6 +1401,7 @@ NS.RegisterNamedMob(22875, {
 -- === END: 22875 ===
 
 -- === ENTRY: 23222 ===
+-- generated: e6b51b25c4c6
 NS.RegisterNamedMob(23222, {
     name = "Bonechewer Brawler",
     subtitle = "Fel orc · Bonechewer clan",
@@ -1395,6 +1427,7 @@ NS.RegisterNamedMob(23222, {
 -- === END: 23222 ===
 
 -- === ENTRY: 22873 ===
+-- generated: 2fb5fefe1439
 NS.RegisterNamedMob(22873, {
     name = "Coilskar General",
     subtitle = "Naga · Coilskar tribe",
@@ -1430,6 +1463,7 @@ NS.RegisterNamedMob(22873, {
 -- === END: 22873 ===
 
 -- === ENTRY: 23196 ===
+-- generated: 498476450742
 NS.RegisterNamedMob(23196, {
     name = "Bonechewer Behemoth",
     subtitle = "Fel orc · Bonechewer clan",
@@ -1474,6 +1508,7 @@ NS.RegisterNamedMob(23196, {
 -- === END: 23196 ===
 
 -- === ENTRY: 22965 ===
+-- generated: 44250398f91e
 NS.RegisterNamedMob(22965, {
     name = "Devoted Steward",
     subtitle = "Human · Illidari",
@@ -1507,6 +1542,7 @@ NS.RegisterNamedMob(22965, {
 -- === END: 22965 ===
 
 -- === ENTRY: 22955 ===
+-- generated: 96740a3cb52c
 NS.RegisterNamedMob(22955, {
     name = "Charming Patron",
     subtitle = "Human",
@@ -1542,6 +1578,7 @@ NS.RegisterNamedMob(22955, {
 -- === END: 22955 ===
 
 -- === ENTRY: 23223 ===
+-- generated: c29fc7d775f7
 NS.RegisterNamedMob(23223, {
     name = "Bonechewer Spectator",
     subtitle = "Fel orc · Bonechewer clan",
@@ -1573,6 +1610,7 @@ NS.RegisterNamedMob(23223, {
 -- === END: 23223 ===
 
 -- === ENTRY: 22952 ===
+-- generated: cdba9e12db27
 NS.RegisterNamedMob(22952, {
     name = "Veras Darkshadow",
     subtitle = "Blood elf · Illidari",
@@ -1647,6 +1685,7 @@ NS.RegisterNamedMob(22952, {
 -- === END: 22952 ===
 
 -- === ENTRY: 23028 ===
+-- generated: a97282a610bb
 NS.RegisterNamedMob(23028, {
     name = "Bonechewer Taskmaster",
     subtitle = "Fel orc · Bonechewer clan",
@@ -1681,6 +1720,7 @@ NS.RegisterNamedMob(23028, {
 -- === END: 23028 ===
 
 -- === ENTRY: 23236 ===
+-- generated: 04923fba9a21
 NS.RegisterNamedMob(23236, {
     name = "Bonechewer Shield Disciple",
     subtitle = "Fel orc · Bonechewer clan",
@@ -1727,6 +1767,7 @@ NS.RegisterNamedMob(23236, {
 -- === END: 23236 ===
 
 -- === ENTRY: 22869 ===
+-- generated: 23e8dbe21f85
 NS.RegisterNamedMob(22869, {
     name = "Illidari Boneslicer",
     subtitle = "Satyr · Illidari",
@@ -1770,6 +1811,7 @@ NS.RegisterNamedMob(22869, {
 -- === END: 22869 ===
 
 -- === ENTRY: 23469 ===
+-- generated: b09bb90232e2
 NS.RegisterNamedMob(23469, {
     name = "Enslaved Soul",
     subtitle = "Wraith",
@@ -1796,6 +1838,7 @@ NS.RegisterNamedMob(23469, {
 -- === END: 23469 ===
 
 -- === ENTRY: 22949 ===
+-- generated: 742443cb12b5
 NS.RegisterNamedMob(22949, {
     name = "Gathios the Shatterer",
     subtitle = "Blood elf · Illidari",
@@ -1907,6 +1950,7 @@ NS.RegisterNamedMob(22949, {
 -- === END: 22949 ===
 
 -- === ENTRY: 23337 ===
+-- generated: 18057a405906
 NS.RegisterNamedMob(23337, {
     name = "Illidari Centurion",
     subtitle = "Felguard",
@@ -1929,6 +1973,7 @@ NS.RegisterNamedMob(23337, {
 -- === END: 23337 ===
 
 -- === ENTRY: 23330 ===
+-- generated: 8c3cf06a74a0
 NS.RegisterNamedMob(23330, {
     name = "Dragonmaw Wind Reaver",
     subtitle = "Fel orc · Dragonmaw clan",
@@ -1970,6 +2015,7 @@ NS.RegisterNamedMob(23330, {
 -- === END: 23330 ===
 
 -- === ENTRY: 22853 ===
+-- generated: 01308453554e
 NS.RegisterNamedMob(22853, {
     name = "Illidari Defiler",
     subtitle = "Satyr",
@@ -2012,6 +2058,7 @@ NS.RegisterNamedMob(22853, {
 -- === END: 22853 ===
 
 -- === ENTRY: 22954 ===
+-- generated: d06379c56108
 NS.RegisterNamedMob(22954, {
     name = "Illidari Fearbringer",
     subtitle = "Terrorguard · Illidari",
@@ -2049,6 +2096,7 @@ NS.RegisterNamedMob(22954, {
 -- === END: 22954 ===
 
 -- === ENTRY: 22871 ===
+-- generated: 3592ac78b4c1
 NS.RegisterNamedMob(22871, {
     name = "Teron Gorefiend (tactics)",
     subtitle = "Undead",
@@ -2250,6 +2298,7 @@ NS.RegisterNamedMob(22871, {
 -- === END: 22871 ===
 
 -- === ENTRY: 23426 ===
+-- generated: da27b688351c
 NS.RegisterNamedMob(23426, {
     name = "Illidari Council",
     subtitle = "Blood elf",
@@ -2565,6 +2614,7 @@ NS.RegisterNamedMob(23426, {
 -- === END: 23426 ===
 
 -- === ENTRY: 23401 ===
+-- generated: d83990bef1f2
 NS.RegisterNamedMob(23401, {
     name = "Hungering Soul Fragment",
     subtitle = "Wraith",
@@ -2592,6 +2642,7 @@ NS.RegisterNamedMob(23401, {
 -- === END: 23401 ===
 
 -- === ENTRY: 23402 ===
+-- generated: cce62101af90
 NS.RegisterNamedMob(23402, {
     name = "Illidari Battle-mage",
     subtitle = "Blood elf · Illidari",
@@ -2635,6 +2686,7 @@ NS.RegisterNamedMob(23402, {
 -- === END: 23402 ===
 
 -- === ENTRY: 22997 ===
+-- generated: ccb4565759ec
 NS.RegisterNamedMob(22997, {
     name = "Flame of Azzinoth",
     subtitle = "Entropic elemental",
@@ -2670,6 +2722,7 @@ NS.RegisterNamedMob(22997, {
 -- === END: 22997 ===
 
 -- === ENTRY: 23400 ===
+-- generated: 229eb4aefe25
 NS.RegisterNamedMob(23400, {
     name = "Illidari Archon",
     subtitle = "Blood elf · Illidari",
@@ -2732,6 +2785,7 @@ NS.RegisterNamedMob(23400, {
 -- === END: 23400 ===
 
 -- === ENTRY: 22960 ===
+-- generated: 3b378329011b
 NS.RegisterNamedMob(22960, {
     name = "Dragonmaw Wyrmcaller",
     subtitle = "Orc · Dragonmaw clan",
@@ -2779,6 +2833,7 @@ NS.RegisterNamedMob(22960, {
 -- === END: 22960 ===
 
 -- === ENTRY: 23397 ===
+-- generated: 84136aaa215a
 NS.RegisterNamedMob(23397, {
     name = "Illidari Blood Lord",
     subtitle = "Blood elf · Illidari",
@@ -2827,6 +2882,7 @@ NS.RegisterNamedMob(23397, {
 -- === END: 23397 ===
 
 -- === ENTRY: 23403 ===
+-- generated: 353299c92c5d
 NS.RegisterNamedMob(23403, {
     name = "Illidari Assassin",
     subtitle = "Blood elf · Illidari",
@@ -2858,6 +2914,7 @@ NS.RegisterNamedMob(23403, {
 -- === END: 23403 ===
 
 -- === ENTRY: 22929 ===
+-- generated: 5e23ad1ad7a6
 NS.RegisterNamedMob(22929, {
     name = "Greater Shadowfiend",
     subtitle = "Fleshbeast · Illidari",
@@ -2878,6 +2935,7 @@ NS.RegisterNamedMob(22929, {
 -- === END: 22929 ===
 
 -- === ENTRY: 23226 ===
+-- generated: b59f1f80d99e
 NS.RegisterNamedMob(23226, {
     name = "Illidari Elite",
     subtitle = "Blood elf · Illidari",
@@ -2899,6 +2957,7 @@ NS.RegisterNamedMob(23226, {
 -- === END: 23226 ===
 
 -- === ENTRY: 23172 ===
+-- generated: 62afd2e00a23
 NS.RegisterNamedMob(23172, {
     name = "Hand of Gorefiend",
     subtitle = "Fel orc · Shadowmoon clan",
@@ -2923,6 +2982,7 @@ NS.RegisterNamedMob(23172, {
 -- === END: 23172 ===
 
 -- === ENTRY: 23389 ===
+-- generated: 130cb179a6fa
 NS.RegisterNamedMob(23389, {
     name = "Fallen Ally",
     subtitle = "Skeleton",
@@ -2944,6 +3004,7 @@ NS.RegisterNamedMob(23389, {
 -- === END: 23389 ===
 
 -- === ENTRY: 22882 ===
+-- generated: 26fe58551658
 NS.RegisterNamedMob(22882, {
     name = "Shadowmoon Deathshaper",
     subtitle = "Fel orc · Illidari, Shadowmoon clan",
@@ -2999,6 +3060,7 @@ NS.RegisterNamedMob(22882, {
 -- === END: 22882 ===
 
 -- === ENTRY: 23087 ===
+-- generated: 8450097286e1
 NS.RegisterNamedMob(23087, {
     name = "Sewer Crocolisk",
     subtitle = "Crocolisk",
@@ -3017,6 +3079,7 @@ NS.RegisterNamedMob(23087, {
 -- === END: 23087 ===
 
 -- === ENTRY: 22880 ===
+-- generated: 123b90cf2bcb
 NS.RegisterNamedMob(22880, {
     name = "Shadowmoon Champion",
     subtitle = "Fel orc",
@@ -3039,6 +3102,7 @@ NS.RegisterNamedMob(22880, {
 -- === END: 22880 ===
 
 -- === ENTRY: 22855 ===
+-- generated: b2b389cac2f2
 NS.RegisterNamedMob(22855, {
     name = "Illidari Nightlord",
     subtitle = "Nathrezim · Illidari",
@@ -3090,6 +3154,7 @@ NS.RegisterNamedMob(22855, {
 -- === END: 22855 ===
 
 -- === ENTRY: 23375 ===
+-- generated: 55bf4ddc3fcc
 NS.RegisterNamedMob(23375, {
     name = "Shadow Demon",
     subtitle = "Observer",
@@ -3124,6 +3189,7 @@ NS.RegisterNamedMob(23375, {
 -- === END: 23375 ===
 
 -- === ENTRY: 22962 ===
+-- generated: 676a813c3d89
 NS.RegisterNamedMob(22962, {
     name = "Mistress of Woe",
     subtitle = "Shivarra · Illidari",
@@ -3154,6 +3220,7 @@ NS.RegisterNamedMob(22962, {
 -- === END: 22962 ===
 
 -- === ENTRY: 23232 ===
+-- generated: 63a2b83f027e
 NS.RegisterNamedMob(23232, {
     name = "Mutant War Hound",
     subtitle = "Wolf",
@@ -3172,6 +3239,7 @@ NS.RegisterNamedMob(23232, {
 -- === END: 23232 ===
 
 -- === ENTRY: 22945 ===
+-- generated: 3c0deff71e13
 NS.RegisterNamedMob(22945, {
     name = "Shadowmoon Blood Mage",
     subtitle = "Fel orc",
@@ -3203,6 +3271,7 @@ NS.RegisterNamedMob(22945, {
 -- === END: 22945 ===
 
 -- === ENTRY: 23498 ===
+-- generated: c90b70d7463e
 NS.RegisterNamedMob(23498, {
     name = "Parasitic Shadowfiend",
     subtitle = "Fleshbeast",
@@ -3231,6 +3300,7 @@ NS.RegisterNamedMob(23498, {
 -- === END: 23498 ===
 
 -- === ENTRY: 23339 ===
+-- generated: 9e04144c35c1
 NS.RegisterNamedMob(23339, {
     name = "Illidari Heartseeker",
     subtitle = "Satyr · Illidari",
@@ -3282,6 +3352,7 @@ NS.RegisterNamedMob(23339, {
 -- === END: 23339 ===
 
 -- === ENTRY: 22951 ===
+-- generated: 6662ea4ebeb3
 NS.RegisterNamedMob(22951, {
     name = "Lady Malande",
     subtitle = "Blood elf · Illidari",
@@ -3359,6 +3430,7 @@ NS.RegisterNamedMob(22951, {
 -- === END: 22951 ===
 
 -- === ENTRY: 22957 ===
+-- generated: f32a258e0cca
 NS.RegisterNamedMob(22957, {
     name = "Mistress of Dementia",
     subtitle = "Shivarra · Illidari",
@@ -3396,6 +3468,7 @@ NS.RegisterNamedMob(22957, {
 -- === END: 22957 ===
 
 -- === ENTRY: 22887 ===
+-- generated: 98df5e1457d8
 NS.RegisterNamedMob(22887, {
     name = "High Warlord Naj'entus",
     subtitle = "Naga lord · Illidan's Naga, Coilskar tribe, Illidari",
@@ -3563,6 +3636,7 @@ NS.RegisterNamedMob(22887, {
 -- === END: 22887 ===
 
 -- === ENTRY: 22884 ===
+-- generated: ffa57a1c496b
 NS.RegisterNamedMob(22884, {
     name = "Leviathan",
     subtitle = "Hydra · Illidan's Naga, Illidan's forces",
@@ -3607,6 +3681,7 @@ NS.RegisterNamedMob(22884, {
 -- === END: 22884 ===
 
 -- === ENTRY: 22956 ===
+-- generated: 54b4f75c4f59
 NS.RegisterNamedMob(22956, {
     name = "Priestess of Torment (Black Temple)",
     subtitle = "Sayaad · Illidari",
@@ -3654,6 +3729,7 @@ NS.RegisterNamedMob(22956, {
 -- === END: 22956 ===
 
 -- === ENTRY: 23086 ===
+-- generated: 2577b6303fff
 NS.RegisterNamedMob(23086, {
     name = "Sewer Rat",
     subtitle = "Rat",
@@ -3672,6 +3748,7 @@ NS.RegisterNamedMob(23086, {
 -- === END: 23086 ===
 
 -- === ENTRY: 22964 ===
+-- generated: ab991849a914
 NS.RegisterNamedMob(22964, {
     name = "Priestess of Delight (Black Temple)",
     subtitle = "Sayaad · Illidari",
@@ -3719,6 +3796,7 @@ NS.RegisterNamedMob(22964, {
 -- === END: 22964 ===
 
 -- === ENTRY: 23394 ===
+-- generated: 2f43db5d7d46
 NS.RegisterNamedMob(23394, {
     name = "Promenade Sentinel",
     subtitle = "Arcane golem · Illidari",
@@ -3761,6 +3839,7 @@ NS.RegisterNamedMob(23394, {
 -- === END: 23394 ===
 
 -- === ENTRY: 23436 ===
+-- generated: 75ee1451f375
 NS.RegisterNamedMob(23436, {
     name = "Image of Dementia",
     subtitle = "Shivarra",
@@ -3791,6 +3870,7 @@ NS.RegisterNamedMob(23436, {
 -- === END: 23436 ===
 
 -- === ENTRY: 22898 ===
+-- generated: f2f6dee67f64
 NS.RegisterNamedMob(22898, {
     name = "Supremus",
     subtitle = "Abyssal",
@@ -3900,6 +3980,7 @@ NS.RegisterNamedMob(22898, {
 -- === END: 22898 ===
 
 -- === ENTRY: 22947 ===
+-- generated: 78a26e0dbc80
 NS.RegisterNamedMob(22947, {
     name = "Mother Shahraz",
     subtitle = "Shivarra",
@@ -4069,6 +4150,7 @@ NS.RegisterNamedMob(22947, {
 -- === END: 22947 ===
 
 -- === ENTRY: 22950 ===
+-- generated: 4321d675217b
 NS.RegisterNamedMob(22950, {
     name = "High Nethermancer Zerevor",
     subtitle = "Blood elf · Illidari",
@@ -4145,6 +4227,7 @@ NS.RegisterNamedMob(22950, {
 -- === END: 22950 ===
 
 -- === ENTRY: 22953 ===
+-- generated: d38b227db110
 NS.RegisterNamedMob(22953, {
     name = "Wrathbone Flayer",
     subtitle = "Skeleton",
@@ -4183,6 +4266,7 @@ NS.RegisterNamedMob(22953, {
 -- === END: 22953 ===
 
 -- === ENTRY: 23049 ===
+-- generated: 487a2c131c1a
 NS.RegisterNamedMob(23049, {
     name = "Shadowmoon Weapon Master",
     subtitle = "Fel orc · Shadowmoon clan, Illidari",
@@ -4204,6 +4288,7 @@ NS.RegisterNamedMob(23049, {
 -- === END: 23049 ===
 
 -- === ENTRY: 22946 ===
+-- generated: fb7efdfa7b58
 NS.RegisterNamedMob(22946, {
     name = "Shadowmoon War Hound",
     subtitle = "Wolf · Shadowmoon clan, Illidari",
@@ -4224,6 +4309,7 @@ NS.RegisterNamedMob(22946, {
 -- === END: 22946 ===
 
 -- === ENTRY: 23018 ===
+-- generated: 297c2e78cc1c
 NS.RegisterNamedMob(23018, {
     name = "Shadowmoon Houndmaster",
     subtitle = "Fel orc",
@@ -4285,6 +4371,7 @@ NS.RegisterNamedMob(23018, {
 -- === END: 23018 ===
 
 -- === ENTRY: 22917 ===
+-- generated: 199cacdab7a5
 NS.RegisterNamedMob(22917, {
     name = "Illidan Stormrage (tactics)",
     subtitle = "Named Creature",
@@ -4597,6 +4684,7 @@ NS.RegisterNamedMob(22917, {
 -- === END: 22917 ===
 
 -- === ENTRY: 23399 ===
+-- generated: dfafb5fb58b4
 NS.RegisterNamedMob(23399, {
     name = "Suffering Soul Fragment",
     subtitle = "Wraith",
@@ -4635,6 +4723,7 @@ NS.RegisterNamedMob(23399, {
 -- === END: 23399 ===
 
 -- === ENTRY: 23083 ===
+-- generated: 4740bfbaa891
 NS.RegisterNamedMob(23083, {
     name = "Shadowmoon Riding Hound",
     subtitle = "Wolf · Shadowmoon clan, Illidari",
@@ -4675,6 +4764,7 @@ NS.RegisterNamedMob(23083, {
 -- === END: 23083 ===
 
 -- === ENTRY: 23371 ===
+-- generated: b96f1f8c4ed6
 NS.RegisterNamedMob(23371, {
     name = "Shadowmoon Fallen",
     subtitle = "Skeleton · Shadowmoon clan, Illidari",
@@ -4695,6 +4785,7 @@ NS.RegisterNamedMob(23371, {
 -- === END: 23371 ===
 
 -- === ENTRY: 23147 ===
+-- generated: 0a9c2a862d26
 NS.RegisterNamedMob(23147, {
     name = "Shadowmoon Grunt",
     subtitle = "Fel orc · Shadowmoon clan, Illidari",
@@ -4714,6 +4805,7 @@ NS.RegisterNamedMob(23147, {
 -- === END: 23147 ===
 
 -- === ENTRY: 22879 ===
+-- generated: ca04babab261
 NS.RegisterNamedMob(22879, {
     name = "Shadowmoon Soldier",
     subtitle = "Fel orc · Shadowmoon clan, Illidari",
@@ -4745,6 +4837,7 @@ NS.RegisterNamedMob(22879, {
 -- === END: 22879 ===
 
 -- === ENTRY: 22939 ===
+-- generated: 9fe21f68e70d
 NS.RegisterNamedMob(22939, {
     name = "Temple Acolyte",
     subtitle = "Blood elf · Illidari",
@@ -4784,6 +4877,7 @@ NS.RegisterNamedMob(22939, {
 -- === END: 22939 ===
 
 -- === ENTRY: 22848 ===
+-- generated: 59ea4d67a4e4
 NS.RegisterNamedMob(22848, {
     name = "Storm Fury",
     subtitle = "Air elemental",
@@ -4809,6 +4903,7 @@ NS.RegisterNamedMob(22848, {
 -- === END: 22848 ===
 
 -- === ENTRY: 23109 ===
+-- generated: 67ae58bc9d5e
 NS.RegisterNamedMob(23109, {
     name = "Vengeful Spirit",
     subtitle = "Wraith",
@@ -4860,6 +4955,7 @@ NS.RegisterNamedMob(23109, {
 -- === END: 23109 ===
 
 -- === ENTRY: 23111 ===
+-- generated: 1cf8c1819966
 NS.RegisterNamedMob(23111, {
     name = "Shadowy Construct",
     subtitle = "Bone golem",

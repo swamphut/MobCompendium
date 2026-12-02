@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 68259 ===
+-- generated: 3b5d199abb25
 NS.RegisterNamedMob(68259, {
     name = "Concentrated Sha",
     subtitle = "Sha",
@@ -54,6 +55,7 @@ NS.RegisterNamedMob(68259, {
 -- === END: 68259 ===
 
 -- === ENTRY: 31146 ===
+-- generated: c88b2b08f26e
 NS.RegisterNamedMob(31146, {
     name = "Raider's Training Dummy",
     subtitle = "Training dummy",

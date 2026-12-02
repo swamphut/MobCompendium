@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: prairie_dog ===
+-- generated: 236431301d91
 NS.RegisterNamedMob("prairie_dog", {
     name = "Prairie Dog",
     subtitle = "Ground squirrel",
@@ -28,6 +29,7 @@ NS.RegisterNamedMob("prairie_dog", {
 -- === END: prairie_dog ===
 
 -- === ENTRY: 2914 ===
+-- generated: da401fdd433d
 NS.RegisterNamedMob(2914, {
     name = "Snake",
     subtitle = "Snake",
@@ -52,6 +54,7 @@ NS.RegisterNamedMob(2914, {
 -- === END: 2914 ===
 
 -- === ENTRY: 1420 ===
+-- generated: cd80c52968d4
 NS.RegisterNamedMob(1420, {
     name = "Toad",
     subtitle = "Toad",
@@ -79,6 +82,7 @@ NS.RegisterNamedMob(1420, {
 -- === END: 1420 ===
 
 -- === ENTRY: 6271 ===
+-- generated: 085a2f2c7cd1
 NS.RegisterNamedMob(6271, {
     name = "Mouse",
     subtitle = "Mouse",
@@ -116,6 +120,7 @@ NS.RegisterNamedMob(6271, {
 -- === END: 6271 ===
 
 -- === ENTRY: 620 ===
+-- generated: 8b6066c9457c
 NS.RegisterNamedMob(620, {
     name = "Chicken",
     subtitle = "Chicken",
@@ -151,6 +156,7 @@ NS.RegisterNamedMob(620, {
 -- === END: 620 ===
 
 -- === ENTRY: 13321 ===
+-- generated: ed39c0aa1768
 NS.RegisterNamedMob(13321, {
     name = "Small Frog",
     subtitle = "Frog",
@@ -178,6 +184,7 @@ NS.RegisterNamedMob(13321, {
 -- === END: 13321 ===
 
 -- === ENTRY: 22816 ===
+-- generated: 072d7c054eca
 NS.RegisterNamedMob(22816, {
     name = "Black Cat",
     subtitle = "House cat",
@@ -205,6 +212,7 @@ NS.RegisterNamedMob(22816, {
 -- === END: 22816 ===
 
 -- === ENTRY: 61327 ===
+-- generated: bcb246a00695
 NS.RegisterNamedMob(61327, {
     name = "Spider",
     subtitle = "Spider",
@@ -234,6 +242,7 @@ NS.RegisterNamedMob(61327, {
 -- === END: 61327 ===
 
 -- === ENTRY: 4076 ===
+-- generated: f23ef377c809
 NS.RegisterNamedMob(4076, {
     name = "Roach",
     subtitle = "Roach",
@@ -259,6 +268,7 @@ NS.RegisterNamedMob(4076, {
 -- === END: 4076 ===
 
 -- === ENTRY: 9699 ===
+-- generated: fbb777929a6e
 NS.RegisterNamedMob(9699, {
     name = "Fire Beetle",
     subtitle = "Beetle",

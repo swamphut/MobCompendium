@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 20088 ===
+-- generated: 8044eb66db00
 NS.RegisterNamedMob(20088, {
     name = "Bloodscale Overseer",
     subtitle = "Naga · Bloodscale tribe",
@@ -54,6 +55,7 @@ NS.RegisterNamedMob(20088, {
 -- === END: 20088 ===
 
 -- === ENTRY: 18117 ===
+-- generated: 77fa39887d87
 NS.RegisterNamedMob(18117, {
     name = "Ango'rosh Ogre",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -98,6 +100,7 @@ NS.RegisterNamedMob(18117, {
 -- === END: 18117 ===
 
 -- === ENTRY: 18119 ===
+-- generated: 7fd4c0c57e95
 NS.RegisterNamedMob(18119, {
     name = "Ango'rosh Brute",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -131,6 +134,7 @@ NS.RegisterNamedMob(18119, {
 -- === END: 18119 ===
 
 -- === ENTRY: 20444 ===
+-- generated: 5680c62c1464
 NS.RegisterNamedMob(20444, {
     name = "Ango'rosh Shadowmage",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -168,6 +172,7 @@ NS.RegisterNamedMob(20444, {
 -- === END: 20444 ===
 
 -- === ENTRY: 20090 ===
+-- generated: 519119b63237
 NS.RegisterNamedMob(20090, {
     name = "Bloodscale Sentry",
     subtitle = "Water elemental · Bloodscale",
@@ -204,6 +209,7 @@ NS.RegisterNamedMob(20090, {
 -- === END: 20090 ===
 
 -- === ENTRY: 18127 ===
+-- generated: 6316b08e1376
 NS.RegisterNamedMob(18127, {
     name = "Bog Lord",
     subtitle = "Fungal giant",
@@ -245,6 +251,7 @@ NS.RegisterNamedMob(18127, {
 -- === END: 18127 ===
 
 -- === ENTRY: 18283 ===
+-- generated: aa916592f4db
 NS.RegisterNamedMob(18283, {
     name = "Blacksting",
     subtitle = "Firefly",
@@ -294,6 +301,7 @@ NS.RegisterNamedMob(18283, {
 -- === END: 18283 ===
 
 -- === ENTRY: 18118 ===
+-- generated: 759b29a0756e
 NS.RegisterNamedMob(18118, {
     name = "Ango'rosh Shaman",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -358,6 +366,7 @@ NS.RegisterNamedMob(18118, {
 -- === END: 18118 ===
 
 -- === ENTRY: 18089 ===
+-- generated: 86b46eeda9b8
 NS.RegisterNamedMob(18089, {
     name = "Bloodscale Slavedriver",
     subtitle = "Naga · Bloodscale tribe",
@@ -407,6 +416,7 @@ NS.RegisterNamedMob(18089, {
 -- === END: 18089 ===
 
 -- === ENTRY: 18682 ===
+-- generated: c9a66de5dbf8
 NS.RegisterNamedMob(18682, {
     name = "Bog Lurker",
     subtitle = "Marsh beast",
@@ -456,6 +466,7 @@ NS.RegisterNamedMob(18682, {
 -- === END: 18682 ===
 
 -- === ENTRY: 18121 ===
+-- generated: e160998a9f96
 NS.RegisterNamedMob(18121, {
     name = "Ango'rosh Souleater",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -503,6 +514,7 @@ NS.RegisterNamedMob(18121, {
 -- === END: 18121 ===
 
 -- === ENTRY: 20089 ===
+-- generated: 9ec66cc249f0
 NS.RegisterNamedMob(20089, {
     name = "Bloodscale Wavecaller",
     subtitle = "Naga · Bloodscale tribe",
@@ -554,6 +566,7 @@ NS.RegisterNamedMob(20089, {
 -- === END: 20089 ===
 
 -- === ENTRY: 18088 ===
+-- generated: 6a1eda0a4a51
 NS.RegisterNamedMob(18088, {
     name = "Bloodscale Enchantress",
     subtitle = "Naga · Bloodscale tribe",
@@ -609,6 +622,7 @@ NS.RegisterNamedMob(18088, {
 -- === END: 18088 ===
 
 -- === ENTRY: 20197 ===
+-- generated: 4598259cc0f9
 NS.RegisterNamedMob(20197, {
     name = "Bogflare Needler",
     subtitle = "Firefly",
@@ -647,6 +661,7 @@ NS.RegisterNamedMob(20197, {
 -- === END: 20197 ===
 
 -- === ENTRY: 20442 ===
+-- generated: 78c40cb647fc
 NS.RegisterNamedMob(20442, {
     name = "Captain Bo'kar",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -684,6 +699,7 @@ NS.RegisterNamedMob(20442, {
 -- === END: 20442 ===
 
 -- === ENTRY: 19732 ===
+-- generated: 101ca0243a91
 NS.RegisterNamedMob(19732, {
     name = "Ango'rosh Warlock",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -729,6 +745,7 @@ NS.RegisterNamedMob(19732, {
 -- === END: 19732 ===
 
 -- === ENTRY: 18120 ===
+-- generated: 0ed83785756c
 NS.RegisterNamedMob(18120, {
     name = "Ango'rosh Mauler",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -769,6 +786,7 @@ NS.RegisterNamedMob(18120, {
 -- === END: 18120 ===
 
 -- === ENTRY: 20443 ===
+-- generated: 3542dffec4e1
 NS.RegisterNamedMob(20443, {
     name = "Ango'rosh Sentry",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -806,6 +824,7 @@ NS.RegisterNamedMob(20443, {
 -- === END: 20443 ===
 
 -- === ENTRY: 20792 ===
+-- generated: 93dc6d651331
 NS.RegisterNamedMob(20792, {
     name = "Bloodscale Elemental",
     subtitle = "Water elemental · Bloodscale",
@@ -835,6 +854,7 @@ NS.RegisterNamedMob(20792, {
 -- === END: 20792 ===
 
 -- === ENTRY: 20196 ===
+-- generated: 899662452fc9
 NS.RegisterNamedMob(20196, {
     name = "Bloodthirsty Marshfang",
     subtitle = "Nether ray",
@@ -876,6 +896,7 @@ NS.RegisterNamedMob(20196, {
 -- === END: 20196 ===
 
 -- === ENTRY: 18116 ===
+-- generated: 179fcff36623
 NS.RegisterNamedMob(18116, {
     name = "Daggerfen Assassin",
     subtitle = "Lost One · Daggerfen",
@@ -916,6 +937,7 @@ NS.RegisterNamedMob(18116, {
 -- === END: 18116 ===
 
 -- === ENTRY: 19733 ===
+-- generated: 5e2c3ea06671
 NS.RegisterNamedMob(19733, {
     name = "Daggerfen Servant",
     subtitle = "Lost One · Daggerfen",
@@ -949,6 +971,7 @@ NS.RegisterNamedMob(19733, {
 -- === END: 19733 ===
 
 -- === ENTRY: 19946 ===
+-- generated: 0f751eb7c9e3
 NS.RegisterNamedMob(19946, {
     name = "Darkcrest Slaver",
     subtitle = "Naga · Darkcrest tribe",
@@ -996,6 +1019,7 @@ NS.RegisterNamedMob(19946, {
 -- === END: 19946 ===
 
 -- === ENTRY: 18086 ===
+-- generated: 96801f158700
 NS.RegisterNamedMob(18086, {
     name = "Darkcrest Taskmaster",
     subtitle = "Naga · Darkcrest tribe",
@@ -1043,6 +1067,7 @@ NS.RegisterNamedMob(18086, {
 -- === END: 18086 ===
 
 -- === ENTRY: 18134 ===
+-- generated: b4cd8553d102
 NS.RegisterNamedMob(18134, {
     name = "Fen Strider",
     subtitle = "Spore walker",
@@ -1082,6 +1107,7 @@ NS.RegisterNamedMob(18134, {
 -- === END: 18134 ===
 
 -- === ENTRY: 18115 ===
+-- generated: e1387890d5f0
 NS.RegisterNamedMob(18115, {
     name = "Daggerfen Muckdweller",
     subtitle = "Lost One · Daggerfen",
@@ -1119,6 +1145,7 @@ NS.RegisterNamedMob(18115, {
 -- === END: 18115 ===
 
 -- === ENTRY: 18281 ===
+-- generated: fc3774edc015
 NS.RegisterNamedMob(18281, {
     name = "Boglash",
     subtitle = "Spore walker",
@@ -1160,6 +1187,7 @@ NS.RegisterNamedMob(18281, {
 -- === END: 18281 ===
 
 -- === ENTRY: 20198 ===
+-- generated: 11470218d045
 NS.RegisterNamedMob(20198, {
     name = "Fenglow Stinger",
     subtitle = "Firefly",
@@ -1203,6 +1231,7 @@ NS.RegisterNamedMob(20198, {
 -- === END: 20198 ===
 
 -- === ENTRY: 19947 ===
+-- generated: 5e3d94c41ab3
 NS.RegisterNamedMob(19947, {
     name = "Darkcrest Sorceress",
     subtitle = "Naga · Darkcrest tribe",
@@ -1267,6 +1296,7 @@ NS.RegisterNamedMob(19947, {
 -- === END: 19947 ===
 
 -- === ENTRY: 20292 ===
+-- generated: 207582f8bd1b
 NS.RegisterNamedMob(20292, {
     name = "Marsh Baron Brok",
     subtitle = "Marsh beast",
@@ -1308,6 +1338,7 @@ NS.RegisterNamedMob(20292, {
 -- === END: 20292 ===
 
 -- === ENTRY: 18681 ===
+-- generated: b014633dc0cf
 NS.RegisterNamedMob(18681, {
     name = "Coilfang Emissary",
     subtitle = "Naga · Coilfang tribe",
@@ -1353,6 +1384,7 @@ NS.RegisterNamedMob(18681, {
 -- === END: 18681 ===
 
 -- === ENTRY: 20293 ===
+-- generated: 10b985b65ed6
 NS.RegisterNamedMob(20293, {
     name = "Bogstrok Clacker",
     subtitle = "Lobstrok",
@@ -1378,6 +1410,7 @@ NS.RegisterNamedMob(20293, {
 -- === END: 20293 ===
 
 -- === ENTRY: 20079 ===
+-- generated: 2fee4d4dcea6
 NS.RegisterNamedMob(20079, {
     name = "Darkcrest Sentry",
     subtitle = "Water elemental · Darkcrest",
@@ -1411,6 +1444,7 @@ NS.RegisterNamedMob(20079, {
 -- === END: 20079 ===
 
 -- === ENTRY: 20295 ===
+-- generated: 74ba940899ef
 NS.RegisterNamedMob(20295, {
     name = "Bogstrok Crusher",
     subtitle = "Lobstrok",
@@ -1442,6 +1476,7 @@ NS.RegisterNamedMob(20295, {
 -- === END: 20295 ===
 
 -- === ENTRY: 18122 ===
+-- generated: a70bf5b4fd56
 NS.RegisterNamedMob(18122, {
     name = "Dreghood Drudge",
     subtitle = "Broken · Dreghood tribe, Darkcrest tribe (enslaved)",
@@ -1476,6 +1511,7 @@ NS.RegisterNamedMob(18122, {
 -- === END: 18122 ===
 
 -- === ENTRY: 20270 ===
+-- generated: f9ba4417a3bb
 NS.RegisterNamedMob(20270, {
     name = "Feralfen Druid",
     subtitle = "Lost One · Feralfen tribe",
@@ -1515,6 +1551,7 @@ NS.RegisterNamedMob(20270, {
 -- === END: 20270 ===
 
 -- === ENTRY: 18214 ===
+-- generated: e5dbefc55b3b
 NS.RegisterNamedMob(18214, {
     name = "Fenclaw Thrasher",
     subtitle = "Hydra",
@@ -1548,6 +1585,7 @@ NS.RegisterNamedMob(18214, {
 -- === END: 18214 ===
 
 -- === ENTRY: 18087 ===
+-- generated: 40084b2a3cd2
 NS.RegisterNamedMob(18087, {
     name = "Darkcrest Siren",
     subtitle = "Naga · Darkcrest tribe",
@@ -1594,6 +1632,7 @@ NS.RegisterNamedMob(18087, {
 -- === END: 18087 ===
 
 -- === ENTRY: 20710 ===
+-- generated: 953ccd3d2d00
 NS.RegisterNamedMob(20710, {
     name = "Bogstrok Hatchling",
     subtitle = "Lobstrok",
@@ -1615,6 +1654,7 @@ NS.RegisterNamedMob(20710, {
 -- === END: 20710 ===
 
 -- === ENTRY: 20294 ===
+-- generated: 549bb3ef0444
 NS.RegisterNamedMob(20294, {
     name = "Bogstrok Razorclaw",
     subtitle = "Lobstrok",
@@ -1646,6 +1686,7 @@ NS.RegisterNamedMob(20294, {
 -- === END: 20294 ===
 
 -- === ENTRY: 18080 ===
+-- generated: ccd616a1823f
 NS.RegisterNamedMob(18080, {
     name = "Kataru",
     subtitle = "Lost One · Umbrafen tribe, Illidari",
@@ -1698,6 +1739,7 @@ NS.RegisterNamedMob(18080, {
 -- === END: 18080 ===
 
 -- === ENTRY: 18992 ===
+-- generated: 715f0ca3e425
 NS.RegisterNamedMob(18992, {
     name = "Captain Krosh",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -1737,6 +1779,7 @@ NS.RegisterNamedMob(18992, {
 -- === END: 18992 ===
 
 -- === ENTRY: 18046 ===
+-- generated: 563d6bac928a
 NS.RegisterNamedMob(18046, {
     name = "Rajah Haghazed",
     subtitle = "Naga · Darkcrest tribe, Illidan's Naga, Illidan's forces",
@@ -1802,6 +1845,7 @@ NS.RegisterNamedMob(18046, {
 -- === END: 18046 ===
 
 -- === ENTRY: 18160 ===
+-- generated: f98fff359725
 NS.RegisterNamedMob(18160, {
     name = "Overlord Gorefist",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -1843,6 +1887,7 @@ NS.RegisterNamedMob(18160, {
 -- === END: 18160 ===
 
 -- === ENTRY: 20291 ===
+-- generated: a1a24b721e44
 NS.RegisterNamedMob(20291, {
     name = "Lagoon Walker",
     subtitle = "Marsh beast",
@@ -1880,6 +1925,7 @@ NS.RegisterNamedMob(20291, {
 -- === END: 20291 ===
 
 -- === ENTRY: 18159 ===
+-- generated: eb0c833c8e9a
 NS.RegisterNamedMob(18159, {
     name = "Boss Grog'ak",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -1922,6 +1968,7 @@ NS.RegisterNamedMob(18159, {
 -- === END: 18159 ===
 
 -- === ENTRY: 18044 ===
+-- generated: 9f94ffe59d0d
 NS.RegisterNamedMob(18044, {
     name = "Rajis Fyashe",
     subtitle = "Naga · Bloodscale tribe, Illidan's Naga, Illidan's forces",
@@ -1982,6 +2029,7 @@ NS.RegisterNamedMob(18044, {
 -- === END: 18044 ===
 
 -- === ENTRY: 18197 ===
+-- generated: 00b5fd9cdf70
 NS.RegisterNamedMob(18197, {
     name = "Elder Kuruti",
     subtitle = "Lost One · Feralfen tribe",
@@ -2051,6 +2099,7 @@ NS.RegisterNamedMob(18197, {
 -- === END: 18197 ===
 
 -- === ENTRY: 19734 ===
+-- generated: b5b1a32262f2
 NS.RegisterNamedMob(19734, {
     name = "Fungal Giant",
     subtitle = "Fungal giant",
@@ -2082,6 +2131,7 @@ NS.RegisterNamedMob(19734, {
 -- === END: 19734 ===
 
 -- === ENTRY: 18282 ===
+-- generated: 5b2733e99047
 NS.RegisterNamedMob(18282, {
     name = "Lord Klaq",
     subtitle = "Marsh beast",
@@ -2124,6 +2174,7 @@ NS.RegisterNamedMob(18282, {
 -- === END: 18282 ===
 
 -- === ENTRY: 18129 ===
+-- generated: e0ce65a630ab
 NS.RegisterNamedMob(18129, {
     name = "Greater Sporebat",
     subtitle = "Sporebat",
@@ -2167,6 +2218,7 @@ NS.RegisterNamedMob(18129, {
 -- === END: 18129 ===
 
 -- === ENTRY: 20669 ===
+-- generated: e41fb8bcc23a
 NS.RegisterNamedMob(20669, {
     name = "Shade of Mal'druk",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -2189,6 +2241,7 @@ NS.RegisterNamedMob(20669, {
 -- === END: 20669 ===
 
 -- === ENTRY: 18114 ===
+-- generated: fc47b87bc026
 NS.RegisterNamedMob(18114, {
     name = "Feralfen Mystic",
     subtitle = "Lost One · Feralfen",
@@ -2228,6 +2281,7 @@ NS.RegisterNamedMob(18114, {
 -- === END: 18114 ===
 
 -- === ENTRY: 18185 ===
+-- generated: 204f5600581f
 NS.RegisterNamedMob(18185, {
     name = "Feralfen Serpent Spirit",
     subtitle = "Wind serpent · Feralfen",
@@ -2254,6 +2308,7 @@ NS.RegisterNamedMob(18185, {
 -- === END: 18185 ===
 
 -- === ENTRY: 20445 ===
+-- generated: 3c7fb56cf8ff
 NS.RegisterNamedMob(20445, {
     name = "Mal'druk the Soulrender",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -2306,6 +2361,7 @@ NS.RegisterNamedMob(20445, {
 -- === END: 20445 ===
 
 -- === ENTRY: 18113 ===
+-- generated: bd07176259c7
 NS.RegisterNamedMob(18113, {
     name = "Feralfen Hunter",
     subtitle = "Lost One · Feralfen",
@@ -2361,6 +2417,7 @@ NS.RegisterNamedMob(18113, {
 -- === END: 18113 ===
 
 -- === ENTRY: 19729 ===
+-- generated: afac7f36d901
 NS.RegisterNamedMob(19729, {
     name = "Ironspine Threshalisk",
     subtitle = "Basilisk",
@@ -2399,6 +2456,7 @@ NS.RegisterNamedMob(19729, {
 -- === END: 19729 ===
 
 -- === ENTRY: 19730 ===
+-- generated: e142fd278dd6
 NS.RegisterNamedMob(19730, {
     name = "Ironspine Gazer",
     subtitle = "Basilisk",
@@ -2442,6 +2500,7 @@ NS.RegisterNamedMob(19730, {
 -- === END: 19730 ===
 
 -- === ENTRY: 20290 ===
+-- generated: fb994f15ed78
 NS.RegisterNamedMob(20290, {
     name = "Lagoon Eel",
     subtitle = "Eel",
@@ -2480,6 +2539,7 @@ NS.RegisterNamedMob(20290, {
 -- === END: 20290 ===
 
 -- === ENTRY: 19174 ===
+-- generated: 6dd86cff145f
 NS.RegisterNamedMob(19174, {
     name = "Chieftain Mummaki",
     subtitle = "Lost One · Daggerfen tribe",
@@ -2526,6 +2586,7 @@ NS.RegisterNamedMob(19174, {
 -- === END: 19174 ===
 
 -- === ENTRY: 18130 ===
+-- generated: 0992ba3a135a
 NS.RegisterNamedMob(18130, {
     name = "Marshfang Ripper",
     subtitle = "Nether ray",
@@ -2573,6 +2634,7 @@ NS.RegisterNamedMob(18130, {
 -- === END: 18130 ===
 
 -- === ENTRY: 18128 ===
+-- generated: db6e94f07f42
 NS.RegisterNamedMob(18128, {
     name = "Sporebat",
     subtitle = "Sporebat",
@@ -2616,6 +2678,7 @@ NS.RegisterNamedMob(18128, {
 -- === END: 18128 ===
 
 -- === ENTRY: 20283 ===
+-- generated: a740845c9783
 NS.RegisterNamedMob(20283, {
     name = "Marshrock Stomper",
     subtitle = "Basilisk",
@@ -2659,6 +2722,7 @@ NS.RegisterNamedMob(20283, {
 -- === END: 20283 ===
 
 -- === ENTRY: 18133 ===
+-- generated: 2b5eec2010b2
 NS.RegisterNamedMob(18133, {
     name = "Marshlight Bleeder",
     subtitle = "Firefly",
@@ -2703,6 +2767,7 @@ NS.RegisterNamedMob(18133, {
 -- === END: 18133 ===
 
 -- === ENTRY: 18136 ===
+-- generated: c03253e3a7c8
 NS.RegisterNamedMob(18136, {
     name = "Marsh Lurker",
     subtitle = "Marsh beast",
@@ -2738,6 +2803,7 @@ NS.RegisterNamedMob(18136, {
 -- === END: 18136 ===
 
 -- === ENTRY: 20279 ===
+-- generated: afea6e147fad
 NS.RegisterNamedMob(20279, {
     name = "Ragestone Threshalisk",
     subtitle = "Basilisk",
@@ -2781,6 +2847,7 @@ NS.RegisterNamedMob(20279, {
 -- === END: 20279 ===
 
 -- === ENTRY: 18135 ===
+-- generated: 6f5b1ff05443
 NS.RegisterNamedMob(18135, {
     name = "Marsh Walker",
     subtitle = "Spore Walker",
@@ -2819,6 +2886,7 @@ NS.RegisterNamedMob(18135, {
 -- === END: 18135 ===
 
 -- === ENTRY: 18131 ===
+-- generated: eb5d165f78df
 NS.RegisterNamedMob(18131, {
     name = "Marshfang Slicer",
     subtitle = "Nether ray",
@@ -2867,6 +2935,7 @@ NS.RegisterNamedMob(18131, {
 -- === END: 18131 ===
 
 -- === ENTRY: 20324 ===
+-- generated: 537f26ca5ab8
 NS.RegisterNamedMob(20324, {
     name = "Parched Hydra",
     subtitle = "Hydra",
@@ -2905,6 +2974,7 @@ NS.RegisterNamedMob(20324, {
 -- === END: 20324 ===
 
 -- === ENTRY: 18213 ===
+-- generated: 225a457aebc9
 NS.RegisterNamedMob(18213, {
     name = "Mire Hydra",
     subtitle = "Hydra",
@@ -2945,6 +3015,7 @@ NS.RegisterNamedMob(18213, {
 -- === END: 18213 ===
 
 -- === ENTRY: 19706 ===
+-- generated: dbb8c73fbb0a
 NS.RegisterNamedMob(19706, {
     name = "Marshrock Threshalisk",
     subtitle = "Basilisk",
@@ -2985,6 +3056,7 @@ NS.RegisterNamedMob(19706, {
 -- === END: 19706 ===
 
 -- === ENTRY: sporeling_sprout ===
+-- generated: a8f2c4396c7a
 NS.RegisterNamedMob("sporeling_sprout", {
     name = "Sporeling Sprout",
     subtitle = "Sporeling",
@@ -3009,6 +3081,7 @@ NS.RegisterNamedMob("sporeling_sprout", {
 -- === END: sporeling_sprout ===
 
 -- === ENTRY: 18680 ===
+-- generated: 79b6a54f7539
 NS.RegisterNamedMob(18680, {
     name = "Marticar",
     subtitle = "Spore Walker",
@@ -3059,6 +3132,7 @@ NS.RegisterNamedMob(18680, {
 -- === END: 18680 ===
 
 -- === ENTRY: 18137 ===
+-- generated: 39d688236b49
 NS.RegisterNamedMob(18137, {
     name = "Marsh Dredger",
     subtitle = "Marsh beast",
@@ -3096,6 +3170,7 @@ NS.RegisterNamedMob(18137, {
 -- === END: 18137 ===
 
 -- === ENTRY: 18212 ===
+-- generated: 557c9103ce98
 NS.RegisterNamedMob(18212, {
     name = "Mudfin Frenzy",
     subtitle = "Frenzy",
@@ -3119,6 +3194,7 @@ NS.RegisterNamedMob(18212, {
 -- === END: 18212 ===
 
 -- === ENTRY: 18286 ===
+-- generated: 6cece75c3a1c
 NS.RegisterNamedMob(18286, {
     name = "Mragesh",
     subtitle = "Hydra",
@@ -3165,6 +3241,7 @@ NS.RegisterNamedMob(18286, {
 -- === END: 18286 ===
 
 -- === ENTRY: 20280 ===
+-- generated: 9060c3e1ac5e
 NS.RegisterNamedMob(20280, {
     name = "Ragestone Trampler",
     subtitle = "Basilisk",
@@ -3213,6 +3290,7 @@ NS.RegisterNamedMob(20280, {
 -- === END: 20280 ===
 
 -- === ENTRY: 18125 ===
+-- generated: 197f68ac3e47
 NS.RegisterNamedMob(18125, {
     name = "Starving Fungal Giant",
     subtitle = "Fungal giant",
@@ -3251,6 +3329,7 @@ NS.RegisterNamedMob(18125, {
 -- === END: 18125 ===
 
 -- === ENTRY: 18138 ===
+-- generated: 201603ad1c91
 NS.RegisterNamedMob(18138, {
     name = "Umbrafen Eel",
     subtitle = "Eel",
@@ -3293,6 +3372,7 @@ NS.RegisterNamedMob(18138, {
 -- === END: 18138 ===
 
 -- === ENTRY: 18124 ===
+-- generated: ab1e68efc4a2
 NS.RegisterNamedMob(18124, {
     name = "Withered Giant",
     subtitle = "Fungal giant",
@@ -3337,6 +3417,7 @@ NS.RegisterNamedMob(18124, {
 -- === END: 18124 ===
 
 -- === ENTRY: 18154 ===
+-- generated: ab582626e9db
 NS.RegisterNamedMob(18154, {
     name = "Ssslith",
     subtitle = "Naga · Bloodscale tribe",
@@ -3374,6 +3455,7 @@ NS.RegisterNamedMob(18154, {
 -- === END: 18154 ===
 
 -- === ENTRY: 18201 ===
+-- generated: fbd3f31e763c
 NS.RegisterNamedMob(18201, {
     name = "Tamed Sporebat",
     subtitle = "Sporebat · Feralfen",
@@ -3396,6 +3478,7 @@ NS.RegisterNamedMob(18201, {
 -- === END: 18201 ===
 
 -- === ENTRY: 20477 ===
+-- generated: e874eb4c694a
 NS.RegisterNamedMob(20477, {
     name = "Terrorclaw",
     subtitle = "Lobstrok",
@@ -3444,6 +3527,7 @@ NS.RegisterNamedMob(20477, {
 -- === END: 20477 ===
 
 -- === ENTRY: 20387 ===
+-- generated: 58c1640975f7
 NS.RegisterNamedMob(20387, {
     name = "Young Sporebat",
     subtitle = "Sporebat",
@@ -3479,6 +3563,7 @@ NS.RegisterNamedMob(20387, {
 -- === END: 20387 ===
 
 -- === ENTRY: 19519 ===
+-- generated: 3ba7ad1a7b24
 NS.RegisterNamedMob(19519, {
     name = "Starving Bog Lord",
     subtitle = "Fungal giant",
@@ -3522,6 +3607,7 @@ NS.RegisterNamedMob(19519, {
 -- === END: 19519 ===
 
 -- === ENTRY: 20455 ===
+-- generated: 3168f20fc063
 NS.RegisterNamedMob(20455, {
     name = "Terror Totem",
     subtitle = "Totem",
@@ -3549,6 +3635,7 @@ NS.RegisterNamedMob(20455, {
 -- === END: 20455 ===
 
 -- === ENTRY: 18132 ===
+-- generated: c2dc688bbef0
 NS.RegisterNamedMob(18132, {
     name = "Umbraglow Stinger",
     subtitle = "Firefly",
@@ -3586,6 +3673,7 @@ NS.RegisterNamedMob(18132, {
 -- === END: 18132 ===
 
 -- === ENTRY: 18042 ===
+-- generated: 6053771bdc38
 NS.RegisterNamedMob(18042, {
     name = "Umbrafen Slavebinder",
     subtitle = "Lost One · Umbrafen",
@@ -3608,6 +3696,7 @@ NS.RegisterNamedMob(18042, {
 -- === END: 18042 ===
 
 -- === ENTRY: 18285 ===
+-- generated: 9023196eec9a
 NS.RegisterNamedMob(18285, {
     name = "\"Count\" Ungula",
     subtitle = "Nether ray",
@@ -3662,6 +3751,7 @@ NS.RegisterNamedMob(18285, {
 -- === END: 18285 ===
 
 -- === ENTRY: 18280 ===
+-- generated: 099ac651b66e
 NS.RegisterNamedMob(18280, {
     name = "Sporewing",
     subtitle = "Sporebat",
@@ -3711,6 +3801,7 @@ NS.RegisterNamedMob(18280, {
 -- === END: 18280 ===
 
 -- === ENTRY: 18123 ===
+-- generated: 6c315f6e2a4a
 NS.RegisterNamedMob(18123, {
     name = "Wrekt Slave",
     subtitle = "Broken · Wrekt, Bloodscale (enslaved)",
@@ -3746,6 +3837,7 @@ NS.RegisterNamedMob(18123, {
 -- === END: 18123 ===
 
 -- === ENTRY: 20115 ===
+-- generated: 607c058acadd
 NS.RegisterNamedMob(20115, {
     name = "Umbrafen Witchdoctor",
     subtitle = "Lost One · Umbrafen tribe",
@@ -3788,6 +3880,7 @@ NS.RegisterNamedMob(20115, {
 -- === END: 20115 ===
 
 -- === ENTRY: 19402 ===
+-- generated: 77c983062f80
 NS.RegisterNamedMob(19402, {
     name = "Withered Bog Lord",
     subtitle = "Fungal giant",
@@ -3833,6 +3926,7 @@ NS.RegisterNamedMob(19402, {
 -- === END: 19402 ===
 
 -- === ENTRY: 18340 ===
+-- generated: 0c973ad141b6
 NS.RegisterNamedMob(18340, {
     name = "Steam Pump Overseer",
     subtitle = "Naga · Illidan's Naga",
@@ -3886,6 +3980,7 @@ NS.RegisterNamedMob(18340, {
 -- === END: 18340 ===
 
 -- === ENTRY: 18079 ===
+-- generated: 00219c5d6969
 NS.RegisterNamedMob(18079, {
     name = "Umbrafen Seer",
     subtitle = "Lost One · Umbrafen",
@@ -3925,6 +4020,7 @@ NS.RegisterNamedMob(18079, {
 -- === END: 18079 ===
 
 -- === ENTRY: 21894 ===
+-- generated: 1d4db0b36737
 NS.RegisterNamedMob(21894, {
     name = "Xeleth",
     subtitle = "Observer",
@@ -3974,6 +4070,7 @@ NS.RegisterNamedMob(21894, {
 -- === END: 21894 ===
 
 -- === ENTRY: 18077 ===
+-- generated: 4a6618ab046a
 NS.RegisterNamedMob(18077, {
     name = "Umbrafen Oracle",
     subtitle = "Lost One · Umbrafen",

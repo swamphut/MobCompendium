@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 25087 ===
+-- generated: 5a3c011a800a
 NS.RegisterNamedMob(25087, {
     name = "Dawnblade Reservist",
     subtitle = "Blood elf · Dawnblade",
@@ -41,6 +42,7 @@ NS.RegisterNamedMob(25087, {
 -- === END: 25087 ===
 
 -- === ENTRY: 25060 ===
+-- generated: 85e43c7bb27d
 NS.RegisterNamedMob(25060, {
     name = "Darkspine Myrmidon",
     subtitle = "Naga · Darkspine",
@@ -81,6 +83,7 @@ NS.RegisterNamedMob(25060, {
 -- === END: 25060 ===
 
 -- === ENTRY: 25084 ===
+-- generated: 025a7ae520ff
 NS.RegisterNamedMob(25084, {
     name = "Greengill Slave",
     subtitle = "Murloc · Greengill tribe",
@@ -108,6 +111,7 @@ NS.RegisterNamedMob(25084, {
 -- === END: 25084 ===
 
 -- === ENTRY: 25063 ===
+-- generated: fcba250f2a3e
 NS.RegisterNamedMob(25063, {
     name = "Dawnblade Hawkrider",
     subtitle = "Blood elf · Dawnblade",
@@ -128,6 +132,7 @@ NS.RegisterNamedMob(25063, {
 -- === END: 25063 ===
 
 -- === ENTRY: 25049 ===
+-- generated: df02b27d5a67
 NS.RegisterNamedMob(25049, {
     name = "Dawnstar Charger",
     subtitle = "Horse",
@@ -149,6 +154,7 @@ NS.RegisterNamedMob(25049, {
 -- === END: 25049 ===
 
 -- === ENTRY: 25033 ===
+-- generated: 18d8b4fd946b
 NS.RegisterNamedMob(25033, {
     name = "Eredar Sorcerer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -186,6 +192,7 @@ NS.RegisterNamedMob(25033, {
 -- === END: 25033 ===
 
 -- === ENTRY: 25027 ===
+-- generated: 42f4cc19333e
 NS.RegisterNamedMob(25027, {
     name = "Frenzied Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -210,6 +217,7 @@ NS.RegisterNamedMob(25027, {
 -- === END: 25027 ===
 
 -- === ENTRY: 145811 ===
+-- generated: 879771c53f21
 NS.RegisterNamedMob(145811, {
     name = "Blightgut",
     subtitle = "Mutated abomination · Scourge",
@@ -261,6 +269,7 @@ NS.RegisterNamedMob(145811, {
 -- === END: 145811 ===
 
 -- === ENTRY: 24978 ===
+-- generated: ca3199a6c22e
 NS.RegisterNamedMob(24978, {
     name = "Dawnblade Summoner",
     subtitle = "Blood elf · Dawnblade",
@@ -353,6 +362,7 @@ NS.RegisterNamedMob(24978, {
 -- === END: 24978 ===
 
 -- === ENTRY: 25001 ===
+-- generated: 3be653ae466b
 NS.RegisterNamedMob(25001, {
     name = "Abyssal Flamewalker",
     subtitle = "Abyssal",
@@ -399,6 +409,7 @@ NS.RegisterNamedMob(25001, {
 -- === END: 25001 ===
 
 -- === ENTRY: 24882 ===
+-- generated: 4b879e6e9aa6
 NS.RegisterNamedMob(24882, {
     name = "Brutallus",
     subtitle = "Annihilan · Burning Legion",
@@ -566,6 +577,7 @@ NS.RegisterNamedMob(24882, {
 -- === END: 24882 ===
 
 -- === ENTRY: 37542 ===
+-- generated: dda5ff436f4b
 NS.RegisterNamedMob(37542, {
     name = "Morlen Coldgrip",
     subtitle = "Human · The Scourge",
@@ -617,6 +629,7 @@ NS.RegisterNamedMob(37542, {
 -- === END: 37542 ===
 
 -- === ENTRY: 25003 ===
+-- generated: 8039a34081a5
 NS.RegisterNamedMob(25003, {
     name = "Emissary of Hate",
     subtitle = "Wrathguard · Burning Legion",
@@ -660,6 +673,7 @@ NS.RegisterNamedMob(25003, {
 -- === END: 25003 ===
 
 -- === ENTRY: 24979 ===
+-- generated: 26eeff8d6612
 NS.RegisterNamedMob(24979, {
     name = "Dawnblade Marksman",
     subtitle = "Blood elf · Dawnblade",
@@ -718,6 +732,7 @@ NS.RegisterNamedMob(24979, {
 -- === END: 24979 ===
 
 -- === ENTRY: 24976 ===
+-- generated: 0601a512cdcb
 NS.RegisterNamedMob(24976, {
     name = "Dawnblade Blood Knight",
     subtitle = "Blood elf · Dawnblade",
@@ -812,6 +827,7 @@ NS.RegisterNamedMob(24976, {
 -- === END: 24976 ===
 
 -- === ENTRY: 25073 ===
+-- generated: 797f517039e0
 NS.RegisterNamedMob(25073, {
     name = "Darkspine Siren",
     subtitle = "Naga · Darkspine",
@@ -863,6 +879,7 @@ NS.RegisterNamedMob(25073, {
 -- === END: 25073 ===
 
 -- === ENTRY: 24972 ===
+-- generated: 34612fabb517
 NS.RegisterNamedMob(24972, {
     name = "Erratic Sentry",
     subtitle = "Arcane guardian",
@@ -922,6 +939,7 @@ NS.RegisterNamedMob(24972, {
 -- === END: 24972 ===
 
 -- === ENTRY: 25161 ===
+-- generated: 4005a64c6c71
 NS.RegisterNamedMob(25161, {
     name = "Dawnblade Dragonhawk",
     subtitle = "Dragonhawk · Dawnblade",
@@ -943,6 +961,7 @@ NS.RegisterNamedMob(25161, {
 -- === END: 25161 ===
 
 -- === ENTRY: 37541 ===
+-- generated: 5f0d682a7d47
 NS.RegisterNamedMob(37541, {
     name = "Crypt Raider",
     subtitle = "Crypt fiend · Scourge",
@@ -973,6 +992,7 @@ NS.RegisterNamedMob(37541, {
 -- === END: 37541 ===
 
 -- === ENTRY: 37539 ===
+-- generated: f60a784b96cc
 NS.RegisterNamedMob(37539, {
     name = "Ghoul Invader",
     subtitle = "Ghoul · Scourge",
@@ -1003,6 +1023,7 @@ NS.RegisterNamedMob(37539, {
 -- === END: 37539 ===
 
 -- === ENTRY: 24960 ===
+-- generated: 130100b9d7a8
 NS.RegisterNamedMob(24960, {
     name = "Wretched Devourer",
     subtitle = "Wretched",
@@ -1051,6 +1072,7 @@ NS.RegisterNamedMob(24960, {
 -- === END: 24960 ===
 
 -- === ENTRY: 25030 ===
+-- generated: 468953b3b9c1
 NS.RegisterNamedMob(25030, {
     name = "Wrath Enforcer",
     subtitle = "Wrathguard · Burning Legion",
@@ -1080,6 +1102,7 @@ NS.RegisterNamedMob(25030, {
 -- === END: 25030 ===
 
 -- === ENTRY: 24999 ===
+-- generated: 8f74146ce61f
 NS.RegisterNamedMob(24999, {
     name = "Irespeaker",
     subtitle = "Shivarra · Burning Legion",
@@ -1122,6 +1145,7 @@ NS.RegisterNamedMob(24999, {
 -- === END: 24999 ===
 
 -- === ENTRY: 24966 ===
+-- generated: 15240840cdfb
 NS.RegisterNamedMob(24966, {
     name = "Wretched Fiend",
     subtitle = "Wretched",
@@ -1178,6 +1202,7 @@ NS.RegisterNamedMob(24966, {
 -- === END: 24966 ===
 
 -- === ENTRY: 25132 ===
+-- generated: 85a5ad307122
 NS.RegisterNamedMob(25132, {
     name = "Sunblade Lookout",
     subtitle = "Blood elf · Sunblade",
@@ -1200,6 +1225,7 @@ NS.RegisterNamedMob(25132, {
 -- === END: 25132 ===
 
 -- === ENTRY: 37538 ===
+-- generated: 44d2d650d7f3
 NS.RegisterNamedMob(37538, {
     name = "Scourge Zombie",
     subtitle = "Zombie · Scourge",
@@ -1232,6 +1258,7 @@ NS.RegisterNamedMob(37538, {
 -- === END: 37538 ===
 
 -- === ENTRY: 25028 ===
+-- generated: f890dac99a18
 NS.RegisterNamedMob(25028, {
     name = "Skeletal Ravager",
     subtitle = "Skeletal warrior",
@@ -1255,6 +1282,7 @@ NS.RegisterNamedMob(25028, {
 -- === END: 25028 ===
 
 -- === ENTRY: 25031 ===
+-- generated: e1dd89461251
 NS.RegisterNamedMob(25031, {
     name = "Pit Overlord",
     subtitle = "Annihilan · Burning Legion",
@@ -1304,6 +1332,7 @@ NS.RegisterNamedMob(25031, {
 -- === END: 25031 ===
 
 -- === ENTRY: 25002 ===
+-- generated: 16b3c7580d80
 NS.RegisterNamedMob(25002, {
     name = "Unleashed Hellion",
     subtitle = "Terrorguard · Burning Legion",

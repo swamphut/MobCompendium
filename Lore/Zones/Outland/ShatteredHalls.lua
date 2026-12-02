@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 16809 ===
+-- generated: b1abba5d64a0
 NS.RegisterNamedMob(16809, {
     name = "Warbringer O'mrogg",
     subtitle = "Ogre mage · Fel Horde, Illidari",
@@ -146,6 +147,7 @@ NS.RegisterNamedMob(16809, {
 -- === END: 16809 ===
 
 -- === ENTRY: 17427 ===
+-- generated: a7821dd561d3
 NS.RegisterNamedMob(17427, {
     name = "Shattered Hand Archer",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -172,6 +174,7 @@ NS.RegisterNamedMob(17427, {
 -- === END: 17427 ===
 
 -- === ENTRY: 17356 ===
+-- generated: da5f6510ce2c
 NS.RegisterNamedMob(17356, {
     name = "Creeping Ooze",
     subtitle = "ooze",
@@ -198,6 +201,7 @@ NS.RegisterNamedMob(17356, {
 -- === END: 17356 ===
 
 -- === ENTRY: 16594 ===
+-- generated: 2a009d4cb2cc
 NS.RegisterNamedMob(16594, {
     name = "Shadowmoon Acolyte",
     subtitle = "Fel orc · Shadowmoon clan, Fel Horde",
@@ -257,6 +261,7 @@ NS.RegisterNamedMob(16594, {
 -- === END: 16594 ===
 
 -- === ENTRY: 20923 ===
+-- generated: 7ce65cff321a
 NS.RegisterNamedMob(20923, {
     name = "Blood Guard Porung",
     subtitle = "Fel orc · Fel Horde, Illidari",
@@ -318,6 +323,7 @@ NS.RegisterNamedMob(20923, {
 -- === END: 20923 ===
 
 -- === ENTRY: 17622 ===
+-- generated: 6c09eff45827
 NS.RegisterNamedMob(17622, {
     name = "Sharpshooter Guard",
     subtitle = "Fel orc · Fel Horde",
@@ -353,6 +359,7 @@ NS.RegisterNamedMob(17622, {
 -- === END: 17622 ===
 
 -- === ENTRY: 17695 ===
+-- generated: 1057fa50495f
 NS.RegisterNamedMob(17695, {
     name = "Shattered Hand Assassin",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -375,6 +382,7 @@ NS.RegisterNamedMob(17695, {
 -- === END: 17695 ===
 
 -- === ENTRY: 16807 ===
+-- generated: f3fb7ad6202f
 NS.RegisterNamedMob(16807, {
     name = "Grand Warlock Nethekurse",
     subtitle = "Fel orc · Fel Horde, Illidari",
@@ -494,6 +502,7 @@ NS.RegisterNamedMob(16807, {
 -- === END: 16807 ===
 
 -- === ENTRY: 16593 ===
+-- generated: 175db035bfd8
 NS.RegisterNamedMob(16593, {
     name = "Shattered Hand Brawler",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -521,6 +530,7 @@ NS.RegisterNamedMob(16593, {
 -- === END: 16593 ===
 
 -- === ENTRY: 17621 ===
+-- generated: 2375d247c450
 NS.RegisterNamedMob(17621, {
     name = "Heathen Guard",
     subtitle = "Fel orc · Fel Horde",
@@ -558,6 +568,7 @@ NS.RegisterNamedMob(17621, {
 -- === END: 17621 ===
 
 -- === ENTRY: 17461 ===
+-- generated: fa19ebb37486
 NS.RegisterNamedMob(17461, {
     name = "Shattered Hand Blood Guard",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -589,6 +600,7 @@ NS.RegisterNamedMob(17461, {
 -- === END: 17461 ===
 
 -- === ENTRY: 17669 ===
+-- generated: e1eb9ad3fd46
 NS.RegisterNamedMob(17669, {
     name = "Rabid Warhound",
     subtitle = "Wolf · Fel Horde",
@@ -628,6 +640,7 @@ NS.RegisterNamedMob(17669, {
 -- === END: 17669 ===
 
 -- === ENTRY: 17357 ===
+-- generated: 4f238bda539f
 NS.RegisterNamedMob(17357, {
     name = "Creeping Oozeling",
     subtitle = "Ooze",
@@ -654,6 +667,7 @@ NS.RegisterNamedMob(17357, {
 -- === END: 17357 ===
 
 -- === ENTRY: 16808 ===
+-- generated: e53b4416591e
 NS.RegisterNamedMob(16808, {
     name = "Warchief Kargath Bladefist",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -846,6 +860,7 @@ NS.RegisterNamedMob(16808, {
 -- === END: 16808 ===
 
 -- === ENTRY: 17623 ===
+-- generated: 116fd3660a92
 NS.RegisterNamedMob(17623, {
     name = "Reaver Guard",
     subtitle = "Fel orc",
@@ -879,6 +894,7 @@ NS.RegisterNamedMob(17623, {
 -- === END: 17623 ===
 
 -- === ENTRY: 17083 ===
+-- generated: 04f81d8b7f4a
 NS.RegisterNamedMob(17083, {
     name = "Fel Orc Convert",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -909,6 +925,7 @@ NS.RegisterNamedMob(17083, {
 -- === END: 17083 ===
 
 -- === ENTRY: 17465 ===
+-- generated: aced1506deed
 NS.RegisterNamedMob(17465, {
     name = "Shattered Hand Centurion",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -971,6 +988,7 @@ NS.RegisterNamedMob(17465, {
 -- === END: 17465 ===
 
 -- === ENTRY: 17694 ===
+-- generated: c951fb93d10b
 NS.RegisterNamedMob(17694, {
     name = "Shadowmoon Darkcaster",
     subtitle = "Fel orc · Shadowmoon clan, Fel Horde",
@@ -1034,6 +1052,7 @@ NS.RegisterNamedMob(17694, {
 -- === END: 17694 ===
 
 -- === ENTRY: 16507 ===
+-- generated: acc1c3612701
 NS.RegisterNamedMob(16507, {
     name = "Shattered Hand Sentry",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -1071,6 +1090,7 @@ NS.RegisterNamedMob(16507, {
 -- === END: 16507 ===
 
 -- === ENTRY: 17462 ===
+-- generated: 5e4b046c5d5a
 NS.RegisterNamedMob(17462, {
     name = "Shattered Hand Zealot",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1099,6 +1119,7 @@ NS.RegisterNamedMob(17462, {
 -- === END: 17462 ===
 
 -- === ENTRY: 17420 ===
+-- generated: 2f39d7cf2f58
 NS.RegisterNamedMob(17420, {
     name = "Shattered Hand Heathen",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1126,6 +1147,7 @@ NS.RegisterNamedMob(17420, {
 -- === END: 17420 ===
 
 -- === ENTRY: 16704 ===
+-- generated: aa4d9685a32b
 NS.RegisterNamedMob(16704, {
     name = "Shattered Hand Sharpshooter",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1162,6 +1184,7 @@ NS.RegisterNamedMob(16704, {
 -- === END: 16704 ===
 
 -- === ENTRY: 17301 ===
+-- generated: 7ce0fb7a3287
 NS.RegisterNamedMob(17301, {
     name = "Shattered Hand Executioner",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -1195,6 +1218,7 @@ NS.RegisterNamedMob(17301, {
 -- === END: 17301 ===
 
 -- === ENTRY: 17464 ===
+-- generated: d8ee08a16a6d
 NS.RegisterNamedMob(17464, {
     name = "Shattered Hand Gladiator",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -1220,6 +1244,7 @@ NS.RegisterNamedMob(17464, {
 -- === END: 17464 ===
 
 -- === ENTRY: 17670 ===
+-- generated: a9906333cd14
 NS.RegisterNamedMob(17670, {
     name = "Shattered Hand Houndmaster",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1268,6 +1293,7 @@ NS.RegisterNamedMob(17670, {
 -- === END: 17670 ===
 
 -- === ENTRY: 16523 ===
+-- generated: ae3c0b7dd683
 NS.RegisterNamedMob(16523, {
     name = "Shattered Hand Savage",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1322,6 +1348,7 @@ NS.RegisterNamedMob(16523, {
 -- === END: 16523 ===
 
 -- === ENTRY: 16700 ===
+-- generated: 907a3d42208b
 NS.RegisterNamedMob(16700, {
     name = "Shattered Hand Legionnaire",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1406,6 +1433,7 @@ NS.RegisterNamedMob(16700, {
 -- === END: 16700 ===
 
 -- === ENTRY: 17671 ===
+-- generated: e9913372d3d0
 NS.RegisterNamedMob(17671, {
     name = "Shattered Hand Champion",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1467,6 +1495,7 @@ NS.RegisterNamedMob(17671, {
 -- === END: 17671 ===
 
 -- === ENTRY: 17693 ===
+-- generated: c111380c9370
 NS.RegisterNamedMob(17693, {
     name = "Shattered Hand Scout",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -1492,6 +1521,7 @@ NS.RegisterNamedMob(17693, {
 -- === END: 17693 ===
 
 -- === ENTRY: 16699 ===
+-- generated: 865d206a9586
 NS.RegisterNamedMob(16699, {
     name = "Shattered Hand Reaver",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",

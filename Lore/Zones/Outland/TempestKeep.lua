@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 20049 ===
+-- generated: c6f7740832fd
 NS.RegisterNamedMob(20049, {
     name = "Crimson Hand Blood Knight",
     subtitle = "Blood elf · Crimson Hand",
@@ -47,6 +48,7 @@ NS.RegisterNamedMob(20049, {
 -- === END: 20049 ===
 
 -- === ENTRY: 20032 ===
+-- generated: 63c1175761d4
 NS.RegisterNamedMob(20032, {
     name = "Bloodwarder Vindicator",
     subtitle = "Blood elf · Bloodwarders",
@@ -94,6 +96,7 @@ NS.RegisterNamedMob(20032, {
 -- === END: 20032 ===
 
 -- === ENTRY: 21270 ===
+-- generated: d4b62d62a6c3
 NS.RegisterNamedMob(21270, {
     name = "Cosmic Infuser",
     subtitle = "Animated object",
@@ -134,6 +137,7 @@ NS.RegisterNamedMob(21270, {
 -- === END: 21270 ===
 
 -- === ENTRY: 21271 ===
+-- generated: b64b0b3ae41d
 NS.RegisterNamedMob(21271, {
     name = "Infinity Blades",
     subtitle = "Animated object",
@@ -167,6 +171,7 @@ NS.RegisterNamedMob(21271, {
 -- === END: 21271 ===
 
 -- === ENTRY: 20062 ===
+-- generated: 674a1463d3a1
 NS.RegisterNamedMob(20062, {
     name = "Grand Astromancer Capernian",
     subtitle = "Blood elf · Sunfury",
@@ -221,6 +226,7 @@ NS.RegisterNamedMob(20062, {
 -- === END: 20062 ===
 
 -- === ENTRY: 20046 ===
+-- generated: 7f2467dda282
 NS.RegisterNamedMob(20046, {
     name = "Astromancer Lord",
     subtitle = "Blood elf · Sunfury",
@@ -261,6 +267,7 @@ NS.RegisterNamedMob(20046, {
 -- === END: 20046 ===
 
 -- === ENTRY: 20043 ===
+-- generated: 527143eb272b
 NS.RegisterNamedMob(20043, {
     name = "Apprentice Star Scryer",
     subtitle = "Blood elf · Sunfury",
@@ -306,6 +313,7 @@ NS.RegisterNamedMob(20043, {
 -- === END: 20043 ===
 
 -- === ENTRY: 20048 ===
+-- generated: cb7551e2e3ac
 NS.RegisterNamedMob(20048, {
     name = "Crimson Hand Centurion",
     subtitle = "Blood elf · Crimson Hand",
@@ -336,6 +344,7 @@ NS.RegisterNamedMob(20048, {
 -- === END: 20048 ===
 
 -- === ENTRY: 21269 ===
+-- generated: c668db41bacf
 NS.RegisterNamedMob(21269, {
     name = "Devastation",
     subtitle = "Animated object",
@@ -371,6 +380,7 @@ NS.RegisterNamedMob(21269, {
 -- === END: 21269 ===
 
 -- === ENTRY: 20040 ===
+-- generated: e80be3b7ffd8
 NS.RegisterNamedMob(20040, {
     name = "Crystalcore Devastator",
     subtitle = "Arcane guardian · Sunfury",
@@ -410,6 +420,7 @@ NS.RegisterNamedMob(20040, {
 -- === END: 20040 ===
 
 -- === ENTRY: 20050 ===
+-- generated: b8fb53f91b22
 NS.RegisterNamedMob(20050, {
     name = "Crimson Hand Inquisitor",
     subtitle = "Blood elf · Crimson Hand, Thalassian priesthood, Sunfury",
@@ -445,6 +456,7 @@ NS.RegisterNamedMob(20050, {
 -- === END: 20050 ===
 
 -- === ENTRY: 20036 ===
+-- generated: 9d1671785948
 NS.RegisterNamedMob(20036, {
     name = "Bloodwarder Squire",
     subtitle = "Blood elf · Bloodwarders",
@@ -490,6 +502,7 @@ NS.RegisterNamedMob(20036, {
 -- === END: 20036 ===
 
 -- === ENTRY: 20033 ===
+-- generated: 7231366f3377
 NS.RegisterNamedMob(20033, {
     name = "Astromancer",
     subtitle = "Blood elf · Sunfury",
@@ -530,6 +543,7 @@ NS.RegisterNamedMob(20033, {
 -- === END: 20033 ===
 
 -- === ENTRY: 20052 ===
+-- generated: 721e11af6aa1
 NS.RegisterNamedMob(20052, {
     name = "Crystalcore Mechanic",
     subtitle = "Mo'arg · Burning Legion, Sunfury",
@@ -557,6 +571,7 @@ NS.RegisterNamedMob(20052, {
 -- === END: 20052 ===
 
 -- === ENTRY: 20047 ===
+-- generated: 8b6c61df499a
 NS.RegisterNamedMob(20047, {
     name = "Crimson Hand Battle Mage",
     subtitle = "Blood elf · Crimson Hand",
@@ -602,6 +617,7 @@ NS.RegisterNamedMob(20047, {
 -- === END: 20047 ===
 
 -- === ENTRY: 19551 ===
+-- generated: fc927b457cd9
 NS.RegisterNamedMob(19551, {
     name = "Ember of Al'ar",
     subtitle = "Phoenix",
@@ -620,6 +636,7 @@ NS.RegisterNamedMob(19551, {
 -- === END: 19551 ===
 
 -- === ENTRY: 19514 ===
+-- generated: 3c9b8c8ba909
 NS.RegisterNamedMob(19514, {
     name = "Al'ar",
     subtitle = "Phoenix · Kael'thas Sunstrider",
@@ -762,6 +779,7 @@ NS.RegisterNamedMob(19514, {
 -- === END: 19514 ===
 
 -- === ENTRY: 20035 ===
+-- generated: c5d93331f7a2
 NS.RegisterNamedMob(20035, {
     name = "Bloodwarder Marshal",
     subtitle = "Blood elf · Bloodwarders",
@@ -829,6 +847,7 @@ NS.RegisterNamedMob(20035, {
 -- === END: 20035 ===
 
 -- === ENTRY: 20041 ===
+-- generated: cedff34eaf47
 NS.RegisterNamedMob(20041, {
     name = "Crystalcore Sentinel",
     subtitle = "Arcane guardian · Sunfury",
@@ -863,6 +882,7 @@ NS.RegisterNamedMob(20041, {
 -- === END: 20041 ===
 
 -- === ENTRY: 20031 ===
+-- generated: 87cbc3cd17ea
 NS.RegisterNamedMob(20031, {
     name = "Bloodwarder Legionnaire",
     subtitle = "Blood elf · Bloodwarders",
@@ -927,6 +947,7 @@ NS.RegisterNamedMob(20031, {
 -- === END: 20031 ===
 
 -- === ENTRY: 20045 ===
+-- generated: ee02d97486fc
 NS.RegisterNamedMob(20045, {
     name = "Nether Scryer",
     subtitle = "Blood elf · Sunfury",
@@ -954,6 +975,7 @@ NS.RegisterNamedMob(20045, {
 -- === END: 20045 ===
 
 -- === ENTRY: 20039 ===
+-- generated: 03b16a427314
 NS.RegisterNamedMob(20039, {
     name = "Phoenix-Hawk",
     subtitle = "Dragonhawk · Sunfury",
@@ -1007,6 +1029,7 @@ NS.RegisterNamedMob(20039, {
 -- === END: 20039 ===
 
 -- === ENTRY: 21273 ===
+-- generated: 9a0e1fd2ed3e
 NS.RegisterNamedMob(21273, {
     name = "Phaseshift Bulwark",
     subtitle = "Animated object",
@@ -1032,6 +1055,7 @@ NS.RegisterNamedMob(21273, {
 -- === END: 21273 ===
 
 -- === ENTRY: 20064 ===
+-- generated: 245f9ab8393d
 NS.RegisterNamedMob(20064, {
     name = "Thaladred the Darkener",
     subtitle = "Blood elf · Sunfury",
@@ -1082,6 +1106,7 @@ NS.RegisterNamedMob(20064, {
 -- === END: 20064 ===
 
 -- === ENTRY: 20034 ===
+-- generated: 0e8e70f0027e
 NS.RegisterNamedMob(20034, {
     name = "Star Scryer",
     subtitle = "Blood elf · Sunfury",
@@ -1110,6 +1135,7 @@ NS.RegisterNamedMob(20034, {
 -- === END: 20034 ===
 
 -- === ENTRY: 19622 ===
+-- generated: 05be0fb9c28e
 NS.RegisterNamedMob(19622, {
     name = "Kael'thas Sunstrider (tactics)",
     subtitle = "Blood elf",
@@ -1468,6 +1494,7 @@ NS.RegisterNamedMob(19622, {
 -- === END: 19622 ===
 
 -- === ENTRY: 21274 ===
+-- generated: 9f7f230a64b3
 NS.RegisterNamedMob(21274, {
     name = "Staff of Disintegration",
     subtitle = "Animated object",
@@ -1506,6 +1533,7 @@ NS.RegisterNamedMob(21274, {
 -- === END: 21274 ===
 
 -- === ENTRY: 20038 ===
+-- generated: e8463c003fe4
 NS.RegisterNamedMob(20038, {
     name = "Phoenix-Hawk Hatchling",
     subtitle = "Dragonhawk · Sunfury",
@@ -1539,6 +1567,7 @@ NS.RegisterNamedMob(20038, {
 -- === END: 20038 ===
 
 -- === ENTRY: 21362 ===
+-- generated: 084a2e3928de
 NS.RegisterNamedMob(21362, {
     name = "Phoenix (Tempest Keep)",
     subtitle = "Phoenix",
@@ -1577,6 +1606,7 @@ NS.RegisterNamedMob(21362, {
 -- === END: 21362 ===
 
 -- === ENTRY: 20044 ===
+-- generated: 30545906ae62
 NS.RegisterNamedMob(20044, {
     name = "Novice Astromancer",
     subtitle = "Blood elf · Sunfury",
@@ -1604,6 +1634,7 @@ NS.RegisterNamedMob(20044, {
 -- === END: 20044 ===
 
 -- === ENTRY: 21268 ===
+-- generated: 1f42893ca616
 NS.RegisterNamedMob(21268, {
     name = "Netherstrand Longbow",
     subtitle = "Animated object",
@@ -1644,6 +1675,7 @@ NS.RegisterNamedMob(21268, {
 -- === END: 21268 ===
 
 -- === ENTRY: 19516 ===
+-- generated: d93f06cbed95
 NS.RegisterNamedMob(19516, {
     name = "Void Reaver",
     subtitle = "Fel reaver",
@@ -1781,6 +1813,7 @@ NS.RegisterNamedMob(19516, {
 -- === END: 19516 ===
 
 -- === ENTRY: 20063 ===
+-- generated: 551252bf4904
 NS.RegisterNamedMob(20063, {
     name = "Master Engineer Telonicus",
     subtitle = "Blood elf · Sunfury",
@@ -1841,6 +1874,7 @@ NS.RegisterNamedMob(20063, {
 -- === END: 20063 ===
 
 -- === ENTRY: 20037 ===
+-- generated: 24e8b407fa74
 NS.RegisterNamedMob(20037, {
     name = "Tempest Falconer",
     subtitle = "Blood elf · Sunfury",
@@ -1890,6 +1924,7 @@ NS.RegisterNamedMob(20037, {
 -- === END: 20037 ===
 
 -- === ENTRY: 20060 ===
+-- generated: c0225e8a8a55
 NS.RegisterNamedMob(20060, {
     name = "Lord Sanguinar",
     subtitle = "Blood elf · Sunfury",
@@ -1939,6 +1974,7 @@ NS.RegisterNamedMob(20060, {
 -- === END: 20060 ===
 
 -- === ENTRY: 20042 ===
+-- generated: a7fcf157aad3
 NS.RegisterNamedMob(20042, {
     name = "Tempest-Smith",
     subtitle = "Blood elf · Sunfury",
@@ -1975,6 +2011,7 @@ NS.RegisterNamedMob(20042, {
 -- === END: 20042 ===
 
 -- === ENTRY: 18925 ===
+-- generated: b8a4d51617d5
 NS.RegisterNamedMob(18925, {
     name = "Solarium Agent",
     subtitle = "Blood elf · Sunfury",
@@ -1997,6 +2034,7 @@ NS.RegisterNamedMob(18925, {
 -- === END: 18925 ===
 
 -- === ENTRY: 18806 ===
+-- generated: f3f330222a6b
 NS.RegisterNamedMob(18806, {
     name = "Solarium Priest",
     subtitle = "Blood elf · Sunfury, Thalassian priesthood",
@@ -2037,6 +2075,7 @@ NS.RegisterNamedMob(18806, {
 -- === END: 18806 ===
 
 -- === ENTRY: 21272 ===
+-- generated: b3d87b5167db
 NS.RegisterNamedMob(21272, {
     name = "Warp Slicer",
     subtitle = "Animated object",

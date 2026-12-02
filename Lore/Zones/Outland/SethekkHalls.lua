@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18473 ===
+-- generated: cce2355bb57d
 NS.RegisterNamedMob(18473, {
     name = "Talon King Ikiss",
     subtitle = "Arakkoa · Sethekk cult",
@@ -176,6 +177,7 @@ NS.RegisterNamedMob(18473, {
 -- === END: 18473 ===
 
 -- === ENTRY: 18322 ===
+-- generated: ce60ac24d22f
 NS.RegisterNamedMob(18322, {
     name = "Sethekk Ravenguard",
     subtitle = "Arakkoa · Sethekk",
@@ -232,6 +234,7 @@ NS.RegisterNamedMob(18322, {
 -- === END: 18322 ===
 
 -- === ENTRY: 23035 ===
+-- generated: 68cb4ae6cbc7
 NS.RegisterNamedMob(23035, {
     name = "Anzu (tactics)",
     subtitle = "Named Creature",
@@ -306,6 +309,7 @@ NS.RegisterNamedMob(23035, {
 -- === END: 23035 ===
 
 -- === ENTRY: 18701 ===
+-- generated: 5f669d313ed0
 NS.RegisterNamedMob(18701, {
     name = "Dark Vortex",
     subtitle = "Voidwalker · Sethekk",
@@ -334,6 +338,7 @@ NS.RegisterNamedMob(18701, {
 -- === END: 18701 ===
 
 -- === ENTRY: 21904 ===
+-- generated: 93ca006a14b9
 NS.RegisterNamedMob(21904, {
     name = "Avian Warhawk",
     subtitle = "Kaliri · Sethekk",
@@ -372,6 +377,7 @@ NS.RegisterNamedMob(21904, {
 -- === END: 21904 ===
 
 -- === ENTRY: 18321 ===
+-- generated: 445e0738ea1e
 NS.RegisterNamedMob(18321, {
     name = "Sethekk Talon Lord",
     subtitle = "Arakkoa · Sethekk",
@@ -417,6 +423,7 @@ NS.RegisterNamedMob(18321, {
 -- === END: 18321 ===
 
 -- === ENTRY: 19429 ===
+-- generated: adacc397d6c7
 NS.RegisterNamedMob(19429, {
     name = "Avian Darkhawk",
     subtitle = "Kaliri · Sethekk",
@@ -452,6 +459,7 @@ NS.RegisterNamedMob(19429, {
 -- === END: 19429 ===
 
 -- === ENTRY: 18328 ===
+-- generated: 55197c3e0e62
 NS.RegisterNamedMob(18328, {
     name = "Sethekk Oracle",
     subtitle = "Arakkoa · Sethekk",
@@ -501,6 +509,7 @@ NS.RegisterNamedMob(18328, {
 -- === END: 18328 ===
 
 -- === ENTRY: 18326 ===
+-- generated: 0e4c3d02de5c
 NS.RegisterNamedMob(18326, {
     name = "Sethekk Shaman",
     subtitle = "Arakkoa · Sethekk",
@@ -554,6 +563,7 @@ NS.RegisterNamedMob(18326, {
 -- === END: 18326 ===
 
 -- === ENTRY: 21891 ===
+-- generated: afb7348dcc1d
 NS.RegisterNamedMob(21891, {
     name = "Avian Ripper",
     subtitle = "Kaliri · Sethekk",
@@ -582,6 +592,7 @@ NS.RegisterNamedMob(21891, {
 -- === END: 21891 ===
 
 -- === ENTRY: 23132 ===
+-- generated: b5fd57f0ac5a
 NS.RegisterNamedMob(23132, {
     name = "Brood of Anzu",
     subtitle = "Raven",
@@ -608,6 +619,7 @@ NS.RegisterNamedMob(23132, {
 -- === END: 23132 ===
 
 -- === ENTRY: 19428 ===
+-- generated: 0fe2563e4ea6
 NS.RegisterNamedMob(19428, {
     name = "Cobalt Serpent",
     subtitle = "Wind serpent",
@@ -651,6 +663,7 @@ NS.RegisterNamedMob(19428, {
 -- === END: 19428 ===
 
 -- === ENTRY: 18318 ===
+-- generated: 4888842e80df
 NS.RegisterNamedMob(18318, {
     name = "Sethekk Initiate",
     subtitle = "Arakkoa · Sethekk",
@@ -700,6 +713,7 @@ NS.RegisterNamedMob(18318, {
 -- === END: 18318 ===
 
 -- === ENTRY: 18325 ===
+-- generated: 648c86abdab8
 NS.RegisterNamedMob(18325, {
     name = "Sethekk Prophet",
     subtitle = "Arakkoa · Sethekk",
@@ -744,6 +758,7 @@ NS.RegisterNamedMob(18325, {
 -- === END: 18325 ===
 
 -- === ENTRY: 18472 ===
+-- generated: d5d2a5c1c75e
 NS.RegisterNamedMob(18472, {
     name = "Darkweaver Syth",
     subtitle = "Arakkoa · Sethekk",
@@ -910,6 +925,7 @@ NS.RegisterNamedMob(18472, {
 -- === END: 18472 ===
 
 -- === ENTRY: 18323 ===
+-- generated: dc43995e640e
 NS.RegisterNamedMob(18323, {
     name = "Sethekk Guard",
     subtitle = "Arakkoa · Sethekk",
@@ -954,6 +970,7 @@ NS.RegisterNamedMob(18323, {
 -- === END: 18323 ===
 
 -- === ENTRY: 18703 ===
+-- generated: 4a190c9527f8
 NS.RegisterNamedMob(18703, {
     name = "Sethekk Spirit",
     subtitle = "Wraith · Sethekk",
@@ -983,6 +1000,7 @@ NS.RegisterNamedMob(18703, {
 -- === END: 18703 ===
 
 -- === ENTRY: 18319 ===
+-- generated: 6c243d38d125
 NS.RegisterNamedMob(18319, {
     name = "Time-Lost Scryer",
     subtitle = "Arakkoa",
@@ -1035,6 +1053,7 @@ NS.RegisterNamedMob(18319, {
 -- === END: 18319 ===
 
 -- === ENTRY: 19206 ===
+-- generated: 4aab596a1058
 NS.RegisterNamedMob(19206, {
     name = "Syth Shadow Elemental",
     subtitle = "Voidwalker",
@@ -1069,6 +1088,7 @@ NS.RegisterNamedMob(19206, {
 -- === END: 19206 ===
 
 -- === ENTRY: 19205 ===
+-- generated: 1788539b1e9a
 NS.RegisterNamedMob(19205, {
     name = "Syth Arcane Elemental",
     subtitle = "Arcane Elemental",
@@ -1103,6 +1123,7 @@ NS.RegisterNamedMob(19205, {
 -- === END: 19205 ===
 
 -- === ENTRY: 18320 ===
+-- generated: b50cefff4244
 NS.RegisterNamedMob(18320, {
     name = "Time-Lost Shadowmage",
     subtitle = "Arakkoa",
@@ -1146,6 +1167,7 @@ NS.RegisterNamedMob(18320, {
 -- === END: 18320 ===
 
 -- === ENTRY: 19203 ===
+-- generated: 9d6f4f8bb8aa
 NS.RegisterNamedMob(19203, {
     name = "Syth Fire Elemental",
     subtitle = "Fire elemental",
@@ -1179,6 +1201,7 @@ NS.RegisterNamedMob(19203, {
 -- === END: 19203 ===
 
 -- === ENTRY: 19204 ===
+-- generated: 5e9311a6feb9
 NS.RegisterNamedMob(19204, {
     name = "Syth Frost Elemental",
     subtitle = "Water elemental",
@@ -1212,6 +1235,7 @@ NS.RegisterNamedMob(19204, {
 -- === END: 19204 ===
 
 -- === ENTRY: 18327 ===
+-- generated: 91cfb6043456
 NS.RegisterNamedMob(18327, {
     name = "Time-Lost Controller",
     subtitle = "Arakkoa",

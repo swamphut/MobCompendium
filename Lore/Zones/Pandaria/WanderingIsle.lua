@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 55506 ===
+-- generated: 2c4549c34a22
 NS.RegisterNamedMob(55506, {
     name = "Raggis",
     subtitle = "Virmen · Plump",
@@ -42,6 +43,7 @@ NS.RegisterNamedMob(55506, {
 -- === END: 55506 ===
 
 -- === ENTRY: 53714 ===
+-- generated: 5128aea2d5a7
 NS.RegisterNamedMob(53714, {
     name = "Training Target",
     subtitle = "Named Creature",
@@ -64,6 +66,7 @@ NS.RegisterNamedMob(53714, {
 -- === END: 53714 ===
 
 -- === ENTRY: 53704 ===
+-- generated: c4322163b19f
 NS.RegisterNamedMob(53704, {
     name = "Corsac Fox",
     subtitle = "Fox",
@@ -99,6 +102,7 @@ NS.RegisterNamedMob(53704, {
 -- === END: 53704 ===
 
 -- === ENTRY: 54133 ===
+-- generated: 2c9c306bebe8
 NS.RegisterNamedMob(54133, {
     name = "Mottled Rabbit",
     subtitle = "Rabbit",
@@ -119,6 +123,7 @@ NS.RegisterNamedMob(54133, {
 -- === END: 54133 ===
 
 -- === ENTRY: 54130 ===
+-- generated: 3e2ec62149d8
 NS.RegisterNamedMob(54130, {
     name = "Amberleaf Scamp",
     subtitle = "Sprite",
@@ -154,6 +159,7 @@ NS.RegisterNamedMob(54130, {
 -- === END: 54130 ===
 
 -- === ENTRY: 54134 ===
+-- generated: 4e8f16eaad7f
 NS.RegisterNamedMob(54134, {
     name = "Mossback Toad",
     subtitle = "Toad",
@@ -174,6 +180,7 @@ NS.RegisterNamedMob(54134, {
 -- === END: 54134 ===
 
 -- === ENTRY: 59637 ===
+-- generated: 3d26473e0b60
 NS.RegisterNamedMob(59637, {
     name = "Amberleaf Troublemaker",
     subtitle = "Sprite",
@@ -196,6 +203,7 @@ NS.RegisterNamedMob(59637, {
 -- === END: 59637 ===
 
 -- === ENTRY: 56730 ===
+-- generated: e004783e883e
 NS.RegisterNamedMob(56730, {
     name = "Fe-Feng Brewthief",
     subtitle = "Hozen · Fe-Feng tribe",
@@ -228,6 +236,7 @@ NS.RegisterNamedMob(56730, {
 -- === END: 56730 ===
 
 -- === ENTRY: 57205 ===
+-- generated: f00afbc64dc7
 NS.RegisterNamedMob(57205, {
     name = "Fe-Feng Hozen",
     subtitle = "Hozen · Fe-Feng tribe",
@@ -276,6 +285,7 @@ NS.RegisterNamedMob(57205, {
 -- === END: 57205 ===
 
 -- === ENTRY: 57164 ===
+-- generated: c2e9329999a6
 NS.RegisterNamedMob(57164, {
     name = "Fe-Feng Leaper",
     subtitle = "Hozen · Fe-Feng tribe",
@@ -308,6 +318,7 @@ NS.RegisterNamedMob(57164, {
 -- === END: 57164 ===
 
 -- === ENTRY: 54631 ===
+-- generated: 1e9c43ccac78
 NS.RegisterNamedMob(54631, {
     name = "Living Air",
     subtitle = "Unbound air elemental",
@@ -348,6 +359,7 @@ NS.RegisterNamedMob(54631, {
 -- === END: 54631 ===
 
 -- === ENTRY: 55015 ===
+-- generated: 962066de7337
 NS.RegisterNamedMob(55015, {
     name = "Whitefeather Crane",
     subtitle = "Crane",
@@ -377,6 +389,7 @@ NS.RegisterNamedMob(55015, {
 -- === END: 55015 ===
 
 -- === ENTRY: 60411 ===
+-- generated: 8be3bb7a8c79
 NS.RegisterNamedMob(60411, {
     name = "Water Pincer",
     subtitle = "Water strider",
@@ -414,6 +427,7 @@ NS.RegisterNamedMob(60411, {
 -- === END: 60411 ===
 
 -- === ENTRY: 55292 ===
+-- generated: 32b9fed11cef
 NS.RegisterNamedMob(55292, {
     name = "Fang-she",
     subtitle = "Sea serpent",
@@ -445,6 +459,7 @@ NS.RegisterNamedMob(55292, {
 -- === END: 55292 ===
 
 -- === ENTRY: 55022 ===
+-- generated: ae7b7b11790f
 NS.RegisterNamedMob(55022, {
     name = "Steam Fiend",
     subtitle = "Unbound air elemental",
@@ -472,6 +487,7 @@ NS.RegisterNamedMob(55022, {
 -- === END: 55022 ===
 
 -- === ENTRY: 55483 ===
+-- generated: fc5b022f0330
 NS.RegisterNamedMob(55483, {
     name = "Plump Virmen",
     subtitle = "Virmen · Plump",
@@ -528,6 +544,7 @@ NS.RegisterNamedMob(55483, {
 -- === END: 55483 ===
 
 -- === ENTRY: 60685 ===
+-- generated: a6cf53f1a416
 NS.RegisterNamedMob(60685, {
     name = "Deepscale Aggressor",
     subtitle = "Saurok · Deepscale tribe",
@@ -558,6 +575,7 @@ NS.RegisterNamedMob(60685, {
 -- === END: 60685 ===
 
 -- === ENTRY: 56172 ===
+-- generated: 8467d5cac8d7
 NS.RegisterNamedMob(56172, {
     name = "Ash Moth",
     subtitle = "Moth",
@@ -577,6 +595,7 @@ NS.RegisterNamedMob(56172, {
 -- === END: 56172 ===
 
 -- === ENTRY: 55601 ===
+-- generated: 6081e47d116f
 NS.RegisterNamedMob(55601, {
     name = "Fe-Feng Wiseman",
     subtitle = "Hozen · Fe-Feng tribe",
@@ -616,6 +635,7 @@ NS.RegisterNamedMob(55601, {
 -- === END: 55601 ===
 
 -- === ENTRY: 56008 ===
+-- generated: 257d26b6c57f
 NS.RegisterNamedMob(56008, {
     name = "Darkened Terror",
     subtitle = "Saurok · Deepscale tribe",
@@ -652,6 +672,7 @@ NS.RegisterNamedMob(56008, {
 -- === END: 56008 ===
 
 -- === ENTRY: 60780 ===
+-- generated: 8b22f751a8dd
 NS.RegisterNamedMob(60780, {
     name = "Deepscale Ravager",
     subtitle = "Saurok · Deepscale tribe",
@@ -676,6 +697,7 @@ NS.RegisterNamedMob(60780, {
 -- === END: 60780 ===
 
 -- === ENTRY: 54976 ===
+-- generated: 1b49e3ec5434
 NS.RegisterNamedMob(54976, {
     name = "Barbed Ray",
     subtitle = "Ray",
@@ -705,6 +727,7 @@ NS.RegisterNamedMob(54976, {
 -- === END: 54976 ===
 
 -- === ENTRY: 56360 ===
+-- generated: f5b7a1ef8f48
 NS.RegisterNamedMob(56360, {
     name = "Deepscale Tormentor",
     subtitle = "Saurok · Deepscale tribe",
@@ -741,6 +764,7 @@ NS.RegisterNamedMob(56360, {
 -- === END: 56360 ===
 
 -- === ENTRY: 60858 ===
+-- generated: 75966a4eb7ed
 NS.RegisterNamedMob(60858, {
     name = "Deepscale Fleshripper",
     subtitle = "Saurok · Deepscale tribe",
@@ -773,6 +797,7 @@ NS.RegisterNamedMob(60858, {
 -- === END: 60858 ===
 
 -- === ENTRY: 64442 ===
+-- generated: 668e42ef57c2
 NS.RegisterNamedMob(64442, {
     name = "Emerald Singer",
     subtitle = "Cricket",
@@ -792,6 +817,7 @@ NS.RegisterNamedMob(64442, {
 -- === END: 64442 ===
 
 -- === ENTRY: 56007 ===
+-- generated: 5390f3971d71
 NS.RegisterNamedMob(56007, {
     name = "Darkened Horror",
     subtitle = "Saurok · Deepscale tribe",
@@ -826,6 +852,7 @@ NS.RegisterNamedMob(56007, {
 -- === END: 56007 ===
 
 -- === ENTRY: 55633 ===
+-- generated: 5be280ba452a
 NS.RegisterNamedMob(55633, {
     name = "Fe-Feng Firethief",
     subtitle = "Hozen · Fe-Feng tribe",
@@ -866,6 +893,7 @@ NS.RegisterNamedMob(55633, {
 -- === END: 55633 ===
 
 -- === ENTRY: 231195 ===
+-- generated: 755700191d7e
 NS.RegisterNamedMob(231195, {
     name = "Crimson Windsteed",
     subtitle = "Windsteed",
@@ -887,6 +915,7 @@ NS.RegisterNamedMob(231195, {
 -- === END: 231195 ===
 
 -- === ENTRY: 55634 ===
+-- generated: 31e7465dbe71
 NS.RegisterNamedMob(55634, {
     name = "Ruk-Ruk",
     subtitle = "Hozen · Fe-Feng tribe",
@@ -928,6 +957,7 @@ NS.RegisterNamedMob(55634, {
 -- === END: 55634 ===
 
 -- === ENTRY: 56009 ===
+-- generated: b9502c1ff0f4
 NS.RegisterNamedMob(56009, {
     name = "Vordraka, the Deep Sea Nightmare",
     subtitle = "Saurok · Deepscale tribe",
@@ -969,6 +999,7 @@ NS.RegisterNamedMob(56009, {
 -- === END: 56009 ===
 
 -- === ENTRY: 53705 ===
+-- generated: f11ea5d92969
 NS.RegisterNamedMob(53705, {
     name = "Pangolin (Wandering Isle)",
     subtitle = "Pango",
@@ -998,6 +1029,7 @@ NS.RegisterNamedMob(53705, {
 -- === END: 53705 ===
 
 -- === ENTRY: 56174 ===
+-- generated: 5a4a2a769ef4
 NS.RegisterNamedMob(56174, {
     name = "Pei-Wu Tiger Cub",
     subtitle = "Tiger",
@@ -1027,6 +1059,7 @@ NS.RegisterNamedMob(56174, {
 -- === END: 56174 ===
 
 -- === ENTRY: 55946 ===
+-- generated: 274d97156b76
 NS.RegisterNamedMob(55946, {
     name = "Pei-Wu Tiger",
     subtitle = "Tiger",
@@ -1062,6 +1095,7 @@ NS.RegisterNamedMob(55946, {
 -- === END: 55946 ===
 
 -- === ENTRY: 64439 ===
+-- generated: 13016ea3f6b2
 NS.RegisterNamedMob(64439, {
     name = "Long-Eared Mink",
     subtitle = "Otter",
@@ -1081,6 +1115,7 @@ NS.RegisterNamedMob(64439, {
 -- === END: 64439 ===
 
 -- === ENTRY: 56274 ===
+-- generated: bf9e2af7c04d
 NS.RegisterNamedMob(56274, {
     name = "Guardian of the Elders",
     subtitle = "Quilen",
@@ -1123,6 +1158,7 @@ NS.RegisterNamedMob(56274, {
 -- === END: 56274 ===
 
 -- === ENTRY: 55504 ===
+-- generated: a9b4bcde6639
 NS.RegisterNamedMob(55504, {
     name = "Plump Carrotcruncher",
     subtitle = "Virmen · Plump",
@@ -1177,6 +1213,7 @@ NS.RegisterNamedMob(55504, {
 -- === END: 55504 ===
 
 -- === ENTRY: 55640 ===
+-- generated: 7bdd0138da75
 NS.RegisterNamedMob(55640, {
     name = "Thornbranch Scamp",
     subtitle = "Sprite",
@@ -1210,6 +1247,7 @@ NS.RegisterNamedMob(55640, {
 -- === END: 55640 ===
 
 -- === ENTRY: 231194 ===
+-- generated: e002be4dbe35
 NS.RegisterNamedMob(231194, {
     name = "Jade-Scaled Windsteed",
     subtitle = "Windsteed",
@@ -1231,6 +1269,7 @@ NS.RegisterNamedMob(231194, {
 -- === END: 231194 ===
 
 -- === ENTRY: 231258 ===
+-- generated: 47e96def4d8d
 NS.RegisterNamedMob(231258, {
     name = "Serene Windsteed",
     subtitle = "Windsteed",
@@ -1250,6 +1289,7 @@ NS.RegisterNamedMob(231258, {
 -- === END: 231258 ===
 
 -- === ENTRY: 231257 ===
+-- generated: 98dfc06710da
 NS.RegisterNamedMob(231257, {
     name = "Shimmering Windsteed",
     subtitle = "Windsteed",
@@ -1269,6 +1309,7 @@ NS.RegisterNamedMob(231257, {
 -- === END: 231257 ===
 
 -- === ENTRY: 229529 ===
+-- generated: f284b1b7768f
 NS.RegisterNamedMob(229529, {
     name = "Huk Huk",
     subtitle = "Hozen · Fe Feng",
@@ -1311,6 +1352,7 @@ NS.RegisterNamedMob(229529, {
 -- === END: 229529 ===
 
 -- === ENTRY: 55786 ===
+-- generated: 6e1e5058e878
 NS.RegisterNamedMob(55786, {
     name = "Zhao-Ren",
     subtitle = "Cloud serpent",
@@ -1349,6 +1391,7 @@ NS.RegisterNamedMob(55786, {
 -- === END: 55786 ===
 
 -- === ENTRY: 55632 ===
+-- generated: 0870206e5ab9
 NS.RegisterNamedMob(55632, {
     name = "Fe-Feng Ruffian",
     subtitle = "Hozen · Fe-Feng tribe",
@@ -1387,6 +1430,7 @@ NS.RegisterNamedMob(55632, {
 -- === END: 55632 ===
 
 -- === ENTRY: felguard_invader ===
+-- generated: 0309347881c8
 NS.RegisterNamedMob("felguard_invader", {
     name = "Felguard Invader",
     subtitle = "Felguard · Burning Legion",
@@ -1444,6 +1488,7 @@ NS.RegisterNamedMob("felguard_invader", {
 -- === END: felguard_invader ===
 
 -- === ENTRY: 64440 ===
+-- generated: fbc982879ee9
 NS.RegisterNamedMob(64440, {
     name = "Softshell Turtle",
     subtitle = "Turtle",

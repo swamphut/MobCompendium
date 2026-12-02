@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 17940 ===
+-- generated: 04e5448138a1
 NS.RegisterNamedMob(17940, {
     name = "Coilfang Technician",
     subtitle = "Naga · Coilfang tribe",
@@ -66,6 +67,7 @@ NS.RegisterNamedMob(17940, {
 -- === END: 17940 ===
 
 -- === ENTRY: 17942 ===
+-- generated: 688a4ace8b61
 NS.RegisterNamedMob(17942, {
     name = "Quagmirran",
     subtitle = "Fungal giant",
@@ -158,6 +160,7 @@ NS.RegisterNamedMob(17942, {
 -- === END: 17942 ===
 
 -- === ENTRY: 17938 ===
+-- generated: 7aaf5df16f7e
 NS.RegisterNamedMob(17938, {
     name = "Coilfang Observer",
     subtitle = "Naga",
@@ -210,6 +213,7 @@ NS.RegisterNamedMob(17938, {
 -- === END: 17938 ===
 
 -- === ENTRY: 17957 ===
+-- generated: 9cc2584a5f2c
 NS.RegisterNamedMob(17957, {
     name = "Coilfang Champion",
     subtitle = "Naga · Coilfang tribe",
@@ -275,6 +279,7 @@ NS.RegisterNamedMob(17957, {
 -- === END: 17957 ===
 
 -- === ENTRY: 17962 ===
+-- generated: e36c3e7d67ee
 NS.RegisterNamedMob(17962, {
     name = "Coilfang Collaborator",
     subtitle = "Broken · Coilfang tribe",
@@ -331,6 +336,7 @@ NS.RegisterNamedMob(17962, {
 -- === END: 17962 ===
 
 -- === ENTRY: 17816 ===
+-- generated: 8773b0537551
 NS.RegisterNamedMob(17816, {
     name = "Bogstrok",
     subtitle = "Lobstrok",
@@ -358,6 +364,7 @@ NS.RegisterNamedMob(17816, {
 -- === END: 17816 ===
 
 -- === ENTRY: 25756 ===
+-- generated: 5306758771ac
 NS.RegisterNamedMob(25756, {
     name = "Ahunite Coldwave",
     subtitle = "Water elemental",
@@ -386,6 +393,7 @@ NS.RegisterNamedMob(25756, {
 -- === END: 25756 ===
 
 -- === ENTRY: 21127 ===
+-- generated: 160073ea6795
 NS.RegisterNamedMob(21127, {
     name = "Coilfang Tempest",
     subtitle = "Naga",
@@ -425,6 +433,7 @@ NS.RegisterNamedMob(21127, {
 -- === END: 21127 ===
 
 -- === ENTRY: 21126 ===
+-- generated: 6bb288f3d072
 NS.RegisterNamedMob(21126, {
     name = "Coilfang Scale-Healer",
     subtitle = "Naga · Coilfang tribe",
@@ -478,6 +487,7 @@ NS.RegisterNamedMob(21126, {
 -- === END: 21126 ===
 
 -- === ENTRY: 25755 ===
+-- generated: e5d9d13d5cb7
 NS.RegisterNamedMob(25755, {
     name = "Ahunite Hailstone",
     subtitle = "Ice elemental",
@@ -507,6 +517,7 @@ NS.RegisterNamedMob(25755, {
 -- === END: 25755 ===
 
 -- === ENTRY: 17959 ===
+-- generated: 470454037229
 NS.RegisterNamedMob(17959, {
     name = "Coilfang Slavehandler",
     subtitle = "Naga",
@@ -554,6 +565,7 @@ NS.RegisterNamedMob(17959, {
 -- === END: 17959 ===
 
 -- === ENTRY: 17941 ===
+-- generated: d8d45deaccf4
 NS.RegisterNamedMob(17941, {
     name = "Mennu the Betrayer",
     subtitle = "Broken · Lady Vashj",
@@ -645,6 +657,7 @@ NS.RegisterNamedMob(17941, {
 -- === END: 17941 ===
 
 -- === ENTRY: 17960 ===
+-- generated: 62462d57fc58
 NS.RegisterNamedMob(17960, {
     name = "Coilfang Soothsayer",
     subtitle = "Naga · Coilfang tribe",
@@ -706,6 +719,7 @@ NS.RegisterNamedMob(17960, {
 -- === END: 17960 ===
 
 -- === ENTRY: 17961 ===
+-- generated: ea58a8a8574b
 NS.RegisterNamedMob(17961, {
     name = "Coilfang Enchantress",
     subtitle = "Naga · Coilfang tribe",
@@ -749,6 +763,7 @@ NS.RegisterNamedMob(17961, {
 -- === END: 17961 ===
 
 -- === ENTRY: 21128 ===
+-- generated: 1d5e635dc809
 NS.RegisterNamedMob(21128, {
     name = "Coilfang Ray",
     subtitle = "Nether ray",
@@ -786,6 +801,7 @@ NS.RegisterNamedMob(21128, {
 -- === END: 21128 ===
 
 -- === ENTRY: 17958 ===
+-- generated: f7a16337d482
 NS.RegisterNamedMob(17958, {
     name = "Coilfang Defender",
     subtitle = "Naga · Coilfang tribe",
@@ -849,6 +865,7 @@ NS.RegisterNamedMob(17958, {
 -- === END: 17958 ===
 
 -- === ENTRY: 25757 ===
+-- generated: 3f194fac6b19
 NS.RegisterNamedMob(25757, {
     name = "Ahunite Frostwind",
     subtitle = "Air elemental",
@@ -880,6 +897,7 @@ NS.RegisterNamedMob(25757, {
 -- === END: 25757 ===
 
 -- === ENTRY: 17817 ===
+-- generated: c82390507893
 NS.RegisterNamedMob(17817, {
     name = "Greater Bogstrok",
     subtitle = "Lobstrok",
@@ -914,6 +932,7 @@ NS.RegisterNamedMob(17817, {
 -- === END: 17817 ===
 
 -- === ENTRY: 17964 ===
+-- generated: 6b1b759093fe
 NS.RegisterNamedMob(17964, {
     name = "Wastewalker Worker",
     subtitle = "Broken · Wastewalker tribe",
@@ -949,6 +968,7 @@ NS.RegisterNamedMob(17964, {
 -- === END: 17964 ===
 
 -- === ENTRY: 22421 ===
+-- generated: f3688aa96bf6
 NS.RegisterNamedMob(22421, {
     name = "Skar'this",
     subtitle = "Naga · Neptulon",
@@ -995,6 +1015,7 @@ NS.RegisterNamedMob(22421, {
 -- === END: 22421 ===
 
 -- === ENTRY: 17991 ===
+-- generated: a094f65df3a6
 NS.RegisterNamedMob(17991, {
     name = "Rokmar the Crackler",
     subtitle = "Lobstrok",
@@ -1082,6 +1103,7 @@ NS.RegisterNamedMob(17991, {
 -- === END: 17991 ===
 
 -- === ENTRY: 17963 ===
+-- generated: adc12780039c
 NS.RegisterNamedMob(17963, {
     name = "Wastewalker Slave",
     subtitle = "Broken · Wastewalker tribe",

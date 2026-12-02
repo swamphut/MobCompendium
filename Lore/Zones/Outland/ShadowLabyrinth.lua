@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18638 ===
+-- generated: a124015a72a3
 NS.RegisterNamedMob(18638, {
     name = "Cabal Zealot",
     subtitle = "Orc · Cabal",
@@ -54,6 +55,7 @@ NS.RegisterNamedMob(18638, {
 -- === END: 18638 ===
 
 -- === ENTRY: 18663 ===
+-- generated: 4d17be7b64a3
 NS.RegisterNamedMob(18663, {
     name = "Maiden of Discipline",
     subtitle = "Sayaad",
@@ -79,6 +81,7 @@ NS.RegisterNamedMob(18663, {
 -- === END: 18663 ===
 
 -- === ENTRY: 18639 ===
+-- generated: 2d61c85efbf4
 NS.RegisterNamedMob(18639, {
     name = "Cabal Spellbinder",
     subtitle = "Broken · Cabal",
@@ -133,6 +136,7 @@ NS.RegisterNamedMob(18639, {
 -- === END: 18639 ===
 
 -- === ENTRY: 18632 ===
+-- generated: 623280cb52c4
 NS.RegisterNamedMob(18632, {
     name = "Cabal Executioner",
     subtitle = "Orc · Cabal",
@@ -192,6 +196,7 @@ NS.RegisterNamedMob(18632, {
 -- === END: 18632 ===
 
 -- === ENTRY: 18794 ===
+-- generated: 57ea3aba4ca9
 NS.RegisterNamedMob(18794, {
     name = "Cabal Ritualist",
     subtitle = "Orc · Cabal",
@@ -272,6 +277,7 @@ NS.RegisterNamedMob(18794, {
 -- === END: 18794 ===
 
 -- === ENTRY: 18636 ===
+-- generated: 667e33ad9d68
 NS.RegisterNamedMob(18636, {
     name = "Cabal Assassin",
     subtitle = "Orc · Cabal",
@@ -320,6 +326,7 @@ NS.RegisterNamedMob(18636, {
 -- === END: 18636 ===
 
 -- === ENTRY: 18830 ===
+-- generated: 3778b1f8a59a
 NS.RegisterNamedMob(18830, {
     name = "Cabal Fanatic",
     subtitle = "Orc · Cabal",
@@ -370,6 +377,7 @@ NS.RegisterNamedMob(18830, {
 -- === END: 18830 ===
 
 -- === ENTRY: 18667 ===
+-- generated: c8439e402871
 NS.RegisterNamedMob(18667, {
     name = "Blackheart the Inciter",
     subtitle = "Ogre mage · Cabal, Shadow Council",
@@ -523,6 +531,7 @@ NS.RegisterNamedMob(18667, {
 -- === END: 18667 ===
 
 -- === ENTRY: 18848 ===
+-- generated: 5a010d2f2ace
 NS.RegisterNamedMob(18848, {
     name = "Malicious Instructor",
     subtitle = "Shivarra",
@@ -555,6 +564,7 @@ NS.RegisterNamedMob(18848, {
 -- === END: 18848 ===
 
 -- === ENTRY: 18641 ===
+-- generated: 92a00fd5fa49
 NS.RegisterNamedMob(18641, {
     name = "Cabal Familiar",
     subtitle = "Fel imp · Cabal",
@@ -583,6 +593,7 @@ NS.RegisterNamedMob(18641, {
 -- === END: 18641 ===
 
 -- === ENTRY: 18642 ===
+-- generated: 5243c46b17fa
 NS.RegisterNamedMob(18642, {
     name = "Fel Guardhound",
     subtitle = "Felhound",
@@ -612,6 +623,7 @@ NS.RegisterNamedMob(18642, {
 -- === END: 18642 ===
 
 -- === ENTRY: 18796 ===
+-- generated: 3bec4d528962
 NS.RegisterNamedMob(18796, {
     name = "Fel Overseer",
     subtitle = "Felguard · Shadow Council",
@@ -655,6 +667,7 @@ NS.RegisterNamedMob(18796, {
 -- === END: 18796 ===
 
 -- === ENTRY: 18631 ===
+-- generated: b220af771c27
 NS.RegisterNamedMob(18631, {
     name = "Cabal Cultist",
     subtitle = "Orc · Cabal",
@@ -699,6 +712,7 @@ NS.RegisterNamedMob(18631, {
 -- === END: 18631 ===
 
 -- === ENTRY: 18633 ===
+-- generated: a8908d4c44bd
 NS.RegisterNamedMob(18633, {
     name = "Cabal Acolyte",
     subtitle = "Cabal",
@@ -741,6 +755,7 @@ NS.RegisterNamedMob(18633, {
 -- === END: 18633 ===
 
 -- === ENTRY: 18635 ===
+-- generated: c61f46314b0b
 NS.RegisterNamedMob(18635, {
     name = "Cabal Deathsworn",
     subtitle = "Cabal",
@@ -779,6 +794,7 @@ NS.RegisterNamedMob(18635, {
 -- === END: 18635 ===
 
 -- === ENTRY: 18640 ===
+-- generated: 356138d0b905
 NS.RegisterNamedMob(18640, {
     name = "Cabal Warlock",
     subtitle = "Orc · Cabal",
@@ -830,6 +846,7 @@ NS.RegisterNamedMob(18640, {
 -- === END: 18640 ===
 
 -- === ENTRY: 18731 ===
+-- generated: b8c1d8961b57
 NS.RegisterNamedMob(18731, {
     name = "Ambassador Hellmaw",
     subtitle = "Terrorguard · Burning Legion",
@@ -926,6 +943,7 @@ NS.RegisterNamedMob(18731, {
 -- === END: 18731 ===
 
 -- === ENTRY: 18634 ===
+-- generated: d770802e50e5
 NS.RegisterNamedMob(18634, {
     name = "Cabal Summoner",
     subtitle = "Orc · Cabal",
@@ -986,6 +1004,7 @@ NS.RegisterNamedMob(18634, {
 -- === END: 18634 ===
 
 -- === ENTRY: 19208 ===
+-- generated: c2cc6a7206c9
 NS.RegisterNamedMob(19208, {
     name = "Summoned Cabal Acolyte",
     subtitle = "Orc · Cabal",
@@ -1013,6 +1032,7 @@ NS.RegisterNamedMob(19208, {
 -- === END: 19208 ===
 
 -- === ENTRY: 19209 ===
+-- generated: 7f790416ee28
 NS.RegisterNamedMob(19209, {
     name = "Summoned Cabal Deathsworn",
     subtitle = "Cabal",
@@ -1051,6 +1071,7 @@ NS.RegisterNamedMob(19209, {
 -- === END: 19209 ===
 
 -- === ENTRY: 19226 ===
+-- generated: a80ef8d5b28e
 NS.RegisterNamedMob(19226, {
     name = "Void Traveler",
     subtitle = "Void lord",
@@ -1085,6 +1106,7 @@ NS.RegisterNamedMob(19226, {
 -- === END: 19226 ===
 
 -- === ENTRY: 18732 ===
+-- generated: d4473dc6149b
 NS.RegisterNamedMob(18732, {
     name = "Grandmaster Vorpil",
     subtitle = "Orc · Cabal and so the Shadow Council",
@@ -1307,6 +1329,7 @@ NS.RegisterNamedMob(18732, {
 -- === END: 18732 ===
 
 -- === ENTRY: 18797 ===
+-- generated: 9123b25f22e2
 NS.RegisterNamedMob(18797, {
     name = "Tortured Skeleton",
     subtitle = "Skeleton",

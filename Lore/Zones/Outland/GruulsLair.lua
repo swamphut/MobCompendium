@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18835 ===
+-- generated: a059a5e12783
 NS.RegisterNamedMob(18835, {
     name = "Kiggler the Crazed",
     subtitle = "Ogre mage · Bladespire clan",
@@ -61,6 +62,7 @@ NS.RegisterNamedMob(18835, {
 -- === END: 18835 ===
 
 -- === ENTRY: 18847 ===
+-- generated: 86304abb16dd
 NS.RegisterNamedMob(18847, {
     name = "Wild Fel Stalker",
     subtitle = "Felhound",
@@ -79,6 +81,7 @@ NS.RegisterNamedMob(18847, {
 -- === END: 18847 ===
 
 -- === ENTRY: 18832 ===
+-- generated: 13669d61053c
 NS.RegisterNamedMob(18832, {
     name = "Krosh Firehand",
     subtitle = "Ogre mage · Bladespire clan",
@@ -155,6 +158,7 @@ NS.RegisterNamedMob(18832, {
 -- === END: 18832 ===
 
 -- === ENTRY: 18831 ===
+-- generated: 7ce939758c99
 NS.RegisterNamedMob(18831, {
     name = "High King Maulgar",
     subtitle = "Ogre lord · Bladespire clan",
@@ -401,6 +405,7 @@ NS.RegisterNamedMob(18831, {
 -- === END: 18831 ===
 
 -- === ENTRY: 18836 ===
+-- generated: 2e357d2bb81f
 NS.RegisterNamedMob(18836, {
     name = "Blindeye the Seer",
     subtitle = "Ogre mage · Bladespire clan",
@@ -456,6 +461,7 @@ NS.RegisterNamedMob(18836, {
 -- === END: 18836 ===
 
 -- === ENTRY: 21350 ===
+-- generated: 0ebc5d4e16eb
 NS.RegisterNamedMob(21350, {
     name = "Gronn-Priest",
     subtitle = "Ogre mage · Bladespire clan",
@@ -496,6 +502,7 @@ NS.RegisterNamedMob(21350, {
 -- === END: 21350 ===
 
 -- === ENTRY: 19044 ===
+-- generated: d57ff32b9cd0
 NS.RegisterNamedMob(19044, {
     name = "Gruul the Dragonkiller (tactics)",
     subtitle = "Gronn · Himself, Illidari",
@@ -650,6 +657,7 @@ NS.RegisterNamedMob(19044, {
 -- === END: 19044 ===
 
 -- === ENTRY: 19389 ===
+-- generated: f9fae7bf4172
 NS.RegisterNamedMob(19389, {
     name = "Lair Brute",
     subtitle = "Ogre · Bladespire clan",
@@ -702,6 +710,7 @@ NS.RegisterNamedMob(19389, {
 -- === END: 19389 ===
 
 -- === ENTRY: 18834 ===
+-- generated: 6a0584b2b890
 NS.RegisterNamedMob(18834, {
     name = "Olm the Summoner",
     subtitle = "Ogre mage · Bladespire clan",

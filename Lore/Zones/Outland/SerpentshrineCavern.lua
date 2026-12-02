@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 22056 ===
+-- generated: aa5a1dfc97f0
 NS.RegisterNamedMob(22056, {
     name = "Coilfang Strider",
     subtitle = "Spore walker",
@@ -38,6 +39,7 @@ NS.RegisterNamedMob(22056, {
 -- === END: 22056 ===
 
 -- === ENTRY: 21220 ===
+-- generated: 9235fc5797e1
 NS.RegisterNamedMob(21220, {
     name = "Coilfang Priestess",
     subtitle = "Naga",
@@ -91,6 +93,7 @@ NS.RegisterNamedMob(21220, {
 -- === END: 21220 ===
 
 -- === ENTRY: 21865 ===
+-- generated: 253e2fbbf699
 NS.RegisterNamedMob(21865, {
     name = "Coilfang Ambusher",
     subtitle = "Naga",
@@ -131,6 +134,7 @@ NS.RegisterNamedMob(21865, {
 -- === END: 21865 ===
 
 -- === ENTRY: 22055 ===
+-- generated: 1a45d2815020
 NS.RegisterNamedMob(22055, {
     name = "Coilfang Elite",
     subtitle = "Naga · Coilfang tribe",
@@ -158,6 +162,7 @@ NS.RegisterNamedMob(22055, {
 -- === END: 22055 ===
 
 -- === ENTRY: 21873 ===
+-- generated: f32eb5f026c7
 NS.RegisterNamedMob(21873, {
     name = "Coilfang Guardian",
     subtitle = "Naga",
@@ -206,6 +211,7 @@ NS.RegisterNamedMob(21873, {
 -- === END: 21873 ===
 
 -- === ENTRY: 21964 ===
+-- generated: 6d8ea8790701
 NS.RegisterNamedMob(21964, {
     name = "Fathom-Guard Caribdis",
     subtitle = "Naga · Coilfang tribe",
@@ -283,6 +289,7 @@ NS.RegisterNamedMob(21964, {
 -- === END: 21964 ===
 
 -- === ENTRY: 22347 ===
+-- generated: 8c80d3cb432a
 NS.RegisterNamedMob(22347, {
     name = "Colossus Lurker",
     subtitle = "Bog beast",
@@ -303,6 +310,7 @@ NS.RegisterNamedMob(22347, {
 -- === END: 22347 ===
 
 -- === ENTRY: 21508 ===
+-- generated: 1d8a89063bd7
 NS.RegisterNamedMob(21508, {
     name = "Coilfang Frenzy",
     subtitle = "Frenzy",
@@ -329,6 +337,7 @@ NS.RegisterNamedMob(21508, {
 -- === END: 21508 ===
 
 -- === ENTRY: 21231 ===
+-- generated: cf7b6cea7fcd
 NS.RegisterNamedMob(21231, {
     name = "Greyheart Shield-Bearer",
     subtitle = "Broken",
@@ -363,6 +372,7 @@ NS.RegisterNamedMob(21231, {
 -- === END: 21231 ===
 
 -- === ENTRY: 21958 ===
+-- generated: 759f9f91e02c
 NS.RegisterNamedMob(21958, {
     name = "Enchanted Elemental",
     subtitle = "Water elemental",
@@ -381,6 +391,7 @@ NS.RegisterNamedMob(21958, {
 -- === END: 21958 ===
 
 -- === ENTRY: 21339 ===
+-- generated: 3bc161552009
 NS.RegisterNamedMob(21339, {
     name = "Coilfang Hate-Screamer",
     subtitle = "Naga · Coilfang tribe",
@@ -422,6 +433,7 @@ NS.RegisterNamedMob(21339, {
 -- === END: 21339 ===
 
 -- === ENTRY: 21232 ===
+-- generated: 00b0c25630ab
 NS.RegisterNamedMob(21232, {
     name = "Greyheart Skulker",
     subtitle = "Broken · Greyheart tribe",
@@ -450,6 +462,7 @@ NS.RegisterNamedMob(21232, {
 -- === END: 21232 ===
 
 -- === ENTRY: 21301 ===
+-- generated: e924a9854f16
 NS.RegisterNamedMob(21301, {
     name = "Coilfang Shatterer",
     subtitle = "Naga",
@@ -491,6 +504,7 @@ NS.RegisterNamedMob(21301, {
 -- === END: 21301 ===
 
 -- === ENTRY: 22352 ===
+-- generated: 69d251f2d237
 NS.RegisterNamedMob(22352, {
     name = "Colossus Rager",
     subtitle = "Bog beast",
@@ -511,6 +525,7 @@ NS.RegisterNamedMob(22352, {
 -- === END: 22352 ===
 
 -- === ENTRY: 21298 ===
+-- generated: bb4f94f4434b
 NS.RegisterNamedMob(21298, {
     name = "Coilfang Serpentguard",
     subtitle = "Naga",
@@ -560,6 +575,7 @@ NS.RegisterNamedMob(21298, {
 -- === END: 21298 ===
 
 -- === ENTRY: 21230 ===
+-- generated: 41d31040cd2d
 NS.RegisterNamedMob(21230, {
     name = "Greyheart Nether-Mage",
     subtitle = "Broken · Greyheart tribe",
@@ -661,6 +677,7 @@ NS.RegisterNamedMob(21230, {
 -- === END: 21230 ===
 
 -- === ENTRY: 21299 ===
+-- generated: ae3e11c9f3b3
 NS.RegisterNamedMob(21299, {
     name = "Coilfang Fathom-Witch",
     subtitle = "Naga · Coilfang tribe",
@@ -714,6 +731,7 @@ NS.RegisterNamedMob(21299, {
 -- === END: 21299 ===
 
 -- === ENTRY: 22119 ===
+-- generated: 1d8d1d366520
 NS.RegisterNamedMob(22119, {
     name = "Fathom Lurker",
     subtitle = "Bog beast",
@@ -733,6 +751,7 @@ NS.RegisterNamedMob(22119, {
 -- === END: 22119 ===
 
 -- === ENTRY: 22120 ===
+-- generated: 6a8339dae241
 NS.RegisterNamedMob(22120, {
     name = "Fathom Sporebat",
     subtitle = "Sporebat",
@@ -759,6 +778,7 @@ NS.RegisterNamedMob(22120, {
 -- === END: 22120 ===
 
 -- === ENTRY: 21221 ===
+-- generated: e0659d2f42e1
 NS.RegisterNamedMob(21221, {
     name = "Coilfang Beast-Tamer",
     subtitle = "Naga",
@@ -801,6 +821,7 @@ NS.RegisterNamedMob(21221, {
 -- === END: 21221 ===
 
 -- === ENTRY: 21875 ===
+-- generated: 61b6e17e0326
 NS.RegisterNamedMob(21875, {
     name = "Shadow of Leotheras",
     subtitle = "Demon",
@@ -845,6 +866,7 @@ NS.RegisterNamedMob(21875, {
 -- === END: 21875 ===
 
 -- === ENTRY: 21214 ===
+-- generated: b0bd5b44811e
 NS.RegisterNamedMob(21214, {
     name = "Fathom-Lord Karathress",
     subtitle = "Naga · Coilfang tribe",
@@ -1009,6 +1031,7 @@ NS.RegisterNamedMob(21214, {
 -- === END: 21214 ===
 
 -- === ENTRY: 21253 ===
+-- generated: 0284fd1d7da3
 NS.RegisterNamedMob(21253, {
     name = "Tainted Water Elemental",
     subtitle = "Water elemental",
@@ -1035,6 +1058,7 @@ NS.RegisterNamedMob(21253, {
 -- === END: 21253 ===
 
 -- === ENTRY: 21966 ===
+-- generated: 453f5790923a
 NS.RegisterNamedMob(21966, {
     name = "Fathom-Guard Sharkkis",
     subtitle = "Naga · Coilfang tribe",
@@ -1125,6 +1149,7 @@ NS.RegisterNamedMob(21966, {
 -- === END: 21966 ===
 
 -- === ENTRY: leotheras_the_blind ===
+-- generated: cc73af4c2902
 NS.RegisterNamedMob("leotheras_the_blind", {
     name = "Leotheras the Blind",
     subtitle = "Blood elf",
@@ -1318,6 +1343,7 @@ NS.RegisterNamedMob("leotheras_the_blind", {
 -- === END: leotheras_the_blind ===
 
 -- === ENTRY: 21263 ===
+-- generated: 47c83db938c8
 NS.RegisterNamedMob(21263, {
     name = "Greyheart Technician",
     subtitle = "Broken · Greyheart tribe",
@@ -1354,6 +1380,7 @@ NS.RegisterNamedMob(21263, {
 -- === END: 21263 ===
 
 -- === ENTRY: 21965 ===
+-- generated: 4ecc621d1d68
 NS.RegisterNamedMob(21965, {
     name = "Fathom-Guard Tidalvess",
     subtitle = "Broken · Coilfang tribe",
@@ -1417,6 +1444,7 @@ NS.RegisterNamedMob(21965, {
 -- === END: 21965 ===
 
 -- === ENTRY: 22036 ===
+-- generated: c1aae915b8ee
 NS.RegisterNamedMob(22036, {
     name = "Tainted Spawn of Hydross",
     subtitle = "Water elemental",
@@ -1443,6 +1471,7 @@ NS.RegisterNamedMob(22036, {
 -- === END: 22036 ===
 
 -- === ENTRY: 21857 ===
+-- generated: 8fb9bce5357f
 NS.RegisterNamedMob(21857, {
     name = "Inner Demon (Serpentshrine Cavern)",
     subtitle = "Nathrezim",
@@ -1465,6 +1494,7 @@ NS.RegisterNamedMob(21857, {
 -- === END: 21857 ===
 
 -- === ENTRY: 22035 ===
+-- generated: 7af5269c7a8c
 NS.RegisterNamedMob(22035, {
     name = "Pure Spawn of Hydross",
     subtitle = "Water elemental",
@@ -1489,6 +1519,7 @@ NS.RegisterNamedMob(22035, {
 -- === END: 22035 ===
 
 -- === ENTRY: 21216 ===
+-- generated: 638e916ad139
 NS.RegisterNamedMob(21216, {
     name = "Hydross the Unstable",
     subtitle = "Water elemental",
@@ -1636,6 +1667,7 @@ NS.RegisterNamedMob(21216, {
 -- === END: 21216 ===
 
 -- === ENTRY: 21260 ===
+-- generated: dc137f1f6fa6
 NS.RegisterNamedMob(21260, {
     name = "Purified Water Elemental",
     subtitle = "Water elemental",
@@ -1656,6 +1688,7 @@ NS.RegisterNamedMob(21260, {
 -- === END: 21260 ===
 
 -- === ENTRY: 21806 ===
+-- generated: 19476facf146
 NS.RegisterNamedMob(21806, {
     name = "Greyheart Spellbinder",
     subtitle = "Broken · Greyheart tribe",
@@ -1700,6 +1733,7 @@ NS.RegisterNamedMob(21806, {
 -- === END: 21806 ===
 
 -- === ENTRY: 22379 ===
+-- generated: 7fd4c56c8ac6
 NS.RegisterNamedMob(22379, {
     name = "Serpentshrine Parasite",
     subtitle = "Snake",
@@ -1718,6 +1752,7 @@ NS.RegisterNamedMob(22379, {
 -- === END: 22379 ===
 
 -- === ENTRY: 21246 ===
+-- generated: 25081321602b
 NS.RegisterNamedMob(21246, {
     name = "Serpentshrine Sporebat",
     subtitle = "Sporebat",
@@ -1763,6 +1798,7 @@ NS.RegisterNamedMob(21246, {
 -- === END: 21246 ===
 
 -- === ENTRY: 22238 ===
+-- generated: fc7a789fa55c
 NS.RegisterNamedMob(22238, {
     name = "Serpentshrine Tidecaller",
     subtitle = "Water elemental",
@@ -1795,6 +1831,7 @@ NS.RegisterNamedMob(22238, {
 -- === END: 22238 ===
 
 -- === ENTRY: 21229 ===
+-- generated: c1dfb0ebdf85
 NS.RegisterNamedMob(21229, {
     name = "Greyheart Tidecaller",
     subtitle = "Broken",
@@ -1841,6 +1878,7 @@ NS.RegisterNamedMob(21229, {
 -- === END: 21229 ===
 
 -- === ENTRY: 22009 ===
+-- generated: 06332d8368af
 NS.RegisterNamedMob(22009, {
     name = "Tainted Elemental",
     subtitle = "Water elemental",
@@ -1872,6 +1910,7 @@ NS.RegisterNamedMob(22009, {
 -- === END: 22009 ===
 
 -- === ENTRY: 21863 ===
+-- generated: fc861128600d
 NS.RegisterNamedMob(21863, {
     name = "Serpentshrine Lurker",
     subtitle = "Bog beast",
@@ -1905,6 +1944,7 @@ NS.RegisterNamedMob(21863, {
 -- === END: 21863 ===
 
 -- === ENTRY: 21251 ===
+-- generated: 61df6ab1fd73
 NS.RegisterNamedMob(21251, {
     name = "Underbog Colossus",
     subtitle = "Fungal giant",
@@ -2011,6 +2051,7 @@ NS.RegisterNamedMob(21251, {
 -- === END: 21251 ===
 
 -- === ENTRY: 21224 ===
+-- generated: eb5423a59e21
 NS.RegisterNamedMob(21224, {
     name = "Tidewalker Depth-Seer",
     subtitle = "Murloc · Tidewalker tribe",
@@ -2061,6 +2102,7 @@ NS.RegisterNamedMob(21224, {
 -- === END: 21224 ===
 
 -- === ENTRY: 21226 ===
+-- generated: e5d20413a581
 NS.RegisterNamedMob(21226, {
     name = "Tidewalker Shaman",
     subtitle = "Murloc · Tidewalker tribe",
@@ -2111,6 +2153,7 @@ NS.RegisterNamedMob(21226, {
 -- === END: 21226 ===
 
 -- === ENTRY: 21228 ===
+-- generated: 03093cd61310
 NS.RegisterNamedMob(21228, {
     name = "Tidewalker Hydromancer",
     subtitle = "Murloc · Tidewalker tribe",
@@ -2160,6 +2203,7 @@ NS.RegisterNamedMob(21228, {
 -- === END: 21228 ===
 
 -- === ENTRY: 21213 ===
+-- generated: ebb1ba86681c
 NS.RegisterNamedMob(21213, {
     name = "Morogrim Tidewalker",
     subtitle = "Sea giant · Coilfang tribe",
@@ -2289,6 +2333,7 @@ NS.RegisterNamedMob(21213, {
 -- === END: 21213 ===
 
 -- === ENTRY: 22140 ===
+-- generated: 3fb1ed71ad4f
 NS.RegisterNamedMob(22140, {
     name = "Toxic Sporebat",
     subtitle = "Sporebat",
@@ -2307,6 +2352,7 @@ NS.RegisterNamedMob(22140, {
 -- === END: 22140 ===
 
 -- === ENTRY: 21212 ===
+-- generated: 7ed7697f7877
 NS.RegisterNamedMob(21212, {
     name = "Lady Vashj (tactics)",
     subtitle = "Naga",
@@ -2587,6 +2633,7 @@ NS.RegisterNamedMob(21212, {
 -- === END: 21212 ===
 
 -- === ENTRY: 21227 ===
+-- generated: 6b501f16bd95
 NS.RegisterNamedMob(21227, {
     name = "Tidewalker Harpooner",
     subtitle = "murloc · Tidewalker tribe",
@@ -2627,6 +2674,7 @@ NS.RegisterNamedMob(21227, {
 -- === END: 21227 ===
 
 -- === ENTRY: 21225 ===
+-- generated: e8c3cac2fcc3
 NS.RegisterNamedMob(21225, {
     name = "Tidewalker Warrior",
     subtitle = "murloc · Tidewalker tribe",
@@ -2678,6 +2726,7 @@ NS.RegisterNamedMob(21225, {
 -- === END: 21225 ===
 
 -- === ENTRY: 21218 ===
+-- generated: c72a7b213daa
 NS.RegisterNamedMob(21218, {
     name = "Vashj'ir Honor Guard",
     subtitle = "Naga · Coilfang tribe",
@@ -2747,6 +2796,7 @@ NS.RegisterNamedMob(21218, {
 -- === END: 21218 ===
 
 -- === ENTRY: 21920 ===
+-- generated: 00b16bca3847
 NS.RegisterNamedMob(21920, {
     name = "Tidewalker Lurker",
     subtitle = "murloc · Tidewalker tribe",

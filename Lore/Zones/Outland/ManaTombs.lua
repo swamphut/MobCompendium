@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18429 ===
+-- generated: b318550315b4
 NS.RegisterNamedMob(18429, {
     name = "Arcane Fiend",
     subtitle = "Arcane elemental",
@@ -31,6 +32,7 @@ NS.RegisterNamedMob(18429, {
 -- === END: 18429 ===
 
 -- === ENTRY: 18430 ===
+-- generated: f6fe9e9bdf81
 NS.RegisterNamedMob(18430, {
     name = "Ethereal Apprentice",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -66,6 +68,7 @@ NS.RegisterNamedMob(18430, {
 -- === END: 18430 ===
 
 -- === ENTRY: 19306 ===
+-- generated: 12fc2728cb6b
 NS.RegisterNamedMob(19306, {
     name = "Mana Leech",
     subtitle = "Mana wyrm",
@@ -105,6 +108,7 @@ NS.RegisterNamedMob(19306, {
 -- === END: 19306 ===
 
 -- === ENTRY: 18314 ===
+-- generated: 9688e35fe6d8
 NS.RegisterNamedMob(18314, {
     name = "Nexus Stalker",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -158,6 +162,7 @@ NS.RegisterNamedMob(18314, {
 -- === END: 18314 ===
 
 -- === ENTRY: 18315 ===
+-- generated: f1a1e092e1d8
 NS.RegisterNamedMob(18315, {
     name = "Ethereal Theurgist",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -209,6 +214,7 @@ NS.RegisterNamedMob(18315, {
 -- === END: 18315 ===
 
 -- === ENTRY: 18341 ===
+-- generated: 3b58e43d14f3
 NS.RegisterNamedMob(18341, {
     name = "Pandemonius",
     subtitle = "Voidlord",
@@ -314,6 +320,7 @@ NS.RegisterNamedMob(18341, {
 -- === END: 18341 ===
 
 -- === ENTRY: 19307 ===
+-- generated: 66e3905e4b5e
 NS.RegisterNamedMob(19307, {
     name = "Nexus Terror",
     subtitle = "Voidwraith",
@@ -362,6 +369,7 @@ NS.RegisterNamedMob(19307, {
 -- === END: 19307 ===
 
 -- === ENTRY: 18317 ===
+-- generated: df8cbd6b2498
 NS.RegisterNamedMob(18317, {
     name = "Ethereal Priest",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -414,6 +422,7 @@ NS.RegisterNamedMob(18317, {
 -- === END: 18317 ===
 
 -- === ENTRY: 18394 ===
+-- generated: 933fee5313a0
 NS.RegisterNamedMob(18394, {
     name = "Ethereal Wraith",
     subtitle = "Arcane wraith",
@@ -443,6 +452,7 @@ NS.RegisterNamedMob(18394, {
 -- === END: 18394 ===
 
 -- === ENTRY: 18331 ===
+-- generated: 5937a4b6d496
 NS.RegisterNamedMob(18331, {
     name = "Ethereal Darkcaster",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -500,6 +510,7 @@ NS.RegisterNamedMob(18331, {
 -- === END: 18331 ===
 
 -- === ENTRY: 18343 ===
+-- generated: 5ab63a65cee8
 NS.RegisterNamedMob(18343, {
     name = "Tavarok",
     subtitle = "Colossus",
@@ -573,6 +584,7 @@ NS.RegisterNamedMob(18343, {
 -- === END: 18343 ===
 
 -- === ENTRY: 18313 ===
+-- generated: 52f60ad40e5d
 NS.RegisterNamedMob(18313, {
     name = "Ethereal Sorcerer",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -626,6 +638,7 @@ NS.RegisterNamedMob(18313, {
 -- === END: 18313 ===
 
 -- === ENTRY: 18309 ===
+-- generated: 4c195546943a
 NS.RegisterNamedMob(18309, {
     name = "Ethereal Scavenger",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -675,6 +688,7 @@ NS.RegisterNamedMob(18309, {
 -- === END: 18309 ===
 
 -- === ENTRY: 18312 ===
+-- generated: 46ad99bf60d3
 NS.RegisterNamedMob(18312, {
     name = "Ethereal Spellbinder",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -725,6 +739,7 @@ NS.RegisterNamedMob(18312, {
 -- === END: 18312 ===
 
 -- === ENTRY: 18431 ===
+-- generated: 592564a526a7
 NS.RegisterNamedMob(18431, {
     name = "Ethereal Beacon",
     subtitle = "Spark · Shaffar's ethereals",
@@ -753,6 +768,7 @@ NS.RegisterNamedMob(18431, {
 -- === END: 18431 ===
 
 -- === ENTRY: 18311 ===
+-- generated: 10e098de4f20
 NS.RegisterNamedMob(18311, {
     name = "Ethereal Crypt Raider",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -811,6 +827,7 @@ NS.RegisterNamedMob(18311, {
 -- === END: 18311 ===
 
 -- === ENTRY: 22930 ===
+-- generated: efd3825eb107
 NS.RegisterNamedMob(22930, {
     name = "Yor",
     subtitle = "Void terror",

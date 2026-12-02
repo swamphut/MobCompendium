@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 19512 ===
+-- generated: eb9b04abf741
 NS.RegisterNamedMob(19512, {
     name = "Nethervine Reaper",
     subtitle = "Satyr · Nethervine",
@@ -37,6 +38,7 @@ NS.RegisterNamedMob(19512, {
 -- === END: 19512 ===
 
 -- === ENTRY: 18419 ===
+-- generated: e9231901a27e
 NS.RegisterNamedMob(18419, {
     name = "Bloodwarder Greenkeeper",
     subtitle = "Blood elf · Bloodwarders",
@@ -86,6 +88,7 @@ NS.RegisterNamedMob(18419, {
 -- === END: 18419 ===
 
 -- === ENTRY: 19511 ===
+-- generated: 682878ffed6f
 NS.RegisterNamedMob(19511, {
     name = "Nethervine Inciter",
     subtitle = "Satyr · Nethervine",
@@ -114,6 +117,7 @@ NS.RegisterNamedMob(19511, {
 -- === END: 19511 ===
 
 -- === ENTRY: 19598 ===
+-- generated: 274b265fe50a
 NS.RegisterNamedMob(19598, {
     name = "Mutate Fleshlasher",
     subtitle = "Fleshbeast",
@@ -145,6 +149,7 @@ NS.RegisterNamedMob(19598, {
 -- === END: 19598 ===
 
 -- === ENTRY: 17975 ===
+-- generated: b58b8f139948
 NS.RegisterNamedMob(17975, {
     name = "High Botanist Freywinn",
     subtitle = "Blood elf · Sunfury",
@@ -289,6 +294,7 @@ NS.RegisterNamedMob(17975, {
 -- === END: 17975 ===
 
 -- === ENTRY: 17994 ===
+-- generated: 2cda510fc757
 NS.RegisterNamedMob(17994, {
     name = "Bloodwarder Falconer",
     subtitle = "Blood elf · Bloodwarder",
@@ -343,6 +349,7 @@ NS.RegisterNamedMob(17994, {
 -- === END: 17994 ===
 
 -- === ENTRY: 18404 ===
+-- generated: e4a1e78a6354
 NS.RegisterNamedMob(18404, {
     name = "Bloodwarder Steward",
     subtitle = "Blood elf · Bloodwarders",
@@ -373,6 +380,7 @@ NS.RegisterNamedMob(18404, {
 -- === END: 18404 ===
 
 -- === ENTRY: 19557 ===
+-- generated: 9fdb64bf944e
 NS.RegisterNamedMob(19557, {
     name = "Greater Frayer",
     subtitle = "Orchid",
@@ -400,6 +408,7 @@ NS.RegisterNamedMob(19557, {
 -- === END: 19557 ===
 
 -- === ENTRY: 19962 ===
+-- generated: 011037dbcffd
 NS.RegisterNamedMob(19962, {
     name = "Blue Seedling",
     subtitle = "Orchid",
@@ -427,6 +436,7 @@ NS.RegisterNamedMob(19962, {
 -- === END: 19962 ===
 
 -- === ENTRY: 19865 ===
+-- generated: c36069b82a79
 NS.RegisterNamedMob(19865, {
     name = "Mutate Horror",
     subtitle = "Fleshbeast",
@@ -446,6 +456,7 @@ NS.RegisterNamedMob(19865, {
 -- === END: 19865 ===
 
 -- === ENTRY: 19608 ===
+-- generated: 82011ba7effa
 NS.RegisterNamedMob(19608, {
     name = "Frayer Wildling",
     subtitle = "Orchid",
@@ -473,6 +484,7 @@ NS.RegisterNamedMob(19608, {
 -- === END: 19608 ===
 
 -- === ENTRY: 19633 ===
+-- generated: 7e8fdc647d3f
 NS.RegisterNamedMob(19633, {
     name = "Bloodwarder Mender",
     subtitle = "Blood elf · Bloodwarders, Thalassian priesthood, Sunfury",
@@ -520,6 +532,7 @@ NS.RegisterNamedMob(19633, {
 -- === END: 19633 ===
 
 -- === ENTRY: 19953 ===
+-- generated: 50bdd88ae1fc
 NS.RegisterNamedMob(19953, {
     name = "Frayer Protector",
     subtitle = "Lasher",
@@ -543,6 +556,7 @@ NS.RegisterNamedMob(19953, {
 -- === END: 19953 ===
 
 -- === ENTRY: 17980 ===
+-- generated: 0068846cf709
 NS.RegisterNamedMob(17980, {
     name = "Laj",
     subtitle = "Lasher",
@@ -651,6 +665,7 @@ NS.RegisterNamedMob(17980, {
 -- === END: 17980 ===
 
 -- === ENTRY: 18155 ===
+-- generated: c6357969daa1
 NS.RegisterNamedMob(18155, {
     name = "Bloodfalcon",
     subtitle = "Dragonhawk",
@@ -688,6 +703,7 @@ NS.RegisterNamedMob(18155, {
 -- === END: 18155 ===
 
 -- === ENTRY: 17993 ===
+-- generated: 3b6bfb8a0c0a
 NS.RegisterNamedMob(17993, {
     name = "Bloodwarder Protector",
     subtitle = "Blood elf · Bloodwarders",
@@ -747,6 +763,7 @@ NS.RegisterNamedMob(17993, {
 -- === END: 17993 ===
 
 -- === ENTRY: 19969 ===
+-- generated: 65e7bb9b337a
 NS.RegisterNamedMob(19969, {
     name = "Green Seedling",
     subtitle = "Orchid",
@@ -772,6 +789,7 @@ NS.RegisterNamedMob(19969, {
 -- === END: 19969 ===
 
 -- === ENTRY: 18587 ===
+-- generated: edae23c55179
 NS.RegisterNamedMob(18587, {
     name = "Frayer",
     subtitle = "Lasher",
@@ -799,6 +817,7 @@ NS.RegisterNamedMob(18587, {
 -- === END: 18587 ===
 
 -- === ENTRY: 19513 ===
+-- generated: db8eceb65082
 NS.RegisterNamedMob(19513, {
     name = "Mutate Fear-Shrieker",
     subtitle = "Fleshbeast",
@@ -837,6 +856,7 @@ NS.RegisterNamedMob(19513, {
 -- === END: 19513 ===
 
 -- === ENTRY: 19920 ===
+-- generated: 1a61e051841a
 NS.RegisterNamedMob(19920, {
     name = "Thorn Flayer",
     subtitle = "Orchid",
@@ -864,6 +884,7 @@ NS.RegisterNamedMob(19920, {
 -- === END: 19920 ===
 
 -- === ENTRY: 17976 ===
+-- generated: bdf60c23fc4a
 NS.RegisterNamedMob(17976, {
     name = "Commander Sarannis",
     subtitle = "Blood elf · The Bloodwarder, Sunfury",
@@ -979,6 +1000,7 @@ NS.RegisterNamedMob(17976, {
 -- === END: 17976 ===
 
 -- === ENTRY: 17977 ===
+-- generated: 8b0ea0bcc4b0
 NS.RegisterNamedMob(17977, {
     name = "Warp Splinter",
     subtitle = "Ancient of the Arcane",
@@ -1124,6 +1146,7 @@ NS.RegisterNamedMob(17977, {
 -- === END: 17977 ===
 
 -- === ENTRY: 19949 ===
+-- generated: c414071fcb74
 NS.RegisterNamedMob(19949, {
     name = "Sapling",
     subtitle = "Treant",
@@ -1142,6 +1165,7 @@ NS.RegisterNamedMob(19949, {
 -- === END: 19949 ===
 
 -- === ENTRY: 19508 ===
+-- generated: be21c0b83307
 NS.RegisterNamedMob(19508, {
     name = "Sunseeker Herbalist",
     subtitle = "Blood elf · Sunseekers",
@@ -1161,6 +1185,7 @@ NS.RegisterNamedMob(19508, {
 -- === END: 19508 ===
 
 -- === ENTRY: 20078 ===
+-- generated: 971737fdaaf9
 NS.RegisterNamedMob(20078, {
     name = "Summoned Bloodwarder Reservist",
     subtitle = "Blood elf · Bloodwarders",
@@ -1191,6 +1216,7 @@ NS.RegisterNamedMob(20078, {
 -- === END: 20078 ===
 
 -- === ENTRY: 19505 ===
+-- generated: a12be7bcb268
 NS.RegisterNamedMob(19505, {
     name = "Sunseeker Channeler",
     subtitle = "Blood elf · Sunseekers",
@@ -1226,6 +1252,7 @@ NS.RegisterNamedMob(19505, {
 -- === END: 19505 ===
 
 -- === ENTRY: 19509 ===
+-- generated: efb4d175d464
 NS.RegisterNamedMob(19509, {
     name = "Sunseeker Harvester",
     subtitle = "Blood elf · Sunseekers",
@@ -1262,6 +1289,7 @@ NS.RegisterNamedMob(19509, {
 -- === END: 19509 ===
 
 -- === ENTRY: 19843 ===
+-- generated: 1a693a3af72a
 NS.RegisterNamedMob(19843, {
     name = "Nethervine Trickster",
     subtitle = "Satyr · Nethervine",
@@ -1295,6 +1323,7 @@ NS.RegisterNamedMob(19843, {
 -- === END: 19843 ===
 
 -- === ENTRY: 19919 ===
+-- generated: d06a9c3c25ea
 NS.RegisterNamedMob(19919, {
     name = "Thorn Lasher",
     subtitle = "Orchid",
@@ -1320,6 +1349,7 @@ NS.RegisterNamedMob(19919, {
 -- === END: 19919 ===
 
 -- === ENTRY: 20083 ===
+-- generated: 13ada643d4f5
 NS.RegisterNamedMob(20083, {
     name = "Summoned Bloodwarder Mender",
     subtitle = "Blood elf · Bloodwarders, Thalassian priesthood, Sunfury",
@@ -1358,6 +1388,7 @@ NS.RegisterNamedMob(20083, {
 -- === END: 20083 ===
 
 -- === ENTRY: 19964 ===
+-- generated: 20716533009e
 NS.RegisterNamedMob(19964, {
     name = "Red Seedling",
     subtitle = "Orchid",
@@ -1383,6 +1414,7 @@ NS.RegisterNamedMob(19964, {
 -- === END: 19964 ===
 
 -- === ENTRY: 18405 ===
+-- generated: e5ff5b8782ee
 NS.RegisterNamedMob(18405, {
     name = "Tempest-Forge Peacekeeper",
     subtitle = "Arcane golem",
@@ -1430,6 +1462,7 @@ NS.RegisterNamedMob(18405, {
 -- === END: 18405 ===
 
 -- === ENTRY: 17978 ===
+-- generated: 458798f20074
 NS.RegisterNamedMob(17978, {
     name = "Thorngrin the Tender",
     subtitle = "Satyr · Nethervine",
@@ -1526,6 +1559,7 @@ NS.RegisterNamedMob(17978, {
 -- === END: 17978 ===
 
 -- === ENTRY: 19958 ===
+-- generated: fb1924b6a25f
 NS.RegisterNamedMob(19958, {
     name = "White Seedling",
     subtitle = "Orchid",
@@ -1551,6 +1585,7 @@ NS.RegisterNamedMob(19958, {
 -- === END: 19958 ===
 
 -- === ENTRY: 18420 ===
+-- generated: 7ac7107c5d82
 NS.RegisterNamedMob(18420, {
     name = "Sunseeker Geomancer",
     subtitle = "Blood elf · Sunseekers",
@@ -1587,6 +1622,7 @@ NS.RegisterNamedMob(18420, {
 -- === END: 18420 ===
 
 -- === ENTRY: 18421 ===
+-- generated: bc624b87a926
 NS.RegisterNamedMob(18421, {
     name = "Sunseeker Researcher",
     subtitle = "Blood elf · Sunseekers",
@@ -1650,6 +1686,7 @@ NS.RegisterNamedMob(18421, {
 -- === END: 18421 ===
 
 -- === ENTRY: 19486 ===
+-- generated: b7324f60d22d
 NS.RegisterNamedMob(19486, {
     name = "Sunseeker Chemist",
     subtitle = "Blood elf · Sunseekers",
@@ -1697,6 +1734,7 @@ NS.RegisterNamedMob(19486, {
 -- === END: 19486 ===
 
 -- === ENTRY: 18422 ===
+-- generated: 439a0fc582b8
 NS.RegisterNamedMob(18422, {
     name = "Sunseeker Botanist",
     subtitle = "Blood elf · Sunseekers",
@@ -1738,6 +1776,7 @@ NS.RegisterNamedMob(18422, {
 -- === END: 18422 ===
 
 -- === ENTRY: 19507 ===
+-- generated: 82348698b9bf
 NS.RegisterNamedMob(19507, {
     name = "Sunseeker Gene-Splicer",
     subtitle = "Blood elf · Sunseekers",

@@ -20,6 +20,7 @@
  * All adapted text from Warcraft Wiki is licensed under CC BY-SA 4.0.
  */
 
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -1685,6 +1686,92 @@ function ensureSpeciesIndex(filePath) {
     return keys;
 }
 
+// =========================================================================
+// Entry Fingerprints (hand-edit detection for --overwrite)
+// =========================================================================
+// Every tool-written entry carries a checksum of its own text on a `-- generated:` line. If the
+// text no longer matches, it was edited by hand, and --overwrite leaves it alone.
+
+const FINGERPRINT_STRIP_RE = /^-- generated: [0-9a-f]+[ \t]*\r?\n/gm;
+const FINGERPRINT_READ_RE = /^-- generated: ([0-9a-f]+)[ \t]*$/m;
+const ALIAS_LINE_RE = /^(\s*aliases\s*=\s*\{)([^}]*)(\},?)$/m;
+
+function entryFingerprint(blockText) {
+    const normalized = blockText
+        .replace(FINGERPRINT_STRIP_RE, "")
+        .replace(/\r\n/g, "\n")
+        .split("\n")
+        .map((line) => line.trimEnd())
+        .join("\n")
+        .trim();
+    return crypto.createHash("sha1").update(normalized, "utf8").digest("hex").slice(0, 12);
+}
+
+function stampEntryBlock(blockText) {
+    const clean = blockText.replace(FINGERPRINT_STRIP_RE, "");
+    const firstNewline = clean.indexOf("\n");
+    if (firstNewline === -1) {
+        return clean;
+    }
+    return (
+        clean.slice(0, firstNewline + 1) +
+        `-- generated: ${entryFingerprint(clean)}\n` +
+        clean.slice(firstNewline + 1)
+    );
+}
+
+// Unstamped blocks count as edited: only text the tool can vouch for gets replaced.
+function isEntryBlockUnedited(blockText) {
+    const m = blockText.match(FINGERPRINT_READ_RE);
+    return !!m && m[1] === entryFingerprint(blockText);
+}
+
+function isSpeciesBlock(blockText) {
+    return /NS\.RegisterSpecies\(/.test(blockText);
+}
+
+function readBlockAliases(blockText) {
+    const m = blockText.match(ALIAS_LINE_RE);
+    return m ? Array.from(m[2].matchAll(/"([^"]+)"/g)).map((a) => a[1]) : [];
+}
+
+// Returns { block, added } with any missing aliases appended, or null if the block has
+// neither an aliases line nor a source line to anchor a new one.
+function mergeAliasesIntoBlock(blockText, newAliases) {
+    const aliasMatch = blockText.match(ALIAS_LINE_RE);
+    if (aliasMatch) {
+        const currentAliases = Array.from(aliasMatch[2].matchAll(/"([^"]+)"/g)).map((m) => m[1]);
+        const seen = new Set(currentAliases.map((a) => a.toLowerCase()));
+        const added = [];
+        for (const a of newAliases) {
+            if (!seen.has(a.toLowerCase())) {
+                seen.add(a.toLowerCase());
+                currentAliases.push(a);
+                added.push(a);
+            }
+        }
+        if (added.length === 0) {
+            return { block: blockText, added };
+        }
+        const replacement = `${aliasMatch[1]} ${currentAliases.map(luaString).join(", ")} ${aliasMatch[3]}`;
+        return { block: blockText.replace(ALIAS_LINE_RE, replacement), added };
+    }
+
+    const sourceLineRegex = /^(\s*source\s*=\s*[^\n]+)$/m;
+    if (!sourceLineRegex.test(blockText)) {
+        return null;
+    }
+    const added = [...newAliases];
+    return {
+        block: blockText.replace(
+            sourceLineRegex,
+            `$1\n    aliases = { ${added.map(luaString).join(", ")} },`
+        ),
+        added,
+    };
+}
+
+// Returns "added", "updated", or "kept" (existing entry was hand-edited and left as is).
 function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
     fs.mkdirSync(path.dirname(filePath), { recursive: true });
 
@@ -1696,6 +1783,7 @@ function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
     const endIdx = existing.indexOf(endMarker);
 
     let resultAction = "added";
+    let writtenBlock = stampEntryBlock(block);
     if (startIdx !== -1 && endIdx !== -1) {
         if (!overwrite) {
             throw new Error(
@@ -1703,28 +1791,48 @@ function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
                 `Use --overwrite to replace it (your other hand-edited entries remain untouched).`
             );
         }
+        const oldBlock = existing.slice(startIdx, endIdx + endMarker.length);
+        const speciesEntry = isSpeciesBlock(oldBlock);
+
+        if (!isEntryBlockUnedited(oldBlock)) {
+            resultAction = "kept";
+            writtenBlock = oldBlock;
+            // Still record this run's redirect aliases so the mobs being imported resolve.
+            const merged = speciesEntry ? mergeAliasesIntoBlock(oldBlock, readBlockAliases(block)) : null;
+            if (!merged || merged.added.length === 0) {
+                return resultAction;
+            }
+            writtenBlock = merged.block;
+        } else {
+            resultAction = "updated";
+            // Aliases accumulate across zone imports; dropping them would orphan other zones' mobs.
+            if (speciesEntry) {
+                const merged = mergeAliasesIntoBlock(block, readBlockAliases(oldBlock));
+                if (merged) {
+                    writtenBlock = stampEntryBlock(merged.block);
+                }
+            }
+        }
+
         const before = existing.slice(0, startIdx).trimEnd();
         const after = existing.slice(endIdx + endMarker.length).trim();
-        const updated = [before, block, after].filter(Boolean).join("\n\n") + "\n";
+        const updated = [before, writtenBlock, after].filter(Boolean).join("\n\n") + "\n";
         writeFileAtomic(filePath, updated, "utf8");
-        resultAction = "updated";
     } else {
         const trimmed = existing.trimEnd();
-        const updated = `${trimmed}\n\n${block}\n`;
+        const updated = `${trimmed}\n\n${writtenBlock}\n`;
         writeFileAtomic(filePath, updated, "utf8");
     }
 
     // Keep warm in-memory indexes synchronized without re-reading disk.
     const resolved = path.resolve(filePath);
     if (cachedZoneIndex && resolved.startsWith(path.resolve(ZONES_DIR))) {
-        indexZoneFileContent(resolved, block, cachedZoneIndex);
+        indexZoneFileContent(resolved, writtenBlock, cachedZoneIndex);
     }
     if (cachedSpeciesIndex && cachedSpeciesIndex.filePath === resolved) {
         cachedSpeciesIndex.keys.add(String(entryKey).toLowerCase());
-        for (const m of block.matchAll(/aliases\s*=\s*\{([^}]*)\}/g)) {
-            for (const a of m[1].matchAll(/"([^"]+)"/g)) {
-                cachedSpeciesIndex.keys.add(a[1].toLowerCase());
-            }
+        for (const a of readBlockAliases(writtenBlock)) {
+            cachedSpeciesIndex.keys.add(a.toLowerCase());
         }
     }
     return resultAction;
@@ -1744,46 +1852,24 @@ function mergeSpeciesAliases(filePath, entryKey, newAliases) {
     }
 
     const entryBlock = existing.slice(startIdx, endIdx + endMarker.length);
-    const aliasLineRegex = /^(\s*aliases\s*=\s*\{)([^}]*)(\},?)$/m;
-    const aliasMatch = entryBlock.match(aliasLineRegex);
-    let updatedBlock;
-    let addedAliases = [];
-
-    if (aliasMatch) {
-        const currentAliases = Array.from(aliasMatch[2].matchAll(/"([^"]+)"/g)).map((m) => m[1]);
-        const seen = new Set(currentAliases.map((a) => a.toLowerCase()));
-        for (const a of newAliases) {
-            if (!seen.has(a.toLowerCase())) {
-                seen.add(a.toLowerCase());
-                currentAliases.push(a);
-                addedAliases.push(a);
-            }
-        }
-        if (addedAliases.length === 0) {
-            return { added: [] };
-        }
-        const replacement = `${aliasMatch[1]} ${currentAliases.map(luaString).join(", ")} ${aliasMatch[3]}`;
-        updatedBlock = entryBlock.replace(aliasLineRegex, replacement);
-    } else {
-        addedAliases = [...newAliases];
-        const sourceLineRegex = /^(\s*source\s*=\s*[^\n]+)$/m;
-        if (!sourceLineRegex.test(entryBlock)) {
-            return null;
-        }
-        updatedBlock = entryBlock.replace(
-            sourceLineRegex,
-            `$1\n    aliases = { ${addedAliases.map(luaString).join(", ")} },`
-        );
+    const merged = mergeAliasesIntoBlock(entryBlock, newAliases);
+    if (!merged) {
+        return null;
     }
+    if (merged.added.length === 0) {
+        return { added: [] };
+    }
+    // A tool-made alias edit must not make an untouched entry look hand-edited.
+    const updatedBlock = isEntryBlockUnedited(entryBlock) ? stampEntryBlock(merged.block) : merged.block;
 
     const updated = existing.slice(0, startIdx) + updatedBlock + existing.slice(endIdx + endMarker.length);
     writeFileAtomic(filePath, updated, "utf8");
     if (cachedSpeciesIndex && cachedSpeciesIndex.filePath === path.resolve(filePath)) {
-        for (const a of addedAliases) {
+        for (const a of merged.added) {
             cachedSpeciesIndex.keys.add(a.toLowerCase());
         }
     }
-    return { added: addedAliases };
+    return { added: merged.added };
 }
 
 function speciesExistsInFile(filePath, speciesId) {
@@ -1864,6 +1950,11 @@ async function main() {
     console.log(
         `[${action.toUpperCase()}] ${parsed.title} (${keyDesc}) -> ${path.relative(ROOT_DIR, targetFile)}`
     );
+    if (action === "kept") {
+        console.log(
+            `Kept your hand-edited version. To refresh it from the wiki anyway, delete the entry block and re-run.`
+        );
+    }
     if (registeredInXml) {
         console.log(
             `Manifest: Registered ${path.basename(targetFile)} in ${path.relative(ROOT_DIR, ZONES_XML_FILE)} (restart WoW once to load new zone files).`
@@ -1968,6 +2059,8 @@ export {
     generateNamedMobLua,
     upsertEntryBlock,
     mergeSpeciesAliases,
+    stampEntryBlock,
+    isEntryBlockUnedited,
     speciesExistsInFile,
     namedMobExistsInFile,
     findNamedMobInZones,

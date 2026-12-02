@@ -317,6 +317,7 @@ async function main() {
         mobsSkippedRemoved: 0,
         speciesAdded: 0,
         speciesAliased: 0,
+        keptEdited: 0,
         newlyRegisteredFiles: new Set(),
     };
 
@@ -347,6 +348,7 @@ async function main() {
             totals.mobsAdded += s.mobsAdded.length;
             totals.mobsUpdated += s.mobsUpdated.length;
             totals.mobsExisting += s.mobsSkippedExisting.length;
+            totals.keptEdited += s.mobsKeptEdited.length + s.speciesKeptEdited.length;
             totals.mobsCritters += s.mobsRoutedToCritters.length;
             totals.mobsSkippedRemoved += s.mobsSkippedRemoved.length;
             totals.speciesAdded += s.speciesAdded.length;
@@ -358,6 +360,9 @@ async function main() {
             console.log(
                 `  ${stepTag} ${label}: +${s.mobsAdded.length} mobs` +
                     (s.mobsSkippedExisting.length > 0 ? `, ${s.mobsSkippedExisting.length} preserved` : "") +
+                    (s.mobsKeptEdited.length + s.speciesKeptEdited.length > 0
+                        ? `, ${s.mobsKeptEdited.length + s.speciesKeptEdited.length} hand-edited kept`
+                        : "") +
                     (s.speciesAdded.length > 0 ? `, +${s.speciesAdded.length} species` : "") +
                     (s.speciesAliased.length > 0 ? `, +${s.speciesAliased.length} aliases` : "")
             );
@@ -410,6 +415,9 @@ async function main() {
     console.log(`  Species added:         ${totals.speciesAdded}`);
     if (totals.speciesAliased > 0) {
         console.log(`  Species aliased:       ${totals.speciesAliased}`);
+    }
+    if (totals.keptEdited > 0) {
+        console.log(`  Hand-edited kept:      ${totals.keptEdited}`);
     }
     if (totals.newlyRegisteredFiles.size > 0) {
         console.log(

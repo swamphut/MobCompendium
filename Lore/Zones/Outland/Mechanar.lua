@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 20988 ===
+-- generated: 9950598381cd
 NS.RegisterNamedMob(20988, {
     name = "Sunseeker Engineer",
     subtitle = "Blood elf · Sunseekers",
@@ -32,6 +33,7 @@ NS.RegisterNamedMob(20988, {
 -- === END: 20988 ===
 
 -- === ENTRY: 19713 ===
+-- generated: 03941739e38c
 NS.RegisterNamedMob(19713, {
     name = "Mechanar Wrecker",
     subtitle = "Mo'arg",
@@ -75,6 +77,7 @@ NS.RegisterNamedMob(19713, {
 -- === END: 19713 ===
 
 -- === ENTRY: 21062 ===
+-- generated: 26b9eb940ef7
 NS.RegisterNamedMob(21062, {
     name = "Nether Wraith",
     subtitle = "Arcane wraith",
@@ -105,6 +108,7 @@ NS.RegisterNamedMob(21062, {
 -- === END: 21062 ===
 
 -- === ENTRY: 19218 ===
+-- generated: 1d43fd1551cd
 NS.RegisterNamedMob(19218, {
     name = "Gatewatcher Gyro-Kill",
     subtitle = "Mo'arg",
@@ -174,6 +178,7 @@ NS.RegisterNamedMob(19218, {
 -- === END: 19218 ===
 
 -- === ENTRY: 19231 ===
+-- generated: 63fc67397f5a
 NS.RegisterNamedMob(19231, {
     name = "Mechanar Crusher",
     subtitle = "Mo'arg",
@@ -217,6 +222,7 @@ NS.RegisterNamedMob(19231, {
 -- === END: 19231 ===
 
 -- === ENTRY: 20478 ===
+-- generated: a6c8d93865ad
 NS.RegisterNamedMob(20478, {
     name = "Arcane Servant",
     subtitle = "Arcane elemental",
@@ -260,6 +266,7 @@ NS.RegisterNamedMob(20478, {
 -- === END: 20478 ===
 
 -- === ENTRY: 20059 ===
+-- generated: 0e9839c910d4
 NS.RegisterNamedMob(20059, {
     name = "Sunseeker Netherbinder",
     subtitle = "Blood elf · Sunseekers",
@@ -287,6 +294,7 @@ NS.RegisterNamedMob(20059, {
 -- === END: 20059 ===
 
 -- === ENTRY: 19168 ===
+-- generated: 1d9335da5cec
 NS.RegisterNamedMob(19168, {
     name = "Sunseeker Astromage",
     subtitle = "Blood elf · Sunseekers",
@@ -334,6 +342,7 @@ NS.RegisterNamedMob(19168, {
 -- === END: 19168 ===
 
 -- === ENTRY: 19221 ===
+-- generated: 93c6f2aa6802
 NS.RegisterNamedMob(19221, {
     name = "Nethermancer Sepethrea",
     subtitle = "Blood elf · Sunfury",
@@ -451,6 +460,7 @@ NS.RegisterNamedMob(19221, {
 -- === END: 19221 ===
 
 -- === ENTRY: 19220 ===
+-- generated: 1698288a3fdf
 NS.RegisterNamedMob(19220, {
     name = "Pathaleon the Calculator",
     subtitle = "Blood elf · Sunfury, Burning Legion",
@@ -630,6 +640,7 @@ NS.RegisterNamedMob(19220, {
 -- === END: 19220 ===
 
 -- === ENTRY: 19716 ===
+-- generated: 78b6d2950292
 NS.RegisterNamedMob(19716, {
     name = "Mechanar Tinkerer",
     subtitle = "Gan'arg",
@@ -676,6 +687,7 @@ NS.RegisterNamedMob(19716, {
 -- === END: 19716 ===
 
 -- === ENTRY: 19710 ===
+-- generated: 63d6313c0f59
 NS.RegisterNamedMob(19710, {
     name = "Gatewatcher Iron-Hand",
     subtitle = "Mo'arg",
@@ -740,6 +752,7 @@ NS.RegisterNamedMob(19710, {
 -- === END: 19710 ===
 
 -- === ENTRY: 20990 ===
+-- generated: 720051f0fac6
 NS.RegisterNamedMob(20990, {
     name = "Bloodwarder Physician",
     subtitle = "Blood elf · Bloodwarders, Thalassian priesthood, Sunfury",
@@ -790,6 +803,7 @@ NS.RegisterNamedMob(20990, {
 -- === END: 20990 ===
 
 -- === ENTRY: 19712 ===
+-- generated: c6e48f00ee0a
 NS.RegisterNamedMob(19712, {
     name = "Mechanar Driller",
     subtitle = "Mo'arg",
@@ -835,6 +849,7 @@ NS.RegisterNamedMob(19712, {
 -- === END: 19712 ===
 
 -- === ENTRY: 19219 ===
+-- generated: eed001931045
 NS.RegisterNamedMob(19219, {
     name = "Mechano-Lord Capacitus",
     subtitle = "Arcane titan",
@@ -985,6 +1000,7 @@ NS.RegisterNamedMob(19219, {
 -- === END: 19219 ===
 
 -- === ENTRY: 20481 ===
+-- generated: 749961259956
 NS.RegisterNamedMob(20481, {
     name = "Raging Flames",
     subtitle = "Fire elemental",
@@ -1015,6 +1031,7 @@ NS.RegisterNamedMob(20481, {
 -- === END: 20481 ===
 
 -- === ENTRY: 19510 ===
+-- generated: 816eb01f46d9
 NS.RegisterNamedMob(19510, {
     name = "Bloodwarder Centurion",
     subtitle = "Blood elf · Bloodwarders",
@@ -1057,6 +1074,7 @@ NS.RegisterNamedMob(19510, {
 -- === END: 19510 ===
 
 -- === ENTRY: 19167 ===
+-- generated: 84e8f6080162
 NS.RegisterNamedMob(19167, {
     name = "Bloodwarder Slayer",
     subtitle = "Blood elf · Bloodwarders",
@@ -1116,6 +1134,7 @@ NS.RegisterNamedMob(19167, {
 -- === END: 19167 ===
 
 -- === ENTRY: 19735 ===
+-- generated: b39b90cb9c45
 NS.RegisterNamedMob(19735, {
     name = "Tempest-Forge Destroyer",
     subtitle = "Arcane guardian",
@@ -1163,6 +1182,7 @@ NS.RegisterNamedMob(19735, {
 -- === END: 19735 ===
 
 -- === ENTRY: 19166 ===
+-- generated: 30093f7b775d
 NS.RegisterNamedMob(19166, {
     name = "Tempest-Forge Patroller",
     subtitle = "Arcane guardian",

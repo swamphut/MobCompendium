@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: virmen ===
+-- generated: df84365917e7
 NS.RegisterSpecies("virmen", {
     kind = "species",
     title = "Virmen",
@@ -86,6 +87,7 @@ NS.RegisterSpecies("virmen", {
 -- === END: virmen ===
 
 -- === ENTRY: hozen ===
+-- generated: 5533189ee187
 NS.RegisterSpecies("hozen", {
     kind = "species",
     title = "Hozen",
@@ -266,6 +268,7 @@ NS.RegisterSpecies("hozen", {
 -- === END: hozen ===
 
 -- === ENTRY: sprite ===
+-- generated: 718b1c6d1cc2
 NS.RegisterSpecies("sprite", {
     kind = "species",
     title = "Sprite",
@@ -353,6 +356,7 @@ NS.RegisterSpecies("sprite", {
 -- === END: sprite ===
 
 -- === ENTRY: fox ===
+-- generated: fa284ae6341c
 NS.RegisterSpecies("fox", {
     kind = "species",
     title = "Fox",
@@ -387,6 +391,7 @@ NS.RegisterSpecies("fox", {
 -- === END: fox ===
 
 -- === ENTRY: unbound_elemental ===
+-- generated: dfdb849f5b2b
 NS.RegisterSpecies("unbound_elemental", {
     kind = "species",
     title = "Unbound elemental",
@@ -423,6 +428,7 @@ NS.RegisterSpecies("unbound_elemental", {
 -- === END: unbound_elemental ===
 
 -- === ENTRY: crane ===
+-- generated: e28e2cbf28cc
 NS.RegisterSpecies("crane", {
     kind = "species",
     title = "Crane",
@@ -457,6 +463,7 @@ NS.RegisterSpecies("crane", {
 -- === END: crane ===
 
 -- === ENTRY: water_strider ===
+-- generated: a91691adbff5
 NS.RegisterSpecies("water_strider", {
     kind = "species",
     title = "Water strider",
@@ -507,6 +514,7 @@ NS.RegisterSpecies("water_strider", {
 -- === END: water_strider ===
 
 -- === ENTRY: sea_serpent ===
+-- generated: 59053d917467
 NS.RegisterSpecies("sea_serpent", {
     kind = "species",
     title = "Sea serpent",
@@ -525,6 +533,7 @@ NS.RegisterSpecies("sea_serpent", {
 -- === END: sea_serpent ===
 
 -- === ENTRY: saurok ===
+-- generated: 752f0f708685
 NS.RegisterSpecies("saurok", {
     kind = "species",
     title = "Saurok",
@@ -701,6 +710,7 @@ NS.RegisterSpecies("saurok", {
 -- === END: saurok ===
 
 -- === ENTRY: moth ===
+-- generated: 27fa3824b8a3
 NS.RegisterSpecies("moth", {
     kind = "species",
     title = "Moth",
@@ -740,6 +750,7 @@ NS.RegisterSpecies("moth", {
 -- === END: moth ===
 
 -- === ENTRY: ray ===
+-- generated: ca86a80c3b8d
 NS.RegisterSpecies("ray", {
     kind = "species",
     title = "Ray",
@@ -764,6 +775,7 @@ NS.RegisterSpecies("ray", {
 -- === END: ray ===
 
 -- === ENTRY: cricket ===
+-- generated: 4256d6e2bc25
 NS.RegisterSpecies("cricket", {
     kind = "species",
     title = "Cricket",
@@ -786,6 +798,7 @@ NS.RegisterSpecies("cricket", {
 -- === END: cricket ===
 
 -- === ENTRY: windsteed ===
+-- generated: 124d465109de
 NS.RegisterSpecies("windsteed", {
     kind = "species",
     title = "Windsteed",
@@ -816,6 +829,7 @@ NS.RegisterSpecies("windsteed", {
 -- === END: windsteed ===
 
 -- === ENTRY: pango ===
+-- generated: 76c78405f3be
 NS.RegisterSpecies("pango", {
     kind = "species",
     title = "Pango",
@@ -838,6 +852,7 @@ NS.RegisterSpecies("pango", {
 -- === END: pango ===
 
 -- === ENTRY: frog ===
+-- generated: 7e413f99382a
 NS.RegisterSpecies("frog", {
     kind = "species",
     title = "Frog",
@@ -898,6 +913,7 @@ NS.RegisterSpecies("frog", {
 -- === END: frog ===
 
 -- === ENTRY: tiger ===
+-- generated: 2295b9b9bc3b
 NS.RegisterSpecies("tiger", {
     kind = "species",
     title = "Tiger",
@@ -936,6 +952,7 @@ NS.RegisterSpecies("tiger", {
 -- === END: tiger ===
 
 -- === ENTRY: otter ===
+-- generated: f0b7dacc633e
 NS.RegisterSpecies("otter", {
     kind = "species",
     title = "Otter",
@@ -960,6 +977,7 @@ NS.RegisterSpecies("otter", {
 -- === END: otter ===
 
 -- === ENTRY: quilen ===
+-- generated: 753a944aab5d
 NS.RegisterSpecies("quilen", {
     kind = "species",
     title = "Quilen",
@@ -1087,6 +1105,7 @@ NS.RegisterSpecies("quilen", {
 -- === END: quilen ===
 
 -- === ENTRY: cloud_serpent ===
+-- generated: eb19f41d07b5
 NS.RegisterSpecies("cloud_serpent", {
     kind = "species",
     title = "Cloud serpent",
@@ -1201,6 +1220,7 @@ NS.RegisterSpecies("cloud_serpent", {
 -- === END: cloud_serpent ===
 
 -- === ENTRY: felguard ===
+-- generated: 4bb928caafa8
 NS.RegisterSpecies("felguard", {
     kind = "species",
     title = "Felguard",
@@ -1242,6 +1262,7 @@ NS.RegisterSpecies("felguard", {
 -- === END: felguard ===
 
 -- === ENTRY: turtle ===
+-- generated: 0038bf96a461
 NS.RegisterSpecies("turtle", {
     kind = "species",
     title = "Turtle",
@@ -1290,6 +1311,7 @@ NS.RegisterSpecies("turtle", {
 -- === END: turtle ===
 
 -- === ENTRY: rabbit ===
+-- generated: 738603d81762
 NS.RegisterSpecies("rabbit", {
     kind = "species",
     title = "Rabbit",
@@ -1313,6 +1335,7 @@ NS.RegisterSpecies("rabbit", {
 -- === END: rabbit ===
 
 -- === ENTRY: fel_orc ===
+-- generated: 047912f2e036
 NS.RegisterSpecies("fel_orc", {
     kind = "species",
     title = "Fel orc",
@@ -1419,6 +1442,7 @@ NS.RegisterSpecies("fel_orc", {
 -- === END: fel_orc ===
 
 -- === ENTRY: worg ===
+-- generated: 827f4d676a98
 NS.RegisterSpecies("worg", {
     kind = "species",
     title = "Worg",
@@ -1452,6 +1476,7 @@ NS.RegisterSpecies("worg", {
 -- === END: worg ===
 
 -- === ENTRY: ooze ===
+-- generated: a255fa4c4d03
 NS.RegisterSpecies("ooze", {
     kind = "species",
     title = "Ooze",
@@ -1566,6 +1591,7 @@ NS.RegisterSpecies("ooze", {
 -- === END: ooze ===
 
 -- === ENTRY: skeleton ===
+-- generated: 3ff095973cae
 NS.RegisterSpecies("skeleton", {
     kind = "species",
     title = "Skeleton",
@@ -1836,6 +1862,7 @@ NS.RegisterSpecies("skeleton", {
 -- === END: skeleton ===
 
 -- === ENTRY: manari_eredar ===
+-- generated: fb16eb76498b
 NS.RegisterSpecies("manari_eredar", {
     kind = "species",
     title = "Man'ari eredar",
@@ -2090,6 +2117,7 @@ NS.RegisterSpecies("manari_eredar", {
 -- === END: manari_eredar ===
 
 -- === ENTRY: arakkoa ===
+-- generated: ec0c2a2d4ff8
 NS.RegisterSpecies("arakkoa", {
     kind = "species",
     title = "Arakkoa",
@@ -2411,6 +2439,7 @@ NS.RegisterSpecies("arakkoa", {
 -- === END: arakkoa ===
 
 -- === ENTRY: snake ===
+-- generated: 396c7c485b28
 NS.RegisterSpecies("snake", {
     kind = "species",
     title = "Snake",
@@ -2454,6 +2483,7 @@ NS.RegisterSpecies("snake", {
 -- === END: snake ===
 
 -- === ENTRY: wrathguard ===
+-- generated: 8d8e71b669c7
 NS.RegisterSpecies("wrathguard", {
     kind = "species",
     title = "Wrathguard",
@@ -2477,6 +2507,7 @@ NS.RegisterSpecies("wrathguard", {
 -- === END: wrathguard ===
 
 -- === ENTRY: rock_flayer ===
+-- generated: 8766adebf76a
 NS.RegisterSpecies("rock_flayer", {
     kind = "species",
     title = "Rock flayer",
@@ -2529,6 +2560,7 @@ NS.RegisterSpecies("rock_flayer", {
 -- === END: rock_flayer ===
 
 -- === ENTRY: terrorguard ===
+-- generated: 198563d14fc9
 NS.RegisterSpecies("terrorguard", {
     kind = "species",
     title = "Terrorguard",
@@ -2561,6 +2593,7 @@ NS.RegisterSpecies("terrorguard", {
 -- === END: terrorguard ===
 
 -- === ENTRY: wraith ===
+-- generated: 3ce604bb4ccf
 NS.RegisterSpecies("wraith", {
     kind = "species",
     title = "Wraith",
@@ -2587,6 +2620,7 @@ NS.RegisterSpecies("wraith", {
 -- === END: wraith ===
 
 -- === ENTRY: helboar ===
+-- generated: ce83b51b80a9
 NS.RegisterSpecies("helboar", {
     kind = "species",
     title = "Helboar",
@@ -2609,6 +2643,7 @@ NS.RegisterSpecies("helboar", {
 -- === END: helboar ===
 
 -- === ENTRY: sand_worm ===
+-- generated: d960c0bfee76
 NS.RegisterSpecies("sand_worm", {
     kind = "species",
     title = "Sand worm",
@@ -2664,6 +2699,7 @@ NS.RegisterSpecies("sand_worm", {
 -- === END: sand_worm ===
 
 -- === ENTRY: shivarra ===
+-- generated: e3a1718bd56d
 NS.RegisterSpecies("shivarra", {
     kind = "species",
     title = "Shivarra",
@@ -2687,6 +2723,7 @@ NS.RegisterSpecies("shivarra", {
 -- === END: shivarra ===
 
 -- === ENTRY: draenei ===
+-- generated: a2996e0a913b
 NS.RegisterSpecies("draenei", {
     kind = "species",
     title = "Draenei",
@@ -3045,6 +3082,7 @@ NS.RegisterSpecies("draenei", {
 -- === END: draenei ===
 
 -- === ENTRY: vulture ===
+-- generated: ce2f40837e33
 NS.RegisterSpecies("vulture", {
     kind = "species",
     title = "Vulture",
@@ -3077,6 +3115,7 @@ NS.RegisterSpecies("vulture", {
 -- === END: vulture ===
 
 -- === ENTRY: voidwalker ===
+-- generated: 4f24ced3ce26
 NS.RegisterSpecies("voidwalker", {
     kind = "species",
     title = "Voidwalker",
@@ -3119,6 +3158,7 @@ NS.RegisterSpecies("voidwalker", {
 -- === END: voidwalker ===
 
 -- === ENTRY: nathrezim ===
+-- generated: 0b6c5b75f2a0
 NS.RegisterSpecies("nathrezim", {
     kind = "species",
     title = "Nathrezim",
@@ -3347,6 +3387,7 @@ NS.RegisterSpecies("nathrezim", {
 -- === END: nathrezim ===
 
 -- === ENTRY: floating_skull ===
+-- generated: 25e2fac7f4ef
 NS.RegisterSpecies("floating_skull", {
     kind = "species",
     title = "Floating skull",
@@ -3369,6 +3410,7 @@ NS.RegisterSpecies("floating_skull", {
 -- === END: floating_skull ===
 
 -- === ENTRY: beetle ===
+-- generated: 89ead1e9d0a1
 NS.RegisterSpecies("beetle", {
     kind = "species",
     title = "Beetle",
@@ -3409,6 +3451,7 @@ NS.RegisterSpecies("beetle", {
 -- === END: beetle ===
 
 -- === ENTRY: felstalker ===
+-- generated: b13dae22fb88
 NS.RegisterSpecies("felstalker", {
     kind = "species",
     title = "Felstalker",
@@ -3488,6 +3531,7 @@ NS.RegisterSpecies("felstalker", {
 -- === END: felstalker ===
 
 -- === ENTRY: ghost ===
+-- generated: 2fb97a33fcf4
 NS.RegisterSpecies("ghost", {
     kind = "species",
     title = "Ghost",
@@ -3534,6 +3578,7 @@ NS.RegisterSpecies("ghost", {
 -- === END: ghost ===
 
 -- === ENTRY: eye_of_kilrogg ===
+-- generated: c6d66e592b53
 NS.RegisterSpecies("eye_of_kilrogg", {
     kind = "species",
     title = "Eye of Kilrogg",
@@ -3638,6 +3683,7 @@ NS.RegisterSpecies("eye_of_kilrogg", {
 -- === END: eye_of_kilrogg ===
 
 -- === ENTRY: fel_reaver ===
+-- generated: 026aa6f8f8d9
 NS.RegisterSpecies("fel_reaver", {
     kind = "species",
     title = "Fel reaver",
@@ -3718,6 +3764,7 @@ NS.RegisterSpecies("fel_reaver", {
 -- === END: fel_reaver ===
 
 -- === ENTRY: broken ===
+-- generated: 310b84a7fb4a
 NS.RegisterSpecies("broken", {
     kind = "species",
     title = "Broken",
@@ -3898,6 +3945,7 @@ NS.RegisterSpecies("broken", {
 -- === END: broken ===
 
 -- === ENTRY: fel_cannon ===
+-- generated: 9edd31e55d84
 NS.RegisterSpecies("fel_cannon", {
     kind = "species",
     title = "Fel cannon",
@@ -3948,6 +3996,7 @@ NS.RegisterSpecies("fel_cannon", {
 -- === END: fel_cannon ===
 
 -- === ENTRY: wretched ===
+-- generated: d18791f5b6e6
 NS.RegisterSpecies("wretched", {
     kind = "species",
     title = "Wretched",
@@ -4009,6 +4058,7 @@ NS.RegisterSpecies("wretched", {
 -- === END: wretched ===
 
 -- === ENTRY: imp ===
+-- generated: 4ab634cdbb15
 NS.RegisterSpecies("imp", {
     kind = "species",
     title = "Imp",
@@ -4072,6 +4122,7 @@ NS.RegisterSpecies("imp", {
 -- === END: imp ===
 
 -- === ENTRY: felblood_elf ===
+-- generated: be389eb18995
 NS.RegisterSpecies("felblood_elf", {
     kind = "species",
     title = "Felblood elf",
@@ -4113,6 +4164,7 @@ NS.RegisterSpecies("felblood_elf", {
 -- === END: felblood_elf ===
 
 -- === ENTRY: kaliri ===
+-- generated: b9f71f13fc49
 NS.RegisterSpecies("kaliri", {
     kind = "species",
     title = "Kaliri",
@@ -4147,6 +4199,7 @@ NS.RegisterSpecies("kaliri", {
 -- === END: kaliri ===
 
 -- === ENTRY: colossus ===
+-- generated: bac96f86376f
 NS.RegisterSpecies("colossus", {
     kind = "species",
     title = "Colossus",
@@ -4196,6 +4249,7 @@ NS.RegisterSpecies("colossus", {
 -- === END: colossus ===
 
 -- === ENTRY: eredruin ===
+-- generated: 9afee65f785d
 NS.RegisterSpecies("eredruin", {
     kind = "species",
     title = "Ered'ruin",
@@ -4249,6 +4303,7 @@ NS.RegisterSpecies("eredruin", {
 -- === END: eredruin ===
 
 -- === ENTRY: entropic_elemental ===
+-- generated: 80d6c17e2b31
 NS.RegisterSpecies("entropic_elemental", {
     kind = "species",
     title = "Entropic elemental",
@@ -4349,6 +4404,7 @@ NS.RegisterSpecies("entropic_elemental", {
 -- === END: entropic_elemental ===
 
 -- === ENTRY: infernal ===
+-- generated: af44aa9c5add
 NS.RegisterSpecies("infernal", {
     kind = "species",
     title = "Infernal",
@@ -4396,6 +4452,7 @@ NS.RegisterSpecies("infernal", {
 -- === END: infernal ===
 
 -- === ENTRY: ganarg ===
+-- generated: 69e5f06e88ea
 NS.RegisterSpecies("ganarg", {
     kind = "species",
     title = "Gan'arg",
@@ -4418,6 +4475,7 @@ NS.RegisterSpecies("ganarg", {
 -- === END: ganarg ===
 
 -- === ENTRY: voidlord ===
+-- generated: 7eb6f44933b9
 NS.RegisterSpecies("voidlord", {
     kind = "species",
     title = "Voidlord",
@@ -4438,6 +4496,7 @@ NS.RegisterSpecies("voidlord", {
 -- === END: voidlord ===
 
 -- === ENTRY: ice_elemental ===
+-- generated: a9a5f3295fb3
 NS.RegisterSpecies("ice_elemental", {
     kind = "species",
     title = "Ice elemental",
@@ -4459,6 +4518,7 @@ NS.RegisterSpecies("ice_elemental", {
 -- === END: ice_elemental ===
 
 -- === ENTRY: felhound ===
+-- generated: 1abb570cdcd9
 NS.RegisterSpecies("felhound", {
     kind = "species",
     title = "Felhound",
@@ -4524,6 +4584,7 @@ NS.RegisterSpecies("felhound", {
 -- === END: felhound ===
 
 -- === ENTRY: sayaad ===
+-- generated: 7549eac533cb
 NS.RegisterSpecies("sayaad", {
     kind = "species",
     title = "Sayaad",
@@ -4584,6 +4645,7 @@ NS.RegisterSpecies("sayaad", {
 -- === END: sayaad ===
 
 -- === ENTRY: moarg ===
+-- generated: 581a67f18c11
 NS.RegisterSpecies("moarg", {
     kind = "species",
     title = "Mo'arg",
@@ -4618,6 +4680,7 @@ NS.RegisterSpecies("moarg", {
 -- === END: moarg ===
 
 -- === ENTRY: ravager ===
+-- generated: 966942b5f596
 NS.RegisterSpecies("ravager", {
     kind = "species",
     title = "Ravager",
@@ -4664,6 +4727,7 @@ NS.RegisterSpecies("ravager", {
 -- === END: ravager ===
 
 -- === ENTRY: fel_lord ===
+-- generated: fe9a7fad864b
 NS.RegisterSpecies("fel_lord", {
     kind = "species",
     title = "Fel lord",
@@ -4684,6 +4748,7 @@ NS.RegisterSpecies("fel_lord", {
 -- === END: fel_lord ===
 
 -- === ENTRY: human ===
+-- generated: cc9a42261487
 NS.RegisterSpecies("human", {
     kind = "species",
     title = "Human",
@@ -5049,6 +5114,7 @@ NS.RegisterSpecies("human", {
 -- === END: human ===
 
 -- === ENTRY: dwarf ===
+-- generated: afd0a76e8bb4
 NS.RegisterSpecies("dwarf", {
     kind = "species",
     title = "Dwarf",
@@ -5411,6 +5477,7 @@ NS.RegisterSpecies("dwarf", {
 -- === END: dwarf ===
 
 -- === ENTRY: voidcaller ===
+-- generated: 8bb5087d8cb2
 NS.RegisterSpecies("voidcaller", {
     kind = "species",
     title = "Voidcaller",
@@ -5429,6 +5496,7 @@ NS.RegisterSpecies("voidcaller", {
 -- === END: voidcaller ===
 
 -- === ENTRY: scorpid ===
+-- generated: 551fdae1200a
 NS.RegisterSpecies("scorpid", {
     kind = "species",
     title = "Scorpid",
@@ -5463,6 +5531,7 @@ NS.RegisterSpecies("scorpid", {
 -- === END: scorpid ===
 
 -- === ENTRY: ethereal ===
+-- generated: eed1f725c906
 NS.RegisterSpecies("ethereal", {
     kind = "species",
     title = "Ethereal",
@@ -5697,6 +5766,7 @@ NS.RegisterSpecies("ethereal", {
 -- === END: ethereal ===
 
 -- === ENTRY: nether_ray ===
+-- generated: 51fce9f8cfdd
 NS.RegisterSpecies("nether_ray", {
     kind = "species",
     title = "Nether ray",
@@ -5731,6 +5801,7 @@ NS.RegisterSpecies("nether_ray", {
 -- === END: nether_ray ===
 
 -- === ENTRY: abyssal ===
+-- generated: fa674fcfdbab
 NS.RegisterSpecies("abyssal", {
     kind = "species",
     title = "Abyssal",
@@ -5783,6 +5854,7 @@ NS.RegisterSpecies("abyssal", {
 -- === END: abyssal ===
 
 -- === ENTRY: nether_dragon ===
+-- generated: 2649077b88c5
 NS.RegisterSpecies("nether_dragon", {
     kind = "species",
     title = "Nether dragon",
@@ -5955,6 +6027,7 @@ NS.RegisterSpecies("nether_dragon", {
 -- === END: nether_dragon ===
 
 -- === ENTRY: ogre ===
+-- generated: d7119188a215
 NS.RegisterSpecies("ogre", {
     kind = "species",
     title = "Ogre",
@@ -6292,6 +6365,7 @@ NS.RegisterSpecies("ogre", {
 -- === END: ogre ===
 
 -- === ENTRY: fleshbeast ===
+-- generated: c11cc25343b4
 NS.RegisterSpecies("fleshbeast", {
     kind = "species",
     title = "Fleshbeast",
@@ -6331,6 +6405,7 @@ NS.RegisterSpecies("fleshbeast", {
 -- === END: fleshbeast ===
 
 -- === ENTRY: raptor ===
+-- generated: 1027bbcffb70
 NS.RegisterSpecies("raptor", {
     kind = "species",
     title = "Raptor",
@@ -6393,6 +6468,7 @@ NS.RegisterSpecies("raptor", {
 -- === END: raptor ===
 
 -- === ENTRY: rylak ===
+-- generated: e43449a3c088
 NS.RegisterSpecies("rylak", {
     kind = "species",
     title = "Rylak",
@@ -6437,6 +6513,7 @@ NS.RegisterSpecies("rylak", {
 -- === END: rylak ===
 
 -- === ENTRY: ogre_mage ===
+-- generated: e83faa7a0062
 NS.RegisterSpecies("ogre_mage", {
     kind = "species",
     title = "Ogre mage",
@@ -6492,6 +6569,7 @@ NS.RegisterSpecies("ogre_mage", {
 -- === END: ogre_mage ===
 
 -- === ENTRY: black_dragon ===
+-- generated: ea5bd87de85b
 NS.RegisterSpecies("black_dragon", {
     kind = "species",
     title = "Black dragon",
@@ -6533,6 +6611,7 @@ NS.RegisterSpecies("black_dragon", {
 -- === END: black_dragon ===
 
 -- === ENTRY: wolf ===
+-- generated: 7ffe8a10f586
 NS.RegisterSpecies("wolf", {
     kind = "species",
     title = "Wolf",
@@ -6619,6 +6698,7 @@ NS.RegisterSpecies("wolf", {
 -- === END: wolf ===
 
 -- === ENTRY: spider ===
+-- generated: fb2ad785da9f
 NS.RegisterSpecies("spider", {
     kind = "species",
     title = "Spider",
@@ -6707,6 +6787,7 @@ NS.RegisterSpecies("spider", {
 -- === END: spider ===
 
 -- === ENTRY: ground_squirrel ===
+-- generated: 63c5a4ebc874
 NS.RegisterSpecies("ground_squirrel", {
     kind = "species",
     title = "Ground squirrel",
@@ -6772,6 +6853,7 @@ NS.RegisterSpecies("ground_squirrel", {
 -- === END: ground_squirrel ===
 
 -- === ENTRY: fel_beast ===
+-- generated: 80f4db45f3af
 NS.RegisterSpecies("fel_beast", {
     kind = "species",
     title = "Fel beast",
@@ -6831,6 +6913,7 @@ NS.RegisterSpecies("fel_beast", {
 -- === END: fel_beast ===
 
 -- === ENTRY: tower ===
+-- generated: 37c0d145fe36
 NS.RegisterSpecies("tower", {
     kind = "species",
     title = "Tower",
@@ -6876,6 +6959,7 @@ NS.RegisterSpecies("tower", {
 -- === END: tower ===
 
 -- === ENTRY: raven ===
+-- generated: 7616affe40f1
 NS.RegisterSpecies("raven", {
     kind = "species",
     title = "Raven",
@@ -6916,6 +7000,7 @@ NS.RegisterSpecies("raven", {
 -- === END: raven ===
 
 -- === ENTRY: observer ===
+-- generated: bb2c70816726
 NS.RegisterSpecies("observer", {
     kind = "species",
     title = "Observer",
@@ -6982,6 +7067,7 @@ NS.RegisterSpecies("observer", {
 -- === END: observer ===
 
 -- === ENTRY: ogre_lord ===
+-- generated: d263965688a6
 NS.RegisterSpecies("ogre_lord", {
     kind = "species",
     title = "Ogre lord",
@@ -7027,6 +7113,7 @@ NS.RegisterSpecies("ogre_lord", {
 -- === END: ogre_lord ===
 
 -- === ENTRY: ancient_of_war ===
+-- generated: f7e6a5f39450
 NS.RegisterSpecies("ancient_of_war", {
     kind = "species",
     title = "Ancient of War",
@@ -7059,6 +7146,7 @@ NS.RegisterSpecies("ancient_of_war", {
 -- === END: ancient_of_war ===
 
 -- === ENTRY: warp_stalker ===
+-- generated: 910a66e9353b
 NS.RegisterSpecies("warp_stalker", {
     kind = "species",
     title = "Warp stalker",
@@ -7089,6 +7177,7 @@ NS.RegisterSpecies("warp_stalker", {
 -- === END: warp_stalker ===
 
 -- === ENTRY: orc ===
+-- generated: accd05f6fad8
 NS.RegisterSpecies("orc", {
     kind = "species",
     title = "Orc",
@@ -7606,6 +7695,7 @@ NS.RegisterSpecies("orc", {
 -- === END: orc ===
 
 -- === ENTRY: wind_serpent ===
+-- generated: 865dbb529ae2
 NS.RegisterSpecies("wind_serpent", {
     kind = "species",
     title = "Wind serpent",
@@ -7654,6 +7744,7 @@ NS.RegisterSpecies("wind_serpent", {
 -- === END: wind_serpent ===
 
 -- === ENTRY: faerie_dragon ===
+-- generated: 1f7d8a04e241
 NS.RegisterSpecies("faerie_dragon", {
     kind = "species",
     title = "Faerie dragon",
@@ -7710,6 +7801,7 @@ NS.RegisterSpecies("faerie_dragon", {
 -- === END: faerie_dragon ===
 
 -- === ENTRY: spark ===
+-- generated: da804e014de8
 NS.RegisterSpecies("spark", {
     kind = "species",
     title = "Spark",
@@ -7729,6 +7821,7 @@ NS.RegisterSpecies("spark", {
 -- === END: spark ===
 
 -- === ENTRY: gronn ===
+-- generated: 68b553fdc224
 NS.RegisterSpecies("gronn", {
     kind = "species",
     title = "Gronn",
@@ -7845,6 +7938,7 @@ NS.RegisterSpecies("gronn", {
 -- === END: gronn ===
 
 -- === ENTRY: annihilan ===
+-- generated: 113454538953
 NS.RegisterSpecies("annihilan", {
     kind = "species",
     title = "Annihilan",
@@ -7909,6 +8003,7 @@ NS.RegisterSpecies("annihilan", {
 -- === END: annihilan ===
 
 -- === ENTRY: eye_stalk ===
+-- generated: 9b80b7065b55
 NS.RegisterSpecies("eye_stalk", {
     kind = "species",
     title = "Eye stalk",
@@ -7953,6 +8048,7 @@ NS.RegisterSpecies("eye_stalk", {
 -- === END: eye_stalk ===
 
 -- === ENTRY: basilisk ===
+-- generated: e17af1662cc1
 NS.RegisterSpecies("basilisk", {
     kind = "species",
     title = "Basilisk",
@@ -8011,6 +8107,7 @@ NS.RegisterSpecies("basilisk", {
 -- === END: basilisk ===
 
 -- === ENTRY: lynx ===
+-- generated: 571e3a55538f
 NS.RegisterSpecies("lynx", {
     kind = "species",
     title = "Lynx",
@@ -8045,6 +8142,7 @@ NS.RegisterSpecies("lynx", {
 -- === END: lynx ===
 
 -- === ENTRY: drakonid ===
+-- generated: 9a8971d3fe32
 NS.RegisterSpecies("drakonid", {
     kind = "species",
     title = "Drakonid",
@@ -8201,6 +8299,7 @@ NS.RegisterSpecies("drakonid", {
 -- === END: drakonid ===
 
 -- === ENTRY: treant ===
+-- generated: 355c5a9e0f67
 NS.RegisterSpecies("treant", {
     kind = "species",
     title = "Treant",
@@ -8267,6 +8366,7 @@ NS.RegisterSpecies("treant", {
 -- === END: treant ===
 
 -- === ENTRY: draenor_ancient ===
+-- generated: 0d46659b1d91
 NS.RegisterSpecies("draenor_ancient", {
     kind = "species",
     title = "Draenor ancient",
@@ -8301,6 +8401,7 @@ NS.RegisterSpecies("draenor_ancient", {
 -- === END: draenor_ancient ===
 
 -- === ENTRY: mana_wyrm ===
+-- generated: b00e395a7c98
 NS.RegisterSpecies("mana_wyrm", {
     kind = "species",
     title = "Mana wyrm",
@@ -8335,6 +8436,7 @@ NS.RegisterSpecies("mana_wyrm", {
 -- === END: mana_wyrm ===
 
 -- === ENTRY: fire_elemental ===
+-- generated: cafc600e36f8
 NS.RegisterSpecies("fire_elemental", {
     kind = "species",
     title = "Fire elemental",
@@ -8566,6 +8668,7 @@ NS.RegisterSpecies("fire_elemental", {
 -- === END: fire_elemental ===
 
 -- === ENTRY: larva ===
+-- generated: 375cee577bef
 NS.RegisterSpecies("larva", {
     kind = "species",
     title = "Larva",
@@ -8615,6 +8718,7 @@ NS.RegisterSpecies("larva", {
 -- === END: larva ===
 
 -- === ENTRY: shaman_totem ===
+-- generated: f4bec74086b9
 NS.RegisterSpecies("shaman_totem", {
     kind = "species",
     title = "Shaman totem",
@@ -8716,6 +8820,7 @@ NS.RegisterSpecies("shaman_totem", {
 -- === END: shaman_totem ===
 
 -- === ENTRY: core_hound ===
+-- generated: 5bc656e2f8ab
 NS.RegisterSpecies("core_hound", {
     kind = "species",
     title = "Core hound",
@@ -8779,6 +8884,7 @@ NS.RegisterSpecies("core_hound", {
 -- === END: core_hound ===
 
 -- === ENTRY: squirrel ===
+-- generated: 49fe3941d85b
 NS.RegisterSpecies("squirrel", {
     kind = "species",
     title = "Squirrel",
@@ -8835,6 +8941,7 @@ NS.RegisterSpecies("squirrel", {
 -- === END: squirrel ===
 
 -- === ENTRY: void_hound ===
+-- generated: 147962d71ff2
 NS.RegisterSpecies("void_hound", {
     kind = "species",
     title = "Void hound",
@@ -8889,6 +8996,7 @@ NS.RegisterSpecies("void_hound", {
 -- === END: void_hound ===
 
 -- === ENTRY: rock_borer ===
+-- generated: 6f062a9367d6
 NS.RegisterSpecies("rock_borer", {
     kind = "species",
     title = "Rock borer",
@@ -8943,6 +9051,7 @@ NS.RegisterSpecies("rock_borer", {
 -- === END: rock_borer ===
 
 -- === ENTRY: dragonspawn ===
+-- generated: dbe021d9806d
 NS.RegisterSpecies("dragonspawn", {
     kind = "species",
     title = "Dragonspawn",
@@ -9074,6 +9183,7 @@ NS.RegisterSpecies("dragonspawn", {
 -- === END: dragonspawn ===
 
 -- === ENTRY: clefthoof ===
+-- generated: 0db7b0f59a87
 NS.RegisterSpecies("clefthoof", {
     kind = "species",
     title = "Clefthoof",
@@ -9110,6 +9220,7 @@ NS.RegisterSpecies("clefthoof", {
 -- === END: clefthoof ===
 
 -- === ENTRY: elekk ===
+-- generated: 083e73ca8fc5
 NS.RegisterSpecies("elekk", {
     kind = "species",
     title = "Elekk",
@@ -9152,6 +9263,7 @@ NS.RegisterSpecies("elekk", {
 -- === END: elekk ===
 
 -- === ENTRY: talbuk ===
+-- generated: 5f5b3aef40aa
 NS.RegisterSpecies("talbuk", {
     kind = "species",
     title = "Talbuk",
@@ -9188,6 +9300,7 @@ NS.RegisterSpecies("talbuk", {
 -- === END: talbuk ===
 
 -- === ENTRY: earth_elemental ===
+-- generated: 77ecb45ab06e
 NS.RegisterSpecies("earth_elemental", {
     kind = "species",
     title = "Earth elemental",
@@ -9344,6 +9457,7 @@ NS.RegisterSpecies("earth_elemental", {
 -- === END: earth_elemental ===
 
 -- === ENTRY: voidwraith ===
+-- generated: f76e23db9c53
 NS.RegisterSpecies("voidwraith", {
     kind = "species",
     title = "Voidwraith",
@@ -9413,6 +9527,7 @@ NS.RegisterSpecies("voidwraith", {
 -- === END: voidwraith ===
 
 -- === ENTRY: darkhound ===
+-- generated: 6e647116767a
 NS.RegisterSpecies("darkhound", {
     kind = "species",
     title = "Darkhound",
@@ -9447,6 +9562,7 @@ NS.RegisterSpecies("darkhound", {
 -- === END: darkhound ===
 
 -- === ENTRY: air_elemental ===
+-- generated: bceddfd5a817
 NS.RegisterSpecies("air_elemental", {
     kind = "species",
     title = "Air elemental",
@@ -9572,6 +9688,7 @@ NS.RegisterSpecies("air_elemental", {
 -- === END: air_elemental ===
 
 -- === ENTRY: water_elemental ===
+-- generated: 6ba7fb9f4c24
 NS.RegisterSpecies("water_elemental", {
     kind = "species",
     title = "Water elemental",
@@ -9754,6 +9871,7 @@ NS.RegisterSpecies("water_elemental", {
 -- === END: water_elemental ===
 
 -- === ENTRY: windroc ===
+-- generated: efe4d3226026
 NS.RegisterSpecies("windroc", {
     kind = "species",
     title = "Windroc",
@@ -9776,6 +9894,7 @@ NS.RegisterSpecies("windroc", {
 -- === END: windroc ===
 
 -- === ENTRY: crocolisk ===
+-- generated: f3a224ba4049
 NS.RegisterSpecies("crocolisk", {
     kind = "species",
     title = "Crocolisk",
@@ -9810,6 +9929,7 @@ NS.RegisterSpecies("crocolisk", {
 -- === END: crocolisk ===
 
 -- === ENTRY: rat ===
+-- generated: 906522ecd5c2
 NS.RegisterSpecies("rat", {
     kind = "species",
     title = "Rat",
@@ -9848,6 +9968,7 @@ NS.RegisterSpecies("rat", {
 -- === END: rat ===
 
 -- === ENTRY: forsaken ===
+-- generated: f491cf0dfe45
 NS.RegisterSpecies("forsaken", {
     kind = "species",
     title = "Forsaken",
@@ -10198,6 +10319,7 @@ NS.RegisterSpecies("forsaken", {
 -- === END: forsaken ===
 
 -- === ENTRY: sand_elemental ===
+-- generated: e1cd3109fa9b
 NS.RegisterSpecies("sand_elemental", {
     kind = "species",
     title = "Sand elemental",
@@ -10231,6 +10353,7 @@ NS.RegisterSpecies("sand_elemental", {
 -- === END: sand_elemental ===
 
 -- === ENTRY: elemental_spirit ===
+-- generated: cb8984c74942
 NS.RegisterSpecies("elemental_spirit", {
     kind = "species",
     title = "Elemental spirit",
@@ -10305,6 +10428,7 @@ NS.RegisterSpecies("elemental_spirit", {
 -- === END: elemental_spirit ===
 
 -- === ENTRY: lost_one ===
+-- generated: eb373bfd0134
 NS.RegisterSpecies("lost_one", {
     kind = "species",
     title = "Lost One",
@@ -10470,6 +10594,7 @@ NS.RegisterSpecies("lost_one", {
 -- === END: lost_one ===
 
 -- === ENTRY: hawk ===
+-- generated: 87f44dc5139c
 NS.RegisterSpecies("hawk", {
     kind = "species",
     title = "Hawk",
@@ -10492,6 +10617,7 @@ NS.RegisterSpecies("hawk", {
 -- === END: hawk ===
 
 -- === ENTRY: blood_elf ===
+-- generated: b00416087498
 NS.RegisterSpecies("blood_elf", {
     kind = "species",
     title = "Blood elf",
@@ -11033,6 +11159,7 @@ NS.RegisterSpecies("blood_elf", {
 -- === END: blood_elf ===
 
 -- === ENTRY: hawkstrider ===
+-- generated: 7b580c9d2714
 NS.RegisterSpecies("hawkstrider", {
     kind = "species",
     title = "Hawkstrider",
@@ -11070,6 +11197,7 @@ NS.RegisterSpecies("hawkstrider", {
 -- === END: hawkstrider ===
 
 -- === ENTRY: arcane_golem ===
+-- generated: 0a831e0ffc7c
 NS.RegisterSpecies("arcane_golem", {
     kind = "species",
     title = "Arcane golem",
@@ -11140,6 +11268,7 @@ NS.RegisterSpecies("arcane_golem", {
 -- === END: arcane_golem ===
 
 -- === ENTRY: cat ===
+-- generated: fc66318ff161
 NS.RegisterSpecies("cat", {
     kind = "species",
     title = "Cat",
@@ -11165,6 +11294,7 @@ NS.RegisterSpecies("cat", {
 -- === END: cat ===
 
 -- === ENTRY: bombling ===
+-- generated: 01ea1b9ea491
 NS.RegisterSpecies("bombling", {
     kind = "species",
     title = "Bombling",
@@ -11201,6 +11331,7 @@ NS.RegisterSpecies("bombling", {
 -- === END: bombling ===
 
 -- === ENTRY: animated_object ===
+-- generated: beb9af0f7d05
 NS.RegisterSpecies("animated_object", {
     kind = "species",
     title = "Animated object",
@@ -11249,6 +11380,7 @@ NS.RegisterSpecies("animated_object", {
 -- === END: animated_object ===
 
 -- === ENTRY: void_lord ===
+-- generated: ccfaa3f7ce32
 NS.RegisterSpecies("void_lord", {
     kind = "species",
     title = "Void lord",
@@ -11283,6 +11415,7 @@ NS.RegisterSpecies("void_lord", {
 -- === END: void_lord ===
 
 -- === ENTRY: mace ===
+-- generated: cacf078581a1
 NS.RegisterSpecies("mace", {
     kind = "species",
     title = "Mace",
@@ -11337,6 +11470,7 @@ NS.RegisterSpecies("mace", {
 -- === END: mace ===
 
 -- === ENTRY: lasher ===
+-- generated: 90b5b3041899
 NS.RegisterSpecies("lasher", {
     kind = "species",
     title = "Lasher",
@@ -11374,6 +11508,7 @@ NS.RegisterSpecies("lasher", {
 -- === END: lasher ===
 
 -- === ENTRY: gnome ===
+-- generated: a0422d24fb37
 NS.RegisterSpecies("gnome", {
     kind = "species",
     title = "Gnome",
@@ -11672,6 +11807,7 @@ NS.RegisterSpecies("gnome", {
 -- === END: gnome ===
 
 -- === ENTRY: arcane_elemental ===
+-- generated: 2c2058663961
 NS.RegisterSpecies("arcane_elemental", {
     kind = "species",
     title = "Arcane elemental",
@@ -11717,6 +11853,7 @@ NS.RegisterSpecies("arcane_elemental", {
 -- === END: arcane_elemental ===
 
 -- === ENTRY: lich ===
+-- generated: ed29ea680bc5
 NS.RegisterSpecies("lich", {
     kind = "species",
     title = "Lich",
@@ -11790,6 +11927,7 @@ NS.RegisterSpecies("lich", {
 -- === END: lich ===
 
 -- === ENTRY: high_elf ===
+-- generated: 066b9e838d11
 NS.RegisterSpecies("high_elf", {
     kind = "species",
     title = "High elf",
@@ -12273,6 +12411,7 @@ NS.RegisterSpecies("high_elf", {
 -- === END: high_elf ===
 
 -- === ENTRY: mouse ===
+-- generated: 82538e34af29
 NS.RegisterSpecies("mouse", {
     kind = "species",
     title = "Mouse",
@@ -12291,6 +12430,7 @@ NS.RegisterSpecies("mouse", {
 -- === END: mouse ===
 
 -- === ENTRY: hydra ===
+-- generated: 06163802337c
 NS.RegisterSpecies("hydra", {
     kind = "species",
     title = "Hydra",
@@ -12352,6 +12492,7 @@ NS.RegisterSpecies("hydra", {
 -- === END: hydra ===
 
 -- === ENTRY: void_ethereal ===
+-- generated: bec29a71c282
 NS.RegisterSpecies("void_ethereal", {
     kind = "species",
     title = "Void ethereal",
@@ -12426,6 +12567,7 @@ NS.RegisterSpecies("void_ethereal", {
 -- === END: void_ethereal ===
 
 -- === ENTRY: cow ===
+-- generated: 5ec348049b39
 NS.RegisterSpecies("cow", {
     kind = "species",
     title = "Cow",
@@ -12447,6 +12589,7 @@ NS.RegisterSpecies("cow", {
 -- === END: cow ===
 
 -- === ENTRY: shade ===
+-- generated: e0ffb0a10dfb
 NS.RegisterSpecies("shade", {
     kind = "species",
     title = "Shade",
@@ -12481,6 +12624,7 @@ NS.RegisterSpecies("shade", {
 -- === END: shade ===
 
 -- === ENTRY: skeletal_horse ===
+-- generated: 4874443791a2
 NS.RegisterSpecies("skeletal_horse", {
     kind = "species",
     title = "Skeletal horse",
@@ -12518,6 +12662,7 @@ NS.RegisterSpecies("skeletal_horse", {
 -- === END: skeletal_horse ===
 
 -- === ENTRY: devilsaur ===
+-- generated: 3fdd6139a61c
 NS.RegisterSpecies("devilsaur", {
     kind = "species",
     title = "Devilsaur",
@@ -12552,6 +12697,7 @@ NS.RegisterSpecies("devilsaur", {
 -- === END: devilsaur ===
 
 -- === ENTRY: tentacle ===
+-- generated: 745450d60004
 NS.RegisterSpecies("tentacle", {
     kind = "species",
     title = "Tentacle",
@@ -12756,6 +12902,7 @@ NS.RegisterSpecies("tentacle", {
 -- === END: tentacle ===
 
 -- === ENTRY: crystal ===
+-- generated: 0d4a46bdae64
 NS.RegisterSpecies("crystal", {
     kind = "species",
     title = "Crystal",
@@ -12787,6 +12934,7 @@ NS.RegisterSpecies("crystal", {
 -- === END: crystal ===
 
 -- === ENTRY: night_elf ===
+-- generated: 2665e456778b
 NS.RegisterSpecies("night_elf", {
     kind = "species",
     title = "Night elf",
@@ -13531,6 +13679,7 @@ NS.RegisterSpecies("night_elf", {
 -- === END: night_elf ===
 
 -- === ENTRY: naga ===
+-- generated: ecc20b31a446
 NS.RegisterSpecies("naga", {
     kind = "species",
     title = "Naga",
@@ -13843,6 +13992,7 @@ NS.RegisterSpecies("naga", {
 -- === END: naga ===
 
 -- === ENTRY: land_mine ===
+-- generated: ed29a4480a38
 NS.RegisterSpecies("land_mine", {
     kind = "species",
     title = "Land mine",
@@ -13859,6 +14009,7 @@ NS.RegisterSpecies("land_mine", {
 -- === END: land_mine ===
 
 -- === ENTRY: furies ===
+-- generated: 4ed68e8bd351
 NS.RegisterSpecies("furies", {
     kind = "species",
     title = "Furies",
@@ -13982,6 +14133,7 @@ NS.RegisterSpecies("furies", {
 -- === END: furies ===
 
 -- === ENTRY: dragonhawk ===
+-- generated: bb9ae06de2bb
 NS.RegisterSpecies("dragonhawk", {
     kind = "species",
     title = "Dragonhawk",
@@ -14020,6 +14172,7 @@ NS.RegisterSpecies("dragonhawk", {
 -- === END: dragonhawk ===
 
 -- === ENTRY: dragon_whelp ===
+-- generated: d9405a62e413
 NS.RegisterSpecies("dragon_whelp", {
     kind = "species",
     title = "Dragon whelp",
@@ -14125,6 +14278,7 @@ NS.RegisterSpecies("dragon_whelp", {
 -- === END: dragon_whelp ===
 
 -- === ENTRY: diemetradon ===
+-- generated: 59f9b9847de9
 NS.RegisterSpecies("diemetradon", {
     kind = "species",
     title = "Diemetradon",
@@ -14157,6 +14311,7 @@ NS.RegisterSpecies("diemetradon", {
 -- === END: diemetradon ===
 
 -- === ENTRY: satyr ===
+-- generated: 6fe01897b614
 NS.RegisterSpecies("satyr", {
     kind = "species",
     title = "Satyr",
@@ -14334,6 +14489,7 @@ NS.RegisterSpecies("satyr", {
 -- === END: satyr ===
 
 -- === ENTRY: undead ===
+-- generated: 7d7dac5b2c75
 NS.RegisterSpecies("undead", {
     kind = "species",
     title = "Undead",
@@ -14449,6 +14605,7 @@ NS.RegisterSpecies("undead", {
 -- === END: undead ===
 
 -- === ENTRY: owl ===
+-- generated: fab6a896d5a0
 NS.RegisterSpecies("owl", {
     kind = "species",
     title = "Owl",
@@ -14496,6 +14653,7 @@ NS.RegisterSpecies("owl", {
 -- === END: owl ===
 
 -- === ENTRY: sheep ===
+-- generated: c0b104dd83a0
 NS.RegisterSpecies("sheep", {
     kind = "species",
     title = "Sheep",
@@ -14516,6 +14674,7 @@ NS.RegisterSpecies("sheep", {
 -- === END: sheep ===
 
 -- === ENTRY: chicken ===
+-- generated: 888e76729f23
 NS.RegisterSpecies("chicken", {
     kind = "species",
     title = "Chicken",
@@ -14537,6 +14696,7 @@ NS.RegisterSpecies("chicken", {
 -- === END: chicken ===
 
 -- === ENTRY: sabercat ===
+-- generated: ae1392e076c0
 NS.RegisterSpecies("sabercat", {
     kind = "species",
     title = "Sabercat",
@@ -14579,6 +14739,7 @@ NS.RegisterSpecies("sabercat", {
 -- === END: sabercat ===
 
 -- === ENTRY: bone_worm ===
+-- generated: f698e42952de
 NS.RegisterSpecies("bone_worm", {
     kind = "species",
     title = "Bone worm",
@@ -14611,6 +14772,7 @@ NS.RegisterSpecies("bone_worm", {
 -- === END: bone_worm ===
 
 -- === ENTRY: bone_golem ===
+-- generated: 886f446d4486
 NS.RegisterSpecies("bone_golem", {
     kind = "species",
     title = "Bone golem",
@@ -14687,6 +14849,7 @@ NS.RegisterSpecies("bone_golem", {
 -- === END: bone_golem ===
 
 -- === ENTRY: crystal_spider ===
+-- generated: b55e34cb2dff
 NS.RegisterSpecies("crystal_spider", {
     kind = "species",
     title = "Crystal spider",
@@ -14711,6 +14874,7 @@ NS.RegisterSpecies("crystal_spider", {
 -- === END: crystal_spider ===
 
 -- === ENTRY: zombie ===
+-- generated: ca92428fbba7
 NS.RegisterSpecies("zombie", {
     kind = "species",
     title = "Zombie",
@@ -14745,6 +14909,7 @@ NS.RegisterSpecies("zombie", {
 -- === END: zombie ===
 
 -- === ENTRY: crystal_elemental ===
+-- generated: 65cec0aef6fa
 NS.RegisterSpecies("crystal_elemental", {
     kind = "species",
     title = "Crystal elemental",
@@ -14764,6 +14929,7 @@ NS.RegisterSpecies("crystal_elemental", {
 -- === END: crystal_elemental ===
 
 -- === ENTRY: tallstrider ===
+-- generated: 5699db33559e
 NS.RegisterSpecies("tallstrider", {
     kind = "species",
     title = "Tallstrider",
@@ -14794,6 +14960,7 @@ NS.RegisterSpecies("tallstrider", {
 -- === END: tallstrider ===
 
 -- === ENTRY: category_web_cocoons ===
+-- generated: 9c3b4f78637f
 NS.RegisterSpecies("category_web_cocoons", {
     kind = "species",
     title = "Category:Web cocoons",
@@ -14811,6 +14978,7 @@ NS.RegisterSpecies("category_web_cocoons", {
 -- === END: category_web_cocoons ===
 
 -- === ENTRY: sand_gnome ===
+-- generated: fcfdf339d9e9
 NS.RegisterSpecies("sand_gnome", {
     kind = "species",
     title = "Sand gnome",
@@ -14837,6 +15005,7 @@ NS.RegisterSpecies("sand_gnome", {
 -- === END: sand_gnome ===
 
 -- === ENTRY: category_projections ===
+-- generated: ab8bc50e1e68
 NS.RegisterSpecies("category_projections", {
     kind = "species",
     title = "Category:Projections",
@@ -14854,6 +15023,7 @@ NS.RegisterSpecies("category_projections", {
 -- === END: category_projections ===
 
 -- === ENTRY: skunk ===
+-- generated: b6570caf6347
 NS.RegisterSpecies("skunk", {
     kind = "species",
     title = "Skunk",
@@ -14878,6 +15048,7 @@ NS.RegisterSpecies("skunk", {
 -- === END: skunk ===
 
 -- === ENTRY: eel ===
+-- generated: 12e2f3087461
 NS.RegisterSpecies("eel", {
     kind = "species",
     title = "Eel",
@@ -14916,6 +15087,7 @@ NS.RegisterSpecies("eel", {
 -- === END: eel ===
 
 -- === ENTRY: undead_dragon ===
+-- generated: 57d5a3a2de96
 NS.RegisterSpecies("undead_dragon", {
     kind = "species",
     title = "Undead dragon",
@@ -14983,6 +15155,7 @@ NS.RegisterSpecies("undead_dragon", {
 -- === END: undead_dragon ===
 
 -- === ENTRY: fungal_giant ===
+-- generated: 3fa2458c83f9
 NS.RegisterSpecies("fungal_giant", {
     kind = "species",
     title = "Fungal giant",
@@ -15029,6 +15202,7 @@ NS.RegisterSpecies("fungal_giant", {
 -- === END: fungal_giant ===
 
 -- === ENTRY: firefly ===
+-- generated: a9d8d1f7a9a7
 NS.RegisterSpecies("firefly", {
     kind = "species",
     title = "Firefly",
@@ -15061,6 +15235,7 @@ NS.RegisterSpecies("firefly", {
 -- === END: firefly ===
 
 -- === ENTRY: marsh_beast ===
+-- generated: 18cb3e5d1712
 NS.RegisterSpecies("marsh_beast", {
     kind = "species",
     title = "Marsh beast",
@@ -15080,6 +15255,7 @@ NS.RegisterSpecies("marsh_beast", {
 -- === END: marsh_beast ===
 
 -- === ENTRY: spore_walker ===
+-- generated: 7fc5ec5b2678
 NS.RegisterSpecies("spore_walker", {
     kind = "species",
     title = "Spore walker",
@@ -15132,6 +15308,7 @@ NS.RegisterSpecies("spore_walker", {
 -- === END: spore_walker ===
 
 -- === ENTRY: makrura ===
+-- generated: 233ef8ac4a24
 NS.RegisterSpecies("makrura", {
     kind = "species",
     title = "Makrura",
@@ -15299,6 +15476,7 @@ NS.RegisterSpecies("makrura", {
 -- === END: makrura ===
 
 -- === ENTRY: sporebat ===
+-- generated: f3d2b9bd559b
 NS.RegisterSpecies("sporebat", {
     kind = "species",
     title = "Sporebat",
@@ -15331,6 +15509,7 @@ NS.RegisterSpecies("sporebat", {
 -- === END: sporebat ===
 
 -- === ENTRY: sporeling ===
+-- generated: 662523bdac1d
 NS.RegisterSpecies("sporeling", {
     kind = "species",
     title = "Sporeling",
@@ -15410,6 +15589,7 @@ NS.RegisterSpecies("sporeling", {
 -- === END: sporeling ===
 
 -- === ENTRY: frenzy ===
+-- generated: 666c09f671c4
 NS.RegisterSpecies("frenzy", {
     kind = "species",
     title = "Frenzy",
@@ -15537,6 +15717,7 @@ NS.RegisterSpecies("frenzy", {
 -- === END: frenzy ===
 
 -- === ENTRY: forest_troll ===
+-- generated: c2bbe0cc822d
 NS.RegisterSpecies("forest_troll", {
     kind = "species",
     title = "Forest troll",
@@ -15935,6 +16116,7 @@ NS.RegisterSpecies("forest_troll", {
 -- === END: forest_troll ===
 
 -- === ENTRY: ghoul ===
+-- generated: 6e5fde7b8bdf
 NS.RegisterSpecies("ghoul", {
     kind = "species",
     title = "Ghoul",
@@ -15994,6 +16176,7 @@ NS.RegisterSpecies("ghoul", {
 -- === END: ghoul ===
 
 -- === ENTRY: murloc ===
+-- generated: 3e6178a7e840
 NS.RegisterSpecies("murloc", {
     kind = "species",
     title = "Murloc",
@@ -16209,6 +16392,7 @@ NS.RegisterSpecies("murloc", {
 -- === END: murloc ===
 
 -- === ENTRY: skeletal_mage ===
+-- generated: 05ebb82c018d
 NS.RegisterSpecies("skeletal_mage", {
     kind = "species",
     title = "Skeletal mage",
@@ -16230,6 +16414,7 @@ NS.RegisterSpecies("skeletal_mage", {
 -- === END: skeletal_mage ===
 
 -- === ENTRY: crypt_fiend ===
+-- generated: 1b9e87f03f16
 NS.RegisterSpecies("crypt_fiend", {
     kind = "species",
     title = "Crypt fiend",
@@ -16319,6 +16504,7 @@ NS.RegisterSpecies("crypt_fiend", {
 -- === END: crypt_fiend ===
 
 -- === ENTRY: crab ===
+-- generated: 5417cf16b1f1
 NS.RegisterSpecies("crab", {
     kind = "species",
     title = "Crab",
@@ -16352,6 +16538,7 @@ NS.RegisterSpecies("crab", {
 -- === END: crab ===
 
 -- === ENTRY: abomination ===
+-- generated: cfa1e8e243f2
 NS.RegisterSpecies("abomination", {
     kind = "species",
     title = "Abomination",
@@ -16415,6 +16602,7 @@ NS.RegisterSpecies("abomination", {
 -- === END: abomination ===
 
 -- === ENTRY: horse ===
+-- generated: de3619531e09
 NS.RegisterSpecies("horse", {
     kind = "species",
     title = "Horse",
@@ -16488,6 +16676,7 @@ NS.RegisterSpecies("horse", {
 -- === END: horse ===
 
 -- === ENTRY: mutated_abomination ===
+-- generated: 310a80cf3cd4
 NS.RegisterSpecies("mutated_abomination", {
     kind = "species",
     title = "Mutated abomination",
@@ -16517,6 +16706,7 @@ NS.RegisterSpecies("mutated_abomination", {
 -- === END: mutated_abomination ===
 
 -- === ENTRY: skeletal_warrior ===
+-- generated: 04e5ccd20457
 NS.RegisterSpecies("skeletal_warrior", {
     kind = "species",
     title = "Skeletal warrior",
@@ -16544,6 +16734,7 @@ NS.RegisterSpecies("skeletal_warrior", {
 -- === END: skeletal_warrior ===
 
 -- === ENTRY: sha ===
+-- generated: 8e4083ce37f7
 NS.RegisterSpecies("sha", {
     kind = "species",
     title = "Sha",
@@ -16597,6 +16788,7 @@ NS.RegisterSpecies("sha", {
 -- === END: sha ===
 
 -- === ENTRY: training_dummy ===
+-- generated: fbdd7b1b381a
 NS.RegisterSpecies("training_dummy", {
     kind = "species",
     title = "Training Dummy",
@@ -16659,6 +16851,7 @@ NS.RegisterSpecies("training_dummy", {
 -- === END: training_dummy ===
 
 -- === ENTRY: house_cat ===
+-- generated: 085487af4737
 NS.RegisterSpecies("house_cat", {
     kind = "species",
     title = "House cat",
@@ -16677,6 +16870,7 @@ NS.RegisterSpecies("house_cat", {
 -- === END: house_cat ===
 
 -- === ENTRY: demonic_tyrant ===
+-- generated: d73eb9a4be52
 NS.RegisterSpecies("demonic_tyrant", {
     kind = "species",
     title = "Demonic tyrant",
@@ -16702,6 +16896,7 @@ NS.RegisterSpecies("demonic_tyrant", {
 -- === END: demonic_tyrant ===
 
 -- === ENTRY: inquisitor ===
+-- generated: 3509e522a6ce
 NS.RegisterSpecies("inquisitor", {
     kind = "species",
     title = "Inquisitor",
@@ -16731,6 +16926,7 @@ NS.RegisterSpecies("inquisitor", {
 -- === END: inquisitor ===
 
 -- === ENTRY: qiraji ===
+-- generated: 40ac3fa5f300
 NS.RegisterSpecies("qiraji", {
     kind = "species",
     title = "Qiraji",
@@ -16883,6 +17079,7 @@ NS.RegisterSpecies("qiraji", {
 -- === END: qiraji ===
 
 -- === ENTRY: doommaiden ===
+-- generated: 009e84bd6931
 NS.RegisterSpecies("doommaiden", {
     kind = "species",
     title = "Doommaiden",
@@ -16904,6 +17101,7 @@ NS.RegisterSpecies("doommaiden", {
 -- === END: doommaiden ===
 
 -- === ENTRY: urzul ===
+-- generated: ca5b0fb6e7a9
 NS.RegisterSpecies("urzul", {
     kind = "species",
     title = "Ur'zul",
@@ -16925,6 +17123,7 @@ NS.RegisterSpecies("urzul", {
 -- === END: urzul ===
 
 -- === ENTRY: flamewaker ===
+-- generated: 12c3c9f6b818
 NS.RegisterSpecies("flamewaker", {
     kind = "species",
     title = "Flamewaker",
@@ -16955,6 +17154,7 @@ NS.RegisterSpecies("flamewaker", {
 -- === END: flamewaker ===
 
 -- === ENTRY: varies ===
+-- generated: af5103a8cbc7
 NS.RegisterSpecies("varies", {
     kind = "species",
     title = "Varies",
@@ -16975,6 +17175,7 @@ NS.RegisterSpecies("varies", {
 -- === END: varies ===
 
 -- === ENTRY: warglaive ===
+-- generated: 3ee8f7630ad5
 NS.RegisterSpecies("warglaive", {
     kind = "species",
     title = "Warglaive",
@@ -16993,6 +17194,7 @@ NS.RegisterSpecies("warglaive", {
 -- === END: warglaive ===
 
 -- === ENTRY: spirit_wolf ===
+-- generated: 0d4bda1a34fe
 NS.RegisterSpecies("spirit_wolf", {
     kind = "species",
     title = "Spirit wolf",
@@ -17029,6 +17231,7 @@ NS.RegisterSpecies("spirit_wolf", {
 -- === END: spirit_wolf ===
 
 -- === ENTRY: dragon_turtle ===
+-- generated: b7ba7ae04dc7
 NS.RegisterSpecies("dragon_turtle", {
     kind = "species",
     title = "Dragon turtle",
@@ -17065,6 +17268,7 @@ NS.RegisterSpecies("dragon_turtle", {
 -- === END: dragon_turtle ===
 
 -- === ENTRY: dire_orc ===
+-- generated: 0b882ec48145
 NS.RegisterSpecies("dire_orc", {
     kind = "species",
     title = "Dire orc",
@@ -17148,6 +17352,7 @@ NS.RegisterSpecies("dire_orc", {
 -- === END: dire_orc ===
 
 -- === ENTRY: naga_lord ===
+-- generated: b7b27bfea211
 NS.RegisterSpecies("naga_lord", {
     kind = "species",
     title = "Naga lord",
@@ -17168,6 +17373,7 @@ NS.RegisterSpecies("naga_lord", {
 -- === END: naga_lord ===
 
 -- === ENTRY: ancient_of_the_arcane ===
+-- generated: 8aeb3df548b4
 NS.RegisterSpecies("ancient_of_the_arcane", {
     kind = "species",
     title = "Ancient of the Arcane",
@@ -17188,6 +17394,7 @@ NS.RegisterSpecies("ancient_of_the_arcane", {
 -- === END: ancient_of_the_arcane ===
 
 -- === ENTRY: flying_tome ===
+-- generated: a63cce697914
 NS.RegisterSpecies("flying_tome", {
     kind = "species",
     title = "Flying tome",
@@ -17208,6 +17415,7 @@ NS.RegisterSpecies("flying_tome", {
 -- === END: flying_tome ===
 
 -- === ENTRY: jungle_troll ===
+-- generated: ba5056769371
 NS.RegisterSpecies("jungle_troll", {
     kind = "species",
     title = "Jungle troll",
@@ -17296,6 +17504,7 @@ NS.RegisterSpecies("jungle_troll", {
 -- === END: jungle_troll ===
 
 -- === ENTRY: bat ===
+-- generated: 0b9a4def5d0f
 NS.RegisterSpecies("bat", {
     kind = "species",
     title = "Bat",
@@ -17334,6 +17543,7 @@ NS.RegisterSpecies("bat", {
 -- === END: bat ===
 
 -- === ENTRY: homunculus ===
+-- generated: b5e3b6704d6e
 NS.RegisterSpecies("homunculus", {
     kind = "species",
     title = "Homunculus",
@@ -17370,6 +17580,7 @@ NS.RegisterSpecies("homunculus", {
 -- === END: homunculus ===
 
 -- === ENTRY: titanic_watcher ===
+-- generated: 55c117a1e04c
 NS.RegisterSpecies("titanic_watcher", {
     kind = "species",
     title = "Titanic watcher",
@@ -17543,6 +17754,7 @@ NS.RegisterSpecies("titanic_watcher", {
 -- === END: titanic_watcher ===
 
 -- === ENTRY: tigon ===
+-- generated: 1877a0ff3312
 NS.RegisterSpecies("tigon", {
     kind = "species",
     title = "Tigon",
@@ -17563,6 +17775,7 @@ NS.RegisterSpecies("tigon", {
 -- === END: tigon ===
 
 -- === ENTRY: harvest_golem ===
+-- generated: fb04c681deeb
 NS.RegisterSpecies("harvest_golem", {
     kind = "species",
     title = "Harvest golem",
@@ -17638,6 +17851,7 @@ NS.RegisterSpecies("harvest_golem", {
 -- === END: harvest_golem ===
 
 -- === ENTRY: daemon ===
+-- generated: 5962be2a86f1
 NS.RegisterSpecies("daemon", {
     kind = "species",
     title = "Daemon",
@@ -17681,6 +17895,7 @@ NS.RegisterSpecies("daemon", {
 -- === END: daemon ===
 
 -- === ENTRY: mechanical ===
+-- generated: 46f317e44078
 NS.RegisterSpecies("mechanical", {
     kind = "species",
     title = "Mechanical",
@@ -17788,6 +18003,7 @@ NS.RegisterSpecies("mechanical", {
 -- === END: mechanical ===
 
 -- === ENTRY: banshee ===
+-- generated: 770b9a2991aa
 NS.RegisterSpecies("banshee", {
     kind = "species",
     title = "Banshee",
@@ -17843,6 +18059,7 @@ NS.RegisterSpecies("banshee", {
 -- === END: banshee ===
 
 -- === ENTRY: construct ===
+-- generated: 178d95c2ae03
 NS.RegisterSpecies("construct", {
     kind = "species",
     title = "Construct",
@@ -17863,6 +18080,7 @@ NS.RegisterSpecies("construct", {
 -- === END: construct ===
 
 -- === ENTRY: domanaar ===
+-- generated: bdd51d7aa04b
 NS.RegisterSpecies("domanaar", {
     kind = "species",
     title = "Domanaar",
@@ -17900,6 +18118,7 @@ NS.RegisterSpecies("domanaar", {
 -- === END: domanaar ===
 
 -- === ENTRY: siphoid ===
+-- generated: d586894436cf
 NS.RegisterSpecies("siphoid", {
     kind = "species",
     title = "Siphoid",
@@ -17918,6 +18137,7 @@ NS.RegisterSpecies("siphoid", {
 -- === END: siphoid ===
 
 -- === ENTRY: void_revenant ===
+-- generated: 7cd6eabe00cf
 NS.RegisterSpecies("void_revenant", {
     kind = "species",
     title = "Void revenant",
@@ -17936,6 +18156,7 @@ NS.RegisterSpecies("void_revenant", {
 -- === END: void_revenant ===
 
 -- === ENTRY: fel_crystal ===
+-- generated: a0d10f04dc1e
 NS.RegisterSpecies("fel_crystal", {
     kind = "species",
     title = "Fel crystal",
@@ -17958,6 +18179,7 @@ NS.RegisterSpecies("fel_crystal", {
 -- === END: fel_crystal ===
 
 -- === ENTRY: phoenix ===
+-- generated: 6c7b232b471e
 NS.RegisterSpecies("phoenix", {
     kind = "species",
     title = "Phoenix",
@@ -17997,6 +18219,7 @@ NS.RegisterSpecies("phoenix", {
 -- === END: phoenix ===
 
 -- === ENTRY: mechanical_sheep ===
+-- generated: 8194dd624871
 NS.RegisterSpecies("mechanical_sheep", {
     kind = "species",
     title = "Mechanical sheep",
@@ -18014,6 +18237,7 @@ NS.RegisterSpecies("mechanical_sheep", {
 -- === END: mechanical_sheep ===
 
 -- === ENTRY: roach ===
+-- generated: b47ecacd86bf
 NS.RegisterSpecies("roach", {
     kind = "species",
     title = "Roach",
@@ -18065,6 +18289,7 @@ NS.RegisterSpecies("roach", {
 -- === END: roach ===
 
 -- === ENTRY: arcane_titan ===
+-- generated: 0a563574f96e
 NS.RegisterSpecies("arcane_titan", {
     kind = "species",
     title = "Arcane titan",
@@ -18084,6 +18309,7 @@ NS.RegisterSpecies("arcane_titan", {
 -- === END: arcane_titan ===
 
 -- === ENTRY: bog_beast ===
+-- generated: d7ab734600a5
 NS.RegisterSpecies("bog_beast", {
     kind = "species",
     title = "Bog beast",
@@ -18141,6 +18367,7 @@ NS.RegisterSpecies("bog_beast", {
 -- === END: bog_beast ===
 
 -- === ENTRY: demon ===
+-- generated: cb45c89f7b78
 NS.RegisterSpecies("demon", {
     kind = "species",
     title = "Demon",
@@ -18279,6 +18506,7 @@ NS.RegisterSpecies("demon", {
 -- === END: demon ===
 
 -- === ENTRY: sea_giant ===
+-- generated: aeae953afa71
 NS.RegisterSpecies("sea_giant", {
     kind = "species",
     title = "Sea giant",
@@ -18431,6 +18659,7 @@ NS.RegisterSpecies("sea_giant", {
 -- === END: sea_giant ===
 
 -- === ENTRY: leper_gnome ===
+-- generated: 151f3923d0f4
 NS.RegisterSpecies("leper_gnome", {
     kind = "species",
     title = "Leper gnome",
@@ -18531,6 +18760,7 @@ NS.RegisterSpecies("leper_gnome", {
 -- === END: leper_gnome ===
 
 -- === ENTRY: fungus ===
+-- generated: e4eb3aba9bad
 NS.RegisterSpecies("fungus", {
     kind = "species",
     title = "Fungus",

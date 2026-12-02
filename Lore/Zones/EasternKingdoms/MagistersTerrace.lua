@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 231861 ===
+-- generated: cf5abfbcfcb0
 NS.RegisterNamedMob(231861, {
     name = "Arcanotron Custos",
     subtitle = "Construct",
@@ -138,6 +139,7 @@ NS.RegisterNamedMob(231861, {
 -- === END: 231861 ===
 
 -- === ENTRY: 231863 ===
+-- generated: 083dd0327cf0
 NS.RegisterNamedMob(231863, {
     name = "Seranel Sunlash",
     subtitle = "Blood elf · Spellbreakers, Magisters",
@@ -279,6 +281,7 @@ NS.RegisterNamedMob(231863, {
 -- === END: 231863 ===
 
 -- === ENTRY: 231865 ===
+-- generated: ad041e78edd3
 NS.RegisterNamedMob(231865, {
     name = "Degentrius",
     subtitle = "Domanaar",
@@ -432,6 +435,7 @@ NS.RegisterNamedMob(231865, {
 -- === END: 231865 ===
 
 -- === ENTRY: 231864 ===
+-- generated: 8f8f9d51cc72
 NS.RegisterNamedMob(231864, {
     name = "Gemellus",
     subtitle = "Siphoid",
@@ -540,6 +544,7 @@ NS.RegisterNamedMob(231864, {
 -- === END: 231864 ===
 
 -- === ENTRY: 232369 ===
+-- generated: ad4ddf2cf087
 NS.RegisterNamedMob(232369, {
     name = "Arcane Magister",
     subtitle = "Blood elf · Magisters",
@@ -576,6 +581,7 @@ NS.RegisterNamedMob(232369, {
 -- === END: 232369 ===
 
 -- === ENTRY: 257476 ===
+-- generated: f675f1a9d830
 NS.RegisterNamedMob(257476, {
     name = "Arcane Sentry (Magisters' Terrace)",
     subtitle = "Arcane golem",
@@ -623,6 +629,7 @@ NS.RegisterNamedMob(257476, {
 -- === END: 257476 ===
 
 -- === ENTRY: 234486 ===
+-- generated: e1ac8b9e1690
 NS.RegisterNamedMob(234486, {
     name = "Lightward Healer",
     subtitle = "Blood elf",
@@ -658,6 +665,7 @@ NS.RegisterNamedMob(234486, {
 -- === END: 234486 ===
 
 -- === ENTRY: 251917 ===
+-- generated: 7bb8824ab64f
 NS.RegisterNamedMob(251917, {
     name = "Animated Codex",
     subtitle = "Flying tome",
@@ -686,6 +694,7 @@ NS.RegisterNamedMob(251917, {
 -- === END: 251917 ===
 
 -- === ENTRY: 259387 ===
+-- generated: 91ceffeca13d
 NS.RegisterNamedMob(259387, {
     name = "Spellwoven Familiar",
     subtitle = "Arcane elemental",
@@ -717,6 +726,7 @@ NS.RegisterNamedMob(259387, {
 -- === END: 259387 ===
 
 -- === ENTRY: 241325 ===
+-- generated: 93806576b936
 NS.RegisterNamedMob(241325, {
     name = "Sunblade Enforcer",
     subtitle = "Blood elf · Sunblade",
@@ -755,6 +765,7 @@ NS.RegisterNamedMob(241325, {
 -- === END: 241325 ===
 
 -- === ENTRY: 257161 ===
+-- generated: c21b7306135a
 NS.RegisterNamedMob(257161, {
     name = "Blazing Pyromancer",
     subtitle = "Blood elf",
@@ -801,6 +812,7 @@ NS.RegisterNamedMob(257161, {
 -- === END: 257161 ===
 
 -- === ENTRY: 241444 ===
+-- generated: f8acdbc6c4dc
 NS.RegisterNamedMob(241444, {
     name = "Runed Spellbreaker",
     subtitle = "Blood elf · Spellbreakers, Quel'Thalas",
@@ -839,6 +851,7 @@ NS.RegisterNamedMob(241444, {
 -- === END: 241444 ===
 
 -- === ENTRY: 234065 ===
+-- generated: be5da6de8dee
 NS.RegisterNamedMob(234065, {
     name = "Hollowsoul Shredder",
     subtitle = "Voidwraith",
@@ -867,6 +880,7 @@ NS.RegisterNamedMob(234065, {
 -- === END: 234065 ===
 
 -- === ENTRY: 234064 ===
+-- generated: ce8624511940
 NS.RegisterNamedMob(234064, {
     name = "Dreadful Voidwalker",
     subtitle = "Voidwalker",
@@ -894,6 +908,7 @@ NS.RegisterNamedMob(234064, {
 -- === END: 234064 ===
 
 -- === ENTRY: 249086 ===
+-- generated: 93b3401f130b
 NS.RegisterNamedMob(249086, {
     name = "Void Terror (Magisters' Terrace)",
     subtitle = "Void revenant",
@@ -930,6 +945,7 @@ NS.RegisterNamedMob(249086, {
 -- === END: 249086 ===
 
 -- === ENTRY: 234068 ===
+-- generated: e8d438d71e10
 NS.RegisterNamedMob(234068, {
     name = "Shadowrift Voidcaller",
     subtitle = "Voidcaller",
@@ -966,6 +982,7 @@ NS.RegisterNamedMob(234068, {
 -- === END: 234068 ===
 
 -- === ENTRY: 234066 ===
+-- generated: b28dbb92b099
 NS.RegisterNamedMob(234066, {
     name = "Devouring Tyrant",
     subtitle = "Voidwalker",

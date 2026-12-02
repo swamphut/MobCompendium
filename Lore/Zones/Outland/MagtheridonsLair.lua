@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18829 ===
+-- generated: 53dc4ac7fb02
 NS.RegisterNamedMob(18829, {
     name = "Hellfire Warder",
     subtitle = "Orc · Fel Horde",
@@ -73,6 +74,7 @@ NS.RegisterNamedMob(18829, {
 -- === END: 18829 ===
 
 -- === ENTRY: 17257 ===
+-- generated: ed5c0cdc1bbc
 NS.RegisterNamedMob(17257, {
     name = "Magtheridon (tactics)",
     subtitle = "Annihilan · Burning Legion",
@@ -276,6 +278,7 @@ NS.RegisterNamedMob(17257, {
 -- === END: 17257 ===
 
 -- === ENTRY: 17256 ===
+-- generated: c87b1f8b395d
 NS.RegisterNamedMob(17256, {
     name = "Hellfire Channeler",
     subtitle = "Orc · Illidari, Fel Horde",
@@ -327,6 +330,7 @@ NS.RegisterNamedMob(17256, {
 -- === END: 17256 ===
 
 -- === ENTRY: 17454 ===
+-- generated: 703904c1d1c4
 NS.RegisterNamedMob(17454, {
     name = "Burning Abyssal",
     subtitle = "Abyssal",

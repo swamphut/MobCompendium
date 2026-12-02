@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 15656 ===
+-- generated: 34f47682c54b
 NS.RegisterNamedMob(15656, {
     name = "Angershade",
     subtitle = "Shade · Scourge",
@@ -34,6 +35,7 @@ NS.RegisterNamedMob(15656, {
 -- === END: 15656 ===
 
 -- === ENTRY: 16294 ===
+-- generated: 7c4f5717350d
 NS.RegisterNamedMob(16294, {
     name = "Aldaron the Reckless",
     subtitle = "Wretched",
@@ -67,6 +69,7 @@ NS.RegisterNamedMob(16294, {
 -- === END: 16294 ===
 
 -- === ENTRY: 15636 ===
+-- generated: 42aaa71f6c8d
 NS.RegisterNamedMob(15636, {
     name = "Eversong Green Keeper",
     subtitle = "Treant",
@@ -99,6 +102,7 @@ NS.RegisterNamedMob(15636, {
 -- === END: 15636 ===
 
 -- === ENTRY: 15965 ===
+-- generated: 0460227c0009
 NS.RegisterNamedMob(15965, {
     name = "Duskwither Apprentice",
     subtitle = "Wretched",
@@ -128,6 +132,7 @@ NS.RegisterNamedMob(15965, {
 -- === END: 15965 ===
 
 -- === ENTRY: 15635 ===
+-- generated: aefe0b600d41
 NS.RegisterNamedMob(15635, {
     name = "Eversong Tender",
     subtitle = "Treant",
@@ -155,6 +160,7 @@ NS.RegisterNamedMob(15635, {
 -- === END: 15635 ===
 
 -- === ENTRY: 15294 ===
+-- generated: 95b41742d191
 NS.RegisterNamedMob(15294, {
     name = "Feral Tender",
     subtitle = "Treant",
@@ -197,6 +203,7 @@ NS.RegisterNamedMob(15294, {
 -- === END: 15294 ===
 
 -- === ENTRY: 15641 ===
+-- generated: b43959152b99
 NS.RegisterNamedMob(15641, {
     name = "Amani Axe Thrower",
     subtitle = "Forest troll · Amani tribe",
@@ -231,6 +238,7 @@ NS.RegisterNamedMob(15641, {
 -- === END: 15641 ===
 
 -- === ENTRY: 15273 ===
+-- generated: 14a5f5f8e814
 NS.RegisterNamedMob(15273, {
     name = "Arcane Wraith",
     subtitle = "Arcane wraith",
@@ -276,6 +284,7 @@ NS.RegisterNamedMob(15273, {
 -- === END: 15273 ===
 
 -- === ENTRY: 15642 ===
+-- generated: 64ea1ad6d940
 NS.RegisterNamedMob(15642, {
     name = "Amani Shadowpriest",
     subtitle = "Forest troll · Amani tribe",
@@ -306,6 +315,7 @@ NS.RegisterNamedMob(15642, {
 -- === END: 15642 ===
 
 -- === ENTRY: 15638 ===
+-- generated: fdae9ee58bca
 NS.RegisterNamedMob(15638, {
     name = "Arcane Patroller",
     subtitle = "Arcane guardian",
@@ -348,6 +358,7 @@ NS.RegisterNamedMob(15638, {
 -- === END: 15638 ===
 
 -- === ENTRY: 16854 ===
+-- generated: ba09a4715eaf
 NS.RegisterNamedMob(16854, {
     name = "Eldinarcus",
     subtitle = "Arcane elemental",
@@ -369,6 +380,7 @@ NS.RegisterNamedMob(16854, {
 -- === END: 16854 ===
 
 -- === ENTRY: 15657 ===
+-- generated: 94d10809c65e
 NS.RegisterNamedMob(15657, {
     name = "Darkwraith",
     subtitle = "Shade · Scourge",
@@ -403,6 +415,7 @@ NS.RegisterNamedMob(15657, {
 -- === END: 15657 ===
 
 -- === ENTRY: 15652 ===
+-- generated: 65a113ad15f0
 NS.RegisterNamedMob(15652, {
     name = "Elder Springpaw",
     subtitle = "Lynx",
@@ -430,6 +443,7 @@ NS.RegisterNamedMob(15652, {
 -- === END: 15652 ===
 
 -- === ENTRY: 17086 ===
+-- generated: c2d36c3ec31d
 NS.RegisterNamedMob(17086, {
     name = "Enraged Wraith",
     subtitle = "Shade",
@@ -459,6 +473,7 @@ NS.RegisterNamedMob(17086, {
 -- === END: 17086 ===
 
 -- === ENTRY: 15967 ===
+-- generated: 0fdea595aa56
 NS.RegisterNamedMob(15967, {
     name = "Ether Fiend",
     subtitle = "Arcane wraith",
@@ -491,6 +506,7 @@ NS.RegisterNamedMob(15967, {
 -- === END: 15967 ===
 
 -- === ENTRY: 15650 ===
+-- generated: b3d8f90d3b89
 NS.RegisterNamedMob(15650, {
     name = "Crazed Dragonhawk",
     subtitle = "Dragonhawk",
@@ -522,6 +538,7 @@ NS.RegisterNamedMob(15650, {
 -- === END: 15650 ===
 
 -- === ENTRY: 15367 ===
+-- generated: 269069d6c1ec
 NS.RegisterNamedMob(15367, {
     name = "Felendren the Banished",
     subtitle = "Wretched",
@@ -568,6 +585,7 @@ NS.RegisterNamedMob(15367, {
 -- === END: 15367 ===
 
 -- === ENTRY: 15649 ===
+-- generated: 73980542ebb4
 NS.RegisterNamedMob(15649, {
     name = "Feral Dragonhawk Hatchling",
     subtitle = "Dragonhawk",
@@ -594,6 +612,7 @@ NS.RegisterNamedMob(15649, {
 -- === END: 15649 ===
 
 -- === ENTRY: 15655 ===
+-- generated: aae2b03480f8
 NS.RegisterNamedMob(15655, {
     name = "Rotlimb Cannibal",
     subtitle = "Ghoul · Scourge",
@@ -616,6 +635,7 @@ NS.RegisterNamedMob(15655, {
 -- === END: 15655 ===
 
 -- === ENTRY: 15668 ===
+-- generated: 6ca7509ef976
 NS.RegisterNamedMob(15668, {
     name = "Grimscale Murloc",
     subtitle = "Murloc · Grimscale tribe",
@@ -657,6 +677,7 @@ NS.RegisterNamedMob(15668, {
 -- === END: 15668 ===
 
 -- === ENTRY: 15950 ===
+-- generated: cd2f5dced11b
 NS.RegisterNamedMob(15950, {
     name = "Grimscale Seer",
     subtitle = "Murloc · Grimscale tribe",
@@ -700,6 +721,7 @@ NS.RegisterNamedMob(15950, {
 -- === END: 15950 ===
 
 -- === ENTRY: 15958 ===
+-- generated: 7bb37bd0024a
 NS.RegisterNamedMob(15958, {
     name = "Gharsul the Remorseless",
     subtitle = "Skeletal mage",
@@ -725,6 +747,7 @@ NS.RegisterNamedMob(15958, {
 -- === END: 15958 ===
 
 -- === ENTRY: 15937 ===
+-- generated: 7549afa468d1
 NS.RegisterNamedMob(15937, {
     name = "Mmmrrrggglll",
     subtitle = "Murloc · Grimscale tribe",
@@ -780,6 +803,7 @@ NS.RegisterNamedMob(15937, {
 -- === END: 15937 ===
 
 -- === ENTRY: 15654 ===
+-- generated: 3b401c3e00a6
 NS.RegisterNamedMob(15654, {
     name = "Plaguebone Pillager",
     subtitle = "Skeleton · Scourge",
@@ -814,6 +838,7 @@ NS.RegisterNamedMob(15654, {
 -- === END: 15654 ===
 
 -- === ENTRY: 33710 ===
+-- generated: 09eea7f35b40
 NS.RegisterNamedMob(33710, {
     name = "Lake Snapper",
     subtitle = "Turtle",
@@ -833,6 +858,7 @@ NS.RegisterNamedMob(33710, {
 -- === END: 33710 ===
 
 -- === ENTRY: 15408 ===
+-- generated: 05750e0b255c
 NS.RegisterNamedMob(15408, {
     name = "Spearcrafter Otembe",
     subtitle = "Forest troll · Amani tribe",
@@ -869,6 +895,7 @@ NS.RegisterNamedMob(15408, {
 -- === END: 15408 ===
 
 -- === ENTRY: 15648 ===
+-- generated: 3f7de28e2b94
 NS.RegisterNamedMob(15648, {
     name = "Manawraith",
     subtitle = "Arcane elemental",
@@ -919,6 +946,7 @@ NS.RegisterNamedMob(15648, {
 -- === END: 15648 ===
 
 -- === ENTRY: 145660 ===
+-- generated: 8cde0769a984
 NS.RegisterNamedMob(145660, {
     name = "Nerubis Invader",
     subtitle = "Crypt fiend · Nerubis",
@@ -954,6 +982,7 @@ NS.RegisterNamedMob(145660, {
 -- === END: 145660 ===
 
 -- === ENTRY: 15966 ===
+-- generated: da3dca02c4ae
 NS.RegisterNamedMob(15966, {
     name = "Mana Serpent",
     subtitle = "Mana wyrm",
@@ -987,6 +1016,7 @@ NS.RegisterNamedMob(15966, {
 -- === END: 15966 ===
 
 -- === ENTRY: 33712 ===
+-- generated: 3df622b16e96
 NS.RegisterNamedMob(33712, {
     name = "Golden Crawler",
     subtitle = "Crab",
@@ -1005,6 +1035,7 @@ NS.RegisterNamedMob(33712, {
 -- === END: 33712 ===
 
 -- === ENTRY: 145120 ===
+-- generated: aa829813cb9f
 NS.RegisterNamedMob(145120, {
     name = "Risen Abomination",
     subtitle = "Abomination · Scourge",
@@ -1047,6 +1078,7 @@ NS.RegisterNamedMob(145120, {
 -- === END: 145120 ===
 
 -- === ENTRY: 144983 ===
+-- generated: cc5b541da241
 NS.RegisterNamedMob(144983, {
     name = "Risen Attacker",
     subtitle = "Ghoul · Scourge",
@@ -1071,6 +1103,7 @@ NS.RegisterNamedMob(144983, {
 -- === END: 144983 ===
 
 -- === ENTRY: 15409 ===
+-- generated: 98a1a702e9d5
 NS.RegisterNamedMob(15409, {
     name = "Old Whitebark",
     subtitle = "Treant",
@@ -1108,6 +1141,7 @@ NS.RegisterNamedMob(15409, {
 -- === END: 15409 ===
 
 -- === ENTRY: 15670 ===
+-- generated: 17f931a079c1
 NS.RegisterNamedMob(15670, {
     name = "Grimscale Forager",
     subtitle = "Murloc · Grimscale tribe",
@@ -1151,6 +1185,7 @@ NS.RegisterNamedMob(15670, {
 -- === END: 15670 ===
 
 -- === ENTRY: 15647 ===
+-- generated: 1baf5c4cdb92
 NS.RegisterNamedMob(15647, {
     name = "Mana Stalker",
     subtitle = "Arcane wraith",
@@ -1185,6 +1220,7 @@ NS.RegisterNamedMob(15647, {
 -- === END: 15647 ===
 
 -- === ENTRY: 15645 ===
+-- generated: 96dc4828c748
 NS.RegisterNamedMob(15645, {
     name = "Wretched Thug",
     subtitle = "Wretched",
@@ -1222,6 +1258,7 @@ NS.RegisterNamedMob(15645, {
 -- === END: 15645 ===
 
 -- === ENTRY: ruby_sapling ===
+-- generated: b9a214219510
 NS.RegisterNamedMob("ruby_sapling", {
     name = "Ruby Sapling",
     subtitle = "Treant",
@@ -1244,6 +1281,7 @@ NS.RegisterNamedMob("ruby_sapling", {
 -- === END: ruby_sapling ===
 
 -- === ENTRY: 15298 ===
+-- generated: 98bb033b15d5
 NS.RegisterNamedMob(15298, {
     name = "Tainted Arcane Wraith",
     subtitle = "Arcane wraith",
@@ -1292,6 +1330,7 @@ NS.RegisterNamedMob(15298, {
 -- === END: 15298 ===
 
 -- === ENTRY: 15949 ===
+-- generated: 41802eb7d185
 NS.RegisterNamedMob(15949, {
     name = "Thaelis the Hungerer",
     subtitle = "Wretched",
@@ -1317,6 +1356,7 @@ NS.RegisterNamedMob(15949, {
 -- === END: 15949 ===
 
 -- === ENTRY: 19456 ===
+-- generated: e35c3ce13fce
 NS.RegisterNamedMob(19456, {
     name = "Whitebark's Spirit",
     subtitle = "Treant",
@@ -1356,6 +1396,7 @@ NS.RegisterNamedMob(19456, {
 -- === END: 19456 ===
 
 -- === ENTRY: springpaw_lynx ===
+-- generated: 14d0845d1d82
 NS.RegisterNamedMob("springpaw_lynx", {
     name = "Springpaw Lynx",
     subtitle = "Lynx",
@@ -1381,6 +1422,7 @@ NS.RegisterNamedMob("springpaw_lynx", {
 -- === END: springpaw_lynx ===
 
 -- === ENTRY: 15658 ===
+-- generated: 4de2edea85fd
 NS.RegisterNamedMob(15658, {
     name = "Rotlimb Marauder",
     subtitle = "Ghoul · Scourge",
@@ -1415,6 +1457,7 @@ NS.RegisterNamedMob(15658, {
 -- === END: 15658 ===
 
 -- === ENTRY: 15407 ===
+-- generated: 5fbb2741065a
 NS.RegisterNamedMob(15407, {
     name = "Chieftain Zul'Marosh",
     subtitle = "Forest troll · Amani tribe",
@@ -1460,6 +1503,7 @@ NS.RegisterNamedMob(15407, {
 -- === END: 15407 ===
 
 -- === ENTRY: 16855 ===
+-- generated: 519a1bf9c956
 NS.RegisterNamedMob(16855, {
     name = "Tregla",
     subtitle = "Forest troll · Amani tribe",
@@ -1482,6 +1526,7 @@ NS.RegisterNamedMob(16855, {
 -- === END: 16855 ===
 
 -- === ENTRY: 15644 ===
+-- generated: 48bcf6d0db9a
 NS.RegisterNamedMob(15644, {
     name = "Wretched Urchin",
     subtitle = "Wretched",
@@ -1511,6 +1556,7 @@ NS.RegisterNamedMob(15644, {
 -- === END: 15644 ===
 
 -- === ENTRY: 15637 ===
+-- generated: 18c681cd0f21
 NS.RegisterNamedMob(15637, {
     name = "Withered Green Keeper",
     subtitle = "Treant",
@@ -1544,6 +1590,7 @@ NS.RegisterNamedMob(15637, {
 -- === END: 15637 ===
 
 -- === ENTRY: 15366 ===
+-- generated: 97fb2db93900
 NS.RegisterNamedMob(15366, {
     name = "Springpaw Cub",
     subtitle = "Lynx",
@@ -1569,6 +1616,7 @@ NS.RegisterNamedMob(15366, {
 -- === END: 15366 ===
 
 -- === ENTRY: 16340 ===
+-- generated: 6c73a722790a
 NS.RegisterNamedMob(16340, {
     name = "Shadowpine Ripper",
     subtitle = "Forest troll · Shadowpine tribe",
@@ -1601,6 +1649,7 @@ NS.RegisterNamedMob(16340, {
 -- === END: 16340 ===
 
 -- === ENTRY: 16162 ===
+-- generated: 3ff517b09872
 NS.RegisterNamedMob(16162, {
     name = "Wretched Hooligan",
     subtitle = "Wretched",
@@ -1639,6 +1688,7 @@ NS.RegisterNamedMob(16162, {
 -- === END: 16162 ===
 
 -- === ENTRY: 15271 ===
+-- generated: a2de428bdffa
 NS.RegisterNamedMob(15271, {
     name = "Tender",
     subtitle = "Treant",
@@ -1671,6 +1721,7 @@ NS.RegisterNamedMob(15271, {
 -- === END: 15271 ===
 
 -- === ENTRY: 15651 ===
+-- generated: f71f66adf9ab
 NS.RegisterNamedMob(15651, {
     name = "Springpaw Stalker",
     subtitle = "Lynx",

@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 17401 ===
+-- generated: c0d465fedfac
 NS.RegisterNamedMob(17401, {
     name = "Felhound Manastalker",
     subtitle = "Felhound",
@@ -32,6 +33,7 @@ NS.RegisterNamedMob(17401, {
 -- === END: 17401 ===
 
 -- === ENTRY: 17624 ===
+-- generated: 2f2ba6672a32
 NS.RegisterNamedMob(17624, {
     name = "Laughing Skull Warden",
     subtitle = "Fel orc · Laughing Skull clan, Fel Horde",
@@ -70,6 +72,7 @@ NS.RegisterNamedMob(17624, {
 -- === END: 17624 ===
 
 -- === ENTRY: 17653 ===
+-- generated: a5b7a9082fdb
 NS.RegisterNamedMob(17653, {
     name = "Shadowmoon Channeler",
     subtitle = "Fel orc · Shadowmoon clan, Illidari",
@@ -112,6 +115,7 @@ NS.RegisterNamedMob(17653, {
 -- === END: 17653 ===
 
 -- === ENTRY: 17626 ===
+-- generated: 7456ebe19dd2
 NS.RegisterNamedMob(17626, {
     name = "Laughing Skull Legionnaire",
     subtitle = "Fel orc · Laughing Skull clan, Fel Horde",
@@ -153,6 +157,7 @@ NS.RegisterNamedMob(17626, {
 -- === END: 17626 ===
 
 -- === ENTRY: 17397 ===
+-- generated: 2c15d356bcc3
 NS.RegisterNamedMob(17397, {
     name = "Shadowmoon Adept",
     subtitle = "Fel orc · Shadowmoon clan, Fel Horde",
@@ -202,6 +207,7 @@ NS.RegisterNamedMob(17397, {
 -- === END: 17397 ===
 
 -- === ENTRY: 17477 ===
+-- generated: bb55b1778c72
 NS.RegisterNamedMob(17477, {
     name = "Hellfire Imp",
     subtitle = "Fel imp",
@@ -234,6 +240,7 @@ NS.RegisterNamedMob(17477, {
 -- === END: 17477 ===
 
 -- === ENTRY: 17395 ===
+-- generated: 97dc6f65d18f
 NS.RegisterNamedMob(17395, {
     name = "Shadowmoon Summoner",
     subtitle = "Orc · Shadowmoon clan, Fel Horde, Illidari",
@@ -299,6 +306,7 @@ NS.RegisterNamedMob(17395, {
 -- === END: 17395 ===
 
 -- === ENTRY: 19016 ===
+-- generated: 7abb06955485
 NS.RegisterNamedMob(19016, {
     name = "Hellfire Familiar",
     subtitle = "Fel imp",
@@ -331,6 +339,7 @@ NS.RegisterNamedMob(19016, {
 -- === END: 19016 ===
 
 -- === ENTRY: 17381 ===
+-- generated: 44aaed4bdb11
 NS.RegisterNamedMob(17381, {
     name = "The Maker",
     subtitle = "Mo'arg",
@@ -398,6 +407,7 @@ NS.RegisterNamedMob(17381, {
 -- === END: 17381 ===
 
 -- === ENTRY: 17491 ===
+-- generated: cf100b4c4ba6
 NS.RegisterNamedMob(17491, {
     name = "Laughing Skull Rogue",
     subtitle = "Fel orc · Laughing Skull clan, Fel Horde",
@@ -441,6 +451,7 @@ NS.RegisterNamedMob(17491, {
 -- === END: 17491 ===
 
 -- === ENTRY: 17380 ===
+-- generated: a6878cabc720
 NS.RegisterNamedMob(17380, {
     name = "Broggok",
     subtitle = "Observer · Illidari",
@@ -555,6 +566,7 @@ NS.RegisterNamedMob(17380, {
 -- === END: 17380 ===
 
 -- === ENTRY: 17429 ===
+-- generated: 8b8cebcf2cac
 NS.RegisterNamedMob(17429, {
     name = "Fel Orc Neophyte",
     subtitle = "Fel orc · Fel Horde",
@@ -592,6 +604,7 @@ NS.RegisterNamedMob(17429, {
 -- === END: 17429 ===
 
 -- === ENTRY: 17414 ===
+-- generated: b872f8bccdda
 NS.RegisterNamedMob(17414, {
     name = "Shadowmoon Technician",
     subtitle = "Fel orc · Shadowmoon clan, Fel Horde",
@@ -666,6 +679,7 @@ NS.RegisterNamedMob(17414, {
 -- === END: 17414 ===
 
 -- === ENTRY: 17399 ===
+-- generated: 26e9b3d9ecf3
 NS.RegisterNamedMob(17399, {
     name = "Seductress",
     subtitle = "Sayaad",
@@ -698,6 +712,7 @@ NS.RegisterNamedMob(17399, {
 -- === END: 17399 ===
 
 -- === ENTRY: 17370 ===
+-- generated: 8ad850e78b8a
 NS.RegisterNamedMob(17370, {
     name = "Laughing Skull Enforcer",
     subtitle = "Fel orc · Laughing Skull clan, Fel Horde",
@@ -749,6 +764,7 @@ NS.RegisterNamedMob(17370, {
 -- === END: 17370 ===
 
 -- === ENTRY: 18894 ===
+-- generated: e880695f13f5
 NS.RegisterNamedMob(18894, {
     name = "Felguard Brute",
     subtitle = "Felguard",
@@ -781,6 +797,7 @@ NS.RegisterNamedMob(18894, {
 -- === END: 18894 ===
 
 -- === ENTRY: 17398 ===
+-- generated: b7c21669e257
 NS.RegisterNamedMob(17398, {
     name = "Nascent Fel Orc",
     subtitle = "Fel orc · Fel Horde, Illidari",
@@ -834,6 +851,7 @@ NS.RegisterNamedMob(17398, {
 -- === END: 17398 ===
 
 -- === ENTRY: 17400 ===
+-- generated: 7d34da5b8cb0
 NS.RegisterNamedMob(17400, {
     name = "Felguard Annihilator",
     subtitle = "Felguard",
@@ -879,6 +897,7 @@ NS.RegisterNamedMob(17400, {
 -- === END: 17400 ===
 
 -- === ENTRY: 17371 ===
+-- generated: 897143dec9dd
 NS.RegisterNamedMob(17371, {
     name = "Shadowmoon Warlock",
     subtitle = "Fel orc · Shadowmoon clan, Fel Horde",

@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18700 ===
+-- generated: 4880b8abff85
 NS.RegisterNamedMob(18700, {
     name = "Reanimated Bones",
     subtitle = "Skeleton",
@@ -38,6 +39,7 @@ NS.RegisterNamedMob(18700, {
 -- === END: 18700 ===
 
 -- === ENTRY: 18495 ===
+-- generated: 91653eaa5dd5
 NS.RegisterNamedMob(18495, {
     name = "Auchenai Vindicator",
     subtitle = "Draenei · Auchenai",
@@ -110,6 +112,7 @@ NS.RegisterNamedMob(18495, {
 -- === END: 18495 ===
 
 -- === ENTRY: 18371 ===
+-- generated: 0413611fade7
 NS.RegisterNamedMob(18371, {
     name = "Shirrak the Dead Watcher",
     subtitle = "Named Creature",
@@ -232,6 +235,7 @@ NS.RegisterNamedMob(18371, {
 -- === END: 18371 ===
 
 -- === ENTRY: 18503 ===
+-- generated: 9f4fccac4773
 NS.RegisterNamedMob(18503, {
     name = "Phantasmal Possessor",
     subtitle = "Draenei",
@@ -265,6 +269,7 @@ NS.RegisterNamedMob(18503, {
 -- === END: 18503 ===
 
 -- === ENTRY: 18498 ===
+-- generated: 29f10f4901e6
 NS.RegisterNamedMob(18498, {
     name = "Unliving Soldier",
     subtitle = "Draenei",
@@ -285,6 +290,7 @@ NS.RegisterNamedMob(18498, {
 -- === END: 18498 ===
 
 -- === ENTRY: 18524 ===
+-- generated: 8f5c22f514dc
 NS.RegisterNamedMob(18524, {
     name = "Angered Skeleton",
     subtitle = "Skeleton",
@@ -316,6 +322,7 @@ NS.RegisterNamedMob(18524, {
 -- === END: 18524 ===
 
 -- === ENTRY: 18521 ===
+-- generated: 40cd39fd3dea
 NS.RegisterNamedMob(18521, {
     name = "Raging Skeleton",
     subtitle = "Skeleton",
@@ -342,6 +349,7 @@ NS.RegisterNamedMob(18521, {
 -- === END: 18521 ===
 
 -- === ENTRY: 18373 ===
+-- generated: 910159f3f034
 NS.RegisterNamedMob(18373, {
     name = "Exarch Maladaar (tactics)",
     subtitle = "Draenei · Auchenai",
@@ -469,6 +477,7 @@ NS.RegisterNamedMob(18373, {
 -- === END: 18373 ===
 
 -- === ENTRY: 18558 ===
+-- generated: 388bc4a6ad89
 NS.RegisterNamedMob(18558, {
     name = "Phasing Sorcerer",
     subtitle = "Draenei",
@@ -507,6 +516,7 @@ NS.RegisterNamedMob(18558, {
 -- === END: 18558 ===
 
 -- === ENTRY: 18497 ===
+-- generated: 1a796026e3c4
 NS.RegisterNamedMob(18497, {
     name = "Auchenai Monk",
     subtitle = "Draenei · Auchenai",
@@ -587,6 +597,7 @@ NS.RegisterNamedMob(18497, {
 -- === END: 18497 ===
 
 -- === ENTRY: 18506 ===
+-- generated: 9636dfeb4a1d
 NS.RegisterNamedMob(18506, {
     name = "Raging Soul",
     subtitle = "Draenei",
@@ -621,6 +632,7 @@ NS.RegisterNamedMob(18506, {
 -- === END: 18506 ===
 
 -- === ENTRY: 18441 ===
+-- generated: 8ab0fcd83491
 NS.RegisterNamedMob(18441, {
     name = "Stolen Soul",
     subtitle = "Varies",
@@ -639,6 +651,7 @@ NS.RegisterNamedMob(18441, {
 -- === END: 18441 ===
 
 -- === ENTRY: 18702 ===
+-- generated: 843c5d2a8dbf
 NS.RegisterNamedMob(18702, {
     name = "Auchenai Necromancer",
     subtitle = "Draenei · Auchenai",
@@ -693,6 +706,7 @@ NS.RegisterNamedMob(18702, {
 -- === END: 18702 ===
 
 -- === ENTRY: 18557 ===
+-- generated: 0e3f135502b4
 NS.RegisterNamedMob(18557, {
     name = "Phasing Cleric",
     subtitle = "Draenei",
@@ -729,6 +743,7 @@ NS.RegisterNamedMob(18557, {
 -- === END: 18557 ===
 
 -- === ENTRY: 18500 ===
+-- generated: 899f0f23e12f
 NS.RegisterNamedMob(18500, {
     name = "Unliving Cleric",
     subtitle = "Draenei",
@@ -768,6 +783,7 @@ NS.RegisterNamedMob(18500, {
 -- === END: 18500 ===
 
 -- === ENTRY: 18556 ===
+-- generated: efbf31c381f9
 NS.RegisterNamedMob(18556, {
     name = "Phasing Soldier",
     subtitle = "Draenei",
@@ -801,6 +817,7 @@ NS.RegisterNamedMob(18556, {
 -- === END: 18556 ===
 
 -- === ENTRY: 18559 ===
+-- generated: 1cd846d502d2
 NS.RegisterNamedMob(18559, {
     name = "Phasing Stalker",
     subtitle = "Draenei",
@@ -839,6 +856,7 @@ NS.RegisterNamedMob(18559, {
 -- === END: 18559 ===
 
 -- === ENTRY: 18478 ===
+-- generated: 04e1ea86a95b
 NS.RegisterNamedMob(18478, {
     name = "Avatar of the Martyred",
     subtitle = "Draenei",
@@ -881,6 +899,7 @@ NS.RegisterNamedMob(18478, {
 -- === END: 18478 ===
 
 -- === ENTRY: 18499 ===
+-- generated: 38d9e8561c26
 NS.RegisterNamedMob(18499, {
     name = "Unliving Sorcerer",
     subtitle = "Draenei",
@@ -922,6 +941,7 @@ NS.RegisterNamedMob(18499, {
 -- === END: 18499 ===
 
 -- === ENTRY: 18501 ===
+-- generated: bdeec48cf89b
 NS.RegisterNamedMob(18501, {
     name = "Unliving Stalker",
     subtitle = "Draenei",

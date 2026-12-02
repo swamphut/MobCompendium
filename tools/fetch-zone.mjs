@@ -497,11 +497,13 @@ async function fetchZone(opts) {
         mobsUpdated: [],
         mobsRoutedToCritters: [],
         mobsSkippedExisting: [],
+        mobsKeptEdited: [],
         mobsSkippedNoId: [],
         mobsSkippedRemoved: [],
         mobsSkippedOtherZone: [],
         speciesAdded: [],
         speciesUpdated: [],
+        speciesKeptEdited: [],
         speciesAliased: [],
         speciesSkipped: [],
     };
@@ -601,6 +603,8 @@ async function fetchZone(opts) {
             touchedZoneFiles.add(destFile);
             if (action === "updated") {
                 stats.mobsUpdated.push(label);
+            } else if (action === "kept") {
+                stats.mobsKeptEdited.push(label);
             } else {
                 stats.mobsAdded.push(label);
                 if (path.resolve(destFile) === path.resolve(CRITTERS_FILE) && !opts.crittersOnly) {
@@ -705,6 +709,8 @@ async function fetchZone(opts) {
                     );
                     if (action === "updated") {
                         stats.speciesUpdated.push(`${parsed.title} ('${entryKey}')`);
+                    } else if (action === "kept") {
+                        stats.speciesKeptEdited.push(`${parsed.title} ('${entryKey}')`);
                     } else {
                         stats.speciesAdded.push(`${parsed.title} ('${entryKey}')`);
                     }
@@ -725,6 +731,9 @@ async function fetchZone(opts) {
             console.log(`  Mobs updated:          ${stats.mobsUpdated.length}`);
         }
         console.log(`  Mobs already existed:  ${stats.mobsSkippedExisting.length} (preserved)`);
+        if (stats.mobsKeptEdited.length > 0) {
+            console.log(`  Mobs kept (hand-edited): ${stats.mobsKeptEdited.length}`);
+        }
         if (stats.mobsSkippedNoId.length > 0) {
             console.log(`  Skipped (non-NPC):     ${stats.mobsSkippedNoId.length}`);
         }
@@ -735,6 +744,9 @@ async function fetchZone(opts) {
             console.log(`  Species added:         ${stats.speciesAdded.length}`);
             if (stats.speciesUpdated.length > 0) {
                 console.log(`  Species updated:       ${stats.speciesUpdated.length}`);
+            }
+            if (stats.speciesKeptEdited.length > 0) {
+                console.log(`  Species kept (hand-edited): ${stats.speciesKeptEdited.length}`);
             }
             if (stats.speciesAliased.length > 0) {
                 console.log(`  Species aliased:       ${stats.speciesAliased.length}`);
@@ -767,11 +779,13 @@ async function fetchZone(opts) {
             dump("Routed to Critters.lua", stats.mobsRoutedToCritters);
             dump("Mobs updated", stats.mobsUpdated);
             dump("Mobs already existed", stats.mobsSkippedExisting);
+            dump("Mobs kept (hand-edited)", stats.mobsKeptEdited);
             dump("Skipped (non-NPC)", stats.mobsSkippedNoId);
             dump("Skipped (removed/ptr)", stats.mobsSkippedRemoved);
             dump("Skipped (critter not in zone)", stats.mobsSkippedOtherZone);
             dump("Species added", stats.speciesAdded);
             dump("Species updated", stats.speciesUpdated);
+            dump("Species kept (hand-edited)", stats.speciesKeptEdited);
             dump("Species aliased", stats.speciesAliased);
             dump("Species skipped", stats.speciesSkipped);
         }

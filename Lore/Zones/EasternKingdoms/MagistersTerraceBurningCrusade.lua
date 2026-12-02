@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 24722 ===
+-- generated: 78c19e14122f
 NS.RegisterNamedMob(24722, {
     name = "Fel Crystal",
     subtitle = "Fel crystal",
@@ -37,6 +38,7 @@ NS.RegisterNamedMob(24722, {
 -- === END: 24722 ===
 
 -- === ENTRY: 24674 ===
+-- generated: a4fb8f409d8d
 NS.RegisterNamedMob(24674, {
     name = "Phoenix (Magisters' Terrace)",
     subtitle = "Phoenix",
@@ -76,6 +78,7 @@ NS.RegisterNamedMob(24674, {
 -- === END: 24674 ===
 
 -- === ENTRY: 24656 ===
+-- generated: 62fc4c7b5a31
 NS.RegisterNamedMob(24656, {
     name = "Fizzle",
     subtitle = "Imp",
@@ -105,6 +108,7 @@ NS.RegisterNamedMob(24656, {
 -- === END: 24656 ===
 
 -- === ENTRY: 24675 ===
+-- generated: 048f2c916057
 NS.RegisterNamedMob(24675, {
     name = "Phoenix Egg",
     subtitle = "Phoenix · Kael'thas",
@@ -128,6 +132,7 @@ NS.RegisterNamedMob(24675, {
 -- === END: 24675 ===
 
 -- === ENTRY: 24697 ===
+-- generated: bf847d997207
 NS.RegisterNamedMob(24697, {
     name = "Sister of Torment",
     subtitle = "Sayaad · Burning Legion",
@@ -170,6 +175,7 @@ NS.RegisterNamedMob(24697, {
 -- === END: 24697 ===
 
 -- === ENTRY: 24560 ===
+-- generated: 00ea210b1fe3
 NS.RegisterNamedMob(24560, {
     name = "Priestess Delrissa",
     subtitle = "Shivarra · Burning Legion",
@@ -392,6 +398,7 @@ NS.RegisterNamedMob(24560, {
 -- === END: 24560 ===
 
 -- === ENTRY: 24715 ===
+-- generated: ba15d7f4b76c
 NS.RegisterNamedMob(24715, {
     name = "High Explosive Sheep",
     subtitle = "Mechanical sheep",
@@ -412,6 +419,7 @@ NS.RegisterNamedMob(24715, {
 -- === END: 24715 ===
 
 -- === ENTRY: 24698 ===
+-- generated: 22f8dc243853
 NS.RegisterNamedMob(24698, {
     name = "Ethereum Smuggler",
     subtitle = "Ethereal · Ethereum",
@@ -444,6 +452,7 @@ NS.RegisterNamedMob(24698, {
 -- === END: 24698 ===
 
 -- === ENTRY: 24559 ===
+-- generated: 8b043be0eba5
 NS.RegisterNamedMob(24559, {
     name = "Warlord Salaris",
     subtitle = "Naga · Burning Legion",
@@ -525,6 +534,7 @@ NS.RegisterNamedMob(24559, {
 -- === END: 24559 ===
 
 -- === ENTRY: 24553 ===
+-- generated: cf394fd82265
 NS.RegisterNamedMob(24553, {
     name = "Apoko",
     subtitle = "Broken · Burning Legion",
@@ -598,6 +608,7 @@ NS.RegisterNamedMob(24553, {
 -- === END: 24553 ===
 
 -- === ENTRY: 24552 ===
+-- generated: ac0b35c7f15e
 NS.RegisterNamedMob(24552, {
     name = "Sliver (ravager)",
     subtitle = "Ravager",
@@ -628,6 +639,7 @@ NS.RegisterNamedMob(24552, {
 -- === END: 24552 ===
 
 -- === ENTRY: 24558 ===
+-- generated: 0aa7846cf8b1
 NS.RegisterNamedMob(24558, {
     name = "Ellrys Duskhallow",
     subtitle = "Blood elf · Burning Legion",
@@ -715,6 +727,7 @@ NS.RegisterNamedMob(24558, {
 -- === END: 24558 ===
 
 -- === ENTRY: 24696 ===
+-- generated: 9642dba2a70a
 NS.RegisterNamedMob(24696, {
     name = "Coilskar Witch",
     subtitle = "Naga · Coilskar tribe",
@@ -764,6 +777,7 @@ NS.RegisterNamedMob(24696, {
 -- === END: 24696 ===
 
 -- === ENTRY: 24557 ===
+-- generated: aa4fde11ce23
 NS.RegisterNamedMob(24557, {
     name = "Kagani Nightstrike",
     subtitle = "Blood elf · Burning Legion",
@@ -845,6 +859,7 @@ NS.RegisterNamedMob(24557, {
 -- === END: 24557 ===
 
 -- === ENTRY: 24554 ===
+-- generated: 29ca6453d6d5
 NS.RegisterNamedMob(24554, {
     name = "Eramas Brightblaze",
     subtitle = "Blood elf · Burning Legion",
@@ -902,6 +917,7 @@ NS.RegisterNamedMob(24554, {
 -- === END: 24554 ===
 
 -- === ENTRY: 24723 ===
+-- generated: faa323e3acde
 NS.RegisterNamedMob(24723, {
     name = "Selin Fireheart",
     subtitle = "Felblood elf · Burning Legion",
@@ -1012,6 +1028,7 @@ NS.RegisterNamedMob(24723, {
 -- === END: 24723 ===
 
 -- === ENTRY: 24761 ===
+-- generated: 0cb9663336c1
 NS.RegisterNamedMob(24761, {
     name = "Brightscale Wyrm",
     subtitle = "Mana wyrm",
@@ -1041,6 +1058,7 @@ NS.RegisterNamedMob(24761, {
 -- === END: 24761 ===
 
 -- === ENTRY: 24555 ===
+-- generated: 2acdf06a5b8a
 NS.RegisterNamedMob(24555, {
     name = "Garaxxas",
     subtitle = "Satyr · Burning Legion",
@@ -1129,6 +1147,7 @@ NS.RegisterNamedMob(24555, {
 -- === END: 24555 ===
 
 -- === ENTRY: 24745 ===
+-- generated: f40e87221797
 NS.RegisterNamedMob(24745, {
     name = "Pure Energy",
     subtitle = "Spark",
@@ -1160,6 +1179,7 @@ NS.RegisterNamedMob(24745, {
 -- === END: 24745 ===
 
 -- === ENTRY: 24689 ===
+-- generated: a91382559882
 NS.RegisterNamedMob(24689, {
     name = "Wretched Bruiser",
     subtitle = "Wretched",
@@ -1205,6 +1225,7 @@ NS.RegisterNamedMob(24689, {
 -- === END: 24689 ===
 
 -- === ENTRY: 24561 ===
+-- generated: 734a5eb32443
 NS.RegisterNamedMob(24561, {
     name = "Yazzai",
     subtitle = "Ethereal · Burning Legion, Ethereum (presumed)",
@@ -1299,6 +1320,7 @@ NS.RegisterNamedMob(24561, {
 -- === END: 24561 ===
 
 -- === ENTRY: 24685 ===
+-- generated: 4b8ce33d2ca7
 NS.RegisterNamedMob(24685, {
     name = "Sunblade Magister",
     subtitle = "Blood elf · Sunblade",
@@ -1346,6 +1368,7 @@ NS.RegisterNamedMob(24685, {
 -- === END: 24685 ===
 
 -- === ENTRY: 24664 ===
+-- generated: e30ad20d0142
 NS.RegisterNamedMob(24664, {
     name = "Kael'thas Sunstrider (Magisters' Terrace tactics)",
     subtitle = "Blood elf · Burning Legion",
@@ -1612,6 +1635,7 @@ NS.RegisterNamedMob(24664, {
 -- === END: 24664 ===
 
 -- === ENTRY: 24686 ===
+-- generated: 1c7d32feefb5
 NS.RegisterNamedMob(24686, {
     name = "Sunblade Warlock",
     subtitle = "Blood elf · Sunblade",
@@ -1659,6 +1683,7 @@ NS.RegisterNamedMob(24686, {
 -- === END: 24686 ===
 
 -- === ENTRY: 24556 ===
+-- generated: 87aafeacad44
 NS.RegisterNamedMob(24556, {
     name = "Zelfan",
     subtitle = "Gan'arg · Burning Legion",
@@ -1729,6 +1754,7 @@ NS.RegisterNamedMob(24556, {
 -- === END: 24556 ===
 
 -- === ENTRY: 24687 ===
+-- generated: 8ae49ea12c3b
 NS.RegisterNamedMob(24687, {
     name = "Sunblade Physician",
     subtitle = "Blood elf · Sunblade",
@@ -1773,6 +1799,7 @@ NS.RegisterNamedMob(24687, {
 -- === END: 24687 ===
 
 -- === ENTRY: 24688 ===
+-- generated: 84033d9aba59
 NS.RegisterNamedMob(24688, {
     name = "Wretched Skulker",
     subtitle = "Wretched",
@@ -1816,6 +1843,7 @@ NS.RegisterNamedMob(24688, {
 -- === END: 24688 ===
 
 -- === ENTRY: 24690 ===
+-- generated: 6f8a6d491d4f
 NS.RegisterNamedMob(24690, {
     name = "Wretched Husk",
     subtitle = "Wretched",
@@ -1864,6 +1892,7 @@ NS.RegisterNamedMob(24690, {
 -- === END: 24690 ===
 
 -- === ENTRY: 24762 ===
+-- generated: 65c3ff59d888
 NS.RegisterNamedMob(24762, {
     name = "Sunblade Keeper",
     subtitle = "Blood elf · Sunblade",
@@ -1906,6 +1935,7 @@ NS.RegisterNamedMob(24762, {
 -- === END: 24762 ===
 
 -- === ENTRY: 24683 ===
+-- generated: 8eea66820e16
 NS.RegisterNamedMob(24683, {
     name = "Sunblade Mage Guard",
     subtitle = "Blood elf · Sunblade",
@@ -1943,6 +1973,7 @@ NS.RegisterNamedMob(24683, {
 -- === END: 24683 ===
 
 -- === ENTRY: 24684 ===
+-- generated: 89f347531c26
 NS.RegisterNamedMob(24684, {
     name = "Sunblade Blood Knight",
     subtitle = "Blood elf · Sunblade",
@@ -1985,6 +2016,7 @@ NS.RegisterNamedMob(24684, {
 -- === END: 24684 ===
 
 -- === ENTRY: 24777 ===
+-- generated: 4036e2c08c1d
 NS.RegisterNamedMob(24777, {
     name = "Sunblade Sentinel",
     subtitle = "Fel golem · Sunblade",
@@ -2019,6 +2051,7 @@ NS.RegisterNamedMob(24777, {
 -- === END: 24777 ===
 
 -- === ENTRY: 24815 ===
+-- generated: c10d75f39e29
 NS.RegisterNamedMob(24815, {
     name = "Sunblade Imp",
     subtitle = "Imp · Burning Legion",

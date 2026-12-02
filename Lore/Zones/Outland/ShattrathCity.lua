@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 19665 ===
+-- generated: ae4a16acf930
 NS.RegisterNamedMob(19665, {
     name = "Ewe",
     subtitle = "Sheep",
@@ -26,6 +27,7 @@ NS.RegisterNamedMob(19665, {
 -- === END: 19665 ===
 
 -- === ENTRY: 22375 ===
+-- generated: a9816bdb4212
 NS.RegisterNamedMob(22375, {
     name = "Avatar of Terokk",
     subtitle = "Kaliri",
@@ -49,6 +51,7 @@ NS.RegisterNamedMob(22375, {
 -- === END: 22375 ===
 
 -- === ENTRY: 22376 ===
+-- generated: fcbe90b67745
 NS.RegisterNamedMob(22376, {
     name = "Minion of Terokk",
     subtitle = "Kaliri",

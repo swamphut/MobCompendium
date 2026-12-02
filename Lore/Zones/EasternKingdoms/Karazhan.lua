@@ -4,6 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 19876 ===
+-- generated: b5edbdb31634
 NS.RegisterNamedMob(19876, {
     name = "Lord Robin Daris",
     subtitle = "Ghost",
@@ -70,6 +71,7 @@ NS.RegisterNamedMob(19876, {
 -- === END: 19876 ===
 
 -- === ENTRY: 17007 ===
+-- generated: 92b0353cb822
 NS.RegisterNamedMob(17007, {
     name = "Lady Keira Berrybuck",
     subtitle = "Ghost",
@@ -124,6 +126,7 @@ NS.RegisterNamedMob(17007, {
 -- === END: 17007 ===
 
 -- === ENTRY: 17167 ===
+-- generated: 1a45d5272458
 NS.RegisterNamedMob(17167, {
     name = "Conjured Elemental",
     subtitle = "Water elemental",
@@ -151,6 +154,7 @@ NS.RegisterNamedMob(17167, {
 -- === END: 17167 ===
 
 -- === ENTRY: 16524 ===
+-- generated: ec67553ebece
 NS.RegisterNamedMob(16524, {
     name = "Shade of Aran",
     subtitle = "Shade",
@@ -430,6 +434,7 @@ NS.RegisterNamedMob(16524, {
 -- === END: 16524 ===
 
 -- === ENTRY: 16485 ===
+-- generated: 311704e97aa5
 NS.RegisterNamedMob(16485, {
     name = "Arcane Watchman",
     subtitle = "Arcane guardian",
@@ -488,6 +493,7 @@ NS.RegisterNamedMob(16485, {
 -- === END: 16485 ===
 
 -- === ENTRY: 21160 ===
+-- generated: f848b2d6db67
 NS.RegisterNamedMob(21160, {
     name = "Conjured Water Elemental",
     subtitle = "Water elemental",
@@ -535,6 +541,7 @@ NS.RegisterNamedMob(21160, {
 -- === END: 21160 ===
 
 -- === ENTRY: 17096 ===
+-- generated: 8c89fe65aaa8
 NS.RegisterNamedMob(17096, {
     name = "Astral Flare",
     subtitle = "Spark",
@@ -561,6 +568,7 @@ NS.RegisterNamedMob(17096, {
 -- === END: 17096 ===
 
 -- === ENTRY: 101432 ===
+-- generated: 5302e4bf5cc2
 NS.RegisterNamedMob(101432, {
     name = "Arcane Keeper",
     subtitle = "Arcane golem",
@@ -595,6 +603,7 @@ NS.RegisterNamedMob(101432, {
 -- === END: 101432 ===
 
 -- === ENTRY: 21752 ===
+-- generated: 13c6c2e38f85
 NS.RegisterNamedMob(21752, {
     name = "Warchief Blackhand",
     subtitle = "Orc",
@@ -647,6 +656,7 @@ NS.RegisterNamedMob(21752, {
 -- === END: 21752 ===
 
 -- === ENTRY: 101633 ===
+-- generated: 631508359af9
 NS.RegisterNamedMob(101633, {
     name = "Agitated Tome",
     subtitle = "Flying tome",
@@ -676,6 +686,7 @@ NS.RegisterNamedMob(101633, {
 -- === END: 101633 ===
 
 -- === ENTRY: 16488 ===
+-- generated: 743b3a132ab5
 NS.RegisterNamedMob(16488, {
     name = "Arcane Anomaly (Karazhan)",
     subtitle = "Arcane elemental",
@@ -743,6 +754,7 @@ NS.RegisterNamedMob(16488, {
 -- === END: 16488 ===
 
 -- === ENTRY: 101792 ===
+-- generated: 0623d6c820de
 NS.RegisterNamedMob(101792, {
     name = "Ancient Curator",
     subtitle = "Arcane golem",
@@ -777,6 +789,7 @@ NS.RegisterNamedMob(101792, {
 -- === END: 101792 ===
 
 -- === ENTRY: 17521 ===
+-- generated: abd8dc0cb83e
 NS.RegisterNamedMob(17521, {
     name = "The Big Bad Wolf",
     subtitle = "Named Creature",
@@ -908,6 +921,7 @@ NS.RegisterNamedMob(17521, {
 -- === END: 17521 ===
 
 -- === ENTRY: 16489 ===
+-- generated: f8f3f196914d
 NS.RegisterNamedMob(16489, {
     name = "Chaotic Sentience",
     subtitle = "Arcane elemental",
@@ -948,6 +962,7 @@ NS.RegisterNamedMob(16489, {
 -- === END: 16489 ===
 
 -- === ENTRY: 16171 ===
+-- generated: 9a38e7eb90de
 NS.RegisterNamedMob(16171, {
     name = "Coldmist Widow",
     subtitle = "Crystal spider",
@@ -992,6 +1007,7 @@ NS.RegisterNamedMob(16171, {
 -- === END: 16171 ===
 
 -- === ENTRY: 16152 ===
+-- generated: d337ec6ed608
 NS.RegisterNamedMob(16152, {
     name = "Attumen the Huntsman",
     subtitle = "Human",
@@ -1130,6 +1146,7 @@ NS.RegisterNamedMob(16152, {
 -- === END: 16152 ===
 
 -- === ENTRY: 16170 ===
+-- generated: 936c87b1eba0
 NS.RegisterNamedMob(16170, {
     name = "Coldmist Stalker",
     subtitle = "Crystal spider",
@@ -1162,6 +1179,7 @@ NS.RegisterNamedMob(16170, {
 -- === END: 16170 ===
 
 -- === ENTRY: 16504 ===
+-- generated: e45b1c28869b
 NS.RegisterNamedMob(16504, {
     name = "Arcane Protector",
     subtitle = "Arcane golem",
@@ -1214,6 +1232,7 @@ NS.RegisterNamedMob(16504, {
 -- === END: 16504 ===
 
 -- === ENTRY: 18168 ===
+-- generated: 6878af903c46
 NS.RegisterNamedMob(18168, {
     name = "The Crone",
     subtitle = "Jungle troll",
@@ -1271,6 +1290,7 @@ NS.RegisterNamedMob(18168, {
 -- === END: 18168 ===
 
 -- === ENTRY: 16414 ===
+-- generated: a2b857d4fc20
 NS.RegisterNamedMob(16414, {
     name = "Ghostly Steward",
     subtitle = "Human",
@@ -1339,6 +1359,7 @@ NS.RegisterNamedMob(16414, {
 -- === END: 16414 ===
 
 -- === ENTRY: 17267 ===
+-- generated: 72d53abb92ec
 NS.RegisterNamedMob(17267, {
     name = "Fiendish Imp",
     subtitle = "Imp",
@@ -1368,6 +1389,7 @@ NS.RegisterNamedMob(17267, {
 -- === END: 17267 ===
 
 -- === ENTRY: 16174 ===
+-- generated: 05e6679a87e3
 NS.RegisterNamedMob(16174, {
     name = "Greater Shadowbat",
     subtitle = "Bat",
@@ -1409,6 +1431,7 @@ NS.RegisterNamedMob(16174, {
 -- === END: 16174 ===
 
 -- === ENTRY: 16596 ===
+-- generated: a7c0c63540df
 NS.RegisterNamedMob(16596, {
     name = "Greater Fleshbeast",
     subtitle = "Fleshbeast",
@@ -1439,6 +1462,7 @@ NS.RegisterNamedMob(16596, {
 -- === END: 16596 ===
 
 -- === ENTRY: 21683 ===
+-- generated: 2a4e273efe2c
 NS.RegisterNamedMob(21683, {
     name = "Human Conjurer",
     subtitle = "Named Creature",
@@ -1484,6 +1508,7 @@ NS.RegisterNamedMob(21683, {
 -- === END: 21683 ===
 
 -- === ENTRY: lord_crispin_ference ===
+-- generated: e68530516ab3
 NS.RegisterNamedMob("lord_crispin_ference", {
     name = "Lord Crispin Ference",
     subtitle = "Ghost",
@@ -1539,6 +1564,7 @@ NS.RegisterNamedMob("lord_crispin_ference", {
 -- === END: lord_crispin_ference ===
 
 -- === ENTRY: 16544 ===
+-- generated: 4f9a5d2b1e7c
 NS.RegisterNamedMob(16544, {
     name = "Ethereal Thief",
     subtitle = "Ethereal",
@@ -1614,6 +1640,7 @@ NS.RegisterNamedMob(16544, {
 -- === END: 16544 ===
 
 -- === ENTRY: 21664 ===
+-- generated: 6ea0493b575d
 NS.RegisterNamedMob(21664, {
     name = "Human Charger",
     subtitle = "Named Creature",
@@ -1661,6 +1688,7 @@ NS.RegisterNamedMob(21664, {
 -- === END: 21664 ===
 
 -- === ENTRY: 17211 ===
+-- generated: 9b6d35ac7c8e
 NS.RegisterNamedMob(17211, {
     name = "Human Footman",
     subtitle = "Human",
@@ -1693,6 +1721,7 @@ NS.RegisterNamedMob(17211, {
 -- === END: 17211 ===
 
 -- === ENTRY: 16179 ===
+-- generated: 3a6edfa47c11
 NS.RegisterNamedMob(16179, {
     name = "Hyakiss the Lurker",
     subtitle = "Spider",
@@ -1740,6 +1769,7 @@ NS.RegisterNamedMob(16179, {
 -- === END: 16179 ===
 
 -- === ENTRY: 16481 ===
+-- generated: 2662c46d9e98
 NS.RegisterNamedMob(16481, {
     name = "Ghastly Haunt",
     subtitle = "Wraith",
@@ -1783,6 +1813,7 @@ NS.RegisterNamedMob(16481, {
 -- === END: 16481 ===
 
 -- === ENTRY: 16177 ===
+-- generated: 02589ba2a4b6
 NS.RegisterNamedMob(16177, {
     name = "Dreadbeast",
     subtitle = "Darkhound",
@@ -1814,6 +1845,7 @@ NS.RegisterNamedMob(16177, {
 -- === END: 16177 ===
 
 -- === ENTRY: 16539 ===
+-- generated: 124059b8151f
 NS.RegisterNamedMob(16539, {
     name = "Homunculus (Karazhan)",
     subtitle = "Homunculus",
@@ -1854,6 +1886,7 @@ NS.RegisterNamedMob(16539, {
 -- === END: 16539 ===
 
 -- === ENTRY: 21682 ===
+-- generated: 509334025b3c
 NS.RegisterNamedMob(21682, {
     name = "Human Cleric",
     subtitle = "Named Creature",
@@ -1899,6 +1932,7 @@ NS.RegisterNamedMob(21682, {
 -- === END: 21682 ===
 
 -- === ENTRY: 16412 ===
+-- generated: 82fd97136313
 NS.RegisterNamedMob(16412, {
     name = "Ghostly Baker",
     subtitle = "Ghost",
@@ -1950,6 +1984,7 @@ NS.RegisterNamedMob(16412, {
 -- === END: 16412 ===
 
 -- === ENTRY: 16470 ===
+-- generated: abd358c0b36a
 NS.RegisterNamedMob(16470, {
     name = "Ghostly Philanthropist",
     subtitle = "Ghost",
@@ -2020,6 +2055,7 @@ NS.RegisterNamedMob(16470, {
 -- === END: 16470 ===
 
 -- === ENTRY: baron_rafe_dreuger ===
+-- generated: 92277a75b4eb
 NS.RegisterNamedMob("baron_rafe_dreuger", {
     name = "Baron Rafe Dreuger",
     subtitle = "Ghost",
@@ -2078,6 +2114,7 @@ NS.RegisterNamedMob("baron_rafe_dreuger", {
 -- === END: baron_rafe_dreuger ===
 
 -- === ENTRY: 16595 ===
+-- generated: a9a0a3f51ae4
 NS.RegisterNamedMob(16595, {
     name = "Fleshbeast",
     subtitle = "Fleshbeast",
@@ -2124,6 +2161,7 @@ NS.RegisterNamedMob(16595, {
 -- === END: 16595 ===
 
 -- === ENTRY: 16545 ===
+-- generated: 1206bd885406
 NS.RegisterNamedMob(16545, {
     name = "Ethereal Spellfilcher",
     subtitle = "Ethereal",
@@ -2202,6 +2240,7 @@ NS.RegisterNamedMob(16545, {
 -- === END: 16545 ===
 
 -- === ENTRY: 17535 ===
+-- generated: 5fe5c96289c2
 NS.RegisterNamedMob(17535, {
     name = "Dorothee",
     subtitle = "Human",
@@ -2275,6 +2314,7 @@ NS.RegisterNamedMob(17535, {
 -- === END: 17535 ===
 
 -- === ENTRY: 16457 ===
+-- generated: 55729b4bac65
 NS.RegisterNamedMob(16457, {
     name = "Maiden of Virtue",
     subtitle = "Titanic watcher",
@@ -2447,6 +2487,7 @@ NS.RegisterNamedMob(16457, {
 -- === END: 16457 ===
 
 -- === ENTRY: 16491 ===
+-- generated: ddaeaf56d973
 NS.RegisterNamedMob(16491, {
     name = "Mana Feeder",
     subtitle = "Mana wyrm",
@@ -2490,6 +2531,7 @@ NS.RegisterNamedMob(16491, {
 -- === END: 16491 ===
 
 -- === ENTRY: 21748 ===
+-- generated: f18219553284
 NS.RegisterNamedMob(21748, {
     name = "Orc Wolf",
     subtitle = "Wolf",
@@ -2539,6 +2581,7 @@ NS.RegisterNamedMob(21748, {
 -- === END: 21748 ===
 
 -- === ENTRY: 16460 ===
+-- generated: d995ef184dad
 NS.RegisterNamedMob(16460, {
     name = "Night Mistress",
     subtitle = "Undead",
@@ -2610,6 +2653,7 @@ NS.RegisterNamedMob(16460, {
 -- === END: 16460 ===
 
 -- === ENTRY: 16151 ===
+-- generated: 385404aede14
 NS.RegisterNamedMob(16151, {
     name = "Midnight (horse)",
     subtitle = "Horse",
@@ -2643,6 +2687,7 @@ NS.RegisterNamedMob(16151, {
 -- === END: 16151 ===
 
 -- === ENTRY: 16530 ===
+-- generated: a38e243b3b5c
 NS.RegisterNamedMob(16530, {
     name = "Mana Warp",
     subtitle = "Arcane elemental",
@@ -2684,6 +2729,7 @@ NS.RegisterNamedMob(16530, {
 -- === END: 16530 ===
 
 -- === ENTRY: 17229 ===
+-- generated: 36d16ace1338
 NS.RegisterNamedMob(17229, {
     name = "Kil'rek",
     subtitle = "Imp",
@@ -2720,6 +2766,7 @@ NS.RegisterNamedMob(17229, {
 -- === END: 17229 ===
 
 -- === ENTRY: 17534 ===
+-- generated: 4b743df40094
 NS.RegisterNamedMob(17534, {
     name = "Julianne",
     subtitle = "Human",
@@ -2753,6 +2800,7 @@ NS.RegisterNamedMob(17534, {
 -- === END: 17534 ===
 
 -- === ENTRY: 17469 ===
+-- generated: 432bee4090b3
 NS.RegisterNamedMob(17469, {
     name = "Orc Grunt",
     subtitle = "Orc",
@@ -2795,6 +2843,7 @@ NS.RegisterNamedMob(17469, {
 -- === END: 17469 ===
 
 -- === ENTRY: 21747 ===
+-- generated: da9f006bfbc9
 NS.RegisterNamedMob(21747, {
     name = "Orc Necrolyte",
     subtitle = "Orc",
@@ -2844,6 +2893,7 @@ NS.RegisterNamedMob(21747, {
 -- === END: 21747 ===
 
 -- === ENTRY: 183321 ===
+-- generated: d3c277a40428
 NS.RegisterNamedMob(183321, {
     name = "Night Lord",
     subtitle = "Undead",
@@ -2898,6 +2948,7 @@ NS.RegisterNamedMob(183321, {
 -- === END: 183321 ===
 
 -- === ENTRY: 17646 ===
+-- generated: e1fd122d5080
 NS.RegisterNamedMob(17646, {
     name = "Netherspite Infernal",
     subtitle = "Abyssal",
@@ -2928,6 +2979,7 @@ NS.RegisterNamedMob(17646, {
 -- === END: 17646 ===
 
 -- === ENTRY: baroness_dorothea_millstipe ===
+-- generated: c30e0c4607a2
 NS.RegisterNamedMob("baroness_dorothea_millstipe", {
     name = "Baroness Dorothea Millstipe",
     subtitle = "Ghost",
@@ -2988,6 +3040,7 @@ NS.RegisterNamedMob("baroness_dorothea_millstipe", {
 -- === END: baroness_dorothea_millstipe ===
 
 -- === ENTRY: 15689 ===
+-- generated: ed8c6e536487
 NS.RegisterNamedMob(15689, {
     name = "Netherspite",
     subtitle = "Nether dragon",
@@ -3225,6 +3278,7 @@ NS.RegisterNamedMob(15689, {
 -- === END: 15689 ===
 
 -- === ENTRY: 15687 ===
+-- generated: fe5469abe39e
 NS.RegisterNamedMob(15687, {
     name = "Moroes (tactics)",
     subtitle = "Undead · Medivh",
@@ -3555,6 +3609,7 @@ NS.RegisterNamedMob(15687, {
 -- === END: 15687 ===
 
 -- === ENTRY: 17225 ===
+-- generated: 8af886e0f02e
 NS.RegisterNamedMob(17225, {
     name = "Nightbane (tactics)",
     subtitle = "Undead dragon",
@@ -3693,6 +3748,7 @@ NS.RegisterNamedMob(17225, {
 -- === END: 17225 ===
 
 -- === ENTRY: 16406 ===
+-- generated: ed56d17bce8a
 NS.RegisterNamedMob(16406, {
     name = "Phantom Attendant",
     subtitle = "Human",
@@ -3755,6 +3811,7 @@ NS.RegisterNamedMob(16406, {
 -- === END: 16406 ===
 
 -- === ENTRY: 15688 ===
+-- generated: 7ecb2897925e
 NS.RegisterNamedMob(15688, {
     name = "Terestian Illhoof",
     subtitle = "Satyr · Burning Legion",
@@ -3884,6 +3941,7 @@ NS.RegisterNamedMob(15688, {
 -- === END: 15688 ===
 
 -- === ENTRY: 16529 ===
+-- generated: 22f705606882
 NS.RegisterNamedMob(16529, {
     name = "Magical Horror",
     subtitle = "Arcane elemental",
@@ -3929,6 +3987,7 @@ NS.RegisterNamedMob(16529, {
 -- === END: 16529 ===
 
 -- === ENTRY: 16180 ===
+-- generated: 185d80595ce9
 NS.RegisterNamedMob(16180, {
     name = "Shadikith the Glider",
     subtitle = "Bat",
@@ -3982,6 +4041,7 @@ NS.RegisterNamedMob(16180, {
 -- === END: 16180 ===
 
 -- === ENTRY: 16408 ===
+-- generated: 820dec02d23c
 NS.RegisterNamedMob(16408, {
     name = "Phantom Valet",
     subtitle = "Human",
@@ -4052,6 +4112,7 @@ NS.RegisterNamedMob(16408, {
 -- === END: 16408 ===
 
 -- === ENTRY: 16178 ===
+-- generated: db19a0b2056c
 NS.RegisterNamedMob(16178, {
     name = "Phase Hound",
     subtitle = "Darkhound",
@@ -4095,6 +4156,7 @@ NS.RegisterNamedMob(16178, {
 -- === END: 16178 ===
 
 -- === ENTRY: 16409 ===
+-- generated: 676e279ad7b3
 NS.RegisterNamedMob(16409, {
     name = "Phantom Guest",
     subtitle = "Ghost",
@@ -4236,6 +4298,7 @@ NS.RegisterNamedMob(16409, {
 -- === END: 16409 ===
 
 -- === ENTRY: 18254 ===
+-- generated: 822991380105
 NS.RegisterNamedMob(18254, {
     name = "Shadow of Aran",
     subtitle = "Projection",
@@ -4257,6 +4320,7 @@ NS.RegisterNamedMob(18254, {
 -- === END: 18254 ===
 
 -- === ENTRY: 16181 ===
+-- generated: 249df0b0c89d
 NS.RegisterNamedMob(16181, {
     name = "Rokad the Ravager",
     subtitle = "Darkhound",
@@ -4302,6 +4366,7 @@ NS.RegisterNamedMob(16181, {
 -- === END: 16181 ===
 
 -- === ENTRY: 17067 ===
+-- generated: e37d0137ce75
 NS.RegisterNamedMob(17067, {
     name = "Phantom Hound",
     subtitle = "Wolf",
@@ -4329,6 +4394,7 @@ NS.RegisterNamedMob(17067, {
 -- === END: 17067 ===
 
 -- === ENTRY: 17261 ===
+-- generated: 0747c6e4c26d
 NS.RegisterNamedMob(17261, {
     name = "Restless Skeleton",
     subtitle = "Bone golem",
@@ -4356,6 +4422,7 @@ NS.RegisterNamedMob(17261, {
 -- === END: 17261 ===
 
 -- === ENTRY: 16472 ===
+-- generated: 1f3ccfa399c5
 NS.RegisterNamedMob(16472, {
     name = "Phantom Stagehand",
     subtitle = "Human",
@@ -4432,6 +4499,7 @@ NS.RegisterNamedMob(16472, {
 -- === END: 16472 ===
 
 -- === ENTRY: 16173 ===
+-- generated: af59b1a6e6c0
 NS.RegisterNamedMob(16173, {
     name = "Shadowbat (Karazhan)",
     subtitle = "Bat",
@@ -4468,6 +4536,7 @@ NS.RegisterNamedMob(16173, {
 -- === END: 16173 ===
 
 -- === ENTRY: 16415 ===
+-- generated: cbe35df3e7ef
 NS.RegisterNamedMob(16415, {
     name = "Skeletal Waiter",
     subtitle = "Skeleton",
@@ -4520,6 +4589,7 @@ NS.RegisterNamedMob(16415, {
 -- === END: 16415 ===
 
 -- === ENTRY: 17533 ===
+-- generated: 6c9c8bb75fe1
 NS.RegisterNamedMob(17533, {
     name = "Romulo",
     subtitle = "Human",
@@ -4553,6 +4623,7 @@ NS.RegisterNamedMob(17533, {
 -- === END: 17533 ===
 
 -- === ENTRY: 17546 ===
+-- generated: c7f84101e764
 NS.RegisterNamedMob(17546, {
     name = "Roar",
     subtitle = "Tigon",
@@ -4621,6 +4692,7 @@ NS.RegisterNamedMob(17546, {
 -- === END: 17546 ===
 
 -- === ENTRY: 16425 ===
+-- generated: 2ae1addbd979
 NS.RegisterNamedMob(16425, {
     name = "Phantom Guardsman",
     subtitle = "Human",
@@ -4680,6 +4752,7 @@ NS.RegisterNamedMob(16425, {
 -- === END: 16425 ===
 
 -- === ENTRY: 16540 ===
+-- generated: 7774abececa1
 NS.RegisterNamedMob(16540, {
     name = "Shadow Pillager",
     subtitle = "Named Creature",
@@ -4742,6 +4815,7 @@ NS.RegisterNamedMob(16540, {
 -- === END: 16540 ===
 
 -- === ENTRY: 16526 ===
+-- generated: 7c6fdb9cc7f3
 NS.RegisterNamedMob(16526, {
     name = "Sorcerous Shade",
     subtitle = "Shade",
@@ -4790,6 +4864,7 @@ NS.RegisterNamedMob(16526, {
 -- === END: 16526 ===
 
 -- === ENTRY: 16471 ===
+-- generated: dde3b98ab523
 NS.RegisterNamedMob(16471, {
     name = "Skeletal Usher",
     subtitle = "Skeletal mage",
@@ -4854,6 +4929,7 @@ NS.RegisterNamedMob(16471, {
 -- === END: 16471 ===
 
 -- === ENTRY: 16176 ===
+-- generated: c4eb51492056
 NS.RegisterNamedMob(16176, {
     name = "Shadowbeast",
     subtitle = "Darkhound",
@@ -4881,6 +4957,7 @@ NS.RegisterNamedMob(16176, {
 -- === END: 16176 ===
 
 -- === ENTRY: 16525 ===
+-- generated: bd183c05862f
 NS.RegisterNamedMob(16525, {
     name = "Spell Shade",
     subtitle = "Shade",
@@ -4943,6 +5020,7 @@ NS.RegisterNamedMob(16525, {
 -- === END: 16525 ===
 
 -- === ENTRY: 15551 ===
+-- generated: 8b317c9e00be
 NS.RegisterNamedMob(15551, {
     name = "Spectral Stable Hand",
     subtitle = "Ghost",
@@ -5013,6 +5091,7 @@ NS.RegisterNamedMob(15551, {
 -- === END: 15551 ===
 
 -- === ENTRY: 16410 ===
+-- generated: 552e5240d246
 NS.RegisterNamedMob(16410, {
     name = "Spectral Retainer",
     subtitle = "Ghost",
@@ -5084,6 +5163,7 @@ NS.RegisterNamedMob(16410, {
 -- === END: 16410 ===
 
 -- === ENTRY: 16473 ===
+-- generated: 16bc6711a7ba
 NS.RegisterNamedMob(16473, {
     name = "Spectral Performer",
     subtitle = "Human",
@@ -5157,6 +5237,7 @@ NS.RegisterNamedMob(16473, {
 -- === END: 16473 ===
 
 -- === ENTRY: 17543 ===
+-- generated: b41ceb9002dd
 NS.RegisterNamedMob(17543, {
     name = "Strawman",
     subtitle = "Harvest golem",
@@ -5233,6 +5314,7 @@ NS.RegisterNamedMob(17543, {
 -- === END: 17543 ===
 
 -- === ENTRY: 21726 ===
+-- generated: 6d3ae0bfce23
 NS.RegisterNamedMob(21726, {
     name = "Summoned Daemon",
     subtitle = "Daemon",
@@ -5267,6 +5349,7 @@ NS.RegisterNamedMob(21726, {
 -- === END: 21726 ===
 
 -- === ENTRY: 16492 ===
+-- generated: d57fc181fdfd
 NS.RegisterNamedMob(16492, {
     name = "Syphoner",
     subtitle = "Mana wyrm",
@@ -5305,6 +5388,7 @@ NS.RegisterNamedMob(16492, {
 -- === END: 16492 ===
 
 -- === ENTRY: 17547 ===
+-- generated: 7028a9c65f34
 NS.RegisterNamedMob(17547, {
     name = "Tinhead",
     subtitle = "Mechanical",
@@ -5387,6 +5471,7 @@ NS.RegisterNamedMob(17547, {
 -- === END: 17547 ===
 
 -- === ENTRY: 15548 ===
+-- generated: f38543611939
 NS.RegisterNamedMob(15548, {
     name = "Spectral Stallion",
     subtitle = "Horse",
@@ -5422,6 +5507,7 @@ NS.RegisterNamedMob(15548, {
 -- === END: 15548 ===
 
 -- === ENTRY: 16411 ===
+-- generated: aa76c1b38971
 NS.RegisterNamedMob(16411, {
     name = "Spectral Chef",
     subtitle = "Ghost",
@@ -5478,6 +5564,7 @@ NS.RegisterNamedMob(16411, {
 -- === END: 16411 ===
 
 -- === ENTRY: 17548 ===
+-- generated: e15c65fd8c89
 NS.RegisterNamedMob(17548, {
     name = "Tito",
     subtitle = "Wolf",
@@ -5520,6 +5607,7 @@ NS.RegisterNamedMob(17548, {
 -- === END: 17548 ===
 
 -- === ENTRY: 16389 ===
+-- generated: 405c2e2c44d4
 NS.RegisterNamedMob(16389, {
     name = "Spectral Apprentice",
     subtitle = "Human",
@@ -5560,6 +5648,7 @@ NS.RegisterNamedMob(16389, {
 -- === END: 16389 ===
 
 -- === ENTRY: 16482 ===
+-- generated: 8fd26435686e
 NS.RegisterNamedMob(16482, {
     name = "Trapped Soul (Karazhan)",
     subtitle = "Wraith",
@@ -5614,6 +5703,7 @@ NS.RegisterNamedMob(16482, {
 -- === END: 16482 ===
 
 -- === ENTRY: 15547 ===
+-- generated: aee27295992b
 NS.RegisterNamedMob(15547, {
     name = "Spectral Charger",
     subtitle = "Skeletal horse",
@@ -5663,6 +5753,7 @@ NS.RegisterNamedMob(15547, {
 -- === END: 15547 ===
 
 -- === ENTRY: 16407 ===
+-- generated: f94ba0570edb
 NS.RegisterNamedMob(16407, {
     name = "Spectral Servant",
     subtitle = "Human",
@@ -5722,6 +5813,7 @@ NS.RegisterNamedMob(16407, {
 -- === END: 16407 ===
 
 -- === ENTRY: 16175 ===
+-- generated: b10d7c1adadc
 NS.RegisterNamedMob(16175, {
     name = "Vampiric Shadowbat",
     subtitle = "Bat",
@@ -5759,6 +5851,7 @@ NS.RegisterNamedMob(16175, {
 -- === END: 16175 ===
 
 -- === ENTRY: 16424 ===
+-- generated: b8c452dd9765
 NS.RegisterNamedMob(16424, {
     name = "Spectral Sentry",
     subtitle = "Human",
@@ -5824,6 +5917,7 @@ NS.RegisterNamedMob(16424, {
 -- === END: 16424 ===
 
 -- === ENTRY: 16468 ===
+-- generated: f3dcd61b814a
 NS.RegisterNamedMob(16468, {
     name = "Spectral Patron",
     subtitle = "Ghost",
@@ -5907,6 +6001,7 @@ NS.RegisterNamedMob(16468, {
 -- === END: 16468 ===
 
 -- === ENTRY: 19872 ===
+-- generated: 2cf191ae0f1e
 NS.RegisterNamedMob(19872, {
     name = "Lady Catriona Von'Indi",
     subtitle = "Ghost",
@@ -5981,6 +6076,7 @@ NS.RegisterNamedMob(19872, {
 -- === END: 19872 ===
 
 -- === ENTRY: 183317 ===
+-- generated: b64e2fc1342c
 NS.RegisterNamedMob(183317, {
     name = "Wanton Host",
     subtitle = "Wraith",
@@ -6045,6 +6141,7 @@ NS.RegisterNamedMob(183317, {
 -- === END: 183317 ===
 
 -- === ENTRY: 16459 ===
+-- generated: c32f6ca0213a
 NS.RegisterNamedMob(16459, {
     name = "Wanton Hostess",
     subtitle = "Banshee",
@@ -6124,6 +6221,7 @@ NS.RegisterNamedMob(16459, {
 -- === END: 16459 ===
 
 -- === ENTRY: 16461 ===
+-- generated: cd2e2af3fd77
 NS.RegisterNamedMob(16461, {
     name = "Zealous Paramour",
     subtitle = "Succubus",
@@ -6198,6 +6296,7 @@ NS.RegisterNamedMob(16461, {
 -- === END: 16461 ===
 
 -- === ENTRY: wizard_of_oz ===
+-- generated: 441ce4ecaa82
 NS.RegisterNamedMob("wizard_of_oz", {
     name = "Wizard of Oz",
     subtitle = "Varies",
@@ -6303,6 +6402,7 @@ NS.RegisterNamedMob("wizard_of_oz", {
 -- === END: wizard_of_oz ===
 
 -- === ENTRY: 21684 ===
+-- generated: 8eb2df3ccced
 NS.RegisterNamedMob(21684, {
     name = "King Llane",
     subtitle = "Human",
@@ -6335,6 +6435,7 @@ NS.RegisterNamedMob(21684, {
 -- === END: 21684 ===
 
 -- === ENTRY: 183322 ===
+-- generated: 931ca30bb0f5
 NS.RegisterNamedMob(183322, {
     name = "Zealous Consort",
     subtitle = "Satyr",
