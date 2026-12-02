@@ -853,8 +853,10 @@ function LorePanel.Render(resetScroll)
                         GameTooltip:Hide()
                     end)
                 else
+                    local rowCanSpend = canSpendInsight
+                        and NS.LoreEngine.CanInsightUnlockAbility(item.ability)
                     row.bg:SetColorTexture(0.07, 0.07, 0.09, 0.65)
-                    if canSpendInsight then
+                    if rowCanSpend then
                         row.accent:SetColorTexture(0.35, 0.92, 0.78, 0.8)
                         row.hl:SetColorTexture(0.35, 0.92, 0.78, 0.14)
                         row.insightIcon:SetVertexColor(0.35, 0.95, 0.80, 0.95)
@@ -870,7 +872,7 @@ function LorePanel.Render(resetScroll)
                     row.desc:Hide()
                     row:SetHeight(26)
 
-                    if canSpendInsight then
+                    if rowCanSpend then
                         row:SetScript("OnClick", function()
                             if not IsShiftKeyDown() then
                                 return
@@ -912,7 +914,7 @@ function LorePanel.Render(resetScroll)
                             "Witness this creature use this ability in combat — or continue defeating it — to uncover its details.",
                             1, 0.72, 0.25, true
                         )
-                        if canSpendInsight then
+                        if rowCanSpend then
                             GameTooltip:AddLine(" ", 1, 1, 1)
                             GameTooltip:AddLine(
                                 string.format(
@@ -923,7 +925,7 @@ function LorePanel.Render(resetScroll)
                                 ),
                                 0.35, 0.92, 0.78, true
                             )
-                        elseif insightInfo and insightInfo.zoneKey then
+                        elseif insightInfo and insightInfo.zoneKey and not canSpendInsight then
                             GameTooltip:AddLine(" ", 1, 1, 1)
                             GameTooltip:AddLine(
                                 string.format(

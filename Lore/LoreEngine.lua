@@ -1244,6 +1244,16 @@ local function GetAbilityStudyThreshold(ability, abilityIndex)
     return ABILITY_STUDY_CURVE[#ABILITY_STUDY_CURVE] + (idx - #ABILITY_STUDY_CURVE)
 end
 
+-- Insight unlocks are stored by spellID or name; an ability with neither could never read back
+-- as unlocked, so a charge spent on it would vanish.
+function LoreEngine.CanInsightUnlockAbility(ability)
+    if type(ability) ~= "table" then
+        return false
+    end
+    return type(ability.spellID) == "number"
+        or (type(ability.name) == "string" and ability.name ~= "")
+end
+
 local function IsAbilityUnlockedByInsight(mobData, ability)
     local unlocked = mobData and mobData.insightUnlocks and mobData.insightUnlocks.abilities
     if type(unlocked) ~= "table" or type(ability) ~= "table" then

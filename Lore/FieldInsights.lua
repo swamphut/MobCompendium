@@ -360,7 +360,7 @@ function LoreEngine.RecordFieldInsightKill(location, rank, creatureType)
 end
 
 function LoreEngine.SpendFieldInsightOnAbility(npcID, ability, abilityIndex, filterParent, filterZone, isInstanceHint)
-    if not npcID or type(ability) ~= "table" then
+    if not npcID or not LoreEngine.CanInsightUnlockAbility(ability) then
         return false, "Invalid ability."
     end
 
