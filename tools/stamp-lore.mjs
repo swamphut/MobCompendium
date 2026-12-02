@@ -14,7 +14,7 @@ import fs from "node:fs";
 import path from "node:path";
 import {
     ROOT_DIR,
-    SPECIES_FILE,
+    listSpeciesFiles,
     listZoneFiles,
     stampEntryBlock,
     isEntryBlockUnedited,
@@ -29,7 +29,7 @@ function main() {
     const dryRun = process.argv.includes("--dry-run");
     const totals = { files: 0, changedFiles: 0, stamped: 0, restamped: 0, unchanged: 0, editedKept: 0 };
 
-    const files = [SPECIES_FILE, ...listZoneFiles()].filter((f) => fs.existsSync(f));
+    const files = [...listSpeciesFiles(), ...listZoneFiles()].filter((f) => fs.existsSync(f));
     for (const filePath of files) {
         totals.files++;
         const src = fs.readFileSync(filePath, "utf8");
@@ -73,7 +73,7 @@ function main() {
     }
     console.log(`  Files ${dryRun ? "that would change" : "changed"}: ${totals.changedFiles}`);
     if (!dryRun && totals.changedFiles > 0) {
-        console.log(`  Review with: git diff --stat -- ${path.relative(ROOT_DIR, path.dirname(SPECIES_FILE))}`);
+        console.log(`  Review with: git diff --stat -- Lore`);
     }
 }
 

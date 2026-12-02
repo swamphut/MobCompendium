@@ -2,10 +2,10 @@
 /**
  * MobCompendium Offline Lore Validator & Linter
  *
- * Audits Lore/Species.lua, Lore/Zones/Zones.xml, and every Lore/Zones/*.lua for:
+ * Audits Lore/Species/Species.xml + Lore/Species/*.lua, and Lore/Zones/Zones.xml + Lore/Zones/*.lua for:
  *   1. Lua 5.1 long-string safety (no nested `[[` inside plain `[[ ... ]]`, balanced `[=[...]=]`)
  *   2. Balanced parentheses/braces outside strings & comments
- *   3. Zones.xml manifest sync (missing or unregistered zone files)
+ *   3. Species.xml & Zones.xml manifest sync (missing or unregistered lore files)
  *   4. Duplicate NamedMob npcIDs and duplicate Species IDs/aliases
  *   5. Missing Species references (named.species and [[species:...]] links)
  *   6. Spoiler hygiene (no static Habitat facts on Species, no Notes and trivia)
@@ -28,7 +28,8 @@ import { parseLuaData } from "./lua-data-parser.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
-const SPECIES_FILE = path.join(ROOT_DIR, "Lore", "Species.lua");
+const SPECIES_DIR = path.join(ROOT_DIR, "Lore", "Species");
+const SPECIES_XML_FILE = path.join(SPECIES_DIR, "Species.xml");
 const ZONES_DIR = path.join(ROOT_DIR, "Lore", "Zones");
 const ZONES_XML_FILE = path.join(ZONES_DIR, "Zones.xml");
 
@@ -462,31 +463,67 @@ function main() {
         }
     }
 
-    // 2. Parse & validate Lore/Species.lua
+    // 2. Check Species.xml manifest sync & validate every Lore/Species/*.lua
+    const diskSpeciesFiles = [];
+    if (fs.existsSync(SPECIES_DIR)) {
+        for (const entry of fs.readdirSync(SPECIES_DIR, { withFileTypes: true })) {
+            if (entry.isFile() && entry.name.toLowerCase().endsWith(".lua")) {
+                diskSpeciesFiles.push(entry.name);
+            }
+        }
+    }
+    const xmlSpeciesFiles = new Set();
+    if (fs.existsSync(SPECIES_XML_FILE)) {
+        const xml = fs.readFileSync(SPECIES_XML_FILE, "utf8");
+        for (const m of xml.matchAll(/<Script\s+file="([^"]+)"\s*\/>/gi)) {
+            const relWin = m[1].replace(/\//g, "\\");
+            xmlSpeciesFiles.add(relWin);
+            const full = path.join(SPECIES_DIR, relWin.replace(/\\/g, path.sep));
+            if (!fs.existsSync(full)) {
+                errors.push(`Lore/Species/Species.xml references missing file: ${relWin}`);
+            }
+        }
+    } else {
+        errors.push("Missing Lore/Species/Species.xml");
+    }
+    const xmlSpeciesLower = new Set([...xmlSpeciesFiles].map((f) => f.toLowerCase()));
+    for (const f of diskSpeciesFiles) {
+        if (!xmlSpeciesLower.has(f.toLowerCase())) {
+            warnings.push(`Unregistered species file (not in Species.xml): Lore\\Species\\${f}`);
+        }
+    }
+
     const speciesIds = new Map(); // id -> file
     const speciesAliases = new Map(); // alias -> canonicalId
     const keywordOwners = new Map(); // lowerKeyword -> Set<speciesId>
     const speciesLinksToCheck = []; // { file, target }
     const npcLinksToCheck = []; // { file, target }
+    stats.speciesFiles = diskSpeciesFiles.length;
 
-    if (fs.existsSync(SPECIES_FILE)) {
-        const spSrc = fs.readFileSync(SPECIES_FILE, "utf8");
+    if (diskSpeciesFiles.length === 0) {
+        errors.push("No species files found in Lore/Species/");
+    }
+
+    for (const fileName of diskSpeciesFiles.sort()) {
+        const fullPath = path.join(SPECIES_DIR, fileName);
+        const rel = path.relative(ROOT_DIR, fullPath).replace(/\\/g, "/");
+        const spSrc = fs.readFileSync(fullPath, "utf8");
         stats.totalBytes += Buffer.byteLength(spSrc, "utf8");
-        const spSyntaxErrors = checkLuaSyntax(SPECIES_FILE, spSrc);
+        const spSyntaxErrors = checkLuaSyntax(fullPath, spSrc);
         errors.push(...spSyntaxErrors);
         // The full parse only runs on files whose brackets and strings are sound, so one broken
         // string is reported once instead of cascading into parser noise.
         if (spSyntaxErrors.length === 0) {
-            checkLoreStructure("Lore/Species.lua", spSrc, structureOut, aliasClaims, primaryMobIDs);
+            checkLoreStructure(rel, spSrc, structureOut, aliasClaims, primaryMobIDs);
         }
 
         // Direct RegisterSpecies scan (works for both generated and hand-authored entries)
         for (const m of spSrc.matchAll(/NS\.RegisterSpecies\(\s*"([^"]+)"\s*,/g)) {
             const id = m[1].toLowerCase();
             if (speciesIds.has(id)) {
-                errors.push(`Lore/Species.lua: Duplicate Species ID '${m[1]}'`);
+                errors.push(`${rel}: Duplicate Species ID '${m[1]}' (already in ${speciesIds.get(id)})`);
             } else {
-                speciesIds.set(id, "Lore/Species.lua");
+                speciesIds.set(id, rel);
                 stats.species++;
             }
         }
@@ -543,8 +580,6 @@ function main() {
                 npcLinksToCheck.push({ file: `Species:${spId}`, target: lm[1].trim().toLowerCase() });
             }
         }
-    } else {
-        errors.push("Missing Lore/Species.lua");
     }
 
     // Check duplicate species keywords
@@ -665,6 +700,7 @@ function main() {
     const sizeMB = (stats.totalBytes / (1024 * 1024)).toFixed(2);
     console.log("=== MobCompendium Lore Validation Report ===");
     console.log(`  Zone files:              ${stats.zoneFiles} (${sizeMB} MB total lore)`);
+    console.log(`  Species files:           ${stats.speciesFiles}`);
     console.log(`  Named mobs:              ${stats.namedMobs}`);
     console.log(`  Species (+ aliases):     ${stats.species} (+ ${stats.speciesAliases} aliases)`);
     console.log(`  Syntax / hard errors:    ${errors.length}`);

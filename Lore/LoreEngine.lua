@@ -1789,7 +1789,7 @@ end
 
 -- Resolves all lore layers for a selected mob:
 --   Layer 1: Unique named mob entry (Lore/Zones/*.lua)
---   Layer 2/3: Species/Faction entry + regional context (Lore/Species.lua)
+--   Layer 2/3: Species/Faction entry + regional context (Lore/Species/*.lua)
 function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHint)
     local mobData, resolvedID = LoreEngine.FindDBEntryForNpcID(npcID)
     local effectiveID = resolvedID or npcID

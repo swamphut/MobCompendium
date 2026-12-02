@@ -1,0 +1,2198 @@
+-- Species & Faction lore entries (F) for MobCompendium.
+-- Adapted from Warcraft Wiki (https://warcraft.wiki.gg), licensed under CC BY-SA 4.0.
+-- Safe to hand-edit in any text editor; save and type /reload in WoW to see changes.
+local _, NS = ...
+
+-- === ENTRY: faerie_dragon ===
+-- generated: 1f7d8a04e241
+NS.RegisterSpecies("faerie_dragon", {
+    kind = "species",
+    title = "Faerie dragon",
+    subtitle = "Species",
+    source = "Faerie dragon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "faerie dragon" },
+    facts = {
+        { "Faction", "Independent, Cenarion Circle, Night elves (Alliance), Draenei" },
+    },
+    summary = [=[
+        Faerie dragons (also known as sprites, sprite darters, blink dragons, fey dragons, fae dragons, or fey drakes) are diminutive, intelligent creatures that look like flying lizards (much like a chameleon with butterfly wings). Though not actual dragons, these mystical-looking creatures police the Emerald Dream from magic due to their intrinsic connection to the realm and their natural affinity for finding fonts of power. As such they are immune to magic. Thanks to their abilities, the priestesses of Elune have often called upon the faerie dragons to aid in the defense of Azeroth.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                The faerie dragons of Ashenvale are known for their playful demeanor, seemingly disappearing on a whim. The more mischievous ones will often materialize out of nowhere to save their allies, or simply to mock their foes. One wouldn't know it from looking at them, but the lovely faerie dragons can be truly fearsome if trained properly. They elaborately command the arcane for both offensive and defensive purposes: absorb it, redirect it, even nullify it entirely. Other skills include the ability to disappear and blink from one location to another. They're nearly harmless alone, but in large numbers, they can have a stunning effect on a battle. Faerie dragons can speak, but few of them choose to do so. The faerie dragons that dwell near Nordrassil in Mount Hyjal can see through enemy illusions. They are quite intelligent and able to speak, albeit some with broken grammar, in a variety of local languages. The faerie dragon, Pip serves as a member of the Council of Dreams, and is capable of fully articulate speech.
+
+                This creature resembles a dragon in some respects, but feathery antennae sprout from its head and its wings are moth-like. Its turquoise scales shimmer in the sparkles that dance from its body. It turns its head to look at you with a beady black eye before emitting a small keen. They have a powerful natural defense against magic and the unique ability to phase out of reality. Their defense seems to work by encasing themselves within a strong energy shield that repels most magic and conventional attacks. While in this form they can siphon the unused magical energy wasted in basic spell casting, and then focus, amplify, and direct it back at the unfortunate caster in a sort of "feedback" attack. This ability is very powerful but requires a great deal of effort, and can only be used sporadically, requiring the dragon to rest between uses.
+
+                After the second invasion of the Burning Legion, Malfurion Stormrage summoned faerie dragons from the Emerald Dream to help purge the night elf forests of demonic magics. The creatures were also briefly called into service during the night elves' hunt for Illidan Stormrage. However, the faerie dragons were not part of the actual military hierarchy of the Sentinels. The faerie dragons and chimaera are simply somewhat intelligent animals with ties to the Emerald Dream and Nordrassil, respectively. These beings all assisted the night elves not due to a desire to help them in particular, but because the night elves were the largest local force who opposed the Burning Legion. Short of a planetary threat, it is rare to see mountain giants, faerie dragons, or chimaera fighting with a mortal army. In any case, the vast majority of the faerie dragons have since returned to the Emerald Dream, with only a few populations left on Azeroth.
+
+                Larger breeds of faerie dragons have been seen that resemble traditional dragonkin. They seem to share the same abilities of their smaller counterparts, albeit in greater power. A number of them were used as mounts by the draenei on Draenor, but they have also been seen on Azeroth and as defenders of the Emerald Dream. A breed of faerie dragons known as Whimsydrakes were used as companions by adventurers during the incursion of the dream by the primal incarnate, Fyrakk. These playful protectors of the Emerald Dream may be larger than their relatives, the faerie dragons, but they are no less mischievous. Whimsydrakes have a tendency to phase out of reality when mounted by a rider they dislike.
+
+                Moon Priestess Lasara used the Altar of Elders to transform Alliance adventurers into faerie dragons during the Battle for Darkshore.
+            ]=],
+        },
+        {
+            title = "Locations",
+            text = [=[
+                The only large population left on Azeroth is located in the untainted forests of Feralas and Ashenvale due to their abundance of elven ruins and many abandoned moonwells. The Grimtotem tribe of tauren has recently been endangering the group in Feralas, capturing them for experimental use. There have also been reports of the faerie dragons in the Talon Den in Stonetalon Mountains. It is likely that when the druids of the den awoke from the Emerald Dream, the dragons came with them in some way, such as Nal'taszar.
+
+                These creatures have also been found in Dire Maul's west wing, but fell prey to the ghostly Highborne and now serve them as pets. One faerie dragon can also be found in the Barrens, inside the Wailing Caverns. Altered by the Emerald Nightmare, this one is called a "Deviate" Faerie Dragon.
+
+                Faerie dragons can also be found in the Whispering Forest in Tirisfal Glades, where they converge around the mushroom ring at regular intervals to sing to one another, dancing, and lighting up the forest with their strange ritual. Some can also be found in Mount Hyjal, the Blade's Edge Mountains, and even in Pandaria. The alternate Shadowmoon Valley of an alternate Draenor's past also features wild faerie dragons, found on the Shimmer Moor.
+            ]=],
+        },
+        {
+            title = "Draenor",
+            text = [=[
+                Enormous faerie dragons, called fey dragons, are also found in alternate Shadowmoon Valley on the alternate Draenor, where they serve as mounts for the draenei. Many of them dwell in the Shimmer Moor, and the Draakorium is a draenei town where the dragons are raised and trained to become mounts.
+
+                Given that faerie dragons are closely tied to the Emerald Dream it initially seemed impossible for them to appear on Draenor, as the Dream was originally thought to have been created specifically for Azeroth. Now that the Dream is understood to extend to worlds other than Azeroth, it is possible for faerie dragons to exist outside of Azeroth.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[In the expansion they are tamable as part of the Lesser Dragonkin hunter pet family.]=],
+        },
+    },
+})
+-- === END: faerie_dragon ===
+
+-- === ENTRY: fel_beast ===
+-- generated: 80f4db45f3af
+NS.RegisterSpecies("fel_beast", {
+    kind = "species",
+    title = "Fel beast",
+    subtitle = "Species",
+    source = "Fel beast",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fel beast" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Fel beasts (also known as fel core hounds) are core hounds, but made of green fel energies instead of lava.
+
+        After the Opening of the Dark Portal some demonic core hounds stormed into Azeroth. The ones in Shadowmoon Valley were spawned from the Hand of Gul'dan. Baelmon the Hound-Master summons them from a world on the other side of Death's Door.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Felmaw Emberfiend",
+        },
+        {
+            name = "Feltotem Demonkindre",
+        },
+        {
+            name = "Infernal Hound (removed)",
+        },
+        {
+            name = "Lesser Wrath Hound",
+        },
+        {
+            name = "Portal Hound (removed)",
+        },
+        {
+            name = "Spawn of Uvuros",
+        },
+        {
+            name = "Summoned Wrath Hound",
+        },
+        {
+            name = "Throne Hound (removed)",
+        },
+        {
+            name = "Wrath Hound",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Main article: Core hounds as a hunter pet
+                Fel beasts are part of the core hound family of exotic Ferocity pets, only being tamable by hunters with Exotic Beasts. Fel beasts can be found in Shadowmoon Valley or Tol Barad, but unfortunately only Uvuros knows Ancient Hysteria.
+            ]=],
+        },
+    },
+})
+-- === END: fel_beast ===
+
+-- === ENTRY: fel_cannon ===
+-- generated: 9edd31e55d84
+NS.RegisterSpecies("fel_cannon", {
+    kind = "species",
+    title = "Fel cannon",
+    subtitle = "Species",
+    source = "Fel cannon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fel cannon" },
+    facts = {},
+    summary = [=[
+        Fel cannons are cannons infused with fel energy and used by the Burning Legion to protect the territory they have claimed for themselves. They shoot fel cannonballs, but have a boiler grill on the front in the stead of a barrel.
+
+        There are two types of fel cannons, one that only fires at ground units and one that only fires at aerial units (see Legion Flak Cannon).
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Death's Door Fel Cannon",
+        },
+        {
+            name = "Fel Cannon",
+        },
+        {
+            name = "Fel Cannon MKI",
+        },
+        {
+            name = "Fel Cannon",
+            text = [=[Fear]=],
+        },
+        {
+            name = "Fel Cannon",
+            text = [=[Hate]=],
+        },
+        {
+            name = "Legion Fel Cannon",
+        },
+        {
+            name = "Legion Fel Cannon MKII (removed)",
+        },
+        {
+            name = "Legion Flak Cannon",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: fel_cannon ===
+
+-- === ENTRY: fel_crystal ===
+-- generated: a0d10f04dc1e
+NS.RegisterSpecies("fel_crystal", {
+    kind = "species",
+    title = "Fel crystal",
+    subtitle = "Species",
+    source = "Fel crystal",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fel crystal" },
+    facts = {},
+    summary = [=[
+        Fel crystals, also known as demonic crystals, are floating crystals that are used to imprison and store fel energies or demonic entities.
+
+        The Burning Legion makes extensive use of fel crystals as power batteries and anchors for their various structures and defenses such as the spires of woe.
+
+        After the Third War, the blood elves notably imprisonned demons, which they used to maintain their architectural structures in lieu of the Sunwell's energies. As of the Invasion of Pandaria, the fel crystals of Quel'Thalas were either removed or depleted, as Grand Magister Rommath stated that they were "once" used to enslave demonic energy.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: fel_crystal ===
+
+-- === ENTRY: fel_lord ===
+-- generated: fe9a7fad864b
+NS.RegisterSpecies("fel_lord", {
+    kind = "species",
+    title = "Fel lord",
+    subtitle = "Species",
+    source = "Fel lord",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fel lord" },
+    facts = {
+        { "Faction", "Burning Legion" },
+    },
+    summary = [=[
+        Fel lords are a type of large and powerful mo'arg demons in service of the Burning Legion. Towering over their lesser minions, they often wield massive, yet slow weapons. Speculated by some scholars of the Legion to be an evolved version of the common felguard, fel lords serve as enforcers in the direct service of Archimonde. Their cruelty is matched only by their brute force.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: fel_lord ===
+
+-- === ENTRY: fel_orc ===
+-- generated: 047912f2e036
+NS.RegisterSpecies("fel_orc", {
+    kind = "species",
+    title = "Fel orc",
+    subtitle = "Species",
+    source = "Fel orc",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fel orc" },
+    facts = {
+        { "Leader", "Unknown" },
+        { "Faction", "Fel Horde (Illidari), Formerly:, Burning Legion, Warsong clan, Magtheridon's Forces, Alternate Draenor:, Iron Horde (Burning Legion)" },
+    },
+    summary = [=[
+        Fel orcs (also known as chaos orcs and blood orcs) are corrupted orcs created by the continual consumption of pit lord blood, which has caused them to be completely consumed by madness and bloodlust. They are easily distinguishable from regular orcs by their red skin, glowing red eyes, longer tusks, and spiky growths all over their body. The alternate Draenor fel orcs are the result of orcs drinking the blood of Mannoroth and have similar features to the Outland ones, albeit with black and grey skin and glowing green eyes instead of red.
+
+        They first appeared in the form of the corrupted forces of Grommash Hellscream during the Third War. They later made the bulk of the army of the former ruler of Outland, Magtheridon. When Illidan Stormrage overthrew him, he took control of his Fel Horde and imprisoned the pit lord, using his blood to produce more fel orcs for the Illidari.
+
+        After the alternate Gul'dan took control of the Iron Horde and bound it to the Burning Legion, many orcs of the alternate Draenor became fel orcs as well. They are the result of orcs drinking the blood of Mannoroth and have similar features to the Outland ones, albeit with black and grey skin and glowing green eyes instead of red.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance and characteristics",
+            text = [=[
+                The consumption of pit lord blood results in a blood haze, uncontrollable bloodlust, and physical changes as well. Even those who were transformed unwillingly end up exhibiting these traits. The Illidari fel orcs are produced using an elixir. The procedure is extremely painful and tends to drive subjects mad. In spite of becoming fel orcs, the Fel Horde was more than willing to declare war on their former demon masters, being a willing part of the Illidari. The orc Mor'ghor was alluded to having deeper loyalties to Deathwing as well. As seen with Grommash Hellscream, the process of becoming a fel orc can be reversed.
+
+                The standard Outland fel orc has red skin, with most having a ridge of long, sharp spines coming out of its back. Bony horns grow from its arms and hands. Its eyes are bloodshot and glow red, and six long and thin fangs grow out of its mouth. Its ears are stubbier than orc ears, coming to a blunt point. These features signify a fel orc as much as its maddened lust for destruction. Fel orc blood is described as bubbling, as if full of rage. Most fel orcs have lived for years in Outland with the corruption, and this has led to greater mutations. These fel orcs are formidable foes, with even the weakest among their number being just as powerful as any normal green-skinned orc. They are also larger, meaner, and more cunning than the average orc.
+
+                The fel orcs of alternate Draenor instead feature gray skin with black, horn-like growths, glowing green eyes, and glowing green "cracks" on the skin and aforementioned growths. The reason for this difference in appearance is unknown, as alternate Gul'dan himself, who had previously drunk the blood of Mannoroth, only gained green skin and red eyes, without the gray skin and mutations. According to Vindicator Krethos, Gul'dan's poison turned the already ferocious orcs into "hateful, vicious creatures with no soul" while Shadow Hunter Denjai describes the fel orcs as "monsters", "fel beasts" and "soulless savages". The blood of Draenic fel orcs remains warm to the touch long after the orc is killed.
+
+                Fel dire orcs of the alternate Draenor instead have red skin like their main universe counterparts.
+            ]=],
+        },
+        {
+            title = "Known clans in Outland",
+            text = [=[
+                Here follows a list of known clans that, at least parts of which, have allied with the Fel Horde:
+                - Bleeding Hollow clan — Serve as archers, warriors, and casters. Uncorrupted Bleeding Hollow orcs have instead joined the Mag'har in Garadar.
+                - Bonechewer clan — Serve primarily as warriors and casters.
+                - Dragonmaw clan — Enslave nether drakes for the Illidari.
+                - Laughing Skull clan — Serve primarily as rogues and enforcers.
+                - Shattered Hand clan — Serve as warriors and enforcers, though a small number of casters have been seen around Hellfire Citadel.
+                - Shadowmoon clan — Serve primarily warlocks and channelers of the blood of Magtheridon.
+                - Thunderlord clan - Said to have been transformed into fel orcs by the blood of Mannoroth. Despite this, there are no fel orcs seen from the Thunderlord clan in the game.
+            ]=],
+        },
+        {
+            title = "Units in Warcraft III",
+            text = [=[
+                Chaos/Fel orc units were featured in the campaigns
+                - Chaos Grunt / Fel Orc Grunt
+                - Chaos Peon / Fel Orc Peon
+                - Chaos Raider / Fel Orc Raider
+                - Chaos Kodo Beast / Fel Orc Kodo Beast
+                - Chaos Warlock / Fel Orc Warlock
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Illidan, Hellfire Citadel, Kargath Bladefist, Fel Horde, Blood Furnace, Ominous Letter
+            -- zones = { "" },
+            text = [=[
+                After Magtheridon was defeated by Illidan and imprisoned, the fel orcs stayed in Hellfire Citadel, keeping guard over the captured pit lord as servants of Illidan. The new Lord of Outland had continued using the blood of Magtheridon to create more fel orcs to follow him under Kargath Bladefist and his Fel Horde. A letter recovered from one of the orcs revealed that Illidan was not pleased with the orcs' progress with the defense of the Blood Furnace. They are capturing many orcs, and Mag'har, then experimenting on them to create fel orcs.
+
+                Caza'rez of the Horde was working on a cure for the fel orcs converted by the Illidari.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, Horde Portal-Sentries, Dark Portal, Quartermaster Dekrok, Horde, Mag'har
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm, red-skinned orcs could be found among the Horde Portal-Sentries that were guarding the Dark Portal. The general goods vendor, Quartermaster Dekrok, also had a red-skinned orc model. They may be Horde-aligned fel orcs, another color of Mag'har, or this may be a simple skin error.
+
+                As the leader of the Shadow Council in Felwood, Shadow Lord Fel'dan appeared as a fel orc and was said to be more demon than orc now.
+
+                A group of Dragonmaw fel orcs, led by the former Illidari lieutenant Mor'ghor, traveled from Outland to the Twilight Highlands to enslave the Dragonmaws who had remained on Azeroth. However, Mor'ghor and his fel orcs were ultimately defeated by the forces of Garrosh Hellscream, Warchief of the Horde, and Warlord Zaela of the Dragonmaw.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: Sean Copeland, Iron Horde, Mannoroth, Dia Darkwhisper, Blademaster Jubei'thos, Hellfire High Council
+            -- zones = { "" },
+            text = [=[
+                On the alternate Draenor, alternate Gul'dan and his followers were described as fel orcs, but had green skin rather than red skin and mutations. Sean Copeland clarified that these orcs are fel-corrupted but not true "fel orcs."
+
+                After the Iron Horde suffered devastating losses, Gul'dan took control of the faction by capturing alternate Grommash Hellscream and convincing alternate Kilrogg Deadeye, Warlord of the alternate Bleeding Hollow clan, to drink the blood of Mannoroth (who had much earlier been slain by Grommash) and transform into a fel orc. Thousands of Iron Horde orcs then accepted the blood of Mannoroth, transforming them into fel orcs as well, but none grew as powerful as three champions: Dia Darkwhisper, alternate Gurtogg Bloodboil, and Blademaster Jubei'thos. Tainted with fel sickness, the three began serving Gul'dan as both Highguard and Council of War, becoming known as the Hellfire High Council.
+
+                Fel orc forces can be found serving the Legion throughout Tanaan Jungle — mainly at the Iron Front, the Fel Forge and atop the alternate Throne of Kil'jaeden — and in the halls of alternate Hellfire Citadel. The Hand of the Prophet draenei forces stationed in the jungle argued that if their leader, alternate Velen, were there to guide them, he would not simply give up on the entire race, and while the draenei's eredar brothers are seemingly lost forever, the orcs of Azeroth did manage to break free from the Burning Legion. Thus, Alliance heroes were sent out to gather vials of fel orc blood for draenei scholars to study in the hopes of finding a way to reverse the corruption process. Similarly, Lady Liadrin and her Blood Knights believed there to be a way back for the fel orcs and also asked for blood samples from freshly turned orcs. However, not every member of the Horde forces in Tanaan had as bright of an outlook on the fel orcs' chance at redemption.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Shadow Council, Broken Isles, Lord Malgath, demon, Assault on Violet Hold
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion, fel orc members of the Shadow Council could be found on the Broken Isles, such as Lord Malgath who assisted the demons in the Assault on Violet Hold. Several fel orc warlocks could be found aboard Kil'jaeden's command ship. Other fel orcs from Outland could also be seen imprisoned in the Vault of the Wardens.
+            ]=],
+        },
+    },
+})
+-- === END: fel_orc ===
+
+-- === ENTRY: fel_reaver ===
+-- generated: 026aa6f8f8d9
+NS.RegisterSpecies("fel_reaver", {
+    kind = "species",
+    title = "Fel reaver",
+    subtitle = "Species",
+    source = "Fel reaver",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fel reaver" },
+    facts = {},
+    summary = [=[
+        Fel reavers are enormous demonic machines. They are immensely powerful foes and are constantly emitting fel green smoke.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Fel Reaver",
+        },
+        {
+            name = "Fel Reaver Sentinel",
+        },
+        {
+            name = "Fel Reaver Sentry",
+        },
+        {
+            name = "Fel-Infused Destructor",
+        },
+        {
+            name = "Garothi Annihilator",
+        },
+        {
+            name = "Garothi Decimator",
+        },
+        {
+            name = "Garothi Demolisher",
+        },
+        {
+            name = "Inactive Fel Reaver",
+        },
+        {
+            name = "Legion Hold Fel Reaver",
+        },
+        {
+            name = "Scrapped Fel Reaver",
+        },
+        {
+            name = "Shadowsword Guardian",
+        },
+        {
+            name = "Wrath Reaver",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Fel reavers cover ground with incredible speed, due to their long legs and an internal power core that is "powered by a scalding core of fel fire" that "burns much hotter than normal fire", and cannot be fueled by nether gas. They also seem to have a Heart of some kind that 'beats'.
+
+                It is said that the cunning mo'arg engineers of the Burning Legion pushed their gan'arg workers for weeks in the construction of the first fel reaver, a massive construct that could easily raze fortified towers or tear the wings off an airborne gryphon. The forge camps then began to mass-produce these fel reavers to smash the mortal forces of Outland.
+
+                Currently not much else is known about the reavers' construction or origin beyond that. The Burning Legion uses them as sentinels all around Hellfire Peninsula, including around their forges to the north (Rage and Mageddon) to oversee the work on their cannons. Much of what is known about fel reavers comes from observing the Fel Reavers in Hellfire Peninsula, which patrol around the region, killing unprepared travelers that wander within range.
+
+                Two locations in Hellfire Peninsula are based around ruined fel reavers. Reaver's Fall, in eastern Hellfire Peninsula, is the location of remains of a destroyed fel reaver, with a handful of trolls, orcs, and tauren cheering and dancing around the fel debris. At this area, players can execute bombing runs against the legion front. Another area, Expedition Point, is near the gateways of the Legion. It is also built around fel reaver parts that are being forever hacked away at to bring to Stormwind City in order to be melted down and remade as weapons to use against the Legion.
+
+                There are inactive fel reavers parked at Forge Camp: Terror and Forge Camp: Wrath in the Blade's Edge Mountains. Some are also parked in Forge Base: Oblivion and Forge Base: Gehenna in Netherstorm. Also in Netherstorm, a Scrapped Fel Reaver can be found in the Heap, and Doctor Vomisa, Ph.T. built a Scrap Reaver X6000. Legion Hold Fel Reavers can be found inactive and undergoing some sort of charging/construction process in Shadowmoon Valley, and players can control a Fel Reaver Sentinel at nearby Invasion Point: Cataclysm. Parts of fel reavers can be found in many Forge Sites around Outland, but few have actually been produced.
+
+                Shadowsword Guardians, a type of fel reaver, can be fought in Sunwell Plateau.
+
+                The Iron Reaver, the plans for which was found in the workshop of Siegecrafter Blackfuse following the Siege of Orgrimmar, was inspired by the fel reavers. The project was completed after his death to serve the Iron Horde, but was later retrofitted to use fel energy.
+
+                In the last moments of his life, Varian Wrynn destroyed a gigantic fel reaver, in order to release the Skyfire from its grasp, knowing full well he would be trapped with the demons in front of the Tomb of Sargeras.
+
+                Many fel reavers were the product of Kin'garoth, the engineer of the apocalypse.
+            ]=],
+        },
+    },
+})
+-- === END: fel_reaver ===
+
+-- === ENTRY: felblood_elf ===
+-- generated: be389eb18995
+NS.RegisterSpecies("felblood_elf", {
+    kind = "species",
+    title = "Felblood elf",
+    subtitle = "Species",
+    source = "Felblood elf",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "felblood elf" },
+    facts = {
+        { "Leader", "Kael'thas Sunstrider" },
+        { "Organization", "Shadowsword" },
+        { "Faction", "Sunfury, Burning Legion" },
+    },
+    summary = [=[
+        The felblood elves (or felbloods) are an offshoot of the blood elf race that — like fel orcs before them — have been corrupted by the Burning Legion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                In addition to bearing runic tattoos, they have developed various demonic features, such as unnatural skin and hair colors, horns, and what appear to be small, black-feathered wings — as well as cracks and openings in their skin, which reveal green fel energy glowing from within. Their cuspid teeth are prominent and drape idly out of their mouths during speech, giving them a vampire-like appearance. Unlike the Wretched, who lose most of their hair, felblood elves seem to bypass this aspect of corruption.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Prince Kael'thas Sunstrider, Kil'jaeden, Outland, Dark Portal, Felblood Initiate, Throne of Kil'jaeden
+            -- zones = { "" },
+            text = [=[
+                The felblood elves were a group of Prince Kael'thas Sunstrider's most loyal followers, who were rewarded by Kil'jaeden with the gift of being allowed to gorge themselves on demonic blood for days for remaining in Outland, even as many of his blood elves retreated through the Dark Portal.
+
+                Among them, Felblood Initiates remained behind at the Throne of Kil'jaeden in the Hellfire Peninsula, where they feasted on siphoned fel energy from Suspended Terrorguards, though many were counted amongst Kael's invading forces on the Isle of Quel'Danas. There, a felblood named Selin Fireheart could be found in the Magisters' Terrace, while a force known as the Shadowsword resided in the Sunwell Plateau — appearing to be responsible for the capturing of M'uru from the secret chamber beneath the Blood Knight headquarters.
+            ]=],
+        },
+    },
+})
+-- === END: felblood_elf ===
+
+-- === ENTRY: felguard ===
+-- generated: 4bb928caafa8
+NS.RegisterSpecies("felguard", {
+    kind = "species",
+    title = "Felguard",
+    subtitle = "Species",
+    source = "Felguard",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "felguard" },
+    facts = {
+        { "Leader", "Sargeras" },
+        { "Faction", "Burning Legion" },
+    },
+    summary = [=[
+        Felguard (or Fel Guard and sometimes pluralized as felguards) are demons of the mo'arg race that serve as the Legion's rank and file demonic soldiers and front-line troops. They are fearless and unwaveringly loyal to their master's godlike will. They are almost always seen with heavy, two-handed weaponry. They are slow to strike, but hit quite hard, and are more agile than they look. Felguard are among the demons Sargeras fought against while he was still part of the Pantheon of Order.
+
+        During the Battle for the Broken Shore which marked the beginning of the Burning Legion's third invasion of Azeroth, felguard units managed to injure both leaders of the Alliance and the Horde, High King Varian Wrynn and Warchief Vol'jin. The former was impaled and held for alternate Gul'dan, while the latter was fatally poisoned with fel through a spear wound.
+    ]=],
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                The felguard are tall, broad-shouldered, muscly celestial warriors who wield weapons of a generally twisted, curving variety. The felguard's skin ranges from blue, red, yellow/orange to various shades of these colors and black. The majority have large horns or spines protruding from their backs, and smaller ones on their forehead.
+
+                Felguard armor tends to cover their right arm, legs, back, and head, and they seem to choose from a small variety of giant, cruel-looking axes or swords and have not been reported to use shields or other types of weapons. The felguard legs are always covered in armor when they are in combat.
+
+                Speculated by some scholars of the Legion to be an evolved version of the common felguard, the fel lords serve as enforcers in the direct service of Archimonde. Their cruelty is matched only by their brute force.
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                - Felguard
+                - Bloodfiend
+                - Overlord
+            ]=],
+        },
+    },
+})
+-- === END: felguard ===
+
+-- === ENTRY: felhound ===
+-- generated: 1abb570cdcd9
+NS.RegisterSpecies("felhound", {
+    kind = "species",
+    title = "Felhound",
+    subtitle = "Species",
+    source = "Felhound",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "felhound" },
+    facts = {},
+    summary = [=[
+        Felhounds (also known as fel hounds, felbeasts, felhunters, hellhounds, manastalkers, fel demons, and fel stalkers) are ugly, red, spined creatures from the depths of the Twisting Nether. Felhounds are demon hounds used by the pit lords to sniff out sources of magic wherever they be found. Felhounds, who feed upon magic itself, are fond of draining the energies of hapless wizards and then ripping their bodies to shreds. Each has two tendrils, ending in a sucker of sorts, which they use to drain their prey's power and, eventually, their life. They serve as the forerunners of the Burning Legion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Not of natural origins, but demons born purely out of fel energy rather than a non-demon race corrupted by it. Felhounds are demons out of nightmare, in some ways lupine in form, but monstrously distorted, as if some insane god had created them out of the depths of his madness. The face most resembles some peculiar cross between a wolf and a reptile and from their long, savage jaws jutted scores of tall, sharp teeth. They have low-set horns that curled down and forward, their scaly hides were colored a deathly crimson accented by savage splatterings of black, their backs fluttering a crest of wild, shaggy brown fur. Each three-toed paw ending in sharp claws more than half a foot long and their back legs slightly shorter than the front. Atop their backs thrust two long, whiplike, leathery tentacles that ended in tiny sucker mouths.
+
+                The scourge of any spellcaster, the felbeasts were an especially insidious foe, for they hunted those with the gift for magic and drank from them until nothing but husks. It mattered not whether a spellcaster was a sorcerer, wizard, or druid, the magic that they used quickly became a part of them. By draining the magic out of its victims, the beast also devoured their life force. Given enough energy to devour, the demonic hounds could multiply themselves several times over, creating an epidemic of evil. Rhonin had studied their corpses and read all the information gathered about them. He had heard tales of the hounds multiplying themselves, but only have gorging on magic. During the first Burning Legion invasion, the felhounds were commanded by Hakkar the Houndmaster. With a crack of his magic whip, he could summon them into existence from the demonic plane.
+            ]=],
+        },
+        {
+            title = "Third War",
+            text = [=[
+                Upon the summoning of Archimonde the Defiler, the Burning Legion sent seven of these beasts to assist the death knight Arthas Menethil in defending the lich Kel'Thuzad from the Kirin Tor, the Mages' Guild, and the Sorcerer's League. Since the felhounds possessed the Mana Burn ability, they were highly effective against enemy spellcaster units, such as Priest, sorceresses, and even archmage heroes.
+
+                Later, while larger demons, such as infernals and doomguard destroyed buildings, the felhounds would go after the human villagers and kill them. Some of them alongside doomguard guarded Grommash Hellscream's chambers in the Barrens. Thrall killed these demons in order to gain access and utilize the soul gem on Grom as part of Jaina Proudmoore's plan to free him from the Legion's influence.
+
+                They also appeared in Felwood where they made up a few of the attack waves on Illidan Stormrage's base and also protected Tichondrius. Many of the attack waves launched against the stalwart World Tree defenders (humans, orcs, and night elves) would frequently be composed by felhounds.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            text = [=[Several felhounds served the nathrezim Highlord Xaraax in the Hidden citadel in Hellfire Peninsula.]=],
+        },
+        {
+            title = "Variations",
+            text = [=[
+                - Charhound
+                - Felstalker
+                - Gloomhound
+            ]=],
+        },
+        {
+            title = "As a minion",
+            text = [=[
+                The Felhunter is the fourth demonic minion available to a warlock, summoned through the Summon Felhunter ability, available at level 30. It possesses several anti-caster abilities.
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                Felhounds first appeared in Warcraft III: Reign of Chaos. They were as fast as Knights, as resistant as an un-upgraded Grunt, and possessed the Mana Burn ability, which deducted a target enemy's current mana pool by a maximum of 100, dealing damage equal to the amount of mana burned. They also had a Chaos type attack, making them more effective against buildings than regular units.
+
+                Variants:
+                - Fel Beast
+                - Fel Stalker
+                - Fel Ravager
+            ]=],
+        },
+    },
+})
+-- === END: felhound ===
+
+-- === ENTRY: felstalker ===
+-- generated: b13dae22fb88
+NS.RegisterSpecies("felstalker", {
+    kind = "species",
+    title = "Felstalker",
+    subtitle = "Species",
+    source = "Felstalker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "felstalker" },
+    creatureTypes = { "Demon" },
+    facts = {},
+    summary = [=[
+        Felstalkers (also called fel stalkers and dreadstalkers) are vicious demonic beasts, and a recently discovered variation of the felhound. Unlike the vampiric felhounds, who use their long tentacles to drain the magic and life force from their enemies, the faster and more coordinated felstalkers focus more on being pack hunters, utilizing a crude form of pack communication and mainly using their teeth and claws to inflict physical attacks. Some felstalkers are still capable of devouring magic, but need to charge up before doing so, allowing opponents time to get out of their limited range, while others have infectious and disease-ridden bites laced with "all sorts of foul magics".
+
+        Some felstalkers have been broken by the Illidari for use against the Burning Legion. Demonology warlocks can also summon dreadstalkers, some of which are ridden by imps. It was always a wonder to outsiders how certain vrykul warlocks managed to summon and command enormous packs of felstalkers.
+
+        Felstalkers were first seen in Tanaan Jungle in patch 6.2.0.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Blightstalker",
+        },
+        {
+            name = "Dark Devourer",
+        },
+        {
+            name = "Dark Felstalker",
+        },
+        {
+            name = "Dreadstalker",
+        },
+        {
+            name = "Fel Scorcher",
+        },
+        {
+            name = "Hungering Manastalker",
+        },
+        {
+            name = "Infectious Dreadstalker",
+        },
+        {
+            name = "Malignant Defiler",
+        },
+        {
+            name = "Malignant Stalker",
+        },
+        {
+            name = "Noxious Spewer",
+        },
+        {
+            name = "Shadow Burster",
+        },
+        {
+            name = "Slavering Hound",
+        },
+        {
+            name = "Soulstalker",
+        },
+        {
+            name = "Vile Packhunter",
+        },
+        {
+            name = "Vile Swarmer",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Morsel and Tidbit were sold during WoW Remix: Legion by Horos for 5,000 Bronze.
+                - Nibbles pet was granted upon purchase of the World of Warcraft: Legion Collector's Edition.
+            ]=],
+        },
+    },
+})
+-- === END: felstalker ===
+
+-- === ENTRY: fire_elemental ===
+-- generated: cafc600e36f8
+NS.RegisterSpecies("fire_elemental", {
+    kind = "species",
+    title = "Fire elemental",
+    subtitle = "Species",
+    source = "Fire elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fire elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Faction", "Varies" },
+    },
+    summary = [=[
+        Fire elementals are elemental creatures made of fire and magma. On Azeroth, they are led by the Firelord Smolderon from the Firelands, their domain within the Elemental Plane. On the broken world of Outland, and in alternate Draenor, the Fire Furies are represented at the Throne of the Elements by Incineratus.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Fire elemental",
+        },
+        {
+            name = "Bound fire elemental",
+        },
+        {
+            name = "Unbound fire elemental",
+        },
+        {
+            name = "Fire fury",
+        },
+        {
+            name = "Lava elemental (fire/earth)",
+        },
+        {
+            name = "Unbound magma elemental",
+        },
+        {
+            name = "Shadowflame elemental (shadowflame)",
+        },
+        {
+            name = "Steam elemental (fire/water)",
+        },
+        {
+            name = "Fire ascendant",
+        },
+        {
+            name = "Cinderbee",
+        },
+        {
+            name = "Cinder cat",
+        },
+        {
+            name = "Cinder wolf",
+        },
+        {
+            name = "Core hound",
+        },
+        {
+            name = "Cormaera",
+        },
+        {
+            name = "Fire hawk",
+        },
+        {
+            name = "Fire revenant",
+        },
+        {
+            name = "Fire scorpion",
+        },
+        {
+            name = "Fire spider",
+        },
+        {
+            name = "Fire turtle",
+        },
+        {
+            name = "Firekin",
+        },
+        {
+            name = "Firelord",
+        },
+        {
+            name = "Flamewaker",
+        },
+        {
+            name = "Lava spider",
+        },
+        {
+            name = "Hell hound",
+        },
+        {
+            name = "Lava worm",
+        },
+        {
+            name = "Magma slug",
+        },
+        {
+            name = "Magma snail",
+        },
+        {
+            name = "Magma giant",
+        },
+        {
+            name = "Molten corgi",
+        },
+        {
+            name = "Molten giant",
+        },
+        {
+            name = "Phoenix",
+        },
+        {
+            name = "Dark phoenix",
+        },
+        {
+            name = "Molten phoenix",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a shaman pet",
+            text = [=[
+                Shamans are able to summon an elemental totem that calls forth a greater fire elemental to rain destruction on the caster's enemies.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Primordial Azeroth",
+            -- Mentioned: Elemental Plane, Azeroth, Primal Flamesaber, Mount Journal, worldsoul, Spirit
+            -- zones = { "" },
+            text = [=[
+                The primal landscape of Azeroth was once swarming with elemental creatures, however, as the slumbering worldsoul consumed much of the planet' Spirit energy, the elemental spirits of fire, earth, air, and water became more and more erratic, rendering them extremely violent, destructive, and chaotic by nature.
+
+                During the elemental wars, the elementals waged war upon one another for endless millennia, and the four Elemental Lords reigned supreme over innumerable lesser spirits. Among them, the Firelord Ragnaros embraced brute force, seeking to boil the seas, reduce mountains to slag, and choke the skies with ash. When the Old Gods and their forces threatened their dominion, Ragnaros and the other Elemental Lords banded together to repel the invaders. The Firelord's fiery servants joined with Al'Akir the Windlord's tempests, creating blistering firestorms and cyclones of flame that reduced the Black Empire's citadels to ash. Although the elementals were mighty, they could not stand against the constant swarm of n'raqi and aqir, and were ultimately enslaved by the Old Gods.
+
+                During the war between the titans and the Old Gods, the Old Gods sent Ragnaros to destroy Tyr and Odyn, yet the Keepers managed to push him back into his volcanic lair in the east, where he was ultimately defeated. After their victory, the titan-forged chose not to destroy the elementals, since they were bound to Azeroth and would manifest again. Instead, Highkeeper Ra and the sorceress Helya crafted a pocket dimension known as the Elemental Plane, where the Firelord and his minions were thereafter banished into a smoldering corner named the Firelands.
+            ]=],
+        },
+        {
+            title = "Elemental Sundering",
+            -- Mentioned: Elemental Sundering, Geddon, Garr, Thunderaan, Sulfuras, :Bindings of the Windseeker
+            -- zones = { "" },
+            text = [=[
+                The Elemental Sundering was a 5,000-year-long battle at the core of Azeroth, during which the lieutenants of Ragnaros, Geddon and Garr, perpetrated the betrayal against the Prince of Air Thunderaan. The Firelord's advances were wholly unknown to Thunderaan, and before he could react, the legendary hammer Sulfuras struck an unmerciful blow, and Thunderaan fell, utterly defeated. The Firelord feasted upon the essence of Thunderaan but was unable to consume him entirely. He stored what little remained of Thunderaan's essence within a talisman of elemental binding, then shattered the talisman into two flawless pieces, called the Bindings of the Windseeker, and assigned them to his lieutenants.
+            ]=],
+        },
+        {
+            title = "War of the Three Hammers",
+            -- Mentioned: Dark Iron Dwarves, Blackrock Mountain, War of the Three Hammers, BDP, Dark Iron clan, Bronzebeard clan
+            -- zones = { "" },
+            text = [=[
+                During the War of the Three Hammers in 230 BDP, the Dark Iron clan initiated a war against their dwarven brethren, the Bronzebeard clan and Wildhammer clan, leading Sorcerer-Thane Thaurissan to weave a great spell to save his kingdom. Seeking to summon a supernatural minion that would turn the tide of the war back to his favor, he unwittingly ripped Ragnaros from the Elemental Plane and summoned him to the surface of Azeroth. The Firelord's violent entry sparked a series of apocalyptic explosions that scarred the surrounding Redridge Mountains, creating Blackrock Mountain, the Burning Steppes, and the Searing Gorge. From his lair in the Molten Core, Ragnaros enslaved the surviving Dark Iron dwarves and ordered them to carve out a new fortress under the mountain: Shadowforge City.
+            ]=],
+        },
+        {
+            title = "First War",
+            -- Mentioned: element, fire, mage, Warcraft: Orcs & Humans, Monster Descriptions, Human
+            -- zones = { "" },
+            text = [=[
+                The creation of a simulacrum of the elements of fire. While these servants can be constructed and controlled by powerful mages, many have proved too difficult to hold in the summoner's power. Should they escape their creator, these creatures rage uncontrollably, determined to destroy all those who are like the one who imprisoned them in this domain. While their watery brethren fall under the domain of the Humans, these creatures serve no other. They only seek to destroy anything or anyone that they come in contact with. No one knows if these are summoned beings, or the result of some rogue magiks. The only sure thing is that they are deadly and seem to take some dark pleasure in the pain they inflict.
+            ]=],
+        },
+        {
+            title = "Third War",
+            -- Mentioned: Firelord
+            -- zones = { "" },
+            text = [=[
+                Over time, human wizards learned how to call back the elementals through the art of summoning. The Firelord is one of these liberated elementals. Consumed by hatred for all organic life, he roams the world he once called home, sowing chaos, wreaking vengeance, and inflicting pain with extreme prejudice.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Ragnaros, Nefarian, Blackrock Mountain, Firelands, Azeroth, Exploring Azeroth: The Eastern Kingdoms
+            -- zones = { "" },
+            text = [=[
+                By the Year 25 ADP, Ragnaros and Nefarian waged a brutal war for supremacy and control of Blackrock Mountain. The Firelord led his armies from the volcanic core, which acted as a gateway from the Firelands to Azeroth. After her husband's death, Moira Thaurissan planned the liberation of the Dark Iron clan from Ragnaros' tyranny, spreading the news that the Firelord was amassing an army. She also told of riches and artifacts hidden in his stronghold, the Molten Core, knowing this would attract adventurous adventurers. With support from Duke Hydraxis and the Hydraxian Waterlords, who offered their own rewards for striking against Ragnaros, powerful champions broke into Ragnaros' lair, destroyed his protective runes, and banished him back to the Firelands.
+
+                Meanwhile, elemental incursions in different parts of Kalimdor were increasing, with waves of elementals blasting every few days into the regions of Silithus, Un'Goro Crater, Azshara, and Winterspring. During these Elemental Invasions, portals were opened from the Elemental Plane and fire elemental invaders began to pass through, ostensibly, for the sole reason of seeing just how far into these territories they can penetrate before being beaten back by the forces of the Horde or the Alliance.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Midsummer Fire Festival, Twilight's Hammer, Ahune the Frost Lord, An Innocent Disguise, Earthen Ring, Slave Pens
+            -- zones = { "" },
+            text = [=[
+                During the Midsummer Fire Festival, the Twilight's Hammer planned to summon Ahune the Frost Lord into the world, so that he may face Ragnaros, bringing an elemental war to the world once again. The Earthen Ring eventually sent heroes to face Ahune in the Slave Pens and defeat him before he could gain full strength and begin his attack on the Firelord.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Firelands, Cataclysm, N'Zoth, Elemental Lord, war, Ragnaros
+            -- zones = { "" },
+            text = [=[
+                Prior to the Cataclysm in 28 ADP, N'Zoth reached out the Elemental Lords to prepare for war, and among them, Ragnaros and Al'Akir relished the prospect of war, while the Old God promised to release them from their prisons. Amidst all the chaos caused by Deathwing's emergence, the elements refused to answer the calls of the Earthen Ring shaman, while the mysterious tauren Shotoa advocated for a more commanding role with the elements. Their leader, Muln Earthfury, eventually discovered that Shotoa was in reality a fire elemental sent by Ragnaros to destroy the organization. Upon confronting the traitor, Muln motivated all the elements to work together, telling them that they'd all be threatened with slavery under Shotoa and his fire elementals.
+
+                After Deathwing and Twilight's Hammer led a great ritual that tore a rift into the Firelands, Ragnaros and his armies emerged to assault Mount Hyjal. As the sworn guardians of nature, the druids of the Cenarion Circle, the green dragonflight, the night elves, and the legendary Wild Gods united under the banner of the Guardians of Hyjal to push back the fire elementals to their realm. Once Nordrassil was empowered, Archdruid Malfurion Stormrage rallied Hyjal's defenders in a massive counterattack, carving out the Molten Front in the Firelands. With the reinforcements from the Horde and the Alliance, the Avengers of Hyjal forces reached Sulfuron Keep, where they defeated the Druids of the Flame, their mysterious leader, and the Firelord himself.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Ragnaros, Return to the Firelands, Trial of the Firelord, Smolderon, Pyroth, Lord Rhyolith
+            -- zones = { "" },
+            text = [=[
+                Following the death of Ragnaros, the Firelands were left in utter chaos, where the fire elementals were engaged in an epic battle for supremacy. From this conflict emerged Smolderon and Pyroth, the son of Lord Rhyolith, as the top contenders for the position of Firelord. During the third invasion of the Burning Legion in 32 ADP, the Earthen Ring chose to back Smolderon as the new Firelord, since he was more willing to work with mortals over Pyroth. To that end, the shaman retrieved Emberscar, Brand of Damnation for Smolderon to wield, and then slew Pyroth. Now free to rule uncontested, Smolderon became the new Firelord and accepted the Earthen Ring's plea in exchange for their help, sending Baron Scaldius to represent him. The Elemental Lords then gathered at the Heart of Azeroth and pledged their armies to defeat the Legion.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Azerite, Azeroth, Elemental Plane, Elemental Core (quest), Venture Co., Anvil-Thane Thurgaden
+            -- zones = { "" },
+            text = [=[
+                The emergence of Azerite across Azeroth threw the Elemental Plane into tumult, with the lesser elemental lords seeing it as a sign of elemental rebirth, each seeking to overthrow the current lords and take the plane for themselves.
+
+                After a Venture Co.'s attack in 33 ADP, Anvil-Thane Thurgaden and the Alliance emissary worked to repair the Black Anvil of Shadowforge City, and were required to re-energize a Fragment of the Molten Core into the Firelands. Within Sulfuron Keep, the duo encountered High Justice Grimstone and the Cult of Ragnaros, who attempted to resurrect Ragnaros. Smolderon was absent during these events, a fact Thurgaden noted and to which Grimstone evasively answered "All in due time".
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: war against the Primalists, Primalists, elemental planes, The Forward Push, Tempest Unleashed, Raging Fire Lord
+            -- zones = { "" },
+            text = [=[
+                During the war against the Primalists in 40 ADP, many elementals were called forth by the Primalists, who summoned them as their reinforcements through elemental gateways linked to the elemental planes. As part of the Tempest Unleashed, many fire elementals were summoned alongside the Raging Fire Lord to cause chaos across the Northern Barrens, Un'Goro Crater, and the Badlands. The Firelord Smolderon eventually joined Fyrakk's attack on Amirdrassil, seeking to incinerate the Emerald Dream. The fire elementals were ultimately defeated by the dragonflights, the Dream Wardens and their allies of the Alliance and the Horde, with Smolderon himself being slain by the adventurers.
+            ]=],
+        },
+    },
+})
+-- === END: fire_elemental ===
+
+-- === ENTRY: firefly ===
+-- generated: a9d8d1f7a9a7
+NS.RegisterSpecies("firefly", {
+    kind = "species",
+    title = "Firefly",
+    subtitle = "Species",
+    source = "Firefly",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "firefly" },
+    facts = {},
+    summary = [=[
+        Fireflies are glowing, winged insect creatures found in Azeroth, Outland, and alternate Draenor. Glowmites are a type of firefly found in underground areas.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Commonly used by sporelings as a light source as they navigate the waterways of Zangarmarsh, this luminescent insect helps them avoid the dangerous bogflare needlers. Scholars have debated at length about how fireflies glow, but the leading hypothesis is "magic". They feed on small leaves and grass, but violet fireflies are known to consume purple flowers and nectar to retain a deep violet glow.
+
+                Effervescent Glowflies use their luminescence to attract mates, while waterflies use the surface of water to reflect the light from their abdomen to attract their mates. On very rare occasions, shimmering aquaflies synchronize their flashing, creating a spectacular sight for any adventurer lucky enough to catch this phenomenon. Some species native to the Jade Forest are attracted to the latent energy in shrines.
+
+                Adventurers hunt them for their beautiful diaphanous wings.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Fireflies are tameable by hunters as part of the Wasp pet family.]=],
+        },
+    },
+})
+-- === END: firefly ===
+
+-- === ENTRY: flamewaker ===
+-- generated: 12c3c9f6b818
+NS.RegisterSpecies("flamewaker", {
+    kind = "species",
+    title = "Flamewaker",
+    subtitle = "Species",
+    source = "Flamewaker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "flamewaker" },
+    facts = {
+        { "Faction", "Smolderon's forces, Independent, Formerly:, Ragnaros' forces (Old Gods' forces)" },
+    },
+    summary = [=[
+        Flamewakers (sometimes called salamanders or fire salamanders) are an elemental race of ruthless serpentine creatures that serve the Firelord. They dwell mostly in the Firelands and the Molten Core. Ferocious and terrifying, flamewakers are among the most feared elemental guardians in the Firelands.
+
+        Few of their fiery harbingers remain following Ragnaros' defeat in the Firelands. They field into the Emerald Dream under Smolderon when he aligned with Fyrakk, defending areas seized by the firelord.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In the TCG",
+            text = [=[
+                Unlike the fire elementals, who are beings of pure flame, the flamewakers are elementals composed of flesh and blood.
+
+                Flamewakers dwell mostly in the Firelands, but many followed Ragnaros when he was summoned into Azeroth during the War of the Three Hammers, and consequently took to dwelling in the Molten Core. Among the ranks of the flamewakers, overseers and their guards constantly jockeyed for a higher status in the elemental hierarchy in the hopes of winning the Firelord's favor.
+            ]=],
+        },
+    },
+})
+-- === END: flamewaker ===
+
+-- === ENTRY: fleshbeast ===
+-- generated: c11cc25343b4
+NS.RegisterSpecies("fleshbeast", {
+    kind = "species",
+    title = "Fleshbeast",
+    subtitle = "Species",
+    source = "Fleshbeast",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fleshbeast" },
+    facts = {},
+    summary = [=[
+        The fleshbeasts are abominations carrying within themselves a deep connection to the corrupting powers of the Old Gods. Like a pestilence, they spread the corruption wherever they tread, slowly twisting the very land to their form. They are apparently parasitic by nature and use bodies to multiply.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Karazhan",
+            text = [=[
+                The mindless fleshbeasts within Karazhan were brought into this world by Medivh, summoned from some unspeakable place beyond, who used them in his clandestine experiments within the tower's laboratories. While the Last Guardian of Tirisfal is gone, the slavering, hungering creatures of his twisted nightmares still remain, forever stalking the gloomy shadows of Karazhan.
+            ]=],
+        },
+        {
+            title = "Azuremyst Isles",
+            text = [=[
+                After the Exodar crashed, the Bloodmyst Radiation poisoned the local fauna and flora of Azuremyst and Silvergale isles. Critters which once roamed the islands have since mutated.
+            ]=],
+        },
+        {
+            title = "Notes and yrivia",
+            text = [=[
+                - Some fleshbeasts in the Emerald Nightmare drop ectoplasm.
+                - One form of sha and haunts greatly resembles fleshbeasts.
+                - The head and hands of a psyfiend resembles the head and hands of a fleshbeast.
+                - World of Warcraft: The Burning Crusade Battle Chest Guide named Mutated Fleshfiend, but it doesn't appear in-game.
+            ]=],
+        },
+    },
+})
+-- === END: fleshbeast ===
+
+-- === ENTRY: floating_skull ===
+-- generated: 25e2fac7f4ef
+NS.RegisterSpecies("floating_skull", {
+    kind = "species",
+    title = "Floating skull",
+    subtitle = "Species",
+    source = "Floating skull",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "floating skull" },
+    facts = {},
+    summary = [=[
+        Floating skulls are undead creatures taking the form of a physical or ghostly skull floating in the air.
+
+        When it senses the impending death of a nearby creature, the :Ghostly Skull will emit an ear-piercing cackle.
+
+        In Maldraxxus, the House of Rituals use them as sentries to keep specific areas under observation.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: floating_skull ===
+
+-- === ENTRY: flying_tome ===
+-- generated: a63cce697914
+NS.RegisterSpecies("flying_tome", {
+    kind = "species",
+    title = "Flying tome",
+    subtitle = "Species",
+    source = "Flying tome",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "flying tome" },
+    facts = {},
+    summary = [=[Flying tomes are magically animated tomes, books enhanced to act on their own.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Types",
+            text = [=[- - - - - - - -]=],
+        },
+    },
+})
+-- === END: flying_tome ===
+
+-- === ENTRY: forest_troll ===
+-- generated: c2bbe0cc822d
+NS.RegisterSpecies("forest_troll", {
+    kind = "species",
+    title = "Forest troll",
+    subtitle = "Species",
+    source = "Forest troll",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "forest troll" },
+    facts = {
+        { "Leader", "See below" },
+        { "Faction", "Various tribes, Amani Empire, Dark Horde, Horde, Zandalari Empire, Independent, Formerly: Old Horde, Empire of Zul" },
+    },
+    summary = [=[
+        Forest trolls are a green-skinned subgroup of trolls found in the forests of Lordaeron. In modern times, the word Amani can refer to their ancient empire (and thus to forest trolls as a whole) or to the Amani tribe in particular. They are one of the most ancient indigenous races of Lordaeron. Like other trolls, they worship the loa, practice voodoo, ritual sacrifices, and, in some cases, cannibalism. They are generally hostile, focusing on warfare, and have a particular hatred for the elves of Quel'Thalas, whom they consider the despoilers of their ancient homelands. Though, in recent years, the Revantusk tribe has allied with the Horde.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Amani tribe",
+            leader = "{{NPC",
+        },
+        {
+            name = "Firetree tribe",
+            leader = "Unknown",
+        },
+        {
+            name = "Mossflayer tribe",
+            leader = "Warlord Thresh'jin",
+        },
+        {
+            name = "Revantusk tribe",
+            leader = "Lilaju (Zul'Aman)\n  Elder Torntusk & Primal Torntusk (Hinterlands)",
+        },
+        {
+            name = "Shadowpine tribe",
+            leader = "Tak'lejo",
+        },
+        {
+            name = "Smolderthorn tribe",
+            leader = "War Master Voone",
+        },
+        {
+            name = "Vilebranch tribe",
+            leader = "{{NPC",
+        },
+        {
+            name = "Witherbark tribe",
+            leader = "Vun'zarah",
+        },
+        {
+            name = "Shadowglen tribe",
+            leader = "Krag'jin",
+        },
+        {
+            name = "Blackleaf tribe",
+            leader = "Unknown",
+        },
+        {
+            name = "Treeblight tribe",
+            leader = "Unknown",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Forest trolls are leaner, more agile, and taller than orcs, but still significantly smaller than the tallest of trolls, the Zandalari and Drakkari.
+
+                Like other trolls, forest trolls have long beak-like noses and pointed chins. They have tusks, typically coming from their lower lip; these tusks can vary between a foot long and barely visible. Forest trolls are fairly strong but are also extremely agile. The third toe on their feet helps forest trolls to maintain balance and climb trees.
+
+                Due to a mutation that took place many millennia ago, the forest trolls' bodies can support plant life to a limited extent, considered by some to be a strong affinity for plant life. A thin layer of moss inevitably grows on the skin of forest trolls shortly after they are born and gives them their characteristic green coloring. Their bodies could also support other simple forms of vegetation, such as algae.
+
+                Orgrim Doomhammer compared forest trolls to ogres when he first saw them. After finding out that they were agile, cunning, and smart, he eventually concluded that the trolls were more similar to orcs despite their ogre-like size and strength.
+
+                Some forest trolls have long, taloned fingers that are perfect for digging through rock and earth.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Like their brethren, forest trolls have developed a wide array of superstitious customs. They devote themselves to warfare, practice ritual sacrifices and, in some cases, cannibalism.
+
+                Molted feathers of young eagles are used to build comfortable bedding for the Amani.
+
+                Forest trolls call the Midsummer Fire Festival the "Fetna Alai-nazdo", that translates into "The Season of Jan'alai", or "Festival of the Fire Season".
+            ]=],
+        },
+        {
+            title = "Warfare",
+            text = [=[
+                Trolls have become quite adept at fashioning a special sort of throwing axe using ironwood. The crafting and use of this weapon are always being honed to perfection. Forest troll axethrowers employ these weapons—along with a cunning attack and retreat stratagem—to assail their foes. This combination of speed, range, and the ability to bring down threats from above makes them dangerous foes.
+
+                Ever since the Devouring Host's invasion of Eversong Woods and Zul'Aman, the forest trolls had begun creating their weapons out of lightwood, which was especially effective against void creatures and their servants.
+
+                Berserkers are a bloodthirsty sect of trolls dedicated to the total annihilation of their hated enemies. Suffering numerous experiments with strange chemicals and potions, the Berserkers are hardier and stronger than most trolls and have had many abilities bestowed upon them, such as sharper sight and enhanced regeneration that make them all but unstoppable in the heat of battle.
+
+                During the Second War, forest trolls were a vital part of the Horde's lumber processing operation. Living in forests, they have devised a unique method of harvesting. By treating a group of trees with a volatile alchemical solvent, they can deaden and weaken large sections of wood. Though it is extremely hazardous, this site makes the process of cutting lumber more efficient.
+
+                Forest trolls also provided the Horde with Troll Destroyers. Swift, ill-visaged longboats designed to cut through enemy armadas and deal damage to enemy vessels and their flying support. They were equipped with cannons and designed to stand mast to mast against the Elven Destroyers.
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                Forest trolls hone their ties to a dark and powerful form of magic known as voodoo and just like most other trolls they call upon the loa for their magic, for example the shaman like abilities that most amani loa give, the druid like abilities of the followers of Oe, or the shadow abilities of the followers of both Shadra and Halazzi. But when the loa abandoned the Amani they started to practice regular shamanism. Arcane magic however seems to be unpopular, as Huntsman Markhor of the Revantusk has stated they dislike how other races abuse it.
+
+                Several tribes have also shown the ability to commune with and even raise the dead, such as the Shadowpine who tried to bolster their numbers through necromantic means, as they were raising mummies, while the Vilebranch took it a step further, and with the use of Hex magic they not only raised their own kin into undeath but also twisted animals and even the loa themselves forcing them into servitude.
+
+                The Vilebranch and Witherbark count warlocks among their ranks. Furthermore, the Vilebranch hang tiki masks on their walls, through which their spirits watch over them and protect them with wards and hexes created with heretical dark voodoo, and create oozes that help protect their lands, however how they are created is unknown.
+            ]=],
+        },
+        {
+            title = "Faith",
+            text = [=[
+                Forest trolls worship a wide pantheon of loa, with Akil'zon, Nalorakk, Jan'alai, and Halazzi being the greatest and strongest loa worshiped by the forest trolls, and it is quite common to see Amani tribes settle their villages near the main temples of the loa that was chosen as their main one. There is also Akil'darah, the eagle spirit of the Hinterlands.
+
+                Several tribes of forest trolls worshiped Hakkar the Soulflayer, they even sent speakers to Zul'Gurub when the Atal'ai resurrected the blood god, however after his defeat, the Witherbark seemingly abandoned his worship, with only the Vilebranch staying faithful to him. On top of that, both tribes also worship Shadra, who was never popular among the main tribes of Zul'Aman, however after being resurrected, her worship spread to the other forest troll tribes.
+
+                There are also signs of Hir'eek and Zanza the Restless being worshiped by forest trolls in the past; however, there is no known member of their race who worships them now.
+
+                High priests seem to be rare among the Amani, with only one ever being seen. Instead, the Loa Speakers seem to fulfill the role of the high priests by being the voice of their loa in their tribe, teaching their kin the ways of the loa and leading those who worships their loa. The loa speakers are chosen by the loa themselves, however the offer can be refused. And while most loa choose their loa speaker based on their accomplishments, Filo chooses the youngest troll of every village as their speaker.
+
+                Forest trolls erect large slabs of stone adorned with ceremonial masks along their border as warnings and border marks. The border marks also act as shrines, and offerings are placed at them, and at times even the skulls of the trolls' enemies. Moreover, all of their villages contain shrines to the loa they worship, which need to be infused with the power of the loa every so often.
+
+                After Malacrass and Zul'jin betrayed the loa, and bound their essence to the strongest champions of the Amani Empire and to Zul'jin himself in order to create a new dark and twisted Hash'ey, the loa, even those that weren't betrayed abandoned the empire and stopped answering their calls, until Zul'jara reconciled with them, becoming the first true Hash'ey in generations, a chieftain of the Amani empire empowered by all loa of the Amani, both greater and lesser.
+            ]=],
+        },
+        {
+            title = "Funerary practices",
+            text = [=[
+                Forest trolls of Zul'Aman also practice cremation. They prepare the fallen for their journey through the Solemn Valley by burning a mixture of bog herbs, and creating an incense out of weeping shrooms. The logs for the bonfire are kept tied together with Mountain giants sinew, in addition to that the act of risking your life against a powerful foe honors the fallen. In the absence of a body, personal belongings can be burned in its stead. And they believe that Jan'alai ushers the trolls through death, while Filo protects the souls of deceased Amani children until they can be reunited with their parents.
+
+                They believe that De Other Side has green fields.
+
+                Forest trolls are also known to mummify their deceased, with the currently biggest crypt that houses those remains being Watha'nan Crypts, but mummified remains were also seen in Zul'Mashar and at various places in the Hinterlands.
+
+                In the past, the Amani buried their hash'ey in Atal'Kindo, however the sacred burial site was destroyed by the high elves.
+            ]=],
+        },
+        {
+            title = "Bestiary",
+            text = [=[
+                Longtime allies of all trolls, raptors form a special bond with their masters. They become steed, guardian, and friend.
+
+                The Amani trolls decorate their ferocious battle bear mounts in magic amulets and ceremonial masks as a way to venerate the bear god Nalorakk. They also ride these fierce creatures on ceremonial hunts in honor of the bear god.
+
+                Amani trolls hold dragonhawks in high regard due to the loa Jan'alai, who shares their appearance.
+
+                Vampire bats have been trained as scouts and mounts by the Amani. The Witherbark also raise giant bats, which they brought to the Arathi Highlands with them.
+
+                The Amani trolls have been known to tame eagles. Though it is not unheard of them to capture and twist eagles with magic.
+
+                Trolls of Zul'Aman, especialy those that worship the loa Halazzi, such as the Witherbark tribe are known to keep lynxes as pets. The Amani have also tamed crocolisks and snakes.
+
+                Forest trolls have been known to use tamed wolves to protect their settlements.
+
+                The Shadowglen Trolls used giant sea turtles in combat.
+
+                Followers of Shadra tame spiders, some of whom are descendants of the spider loa herself.
+
+                Mammoths are used by many tribes of Zul'Aman and considered to be the children of Wila'ma.
+
+                Pangos are often used as beasts of burden, and their livers can be used in a forbidden healing ritual.
+
+                Forest trolls bred ferrets to hunt snakes. With a low profile and a long body, Snakebiters are perfect for chasing serpents into their own holes.
+
+                Kaparas accompany and protect lone forest troll children who go on pilgrimages to seek out Filo.
+            ]=],
+        },
+        {
+            title = "Relations",
+            text = [=[
+                Forest trolls are vicious and cunning. As cannibals, they eat the flesh of their enemies and even sometimes each other. Forest trolls have few allies; they hate orcs, who they see as weak and who failed in their promise to return the forest trolls to their former glory. Many tribes of forest trolls are also hostile towards each other. The Revantusk tribe is the only tribe friendly towards the New Horde, while the Firetree tribe and Smolderthorn tribe have pledged themselves to the Dark Horde.
+
+                Two other races beside the trolls call Zul'Aman their home, gnarldin and furbolgs, with both of whom trolls had conflicts with, however Nalorakk mended the relationship between the Spiritpaw furbolgs and the forest trolls of the Amani empire.
+
+                Forest trolls and high elves see each other as sworn enemies. The trolls hate the elves, as they invaded their lands and almost wiped them out, and the elves see the forest trolls as barbarians intent on destroying their homeland. That is with the exception of the Revantusk tribe, who, because of their association with the Horde, are more willing to work with its elven members. Instead, their hatred seems to be shifted towards their neighboring tribes, whom they see as depraved cannibals, and dwarves who invaded the Hinterlands and encroached on their lands.
+            ]=],
+        },
+        {
+            title = "Warcraft II",
+            text = [=[
+                Forest trolls are one of the three races allied to the Horde, alongside ogres and goblins. They serve as counterparts to the high elven units: the Troll Axethrower for the Elven Archer, the Troll Berserker for the Elven Ranger, the Troll Destroyer for the Elven Destroyer and the Troll Lumber Mill for the Elven Lumber Mill.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Zandalari, Ancient Kalimdor
+            -- zones = { "" },
+            text = [=[
+                In ancient times, the Amani were among the tribes that arose to challenge the Zandalari for territory and power. They laid claim to enormous swaths of land in Ancient Kalimdor's lush woods. On occasion, they clashed with other tribes, often over hunting grounds. Yet major conflicts were few and rarely lengthy. Trolls were such skilled and fierce fighters that any real conflict would cost both sides dearly. Untouched land was plentiful in all directions, and the various tribes quickly learned it was wiser to resettle than to risk war.
+            ]=],
+        },
+        {
+            title = "Aqir and Troll War",
+            -- Mentioned: Ancient Kalimdor, war against the aqir, BDP, Aqir and Troll War, aqir, Zandalar
+            -- zones = { "" },
+            text = [=[
+                Circa 16,000 BDP, during the Aqir and Troll War, the aqir encroached perilously close to the Zandalar, leading the Zandalari to unite the disparate troll tribes, including the Amani, into a single mighty force, the Empire of Zul. Together, they drove the aqir away, and at the Zandalari's behest, the other tribes moved out to hunt down the aqir across Ancient Kalimdor to permanently end the threat. The Zandalari also convinced the most power-hungry troll factions to establish new strongholds across Azeroth. The Amani set out to destroy Kith'ix, the C'Thrax general who had started the war. In a final savage battle, the entire tribe flung itself in a suicidal attack against Kith'ix and its remaining insectoid minions. Only a tiny fraction of the troll army survived. Atop the site where they had killed Kith'ix, the trolls established a new settlement, which would one day grow into a sprawling temple city and the capital of their empire, Zul'Aman.
+            ]=],
+        },
+        {
+            title = "Troll Wars",
+            -- Mentioned: high elf, Eastern Kingdoms, Highborne, Dath'Remar Sunstrider, Kalimdor, Quel'Thalas
+            -- zones = { "" },
+            text = [=[
+                Around 6,800 BDP, Highborne led by Dath'Remar Sunstrider, exiled from Kalimdor, entered Amani territory in the north of what would become the Eastern Kingdoms. Their presence enraged the Amani, who launched immediate raids. Using arcane might, the elves pushed through and established Quel'Thalas above the nexus of ley lines they had been seeking, atop sacred Amani ruins. Outnumbered by more than ten to one, the elves held off brutal Amani assaults by channeling power from a nexus of ley lines. Over time, the Amani were driven back to Zul'Aman, vowing vengeance.
+
+                Centuries later, around 2,800 BDP, internal strife weakened the Amani until the Zandalari Empire intervened to restore their strength. They named the fierce warrior Jintha as chieftain and prepared for war, ensuring that the mighty loa demigods would aid them in battle. In a sudden campaign, the Amani surged out of the forests, devastating the borders of Quel'Thalas.
+
+                High King Anasterian Sunstrider appealed to King Thoradin of Strom for aid, warning that the trolls would soon threaten all of Arathor. Jintha, confident in victory, turned south to crush the humans. After weeks of brutal and bloody fighting, the elves and humans unveiled a devastating weapon: the One Hundred, human magi trained in arcane arts. In a single terrible spell, torrents of fire lashed down from the sky, annihilating the Amani ranks. Jintha fell early in the assault, and without their leader, the trolls fled back to Zul'Aman. The Zandalari emissaries, disillusioned, withdrew.
+
+                During the war, troll witch doctors tried to curse the elven runeblade Felo'melorn, but the weapon still slew hundreds of Amani and earned infamy as a troll-killer.
+
+                After the Amani Empire was shattered by the Troll Wars, most forest trolls settled in areas that were a comfortable distance from Quel'Thalas. The Mossflayer tribe were driven out of much of their ancestral territory in Lordaeron by the humans. The Revantusk tribe was nearly wiped out by the Troll Wars, and reluctantly, they moved a safe distance away from the elven invaders. The Vilebranch tribe returned to their ancestral lands, in the area that is now called the Hinterlands. The Witherbark tribe did the same, returning to their lands in the Hinterlands and the Arathi Highlands. The Smolderthorn tribe and Firetree tribe also split away. However, the Amani tribe sneered at such precautions as cowardice. Beset by the high elves' powerful sorcery, Zul'Aman was greatly reduced in size, but the Amani tribe remained entrenched at the easternmost edge of the enchanted kingdom.
+            ]=],
+        },
+        {
+            title = "First War",
+            -- Mentioned: Zul'jin, First War, Zul'Aman, Blackhand, Tides of Darkness
+            -- zones = { "" },
+            text = [=[
+                The forest troll tribes remained scattered for millennia, until the rise of the troll warlord, Zul'jin, some years before the start of the First War. Zul'jin was the first forest troll since the Troll Wars to reunite the tribes of Zul'Aman and beyond. One by one, he challenged the other tribe leaders and defeated them, whether in combat, at racing, or at some other task. And all bowed before him, pledging themselves and their tribes to his rule. The forest trolls were a single people once more. During the First War, Blackhand tried to recruit the forest trolls, but Zul'jin refused.
+            ]=],
+        },
+        {
+            title = "Second War",
+            -- Mentioned: Second War, ADP, Orcish Horde, Warchief, Orgrim Doomhammer, Durnholde Keep
+            -- zones = { "" },
+            text = [=[
+                At the start of the Second War in 5 ADP, the Amani trolls celebrated Stormwind's destruction by the Horde. Some pledged to join the Orcish Horde in exchange for Warchief Orgrim Doomhammer's aid. Zul'jin had been captured by humans and imprisoned in Durnholde Keep in the Hillsbrad Foothills. In 6 ADP, as battles raged in Hillsbrad between orcs and the Alliance of Lordaeron, Doomhammer led a raid to free Zul'jin. Afterward, Doomhammer invited the Amani to join the Horde. Zul'jin hesitated, but Doomhammer assured him equality and promised that with the Horde's help, they would wipe the world clean of humans and elves alike. The trolls would rule the forests once more, and avenge the Amani Empire.
+
+                To win the war, Doomhammer ordered the Horde east through a narrow pass into the Hinterlands. The trolls guided the orcs over the northern mountains into Quel'Thalas. Zul'jin rallied local Amani trolls and gathered more troops from Zul'Aman. Thousands adorned with enchanted talismans and ritual tattoos joined Orgrim's forces. The army quickly devastated the kingdom's outer holdings. Many death knights and Amani witch doctors struggled to wield magic against the elven runestone barrier, Ban'dinoriel, erected when Quel'Thalas was founded. But orc warlock Gul'dan dismantled one runestone, breaking the shield.
+
+                With their magic restored, the Horde spellcasters stormed toward Silvermoon City. They pillaged settlements and slaughtered elves. Silvermoon's shield, powered by the Sunwell, held firm against repeated attacks. Zul'jin and the Amani refused Doomhammer's order to turn west, vowing to destroy all of Quel'Thalas and bring King Anasterian's severed head before attacking Lordaeron. Losing the trolls could doom the Horde—until Gul'dan convinced Orgrim and Zul'jin that the Stormreaver clan had found a way to destroy the shield. Once broken, the elven city would fall, the trolls would avenge themselves, and then rejoin the Horde.
+
+                However, Gul'dan planned to betray both. After Doomhammer marched to Lordaeron's capital, Gul'dan and his allies secretly pursued the Tomb of Sargeras. The Amani ignored his call and continued the siege. Because of Gul'dan's treachery, the war shifted in the Alliance's favor. While the Alliance besieged Blackrock Spire, King Anasterian led efforts to expel the Amani from Quel'Thalas. Despite heavy losses, the elves prevailed. Most tribes under Zul'jin scattered again.
+            ]=],
+        },
+        {
+            title = "Third War",
+            -- Mentioned: plague of undeath, Third War, death knight, Arthas Menethil, Scourge, Eversong Forest
+            -- zones = { "" },
+            text = [=[
+                When the plague of undeath began spreading across the land, the Mossflayer tribe was quick to take advantage of the blossoming chaos. Because the plague was designed to convert only the human race into undeath, human defenses soon faltered, and the Mossflayers managed to retake parts of their ancient territory.
+
+                During the Third War in 21 ADP, as the death knight Arthas Menethil led the Scourge into Quel'Thalas, the Amani tribe witnessed the resulting slaughter with glee. Acting swiftly, the trolls launched a series of attacks on high elf settlements in the Eversong Forest. To the Amani's surprise, the few high elves who had survived seemed greatly weakened and put up a poor fight, which allowed them to claim a significant portion of the forest before the return of Prince Kael'thas Sunstrider. When the elven prince, the Magisters and their guards arrived at Quel'Danas to destroy the corrupted Sunwell, the Amani tribe also landed on the isle with their destroyers. When the mages destroyed the Sunwell, its blast caught everyone standing near it, troll and undead alike.
+
+                Afterward, Kael'thas gathered the surviving elves and renamed them the blood elves. He then organized them into a fighting force that proved frustratingly effective against the Amani tribe's efforts, even after Kael'thas and his strongest warriors left Quel'Thalas to fight the Scourge elsewhere. Nevertheless, the Amani tribe remained fiercely dedicated to its battle against the elves, while the diminished elven populace continued fighting both the trolls to the east and the Scourge to the south.
+
+                The Shadowglen tribe within Silverpine Forest were seemingly wiped out by Illidan Stormrage and the naga, as they sought to rescue Tyrande Whisperwind from the Scourge.
+
+                During the Plaguelands civil war, a band of forest trolls led by Zul'rogg were caught in the crossfire as the forces of Sylvanas Windrunner clashed against those of the dreadlord Varimathras.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Vilebranch tribe, Revantusk, Witherbark tribe, Horde, Troll Compendium: Revantusk Tribe, Darkspear tribe
+            -- zones = { "" },
+            text = [=[
+                In the aftermath of the Third War, both the Revantusk and Witherbark tribes aligned with the Horde. While the Revantusk maintained a pact of friendship and mutual assistance, the Witherbark betrayed them, earning them the wrath of the Darkspear tribe. The Firetree and Smolderthorn tribes, meanwhile, joined the Dark Horde under Dal'rend Blackhand.
+
+                In time, the Boulderfist clan and the Witherbark tribe allied to wipe out Hammerfall. However, Horde champions were directed to strike the ogres and trolls, leaving Drum Fel confident that Hammerfall would begin to thrive in the Arathi Highlands.
+
+                In the Hinterlands, the Vilebranch tribe clashed with the Revantusk and captured one of the tribes' leaders, Elder Torntusk. Their leader, Vile Priestess Hexx, sought to sacrifice the elder to the faceless Blood God, Hakkar the Soulflayer. The Revantusk called upon their Horde allies to strike back, which saw to the death of Vile Priestess Hexx and the liberation of Elder Torntusk.
+
+                In the Eastern Plaguelands, the Mossflayer tribe sent hunters from Zul'Mashar in search of live game; however, a lich had tainted the animals, and those who ate the meat became undead under his control. Most of the newly risen trolls established a base in the southwest, while Infiltrator Hameya was sent back to infect his people. Soon, Zul'Mashar was filled with fresh graves and undead trolls, though some Mossflayers still survived.
+
+                In Year 25 ADP, Blackrock Spire came under attack by adventurers of the Horde and the Alliance, where a number of the Smolderthorn, including Shadow Hunter Vosh'gajin, were slain. Marshal Maxwell and Warlord Goretooth also ordered their champions to kill the Smolderthorn Chieftain, War Master Voone.
+
+                When Hakkar returned in Zul'Gurub, the Witherbark and Vilebranch pledged their allegiance to Jin'do and their souls to Hakkar, and sent ambassadors to Zul'Gurub.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Zul'Aman, invasion of Outland, Lieutenant Dawnrunner, Farstriders, Eversong Woods, Zeb'Watha
+            -- zones = { "" },
+            text = [=[
+                Prior to the invasion of Outland, Lieutenant Dawnrunner of the Farstriders hired blood elf adventurers to deal with Amani encroachment in Eversong Woods. She had them slay Amani in Zeb'Watha and Tor'Watha. Adventurers also found invasion plans indicating that the Amani had been aiming to attack Fairbreeze Village.
+
+                In the Ghostlands, the Farstriders had adopted a policy of keeping the Shadowpine tribe off balance until the day when they could launch a brutal offensive to wipe them out. To that end Farstrider Solanna called for blood elf adventurers to strike at the Shadowpine within Zeb'Tela and Zeb'Nowa.
+
+                Furthermore, the Farstriders discovered that the Shadowpine were raising the mummies in the Amani Catacombs to bolster their numbers, and called for the catacombs to be investigated, with any remains within to be burned to ash. After the Shadowpine chieftain Kel'gash the Wicked was slain by adventurers seeking to collect the bounty on his head, the Shadowpine descended into total disarray.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: The Gods of Zul'Aman, invasion of Outland, Illidan Stormrage, Quel'Thalas, Zul'jin, Outland
+            -- zones = { "" },
+            text = [=[
+                During the invasion of Outland in 26 ADP, as the Horde and the Alliance were waging war on Illidan Stormrage's forces, Warlord Zul'jin and his Amani trolls prepared to march on Quel'Thalas. Zul'jin had been captured by the elves following the Amani defeat in the Second War, though he managed to escape, he lost an eye and an arm in the ordeal.
+
+                Since then, he and the Amani had been waiting for the perfect opportunity to launch a new, full-out assault. With most of Quel'Thalas's soldiers occupied on Outland, that opportunity was at hand. The blood elves had recently joined the Horde, which had granted them more power and resources. Zul'jin believed Quel'Thalas would inevitably convince its new allies to strike at the Amani empire. Within the Amani capital, Zul'Aman, troll priests performed rituals to harness the power of their loa. Their energies suffused the troll soldiers, transforming them into living embodiments of the loa. The Horde was desperate not to fight a war on two fronts. The faction's mightiest champions volunteered to storm Zul'Aman. The Horde's strike force cut off the serpent's head, killing Zul'jin and his priests before their rampage in Quel'Thalas could even begin.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, Hinterlands, Forsaken, Wiping Out the Witherbark (world quest) (Horde), Arathi Highlands, Crush the Witherbark
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm, the Witherbark trolls were driven out of the Hinterlands by the Forsaken, and those within the Arathi Highlands came under attack by the Horde.
+
+                The Hinterlands themselves became drenched in war as the Revantusk, now official members of the Horde, fought to claim the region for themselves and the Horde. To that end, they drove out the Vilebranch tribe from Shaol'watha, which they subsequently claimed. From the ruins, General Gan'dranda led the Revantusk in their attack on Stormfeather Outpost. In response, Kerr Ironsight directed Alliance champions with joining the battlefield, and taking out Gan'dranda. Ironsight believed that the general's death would take the fight out of the Revantusk.
+
+                The Vilebranch within Jintha'Alor came under attack from both the Alliance and Horde, with the Wildhammer clan wishing to stop the threat they represented, while the Revantusk sought to claim Jintha'Alor as their own. The Vilebranch were ultimately defeated, with Jintha'Alor claimed by the Revantusk. The two factions then pressed their attack striking at the Vilebranch within Agol'watha, as they sought to summon Shadra, with the Wildhammer seeking to kill her in advance before she could be directed to them, while the Forsaken once more collected Shadra's venom for their apothecaries.
+
+                After the Cataclysm in 28 ADP, the Smolderthorn were among the Dark Horde forces within the Pillar of Ash and Blackrock Stronghold based within the Burning Steppes that came under attack by Horde and Alliance forces. War Master Voone was later targeted by Acride who sent adventurers to kill him.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Prophet Zul, Daakara the Invincible, Daakara#Adventure Guide, Cataclysm, Deathwing, Zandalari Empire
+            -- zones = { "" },
+            text = [=[
+                To fill the power vacuum left by the death of Zul'jin, the remaining trolls chose their favored champion, Daakara the Invincible, to reclaim their lost glory. Following the Cataclysm caused by Deathwing in 28 ADP, Prophet Zul of the Zandalari Empire saw an opportunity. The Zandalari could take advantage of the chaos to unite the scattered troll tribes into a mighty empire and establish themselves as Azeroth's preeminent power, like in ancient times. During a meeting in Stranglethorn Vale, Daakara and the Amani agreed to this path. With the Zandalari's aid, Zul'Aman was rebuilt, and the Amani Empire replenished their forces for a bloody campaign to expand their territories.
+
+                When Zul reached out to Vol'jin and his Darkspear trolls, the chieftain rejected the offer and moved to end the Zandalari's warmongering. Vol'jin joined forces with his Horde ally Ranger General Halduron Brightwing and his Farstriders and marched to nip the Amani empire in the bud. Overstretched, Halduron called upon Vereesa Windrunner and the Silver Covenant to assist their cause. After deciding on an appropriate battle plan, Vol'jin personally led a strike force into Zul'Aman, and with the aid of adventurers, he put an end to Daakara and the Zandalari's efforts within Zul'Aman.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Alliance, Horde, Pandaria, Zandalari troll, Zandalari Invaders, Gurubashi
+            -- zones = { "" },
+            text = [=[
+                As the Alliance and Horde were exploring the continent of Pandaria in 30 ADP, word of its rediscovery reached the Zandalari trolls as well. By the hundreds, these Zandalari boarded ships and set sail to conquer the long-lost continent. The Amani bolstered the Zandalari Invaders along with the Gurubashi, Drakkari, and Farraki tribes.
+
+                After the Zandalari managed to revive their ancient ally, Lei Shen, the Thunder King, the Amani'shi convened with the other troll tribes and the mogu on the Isle of Thunder. There, they faced the combined forces of the Alliance and Horde, who eventually managed to raid the Throne of Thunder, Lei Shen's seat of power. In the end, while they fought fiercely, the Amani and their leader Kazra'jin were defeated.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Legion, third invasion, Galen Trollbane, Ojin'ba, death knight, Ebon Blade
+            -- zones = { "" },
+            text = [=[
+                By the time of the Legion's third invasion in 32 ADP, Stromgarde was taken by Galen Trollbane, and the Witherbarks led by Ojin'ba attacked the city and holed up in the mage district. The death knights of the Ebon Blade killed them following a deal between them and Galen.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, speakers, Terrace of the Speakers, Dazar'alor, Revantusk, Revantusk Speaker
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War in 33 ADP, speakers from all forest troll tribes were present at the Terrace of the Speakers in Dazar'alor. While the Revantusk declared their friendship to the Horde, the other tribes were more disdainful, with the Amani within their enclave of Tal'aman, in the Port of Zandalar of Zuldazar, outright resisting the idea of the Horde allying with the Zandalari Empire.
+
+                After Princess Talanji opened the port to all races to peddle their wares, the merchants found themselves shaken down by Amani thugs, among other tribes. As punishment, Zolani, the Blade of the King, tasked Horde adventurers with slaying the ruffians and collecting Amani heads in Tal'Aman, while Spymistress Yazma had them go after their loa disciples. The adventurers also defeated the Amani champion Kul'krazahn.
+
+                By the time of the Battle for Stromgarde, the Witherbark trolls sent regular attacks against both the Alliance and Horde and became the target of both factions, who wished to see them disappear. Among them, Nimar the Slayer was a priority target, for his dangerousness, taking many fighters with him in death. Their alliance with the Boulderfist clan appears to have fallen apart, as members of their tribe can be found in the ogre den's cages.
+
+                When Master Gadrin sought to have Vol'jin's ashes be placed in Atal'Dazar, Amani trolls were among the challengers who tried to stop him.
+
+                Following the death of God King Rastakhan in the Battle of Dazar'alor, the forest troll tribes took part in the funeral procession.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: First Arcanist Thalyssra, Tal'aman, Dazar'alor, Exploring Azeroth: Islands and Isles
+            -- zones = { "" },
+            text = [=[
+                A few years later, in 42 ADP, First Arcanist Thalyssra noted in her travel journal that the Amani enclave of Tal'aman in Dazar'alor was more peaceful and that the Amani had ceased harassing merchants. Despite their history of hostility with the Horde, the Amani trolls gave her no trouble.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Red Dawn, Witherbark tribe, Arathi Highlands, Syndicate, Withering the Witherbark, Crime Family
+            -- zones = { "" },
+            text = [=[
+                After the machinations of the Red Dawn, the Witherbark tribe took to attacking human settlements within the Arathi Highlands and clashed with the Mag'har. At the same time, Syndicate agents were instructed to attack the Witherbark and plant evidence that the Horde was responsible. However, these agents were captured and subsequently tortured by the Witherbark. Overlord Geya'rah ultimately gave the order to liberate the Syndicate prisoners and to have the Witherbark bloodied. In the aftermath, Geya'rah was convinced that they would be cowed and not stray from their village for some time.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: War of Light and Shadow, Zul'jarra, Warlord Zul'jin, loa, Zul'jan, Twilight's Blade
+            -- zones = { "" },
+            text = [=[
+                By the time of the War of Light and Shadow, the Amani were led by Zul'jarra, the granddaughter of Warlord Zul'jin, and had lost touch with the loa. With her brother Zul'jan serving as her adviser, Zul'jarra sought a way to help her people survive the oncoming Void onslaught.
+
+                The uneasy peace that has settled between the Amani and the blood elves has begun to weaken, as the threat of the Void continues to drive wedges between the two nations.
+
+                When the Twilight's Blade invaded Zul'Aman, they destroyed the Revantusk Sedge, home of the Zul'Aman Revantusk tribe. While the Vilebranch tribe betrayed the empire by joining the Twilight's Blade and began attacking the Witherbark tribe, Zul'jan directed the Amani tribe to invade the Eversong Woods, where they retook Tor'Watha to harvest the Lightbloom trees into weapons against the Blade. However, their efforts were discovered when one of the felled trees caused a surge of Lightbloom that subsequently overtook the nearby Suncrown Village. After the blood elves discovered their presence, they launched an attack on Tor'Watha. While the blood elven leadership sought to continue the fight, Arator Windrunner, realizing that the Amani and blood elves faced a common enemy, sought to communicate with the Amani and convince them of this.
+
+                At Zul'jan's command, the Amani invaded Quel'Thalas through the Amani Pass, where they clashed with the blood elves and were ultimately defeated. Though they retreated into Zul'Aman, the Amani lingered at its gates, forcing Lady Liadrin and her Blood Knights to hold the pass. While Liadrin tried to remedy the situation through diplomacy, she warned that aggression between her forces and Zul'jan's could begin anew. However, before the two forces could erupt into conflict, they were attacked by the Twilight's Blade and their master, Mor'duun. With the timely arrival of Zul'jarra, the combined Amani and blood elven forces defeated the Blade. In the aftermath, Zul'jarra and Liadrin formed an uneasy alliance to combat the Twilight's Blade.
+
+                In order to defeat the Twilight's Blade, Zul'jarra underwent the trials of the hash'ey with Liadrin and adventurers as her hash'ura, to reconnect the loa with the Amani tribes. She successfully reunited the Amani with Akil'zon, the Witherbark with Halazzi, the nomadic Shadowpine tribe with Jan'alai, and the Revantusk with Nalorakk.
+
+                Despite his sister and uncle's warnings, Zul'jan grew impatient waiting for the loa and led the remaining Amani warriors to confront Mor'duun. His forces were overwhelmed by the Twilight's Blade; however, Zul'jarra and Liadrin arrived with reinforcements from the loa and other Amani tribes. Together, the united Amani army turned the tide and defeated Mor'duun. In the aftermath, the trolls returned to Amani'Zar to celebrate their victory.
+
+                As the Amani Empire united, the Smolderthorn tribe of the Dark Horde came under attack by Arator Windrunner, Alonsus Faol, and the Sons of Lothar in their quest to retrieve the pieces of Turalyon's shield. The Dark Horde leaders and many of their members, the Smolderthorn amongst them, were slain during this endeavor. Eitrigg hoped that those who survived would see sense as he had and leave the Dark Horde.
+            ]=],
+        },
+    },
+})
+-- === END: forest_troll ===
+
+-- === ENTRY: forsaken ===
+-- generated: f491cf0dfe45
+NS.RegisterSpecies("forsaken", {
+    kind = "species",
+    title = "Forsaken",
+    subtitle = "Species",
+    source = "Forsaken",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "forsaken" },
+    creatureTypes = { "Undead" },
+    facts = {
+        { "Leader", "The Desolate Council, - Lilian Voss, - Calia Menethil, - Master Apothecary Faranell, - Deathstalker Commander Belmont, - Dark Ranger Velonara" },
+        { "Faction", "Forsaken kingdom (Horde), Argent Crusade, Kirin Tor, Cult of the Damned, Pirate groups, Independent" },
+    },
+    summary = [=[
+        The undead Forsaken (or simply the Forsaken or Undead) are a race and a faction of intelligent undead who broke away from the Scourge after the Third War. Under the command of Lady Sylvanas Windrunner, these free-willed undead took control of much of the ruins of Lordaeron, and founded their own kingdom in the royal catacombs of the Undercity beneath the ruins of Capital City. Convinced that the races of the Horde could help them accomplish their objectives, the Forsaken entered an alliance of convenience to achieve victory over the Lich King Arthas Menethil in Northrend.
+
+        Although the Forsaken ranks consist of undead individuals from different races, they have all assumed their racial identity as "Forsaken," due to their shared goals and loyalties.
+
+        During the Fourth War, Sylvanas Windrunner unleashed the plague upon the Undercity rather than allow the Alliance to capture it, before ultimately abandoning the Horde. In the aftermath, Lilian Voss assumed the role of the Forsaken's representative on the Horde Council. She later joined other surviving Forsaken leaders to establish the Desolate Council and reclaim the Ruins of Lordaeron for their people.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Introduction",
+            text = [=[
+                Death offered no escape for the scores of humans killed during the Lich King's campaign to scour the living from Lordaeron. Instead, the kingdom's fallen were risen into undeath as Scourge minions and forced to wage an unholy war against everything and everyone that they once held dear.
+
+                When the Lich King's grasp on his vast armies faltered after the Third War, a contingent of undead broke free of their master's iron will. Although this freedom seemed to be a blessing at first, these former humans were soon tormented by memories of the unspeakable horrors that they had committed as mindless Scourge agents. Those who did not descend into madness were faced with a chilling realization: the entirety of Azeroth sought their destruction.
+
+                In their darkest hour, the renegade undead were rallied together by the former ranger-general of Quel'Thalas, Sylvanas Windrunner. Defeated during an attack on her kingdom and transformed into a powerful Scourge banshee, Sylvanas had also regained her freedom from the Lich King. Under their new queen's guidance, the independent undead – known as Forsaken – established the Undercity beneath the ruins of Lordaeron's capital. While some feared Sylvanas, others valued the security she provided. Many of the free-willed undead, however, found a purpose to their cursed existence through the banshee queen's burning desire to destroy Arthas.
+
+                Despite not being affiliated with the Scourge, the Forsaken came under threat from humans who were dedicated to eradicating all undead. As a means to further her own goals and protect her budding nation, Sylvanas sent emissaries to various factions in search of allies. The kind-hearted tauren of Thunder Bluff proved to be the most promising contact. Specifically, Archdruid Hamuul Runetotem saw the potential for redemption in Sylvanas' people, even though he was fully aware of the Forsaken's sinister nature. Thus, the tauren convinced Warchief Thrall, despite his misgivings, to forge an alliance of convenience between the Forsaken and the Horde. In the end, the Forsaken's chances of victory against the Lich King were bolstered, while the Horde gained an invaluable foothold in the Eastern Kingdoms.
+            ]=],
+        },
+        {
+            title = "Biology",
+            text = [=[
+                The information presented here describes the typical biology of Forsaken undead. Individual cases may vary, as a banshee cannot be expected to possess the same biological characteristics as a skeleton.
+
+                Forsaken are commonly 5–6 feet tall, scrawny, and gaunt. Their skin is deteriorating, and their hair is unkempt. Both males and females have a variety of decomposing figures. Forsaken come in all stages of death, from freshly slain or partially rotting to almost mummified. Some are in a good enough condition to almost pass for living humans.
+
+                Similar to certain other undead, they have Ichor of Undeath running through their bodies, which can cause throat tickles. They bleed this green liquid when wounded, though some Forsaken have no blood or liquid running through their bodies at all.
+
+                Given enough time, Forsaken may slowly lose their consciousness and devolve into a mindless state. This appears in the form of a chilling sensation, making them feel physically cold. However, if a Forsaken's body is kept intact, they could potentially avoid this altogether and live forever.
+
+                Forsaken cannot naturally sleep or dream. They do not require physical rest in the traditional sense, however, from the existence of beds and coffins in Forsaken buildings, and their innkeepers saying "Rest your weary bones..." it can be deduced that Forsaken most likely benefit from resting, as it possibly helps to preserve their bodies longer. Forsaken do feel the need to breathe, though they can last at least a dozen days without taking a fresh breath of air. As they are undead, they don't need air to live, and some Forsaken can no longer breathe at all. This also means it is impossible for them to drown. Most Forsaken speak normally by forcing air through their dead lungs, but some have to speak through magical means due to having harmed jaws.
+
+                Aside from magical potions, Forsaken can "heal" themselves in numerous ways. To name a few, they can replace their body parts by harvesting and sewing on the body parts of others, eat other humanoids and undead, and drain the life force of others. Some Forsaken prefer "traditional" medicine like leeches and bonesaws. When the Holy Light is used with the intention to heal a Forsaken, it is immensely painful, yet effective. The Forsaken restoration process requires the stitching or grafting of new sinew, muscle and skin to repair their bodies; and since the Forsaken body does not naturally heal itself, it is the predominant method of keeping Forsaken bodies functional.
+
+                It should also be noted that a Forsaken's body, or the parts of the body they've grafted onto it, may only be preserved in the same condition as it was found when deceased. Since Forsaken bodies can't grow new muscles, a body part of a new Forsaken will never naturally grow stronger and thus will only improve if one replaces the unsatisfactory body part with another one containing more muscles. The downside to Forsaken undeath is their bodies are henceforth fragile to injury or rot and may require constant body part transplants to maintain. As such, Forsaken generally do not applaud or stamp their feet, as it prematurely wears out their limbs; clapping, in particular, is terrible for their hands.
+
+                Decapitation or even dismemberment is not enough to kill a Forsaken, and many times enemies have to burn the remains of a destroyed Forsaken body. Otherwise, it can reattach its limbs and joints by temporarily melting their skin, knitting muscle and clicking bones back together. It should be noted, however, that this ability is considered rare among the undead, and many cannot simply re-attach limbs on their own.
+            ]=],
+        },
+        {
+            title = "Nature of undeath",
+            text = [=[
+                In the physical universe, the souls of the undead (Forsaken, death knights, or ghouls) are imperfectly attached to their bodies; the dark magic that sustains them is a buffer that prevents their souls from properly joining with their bodies. This is why undead feel only faint sensations of pain or discomfort from most physical stimuli, and why the Light is so painful to their existence. The primary exception to this rule are liches, as liches bind their souls to a phylactery and then use the phylactery to generate a physical form; this process is why lich bodies look nothing like their mortal bodies, and also why you have to destroy a lich's phylactery to truly kill them. Undeath also strips certain parts away from every soul.
+
+                Forsaken who have been raised into undeath or "awoken" as the Forsaken call it, may be terrified, confused, or disoriented by the experience. Part of this stems from being traumatized by witnessing their own skin and body decaying for the first time. Other times, it may be because they were raised with some sort of terrible malady like having only half a brain. Some don't survive the shock, turning into zombies or ghouls. Others retain just enough humanity to seem normal on the outside, but are "sick" inside. Even after being freed from the Lich King's control, it takes time for an undead to recover their memories and learn to determine their own destinations again; for some time, it remains easier for them to follow directions from others than to act independently.
+
+                Generally, most enslaved undead are tormented and restless by their subjugation. Some welcome it if it grants them the benefits of eternal life. Many undead who are sentient enough to understand their circumstances appear emotionally dispassionate, if not melancholy. The most known emotions that the undead seem to emote are remorse, pity, or rage. Records of undead emoting positive emotions are rare, though there are reports, however, that some Forsaken have slowly experienced a sharpening of their dulled senses of touch, smell, etc., as well as an increase in the flashes of positive emotions that have otherwise become so rare since their fall into undeath, when influenced by the Holy Light. The drawback, however, is that they also become disgusted with themselves and are likely to increase attempts at their own self-destruction; for regaining these senses would force the undead to smell their own rotting flesh, taste the decay in their mouths and throats, and even feel the maggots burrowing within their bodies. Some take comfort from the happy memories they experienced when they were alive or the bonds they've developed, as demonstrated by the Gathering.
+
+                Some of those who freed themselves from the Lich King's grasp are tormented by memories of the unspeakable horrors that they had committed as mindless Scourge agents and are driven into madness or consumed by regret, whereas others embrace their new condition and may go on to indulge in their vile vices. Others don't even remember their time as a mindless slave of the Scourge and so bear no emotional trauma from it at all.
+            ]=],
+        },
+        {
+            title = "Methods of reanimation",
+            text = [=[
+                The Forsaken were originally humans and high elves killed and raised into undeath during the Third War. After breaking free from the Scourge, they replenished their ranks from the graveyards and crypts of Tirisfal Glades, where some undead eventually awoke and regained their free will, while others remained enslaved to the Lich King as part of the Mindless Ones. Nathanos Blightcaller was a unique case, having been forcibly torn from Arthas's control by Sylvanas Windrunner, a feat unprecedented among the Forsaken.
+
+                Necromancy is practiced by the Forsaken, with individuals such as Helcular, Novice Thaivand, and Lord Vincent Godfrey demonstrating proficiency in the necromantic arts. The Forsaken kingdom also recruited the lich Gunther Arcanus after learning of his expertise in necromancy. In the Apothecarium of the Undercity, the Royal Apothecary Society employed used an arcane combination of alchemy and necromancy to raise numerous fallen steeds as mounts; their operating tables were likewise strewn with corpses, which the apothecaries stitched them together to create new abominations.
+
+                After the fall of Arthas Menethil, the Val'kyr became the solution to the Forsaken's inability to reproduce. Possessing the power to raise the dead quickly and in great numbers, the ascended vrykul women became the key to ensuring the Forsaken's continued existence as a viable people. After forging a pact with Sylvanas Windrunner, several Val'kyr were dispatched to the Deathknell Graves to "recruit" the remaining corpses there into the Forsaken. Not every servant of the Banshee Queen welcomed the Val'kyr's arrival. Among them, Warden Stillwater experimented with mushrooms and other highly toxic substances in an attempt to create new undead; however, his experiments in the Sludge Fields instead produced crazed undead, which the Forsaken regarded as a threat to their way of life.
+
+                Since the departure of Sylvanas and her Val'kyr, the Forsaken can no longer bolster their ranks at the scale they once did, though they still retain the means to employ their previous methods if necessary.
+            ]=],
+        },
+        {
+            title = "Culture and people",
+            text = [=[
+                The Forsaken capital of Undercity is always awake, just like the Forsaken themselves. The city is a place of dark, somber colors, stone walkways, and steps. The Undercity has inns, forges, and businesses that cater not only to the undead, but also to visitors from the Horde, with whom the Forsaken have allied themselves. There are some illuminations in the form of dim lamps and muted torches. These sources of light are not merely there to serve the living; though the undead have no true need of light, it perhaps gives Undercity's chief inhabitants a facade of some other existence.
+
+                To many of the Forsaken, the moon now holds the place in their hearts where the sun once resided.
+
+                The living may refer to the Forsaken by various pejorative terms, including "deaders", "rotters", and "bonebags".
+
+                Becoming Forsaken is an unpredictable process. The body and mind are certain to change, but it is impossible to know to what extent and how well someone will cope with the process. According to Lilian Voss, everyone goes a little mad when they become Forsaken, and some more than others.
+            ]=],
+        },
+        {
+            title = "Languages",
+            text = [=[
+                Forsaken speak Gutterspeak, also simply known as "Forsaken", and also learn Orcish. Some Forsaken forgot how to speak Common after being raised back from their graves.
+            ]=],
+        },
+        {
+            title = "Names",
+            text = [=[
+                The majority of Forsaken have taken new given names or surnames for themselves. They do so to mark their rebirth; to cast aside their old identities and to take pride in their new lives and the roles they play in their unified society. In other cases, newly-raised Forsaken give themselves new names due to not being able to remember what they were called in life. Known instances are Nathanos Blightcaller, born Marris, and Vellcinda Benton, born Elsie.
+            ]=],
+        },
+        {
+            title = "Free will",
+            text = [=[
+                Upon first being raised, a process called "the Gift", a Forsaken does not have free will. It takes more concentrated magic to release an undead's mind. Newly-raised Forsaken are soothed, celebrated, and gently guided into their new lives. They are asked their names and how they died in group sessions, since this helps them settle in better, accept their fate, and cope with any resurfacing traumatic memories. Free will is one of the cornerstones of Forsaken culture, with the great capacity for both good and evil that it entails. However, some undead, especially those who die in combat or under extreme stress and are raised soon after, enter into a violent, frenzied state. Undead in this state are easily manipulated, and their rage is often directed at the foes of those who raised them. After the effects wear off, if the risen corpse has not been destroyed, they are given the same ultimatum that other Forsaken are offered: join the Dark Lady or return to the grave. Psychological pressure can also be used to turn freshly-raised undead to the side of the Forsaken instead of the one of their former allies. Once sufficient duty has been given, all it takes to be released from Sylvanas' command is a respectful asking. Though she demands loyalty, she would not hold her agents in thrall.
+
+                After the Fourth War, the Darkfallen kaldorei led by Delaryn Summermoon joined Calia Menethil in a quest to learn about life as one of the undead. She told them they weren't obligated to stay, and if any of them wanted to return to their people in the Alliance, they were free to do so.
+
+                Each Forsaken member followed their queen for various reasons: fear, loyalty, nowhere else to go. On the other hand, Leonid Barthalomew looks at his undeath as a malady and an illness that merely requires treatment, hence his loyalties to the Argent Crusade, while Archbishop Alonsus Faol simply continued to serve the Light, becoming a true neutral member of the priestly Conclave instead of repledging loyalty to the Alliance or joining the Horde.
+
+                The Forsaken were strongly discouraged from revisiting places they had loved in life. Their home was no longer Lordaeron but the Undercity. Sometimes books from outside were confiscated, and it was stated that there was no need to remember their human history as only the history of the Undercity mattered. After Sylvanas became Warchief, the Desolate Council was established to fill the power vacuum left with Sylvanas dealing with the Horde on Kalimdor. Except that, the Council was a response to these strict rules, for their needs were not being met. They also felt that Sylvanas needed to stop forcing them to live again if they did not wish to. When it comes to fashion, Forsaken are prescribed to stick to black, gray, and dark purple colors.
+            ]=],
+        },
+        {
+            title = "Cuisine",
+            text = [=[
+                While Forsaken are capable of feeding, they have no need for food or drink and only eat if they want to. The undead experience very little taste when eating, since their tongues have rotted beyond tasting. To some, everything they eat tastes like ashes. However, in the absence of taste, their tongues have instead become accustomed to the textures and sensations of food.
+
+                The Forsaken experience a hunger for the flesh of other humanoids and can replenish their own health by cannibalizing dead bodies. Some have been known to comment that other humanoids look "delicious" or to try to eat wounded allies.
+
+                The regular Forsaken diet includes slimy mushrooms, cockroaches, snails (when they put their mind to cooking an exotic meal), and living slime molds from the ooze canals of the Undercity. Unsurprisingly, non-Forsaken tend to complain that Forsaken fare is bland and moldering and get sick when they eat it.
+
+                Because of the shifted focus to texture and sensation rather than taste, Forsaken find tea delightful, and there are some among them who read tea leaves in order to divine the future. Forsaken can become drunk. They do not experience the same pleasure from alcohol as the living do, but many continue to drink out of habit. Some Forsaken pubs serve empty mugs that the patrons only pretend to drink from as a way of maintaining this habit. One Forsaken-made drink is the Undercity "Skull Shocker", which has a kick so strong that even the dead can feel it.
+            ]=],
+        },
+        {
+            title = "Faith",
+            text = [=[
+                Some still adhere to their old faiths, such as the Holy Light. However, the Cult of Forgotten Shadow was created through the (re)discovery of the teachings of bishop Natalie Seline by Forsaken priests in Lordaeron after the capture and refurbishing of the Undercity. Shadow priests generally do not practice openly, and not all members are Forsaken, although they formed the cult.
+
+                Priests of the Forgotten Shadow believe that the faiths they held in life have failed them. They instead turn to dark energies to accomplish their goals. They teach that there must be a balance between Light and darkness, and members of the cult must know the Light as well.
+
+                Some Forsaken priests continue to wield the Holy Light. While it is possible for them to use or be healed by the Light to its full effect like any living humanoid, it is accompanied by intense pain, making it require notable willpower to suffer through. Though painful, this does not cause any actual harm or damage on their undead bodies, even over long periods of time. In fact, some Forsaken with persistent contact with the Light over many years have even started to experience a return of their senses, which is not a pleasant experience given their rotted state.
+
+                Scarlet Commander Marjhan also retained her paladin abilities after becoming a risen.
+
+                The Forsaken believe that without a purpose, even beasts of burden suffer in undeath.
+            ]=],
+        },
+        {
+            title = "Mounts and pets",
+            text = [=[
+                Forsaken mainly use skeletal horses as ground mounts and bats as flying mounts. As a means of transportation, they also use carriages pulled by subjugated ettins.
+
+                They keep pets such as the undead blighthounds and the magical darkhounds. Jeremiah Payson sells pet cockroaches to his fellow Forsaken.
+
+                When fallen heroes are raised into undeath, so too are their horses.
+
+                Through the years, the Forsaken have grown a kinship with the spiders of Hillsbrad and have managed to domesticate and breed them. Spiders now serve them as regular household pets and beasts of battle. The Forsaken loathe bears, but through ingenuity they have devised a way to make use of them. They use the living bears at their spider farm as living egg feeders. Their spiders lay their eggs in the bear flesh, and the eggs thrive off of the meat and blood of the beasts.
+            ]=],
+        },
+        {
+            title = "True death",
+            text = [=[
+                True death is the harshest punishment exercised in Forsaken law — in essence, an execution. Warden Stillwater and his followers were sentenced to true death for turning some Forsaken into mindless zombies, threatening their way of life. It is also reserved for criminals who have committed high treason against the Forsaken's leadership, like Grand Apothecary Putress, or those who have taken up arms in rebellion against the Forsaken, like the Rotbrain undead, or the ones who ran with Calia Menethil away to the Alliance side during the Gathering.
+
+                In Thalassian, "Bash'a no falor talah!" means "Taste the chill of true death!" which is a threat generally directed at undead. Sylvanas said this when defending Silvermoon from Arthas.
+            ]=],
+        },
+        {
+            title = "Last Death",
+            text = [=[The experience when a Forsaken accepts his or her death willingly is called the Last Death.]=],
+        },
+        {
+            title = "Relations",
+            text = [=[
+                Convinced that the primitive races of the Horde can help them achieve victory over their enemies, the Forsaken entered an alliance of convenience with the savage orcs and the proud tauren. Yet, they didn't hesitate to quietly kill prisoners of war, or experiment on and kill their own new allies if it suited their needs.
+
+                The Forsaken appear to be more or less loyal to the Horde, but still have their own machinations. Some in the Horde are uncertain of their true intentions, especially after the battle of Angrathar the Wrathgate, during which Grand Apothecary Putress released the New Plague on the Scourge and their Horde allies.
+
+                Among the tauren of Thunder Bluff, some healers like Bena Winterhoof worked tirelessly in the hopes of creating a cure for undeath, while the Elder Council of the Earthen Ring showed pure intentions towards their plagued brethren. According to Magatha Grimtotem, who supported the entry of the Forsaken into the Horde, the tauren ways may restore the undead back into humans. A sealed letter from Apothecary Cylla revealed an alliance between the Grimtotem tribe and the Forsaken, but it is unknown whether the pact continued after Magatha's exile.
+
+                The forest trolls of the Revantusk tribe are quite accepting of the Forsaken, even willing to help them fight against the Scarlet Crusade.
+
+                The only other Horde faction with which the Forsaken maintained a semblance of trust was the blood elves of Silvermoon City. This relationship was likely strengthened by Sylvanas Windrunner's past and her ties to the people of Quel'Thalas. The Forsaken and the blood elves have notably cooperated in securing the village of Tranquillien from the Scourge.
+
+                Because of a bad reputation after the events of Wrathgate, the warlock Felgrim was once attacked by two orcs.
+
+                Relations between the Forsaken and the Horde are shown to remain strong in the aftermath of the Fourth War, as shown when Thrall told Voss that "The Horde is not the Horde without the Forsaken.
+            ]=],
+        },
+        {
+            title = "Inspirations",
+            text = [=[
+                - Undead are culturally inspired by zombie motifs in media and other undead, particularly 19th and 20th century media, and ghost-like creatures in folklore, as well other elements from the United Kingdom.
+                  - The notion of undead zombies originates from a creature in Haitian folklore, which is derived from West and Central African folklore. Many of our modern ideas of "undeath" and the "zombie apocalypse" come from the movie Night of the Living Dead and the book I Am Legend.
+                  - Another general foundation for the Forsaken as a whole is gothic fiction.
+                  - A meaningful amount of WoW's Undead themes are derived from the Undead of the Warhammer universe.
+                  - There are multiple monster mythos (real and fictional) references within the Forsaken narrative. The banshee motif of Sylvanas Windrunner (Banshee Queen), Aelthalyste (a high elf banshee), and Calia Menethil (undead porcelain-skinned White Lady) all gesture to real-world banshees, the flesh constructs are of course a reference to Frankenstein's monster, the liches are liches (but particularly the Tomb Kings of Warhammer via their Egyptian motifs), Deathstalker Commander Belmont is a reference to the Belmont Clan of the Castlevania franchise.
+                  - The use of tesla coils in Forsaken architecture is a reference to the recurring association of tesla coils with undeath or "mad scientist" themes, first implemented in the 1931 movie Frankenstein.
+                  - The Royal Apothecary Society is likely a reference to the Royal Society of the UK.
+                  - The building styles of the Forsaken use Victorian architecture, in particular the Queen Anne style exemplified in the Carson Mansion in California, while the boat styles use late colonial Galleons
+                  - The Forsaken generally speak in either General American English, the Mid-Atlantic accent, or Received Pronunciation.
+                  - Some Forsaken, Scourge, and Maldraxxus architecture, with the use of bones as architectural structural and decorative elements, resembles the "bone churches" that came about during Medieval and Early Modern Catholicism, such as the Capuchin Crypt in Rome, the Capela dos Ossos in Portugal, San Bernardino alle Ossa in Milan, and the Sedlec Ossuary in the Czech Republic.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Third War and aftermath",
+            -- Mentioned: Varimathras, Ambassador Sunsorrow, Third War, ADP, kingdom of Lordaeron, Scourge
+            -- zones = { "" },
+            text = [=[
+                During the Third War in 20 ADP, the kingdom of Lordaeron was decimated by the Scourge armies led by the death knight Arthas Menethil, who raised the fallen into undeath. In the wake of Illidan Stormrage's failed attempt to destroy the Frozen Throne, however, the powers of the Lich King slowly began to decay. Inexorably, this partial loss of control allowed many undead in Lordaeron to escape the Lich King's mental domination, while their spirits and memories were somehow restored. As the undead civil war escalated through the Plaguelands, Arthas was forced to leave his forces to the lich Kel'Thuzad and departed for Northrend, in order to prevent Illidan's second attempt to destroy his master. His absence allowed Sylvanas Windrunner to rally the free-willed undead and stage a coup for control over the undead empire.
+
+                Under the command of the fallen ranger-general, the undead forcibly coerced a number of lingering forces in Lordaeron at their side, using their banshees to control gnolls, bandits, and ogres. With the support of the dreadlord Varimathras, who pledged his loyalty to the Dark Lady and disposed of his own brother Detheroc, along with the Alliance resistance led by the mind-controlled Grand Marshal Garithos, they joined forces ultimately reclaimed a major part of Lordaeron. Although Sylvanas promised to leave Lordaeron to Othmar's jurisdiction after the conflict, she never had any intention to respect their pact, and executed her living allies after they reclaimed the ruins of Lordaeron. With their immediate enemies dealt with and the ruins of Capital City firmly in their hands, the Banshee Queen proclaimed her faction of self-aware undead as the "Forsaken," and resolved to slaughter anyone who would dare stand in the way of their dominion.
+
+                The Forsaken then claimed the Undercity and completed the catacombs that the Scourge had begun constructing, making it a much-needed refuge in a world where their kind is feared and hunted.
+            ]=],
+        },
+        {
+            title = "Alliance with the Horde",
+            -- Mentioned: Ruins of Lordaeron, Alliance, Horde, Stormwind City, Scourge, Belamoore's Research Journal
+            -- zones = { "" },
+            text = [=[
+                In the following years, Sylvanas worked to ensure that the damned such as herself would have a home free from threats by the living. As a means to further her own goals and protect her budding nation, she sent emissaries to both the Alliance and the Horde in search of allies. The emissaries to the Alliance never returned, and Sylvanas suspected that they hadn't survived long enough even to make it past the gates of Stormwind City. At the time, the humans were generally unaware of the Forsaken's existence and of their split from the Scourge.
+
+                In Kalimdor, the kind-hearted tauren of Thunder Bluff proved to be the most promising contact, specifically Archdruid Hamuul Runetotem who saw the potential for redemption in Sylvanas' people, even though he was fully aware of the Forsaken's sinister nature. Knowing that no human agency would ever give them shelter or aid against the Scourge, now their hated enemy, they eventually turned to the Horde, based across the sea in the distant land of Kalimdor, for assistance. During the negotiations, the undead ambassadors claimed that they merely sought a cure for their degenerative condition, which they said only the powers of shamanism and the life-giving energies of the earth could provide. In exchange for this healing aid, the Forsaken vowed to support the Horde in all of its ventures throughout Lordaeron and Azeroth. Magatha Grimtotem was one of the prominent proponents for the alliance between the tauren and the Forsaken.
+
+                After they fought against the undead on many occasions, Warchief Thrall and Cairne Bloodhoof were suspicious of the Forsaken's motives, but due to growing political tensions, the warriors turned to the Earthen Ring for advice. The Elder Council argued that it was the Horde's duty to aid the Forsaken, who wrestled with inner demons just as the orcs had for generations. In the end, the Forsaken's chances of victory against the Lich King were bolstered, while the Horde gained an invaluable foothold in the Eastern Kingdoms.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Horde, Eastern Kingdoms, Scarlet Crusade, human, Alliance, Jamie Nore's gossip
+            -- zones = { "" },
+            text = [=[
+                By the Year 25 ADP, the Forsaken acted as the primary Horde force in the Eastern Kingdoms and were in constant conflict with the Scarlet Crusade. Their human zealots were bent on wiping out any and all undead from Azeroth regardless of affiliation, leading the Forsaken to forge documents and leak them to the Alliance in order to disrupt any attempt at cooperation between both factions. The Forsaken eventually launched a march on their enemy's stronghold – the Scarlet Monastery – in an effort to finally secure their homeland from external threats.
+
+                Concurrently, the Forsaken launched their offensives across Hillsbrad Foothills, Alterac Mountains and the Plaguelands, while the Defilers were tasked with securing the resources of the Arathi Basin for the Horde. Furthermore, the Royal Apothecary Society began research into a certain form of New Plague, which could be used against the Scourge, and ostensibly against the living.
+
+                Nathanos Blightcaller, the Champion of the Forsaken, was eventually liberated by Sylvanas herself from the Scourge. After they had proved themselves to the queen, the Blightcaller tasked Forsaken adventurers with killing the beast that had taken his life, retrieving documents from his past at the lodge of exiled elves, and assaulting the Scarlet Crusade's primary power-base in Lordaeron.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: blood elves, Quel'Thalas, Silvermoon City, High Executor Mavren, Tranquillien, Ghostlands
+            -- zones = { "" },
+            text = [=[
+                After the blood elves of Quel'Thalas rebuilt Silvermoon City, Sylvanas acted as a strong supporter of their acceptance into the Horde. A regiment of Forsaken troops led by High Executor Mavren was eventually deployed to assist their elven allies in reclaiming Tranquillien and much of the Ghostlands. During the invasion of Outland in 26 ADP, Emissary Mordiba was sent to Hellfire Peninsula to contact with the Unyielding spirits and proposed them an alliance, while numerous apothecaries continued their research into their progressing plague, such as Apothecary Azethen who took and experimented with a variety of new ingredients for their uses.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: New Plague, Angrathar, war against the Lich King, Antoine Brack, Argent Dawn, death knights of Acherus
+            -- zones = { "" },
+            text = [=[
+                Prior to the war against the Lich King in 27 ADP, Antoine Brack, a member of the Argent Dawn and a champion of the Forsaken, was captured by the death knights of Acherus of the Scourge.
+
+                During the Scourge Invasion, Grand Apothecary Putress set up camp in Shattrath to counter the spreading plague, and after numerous stages of experimentation, he succeeded in forming a counter-agent. When the Scourge attacked Orgrimmar, the Dark Lady assisted Thrall, Garrosh Hellscream, High Overlord Saurfang, and several adventurers in fighting the invaders off. This attack convinced the warchief to commit to a Northrend campaign, much to Sylvanas' approval.
+
+                Coming under the banner of the Hand of Vengeance, the Banshee Queen led her forces into the Howling Fjord, where she oversaw the construction of the Vengeance Landing. Another settlement was the New Agamand, where most of the Royal Apothecary Society worked to perfect the New Plague to unleash upon Arthas Menethil, something Sylvanas had been methodically and patiently overseeing for several years now. When Prince Valanar offered High Executor Anselm the chance to renounce his fealty to Sylvanas and return to the Scourge's embrace, the Forsaken commander dispatched Horde adventurers to kill the san'layn, both for his insolence in making mock of the queen and for killing his men.
+
+                The apothecaries's efforts eventually came to a head during the battle of Angrathar the Wrathgate. After questioning the newly arrived Lich King as to whether he thought the Forsaken had "forgotten" or "forgiven" him for what he had done, Putress drenched the battlefield in a massive strain of blight, causing huge losses to the collaboration of Horde and Alliance forces present. It was later discovered that Putress and Varimathras had betrayed the Forsaken, and that Sylvanas had barely escaped the coup d'état for control of the Undercity. During the battle for the Undercity, Sylvanas, Thrall, and Vol'jin led a counterattack to eliminate Varimathras and reclaimed the capital from the Burning Legion. Nonetheless, the repercussions of the Wrathgate hounded the Forsaken relentlessly; their abomination guardians were notably relegated to the sewers, while Kor'kron overseers were deployed to watch over the Forsaken from that point forward. The warchief's trust for the Forsaken became thinner than ever, and their credibility in the eyes of the wider Horde had also suffered greatly.
+
+                In order to claim vengeance once and for all, the Banshee Queen and her dark rangers infiltrated Icecrown Citadel, but Arthas successfully fought them off, however, Sylvanas was forced to face her inability to defeat her greatest foe alone. With the combined efforts of the Argent Crusade and the Knights of the Ebon Blade, the Lich King finally fell, but his death left a void - while Sylvanas and the Forsaken had existed solely to claim their vengeance, the Dark Lady could only ponder what was left for them.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Silverpine Forest, Northrend, Undercity, Val'kyr, necromantic, Edge of Night
+            -- zones = { "" },
+            text = [=[
+                Though the Forsaken finally took vengeance upon their hated enemy, the Lich King, their dark crusade in Northrend proved costly. Mistrusted by the other members of the Horde, the Forsaken had to prove their loyalty to the cause and redeem themselves from Putress' treachery. As their numbers dwindle by the day, the Forsaken have begun fortifying their holdings around the Undercity, stepping up from their previous preferences of run-down human-esque buildings in favor of their own architecture as seen in Northrend. The Banshee Queen also made a pact with the Val'kyr, bringing with them a new age for the Forsaken: the ability to "procreate" via their necromantic abilities, bolstering their numbers.
+
+                The new generation of Forsaken were given a choice after they were reborn. Some of them, such as Valdred Moray, accepted their fate and were keen to serve the Forsaken in death. The resurrected Prince Galen Trollbane was resigned to the fate that befell him, and while not particularly enthusiastic about killing his former allies, he personally ordered their death for the good of the Dark Lady. On the other hand, some like Lilian Voss reacted in horror to what they had become, while Marshal Redpath eventually attacked Deathknell with the Rotbrain undead after the transition. Some of the new Forsaken also simply killed themselves on the spot, with Dumass representing the most extreme case of how the process can strip away rational thought and intelligence.
+
+                Following the Cataclysm in 28 ADP, the Forsaken launched an offensive against the kingdom of Gilneas, on the orders of Warchief Garrosh Hellscream. When the battle for Gilneas came to an end, the Val'kyr raised the fallen Gilnean humans into Forsaken.
+
+                The Forsaken also made war against the Boulderfist, seeking to claim the Arathi Highlands for Sylvanas, while Eliza Darkgrin provided aid to the Revantusk tribe as they conquered Jintha'Alor, Lady Cozwynn provided aid to the Dragonmaw clan, having been sent to serve as a Horde liaison and to help "mend broken fences" between the Dark Lady and Warchief Hellscream.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Warchief, Horde, Garrosh Hellscream, Alliance-Horde war, Frandis Farley, Northwatch Hold
+            -- zones = { "" },
+            text = [=[
+                During the Alliance-Horde war in 30 ADP, the Forsaken forces under the command of Frandis Farley took part in the fall of Northwatch Hold and the Attack on Theramore Isle, which ended in Theramore's destruction. After Frandis and other members of the Horde refused to join the celebrations in Orgrimmar, being revolted at Garrosh's atrocities, they were approached in Razor Hill's inn by Malkorok who questioned them about speaking ill of their warchief. When they denied having done so, Malkorok left and then blew up the inn with them inside.
+
+                During the Darkspear Rebellion, Vol'jin noted that Sylvanas needed no excuse to turn against Hellscream. During the Siege of Orgrimmar, the Forsaken joined the rebellion against the True Horde, with Sylvanas leading the fight against the Warlord Zaela and the Dragonmaw clan. After the warchief was defeated, the Dark Lady pledged the loyalty of the Forsaken to Vol'jin as their new warchief.
+
+                During the trial of Garrosh Hellscream, Sylvanas and her sister Vereesa Windrunner plotted the assassination of the former Warchief, using an untraceable poison created by her Forsaken subjects. In the meantime, Vereesa entertained the idea of joining her sister in a leadership position of the Forsaken, despite the fact that it would require her to abandon her children. When the Banshee Queen realized that the Forsaken would not accept a living creature into their leadership, she decided she would murder her sister so that her "Little Moon" could be reborn at her side as an undead. In the end, Vereesa relented and informed Anduin Wrynn of the poison, then refused to join Sylvanas and the Forsaken into undeath.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: war in Draenor, Iron Horde, Warspear, Alliance, Ashran, adventurer
+            -- zones = { "" },
+            text = [=[
+                During the war in Draenor in 31 ADP, the Forsaken joined the Horde expedition in alternate Draenor to fight the Iron Horde. Their forces could be found at Warspear, fighting the Alliance for control of Ashran, while others could be recruited by the Horde adventurers at Frostwall. There, Captain Fennick acted as a recruiting officer and could be asked to change the orcish garrison guards to Frostwall Deathguards.
+
+                Meanwhile, Benjamin Gibb was sent by Sylvanas Windrunner as her spy on the alternate world. He explored Admiral Taylor's Garrison and later joined the garrison commander as a follower.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Warchief, Vol'jin, Sylvanas Windrunner, Battle for Broken Shore, The Battle for Broken Shore (Horde)
+            -- zones = { "" },
+            text = [=[
+                At the beginning of the third invasion of the Burning Legion in 32 ADP, the dying Warchief Vol'jin chose Sylvanas Windrunner as his successor after he was mortally wounded during the Battle for Broken Shore. During the course of the conflict, various Forsaken joined the class orders and aided them in the fight against the Burning Legion, while the Queensguard clashed with the Gilneas Brigade over control of the Warden Towers across the Broken Isles.
+
+                Meanwhile, in the Arathi Highlands, Prince Galen Trollbane had turned his back on the Banshee Queen and declared Stromgarde an independent undead kingdom. After crowning himself king, Galen took Trol'kalar and reclaimed the capital with its former citizens as his guard, only to be slaughtered by the Deathlord and the Knights of the Ebon Blade after he refused to hold up his end of the bargain.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Battle for Lordaeron, Warchief, Sylvanas Windrunner, Horde, Orgrimmar, Desolate Council
+            -- zones = { "" },
+            text = [=[
+                While Warchief Sylvanas Windrunner was preoccupied with running the Horde in Orgrimmar, several individuals from the Forsaken set up the Desolate Council as an interim government for the Undercity in the Dark Lady's absence. Some within the Desolate Council were dissatisfied with the Forsaken's strict culture of forgetting their past lives and enforced continued undead existence; they had hoped to one day convince Sylvanas to institute reforms. When High King Anduin Wrynn proposed a Gathering in order to reconcile the humans of Stormwind with their Forsaken relatives, Sylvanas gave it her permission on the stipulation that the Desolate Council help organize it and be its sole Forsaken participants. However, the Gathering ended in tragedy. Calia Menethil had incited the Forsaken participants of the event to defect to the Alliance, which elicited Warchief Sylvanas's slaughter of all the Forsaken participants and Calia to curb any sedition to her authority. While the Alliance buried the Forsaken who were killed at the Gathering at an Arathi graveyard, Sylvanas has used the failed reunion to further alienate the Forsaken from their human counterparts.
+
+                After the Burning of Teldrassil in 33 ADP, the Alliance retaliated by attempting to reclaim Lordaeron Keep during the Battle for Lordaeron, but rather than let her enemies claim Lordaeron as a stronghold, Sylvanas had rigged all of the Undercity and the keep to be blighted. Having fled from their home, the Forsaken Refugees that were evacuated before the battle were forced to settle in Orgrimmar.
+
+                The Forsaken stood adamantly as Sylvanas loyalists throughout the Fourth War, and recouped their losses by raising slain night elves into undeath. After discovering that Tyrande Whisperwind had become the Night Warrior, the Forsaken army was deployed to oppose the Army of the Black Moon during the Battle for Darkshore. In time, the Banshee Queen employed extreme tactics such as raising Derek Proudmoore into undeath, then depriving him of free will to use as a weapon against the Alliance. Such tactics did not sit well with individuals like Thomas Zelling, since free will was what distinguished Forsaken from the Scourge. After he aided in Derek's escape to Alliance lands, Zelling was subsequently executed for treason.
+
+                During the battle at the Gates of Orgrimmar, Sylvanas ultimately betrayed even the Forsaken, denouncing them, like the rest of the Horde, as 'nothing' and abandoned the majority of them. This left the Forsaken without a home or a leader until Lilian Voss eventually stepped up to represent her people. As an interim representative for the Forsaken in the newly formed Horde Council, Lillian noted that she would only do so until a more viable leader stepped forth to take the reins of their people's fate.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: Brill, Tirisfal Glades, Lilian Voss, Calia Menethil, Deathstalker Commander Belmont, Dark Ranger Velonara
+            -- zones = { "" },
+            text = [=[
+                In Year 36 ADP, the Forsaken mustered in the ruins of Brill to reclaim the Tirisfal Glades, where Lilian Voss, Calia Menethil, Deathstalker Commander Belmont, Dark Ranger Velonara, and Master Apothecary Faranell, influential figures that had risen to prominence among the Forsaken, plotted their next moves to secure the Ruins of Lordaeron. In time, Calia and the adventurers returned with the empowered plague eater from Maldraxxus, which they used to manifest the Amalgam and cleanse the ruined capital from the New Plague. In the aftermath, Voss declared that the Forsaken have many points of view and should be led by a council, not a single ruler, a motion accepted by the other leaders who formed the new Desolate Council.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Silverpine Forest, Scarlet Crusade, Scarlet Commander Forsythe, Fenris Isle, Our Enemies Abound, Desolate Council
+            -- zones = { "" },
+            text = [=[
+                In Year 40 ADP, the Forsaken settlements in Silverpine Forest came under attack by the Scarlet Crusaders, led by Scarlet Commander Forsythe from the Fenris Isle. In response, the Desolate Council rallied their people and launched a counterattack, and in the aftermath, the council declared that the Forsaken champions represented what it means to be Forsaken. Sylvanas Windrunner later sent Dori'thur to deliver a message to her loyalists, in which she declared that the Desolate Council were the Forsaken's rightful leaders and future.
+
+                The Forsaken army later helped the Gilneans retake their kingdom from the zealots, with Calia Menethil hoping that their efforts would lead to an understanding of the plights of both their people.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: war in Khaz Algar, dark ranger, Khaz Algar, Thrall, The Fleet Arrives, Forsaken Warlock
+            -- zones = { "" },
+            text = [=[
+                During the war in Khaz Algar in 42 ADP, the Forsaken and dark rangers were amongst the Horde forces brought to Khaz Algar by Thrall. Forsaken Warlocks were later seen amongst the troops that arrived to aid the Arathi when the nerubians of Azj-Kahet launched an all-out assault on Hallowfall.
+            ]=],
+        },
+    },
+})
+-- === END: forsaken ===
+
+-- === ENTRY: fox ===
+-- generated: fa284ae6341c
+NS.RegisterSpecies("fox", {
+    kind = "species",
+    title = "Fox",
+    subtitle = "Species",
+    source = "Fox",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fox" },
+    facts = {},
+    summary = [=[
+        The fox is a small predator that is found in various areas around the Eastern Kingdoms, Pandaria, the Wandering Isle, and the Broken Isles. They tend to be clever and cunning. Vulpin are foxlike creatures native to the Shadowlands. Thorntails are foxlike beasts native to K'aresh.
+    ]=],
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Foxes are a good test of a hunter's skills, and their fluffy tails can be sold for fine profit to boot. Fox tails are as good to hang on a belt to ward off fleas as they are to line the gloves of a fancy noble. During frigid nights in the Storm Peaks, the arctic fox kits use their fluffy tails as a blanket to stay warm.
+
+                Alpine foxlings burrow deep into snowbanks to hide from predators, and their kits occasionally sneak bites of food from kills made by much larger animals.
+
+                The fighting in Tol Barad has made it difficult to find the native fox kits, and numerous would-be owners have decimated the fox population there as a result.
+
+                The sleek Llothien prowlers can prowl amongst newly-fallen leaves without making a sound, despite their large size.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Foxes are tameable by hunters as part of the Fox pet family.]=],
+        },
+    },
+})
+-- === END: fox ===
+
+-- === ENTRY: frenzy ===
+-- generated: 666c09f671c4
+NS.RegisterSpecies("frenzy", {
+    kind = "species",
+    title = "Frenzy",
+    subtitle = "Species",
+    source = "Frenzy",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "frenzy" },
+    facts = {},
+    summary = [=[
+        Frenzies are a large, piranha-like fish, found throughout both Azeroth. They usually appear as hostile aquatic beasts, though the Loch Frenzy can also be fished for. Frenzies also appear in Outland, but only in the presence of the naga, making it possible the naga took the creatures with them from Azeroth.
+
+        A variation known as deep sea frenzies are native to Nazjatar and have long been a staple food of the naga. On the other hand, giant swarms of deep sea frenzies are apparently horrific things that the naga and ankoan alike fear, their numbers blotting out all light and devouring all unhidden flesh.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Anemone Frenzies",
+            location = "The Shimmering Expanse of Vashj'ir",
+            zones = { "Shimmering Expanse", "Vashj'ir" },
+        },
+        {
+            name = "Canal Frenzies",
+            location = "The canal of the Ruins of Ahn'Qiraj",
+            zones = { "Ruins of Ahn'Qiraj" },
+        },
+        {
+            name = "Coilfang Frenzies",
+            location = "large numbers in Serpentshrine Cavern",
+            zones = { "Serpentshrine Cavern" },
+        },
+        {
+            name = "Drakkari Frenzies",
+            location = "Gundrak",
+            zones = { "Gundrak" },
+        },
+        {
+            name = "Knifetooth Swarmers",
+            location = "Whitepetal Lake of Vale of Eternal Blossoms",
+            zones = { "Whitepetal Lake", "Vale of Eternal Blossoms" },
+        },
+        {
+            name = "Lake Frenzies",
+            location = "Lordamere Lake",
+            zones = { "Lordamere Lake" },
+        },
+        {
+            name = "Northern Barbfish",
+            location = "Howling Fjord",
+            zones = { "Howling Fjord" },
+        },
+        {
+            name = "Mudfin Frenzies",
+            location = "Coilfang Reservoir",
+            zones = { "Coilfang Reservoir" },
+        },
+        {
+            name = "Sawfin Frenzies",
+            location = "The Swamp of Sorrows",
+            zones = { "Swamp of Sorrows" },
+        },
+        {
+            name = "Sharptooth Frenzies",
+            location = "Northern Stranglethorn",
+            zones = { "Stranglethorn" },
+        },
+        {
+            name = "Shredtooth Frenzies",
+            location = "Zul'Gurub",
+            zones = { "Zul'Gurub" },
+            requireName = true,
+        },
+        {
+            name = "Stinkhorn Strikers",
+            location = "Bloodmyst Isle",
+            zones = { "Bloodmyst Isle" },
+        },
+        {
+            name = "Underbog Frenzies",
+            location = "The Underbog",
+            zones = { "Underbog" },
+        },
+        {
+            name = "Whitetail Frenzies",
+            location = "The water at the Southwestern end of Ghostlands",
+            zones = { "Ghostlands" },
+            requireName = true,
+        },
+        {
+            name = "Yellowgill Frenzies are rarely found",
+            location = "The water west end of Ghostlands",
+            zones = { "Ghostlands" },
+            requireName = true,
+        },
+        {
+            name = "Coastal Frenzies used to",
+            location = "Darkshore, but have not been seen since the Cataclysm",
+            zones = { "Darkshore", "Cataclysm" },
+        },
+        {
+            name = "Hooktooth Frenzies used to",
+            location = "Zul'Gurub, but have not been seen since the Cataclysm",
+            zones = { "Zul'Gurub" },
+            requireName = true,
+        },
+        {
+            name = "Loch Frenzies",
+            location = "Loch Modan. Prior to the Cataclysm, they were found as mobs, but now they can only be fished for",
+            zones = { "Loch Modan", "fished" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Daggertooth Terror is a rare frenzy found in Nazjatar.
+                - Fangler is a rare frenzy found in Alternate Nagrand.
+                - Frenzied Knifefang
+                - Rippa is a rare frenzy found at the Cape of Stranglethorn.
+            ]=],
+        },
+    },
+})
+-- === END: frenzy ===
+
+-- === ENTRY: frog ===
+-- generated: 7e413f99382a
+NS.RegisterSpecies("frog", {
+    kind = "species",
+    title = "Frog",
+    subtitle = "Species",
+    source = "Frog",
+    aliases = { "toad" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "frog" },
+    creatureTypes = { "Critter" },
+    facts = {},
+    summary = [=[Frogs are common amphibians found in the worlds of Azeroth, Outland, and Bonich.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ardenweald toads are large toads found",
+            location = "Ardenweald in the Shadowlands",
+            zones = { "Ardenweald", "Shadowlands" },
+        },
+        {
+            name = "Mechanical frogs are mechanical or mechanized frogs",
+        },
+        {
+            name = "Bufonids are protoform toads found",
+            location = "Zereth Mortis",
+            zones = { "Zereth Mortis" },
+        },
+        {
+            name = "Potatoads are frog-like florafaun found",
+            location = "Harandar",
+            zones = { "Harandar" },
+        },
+    },
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Most brightly colored frogs are incredibly poisonous. The skin of a teal frog sometimes shimmers just right in the sunlight, providing excellent camouflage when on the surface of the water. Gulp Froglets of the Timeless Isle can feast upon prey several times larger than themselves by slowly digesting the victim externally with a toxic slime. The infectious biletoads were rumored to have medicinal uses, a false rumor believed to have been started by a particularly mischievous apothecary.
+
+                Different varieties of frogs have developed unusual traits and behaviors. One of the stranger nuisances to horticulturalists, garden frogs can cause untold damage to gardens. The River Frogs of Stormsong Valley have been known to try to hypnotize people by staring directly into their eyes and making a low rumbling noise. The Magic-Eater Frogs of Suramar have developed an insatiable appetite for magic.
+
+                In Draenor, orcish children had a tradition where they would sneak up on a mud jumper and whisper a secret they wished would come true. If the mud jumper didn't jump, the wish would come true. Ale frogs were thought to have been extinct until the strange brews at the Darkmoon Faire brought them out of hiding. Amani witch doctors have turned many victims into frogs. Some never recover.
+
+                The Southern Isles of the Krasarang Wilds are home to a species of magical frogs who are protected by a much larger and more powerful frog named Cro'akan. A recent excavation on Zuldazar obliterated the natural habitat of the Tropical Frogs found there and sent them spilling into the wilds.
+
+                The swamps of Zandalar are home to large toads, which are the children of Krag'wa the Huge, the mighty loa of frogs. A toad with Krag'wa's bloodline has an average expectancy to leap over seven million times during its lifetime. The blood trolls created crawgs by corrupting the tadpoles of Krag'wa with their blood magic.
+
+                Many of the frogs in Mechagon Island were turned into mechanical frogs as a result of King Mechagon's experiments. The frogs of Mechagon had two choices when faced with mechanization: hide or breed. Yellow Junkhoppers choose the former option while Fleeting Frogs the latter.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Frogs are tameable by hunters as part of the Hopper pet family.]=],
+        },
+    },
+})
+-- === END: frog ===
+
+-- === ENTRY: fungal_giant ===
+-- generated: 3fa2458c83f9
+NS.RegisterSpecies("fungal_giant", {
+    kind = "species",
+    title = "Fungal giant",
+    subtitle = "Species",
+    source = "Fungal giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fungal giant" },
+    creatureTypes = { "Giant" },
+    facts = {
+        { "Environment", "Marshlands" },
+        { "Faction", "Sporeggar, Zangar encroachment, Coilfang tribe" },
+    },
+    summary = [=[
+        Fungal giants (a.k.a. spore giants and bog giants) stand as a prime example of Zangarmarsh's remarkable fauna. Though relatively non-aggressive, these lumbering behemoths are savagely efficient at dispatching their adversaries when provoked. They feed on other native swamp creatures, as well as any Lost Ones unlucky enough to stray too close to the giants' beloved hideaways.
+
+        Once, the area now known as the Dead Mire served as the spawning grounds for the fungal giants. With the waters receding, it seems the changes are preventing the giants from sporing. If the trend continues, the giants may disappear entirely.
+
+        Recently, the giants have come into conflict with the Sporeggar. Driven by starvation due to the continuous sapping of the marsh's resources by the naga, they have begun to roam the Spawning Glen, preying on sporeling young. Members of the Cenarion Expedition are looking for a peaceful solution to allow the two species to cohabitate in the marsh.
+
+        The bog lord variation is larger and hardier than regular bog giants.
+
+        A number of fungal giants also appear in Deepholm. They appear to have been colossi who were struck by a curse similar to the Curse of Flesh, likely caused by the stone troggs. The other giants share no love for their fungal brethren.
+
+        In the Blasted Lands, fungal giants started to appear from a small pool (beginning to form large mushrooms for unknown reasons) in the Tainted Forest. They seem to have been corrupted by the residual demonic powers left from the Tainted Scar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Fungal giants have three hearts that look like artichokes and their brains, "complex fungal [structures]", are described as "soft, convoluted [masses] of fungi" that exert centralized control over their bodies.
+
+                Some fungal giants act as symbiotic hosts for other fungal organisms, which appear as growths on the giants' bodies. These growths may provide immunity to volatile spores.
+            ]=],
+        },
+        {
+            title = "Lifespan",
+            text = [=[
+                It's unknown exactly how long they can live; however, Hungarfen has been alive for millennia tending to a very special plant, known as the Underspore.
+            ]=],
+        },
+    },
+})
+-- === END: fungal_giant ===
+
+-- === ENTRY: fungus ===
+-- generated: e4eb3aba9bad
+NS.RegisterSpecies("fungus", {
+    kind = "species",
+    title = "Fungus",
+    subtitle = "Species",
+    source = "Fungus",
+    aliases = { "mushroom" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fungus" },
+    facts = {},
+    summary = [=[Fungi (mushrooms) are edible sporebearers, and is one of the six main types of food in WoW.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Uses",
+            text = [=[
+                - Player characters can eat fungus to recover health. (No fungus items provide a Well Fed buff at this time.)
+                - Hunters can feed fungus to some pets, including bats and gorillas.
+                (These are the same uses as other types of food.)
+            ]=],
+        },
+        {
+            title = "Sources",
+            text = [=[
+                - Players can loot fungus from humanoids, undead, and from chests.
+                - Fungus can be gotten as quest rewards.
+                - Players can purchase fungus from fungus vendors.
+                - A quick survey of cooking recipes does not show any fungus type foods that can be created by cooks at this time.
+            ]=],
+        },
+        {
+            title = "Types of buyable fungus",
+            text = [=[1 This is the base price before any discounts.]=],
+        },
+    },
+})
+-- === END: fungus ===
+
+-- === ENTRY: furies ===
+-- generated: 4ed68e8bd351
+NS.RegisterSpecies("furies", {
+    kind = "species",
+    title = "Furies",
+    subtitle = "Species",
+    source = "Furies",
+    aliases = { "elemental_fury" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "furies" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Leader", "(alternate Incineratus), (alternate Aborius), (alternate Gordawg), (alternate Kalandrios)" },
+        { "Faction", "Independent, Guardians of the Vault (allied)" },
+    },
+    summary = [=[
+        Furies is the name for all elementals on Draenor, all of whom try to keep the world in balance. Furies appear to be unique to Draenor and it may be something about the primal nature of the planet. After Ner'zhul destroyed Draenor, many furies disappeared, but they are still plentiful on the alternate Draenor. There, the elements live in purity upon the Elemental Plateau.
+
+        The Furies at the Throne of the Elements are extremely powerful elementals representing the four elements in Outland, but they are no more all that it is to be earth, or water, than a handful of soil or a drop of water is all that it is to be earth or water. It is a complex idea.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                There are many similarities between the elemental spirits of Draenor and their counterparts on Azeroth, but also many differences that Alliance or Horde shaman were forced to adapt to. Whereas the elements of Azeroth are in constant conflict, the elements of Draenor strive for balance within themselves. This is especially evident in the Throne of Elements in Nagrand, where the greatest elemental furies of Draenor have convened peacefully since the dawn of the world.
+
+                The furies' purity is maintained through the Cycle of Rebirth. Impurities are accumulated in the elemental body over time, and when enough contamination has taken place, an elemental will become unstable and in some cases volatile. When the Elemental Plateau becomes unstable, the cycle of rebirth must begin. A part of the rebirth is pure, living essence which can be found atop the Elemental Plateau, as well as in the body of an elemental spirit.
+
+                When the Elemental Plateau grows unstable, such as when the alternate Gordawg was captured and enslaved by the pale orcs, the elemental spirits begin to devolve and mutate into elemental conglomerates such as slag elementals.
+
+                Blacksmiths know that furies can be harvested for the best flux.
+            ]=],
+        },
+        {
+            title = "Types of furies",
+            text = [=[
+                - Stone
+                - Frost
+            ]=],
+        },
+        {
+            title = "On Azeroth",
+            text = [=[
+                Elemental furies also exist in Highmountain on the Broken Isles where they mostly amass in the areas around Thunder Totem. Crystal furies are used by the drogbar, and Water furies also appeared.
+
+                Following the Argus Campaign, Azerite furies began to appear across the Island Expeditions and in Darkshore.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Throne of the Elements",
+            -- Mentioned: Nagrand, Grond, Sporemound, Botaan, elemental, Draenor
+            -- zones = { "" },
+            text = [=[
+                When Grond was killed by the Sporemound Botaan, the bulk of his corpse formed a mountain range at the edge of the region later called Nagrand. Much of the stony debris that fell from the stone giant contained the primordial elements of fire, air, earth, and water, and these energies gradually coalesced into pools of power from which elemental spirits took shape for the first time in Draenor's history. The spirits were initially few in number, but their population exploded after Grond's defeat. The Furies, the four most powerful elementals on Draenor, dwelled near the remains of Grond's head. They lamented Grond's death and vowed to live in his corpse's shadow forever.
+
+                Thousands of years later, mystics from the orcish Shadowmoon clan frequently ventured across the world on pilgrimages, and eventually received strange dreams and visions near the mountains of northwestern Nagrand. They soon learned of the world's primordial spirits of fire, air, earth, and water, and treated these beings with the utmost respect, naming the site of their discovery the "Throne of the Elements". The orcs flocked to Grond's remains and learned to guide the elemental spirits with a sense of harmony, and in return received astonishing powers unlike any seen by the orcs before. The Shadowmoon were the first to dedicate themselves to the elements and transformed Grond's head into a crude temple. They soon began spreading their teachings to the other clans, nearly all of which adopted the practice. Young orcs were raised to be steadfast allies of the elements, and fledgling shaman traveled to the throne to seek the spirits' blessing, entering trances to attune their minds to the elements.
+
+                Around 400 BDP, the ogres of the Gorian Empire decided to take the power of the elements by force, having witnessed the might of a powerful shaman first-hand. Imperator Molok sent an army to drive away the orcs from the Throne of the Elements and begin experimenting on the power there. One day, the dissonance between the ogres' magic and Grond's residual energies ignited an explosion that blew apart the temple the orcs had carved from the giant's skull. The incident threw the elements out of balance all across Draenor, causing great storms, but Molok simply sent more spellcasters to replace the ones who died.
+
+                At the next year's orcish Kosh'harg festival, the Shadowmoon elder shaman Nelgarm pleaded for action, lest all of the clans suffer disastrous famines as a result of the elements' imbalance. After Nelgarm called upon the elements to bless them with their protection, the united orc army fell upon the Throne of the Elements, however, Imperator Molok was quick to retaliate. The Gorian armies moved en masse as total war engulfed Draenor, but the orcs gradually dismantled the ogres' land-based trade networks and pushed them back to their capital, Goria, marking the beginning of a lengthy siege. After the ogres began spreading the deadly red pox among the orcs, both the orcs and furies understood that Molok would resume meddling with the Throne if the clans failed, and so Goria was ravaged by earthquakes and lightning storms over the course of hours before the earth itself wrenched open to swallow the remains of the city whole. The orcs, having suffered tremendous losses and being frightened by the elementals' wrath, went their separate ways and returned to their lands.
+            ]=],
+        },
+        {
+            title = "Breaking of the elements",
+            -- Mentioned: Gul'dan, Draenor, Throne of the Elements, Kil'jaeden, Burning Legion, draenei
+            -- zones = { "" },
+            text = [=[
+                Centuries later, the crippled orc Gul'dan journeyed to the Throne of the Elements and fell to his knees, offering himself up to whatever would end his torment. While the elements sensed the darkness and fury in Gul'dan's heart and rejected him, it was the demon lord Kil'jaeden who promised him tremendous powers if helped the Burning Legion to destroy the draenei race. At the request of his demonic master, Gul'dan inundated the throne with fel magic, which corruptive power began to weaken the world's native spirit. When the furies materialized to stop , the orc warlock used his magic to drain their life, crippling and nearly destroying them before they were forced to flee. The fel magic threw the elements into disarray. As the seasons passed, long droughts were followed by heavy rain; floods devastated arid regions in Gorgrond and Nagrand; freak snowstorms covered portions of Tanaan and Terokkar in ice; and rivers and streams dried up, causing game like clefthoof and talbuk to die by the thousands. The orcs suffered immensely from disease and lack of food and water, and the shaman could offer no relief, for the tormented elemental spirits rarely communicated with the orcs anymore.
+
+                After Gul'dan asked the Blackrock orcs how their ancestors had created the Doomhammer and learned of the elementals' involvement, he refused to ask the Furies of Draenor for more weapons as he was working on undoing the connection between the orcish people and the elements.
+
+                For years, the fel energies used by the Orcish Horde had dampened the power of Draenor's elementals, until they rallied together and vowed to destroy the orcs desecrating of the land. They pooled their dwindling strength and fused into a single mighty being: Cyrukh. As the orcs were gathering near a volcano outside Karabor in Shadowmoon Valley, the mountain erupted into fire and Cyrukh took form in the heart of the volcano, unleashing his elemental wrath on the orcs. The fury's appearance stunned and terrified the orcs, especially former shaman who saw his attack as a sign that they had angered the elements.
+
+                On the other hand, Gul'dan found that the elements gathering themselves all in one place had made them vulnerable, and he planned to steal their power for himself. The warlock and the Shadow Council gathered on the slopes of the volcano and channeled a powerful spell: The Cipher of Damnation. None of them, not even those who had once been shaman, hesitated to perform the task. Together, they flooded Cyrukh with fel power and shattered his physical form, breaking the last connection between their people and the elemental spirits. The fel volcano would come to be known as the Hand of Gul'dan.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Draenor, Broken, Nobundo, Telredor, Zangarmarsh, draenei
+            -- zones = { "" },
+            text = [=[
+                Years after the destruction of Draenor, the elements slowly recovered from the turmoil and uncertainty of being ravaged, along with the land when the portals were opened. For some time, they were lost, confused, and neglected: very much like, they sensed, a kindred spirit in a certain Broken draenei named Nobundo was. Hopeful that he would be receptive to contact with them, they did so once they recovered sufficiently enough to reach out once again, and found that he was. In an experience that was probably not too dissimilar to the first ancient shaman of other races, the elements themselves taught Nobundo the delicate balance of nature and the powers and truth of the Five Elements. Spending years primarily as a student of the elements, Nobundo would become a teacher himself, seeking out his first students among his own people at Telredor in Zangarmarsh and opened a new path for the draenei.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Nagrand, invasion of Outland, ADP, Throne of the Elements, Garadar, Earthen Ring
+            -- zones = { "" },
+            text = [=[
+                During the invasion of Outland in 26 ADP, four powerful furies representing the four elements were located at the Throne of the Elements, near Garadar in Nagrand. The Earthen Ring placed members there to make certain the furies wouldn't be bothered by trivialities; that only those in need of their wisdom or sincere in offering aid could speak with them. But this was just a courtesy, as the furies were imposing and could handle themselves.
+
+                The shaman collaborated with the Furies to bring peace to the restless elemental spirits of Nagrand. Elementalist Lo'ap, under the guidance of Watoosun of the Water, instructed adventurers to kill the destructive Lake Spirits nearby and secure Incineratus' blessing. Once granted the essence of Incineratus, Lo'ap tasked the heroes to set fire to Windyreed Village, whose inhabitants had agitated the water spirits in their efforts to create a marshland in Nagrand. Meanwhile, Watoosun cleansed the water spirits of their corruption; but in doing so, created a twisted spirit essence. Lo'ap eventually tasked the adventurers to purge Watoosun's Polluted Essence and its offspring, the Lake Surgers. In time, Gordawg directed the heroes to kill tainted earth elementals and destroy Gurok the Usurper who corrupted them. Elementalist Morgh also sent them to slay Murkblood Putrifiers, who have been using dark shamanism to control air spirits.
+
+                The furies in Shadowmoon Valley were corrupted or enraged when Gul'dan shattered the land and severed the orcs' ties with the elements. The Earthen Ring captured the souls of furies in order to commune with them and find a way to heal the land. They eventually revealed that Cyrukh the Firelord was awakened and driven insane by the shattering, throwing the elements into turmoil. In order to redeem the elements, adventurers reconstructed Gul'dan's Cipher of Damnation to summon Cyrukh and defeat him.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Cataclysm, Aggra, Go'el, Warchief, Horde, causing
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm in 28 ADP, Aggra brought Go'el to meet the four furies at the Throne of the Elements. The former Warchief of the Horde asked them to help him understand what was causing Azeroth's elemental spirits to suffer. Kalandrios was uninterested in the plight of Air in a foreign world while his own essences suffered in Outland. Incineratus was also more troubled by the plight of his own, but still regretted being unable to help Go'el without some essence of Azeroth's Fire. He instead gifted Go'el with the fire of passion to do what was needed. Aborius wished that he could help Go'el or impart a gift like Incineratus, but was only able to show compassion and provide words of encouragement. Gordawg also couldn't provide insight into Azeroth's spirits until Go'el presented a stone from Azeroth. Gordawg ate the stone and experienced its fear of being broken and shattered, likening it to the fear he tasted right before Draenor was destroyed.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: war in Draenor, pale orc, Magmire, slag elemental, Guardians of the Plateau, The Fate of Gordawg
+            -- zones = { "" },
+            text = [=[
+                During the war in Draenor in 31 ADP, alternate Gordawg and a large number of furies were captured by the pale orcs and enslaved. The plateau grew unstable, causing the elemental spirits there to devolve and mutate. Its imbalance created Magmire, a slag elemental who was both fire and earth elemental. So long as Gordawg was absent from the throne, the imbalance in the elements would worsen. alternate Incineratus tried to maintain the balance on the alternate Elemental Plateau in slaying the corrupted Guardians of the Plateau while alternate Kalandrios ordered the death of the now-corrupted Gordawg.
+
+                alternate Drek'Thar heard the cry of Exurotus during a shamanic ritual. Beaten, half consumed, and shattered by ancient magics, the fury was the prisoner of the magnaron Kron, the Flame Breaker. It had been fragmented, its pieces scattered on the wind or consumed by scavengers. After he became one with Exurotus, Drek'thar started on the path of becoming this world's greatest shaman.
+
+                The fury earth fury Kronus was empowered by Archdruid Atomik in order to assist the Horde in battle in Ashran.
+            ]=],
+        },
+    },
+})
+-- === END: furies ===

@@ -1,5 +1,5 @@
 /**
- * Strict parser for the data-only Lua 5.1 subset used by Lore/Species.lua and Lore/Zones/*.lua:
+ * Strict parser for the data-only Lua 5.1 subset used by Lore/Species/*.lua and Lore/Zones/*.lua:
  *
  *   local _, NS = ...
  *   NS.RegisterNamedMob(<number|string>, { ... })

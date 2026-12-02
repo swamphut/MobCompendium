@@ -1,6 +1,6 @@
 local _, NS = ...
 
--- Central lore registry populated by Lore/Species.lua and Lore/Zones/*.lua.
+-- Central lore registry populated by Lore/Species/*.lua and Lore/Zones/*.lua.
 -- Separating registration from lookup logic allows lore data files to stay clean,
 -- human-editable, and reloadable with /reload.
 NS.Lore = NS.Lore or {}

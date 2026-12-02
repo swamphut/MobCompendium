@@ -1,0 +1,30 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+    <!-- Alphabetical Species & Faction lore files (A-Z + Misc) -->
+    <Script file="A.lua"/>
+    <Script file="B.lua"/>
+    <Script file="C.lua"/>
+    <Script file="D.lua"/>
+    <Script file="E.lua"/>
+    <Script file="F.lua"/>
+    <Script file="G.lua"/>
+    <Script file="H.lua"/>
+    <Script file="I.lua"/>
+    <Script file="J.lua"/>
+    <Script file="K.lua"/>
+    <Script file="L.lua"/>
+    <Script file="M.lua"/>
+    <Script file="N.lua"/>
+    <Script file="O.lua"/>
+    <Script file="P.lua"/>
+    <Script file="Q.lua"/>
+    <Script file="R.lua"/>
+    <Script file="S.lua"/>
+    <Script file="T.lua"/>
+    <Script file="U.lua"/>
+    <Script file="V.lua"/>
+    <Script file="W.lua"/>
+    <Script file="X.lua"/>
+    <Script file="Y.lua"/>
+    <Script file="Z.lua"/>
+    <Script file="Misc.lua"/>
+</Ui>

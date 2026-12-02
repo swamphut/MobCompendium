@@ -9,7 +9,7 @@
 Constants.lua
 Settings.lua
 Lore\Registry.lua
-Lore\Species.lua
+Lore\Species\Species.xml
 Lore\Zones\Zones.xml
 Lore\LoreEngine.lua
 Lore\FieldInsights.lua

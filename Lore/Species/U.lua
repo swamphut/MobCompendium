@@ -1,0 +1,247 @@
+-- Species & Faction lore entries (U) for MobCompendium.
+-- Adapted from Warcraft Wiki (https://warcraft.wiki.gg), licensed under CC BY-SA 4.0.
+-- Safe to hand-edit in any text editor; save and type /reload in WoW to see changes.
+local _, NS = ...
+
+-- === ENTRY: unbound_elemental ===
+-- generated: dfdb849f5b2b
+NS.RegisterSpecies("unbound_elemental", {
+    kind = "species",
+    title = "Unbound elemental",
+    subtitle = "Species",
+    source = "Unbound elemental",
+    aliases = { "unbound_air_elemental", "unbound_earth_elemental" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "unbound elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Leader", "Elemental Lords" },
+        { "Faction", "Elemental Lords, Independent, Formerly:, Old Gods' forces" },
+    },
+    summary = [=[
+        Unbound elementals are a type of elemental that do not wear the bracers that bind them to Azeroth and the Elemental Plane.
+
+        Though many elementals have titles of nobility, a subcategory of unbound elementals are "elemental nobles", which are armored (but not bound) fire, lava, and air elementals.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered Type] until encountered.
+    subgroupLabel = "Types",
+    subgroups = {
+        { name = "Unbound air elemental" },
+        { name = "Unbound earth elemental" },
+        { name = "Unbound fire elemental" },
+        { name = "Unbound fel elemental" },
+        { name = "Unbound water elemental" },
+        { name = "Unbound lava elemental" },
+        { name = "Unbound mercury elemental" },
+    },
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+    },
+})
+-- === END: unbound_elemental ===
+
+-- === ENTRY: undead ===
+-- generated: 7d7dac5b2c75
+NS.RegisterSpecies("undead", {
+    kind = "species",
+    title = "Undead",
+    subtitle = "Species",
+    source = "Undead",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "undead" },
+    creatureTypes = { "Undead" },
+    facts = {},
+    summary = [=[
+        For the two main undead factions, see Forsaken and Scourge.
+
+        The undead are former mortals who have died and whose souls are trapped between life and death. These tragic beings derive power from the necromantic energies that pervade the universe. Most undead are driven by vengeance and hatred to destroy the one thing that they can never have again: life. Most common examples being zombies or ghosts, undead are typically mindless, bloodthirsty fiends hostile toward any living thing that comes across their path. But some have managed to retain their memories and be who they were in life.
+
+        In the Shadowlands, they are all soldiers of the Necrolord Covenant, serving as the first line of defense in the realm of Death, and honoring those who seek power and glory in battle.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Necromancy and the creation of undead soldiers were invented by the Primus and the necrolords of Maldraxxus who use the undead as a militia force in defense of the Shadowlands, should it come under attack. All of them receive a portion of the Primus' power in order to carry out their duty. On Azeroth, the first known examples of necromancy were the not-living, undead proto-dragons raised by Galakrond through unknown means after he cannibalized them.
+
+                Undead have since appeared all throughout Azeroth's history, they were first used as a combat tool by the nathrezim during the War of the Ancients, and once again during First War when the necrolytes of the Orcish Horde animated skeletal warriors to fight against the humans. During the Second War, the essence of those necrolytes was used to power the Horde's death knights during their creation. Later, the studies of necromancy took an important role and were used heavily in the Third War when the Cult of the Damned spread the plague across Lordaeron, reanimating the majority of the dead denizens under the control of the Lich King. In modern times, the main groups of undead are the Scourge, the Forsaken, and the Knights of the Ebon Blade.
+            ]=],
+        },
+        {
+            title = "Maldraxxi",
+            text = [=[
+                In Maldraxxus, birthplace of necromantic magic, the undead Maldraxxi are unified under an Eternal One known as the Primus. They are split into five houses that pledged unending loyalty to the Primus, the House of the Chosen, the House of Constructs, the House of Eyes, the House of Rituals, and the House of Plagues; each with their own specialties to protect the Shadowlands. The purpose of the House of Constructs is the creation of necrotic constructs to populate Maldraxxus's armies. Among their ranks, the house employs many Maldraxxi necromancers to insert Maldraxxian souls in the bodies they created, or alternatively, to separate body and soul from already existing constructions.
+            ]=],
+        },
+        {
+            title = "Forsaken",
+            text = [=[
+                A great portion of the human denizens of the kingdom of Lordaeron was resurrected by the plague propagated by the Cult of the Damned. First under the Lich King influence, they managed to get free thanks to Sylvanas Windrunner and the weakening of the Lich King in Northrend. Following the Plaguelands civil war, the undead survivors proclaimed themselves as the Forsaken, with Sylvanas Windrunner as their Queen, and vowed to defeat the Scourge and ultimately the Lich King himself.
+
+                Free will is one of the cornerstones of Forsaken culture, with the great capacity for both good and evil that it entails. However, some undead, especially those who die in combat or under extreme stress and are raised soon after, enter into a violent, frenzied state. Undead in this state are easily manipulated, and their rage is often directed at the foes of those who raised them. After the effects wear off, if the risen corpse has not been destroyed, they are given the same ultimatum that other Forsaken are offered: join the Dark Lady or return to the grave. Each Forsaken member follows their queen for various reasons: fear, loyalty, and nowhere else to go.
+            ]=],
+        },
+        {
+            title = "Darkfallen",
+            text = [=[
+                When the death knight Arthas Menethil invaded Quel'Thalas, he raised the fallen members of Sylvanas Windrunner's army either as incorporeal banshee or as intact bodies. These fallen high elves would become known as Darkfallen, prowling the lands as either dark rangers or blood mages for the Scourge. The San'layn are a sect of vampiric Darkfallen in service to the Scourge. They are known for their guile and dark magic, particularly the manipulation of blood and shadow magic. They used to be among Prince Kael'thas Sunstrider's greatest followers, until they were raised into undeath by Arthas following Illidan Stormrage's failed assault on the Frozen Throne.
+            ]=],
+        },
+        {
+            title = "Arathi",
+            text = [=[
+                In the depths of Khaz Algar, Prioress Haelsey Murrpray and her followers in the Priory of the Sacred Flame discovered a way to raise the dead with the power of the Light through Beledar and the Sacred Flame.
+            ]=],
+        },
+        {
+            title = "Biology",
+            text = [=[
+                There are many different kinds of undead, but they have some common traits, such as deteriorating skin or generally unkempt hair.
+
+                Incorporeal undead are composed of a substance called ectoplasm, which can have different consistencies depending on climate. Powerful undead are sometimes so infused with evil that it coalesces into a greenish goo known as the ichor of undeath. Some undead bleed this green liquid when wounded, though some have no blood or liquid running through their bodies at all. The majority of undead are in a mindless state, without knowing or controlling their bodies but if the body is kept intact, they could potentially avoid this altogether and live forever. The undead normally do not sleep, as it is not necessary for them. There are cases of undead sleeping, especially death knights and Forsaken, but it is seemingly only to rest their bodies. Some undead feel the need to breathe, though they can last at least a dozen days without taking a fresh breath of air, depending on the type of undeath but as they are undead, they don't need air to live. Undead are capable of eating, but they don't need to. They can become drunk, but they do not experience the same pleasure from alcohol as the living do, and the Scourge warned its members that "Alcohol is simply not the same". Some undead can smell.
+
+                Being an undead has advantages, such as dismemberment not being enough to be killed. Some can also reattach their limbs and joints, or replace their body parts by harvesting and sewing on the body parts of others, eat other humanoids and undead as a way to renew their strength and drain the life force of others. In order to truly kill an undead, it is necessary to burn the remains of a destroyed body. The Light is known to cause intense pain to the undead, but if used with the intention of healing, though very painful, it is effective. Holy water blessed by the Light has a damaging effect on the undead.
+            ]=],
+        },
+        {
+            title = "Great Dark Beyond",
+            text = [=[
+                In the physical universe, the souls of the undead (Forsaken, death knights, or ghouls) are imperfectly attached to their bodies; the dark magic that sustains them is a buffer that prevents their souls from properly joining with their bodies. This is why undead feel only faint sensations of pain or discomfort from most physical stimuli, and why the Light is so painful to their existence. The primary exception to this rule are liches, as liches bind their souls to a phylactery and then use the phylactery to generate a physical form; this process is why lich bodies look nothing like their mortal bodies, and also why you have to destroy a lich's phylactery to truly kill them. Undeath also strips certain parts away from every soul.
+
+                Despite all this, there exists at least one account of someone becoming undead through the power of the Light: Calia Menethil.
+
+                Aside from their affliction, some undead also suffer from an addiction to terrible vices. Death knights, for example, possess an addiction to inflicting pain. If death knights do not regularly inflict agony upon another creature, they begin to suffer wracking pains that could drive them into a mindless, blood-seeking hysteria. Zombies and Forsaken have a hungering for living flesh and San'layn have been known to consume blood.
+
+                Generally, most enslaved undead are tormented and restless by their subjugation. Some welcome it if it grants them the benefits of eternal life. Many undead who are sentient enough to understand their circumstances appear emotionally dispassionate if not melancholy. The most known emotions that the undead seem to emote are remorse, pity, or rage. Some undead, especially those who die in combat or under extreme stress and are raised soon after, enter into a violent, frenzied state. Undead in this state are easily manipulated and their rage is often directed at the foes of those who raised them.
+
+                Becoming Forsaken is an unpredictable process. The body and mind are certain to change, but it is impossible to know to what extent and how well someone will cope with the process. According to Lilian Voss, everyone goes a little mad when they become Forsaken, and some more than others.
+
+                Undead experience dulled senses such as touch, smell, and taste. Some find that while their rotted tongues can taste very little, they've become accustomed to the textures and sensations of food instead. There are reports that when influenced by the Holy Light, some Forsaken have slowly experienced a sharpening of their dulled senses, as well as an increase in the flashes of positive emotions that have otherwise become rare since their fall into undeath. The drawback, however, is that they also become disgusted with themselves and are likely to increase attempts at their own self-destruction; for regaining these senses would force the undead to smell their own rotting flesh, taste the decay in their mouths and throats, and even feel the maggots burrowing within their bodies.
+
+                Some of those who freed themselves from the Lich King's grasp are tormented by memories of the unspeakable horrors that they committed as mindless Scourge agents and are driven into madness or consumed by regret, whereas others embrace their new condition and may go on to indulge in their vile vices. Others don't even remember their time as a mindless slave of the Scourge and so bear no emotional trauma from it at all. Though the person might be traumatized by their experience as an undead, once released their soul will be judged by the entirety of their existence, and, as such, they might still reach a positive afterlife.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            text = [=[
+                In Maldraxxus, the birthplace of necromantic magic, the souls of the ambitious and contentious are forged into an immortal army charged with the defense of the Shadowlands. It is a place all about flesh shaping and resources given to Maldraxxi to become the best army they can. Someone arriving in Maldraxxus is given a very basic kind of form that they can inhabit and then based on their victories or their losses they get upgrades or downgrades to that body, while masters of the powers of death turn legions of ambitious souls into relentless immortal armies, and necrotic soldiers are forged by an eternity of war or are made from the bodies taken as spoils of war.
+            ]=],
+        },
+        {
+            title = "In-game characteristics",
+            text = [=[
+                - Cannot be skinned, except for certain undead animals that would otherwise be classified as beasts (i.e.: bears, boars, wolves, etc).
+                - Generally are unaffected by mind-affecting spells, like fear, sleep or mind control, however, priests can use Shackle Undead to temporarily imprison monsters and paladins can use Turn Evil which works just like a fearing spell. This does not apply to player characters of the undead race, which are technically classified as humanoid, for purposes of game-balance.
+                - Can be tracked by Hunters.
+                - Death knights under the effect of Lichborne are considered undead.
+                - Death Coil can heal them, assuming they are of friendly allegiance to the death knight.
+            ]=],
+        },
+        {
+            title = "Corporeal",
+            text = [=[
+                Corporeal undead are average corpses or body parts reanimated by the plague or necromancers, or are various body parts stitched together into abominations.
+            ]=],
+        },
+        {
+            title = "Skeletal",
+            text = [=[Skeletal undead are skeletons animated by magic.]=],
+        },
+        {
+            title = "Incorporeal",
+            text = [=[Incorporeal undead are ghosts and spirits of the dead.]=],
+        },
+    },
+})
+-- === END: undead ===
+
+-- === ENTRY: undead_dragon ===
+-- generated: 57d5a3a2de96
+NS.RegisterSpecies("undead_dragon", {
+    kind = "species",
+    title = "Undead dragon",
+    subtitle = "Species",
+    source = "Undead dragon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "undead dragon" },
+    creatureTypes = { "Undead" },
+    facts = {},
+    summary = [=[
+        Undead dragons are dragons that were reanimated after death. They include zombies, ghosts, and animated skeletons. The Lich King's Scourge contained a great number of them in the form of frost wyrms.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Frost wyrms, raised by necromancy from blue dragons",
+        },
+        {
+            name = "Non skeletal Frostbrood Whelpling",
+        },
+        {
+            name = "Fiery skeleton dragons",
+        },
+        {
+            name = "Emberwyrms, raised by necromancy, usually from red dragons",
+        },
+        {
+            name = "Nightbane, raised blue dragon",
+            location = "Karazhan, as a mount known as Smoldering Ember Wyrm",
+            zones = { "Smoldering Ember Wyrm" },
+        },
+        {
+            name = "Magmawyrms, raised by necromancy usually from black dragons",
+        },
+        {
+            name = "Felmyst a fel dragon, a skeleton dragon raised by fel magic",
+        },
+        {
+            name = "Bone Drakes and undead versions of Nythendra and Daumyr",
+        },
+        {
+            name = "Necrotic undead dragons such as Ravnyr",
+        },
+        {
+            name = "Bloodbrood Whelpling",
+        },
+        {
+            name = "Vilebrood Whelpling",
+        },
+        {
+            name = "Deathlord's Vilebrood Vanquisher",
+        },
+        {
+            name = "Not-living proto-dragons, raised by Galakrond",
+        },
+        {
+            name = "Undead black dragons",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: undead_dragon ===
+
+-- === ENTRY: urzul ===
+-- generated: ca5b0fb6e7a9
+NS.RegisterSpecies("urzul", {
+    kind = "species",
+    title = "Ur'zul",
+    subtitle = "Species",
+    source = "Ur'zul",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ur'zul" },
+    creatureTypes = { "Demon" },
+    facts = {},
+    summary = [=[
+        Ur'zul are demonic creatures found on Argus. Formed from the tormented bodies and souls of Krokul and fallen members of the Army of the Light, the Ur'zul is both fascinating and horrifying. A scroll signed by Lady Shahrazad details a dark spell which steals the souls from Krokul to create new Ur'zul.
+
+        Ur'zul called Soultwisted Echoes appear among the echoes of newly-turned man'ari eredar that are reenacting the slaughtering of many of Velen's followers trying to escape Argus on the Genedar, indicating that the creatures were first created shortly after the eredar joined the Burning Legion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: urzul ===

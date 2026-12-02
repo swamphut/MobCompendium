@@ -6,7 +6,7 @@
  * (e.g. "Category:Wandering Isle mobs") in polite MediaWiki API batches,
  * adds missing entries to Lore/Zones/<Zone>.lua (auto-registered in
  * Lore/Zones/Zones.xml) without overwriting existing hand-edited entries,
- * and automatically fetches any missing Species into Lore/Species.lua.
+ * and automatically fetches any missing Species into Lore/Species/<Letter>.lua.
  *
  * Output is spoiler-free by default (prints counts only). Pass --verbose to
  * print individual creature and species names.
@@ -27,22 +27,26 @@ import {
     API_URL,
     USER_AGENT,
     ROOT_DIR,
-    SPECIES_FILE,
+    SPECIES_DIR,
     ZONES_XML_FILE,
     CRITTERS_FILE,
-    FILE_HEADERS,
     slugify,
     normalizeZoneLabel,
     getZoneFilePath,
     getZoneFilePathBySlug,
     makeZoneFileHeader,
     ensureZoneRegisteredInXml,
+    getSpeciesBucketName,
+    getSpeciesFilePath,
+    makeSpeciesFileHeader,
+    ensureSpeciesRegisteredInXml,
     parseArticle,
     generateSpeciesLua,
     generateNamedMobLua,
     upsertEntryBlock,
     mergeSpeciesAliases,
-    speciesExistsInFile,
+    findSpeciesFileForCanonical,
+    speciesExists,
     findNamedMobInZones,
 } from "./fetch-wiki.mjs";
 
@@ -141,7 +145,7 @@ Options:
   --no-critters               Skip broad Category:Critters search (for instances/merges/bulk runs)
   --no-species                Skip auto-fetching missing Species referenced by the zone's mobs
   --overwrite                 Replace existing entries instead of preserving them
-  --dry-run                   Preview counts without modifying Lore/Zones/*.lua or Lore/Species.lua
+  --dry-run                   Preview counts without modifying Lore/Zones/*.lua or Lore/Species/*.lua
   --verbose, -v               Print individual mob and species names (may contain zone spoilers!)
   --include-trivia            Include "Notes and trivia" sections
   --all-sections              Keep sections normally skipped
@@ -623,10 +627,11 @@ async function fetchZone(opts) {
     }
 
     // Auto-fetch missing species referenced by the zone's mobs.
+    const touchedSpeciesFiles = new Set();
     if (!opts.noSpecies && referencedSpecies.size > 0) {
         const missingSpecies = [];
         for (const info of referencedSpecies.values()) {
-            if (opts.overwrite || !speciesExistsInFile(SPECIES_FILE, info.slug)) {
+            if (opts.overwrite || !speciesExists(info.slug)) {
                 missingSpecies.push(info);
             }
         }
@@ -678,15 +683,18 @@ async function fetchZone(opts) {
                 parsed.aliases = mergedAliases;
 
                 const entryKey = parsed.slug;
-                const alreadyExists = speciesExistsInFile(SPECIES_FILE, entryKey);
+                const existingSpeciesFile = findSpeciesFileForCanonical(entryKey);
+                const alreadyExists = !!existingSpeciesFile;
+                const targetSpeciesFile = existingSpeciesFile || getSpeciesFilePath(entryKey);
 
                 if (alreadyExists && !opts.overwrite) {
                     if (mergedAliases.length > 0) {
                         if (opts.dryRun) {
                             stats.speciesAliased.push(`${parsed.title} (+${mergedAliases.join(", ")})`);
                         } else {
-                            const merged = mergeSpeciesAliases(SPECIES_FILE, entryKey, mergedAliases);
+                            const merged = mergeSpeciesAliases(targetSpeciesFile, entryKey, mergedAliases);
                             if (merged && merged.added.length > 0) {
+                                touchedSpeciesFiles.add(targetSpeciesFile);
                                 stats.speciesAliased.push(`${parsed.title} (+${merged.added.join(", ")})`);
                             }
                         }
@@ -701,12 +709,14 @@ async function fetchZone(opts) {
                     );
                 } else {
                     const action = upsertEntryBlock(
-                        SPECIES_FILE,
-                        FILE_HEADERS.species,
+                        targetSpeciesFile,
+                        makeSpeciesFileHeader(getSpeciesBucketName(entryKey)),
                         entryKey,
                         block,
                         opts.overwrite
                     );
+                    ensureSpeciesRegisteredInXml(targetSpeciesFile);
+                    touchedSpeciesFiles.add(targetSpeciesFile);
                     if (action === "updated") {
                         stats.speciesUpdated.push(`${parsed.title} ('${entryKey}')`);
                     } else if (action === "kept") {
@@ -758,7 +768,9 @@ async function fetchZone(opts) {
         const fileList = [
             path.relative(ROOT_DIR, zoneFilePath),
             ...(stats.mobsRoutedToCritters.length > 0 ? [path.relative(ROOT_DIR, CRITTERS_FILE)] : []),
-            path.relative(ROOT_DIR, SPECIES_FILE),
+            ...(touchedSpeciesFiles.size > 0
+                ? [...touchedSpeciesFiles].sort().map((f) => path.relative(ROOT_DIR, f))
+                : [path.relative(ROOT_DIR, SPECIES_DIR)]),
         ];
         console.log(`  Files: ${fileList.join(", ")}`);
         if (newlyRegisteredZones.length > 0) {

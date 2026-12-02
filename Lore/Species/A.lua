@@ -1,0 +1,874 @@
+-- Species & Faction lore entries (A) for MobCompendium.
+-- Adapted from Warcraft Wiki (https://warcraft.wiki.gg), licensed under CC BY-SA 4.0.
+-- Safe to hand-edit in any text editor; save and type /reload in WoW to see changes.
+local _, NS = ...
+
+-- === ENTRY: abomination ===
+-- generated: cfa1e8e243f2
+NS.RegisterSpecies("abomination", {
+    kind = "species",
+    title = "Abomination",
+    subtitle = "Species",
+    source = "Abomination",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "abomination" },
+    facts = {
+        { "Faction", "Scourge, Forsaken (Horde), House of Constructs (Necrolord Covenant), Knights of the Ebon Blade" },
+    },
+    summary = [=[
+        Abominations are twisted, mutilated undead creatures composed of multiple dead limbs and body parts from many different corpses. They are enormous warriors, scarred by loose stitchings and putrid, open sores. They love to carve flesh and tear their enemies apart. The slow-moving and dull-witted abominations constantly drip blood and smell like disease-ridden slaughterhouses. They carry large cleavers into combat and wield various sickle-bladed hooks on their disproportionate limbs. Almost all abominations lack any real intelligence, being outwardly strangely joyful due to their absent-minded expressions and mannerisms, though this is most likely due to their low level of mental capacity. Like the other undead, abominations lust for flesh and are known to eat not only the living but the dead as well.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Flesh giant",
+        },
+        {
+            name = "Flesh titan",
+        },
+        {
+            name = "Maldraxxi abomination",
+        },
+        {
+            name = "Leftover abomination",
+        },
+        {
+            name = "Mutated abomination",
+        },
+        {
+            name = "Plague-dog",
+        },
+        {
+            name = "Wight",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                On Azeroth, the abominations were created by Kel'Thuzad, and as such are mainly found in the Scourge's and Forsaken ranks. While for the Forsaken the abominations are primarily kept as guards, some have become highly regarded Forsaken representatives in the military such as Lieutenant Murp of Alterac Valley, which later moved to Wintergrasp. Some of the places where abominations are known to have been built are Undercity, the Fleshwerks, and the Plagueworks. Although abominations were once guards in Undercity, they have been replaced with the Kor'kron Guard after the Battle for the Undercity, before making their return following the Siege of Orgrimmar.
+
+                In the Shadowlands, abominations can be found in Maldraxxus. These abominations tend to be dark- to pale-green and can feature bone-spikes and metal weaponry fused to their bodies. They are crafted by the House of Constructs and the Stitchmasters to serve as physical bodies for the souls of the mighty warriors who come to Maldraxxus. Necrolord players can create abominations of their own with the Abominable Stitching covenant feature.
+            ]=],
+        },
+        {
+            title = "Construction",
+            text = [=[
+                Abominations are built out of multiple corpses of the dead, requiring blood and embalming fluids to preserve the parts and keep them functioning. According to Calder Gray, the "abomification process" causes significant brain damage so it's best to start with someone smart when selecting a brain for the construct. The secret is to leave the reptilian nervous systems intact while removing the higher cognitive functions to avoid the abomination developing a conscience or remembering the allegiances of the brain's original owner. An abomination also requires a heart strong enough to pump sludge through its rat's nest of veins.
+
+                The first abominations were created in the catacombs of Scholomance from unearthed corpses that were hacked apart and pieced together. The abominations of the Third War were usually assembled in slaughterhouses which can still be found in the Eastern Plaguelands. Opposing the Scourge, however, the Forsaken abominations are made in the Apothecarium of the Undercity and are possibly composed of the parts of humans that are in the captivity of the Forsaken.
+
+                In Maldraxxus, the corpses of the slain are brought to the House of Constructs, where the finest pieces of flesh and bone are skillfully assembled into a new form. These reanimated monstrosities are given new purpose in a body that is greater than the sum of its once separate parts. Constructs have formed the backbone of Maldraxxi armies in more wars than anyone can count. A well-constructed body can turn any soul into a potent frontline weapon. These abominations are far more advanced than those of the Scourge, being fully sealed, sometimes possessing extra mouths, and, most notably, being capable of far greater intelligence. Indeed, the leader of the House of Constructs is an abomination, with intelligence fully suited to match its station.
+            ]=],
+        },
+    },
+})
+-- === END: abomination ===
+
+-- === ENTRY: abyssal ===
+-- generated: fa674fcfdbab
+NS.RegisterSpecies("abyssal", {
+    kind = "species",
+    title = "Abyssal",
+    subtitle = "Species",
+    source = "Abyssal",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "abyssal" },
+    facts = {
+        { "Faction", "Burning Legion" },
+    },
+    summary = [=[
+        Abyssals are demonic constructs similar to infernals, but made from rougher, more jagged material. Their flames can be either red, green, or even blue.
+
+        The ritual to summon an abyssal is complicated and often fails. When a failure occurs, a small piece of the demon typically remains behind, seething with a combination of latent demonic rage and despair at its own dysfunction. Ancient battlegrounds are littered with such stones.
+
+        Their white-hot cores can be useful as a compressed fuel source.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Abyssal Doombringer",
+        },
+        {
+            name = "Abyssal Flamebringer",
+        },
+        {
+            name = "Abyssal Flamewalker",
+        },
+        {
+            name = "Burning Abyssal",
+        },
+        {
+            name = "Doomfire Destroyer",
+        },
+        {
+            name = "Doomfire Shard",
+        },
+        {
+            name = "Gargantuan Abyssal",
+        },
+        {
+            name = "Netherspite Infernal",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: abyssal ===
+
+-- === ENTRY: air_elemental ===
+-- generated: bceddfd5a817
+NS.RegisterSpecies("air_elemental", {
+    kind = "species",
+    title = "Air elemental",
+    subtitle = "Species",
+    source = "Air elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "air elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Faction", "Varies" },
+    },
+    summary = [=[
+        Air elementals (or wind elementals) are elemental creatures made of air, wind, storms, and weather. On Azeroth, they are led by the Windlord Thunderaan from Skywall, their domain within the Elemental Plane. On the broken world of Outland, and in alternate Draenor, the Air Furies are represented at the Throne of the Elements by Kalandrios.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Unbound air elemental",
+        },
+        {
+            name = "Bound air elemental",
+        },
+        {
+            name = "Air revenant",
+        },
+        {
+            name = "Lightning elemental",
+        },
+        {
+            name = "Djinn",
+        },
+        {
+            name = "Galeorn",
+        },
+        {
+            name = "Elemental dragon",
+        },
+        {
+            name = "Cloudrook",
+        },
+        {
+            name = "Stormrook",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Ordering of Azeroth",
+            -- Mentioned: Elemental Plane, Azeroth, Primal Flamesaber, Mount Journal, worldsoul, Spirit
+            -- zones = { "" },
+            text = [=[
+                The primal landscape of Azeroth was once swarming with elemental creatures, however, as the slumbering worldsoul consumed much of the planet' Spirit energy, the elemental spirits of air, earth, fire, and water became more and more erratic, rendering them extremely violent, destructive, and chaotic by nature.
+
+                During the elemental wars, the elementals waged war upon one another for endless millennia, and the four Elemental Lords reigned supreme over innumerable lesser spirits. Among them, the Windlord Al'Akir was ruthless and cunning, often sending his elusive tempest minions to spy on his enemies and sow distrust among their ranks. Using feints and ruses, he would pit the other elementals against each other, only later to unleash the full fury of his servants on his weakened foes. As lightning blasted the world's surface, Al'Akir's whirlwind elementals would come screaming from the heavens, enveloping his foes in monstrous cyclones. When the Old Gods and their forces threatened their dominion, Al'Akir and the other Elemental Lords banded together to repel the invaders. The Windlord's tempests joined with the Firelord Ragnaros's fiery servants, creating blistering firestorms and cyclones of flame that reduced the Black Empire's citadels to ash. Although the elementals were mighty, they could not stand against the constant swarm of n'raqi and aqir, and were ultimately enslaved by the Old Gods.
+
+                During the war between the titans and the Old Gods, Al'Akir and his forces fought against the Keepers Ra, Thorim, and Hodir. Using their mastery over the skies and storms, the titanic watchers forced the elemental lord back to his lair among the highest peaks of Azeroth. In the end, the three keepers turned the elemental lord's own power against him, defeating Al'Akir atop his lofty domain. After their victory, the titan-forged chose not to destroy the elementals, since they were bound to Azeroth and would manifest again. Instead, Highkeeper Ra and the sorceress Helya crafted a pocket dimension known as the Elemental Plane, where the Windlord and his minions were thereafter banished into a corner named Skywall.
+
+                The tol'vir are described as ancient enemies of the air elementals.
+            ]=],
+        },
+        {
+            title = "Elemental Sundering",
+            -- Mentioned: Elemental Sundering, Ragnaros, Geddon, Garr, Thunderaan, Sulfuras
+            -- zones = { "" },
+            text = [=[
+                The Elemental Sundering was a 5,000-year-long battle at the core of Azeroth, during which the lieutenants of Ragnaros, Geddon and Garr, perpetrated the betrayal against the Prince of Air Thunderaan. The Firelord's advances were wholly unknown to Thunderaan, and before he could react, the legendary hammer Sulfuras struck an unmerciful blow, and Thunderaan fell, utterly defeated. The Firelord feasted upon the essence of Thunderaan but was unable to consume him entirely. He stored what little remained of Thunderaan's essence within a talisman of elemental binding, then shattered the talisman into two flawless pieces, called the Bindings of the Windseeker, and assigned them to his lieutenants.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: ADP, Kalimdor, Silithus, Un'Goro Crater, Azshara, Winterspring
+            -- zones = { "" },
+            text = [=[
+                In Year 25 ADP, elemental incursions in different parts of Kalimdor were increasing, with waves of elementals blasting every few days into the regions of Silithus, Un'Goro Crater, Azshara, and Winterspring. During these Elemental Invasions, portals were opened from the Elemental Plane and air elemental invaders began to pass through, ostensibly, for the sole reason of seeing just how far into these territories they can penetrate before being beaten back by the forces of the Horde or the Alliance.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, N'Zoth, Elemental Lord, war, Al'Akir, Ragnaros
+            -- zones = { "" },
+            text = [=[
+                Prior to the Cataclysm in 28 ADP, N'Zoth reached out the Elemental Lords to prepare for war, and among them, Al'Akir and Ragnarosrelished the prospect of war, while the Old God promised to release them from their prisons. Amidst all the chaos caused by Deathwing's emergence, the elements refused to answer the calls of the Earthen Ring shaman, while the mysterious tauren Shotoa advocated for a more commanding role with the elements. Their leader, Muln Earthfury, eventually discovered that Shotoa was in reality a fire elemental sent by Ragnaros to destroy the organization. Upon confronting the traitor, Muln motivated all the elements to work together, telling them that they'd all be threatened with slavery under Shotoa and his fire elementals.
+
+                During the Elemental Unrest, the Elemental Lords discovered a way to break through their prison and send their armies into major cities throughout Azeroth. Al'Akir ordered his lieutenant and herald, Prince Sarsarun, to collaborate with the Twilight Hammer in their invasions of Stormwind City and Thunder Bluff. These city assaults were then rebuffed by their defenders as King Varian Wrynn and High Chieftain Cairne Bloodhoof led the charge against Sarsarun's hideout in the Ahn'Qiraj Terrace.
+
+                Far to the south of Kalimdor, Al'Akir and his air elementals emerged from their domain, the Skywall, through a rift in the ancient land of Uldum. At some point, Siamat was sent by the Windlord at the behest of Deathwing to the Neferset tol'vir to cure them of the Curse of Flesh in exchange for their loyalty. After becoming exhausted from converting the population of Neferset into their stony bodies, the Neferset turned on him, trapping him within the tower at the center of their lost city. Meanwhile, the air elementals sought the Forge of Origination and its power to scour every creature from the planet. At the request of the Earthen Ring, the heroes secured the ancient forge, but also vanquished the Windlord himself within his own domain.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: civil war, djinn, Typhinius, Fists of the Heavens, The Chronicle of Ages#Fists of the Heavens, third invasion of the Burning Legion
+            -- zones = { "" },
+            text = [=[
+                With Al'akir's demise, the air elementals descended into civil war. The majority of the air elementals of Skywall took part in the conflict, each attempting to show that they were powerful and intelligent enough to succeed Al'akir. The battle raged on for months with no true victor in sight, until a djinn named Typhinius showed himself. He had recovered the Fists of the Heavens, legendary fist weapons that were infused with the essence of Al'akir himself. With brute force alone, he was able to bring the air elementals' civil war to an end, crowning himself as the new lord of Skywall. The war in the Skywall had caused more damage than Typhinius realized. It would take time for the air elementals to regain their strength and prepare for a full offensive.
+
+                By the time of the third invasion of the Burning Legion in 32 ADP, the Fists' power could not be contained by a soul that did not seek harmony or balance. It took everything he had to keep the Fists from splitting him apart, let alone keep his mind sane. When the Burning Legion launched their third invasion, Typhinius, in this maddened state, attempted to launch an assault on Uldum and finish what his predecessor had started. Despite the pleas of his fellow elementals to stay his hand and wait until they had recovered from the civil war, Typhinius forced the weakened elemental forces into battle with the Ramkahen. The war was short, and the elementals were crushed, the Fists' strength alone not being enough to win. Defeated and maddened, Typhinius retreated to the Vortex Pinnacle, where he was summarily killed by Li Li Stormstout and the monk Grandmaster, who took the Fists for themselves.
+
+                When the Earthen Ring sought to recruit the Elemental Lords against the Legion, they used the Heart of Skywall to resurrect Thunderaan as the new Windlord, who promised that the armies of Skywall would stand shoulder to shoulder with the mortal races against the Burning Legion. The Conclave of Wind eventually rejected Thunderaan's rule, declaring that Prince Sarsarun was the true heir of Al'Akir, until Thunderaan tasked the Farseer with defeating the Conclave. The djinn subsequently swore their allegiance to the Windlord.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Azerite, Azeroth, Elemental Plane, Elemental Core (quest)
+            -- zones = { "" },
+            text = [=[
+                In Year 33 ADP, the emergence of Azerite across Azeroth threw the Elemental Plane into tumult, with the lesser elemental lords seeing it as a sign of elemental rebirth, each seeking to overthrow the current lords and take the plane for themselves.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Tempest Unleashed, Unbridled Storm Lord, Northern Barrens, Un'Goro Crater, Badlands, A Primal Threat
+            -- zones = { "" },
+            text = [=[
+                During the Tempest Unleashed in 40 ADP, many air elementals were summoned alongside the Unbridled Storm Lord to cause chaos across the Northern Barrens, Un'Goro Crater, and the Badlands. After the reawakening of the Dragon Isles, hostile air elementals were among the enemies encountered there. A number of them were also called forth by the Primalists, who summoned them as their reinforcements through elemental gateways linked to Skywall.
+            ]=],
+        },
+    },
+})
+-- === END: air_elemental ===
+
+-- === ENTRY: ancient_of_the_arcane ===
+-- generated: 8aeb3df548b4
+NS.RegisterSpecies("ancient_of_the_arcane", {
+    kind = "species",
+    title = "Ancient of the Arcane",
+    subtitle = "Species",
+    source = "Ancient of the Arcane",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ancient of the arcane" },
+    facts = {},
+    summary = [=[
+        Ancients of the Arcane are large ancients resembling Ancients of War, but with arcane crystals protruding from their bodies. Their origins are unknown but they seem to be quite intelligent.
+
+        They can be regrown from a single, small clipping.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ancient_of_the_arcane ===
+
+-- === ENTRY: ancient_of_war ===
+-- generated: f7e6a5f39450
+NS.RegisterSpecies("ancient_of_war", {
+    kind = "species",
+    title = "Ancient of War",
+    subtitle = "Species",
+    source = "Ancient of War",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ancient of war" },
+    facts = {},
+    summary = [=[
+        The Ancients of War (also spelled ancients of war) are mighty ancients often found defending night elf settlements or supporting the Alliance in battle.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Embodied in these ancient guardians are the spirits of courage and determination that are necessary to propel the will of the night elves. Calling upon the long-forgotten energies of conflicts from ages past, these guardians provide a link to the brutal side of nature and the cycle of life and death that rules all creation.
+
+                During the Third War, these ancients were in charge of training archers and huntresses and the assembling of ballistae and glaive throwers, as well as assisting in research regarding the abilities of those groups. In more recent times, they have been called into action to aid the Alliance in battle-torn zones, such as Alterac Valley and Ashran.
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                The Ancient of War is a night elf building that functions as the keeper of primary assault troops. Trains Archers, Huntresss, and Glaive Throwers. Also contains Archer, Huntress and Glaive Thrower upgrades.
+            ]=],
+        },
+    },
+})
+-- === END: ancient_of_war ===
+
+-- === ENTRY: animated_object ===
+-- generated: beb9af0f7d05
+NS.RegisterSpecies("animated_object", {
+    kind = "species",
+    title = "Animated object",
+    subtitle = "Species",
+    source = "Animated object",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "animated object" },
+    facts = {},
+    summary = [=[
+        Animated objects of different kinds can be found in World of Warcraft.
+
+        - Death knights have a spell to summon a flying sword.
+
+        - The blood elves of Quel'Thalas use animated brooms and mops in order to clean the walkways, dais', and houses of Sunstrider Isle, Silvermoon, and Eversong Woods. They also have floating flower pots.
+
+        - In Tempest Keep, the sun king, Kael'thas Sunstrider, and his advisors use legendary flying weapons.
+
+        - In the Military Ward of Revendreth, the venthyr create living weapons empowered by souls and anima, such as Vorpalia, Remornia, and long-lost axe named Partannas. Animated swords speaking to their wielders can also be found in Sinfall. The venthyr also make their quills sentient.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Examples",
+            text = [=[
+                - Brooms
+                - Letters
+                - Flying tomes
+                - Animated weapons
+                  - Unholy weapons (Unholy Swords, Unholy Axe, and Unholy Stave).
+                  - Ethereum Mace
+                  - Anima-powered weapons (Living Scepter, Living Bulwark, Living Blade)
+                - Enchanted tikis
+                - Flying carpets
+
+                - Stone guardians may be referred to as "animated statue" for example, Animated Statue of Archaedas.
+            ]=],
+        },
+        {
+            title = "Manual of Monsters",
+            text = [=[
+                In Manual of Monsters Appendix Three, the animated objects are given a description, however the validity of the source is disputed.
+            ]=],
+        },
+    },
+})
+-- === END: animated_object ===
+
+-- === ENTRY: annihilan ===
+-- generated: 113454538953
+NS.RegisterSpecies("annihilan", {
+    kind = "species",
+    title = "Annihilan",
+    subtitle = "Species",
+    source = "Annihilan",
+    aliases = { "pit_lord" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "annihilan" },
+    facts = {
+        { "Faction", "Burning Legion, Independent" },
+    },
+    summary = [=[
+        The annihilan, commonly known as pit lords (or pitlords), are a powerful species of demon recruited by Kil'jaeden to serve the Burning Legion. Their leader, the most feared of them all, is Mannoroth the Destructor, also known as the Demon King of the Pit Lords. These colossal destroyers serve as the Legion's military commanders. They are as cruel as they are powerful - and revel in the destruction of all that exists. They are known to use felhounds to sniff out sources of magic wherever they be found.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                The Pit Lords who serve under Mannoroth the Destructor are some of the most cruel, barbarous butchers to ever roam the trackless wastes of the Twisting Nether. These hulking engines of hate and death love only to kill and bring sorrow to all living creatures. Fanatically loyal to Mannoroth, the pit lords will stop at nothing to see the will of the Legion upheld. These massive demons take sadistic pleasure from instilling crazed terror and then slaughtering their enemies.
+
+                As a demonic species, pit lords, after being defeated, return to the Twisting Nether to reconstruct themselves.
+            ]=],
+        },
+        {
+            title = "Appearance",
+            text = [=[
+                The annihilan pit lords are described as engines of destruction. Their bodies resemble massive lizards, with four powerful legs, a tail, and wings sprouting from their backs (despite being too heavy to fly). Their upper torsos are more humanoid, with a large chest, two arms, and a large horned head. Their mouths are filled with rows of teeth, their eyes are on fire, and even their tongues are studded with fangs. Two long, mammoth-like tusks sprout from both sides of their mouth. The preferred weapon of the pit lords is a massive double-bladed polearm. Their Warcraft III model had beards, but the cinematics and models in World of Warcraft do not.
+
+                A handful of annihilan, such as Mongrethod or Brutallus, have been shown with a different, more battle-scarred and somewhat corpse-like. They possess no wings or forearms, the former being torn off completely, and the latter being replaced with massive blades in a manner similar to the Shattered Hand orcs. They also feature a broken tusk, and spikes impaling the other tusk, and multiple burning scars. This look does appear to be a permanent alteration as well, as Brutallus still features this look when he returns at the end of the Broken Shore.
+
+                Annihilan blood has been shown to be extremely potent. Mannoroth's blood was used to curse the orcs; Magtheridon's was used to create the fel orcs; Aggonar's corrupted a sacred draenei area; and Brutallus' raised the blue dragon Madrigosa from the dead in the form of Felmyst.
+            ]=],
+        },
+        {
+            title = "Biology",
+            text = [=[
+                Like all demons, annihilan blood contains tremendous fel power, and is used to make powerful fel inks, demonic sigils, and is highly valued for demon hunter rituals.
+
+                Annihilan hide can be crafted into armor, and their fel glands can be extracted to make a very deadly poison.
+
+                The hide of Magtheridon was described as thick, with the The Twin Blades of Azzinoth wielded by Illidan Stormrage barely able to penetrate more than a few inches. This, and the portrayals of the first deaths of Mannoroth and Azgoth show their bodies are thick and when damaged, cause explosions when they die.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: demon, Twisting Nether, nathrezim, Great Dark, World of Warcraft: Chronicle Volume 1, Kil'jaeden
+            -- zones = { "" },
+            text = [=[
+                The annihilan are one of the demonic species that were naturally born from the chaotic astral realm known as the Twisting Nether. Unlike the cunning nathrezim, who preferred to infiltrate and manipulate mortal civilizations, the pit lords took a more direct approach to conquering worlds. Existing only to brutalize and torture any mortal crossing their path, the annihilan often enslaved the lesser demons of the Nether, using them as fodder to besiege the mortal civilizations of the Great Dark.
+
+                At some unspecified point in time, Kil'jaeden recruited the annihilan into the Burning Legion, an invitation the pit lords readily accepted. Though they were recruited by Kil'jaeden, it was Archimonde who empowered the pit lords to serve as living siege engines and inspire dread in all those they faced.
+
+                During the war against the draenei, Gul'dan persuaded the orc chieftains of Draenor to drink the blood of the pit lord Mannoroth, thereby enslaving them to the Burning Legion. The blood-curse gave them an unquenchable thirst for slaughter, causing their skin to turn green with fel corruption. This affected even the orcs who did not partake in the drinking of the blood. During the Third War, Thrall and Grommash Hellscream defeated Mannoroth, breaking the blood pact he had forged and thus freeing the orcs from demonic corruption.
+            ]=],
+        },
+    },
+})
+-- === END: annihilan ===
+
+-- === ENTRY: arakkoa ===
+-- generated: ec0c2a2d4ff8
+NS.RegisterSpecies("arakkoa", {
+    kind = "species",
+    title = "Arakkoa",
+    subtitle = "Species",
+    source = "Arakkoa",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "arakkoa" },
+    facts = {
+        { "Leader", "Kirrik the Awakened" },
+        { "Faction", "Skettis, Skettis Exiles, Sethekk / Sethekk (alternate), Old Gods' forces, Grishna, Adherents of Rukhmar, Arakkoa Outcasts, Order of the Awakened, Shadow Council" },
+    },
+    summary = [=[
+        The arakkoa ("heirs of Arak" in Ravenspeech) are a bipedal, keenly intelligent avian race, native to Draenor (now Outland), which they call Rakshar ("the Sunstone"). They have an affinity for arcane magic and secrecy. Most are aggressive to both Alliance and Horde, although there are friendly members of the arakkoa to be found.
+
+        The winged arakkoa or high arakkoa, were the proud descendants of the once-grand Apexis civilization, a glorious empire of the sun that ruled vast territories alongside the ogre empire centuries ago. While many of the great works of their forebears remain a mystery, the arakkoa in the time of Draenor's final days—proud, hateful and defiant—mastered their own form of sun magic. From atop the Spires of Arak, they gazed down on Draenor with scorn and sought to restore their people to the heights of their power.
+
+        A second group of arakkoa, called the Arakkoa Outcasts, were born from the treachery of their kin. Transformed into hunched shadows of their former selves by the Curse of Sethe and gifted with a mastery over shadow magic by the raven god Anzu, in Draenor's final days they desperately sought to survive the genocidal efforts of those who had betrayed them. Without champions, and without hope, the Outcasts ultimately heeded the influence of an Old God and were lost to the darkness in which they'd once taken refuge.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology and culture",
+            text = [=[
+                Arakkoa are as "smart as any gnome you ever met", according to Gremni Longbeard in the Hellfire Peninsula. Grizzik demonstrates that arakkoa are able to become fluent in languages at a remarkable rate by observing speakers for only a short time.
+
+                They have brightly feathered bodies in a veritable rainbow of colors, hooked beaks, clawed hands, taloned feet, and an erectile crest of feathers on their heads. High arakkoa stand tall and have wings coming from their arms, while the cursed arakkoa are hunched over and wingless. Arakkoa gender is not reflected in feather color or any other detail apparent to non-arakkoa. This lack of sexual dimorphism means most non-arakkoa have a difficult time telling them apart. Female arakkoa, such as Ornekka, do have distinctly feminine voices, however.
+
+                  in Tanaan Jungle notes that the fel corruption within the jungle's Apexis crystals has begun to affect many of the arakkoa. They are so accustomed to the power it grants them that more succumb to the whispers every day.
+
+                The arakkoa decorate their weapons and armor with fantastic jewels.
+
+                Alchemists have found uses for the oils secreted by arakkoa feathers. Their feathers are also desired for magical rituals.
+            ]=],
+        },
+        {
+            title = "Customs",
+            text = [=[
+                Both flying and cursed arakkoa have caste systems; Hazzik mentions it in regards to the cursed, while Shadow-Sage Iskar mentions that of the high arakkoa. Arakkoa are given a place in society before they are even given a name. The cursed arakkoa wear ragged cloaks about their bodies and two of their castes appear to be "sage" (with ornate shoulder and head ornaments) and "warrior" (with a metal helm and mail epaulets) classes. High arakkoa, meanwhile, dress in anything from robes to extravagant armor. Some of their castes appear to be guards and priests.
+
+                The Adherents pair young arakkoa together. Doing so means the fledgling members of the order can watch over each other and ensure that everyone follows the decrees Rukhmar. If one accomplishes a great feat, both would be showered with praise. Likewise, if one transgresses, both would be punished. "Clutch brother / clutch sister" is a symbolic term, rather than literal.
+
+                Flying arakkoa also carry with them dreamcatchers that are said protect them from Sethe's curse. The dreamcatchers allegedly absorb the Curse of Sethe and then get rid of the darkness in the morning light. Outcast Arakkoa have repurposed the dreamcatcher not to ward off the Curse of Sethe, but to capture and harvest tiny amounts of essences from their lost gods.
+
+                Rukhmar's Grace is the name given to the time of year when the sun was at its highest and the days were long and bright. To mark the start of the period, high arakkoa were required to attend a ceremony at Skyreach and perform rites. As well, every time a mark on a sundial is cast on by a shadow they say a prayer to their goddess.
+
+                The Adherents are known to burn their victims alive in ritualistic sacrifice.
+
+                The cursed arakkoa have some knowledge of celestial bodies.
+            ]=],
+        },
+        {
+            title = "Bird breeding",
+            text = [=[
+                The arakkoa are well known for breeding various types of birds, such as owls and ravens, and training them as guards and companions.
+
+                The species of owl known as kaliri is particularly prized by the arakkoa and known to have valuable feathers. Some arakkoa are able to see through the eyes of these winged beings, using the rare skill to watch over the activities of others.
+            ]=],
+        },
+        {
+            title = "Faith",
+            text = [=[
+                Originally, the arakkoa worshipped the sun goddess Rukhmar, who created them. Talon King Terokk, who was Rukhmar's chosen, was believed to be the goddess himself and hence was highly revered by her followers, the Adherents.
+
+                Central to high arakkoan culture is reverence of Rukhmar and the sun. Hundreds of Solar Orbs are scattered around Skyreach, which cast a never-ending light so no arakkoa need go without the sun's warmth, even on a cold and overcast day. In death all arakkoa seek to join Rukhmar in the skies above Draenor, and thus cremation is vastly preferred to burial. Some have their ashes scattered high in the skies, others are collected in ornate urns and placed in crypts. While devotees of Rukhmar prefer cremation, the outcasts have taken to darker last rites.
+
+                Believing they have been abandoned by the sun, cursed arakkoa prefer to hide in the forests or beneath awnings during daylight hours. Talonpriests take this a step further and never show their faces to the sun, wearing ritual masks that act as a focus for their communes with Anzu.
+
+                Some turned away from Rukhmar, but seem to still hold Terokk in high regard. The group of arakkoa once known as the Arakkoa Outcasts worshiped Anzu and Terokk, but by the time they became the Skettis faction in Anzu seems to have become looked down upon and only worshiped by the Grishna cult. In the past, a group known as the Ravenspeakers followed Ka'alu the Raven Mother, leader of all dread ravens and Anzu's consort.
+
+                In Outland, the arakkoa of Skettis now worship the Summoned Old God, who is also worshiped by the Sethekk and their leader Talon King Ikiss (who thinks himself Terokk reborn). Before the worship of the Old God, the Sethekk followed Sethe. Some arakkoa of the Sethekk cult also mention something known as "Darkfire".
+
+                Besides them, there are free unnamed spirits that in the past were rivals of Anzu. The Falcon Spirit which was imbued with incredible speed and agility, highly regarded among the arakkoa for its keen hunting skills. The Eagle Spirit that was not as fast as its falcon brother, but possessed the greatest skill in the hunt. And the Hawk Spirit the strongest of the three who might have once been in league with Anzu. An ancient arakkoa symbol for vengeance, the hawk spirit was often invoked by victims of wrongdoing.
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                The ancient Apexis used the Light, Void, and arcane. While the Adherents of Rukhmar may appear to use the Light, they actually use a form of solar magic more comparable to the solar magic used by druids. Arakkoa sun worship has resulted in the creation of some strange and monstrous minions. The Outcasts, on the other hand, use shadow magic similar to that of Azerothian shadow priests. This is particularly evident in the talonpriests, who wield dark magic granted to them by Anzu and use strange elixirs to pass over into a shadow realm filled with fleshbeasts and other shadowy creatures. The Outcasts also wield arcane sorcery.
+            ]=],
+        },
+        {
+            title = "Known arakkoa factions",
+            text = [=[
+                - Skettis: The hidden arakkoa capital, under which it is believed that all the Veils of Outland are united. The city was reportedly built by Talon King Terokk, a revered hero of the arakkoa, who ruled for many hundreds of years before his sudden disappearance. Terokk's disciples within Skettis, having turned to evil in an attempt to summon their maddened Talon King, were confronted and defeated by adventurers from Azeroth. Skettis is made up of four Veils, and is believed to have dominion over arakkoa settlements within Terokkar, Blade's Edge Mountains, Shadowmoon Valley, and Hellfire Peninsula. They were once known as the Arakkoa Outcasts.
+                - Skettis Exiles: A small faction of arakkoa who broke away from Terokk's evil and now reside in Shattrath City. Led by Kirrik the Awakened and his apprentice, Rilak the Redeemed, the Skettis Exiles are affiliated with the Lower City of Shattrath, where the refugees of every war ever fought on Draenor (before and after its transformation into Outland) make their home. According to Rilak, the exiles' break from Skettis is believed to have been influenced, in no small part, by a revelation from the naaru.
+                - Sethekk: A cult, led by the demented Talon King Ikiss, who believe themselves to be the only true servants of the mysterious master of all arakkoa. When Auchindoun exploded after the summoning of Murmur, the Sethekk believed that this was a sign of the second coming of their master. Ikiss led his followers from Skettis to the ruins of Auchindoun, taking the relics of Terokk with them, and set up in what is now known as the Sethekk Halls. Here, Ikiss has declared himself Terokk reborn and expects all arakkoa to bow before him as their new ruler.
+                - Dark Conclave: A group of arakkoa, loyal to Skettis, who resided in Shadowmoon Valley prior to the rise of the Old Horde. The conclave prepared to strike against the warlock Gul'dan as he conducted the ritual that would sever the orcs from the elemental spirits, but were discovered; using powerful magic, Gul'dan destroyed their encampments and left them as little more than ghosts. Undeterred by their undeath, the Dark Conclave continued their work to summon an ancient and powerful evil into Outland, but were ultimately thwarted by adventurers from Azeroth.
+                - Grishna: A group of arakkoa living in Grishnath and Raven's Wood in the northern Blade's Edge Mountains. Worshipers of Anzu, and seemingly his only followers left in Outland.
+            ]=],
+        },
+        {
+            title = "Defunct",
+            text = [=[
+                - Apexis: The first great arakkoa civilization, that resided in the Spires of Arak and near the area of the Blade's Edge Mountains now known as Ogri'la. Apexis technology was solar-powered and was used by the Adherents of Rukhmar in their genocidal war against the Outcasts.
+                  - Anhar: The Apexis order of priests and seers that wielded the Light. Eventually, they became the Adherents of Rukhmar.
+                  - Skalax: The Apexis order of sorcerers that wielded arcane and the Void.
+                - Adherents of Rukhmar: Winged followers of the sun god Rukhmar, who feared and hated the arakkoa that bore the curse of Sethe. The Adherents were based in the city of Skyreach, where punishment for crimes was to be cast down into the pools of the Sethekk Hollow, transforming arakkoa into a cursed, flightless state. They used salvaged Apexis technology to fire beams of light down on these Outcasts, scouring their Veils from the world with fire. The Adherents and their empire were destroyed along with the Spires of Arak when Draenor was shattered and became Outland.
+                - Arakkoa Outcasts: The emergent society made of those cast down into the Sethekk Hollow by the Adherents of Rukhmar. Misshapen and flightless, but saved from insanity and gifted with dark magic by the raven god Anzu, they were led by Terokk, the greatest Talon King and first of their kind. After his disappearance—and in the absence of champions to aid them—the Outcasts entered a spiral of darkness that eventually consumed them. All of the current factions of arakkoa on Outland are descendants of these Outcasts.
+                  - Ravenspeakers: A group within the Outcasts, based at the Nest of the Ravenspeakers near Veil Terokk. They revered Ka'alu, Anzu's mate. It is possible the Ravenspeakers became the Grishna, although this is only speculation.
+                  - Talon Guards: Elite warriors trained in a manner forbidden in Skyreach.
+                  - Talonpriests: Followers of Terokk who wield dark powers.
+            ]=],
+        },
+        {
+            title = "Alternate timeline only",
+            text = [=[
+                - Order of the Awakened: A group of both high and cursed arakkoa that seek a new, peaceful era for their people. The Order gathers Apexis Crystals in an effort to battle the Adherents of Rukhmar. The Order of the Awakened was not formed in the main timeline; it is a product of the players' actions in the Spires of Arak storyline.
+            ]=],
+        },
+        {
+            title = "Colonies",
+            text = [=[
+                The arakkoan capital is the hidden city of Skettis, located high in the mountains in the southeastern corner of Terokkar Forest. In arakkoan myth, the city was built by Terokk himself, with the help of the raven god Anzu, as a refuge for all Arakkoa Outcasts. Assuming the modern Skettis is in fact the same city, it represents the only remaining portion of the Spires of Arak, the ancestral home of the arakkoa and their primal gods long since lost to the transformation of Draenor into Outland.
+
+                Most colonies established by arakkoa are known as "Veils", numerous examples of which can be found throughout Terokkar Forest. Veil Shienor and Veil Reskk can be found in the north of Terokkar near the border with Hellfire Peninsula, and several exist along the outer rim of the Bone Wastes: Veil Skith, where the Darkstone of Terokk is located; Veil Rhaze, destroyed by the Auchindoun disaster; Veil Lithic, where the arakkoa corrupt avians into Terokk's service; and Veil Shalas, their greatest colony at the base of Skettis itself, where Terokk's sages wage war against the Light. The arakkoa also have established presences at Veil Ruuan, Veil Lashh, and Veil Vekh in the Blade's Edge Mountains.
+
+                The exceptions to the "Veil" naming convention tend to coincide with unique traits in the arakkoa at each location. The Grishnath settlement in the Blade's Edge Mountains, for example, is the northernmost arakkoan settlement in existence and plays host to the only remaining worshipers of Anzu, the dread raven god of arakkoa lore. The arakkoa of the Den of Haal'esh in Hellfire Peninsula, meanwhile, are the only ones who have been observed settling in an entirely treeless environment, instead nesting in rocky crags; it is theorized that these are the same arakkoa that once waged war on the orcs of the Bleeding Hollow Clan. Finally, and perhaps most mysteriously of all, are the two areas where arakkoa appear to have settled in Shadowmoon Valley. All that remain of these Sketh'lon settlements are ruins and the ghosts of the inhabitants, who were twice thwarted in their attempts to summon a mysterious god into their midst—once by the orc warlock Gul'dan, and again by fearless Azerothian adventurers.
+
+                Despite the inquisitive nature of the arakkoa, there have been no attempts made of arakkoan settlement in Azeroth; only the occasional visitor. There have, however, been a few cases of solitary arakkoa doing business in Azeroth, such as Erekem, a notorious criminal from Outland who attempted to assassinate the Council of Six but was stopped by the Kirin Tor and imprisoned in the Violet Hold.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                The arakkoa are aesthetically inspired by the Skeksis, an evil race of bird-men featured in the 1982 fantasy film The Dark Crystal. Direct references to The Dark Crystal include the arakkoa capital of Skettis (a reference to the Skeksis themselves), the Darkstone of Terokk (a reference to the film's title), and one of Talon King Ikiss' quotes, which references the catchphrase of skekSil, the main Skeksis villain of the film. The theme of light vs dark in The Dark Crystal similarly appears in the conflict between Rukhmar, revered as the embodiment of the sun, and Anzu, who embraces the void. The followers of each respectively wield light and void powers, such as the Breath of Rukhmar. The arakkoa also bear a strong resemblance to the Shrykes of The Edge Chronicles, both in appearance and architecture.
+
+                The name "arakkoa" may have been derived from the Aarakocra in Dungeons & Dragons, or the Aracuan from the Disney movie The Three Caballeros. Though not proven, the lore of the arakkoa may also be inspired by the bird-like Chozo of the Metroid video game series, whose mysterious disappearance and powerful, ancient artifacts parallel those of the extinct Apexis civilization and the relics they left behind.
+
+                As with many of the races of the WarCraft universe, arakkoa culture may have a real-world analogue, here in the real world's Indian civilization. This is most evident in their caste system, but the high arakkoa also predominantly use chakram—weapons invented in India—and some have traditional Indian names. The Warlords of Draenor alpha also contained a reference to chakras in the Dungeon Journal entry for Ranjit, a boss in the arakkoa-themed Skyreach dungeon, but it was removed before the official release of the game. Furthermore, the Spires of Arak zone is roughly shaped like the Indian subcontinent.
+
+                As a result of this Indian theme, the winged arakkoa may be partially based on the Garuda, a humanoid bird who serves as the vahana (mount) of Vishnu in Hindu mythology.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "The Gods of Arak",
+            -- Mentioned: Arak, Rukhmar, kaliri, Anzu, dread raven, Sethe
+            -- zones = { "" },
+            text = [=[
+                The origins of the arakkoan race and its two distinct subcultures are tightly bound to the three primal gods of the Draenic region known as Arak: The strong and graceful Rukhmar, mother of the kaliri; the slight but clever Anzu, father of the dread ravens; and the cold and scornful Sethe, father of the wind serpents. Preceding the creation of the arakkoa, Sethe and Rukhmar clashed above the Spires. Rukhmar, forewarned of Sethe's attack by Anzu, managed to cast the serpent down from the skies—but it was Anzu who stepped in to deliver the killing blow. With his last breath, the defeated Sethe cursed his own flesh and blood to rot and corrupt all that it touched. As Anzu devoured him in an attempt to contain the curse, a trickle of blood escaped, creating the Sethekk Hollow where it touched the ground. The curse crippled Anzu, making him flightless and pained by dark visions.
+
+                Anzu could not bear to present himself to Rukhmar, for if she had not seen him worthy before then surely she would now be disgusted by the aberration he had become. He disappeared into the forest deeps, and he ignored Rukhmar whenever she called for Anzu to show himself. Though Sethe's curse weakened Anzu, it also gave him new power: the power of the Void that Sethe had once commanded. As Anzu grew more familiar with his abilities, he shrouded himself in a realm of shadow to hide from Rukhmar forever.
+
+                After much fruitless searching, Rukhmar gave up. She was humbled by Anzu's sacrifice, but she was also horrified by the curse that now darkened her home. Rukhmar took to the skies and left Arak, eventually settling atop Gorgrond's highest peak. Though Brann Bronzebeard once connected the origins of the arakkoa to Anzu, he was only partially right: it was Rukhmar who went on to create a new race of children. Rukhmar decided that if she could not find Anzu to thank him, then she would reward his sacrifice by creating a new race in his honor. Using her own life energies, Rukhmar transformed some of her kaliri followers into the arakkoa: "heirs of Arak". They embodied Rukhmar's physical grace and majesty, as well as Anzu's intellect and cleverness.
+            ]=],
+        },
+        {
+            title = "Dawn of the Apexis",
+            -- Mentioned: arcane, Dark Portal, Primals, Apexis, remains, creatures
+            -- zones = { "" },
+            text = [=[
+                Rukhmar intended that the arakkoa would one day return to Arak, but not yet. Sethe's curse still lingered, and she did not want her children to suffer from it. After they had matured and become wise, Rukhmar intended to lead her children back to their ancestral home. Her only fear was that she would not live long enough to do so, for she had expended much of her life essence in creating the arakkoa. She would never be as powerful as she had once been, and she knew she would eventually grow old and die.
+
+                For many generations, Rukhmar watched the arakkoa develop from afar. Occasionally she communed with them, telling them stories of Arak, Sethe's evil, and Anzu's nobility. She taught them the rudimentary ways of commanding the Light, and they were quick learners. They mastered the Light and became adept healers and seers. Much of their primitive customs revolved around the worship of Rukhmar, who they revered as the goddess of the sun, which they saw as the source of their Light magic. But they were not content with the Light alone. Due to Rukhmar's teachings, they revered Anzu just as much as they did she, and they studied the arcane that he had excelled in, becoming great sorcerers as well.
+
+                Three thousand years before the opening of the Dark Portal, as the arakkoa flourished, Rukhmar felt her own life fading. She communed with her children one last time and urged them to claim Arak for themselves. Rukhmar took to the winds and soared south, and the arakkoa followed. But just as they reached Arak, Rukhmar breathed her last breath. Flames consumed her form and she burned like a second sun in the sky. The arakkoa saw Rukhmar's passing as a sign of their ascendancy. They vowed to create a grand civilization that would outshine any other culture on Draenor in order to honor her. The light of their knowledge and their power would blaze in the heavens just as Rukhmar had.
+
+                Calling themselves the Apexis, the arakkoa claimed the highest reaches of Arak's spire. They harvested timber from the surrounding woods and metals from the nearby mountains and built illustrious gilded structures around their new home. Using their mastery of the Light, the Apexis crafted enormous lanterns burning with enchanted flames that hung along the length of the spire. Guided by tales of Anzu and his noble sacrifice, arakkoa sorcerers investigated the Sethekk Hollow. By carefully studying the cursed pools, they unraveled the mysteries of shadow magic and developed the unique ability to combine the arcane with the Void. Embracing both Light and Void, the Apexis believed they were both natural parts of life. Two factions formed within the Apexis: the Anhar order studied holy magic, while the Skalax studied shadow and arcane magics. Both groups occupied the upper echelons of arakkoa society, sharing equal prestige and influence.
+
+                As the arakkoa solidified their power in Arak, they also began to explore the rest of Draenor; though not expansionists, they were curious. Outposts were forged across the land to observe local flora and fauna, and by studying and mapping the forests and mountains they were in awe when they realized that many of these were the remains of ancient creatures that had once walked Draenor. Based on stories from Rukhmar, the Apexis realized the Primals and Breakers were the primordial giants' offspring. They watched the endless warring between the two with pity and fascination. However, they never intervened; they had inherited a touch of Rukhmar's arrogance and to play a part in the lives of land-dwellers was seen as beneath the Apexis.
+            ]=],
+        },
+        {
+            title = "Against the Evergrowth",
+            -- Mentioned: Dark Portal, Talador, treant, Gnarlgar, Spirit of Life, genesaur
+            -- zones = { "" },
+            text = [=[
+                A thousand years passed. Two thousand years before the opening of the Dark Portal, the rise of the arakkoa did not go unnoticed by the rest of Draenor's inhabitants. The nearby forest of Talador teemed with Primals, and one among them was the ancient and powerful treant Gnarlgar. Not only did he command powers of nature and the Spirit of Life, he also learned from the genesaurs of the Sporemounds, Evergrowth, and communal sentience that once united all of Draenor's plantlife. He had the ability to manipulate other Primals and guide their actions, and he found the botani the most promising of them all. But while the Botani focused their attention on the Breakers, Gnarlgar became aware of the Apexis. Seeing their society as an affront to nature with magic that burned plantlife to cinders or inundated it with darkness, Gnarlgar believed that unless the arakkoa were stopped they would conquer all of Draenor. He obtained a fossilized root of Botaan and rallied the botani to his side to stop the arakkoa so they could rebuild the Evergrowth. Gnarlgar not only worked to create a new Sporemound named Taala out of Botaan's root, he also used Spirit to gift thousands of trees with intelligence and will - creating the Gnarled - while his botani spawned new genesaur in their pools.
+
+                The Apexis did not initially pay attention to the stirring Primals, believing it to be a part of the war with the Breakers. Yet as the forests around Arak grew thicker, vines climbed the spire and planted trees that grew with astonishing speed. Eventually, members of the Anhar and Skalax went to investigate Talador, but very few of the scouts ever returned, and those who did report the horrifying news. From what they knew of the Evergrowth, the Apexis quickly realized that the monster that was growing had to be a Sporemound, and knew if it awoke then it would both annihilate the arakkoa and bring devastation to Draenor. Knowing their race's survival depended on it, the Anhari and Skalaxi leaders mobilized the Apexis and formed an invasion force, with their priests and sorcerers forming the bulk of the military. They flew through the skies over Talador, ignoring the Primals and focusing on the monstrosity forming deep in the forest.
+
+                Despite Anhari blades and Skalaxi curses, the arakkoa could not break the Primals as they descended into the forest. Gnarlgar entered a trance that allowed him to touch the Primals' minds and coordinate their movements, causing every vine and root to move against the Apexis as they worked in perfect unity and forced the arakkoa back into the sky. Nearly half of the arakkoa army had died, shocking the Anhar and Skalax. The Anhar proposed a solution: a weapon called the Breath of Rukhmar that would channel the sun's energies into incredibly destructive power. As the Anhari began to craft it at the highest point of Arak's spire, Gnarlgar quickened Taala's maturation. The thorn-skinned Sporemound stirred and marched toward the spire with the other Primals on Gnarlgar's mental command.
+
+                But the Breath of Rukhmar would not be finished in time. Knowing this, a small number of Skalaxi sorcerers volunteered to give the Anhari the time they needed. During their defeat in Talador, they had discovered the existence of Gnarlgar and learned of his ability to command the Primals. They knew that killing him would deal a great blow to the enemy forces, and so shrouded themselves in shadow to reach Talador and Gnarlgar unseen. Gnarlgar sensed their presence and broke from his trance to quickly dispose of the sorcerers, but not before the arakkoa struck with their dark powers. The curse rotted Gnarlgar into a blackened husk and he collapsed next to the bodies of his assassins.
+
+                Gnarlgar's death broke the unity of the Primals, sending confusion through them, and for a time they halted at the edge of Arak. The Skalaxi had bought the arakkoa time and the Breath of Rukhmar was completed. A violent tremor shook the spire as solar energies roared through it and a white-hot beam exploded from the mechanism to lance through Taala's chest, blowing it apart in a cloud of spores and ash. The Breath of Rukhmar sliced through the botani, genesaur, and Gnarled, incinerating thousands in an instant. The few that survived retreated to Talador in terror, but they were engulfed in flames by the Anhari. The forests that had crept into Arak were seared away. Once the attack was halted, blackened earth and smoldering roots stretched as far as the eye could see. Because of the arakkoa, the Evergrowth would never return again in any form, and a new golden age for mortal civilization dawned on Draenor.
+            ]=],
+        },
+        {
+            title = "Height and fall of the Apexis",
+            -- Mentioned: Dark Portal, Apexis Crystal, World of Warcraft: Chronicle Volume 2, mechanical constructs, Apexis Scroll, Priest-Lord Velthreek
+            -- zones = { "" },
+            text = [=[
+                Centuries after defeating the Evergrowth and 1,200 years before the opening of the Dark Portal, the Apexis had flourished into an empire and their population had swelled. They saw themselves as the most powerful force in the world, that not even the mightiest of Primals had been able to contend with. With nothing to threaten them, the Apexis dedicated themselves to the advancement of science and magic, and knowledge became their culture's most coveted resource. The Anhar and Skalax became the caretakers of wisdom with the duty of cataloging history, the study of magic, and information about the world and its various creatures. Rather than keeping this knowledge in tomes or scrolls, the Anhari and Skalaxi sorcerers combined their magic to develop Apexis Crystals. By merely touching one of the crystals, an arakkoa would consume all of the knowledge contained within and could even experience the memories of whoever had crafted it.
+
+                The Apexis applied their magics to the creation of mechanical constructs that would do their bidding. The arakkoa had always been arrogant, and they had become even more so after their victory. They deemed those who walked the surface to be unclean and used their constructs to mine and gather other resources from the ground.
+
+                The Apexis had blueprints for a "Temple in the Sky", but it is unclear if they ever actually built it. This might be the temple they built on the top of the spire of Arak.
+
+                During the height of Apexis culture, a small group of Anhari priests sought out the remains of Rukhmar. They found her charred bones near the spire, and they used their magics to resurrect her. But it was only a partial success. This new Rukhmar had only a sliver of the original's power and intelligence. Nonetheless, the Apexis worshiped her as their goddess reborn. The Anhari infused her with their Light powers, granting her a long life so she could soar the skies for millennia.
+
+                The Anhari priests constructed a gleaming sun temple around the Breath of Rukhmar used centuries before. Hundreds of arakkoa gathered each year to commemorate the Apexis victory and honor Rukhmar. Other arakkoa visited shrines carved into the solid rock near the foot of the spire where the Skalaxi sorcerers performed rituals to honor Anzu and his ancient sacrifice. Though Apexis culture seemed destined to continue its rise, a rivalry developed between the Anhar and Skalax as each vied for the support of the greater populace. The Anhari knew that to seize power they would need to control knowledge. Their leader Priest-Lord Velthreek ordered his followers to gather as many Apexis crystals as they could, and the Anhari did so in secret over a number of years, storing them in their sun temple atop the spire.
+
+                The Skalaxi and their leader, Sorcerer-Lord Salavass eventually uncovered what was happening. They believed that knowledge was a basic right for all arakkoa and Salavass called for the immediate release of the crystals. However, Velthreek ignored the demand. He declared the Anhari the sole rulers of the Apexis and that they would decide who would access the crystals and their knowledge. In addition, he claimed that he and the Anhari were the living representatives of Rukhmar herself. Therefore, following their teachings was the only way to attain her favor. Salavas was cunning and knew what would happen to his order if they did not act: the Skalaxi would become marginalized in society and gradually lose influence. He gathered his followers and struck at the sun temple to take the Apexis crystals by force.
+
+                The battle that erupted at the gates to the sun temple quickly spilled into the lower levels of the spire, with some arakkoa allying with the Anhari and others with the Skalaxi. The civil war engulfed the spire for many months, and to turn the tide of the conflict the Anhari harnessed the Breath of Rukhmar. As the weapon ignited and they prepared to incinerate the Skalaxi, Salavass knew they would be doomed against it and led a handful of his most gifted sorcerers to the top of the spire where they stormed through the Anhari guards. As the Ahhari cut down the intruders Salavass weaved a spell to destabilize the Breath of Rukhmar. It worked, but the result was catastrophic: a furious explosion erupted from the Breath of Rukhmar, instantly killing most of the arakkoa on the spire and shattering the land. After the light dimmed, all was dark.
+
+                The explosion had split Arak's spire into many smaller spires and the surrounding region was left a barren wasteland. In time, it came to be known as the Spires of Arak. It would take generations for life to bloom in the area again, and even longer for the surviving arakkoa to recover from what had happened. The Apexis society was no more, but from its ashes new cultures would arise. In the years to come, what happened to the Apexis to make them vanish would become a mystery. Some believed their golems turned on them.
+            ]=],
+        },
+        {
+            title = "The ogres of Goria",
+            -- Mentioned: Yonzi, ogron, ogre, World of Warcraft: Chronicle Volume 2, Grond, titan
+            -- zones = { "" },
+            text = [=[
+                After Apexis society collapsed, arakkoa priests and sorcerers had spread across the land, taking with them many of their race's Apexis crystals. Two hundred years later, small conclaves of what remained of the Skalax order began to search the land for more of these lost pieces of knowledge and power. They sought to preserve the wonders of their people, and some even believed finding enough would usher in a new Apexis golden age. The Skalaxi leader of this age, Yonzi, learned of a critical cache buried beneath the ruins of an Apexis settlement on the northwest coast of Talador now occupied by the ogron and their ogre slaves. Ogron were too violent to barter and bargain with, but the ogres were more intelligent than the ogron, and more importantly, angered by their enslavement.
+
+                The Skalaxi approached the ogres in secret and began to teach them the ways of the arcane. Because the ogres were descendants of Grond who was, in turn, a creation of the titan Aggramar, they were naturally attuned to the arcane. The arakkoa had never seen new spellcasting techniques developed so effortlessly and were delighted. One of the first ogres to master the power was Gog, who the Skalaxi believed to be the perfect leader to incite rebellion. Gog did rebel, but not against the ogron: he targeted the gronn, whom the ogron and ogres revered and feared as gods. Though stunned, the arakkoa could not argue with the results. Gog did not only kill one gronn with his magic but several. By his fifth, stories of his deeds were known to all captive ogres on Draenor, erasing their fear of both gronn and ogron. Under Gog, the ogres rose up against their ogron warlords and Gog was renamed Gorgog: "King Gog". The city became Goria, "Throne of the King".
+
+                The Skalaxi quickly moved into Goria to search for Apexis crystals and artifacts in the ruins Goria was built on, but Gorgog quickly put an end to it. As a sorcerer himself, he had no interest in giving away any potential source of power. The arakkoa left, but not for long. Yonzi and his Skalaxi were infuriated and they decided to take the land by force. They launched a surprise attack on Goria in the dead of night, but Gorgog and his apprentice arcanists, as well as the countless newly freed ogres, fought back. The arakkoa were defeated and Yonzi was captured. His death was slow and gruesome. Despite the promise of undiscovered Apexis crystals, further arakkoa incursions into Gorian lands were few and far between afterward. In the slowly expanding Gorian Empire Apexis crystals became highly prized and eagerly sought out by ogre sorcerers.
+            ]=],
+        },
+        {
+            title = "The Adherents and the Outcasts",
+            -- Mentioned: World of Warcraft: Chronicle Volume 2, Terokk, Sethekk Hollow, saberon, Pridelord Karash, Skyreach
+            -- zones = { "" },
+            text = [=[
+                The next arakkoan culture was that of the sun-woshiping High Arakkoa. Six hundred years after the fall of the Apexis, and six hundred years before the Opening of the Dark Portal, the greatest and most loved king of these arakkoa was known as Terokk. The Anhar order shared power with the line of kings, but worship of Rukhmar had become twisted and distorted by time, and respect for Anzu had long since disappeared. The Sethekk Hollow, formed from the cursed blood of the dead god Sethe, had become a form of punishment and any who disagreed with the Anhari were deemed heretics and cast into the pools. Due to Sethe's curse, they would undergo similar flightless mutations to Anzu upon contact with the pools.
+
+                Terokk's victory over the saberon Pridelord Karash, who had been tormenting the arakkoa and causing them to ask why Rukhmar had apparently withdrawn her favor, caused the arakkoa to celebrate Terokk as a living legend. Indeed, they even claimed him to be Rukhmar's reincarnation. The Anhari began to grow nervous, for up until this point they alone had been allowed to speak in the sun goddess's name. Terokk used his widespread support to build a new city, Skyreach, that called back to the accomplishments of the ancient Apexis. He created new laws restricting the authority of the Anhar order, declaring that high arakkoan society must be guided by a thirst for knowledge and wisdom, not by fear and superstition.
+
+                This prompted the Anhari to action. In the dead of night, they cast Terokk down from Skyreach into the pools of the Sethekk Hollow. The blood mutated Terokk: his body transformed, his wings shriveled, and his sanity began to leave him. It was Anzu, the Raven Lord who had first encountered Sethe's curse and who for so long been watching the arakkoa from the shadows, that took pity on Terokk. He gave him command over both sorcery and shadow magic with which to save his sanity—and the sanity of his loyalists who were cast down with him—and The Eye of Anzu with which to contact him. Terokk had become one of the Arakkoa Outcasts, and with the help of Anzu built the city of Skettis among Apexis ruins as a refuge for his kind. The regions of Talador near to the Spires of Arak came under their control and became known as Terokkar Forest. Meanwhile, from that day forward Skyreach would be ruled not by a king but by the Anhari alone, now calling themselves the Adherents of Rukhmar.
+
+                The Adherents covered up Terokk's rule, writing of it in many scrolls and tomes as a time of darkness where the tyrant Terokk had committed crimes and depraved acts. According to this false history, Terokk's tyranny was brought to an end when the Adherents rose up against him and liberated the arakkoa from oppression. Rukhmar then turned her back on Terokk and he became shriveled and maddened.
+
+                Other lawbreakers would be tossed into the pools, and eventually the surviving Arakkoa Outcasts became a civilization unto themselves. Deep in the shadowed trees at the base of the Spires, Sethe's curse passed from one generation of Outcasts to the next without any hope of a cure. Rukhmar and her Adherents feared and hated these cursed arakkoa and the dark magic gifted to their Talonpriests by Anzu, and so waged war on them. To aid in their battles, the Adherents searched for ancient Apexis technology, unleashing powerful golems to subjugate their enemies and turrets that fired beams of concentrated light to purge the Outcast settlements with flame.
+
+                As the years wore on, Terokk's health declined, grief tore at his heart, and Sethe's curse chewed at his mind. He began to hate the world, abandoning Skettis and even sacrificing the lower castes of his own people to dark powers in search of a cure. His fellow Outcasts did not seem to know the reason for this abandonment and attributed it to their turning away from the worship of Rukhmar. Hoping to rejuvenate their king, the Talonpriests sealed Terokk away deep within the shadows. All that remained of their beloved leader were several artifacts he left behind, among them his spear, his mask and his writings. But Terokk was foretold to return some day.
+            ]=],
+        },
+        {
+            title = "The Rise of the Sethekk",
+            -- Mentioned: draenei, Sundial, Tanaan Jungle, Bleeding Hollow clan, Kilrogg Deadeye, Lords of War
+            -- zones = { "" },
+            text = [=[
+                The high arakkoa cryptically predicted the arrival of the draenei a century before it happened.
+
+                At some point the arakkoa invaded the Tanaan Jungle and attacked the Bleeding Hollow clan, forcing the orcs to hide in fear in their villages until they were inspired and led to victory by Kilrogg Deadeye. While it's unclear if these were members of the Adherents or not, the arakkoa at the Den of Haal'esh in modern-day Hellfire Peninsula may be remnants of this invasion.
+
+                After some time, in the wake of continued and escalating attacks by the Adherents of Rukhmar, the Arakkoa Outcasts sought to contact Terokk. Their rituals were unsuccessful, however, and without any champions to guide them, the Outcasts became increasingly dire and desperate. The Sethekk cult, followers of the dead god Sethe, gained more power, and the Outcasts spiraled into darkness. The loss of Terokk also saw the loss of The Eye of Anzu, cutting off communication between the Outcasts and the only god who had watched over them after being rejected by their own creator, and the Sethekk began to harness Sethe's powers to find the raven god and bend him to their will. The only arakkoa who would continue to worship Anzu were those of the Grishna cult, located today in the Blade's Edge Mountains of northern Outland. The Grishna would come to be considered heretics.
+            ]=],
+        },
+        {
+            title = "Rise of the Horde",
+            -- Mentioned: Horde's, unnamed Old God, Murmur, Auchindoun, Ikiss, ruins
+            -- zones = { "" },
+            text = [=[
+                The arakkoa survived the harshness of Draenor for decades, though they suffered terribly during both the Horde's rampage across their world and the civil war between Adherents and Outcasts. By this time, the Sethekk and the Outcasts had abandoned Sethe in favor of an unnamed Old God. The summoning of Murmur and the destruction of Auchindoun was mistakenly seen by the Sethekk as the arrival of their master on the planet, and so the Sethekk leader Ikiss led them to the ruins. A group known as the Dark Conclave attempted to summon this Old God in Shadowmoon Valley to stop the Horde, but Gul'dan used a powerful spell to destroy their camps and twist their spirits, successfully delaying their rituals.
+
+                The high arakkoa posed one of the greatest threats to the Horde due to their rediscovered Apexis technology, most prominently the solar cannon atop Skyreach. Warchief Blackhand called on Kargath Bladefist and the Shattered Hand clan, which lived in Arak, to deal with the arakkoa. Kargath not only used his Shattered Hand, but also the Burning Blade and Dragonmaw to form a lightly armored but highly mobile army. They stormed the forests near Skyreach but were not prepared for the arakkoa's weaponry. The searing beam of fire that lanced across the forests incinerated dozens of orcs where they stood. Rather than mount another direct assault, Kargath sought out allies in the Outcasts and struck a bargain: if the arakkoa infiltrated Skyreach and destroyed the weaponry, the orcs would join the fight and slaughter the high arakkoa. Then, the Outcasts could take Skyreach.
+
+                Enticed by the offer, the Outcasts snuck into Skyreach and waged war on the city. What they lacked in numbers they made up for with their magic and destroyed the mechanism atop the city. A blinding explosion tore through the sky and set the heavens aflame. When Kargath and his forces finally arrived, they slaughtered the high arakkoa as promised and cast their bodies from the city. However, the battle-crazed orcs also turned on the Outcasts. Kargath saw them as a threat. Knowing they were cunning and intelligent, he assumed they would one day learn to wield the same powers the high arakkoa had and he could not take that risk. But in addition, he simply enjoyed betraying the wretches. Kargath's followers did not kill every high arakkoa they came across. Some were taken prisoner and cast into the Sethekk Hollow based on stories the Outcasts had told them. Kargath reveled in the sight of the last of the high arakkoa writhing in agony as shadow energy transformed them.
+
+                In the end, the Horde's assault on the Spires of Arak destroyed high arakkoan civilization and killed nearly all of the Outcasts. Only a small number of wingless arakkoa survived, including those that had recently been hurled into the Sethekk Hollow. The Outcasts shrouded themselves in shadows and took refuge from the Horde in the deepest corners of Terokkar Forest. The high arakkoa who had recently been transformed rallied around an individual named Grizzik, a former Skyreach guard. He led his followers to Auchindoun, knowing most orcs feared those haunted ruins. There, he nursed a bitter hatred of the Horde and awaited the day when he might exact vengeance. Dark forces had claimed Auchindoun years ago, and the arakkoa spent their time studying them, worshiping them, and eventually falling under their sway.
+            ]=],
+        },
+        {
+            title = "The Second War",
+            -- Mentioned: Azeroth, Alliance of Lordaeron, expedition to Draenor, Danath Trollbane, Beyond the Dark Portal
+            -- zones = { "" },
+            text = [=[
+                The first known contact of an arakkoa with the races of Azeroth occurred during the Alliance of Lordaeron's expedition to Draenor several years after the Horde's rampage. Grizzik, emboldened by his people's suffering at the hands of the orcs, offered to serve as a tracker and guide for Danath Trollbane's forces, leading them to the Bleeding Hollow fortress of Auchindoun and aiding in the battle there.
+
+                When Draenor shattered and became Outland, the Spires of Arak were destroyed, taking with them Rukhmar and the remains of Sethe. The arakkoa in Skettis, as well as those who had fled to Auchindoun and the dark corners of Terokkar Forest, escaped the destruction.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Alliance, Horde, Veil Shienor, Veil Reskk, The Eyes of Skettis, Veil Skith
+            -- zones = { "" },
+            text = [=[
+                By the time the modern Alliance and Horde came to Outland, the minions of Terokk—who was still largely revered by the arakkoa—were working in his name to commit evils throughout Terokkar Forest, with the Talon King himself having succumbed to the curse and descended into madness during his long residency in shadow. At Veil Shienor and Veil Reskk, the Eyes of Skettis allowed Terokk to spy on those areas. At Veil Skith, the arakkoa used the Darkstone of Terokk as an altar of worship and kidnapped children. At Veil Rhaze, the spirits of arakkoa slain in the Auchindoun explosion remained with Terokk's influence remaining on them. At Veil Lithic, his minions corrupted kaliri into his service. At Veil Shalas, the closest colony to Skettis, the arakkoa sages conducted wars against the Light.
+
+                The Skettis Exiles, taken in by the naaru A'dal and led by Kirrik the Awakened, saw Terokk for what he had become. They now reside in the Lower City of Shattrath, where they battle against Terokk's forces. Meanwhile in Auchindoun, having finally dominated the will of Anzu, the very deity that had saved their forefathers from madness, Ikiss and the Sethekk had the raven god attack the Emerald Dream. Adventurers of the Alliance and Horde ultimately invaded his stronghold, however, and ended his and Anzu's lives.
+
+                Meanwhile, deep inside Skettis, the arakkoa continued their battles against all who opposed their efforts to bring Terokk back from the shadows. The Sha'tari Skyguard, an airborne detachment Sha'tar warriors, established a base at Blackwind Landing, just outside of the Blackwind Valley where Skettis is located. At this point, the Talonpriests dwelled in the world of shadows where Terokk had long ago been sealed. On an island in the middle of Blackwind Lake, Terokk awaited the proper alignment of the stars to herald his return. With the help of the Sha'tari Skyguard and Skettis Exiles the adventurers who had slain Ikiss also invaded Skettis and prepared a ritual to summon the maddened Talon King before the proper time. This led to Terokk returning to his now shattered planet as a weakened shadow of his former self who immediately attacked the adventurers for interfering. In the ensuing battle, the adventurers killed the once-mighty Talon King, ending the final legacy of Arak.
+
+                Though many arakkoa remain in Outland, their once-proud civilization remains largely scattered and in ruins. Without the leadership of their deities, it falls upon the strength of the arakkoa themselves to determine what comes next for their people.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Cataclysm, Azeroth, Hidden, Burning Legion, Highlord Xaraax, Hidden citadel
+            -- zones = { "" },
+            text = [=[
+                By the time of the Cataclysm on Azeroth, several arakkoa were part of the Hidden and the Burning Legion under Highlord Xaraax. They were stationed at the Hidden citadel in the Hellfire Peninsula. Makasa Flintwill led an Azerothian force to invade the fortress, defeating the enemies.
+            ]=],
+        },
+        {
+            title = "When the Raven Swallows the Day",
+            -- Mentioned: alternate Draenor, Adventurer, Reshad, Eye of Anzu, Sethekk's, Ikiss
+            -- zones = { "" },
+            text = [=[
+                On an alternate Draenor, the Arakkoa Outcasts got the champions they so desperately needed. Adventurers met with the arakkoa Reshad during their darkest hour when the Adherents of Rukhmar were in the middle of their genocidal campaign. With these champions' help, the Adherents' Apexis excavations were set back and Outcasts were saved from slavery. The long-lost Eye of Anzu was also found, at long last reuniting the arakkoa with alternate Anzu for the first time since Terokk vanished. The Sethekk's ritual to dominate Anzu's will was stopped, Ikiss was killed, and Anzu slew Sethe's spirit. The Sethekk would never rise to power as they had in the main timeline.
+
+                The Outcasts attempt to summon and commune with Terokk was successful in this universe, now that their champions from Azeroth-Prime had aided them in gathering his relics. However, Reshad believed that summoning Terokk physically would be a mistake and it was likely that he would only spiral them further into darkness. Instead, against Shadow-Sage Iskar's wishes, the champion was imbued with Terokk's power and took on his form to battle alternate Kargath Bladefist. Despite the Avatar of Terokk losing the battle, Terokk's spirit told the arakkoa to forge their own path, lay the past to rest, and raise new champions.
+
+                With Anzu's blessing, the Outcasts called upon Ka'alu, his consort. Ka'alu aided the Outcasts in an assault on the Adherents' Apexis weapons, destroying their solar-powered cannons. Afterward, Skyreach itself was attacked and High Sage Viryx, leader of the Adherents of Rukhmar, was killed. This led to the formation of the Order of the Awakened, an organization of both cursed and high arakkoa; however, the Arakkoa Outcasts do not trust them. As for Rukhmar herself, she was ultimately slain as well.
+
+                With their champions reuniting them with Anzu, dismantling the Sethekk, and stopping the genocide of the Adherents, the Arakkoa Outcasts found hope in the darkness and looked toward a brighter future. Some of the Outcasts came to realize that the ancient arakkoa had known that having light and dark in equal measure was natural. Only together would the Outcasts and their winged cousins succeed.
+            ]=],
+        },
+        {
+            title = "The Burning Legion",
+            -- Mentioned: Burning Legion, Rasthe, fel
+            -- zones = { "" },
+            text = [=[
+                Following alternate Gul'dan's takeover of the Iron Horde, the Burning Legion began its invasion of Draenor in earnest. The Sethekk allied themselves with the Legion and its alternate Shadow Council in order to revive Rasthe, son of Sethe. In addition, Iskar and several other members of the Outcasts turned to Gul'dan and consumed fel magic to rid themselves of Sethe's curse and regain their wings.
+
+                Both the Sethekk and Iskar's group of fel arakkoa moved to Tanaan Jungle to assist the Legion's invasion. To combat the two groups, the Order of the Awakened has begun operations in the jungle as well. Reshad with the help of the adventurers spied on them. Horde and Alliance sent heroes to battle them in the areas the arakkoa controlled.
+
+                During the march of the Hellfire Citadel, Iskar and his followers were killed.
+            ]=],
+        },
+    },
+})
+-- === END: arakkoa ===
+
+-- === ENTRY: arcane_elemental ===
+-- generated: 2c2058663961
+NS.RegisterSpecies("arcane_elemental", {
+    kind = "species",
+    title = "Arcane elemental",
+    subtitle = "Species",
+    source = "Arcane elemental",
+    aliases = { "arcane_wraith" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "arcane elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Arcane elementals (also called arcane wraiths and mana elementals) are elementals composed of pure arcane energy and mana.
+
+        The eredar magi of the Consulate once vastly expanded their ability to summon creatures of the arcane as familiars. To prevent apprentices from secretly using the arcane familiar to complete their chores, the archmagi placed the ritual required to summon the creature across the pages of several spellbooks hidden throughout Dalaran.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Arcane elementals can be summoned by mages for protection, detecting invisible intruders, serving as guardians, delivering messages, or providing support.
+
+                They can manifest naturally in areas saturated with raw, chaotic arcane energy, near exposed leylines, and where anomalous rifts discharge dangerous amounts of ley energy. In order to maintain their existence in the material world, these entities seek to consume magic energies, souls, and life essence. If left unattended, they can reach immense proportions, as demonstrated by Anomalus who could unmake everything they touched. Their intellectual capacities can vary from starving entities to beings capable of speaking Common and expressing a personality.
+
+                Arcane elementals primarily wield arcane magic and often siphon mana from their foes. They are capable of casting portals, teleporting allies, summoning lesser versions of themselves. As the embodiment of the Eye of Aman'thul's power, the Chronomatic Anomaly was able to warp the very flow of time. They can also be corrupted by other magical forces, including fel and shadow magic.
+
+                Destabilized arcane elementals can be soothed by removing an amount of unstable arcana from their unstable form. Overflow Diverters are also used by the ethereals to dampen their overwhelming energies. After being destroyed, even small a sample of these creatures' essence radiates with arcane power. Mana Wraith Essences was notably used by Chief Engineer Trep to jump-start the engines of the Area 52's nether-rocket.
+            ]=],
+        },
+        {
+            title = "Types",
+            text = [=[
+                - Arcane revenants &mdash; A type of revenant mostly used as guardians by the blue dragonflight to protect their settlements across the Azure Span.
+                - Arcane Constructs &mdash; Creatures spawned of pure mana and intellect which allows its user to quickly assimilate vast riches of arcane knowledge. They are highly intelligent but also extremely dangerous, as they are vulnerable to external tampering; it is this weakness, exploited by uttering the words "Al'teth la c'tolgar," that led the high elves to outlaw their use 1,500 years ago.
+                - Mana surges &mdash; Arcane elementals originating from another realm, which can enter the material world when there is an active mana rift.
+                - Mailementals &mdash; Mail-moving marvelous minions of the Postmaster. They find the confines of a well-creased envelope quite comfortable.
+                - Manafiends &mdash; Small and easy creatures to underestimate, but deadly to magic casters. Alone, they are easily managed, but in groups they become a different challenge altogether. Once a manafiend consumes enough ley energy, it becomes more aggressive and twisted. Mages seek to absorb their ley energies.
+                - Arcane Detectors &mdash; Entities used to track arcane energy from objects and living beings, detect potential anomalies, and prevent magical risks.
+            ]=],
+        },
+    },
+})
+-- === END: arcane_elemental ===
+
+-- === ENTRY: arcane_golem ===
+-- generated: 0a831e0ffc7c
+NS.RegisterSpecies("arcane_golem", {
+    kind = "species",
+    title = "Arcane golem",
+    subtitle = "Species",
+    source = "Arcane golem",
+    aliases = { "arcane_guardian", "fel_golem" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "arcane golem" },
+    facts = {},
+    summary = [=[
+        Arcane golems (or crystal golems) are hulking, magically-powered robotic constructs found mainly in blood elf territories. They act as peacekeepers, defenders, and sometimes public announcers. The golems returned to prominence in Silvermoon some years after the Scourge invasion of Quel'Thalas. Their physical build boasts a number of different color schemes depending on the model. The blood elves of Silvermoon have put them to the most use, generally using a red-and-gold variant, but the Scryers and the Sunreavers also keep arcane golems. The Shattered Sun Offensive, the Wizard's Sanctum society, the Silver Covenant, and the Kirin Tor of the Magocracy of Dalaran also employ the constructs, using blue-and-white or purple variants. Decades before the invasion of Outland, the Guardian Medivh activated arcane golems to guard the secrets of Karazhan.
+
+        Corrupted variants created by the Burning Legion are known as fel golems and are powered by fel energy. During the Alliance-Horde war, the Sunreavers and the Kirin Tor independently created more powerful golems based on this design.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: blood elves, quel'dorei, Fall, Scourge, Quel'Thalas, arcane sanctums
+            -- zones = { "" },
+            text = [=[
+                Creations of the blood elves' quel'dorei forefathers many years before the Fall, the Scourge's invasion of Quel'Thalas left some arcane patrollers in a state of disrepair, causing them to turn on their former masters. The arcane cores of compromised golems were extracted in order to supplement the arcane sanctums of Quel'Thalas, whose energies were diminished in the wake of the Sunwell's loss. Empowered by the Magisters, functional arcane guardians served the leadership of Quel'Thalas as sentries, peacekeepers, and tools of propaganda. Found mainly in the blood elven capital, Silvermoon City, they patrolled it with fervor and served as the city's elite guard force while supplementing the Silvermoon Guard in their duties. They periodically announced words of encouragement, praised the blood elven prince Kael'thas Sunstrider -- then his regent Lor'themar Theron in the immediate aftermath of his betrayal -- and reminded the citizens of Quel'Thalas to remain law-abiding.
+
+                Aside from those found in Quel'Thalas, other blood elven organizations such as the Scryers have made use of their arcane guardians. Following the formation of the Shattered Sun Offensive, this faction also employed several guardians during the effort to retake the Isle of Quel'Danas from the Burning Legion.
+
+                Several blood elven arcane golems have also been modified by the Burning Legion and imbued with demonic power. These fel golems appeared to be a larger and more powerful alternative to the original designs, laced in dark greens and boasting the ability to channel fel power through their systems, in the same vein as a fel reaver. The Sunblade Protector is an example of this design.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Alliance-Horde war, Sunreavers, Kirin Tor, Silvermoon City, Pyrestar Demolisher, Sunreaver Onslaught
+            -- zones = { "" },
+            text = [=[
+                At the time of the Alliance-Horde war, both the Sunreavers and the Kirin Tor fielded arcane golems. The former dispensed familiar-looking models from Silvermoon City, while the latter created guardians with a violet color scheme. Both forces also created an alteration of the older arcane golem model: the Pyrestar Demolisher by the Sunreaver Onslaught and the Arcane Destroyer by Jaina Proudmoore's Kirin Tor Offensive. Both sides described them as machines of death, capable of inflicting massive destruction against their opponents.
+
+                The Silver Covenant also apparently designed several Arcane Guardians, although they were attacked and disabled by saurok forces in the area.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Tirisgarde, Nightfallen, Withered
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion, they were used by the Tirisgarde, as well as some factions of the Nightfallen and Withered.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Arcane Golem, Wizard's Sanctum, Kirin Tor
+            -- zones = { "" },
+            text = [=[
+                At the time of the Fourth War, several Arcane Golems appeared in the newly updated and redesigned Wizard's Sanctum, whose entrance now bears the insignia of the Kirin Tor, apparently standing guard throughout the chamber.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Sunfury Spire, Sunwell Plateau, Silvermoon, training dummies, Falconwing Square, Magister Astalor Bloodsworn
+            -- zones = { "" },
+            text = [=[
+                Arcane golems remained prominent fixtures of Quel'Thalas after the kingdom's restoration, notably guarding Sunfury Spire and the Sunwell Plateau in addition to Silvermoon. Some golems were outfitted with airborne capabilities; others were retooled into training dummies in Falconwing Square. Magister Astalor Bloodsworn experimented with improving arcane golems by powering them with Anguish.
+            ]=],
+        },
+    },
+})
+-- === END: arcane_golem ===
+
+-- === ENTRY: arcane_titan ===
+-- generated: 0a563574f96e
+NS.RegisterSpecies("arcane_titan", {
+    kind = "species",
+    title = "Arcane titan",
+    subtitle = "Species",
+    source = "Arcane titan",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "arcane titan" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Arcane titans appear to be mechanical constructs similar to the pounder robots used by gnomes, but upgraded with abilities performed by arcane nullifiers.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: arcane_titan ===

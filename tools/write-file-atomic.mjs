@@ -1,7 +1,7 @@
 /**
  * Crash-safe file writes for the lore tools.
  *
- * Writing straight onto Species.lua or import-state.json leaves a truncated file if the process
+ * Writing straight onto a lore file or import-state.json leaves a truncated file if the process
  * dies mid-write (Ctrl+C, crash, sleep). Writing a temp file next to the target and renaming it
  * over the original means the target is always either the complete old or the complete new file.
  */

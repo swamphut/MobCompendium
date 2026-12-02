@@ -65,7 +65,7 @@ Every creature you encounter across Azeroth and beyond is logged organically as 
 
 Load order in `MobCompendium.toc`:
 - `Constants.lua`, `Settings.lua` — Shared constants, rank/zone/accolade icons, slash-command registry, SavedVariables settings panel.
-- `Lore/Registry.lua`, `Lore/Species.lua`, `Lore/Zones/Zones.xml` + `Lore/Zones/*.lua` — Plain-text Lua 5.1–safe (`[=[ ... ]=]`) lore definitions, live-reloadable via `/reload`.
+- `Lore/Registry.lua`, `Lore/Species/Species.xml` + `Lore/Species/*.lua`, `Lore/Zones/Zones.xml` + `Lore/Zones/*.lua` — Plain-text Lua 5.1–safe (`[=[ ... ]=]`) lore definitions, live-reloadable via `/reload`.
 - `Lore/LoreEngine.lua`, `Lore/FieldInsights.lua`, `Lore/LoreLinks.lua`, `Lore/LoreCommands.lua` — 3-layer lore resolution, progression evaluation, Zone Field Insights, and Fog-of-War cross-links.
 - `Accolades.lua` — Declarative 110-accolade registry, single-pass `ComputeStats()` engine, persistence (`MobCompendiumDB.accolades` & `accoladeProgress`), and live/retroactive evaluation.
 - `Data/CreatureSounds.lua` — Lazy-loaded delta-encoded creature vocalization lookup table.

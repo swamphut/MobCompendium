@@ -5,7 +5,7 @@
  * Fetches a Warcraft Wiki article (https://warcraft.wiki.gg) via the official
  * MediaWiki Action API, cleans the wikitext into readable prose, extracts
  * infobox facts and npcIDs, and writes a human-editable Lua entry directly into
- * Lore/Species.lua or Lore/Zones/<Zone>.lua (auto-registered in Zones.xml).
+ * Lore/Species/<Letter>.lua or Lore/Zones/<Zone>.lua (auto-registered in XML).
  *
  * Zero external dependencies — uses Node.js built-in fetch().
  *
@@ -28,7 +28,8 @@ import { writeFileAtomic } from "./write-file-atomic.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
-const SPECIES_FILE = path.join(ROOT_DIR, "Lore", "Species.lua");
+const SPECIES_DIR = path.join(ROOT_DIR, "Lore", "Species");
+const SPECIES_XML_FILE = path.join(SPECIES_DIR, "Species.xml");
 const ZONES_DIR = path.join(ROOT_DIR, "Lore", "Zones");
 const ZONES_XML_FILE = path.join(ZONES_DIR, "Zones.xml");
 
@@ -121,8 +122,8 @@ Usage:
   node tools/fetch-wiki.mjs "<Wiki Page Title>" [options]
 
 Options:
-  --species             Save as a species entry in Lore/Species.lua
-  --faction             Save as a faction entry in Lore/Species.lua
+  --species             Save as a species entry in Lore/Species/<Letter>.lua
+  --faction             Save as a faction entry in Lore/Species/<Letter>.lua
   --npc                 Save as a unique named mob in Lore/Zones/<Zone>.lua
   --id <id>             Override slug ID (for species) or numeric npcID (for --npc)
   --species-id <slug>   Link a named mob to a species/faction ID (e.g. virmen)
@@ -1621,10 +1622,90 @@ function ensureZoneRegisteredInXml(zoneFilePath) {
     return true;
 }
 
-// In-memory indexes to avoid re-reading hundreds of zone files and a large Species.lua
+function getSpeciesBucketName(entryKey) {
+    const first = String(entryKey || "").trim().charAt(0).toUpperCase();
+    return /^[A-Z]$/.test(first) ? first : "Misc";
+}
+
+function getSpeciesFilePath(entryKey) {
+    return path.join(SPECIES_DIR, `${getSpeciesBucketName(entryKey)}.lua`);
+}
+
+function makeSpeciesFileHeader(bucketLabel) {
+    const label = bucketLabel || "Misc";
+    return [
+        `-- Species & Faction lore entries (${label}) for MobCompendium.`,
+        "-- Adapted from Warcraft Wiki (https://warcraft.wiki.gg), licensed under CC BY-SA 4.0.",
+        "-- Safe to hand-edit in any text editor; save and type /reload in WoW to see changes.",
+        "local _, NS = ...",
+        "",
+    ].join("\n");
+}
+
+function listSpeciesFiles() {
+    if (!fs.existsSync(SPECIES_DIR)) {
+        return [];
+    }
+    const out = [];
+    for (const entry of fs.readdirSync(SPECIES_DIR, { withFileTypes: true })) {
+        if (entry.isFile() && entry.name.toLowerCase().endsWith(".lua")) {
+            out.push(path.join(SPECIES_DIR, entry.name));
+        }
+    }
+    return out.sort((a, b) => {
+        const na = path.basename(a).toLowerCase();
+        const nb = path.basename(b).toLowerCase();
+        if (na === "misc.lua") return 1;
+        if (nb === "misc.lua") return -1;
+        return na.localeCompare(nb, "en", { sensitivity: "base" });
+    });
+}
+
+function writeSpeciesXml(relPaths) {
+    const sorted = Array.from(new Set(relPaths)).sort((a, b) => {
+        if (a.toLowerCase() === "misc.lua") return 1;
+        if (b.toLowerCase() === "misc.lua") return -1;
+        return a.localeCompare(b, "en", { sensitivity: "base" });
+    });
+
+    const lines = [
+        `<Ui xmlns="http://www.blizzard.com/wow/ui/">`,
+        `    <!-- Alphabetical Species & Faction lore files (A-Z + Misc) -->`,
+        ...sorted.map((f) => `    <Script file="${f}"/>`),
+        `</Ui>`,
+        "",
+    ];
+    writeFileAtomic(SPECIES_XML_FILE, lines.join("\n"), "utf8");
+}
+
+function ensureSpeciesRegisteredInXml(speciesFilePath) {
+    fs.mkdirSync(SPECIES_DIR, { recursive: true });
+    const relPath = path.relative(SPECIES_DIR, path.resolve(speciesFilePath)).replace(/\//g, "\\");
+    const existingFiles = new Set();
+
+    if (fs.existsSync(SPECIES_XML_FILE)) {
+        const xml = fs.readFileSync(SPECIES_XML_FILE, "utf8");
+        for (const m of xml.matchAll(/<Script\s+file="([^"]+)"\s*\/>/gi)) {
+            existingFiles.add(m[1].replace(/\//g, "\\"));
+        }
+    }
+
+    const alreadyRegistered = Array.from(existingFiles).some(
+        (f) => f.toLowerCase() === relPath.toLowerCase()
+    );
+    if (alreadyRegistered) {
+        return false;
+    }
+
+    existingFiles.add(relPath);
+    writeSpeciesXml(existingFiles);
+    return true;
+}
+
+// In-memory indexes to avoid re-reading hundreds of zone and species files
 // on every entry during multi-zone batch imports.
 let cachedZoneIndex = null; // { byKey: Map<string, string>, bySource: Map<string, string> }
-let cachedSpeciesIndex = null; // { filePath: string, keys: Set<string> }
+let cachedSpeciesIndex = null; // { byCanonical: Map<string, string>, byAnyKey: Map<string, string> }
 
 function invalidateZoneIndex() {
     cachedZoneIndex = null;
@@ -1662,28 +1743,44 @@ function ensureZoneMobIndex() {
     return index;
 }
 
-function ensureSpeciesIndex(filePath) {
+function indexSpeciesFileContent(filePath, text, index) {
     const resolved = path.resolve(filePath);
-    if (cachedSpeciesIndex && cachedSpeciesIndex.filePath === resolved) {
-        return cachedSpeciesIndex.keys;
+    for (const m of text.matchAll(/^-- === ENTRY: ([^\r\n]+?) ===$/gm)) {
+        const key = m[1].trim().toLowerCase();
+        index.byCanonical.set(key, resolved);
+        index.byAnyKey.set(key, resolved);
     }
-    const keys = new Set();
-    if (fs.existsSync(resolved)) {
-        const text = fs.readFileSync(resolved, "utf8");
-        for (const m of text.matchAll(/^-- === ENTRY: ([^\r\n]+?) ===$/gm)) {
-            keys.add(m[1].trim().toLowerCase());
-        }
-        for (const m of text.matchAll(/NS\.RegisterSpecies\(\s*"([^"]+)"/g)) {
-            keys.add(m[1].toLowerCase());
-        }
-        for (const m of text.matchAll(/aliases\s*=\s*\{([^}]*)\}/g)) {
-            for (const a of m[1].matchAll(/"([^"]+)"/g)) {
-                keys.add(a[1].toLowerCase());
-            }
+    for (const m of text.matchAll(/NS\.RegisterSpecies\(\s*"([^"]+)"/g)) {
+        const key = m[1].toLowerCase();
+        index.byCanonical.set(key, resolved);
+        index.byAnyKey.set(key, resolved);
+    }
+    for (const m of text.matchAll(/aliases\s*=\s*\{([^}]*)\}/g)) {
+        for (const a of m[1].matchAll(/"([^"]+)"/g)) {
+            index.byAnyKey.set(a[1].toLowerCase(), resolved);
         }
     }
-    cachedSpeciesIndex = { filePath: resolved, keys };
-    return keys;
+}
+
+function ensureSpeciesIndex() {
+    if (cachedSpeciesIndex) return cachedSpeciesIndex;
+    const index = { byCanonical: new Map(), byAnyKey: new Map() };
+    for (const filePath of listSpeciesFiles()) {
+        const text = fs.readFileSync(filePath, "utf8");
+        indexSpeciesFileContent(filePath, text, index);
+    }
+    cachedSpeciesIndex = index;
+    return index;
+}
+
+function findSpeciesFileForCanonical(speciesId) {
+    if (!speciesId) return null;
+    return ensureSpeciesIndex().byCanonical.get(String(speciesId).toLowerCase()) || null;
+}
+
+function speciesExists(speciesId) {
+    if (!speciesId) return false;
+    return ensureSpeciesIndex().byAnyKey.has(String(speciesId).toLowerCase());
 }
 
 // =========================================================================
@@ -1829,11 +1926,8 @@ function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
     if (cachedZoneIndex && resolved.startsWith(path.resolve(ZONES_DIR))) {
         indexZoneFileContent(resolved, writtenBlock, cachedZoneIndex);
     }
-    if (cachedSpeciesIndex && cachedSpeciesIndex.filePath === resolved) {
-        cachedSpeciesIndex.keys.add(String(entryKey).toLowerCase());
-        for (const a of readBlockAliases(writtenBlock)) {
-            cachedSpeciesIndex.keys.add(a.toLowerCase());
-        }
+    if (cachedSpeciesIndex && resolved.startsWith(path.resolve(SPECIES_DIR))) {
+        indexSpeciesFileContent(resolved, writtenBlock, cachedSpeciesIndex);
     }
     return resultAction;
 }
@@ -1864,20 +1958,25 @@ function mergeSpeciesAliases(filePath, entryKey, newAliases) {
 
     const updated = existing.slice(0, startIdx) + updatedBlock + existing.slice(endIdx + endMarker.length);
     writeFileAtomic(filePath, updated, "utf8");
-    if (cachedSpeciesIndex && cachedSpeciesIndex.filePath === path.resolve(filePath)) {
+    if (cachedSpeciesIndex && path.resolve(filePath).startsWith(path.resolve(SPECIES_DIR))) {
+        const resolved = path.resolve(filePath);
         for (const a of merged.added) {
-            cachedSpeciesIndex.keys.add(a.toLowerCase());
+            cachedSpeciesIndex.byAnyKey.set(a.toLowerCase(), resolved);
         }
     }
     return { added: merged.added };
 }
 
 function speciesExistsInFile(filePath, speciesId) {
-    if (!speciesId || !fs.existsSync(filePath)) {
-        return false;
+    if (!speciesId) return false;
+    if (filePath && path.resolve(filePath).startsWith(path.resolve(SPECIES_DIR))) {
+        return speciesExists(speciesId);
     }
-    const keys = ensureSpeciesIndex(filePath);
-    return keys.has(String(speciesId).toLowerCase());
+    if (!filePath || !fs.existsSync(filePath)) return false;
+    const text = fs.readFileSync(filePath, "utf8");
+    const index = { byCanonical: new Map(), byAnyKey: new Map() };
+    indexSpeciesFileContent(filePath, text, index);
+    return index.byAnyKey.has(String(speciesId).toLowerCase());
 }
 
 // =========================================================================
@@ -1896,7 +1995,7 @@ async function main() {
         ? (parsed.npcID != null ? "npcID " + entryKey : "name-keyed '" + entryKey + "'")
         : parsed.mode + " '" + entryKey + "'";
 
-    let targetFile = SPECIES_FILE;
+    let targetFile = isNpc ? null : (findSpeciesFileForCanonical(entryKey) || getSpeciesFilePath(entryKey));
     let existingZoneFile = null;
     let zoneLabel = null;
     if (isNpc) {
@@ -1921,16 +2020,16 @@ async function main() {
 
     // If a redirected species fetch targets an entry that already exists (without --overwrite),
     // automatically append the redirect slug to its `aliases` instead of failing.
-    if (!isNpc && !opts.overwrite && parsed.aliases && parsed.aliases.length > 0 && speciesExistsInFile(SPECIES_FILE, entryKey)) {
-        const merged = mergeSpeciesAliases(SPECIES_FILE, entryKey, parsed.aliases);
+    if (!isNpc && !opts.overwrite && parsed.aliases && parsed.aliases.length > 0 && findSpeciesFileForCanonical(entryKey)) {
+        const merged = mergeSpeciesAliases(targetFile, entryKey, parsed.aliases);
         if (merged) {
             if (merged.added.length > 0) {
                 console.log(
-                    `[ALIASED] "${opts.title}" redirects to "${parsed.title}" ('${entryKey}') -> added alias ${merged.added.map((a) => `'${a}'`).join(", ")} in ${path.relative(ROOT_DIR, SPECIES_FILE)}`
+                    `[ALIASED] "${opts.title}" redirects to "${parsed.title}" ('${entryKey}') -> added alias ${merged.added.map((a) => `'${a}'`).join(", ")} in ${path.relative(ROOT_DIR, targetFile)}`
                 );
             } else {
                 console.log(
-                    `[OK] "${opts.title}" already linked to "${parsed.title}" ('${entryKey}') in ${path.relative(ROOT_DIR, SPECIES_FILE)}`
+                    `[OK] "${opts.title}" already linked to "${parsed.title}" ('${entryKey}') in ${path.relative(ROOT_DIR, targetFile)}`
                 );
             }
             return;
@@ -1939,13 +2038,15 @@ async function main() {
 
     const action = upsertEntryBlock(
         targetFile,
-        isNpc ? makeZoneFileHeader(zoneLabel) : FILE_HEADERS.species,
+        isNpc ? makeZoneFileHeader(zoneLabel) : makeSpeciesFileHeader(getSpeciesBucketName(entryKey)),
         entryKey,
         block,
         opts.overwrite
     );
 
-    const registeredInXml = isNpc ? ensureZoneRegisteredInXml(targetFile) : false;
+    const registeredInXml = isNpc
+        ? ensureZoneRegisteredInXml(targetFile)
+        : ensureSpeciesRegisteredInXml(targetFile);
 
     console.log(
         `[${action.toUpperCase()}] ${parsed.title} (${keyDesc}) -> ${path.relative(ROOT_DIR, targetFile)}`
@@ -1956,8 +2057,9 @@ async function main() {
         );
     }
     if (registeredInXml) {
+        const xmlPath = isNpc ? ZONES_XML_FILE : SPECIES_XML_FILE;
         console.log(
-            `Manifest: Registered ${path.basename(targetFile)} in ${path.relative(ROOT_DIR, ZONES_XML_FILE)} (restart WoW once to load new zone files).`
+            `Manifest: Registered ${path.basename(targetFile)} in ${path.relative(ROOT_DIR, xmlPath)} (restart WoW once to load new files).`
         );
     }
     if (!isNpc && parsed.aliases && parsed.aliases.length > 0) {
@@ -1975,15 +2077,15 @@ async function main() {
     }
     console.log(`Source:   https://warcraft.wiki.gg/wiki/${encodeURIComponent(parsed.title.replace(/ /g, "_"))}`);
 
-    // Remind the author when a newly fetched NPC links to a species not yet in Lore/Species.lua.
+    // Remind the author when a newly fetched NPC links to a species not yet in Lore/Species/.
     if (isNpc) {
         const speciesId = opts.speciesId
             ? slugify(opts.speciesId)
             : (parsed.raceTarget ? slugify(parsed.raceTarget) : (parsed.race ? slugify(parsed.race) : null));
-        if (speciesId && !speciesExistsInFile(SPECIES_FILE, speciesId)) {
+        if (speciesId && !speciesExists(speciesId)) {
             const fetchTitle = parsed.raceTarget || parsed.race || speciesId;
             console.log(
-                `Hint:     Species "${speciesId}" is not in Lore/Species.lua yet.\n` +
+                `Hint:     Species "${speciesId}" is not in Lore/Species/ yet.\n` +
                 `          Fetch it with: node tools/fetch-wiki.mjs "${fetchTitle}" --species`
             );
         }
@@ -2036,7 +2138,8 @@ export {
     API_URL,
     USER_AGENT,
     ROOT_DIR,
-    SPECIES_FILE,
+    SPECIES_DIR,
+    SPECIES_XML_FILE,
     ZONES_DIR,
     ZONES_XML_FILE,
     CRITTERS_FILE,
@@ -2051,6 +2154,11 @@ export {
     makeZoneFileHeader,
     listZoneFiles,
     ensureZoneRegisteredInXml,
+    getSpeciesBucketName,
+    getSpeciesFilePath,
+    makeSpeciesFileHeader,
+    listSpeciesFiles,
+    ensureSpeciesRegisteredInXml,
     invalidateZoneIndex,
     invalidateSpeciesIndex,
     fetchWikiPage,
@@ -2061,6 +2169,8 @@ export {
     mergeSpeciesAliases,
     stampEntryBlock,
     isEntryBlockUnedited,
+    findSpeciesFileForCanonical,
+    speciesExists,
     speciesExistsInFile,
     namedMobExistsInFile,
     findNamedMobInZones,

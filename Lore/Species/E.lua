@@ -1,0 +1,858 @@
+-- Species & Faction lore entries (E) for MobCompendium.
+-- Adapted from Warcraft Wiki (https://warcraft.wiki.gg), licensed under CC BY-SA 4.0.
+-- Safe to hand-edit in any text editor; save and type /reload in WoW to see changes.
+local _, NS = ...
+
+-- === ENTRY: earth_elemental ===
+-- generated: 77ecb45ab06e
+NS.RegisterSpecies("earth_elemental", {
+    kind = "species",
+    title = "Earth elemental",
+    subtitle = "Species",
+    source = "Earth elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "earth elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Faction", "Varies" },
+    },
+    summary = [=[
+        Earth elementals are elemental creatures made of rock. On Azeroth, they are led by the Therazane the Stonemother and the Stone Lords from Deepholm, their domain within the Elemental Plane. On the broken world of Outland, and in alternate Draenor, the Earth Furies are represented at the Throne of the Elements by Gordawg.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Earth elemental",
+        },
+        {
+            name = "Unbound earth elemental",
+        },
+        {
+            name = "Bound earth elemental",
+        },
+        {
+            name = "Algan (earth/water)",
+        },
+        {
+            name = "Azerite elemental (earth/azerite)",
+        },
+        {
+            name = "Kaja'mite elemental (earth/kaja'mite)",
+        },
+        {
+            name = "Lava elemental (earth/fire)",
+        },
+        {
+            name = "Mud elemental (earth/water)",
+        },
+        {
+            name = "Slag elemental (earth/fire)",
+        },
+        {
+            name = "Cave giant",
+        },
+        {
+            name = "Earth ascendant",
+        },
+        {
+            name = "Earth revenant",
+        },
+        {
+            name = "Gemstone colossus",
+        },
+        {
+            name = "Geode",
+        },
+        {
+            name = "Gyreworm",
+        },
+        {
+            name = "Mercury elemental",
+        },
+        {
+            name = "Ramolith",
+        },
+        {
+            name = "Shale spider",
+        },
+        {
+            name = "Stone drake",
+        },
+        {
+            name = "Stone Lord",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a shaman pet",
+            text = [=[
+                Shaman are able to cast an Earth Elemental Totem that calls forth a Greater Earth Elemental to protect the caster and his allies.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Ordering of Azeroth",
+            -- Mentioned: Elemental Plane, Azeroth, Primal Flamesaber, Mount Journal, worldsoul, Spirit
+            -- zones = { "" },
+            text = [=[
+                The primal landscape of Azeroth was once swarming with elemental creatures, however, as the slumbering worldsoul consumed much of the planet' Spirit energy, the elemental spirits of earth, water, air, and fire became more and more erratic, rendering them extremely violent, destructive, and chaotic by nature.
+
+                During the elemental wars, the elementals waged war upon one another for endless millennia, and the four Elemental Lords reigned supreme over innumerable lesser spirits. Among them, Therazane the Stonemother was the most reclusive of the elemental rulers, raising great mountain ranges to protect her children from her enemies' assaults. Only after they had worn themselves thin against her barriers would the Stonemother emerge, wrenching open giant chasms to swallow entire elemental armies whole and sending her most powerful servants, giants of crystal and stone, to crush those who survived. When the Old Gods and their forces threatened their dominion, Therazane and the other Elemental Lords banded together to repel the invaders. The Stonemother joined forces with Neptulon; while Therazane raised enormous rock walls to corral the forces of the Old Gods and shatter their citadels, his minions would sweep in and crush the Black Empire's forces with tidal waves. Although the elementals were mighty, they could not stand against the constant swarm of n'raqi and aqir, and were ultimately enslaved by the Old Gods.
+
+                During the war between the titans and the Old Gods, the Stonemother fought against the Keepers Archaedas and Freya, and eventually retreated into her towering stone spire. Archaedas used his earth magic to weaken the tower's foundations and destroy the giants guarding it, before Freya called up enormous roots to entangle and destroy the spire, bringing it down upon the Stonemother's head. After their victory, the titan-forged chose not to destroy the elementals, since they were bound to Azeroth and would manifest again. Instead, Highkeeper Ra and the sorceress Helya crafted a pocket dimension known as the Elemental Plane, where Therazane and his minions were thereafter banished into a corner named Deepholm.
+            ]=],
+        },
+        {
+            title = "Theradras and the centaur",
+            -- Mentioned: BDP, tauren, shaman, Theradras, Mashan'she, Kalimdor
+            -- zones = { "" },
+            text = [=[
+                Around 1,100 years BDP, tauren shaman accidentally awakened Theradras from her slumber beneath the plains of Mashan'she in western Kalimdor. The daughter of Therazane immediately drained Mashan'she's life energies to restore her power, turning the region into a barren desert later called Desolace. The keeper of the grove Zaetar eventually emerged from the Emerald Dream to investigate this immense loss of life, but when he encountered Theradras, he fell in love with her and became her mate. From their forbidden union, the centaur of Kalimdor were born. Upon seeing his children, Zaetar immediately realized his sin and tried to connect with his offspring, but the centaur saw the disgust in their father's eyes. This drove them into a blind rage, and they lashed out and murdered him. A heartbroken Theradras harshly chastised them for their actions. Fearful of Cenarius' wrath, Theradras entombed Zaetar's spirit in her lair, which the centaur would later name Maraudon, and sequestered herself with her dead lover's body in her secret sanctuary, the Crystal Caverns of Terramok. Influenced by the Old Gods, she used the energies of Zaetar's spirit to transform her home into a den of corruption and suffering.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Kalimdor, Silithus, Un'Goro Crater, Azshara, Winterspring, Elemental Invasions
+            -- zones = { "" },
+            text = [=[
+                In Year 25 ADP, elemental incursions in different parts of Kalimdor were increasing, with waves of elementals blasting every few days into the regions of Silithus, Un'Goro Crater, Azshara, and Winterspring. During these Elemental Invasions, portals were opened from the Elemental Plane and earth elemental invaders began to pass through, ostensibly, for the sole reason of seeing just how far into these territories they can penetrate before being beaten back by the forces of the Horde or the Alliance.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, N'Zoth, Elemental Lord, war, Therazane, Neptulon
+            -- zones = { "" },
+            text = [=[
+                Prior to the Cataclysm in 28 ADP, N'Zoth reached out the Elemental Lords to prepare for war, however, Therazane and Neptulon defied the Old God, ready to fight with all their fury against any attempts by the entity or its servants to enslave them. On the other hand, Ragnaros and Al'Akir relished the prospect of war, and N'Zoth promised to release them from their prisons. Amidst all the chaos caused by Deathwing's emergence, the elements refused to answer the calls of the Earthen Ring shaman, while the mysterious tauren Shotoa advocated for a more commanding role with the elements. Their leader, Muln Earthfury, eventually discovered that Shotoa was in reality a fire elemental sent by Ragnaros to destroy the organization. Upon confronting the traitor, Muln motivated all the elements to work together, telling them that they'd all be threatened with slavery under Shotoa and his fire elementals.
+
+                When Deathwing emerged from Deepholm, the World Pillar was shattered, causing the Elemental Plane to manifest in the real world. Though Therazane has no love for mortals, she recognized the role that these races might play in restoring Deepholm and evicting the Twilight's Hammer, who have flocked to her kingdom to bask in the glory of Deathwing's former sanctum. After the Earthen Ring convinced Stonemother to help them, the cultists were defeated, and the World Pillar was repaired.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Therazane, Twilight's Hammer, Deepholm, The Return of Twilight, Elemental Lord
+            -- zones = { "" },
+            text = [=[
+                At the time of the third invasion of the Burning Legion in 32 ADP, Therazane and her forces were under attack by the remaining Twilight's Hammer, which rallied an army to conquer Deepholm. In order to rally the Elemental Lords against the Burning Legion, the Earthen Ring traveled to Deepholm and helped the earth elementals to defeat the forces led by Zeryxia. In exchange for their help, the Stonemother pledged her support to the Earthen Ring against the invading demons, and later sent her servant Avalanchion at the Heart of Azeroth to represent her.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Azerite, Azeroth, Elemental Plane, Elemental Core (quest)
+            -- zones = { "" },
+            text = [=[
+                In Year 33 ADP, the emergence of Azerite across Azeroth threw the Elemental Plane into tumult, with the lesser elemental lords seeing it as a sign of elemental rebirth, each seeking to overthrow the current lords and take the plane for themselves.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Tempest Unleashed, Rumbling Earth Lord, Northern Barrens, Un'Goro Crater, Badlands, A Primal Threat
+            -- zones = { "" },
+            text = [=[
+                During the Tempest Unleashed in 40 ADP, many earth elementals were summoned alongside the Rumbling Earth Lord to cause chaos across the Northern Barrens, Un'Goro Crater, and the Badlands. After the reawakening of the Dragon Isles, hostile earth elementals were among the enemies encountered there. A number of them were also called forth by the Primalists, who summoned them as their reinforcements through elemental gateways linked to Deepholm.
+            ]=],
+        },
+    },
+})
+-- === END: earth_elemental ===
+
+-- === ENTRY: eel ===
+-- generated: 12e2f3087461
+NS.RegisterSpecies("eel", {
+    kind = "species",
+    title = "Eel",
+    subtitle = "Species",
+    source = "Eel",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "eel" },
+    facts = {},
+    summary = [=[Eels are serpentine fish found in the waters of Azeroth and Outland.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Fond of slithering through tight spaces, these sea creatures lurk in the wreckage of sunken ships.
+
+                The eels from Nazjatar are known as abyssal eels. They are able to swallow and digest something up to twice the width of their body. Those who inhabit the trenches and chasms of Nazjatar are a favored food of many creatures that inhabit the area, but they also are experts at hiding in the many cracks and rocks of the sea floor.
+
+                The electric eels are the favorite food of the cloudrooks and stormrooks on the Isle of Dorn.
+
+                The eels of alternate Draenor are known as moray. They are vicious predators, attacking anything that enters the water.
+
+                Adventurers appear to hold a particular antipathy towards eels, considering them among the creepiest of Azeroth's creatures.
+
+                Some Pandaren believe the eel G'nathus to be an ancient Zandalari Loa left behind to guard the waters south of Lei Shen's island citadel.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Abyssal eels are tameable by hunters as part of the Serpent pet family. Sunken River Eels found in the waters at the bottom of the Silken Ward, as well as through most of the Twitching Gorge in Azj-Kahet are also tameable.
+            ]=],
+        },
+    },
+})
+-- === END: eel ===
+
+-- === ENTRY: elekk ===
+-- generated: 083e73ca8fc5
+NS.RegisterSpecies("elekk", {
+    kind = "species",
+    title = "Elekk",
+    subtitle = "Species",
+    source = "Elekk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "elekk" },
+    facts = {},
+    summary = [=[
+        Elekks (sometimes pluralized as elekk) are a species of large, elephant-like creatures native to Draenor that the draenei commonly employ as mounts. Patient and strong, the elekk exemplify the draenei attitude towards the hardships of life.
+
+        Pink elekks are sometimes hallucinated by drunk people, especially during Brewfest.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Elekks are one of the oldest living species on Draenor. These majestic creatures graze contentedly across the grassy plains of Draenor, relying on their huge size and the support of the herd to keep predators at bay. Draenei explorers have determined that the animals pose no threat, as long as their young aren't endangered or their water supply jeopardized. They have the endurance to cover great distances and the ability to defend themselves by ramming or stomping attackers. The elekk's long trunk allows it to sniff out sources of food, avoid danger, and steal snacks from people's bags when they're not looking. While it's not stated exactly how long they can live, a single elekk's life can apparently span several orc generations. Elekk tusks continue to grow throughout the animal's lifetime, meaning that the best way of telling the age of an elekk is by the size of its tusks. It is said an elekk never forgets.
+
+                Some legends say the draenei first befriended the elekk after one of the beasts saved an injured scout from a pack of vicious podlings. The draenei perfected elekk husbandry long ago, adorning the creatures with Light-infused crystals to make them more docile. The intelligence and caring nature of elekk calves make them a stalwart lifelong companion. When the draenei fled Outland aboard the Exodar, they carried with them a number of species, including tamed elekk. Upon landing on Azeroth, the tusked creatures played a large role in helping the draenei establish themselves on their new home. While much of Azeroth's own native wildlife has served other races as trustworthy mounts, the draenei still prefer the hearty and unyielding elekk above all else. The strong draft animals bore building materials needed to build new settlements and set down trade routes.
+
+                On Outland, wild elekk can be found mostly in the northern and eastern parts of Nagrand, as well as in the south near Oshu'gun, where they congregate into large herds of hostile bull elekks led by the giant matriarch Tusker, who is said to be the queen of all that dwell in Nagrand. Many elekks became sickly and corrupt as a result of Draenor's fel corruption and subsequent transformation into Outland. The recent influx of different races to Outland, particularly the ethereals, has resulted in increased hunting of Nagrand's elekk for their tusks, as elekk ivory is a highly sought-after prize. Uniquely aggressive and pugnacious elekk bulls are culled from the herd and sold to ethereal traders. The traders then train the bulls for combat and sell them to owners unconcerned about safety. Exodar Elekk are elekk that have been anointed by O'ros, the naaru who journeyed from Draenor to Azeroth with Velen and his followers. Never seen in Nagrand, the first red elekk calves were born in Azeroth after the Exodar's arrival. Some breeders theorize that the unique coloration is somehow caused by the same radiation that ravaged Bloodmyst Isle. There are accounts of packs of rock flayers taking down mighty elekks that have wandered into their territory. Pink elekks are a rare and elusive breed that only make their presence known to those who have befriended them or to anyone too intoxicated to harm them.
+
+                Alleria and Turalyon, having spent time on Draenor, introduced elekk to the Army of the Light.
+
+                On the alternate Draenor, elekk herds roam the fields of alternate Shadowmoon Valley and alternate Nagrand. There are persistent rumors that the orcs of the alternate Thunderlord clan torment and twist terrified elekk into weapons of war for the Iron Horde, covering them in armor plating and inciting them to rampage when turned loose on their foes.
+
+                As the Burning Legion envied the draenei's bond with the elekks of Draenor, many of their demonic beast-masters warped the Legion Forged Elekk to serve their needs, but none could control them.
+
+                Feeding an elekk exclusively orchids produces Taladorian Cheese.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Elekks are tameable by hunters as part of the Mammoth pet family.]=],
+        },
+    },
+})
+-- === END: elekk ===
+
+-- === ENTRY: elemental_spirit ===
+-- generated: cb8984c74942
+NS.RegisterSpecies("elemental_spirit", {
+    kind = "species",
+    title = "Elemental spirit",
+    subtitle = "Species",
+    source = "Elemental spirit",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "elemental spirit" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        The elemental spirits (also referred to as the elements) are the volatile elemental energies of the planet. They can attain raw physical form and become elementals. Every world has its own elements, its own powers to call upon. Shamanism and a few other professions are about communing with these elements, allowing mortals to wield elemental magic.
+
+        The elemental spirits are primitive and chaotic beings of fire, earth, air, or water. They were some of the first sentient creatures to inhabit the nascent worlds of the waking universe. The elemental spirits appear in an almost infinite variety of shapes and sizes. Each of these creatures has a distinct personality and temperament, traits that are heavily influenced by a spirit's elemental nature. The presence of the fifth element—Spirit—also affects the disposition of these elemental beings. A world with an overabundance of Spirit may give rise to native elementals who are passive and lack physicality. Conversely, a world with too little Spirit may birth elementals who are highly aggressive and incredibly destructive.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                The elements of fire, air, earth, and water serve as the basic building blocks of all matter in the physical universe. Shamanic cultures have long sought to live in harmony with, or assert dominion over, the elements. To do so, they called upon the primordial forces of Spirit and Decay. Those who seek to bring balance to the elements rely on Spirit (sometimes referred to as the fifth element by shaman, or chi by pandaren). This life-giving force interconnects and binds all things in existence as one. Decay is the tool of shaman seeking to subjugate and weaponize the elements themselves.
+
+                The mages have the ability to give elemental spirits a raw physical form. According to Medivh, when a mage creates fire with arcane magic, all they do is concentrate the inherent nature of the fire contained in the surrounding area into one location in order to call it into being.
+            ]=],
+        },
+        {
+            title = "Elemental duality",
+            text = [=[
+                Elements can influence a variety of emotionally positive and negative states:
+                - Fire influences passion and fury
+                - Air influences cunning and madness
+                - Earth influences stability and stubbornness
+                - Water influences tranquility and indecisiveness
+                - Spirit influences bravery and naiveté
+                - Decay influences efficiency and ruthlessness
+            ]=],
+        },
+        {
+            title = "On Azeroth",
+            text = [=[
+                While Azeroth formed, the elemental spirits roamed its surface, but as time went by, these spirits became more erratic and destructive. The burgeoning Worldsoul was so vast that it consumed much of the fifth element, the Spirit. Without this primordial force to create balance, the elemental spirits descended into chaos. With the rise of the Black Empire, the Elemental Lords were enslaved as the Old Gods lieutenants, until they were defeated imprisoned within the Elemental Plane by the Keepers.
+
+                Creatures had emerged from Azeroth's elemental past of their own free will. When the keepers had sealed off the Elemental Plane, some stragglers had escaped banishment. The fury of these spirits had ebbed over time, and they had become creatures of flesh and blood. It was from these former elementals that some forms of wildlife, such as proto-dragons, came to be. The Dragon Isles are notably a lush and primal place bursting with primal elemental energies and the life energies of Azeroth.
+
+                On Azeroth, each element is associated with one of the four cardinal points, to which they are strongly linked:
+                - The North is the realm of Earth
+                - The South is the realm of Fire
+                - The East is the realm of Air
+                - The West is the realm of Water
+            ]=],
+        },
+        {
+            title = "On Draenor",
+            text = [=[
+                When Aggramar came across Draenor in his travels, he was intrigued by the world but foresaw doom for the planet if the Evergrowth was allowed to grow unchecked, as it would eventually consume everything on the world, including the elemental spirits. Once that happened, the Evergrowth would devour itself, and Draenor would be left a wasteland devoid of life. Aggramar's natural affinity for order compelled him to take action, but he did not wish to completely destroy Draenor's plant life, only to temper it. Thus, he would need to neutralize the Sporemounds, the heart of the Evergrowth's power, and he did that by creating Grond. Since the destruction of Draenor, the Earthen Ring tries to eliminate, or pacify, the agitated or corrupted elemental spirits on Outland.
+            ]=],
+        },
+        {
+            title = "Types of spirit",
+            text = [=[
+                - Spirit of Earth
+                - Spirit of Air or Spirit of Wind
+                - Spirit of Fire
+                - Spirit of Water
+                - Spirit of Life or Spirit of the Wilds
+                - Spirit of Lighting
+                - During a vision granted by Outland's Water, Nobundo detected Life, which he interpreted as an element composed of unspeakable energy, which binds the worlds together.
+                - Cloudsong said to the Spirit of Life: "Welcome, Spirit of Life. You are in our breath with air, our blood with fire, our bones with earth, our tears with water. We know that death is merely a shadow of life."
+            ]=],
+        },
+    },
+})
+-- === END: elemental_spirit ===
+
+-- === ENTRY: entropic_elemental ===
+-- generated: 80d6c17e2b31
+NS.RegisterSpecies("entropic_elemental", {
+    kind = "species",
+    title = "Entropic elemental",
+    subtitle = "Species",
+    source = "Entropic elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "entropic elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Entropic elementals (also known as fel elementals) are elemental manifestations of demonic magic. Along with the infernals and fel unbound elementals, they are called "felspawn" and are described as pure fel entities. Corrupting everything they touch with foul energies, their entropic essences are as poisonous as they are powerful, and their ashes faintly glow with fel energy.
+
+        Entropic elementals are most commonly found in areas corrupted by fel magic, and are therefore present wherever the Burning Legion and its followers operate. They are also deliberately summoned into the Legion's service, either to protect their settlements or to be deployed to the front lines. Powerful demonic weapons may summon entropic elements to protect their wielders.
+
+        In Felwood, they are the result of infernal rubble and debris' corruption seething into the ground of the Shatter Scar Vale, although the fel taint there is slowly diminishing.
+
+        In Shadowmoon Valley, the actions of Gul'dan caused the fel-corruption of the local fire elementals, leaving them enraged and unwilling to commune with the Earthen Ring shaman. In order to create infernals in their Deathforges, the Shadow Council summoned the corrupted elementals near pools of fouled water or lava, using their souls to infuse the living siege weapons.
+
+        During the third invasion of the Burning Legion, large numbers of fel elementals were encountered across the Broken Isles and throughout Azeroth as part of the Legion Invasions.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Animated Flame",
+        },
+        {
+            name = "Invading Nightmare",
+        },
+        {
+            name = "Entropic Beast",
+        },
+        {
+            name = "Entropic Horror",
+        },
+        {
+            name = "Enraged Fire Spirit",
+        },
+        {
+            name = "Fel Rager",
+        },
+        {
+            name = "Flame of Azzinoth",
+        },
+        {
+            name = "Greater Fel-Spark",
+        },
+        {
+            name = "Incandescent Fel Spark",
+        },
+        {
+            name = "Infernal Oversoul",
+        },
+        {
+            name = "Infernal Soul",
+        },
+        {
+            name = "Burning Ember",
+        },
+        {
+            name = "Fel Portal Guardian",
+        },
+        {
+            name = "Fel-Scorched Elemental",
+        },
+        {
+            name = "Fel-twisted Elemental",
+        },
+        {
+            name = "Felfire Elemental",
+        },
+        {
+            name = "Felfire Incinerator",
+        },
+        {
+            name = "Felfire Scorchling",
+        },
+        {
+            name = "Flame of Woe",
+        },
+        {
+            name = "Frenzied Felfire",
+        },
+        {
+            name = "Living Felblaze",
+        },
+        {
+            name = "Volatile Felblaze",
+        },
+        {
+            name = "Wrathful Ember",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: entropic_elemental ===
+
+-- === ENTRY: eredruin ===
+-- generated: 9afee65f785d
+NS.RegisterSpecies("eredruin", {
+    kind = "species",
+    title = "Ered'ruin",
+    subtitle = "Species",
+    source = "Ered'ruin",
+    aliases = { "doomguard" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ered'ruin" },
+    facts = {
+        { "Leader", "Unknown" },
+        { "Faction", "Burning Legion, Council of the Black Harvest, Independent, Formerly:, Pantheon of Order" },
+    },
+    summary = [=[
+        The ered'ruin, often called doomguard (sometimes pluralized as doomguards or doom guards) are a type of demonic species that used to work as Archimonde's personal escort, and serve the Burning Legion with great fervor. Powerful and deliberate, these winged aberrations are known across the cosmos for their brutality. The doomguard are utterly devoted to their pit lord masters and revel in the destruction of worlds. They serve as commanders of the Legion front-line forces, and are versatile in the use of fire magic and dark curses, as well as melee attacks.
+
+        The doomlords, or doom lords, are a particularly powerful type of doomguard that serve as the elites of the ered'ruin.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Doomguard are huge, winged figures with blazing green swords, molten armor, and cloven feet. They are taller and more intelligent than their demonic brethren, guiding them from above while flying with their wings of fire. The doomguard are cunning beings and can see through mist far better than their foes.
+
+                With their savage weapons and horrific faces, the doomguard is a terrible foe to confront and behold. These monstrous, fiery warriors are said to be nearly immune to magic and can defeat entire armies with their sheer strength alone. However, during the War of the Ancients, it was observed that they are indeed vulnerable to magic, as demonstrated by magic-wielding characters.
+            ]=],
+        },
+        {
+            title = "As a warlock minion",
+            text = [=[
+                The doomguard is a demonic minion available to warlocks, summoned through the Summon Doomguard ability. In Mists of Pandaria and Warlords of Draenor, they could be replaced with a Terrorguard using the Grimoire of Supremacy (MoP Classic).
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Sargeras, titan, Seeking the Soulstones, Burning Legion, Azeroth, War of the Ancients
+            -- zones = { "" },
+            text = [=[
+                Before Sargeras freed them, the doomguard were the titan's hounds forever enslaved to police the use of arcane magics. Sacrificial magic was considered the greatest violation of life, and the doomguard were attuned to instantly punish those who delved into such sorcery. After freeing the doomguard, Sargeras recruited them into the Burning Legion as enforcers and shock troopers.
+
+                The doomguards arrived for the first time on Azeroth during the War of the Ancients, where they were used to keep the warriors in line. While flying above the ranks of every regiment, they watched for disorder, ready to correct their brethren with a quick flash of a whip.
+
+                During the Third War, they participated in the invasions of Lordaeron and Kalimdor. Notably, they hunted Tyrande Whisperwind in Ashenvale on orders of Archimonde and commanded shades of the Scourge.
+            ]=],
+        },
+    },
+})
+-- === END: eredruin ===
+
+-- === ENTRY: ethereal ===
+-- generated: eed1f725c906
+NS.RegisterSpecies("ethereal", {
+    kind = "species",
+    title = "Ethereal",
+    subtitle = "Species",
+    source = "Ethereal",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ethereal" },
+    facts = {
+        { "Leader", "Nexus-Prince Haramad" },
+        { "Faction", "Consortium, Protectorate, Ethereum (Shadowguard), Wastelanders, Various groups and cartels" },
+    },
+    summary = [=[
+        The ethereals are astral travelers who dwell within the Twisting Nether. Hailing from the planet K'aresh, they were once flesh beings known as the K'areshi until the arrival of Dimensius the All-Devouring, thousands of years ago. To survive the Devouring War, the Ravel put magical barriers of arcane in place using the ancient Reshii Ribbons to protect the city-states of K'aresh from the forces of the Void. However, the domes emitted intense radiation that caused their inhabitants to wither, their skin peeling away and scorched to ash. It was called many things at first, but soon all came to know it as simply the "Wasting". In time, it spread away from the laborers who had the closest contact with the arcane barriers to the people of the cities themselves. Over time, the people of K'aresh wrapped themselves in special wrappings, and though many died, Xal'atath would eventually use the Reshii Ribbons to complete their transformation -- turning them into the ethereals and brokers.
+
+        Nowadays, the ethereals are driven by trade and economics, while their political structures are centered around Nexus-Princes at the head of various factions known as "companies", such as the Consortium, the Protectorate, and the Ethereum. Similar to the goblin's cartels, they will support anyone who would further their profits, and oppose anyone who dares interfere with their plans. They are known to be collectors and traders of arcane items and artifacts, but also to be liars and scoundrels who will stop at nothing to pursue their mysterious aims. Following the reopening of the Dark Portal, a few ethereals now reside on Azeroth, offering a dazzling array of technological marvels to its inhabitants. They are known to use a unique school of magic known as technomancy.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Physiology",
+            text = [=[
+                Originally, the K'areshi had physical form. When Dimensius the All-Devouring assaulted their homeworld of K'aresh, however, the arcane energies of the shields they used to protect themselves caused them to gradually turn into energy beings, a transition which they called the Wasting. Ultimately, it was this very change that allowed them to battle Dimensius on an even-footing and travel through the Twisting Nether to find refuge. Their bodies can take many forms, able to be compacted into small sizes, or expanded to their true form: a mass of glowing energy with vaguely distinguishable head, eyes, and arms. When not covered in their magical wrappings, they are described as beings of pure energy; a mass of irregular power. They use enchanted wrappings to keep their energy forms bound within their humanoid shapes.
+
+                Ethereals are immortal. They do not need to eat or drink, although the fact that their vendors sell specialty bread and drinks not found on vendors of other races may indicate that they are still able to. The Ethereal Soul-Trader sells an Ethereal Liqueur that can have an odd effect on 'fleshy imbibers' suggesting that ethereals drink it themselves with no ill effects. Alternatively, ethereals may not eat at all and sell food only for the sake of the more corporeal beings with whom they trade and interact. Wind Trader Lathrai notably says that World's End Tavern has nothing to offer for his kind.
+
+                Ethereals apparently do not require sleep. Their wrappings can ripple into a crude approximation of a smile. They see the world differently from other races, thus drinking their essence can open one's mind like theirs, although it may also cause irreversible brain damage. If their essence is diluted, it allow the drinker to detect lesser invisibility for a moment without "probably" causing brain damage.
+
+                Ethereum ethereals glow with red or shadowy energies rather than blue.
+            ]=],
+        },
+        {
+            title = "Void ethereal",
+            text = [=[
+                Void ethereals are ethereals infused with the power of the Void. Their energies are dark purple or red. They also hear maddening whispers that sway them to do the will of the Void.
+            ]=],
+        },
+        {
+            title = "Nexus-stalkers",
+            text = [=[
+                Nexus-stalkers are a partially void-based form of ethereal created by the Ethereum faction and are considered by the Protectorate to be aberrations. Though the Ethereum was initially dedicated to hunting down and taking revenge on Dimensius, their goal later changed to "becoming void." To that end, they constructed a proto-accelerator which was used to manipulate the abundance of Void energy at Manaforge Ultris, bonding it with their own energy to transform into nexus-stalkers. The Protectorate eventually put an end to the operation and killed Nexus-King Salhadaar.
+
+                The physiology of a nexus-stalker is similar to that of a typical ethereal, albeit with hybrid bodies composed in part of Void energy. As such, they appear translucent and perpetually emanate a shadowy, purple miasma. Those that have been encountered have had the ability to drain their enemies' power.
+
+                A number of nexus-stalkers still existed at the time of the Burning Legion's third invasion of Azeroth as part of the Ethereum's efforts in Coldarra.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                On their homeworld of K'aresh, the K'areshi were led by a Council of Oracles (today known as the Ethereum), serving as the ruling class of their society. They were the leaders of K'aresh's city-states, such as Bilaal of Tazavesh and Ky'veza of Ma'nussa, with High Priest Salhadaar as their leader. Later known as Nexus-Princes and Nexus-Princesses, most of them eventually left to form "companies" with different goals, as Salhadaar and his followers grew dark and twisted with vengeance against Dimensius.
+
+                The ethereals are known to be collectors and traders of arcane items and artifacts. They were also described as liars and scoundrels who would stop at nothing to pursue their mysterious aims. They are known to drive a hard bargain. Wind Trader is a title given to certain ethereal merchants who deal in exotic goods from other worlds. According to Wind Trader Marid, there are only 3 kinds of people: competitors who are to be crushed ruthlessly, customers indulged, and employees strictly supervised. On the other hand, the Consortium merchants are well known for taking good care of their friends, who receive gems as payment for their services each month, and whose quality depend on how loyal they've been to the cartel.
+
+                They refer to mortal beings as "fleshlings". Certain ethereals deal specifically with flesh and beings of flesh, and are known as flesh handlers.
+
+                Ethereal Soul-Traders will travel with those who can free the essences they need from unruly hosts.
+
+                "Thank K'aresh!" is sometimes used by ethereals as an interjection to express gratitude or relief.
+            ]=],
+        },
+        {
+            title = "Technology",
+            text = [=[
+                Technomancy (or techno-sorcery) appears to be a school of magic performed by the ethereals. They use it to provide the services of transmogrification, item upgrading, benthic upgrading and reforging. According to Thaumaturge Rafir, it has the ability to modify an item's arcane essence in ways previously unimaginable. They can also house items in a pocket dimension.
+
+                Transmorphers are ethereals able to reshape flesh; though one will not be able to be changed in this manner for a time afterwards, and their mind may never be the same.
+
+                The eco-domes are domes of arcane energy that, much like a greenhouse, provide an environment in which lush plants and animals can survive. Wherever the Consortium establishes a presence, they bring their eco-domes, the fields allowing them to work in a controlled and life-sustaining atmosphere, since they often find themselves in hostile environments. In Outland, the eco-domes contain the last of Netherstorm's greenery.
+            ]=],
+        },
+        {
+            title = "Religion",
+            text = [=[
+                The ancient K'areshi worshiped K'aresh, the worldsoul of their planet, as a god with different distinct facets. The Council of Oracles led by Soul-Scribe would commune with K'aresh.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Fall of K'aresh",
+            -- Mentioned: Outcast Hizfran, K'aresh, K'areshi, High Priest Salhadaar, city-states, Tazavesh
+            -- zones = { "" },
+            text = [=[
+                Many thousands of years ago (perhaps a hundred thousand or more),K'aresh was an arid planet, home to a thriving ecosystem and several sentient species. The race that would become the ethereals, known then as the K'areshi, were led by High Priest Salhadaar. Their society was composed of a variety of city-states, such as Tazavesh which was ruled by Bilaal, while there were also tribes of nomads wandering throughout the desert world. The K'areshi put extreme sacred importance on oaths, and it was seen as blasphemy to do something that would interfere with or distract from the role you had taken an oath to uphold.
+
+                How Dimensius found K'aresh is still hotly debated among the surviving ethereals, but the effects of his coming were unmistakable: he opened countless gateways into the Void around the planet, bathing K'aresh in dark energies. The K'areshi hastily attempted to construct magical barriers around their cities, powered by the Reshii Ribbons which could convert all forms of energy, including the Void, into arcane. Although the dark energies were blocked, the prolonged exposure of arcane energy from the shields tore away the K'areshi's corporeal shells and infused their souls with enough energy to transform them into energy beings. This altered state, referred to as the Wasting, proved to be a blessing in disguise, however, as their enhanced minds and magical abilities allowed the ethereals to fight Dimensius and his limited forces to a standstill. Over the years, however, Dimensius eventually grew powerful enough to summon Void armies, forcing the K'areshi to flee into the Twisting Nether and Shadowlands, becoming ethereals and brokers.
+
+                While many, including most of the ethereals and brokers, believe that K'aresh was destroyed by Dimensius, he did not actually succeed. Seeing that their home was going to be lost either way, the K'areshi Locus-Walker and Nari, along with Dimensius's own harbinger Xal'atath, made the decision to destroy the planet in order to kill Dimensius, preventing him from devouring K'aresh's worldsoul. It was the only way for the K'areshi to survive. Fragments of Dimensius were scattered across the Great Dark Beyond, and the ethereals and brokers would believe that their planet's destruction was his fault. Nonetheless, some ethereals still continued to live on the shattered remains of the planet, becoming known as Wastelanders. They were led by Soul-Scribe and sworn to Salhadaar.
+
+                A thousand years ago, the Ethereum, which held the ruling council of Nexus-Princes, began a campaign of revenge against Dimensius, but eventually they started becoming dark and twisted in their obsession with vengeance. This caused many of the Nexus-Princes to leave the council and form their own organizations with their own goals. Undeterred, the Ethereum continued in the search for vengeance against Dimensius, destroying anyone in their way. Secretly, Nexus-King Salhadaar, who had given an oath to the All-Devouring, radicalized those within the Ethereum into seeking out the fragments of the All-Devouring, for later conscription. Those radicalized Ethereum members eventually became members of the Shadowguard as servants of the void lord.
+
+                The Protectorate was eventually formed by a Nexus-Prince to stop the Ethereum in their destructive path. The Consortium is another offshoot group, one made of smugglers, traders, and thieves, that aids the Protectorate in their endeavors. They are also known to do business in the Hara'samid Sector, on Heraazi, Sodaraami, and the Xarodi Sector somewhere in the Great Dark Beyond and/or the Twisting Nether.
+            ]=],
+        },
+        {
+            title = "Shadow Wing",
+            -- Mentioned: invasion of Outland, ADP, death knight, Ragnok Bloodreaver, Kadavan, nether dragon
+            -- zones = { "" },
+            text = [=[
+                At the beginning of the invasion of Outland in 26 ADP, the death knight Ragnok Bloodreaver hired an ethereal named Kadavan to develop a device with collars to enslave nether dragons in order to bolster his forces. During Ragnok's attempt to seize the Dark Portal, the blue dragon Tyrygosa captured Kadavan who eagerly agreed to cooperate in exchange for his own life. However, the device was eventually destroyed during the conflict and caused the collars to rapidly siphon away the nether dragons' energy, which would have killed them unless they found a suitable source of power to sustain them until the collars burned out. When Tyrygosa opened a portal to the Nexus in Coldarra, Kadavan, still held fast in her claws, went helplessly along. Now stranded on Azeroth, he journeyed out to find new customers.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Nexus-King Salhadaar, Netherstorm, Outland, Twisting Nether, Burning Crusade, Karazhan
+            -- zones = { "" },
+            text = [=[
+                Drawn to Outland, many ethereals were seeking to track down its treasures and steal them back into the Twisting Nether. They had no care at all for the Burning Crusade, and would even play both sides of the conflict against each other if doing so would have served to further their own goals. A group of hostile ethereals also made their way into Karazhan to discover its secrets.
+
+                In Shattrath City, Jenai Starwhisper and a network of spies kept an eye on the ethereals in the city. They eventually learned that the ethereals were importing proscribed goods from other dimensions to the Sunfury at Firewing Point, where the blood elves worked on the creation of a mana bomb.
+
+                During the course of the invasion of Outland, it was discovered that the Ethereum sought not only to hunt Dimensius the All-Devouring, but to "become Void" as well. They were manipulating shadow energy at Manaforge Ultris in the Netherstorm to bond their own energy into "nexus-stalkers". The Protectorate believed that the Ethereum had become as great a threat as Dimensius. Among their ranks, the Bash'ir used Ethereum prisons and stasis chambers to capture different creatures in the region. They also smuggled mana cells out of Tempest Keep and transported them to the Sunwell for Kael'thas Sunstrider. Meanwhile, the Razaani led by Nexus-Prince Razaan carried out an operation involving the collection of Mok'nathal and gnome souls in the Blade's Edge Mountains.
+
+                As the leader of the Consortium, Nexus-Prince Haramad tasked adventurers to recover the Spirit's Song, one of the seven shards of the Ata'mal crystal, from the Burning Legion. After they killed the nathrezim Culuthas, the adventurers were confronted by an emissary of Prince Kael'thas, Ambassador Solannas, and his bodyguards. The selflessness of the adventurer's act - bringing the crystal to him at the Stormspire despite the immense power it contained - led Haramad to kill the blood elves and break his neutrality in favor of the Sha'tar, sending the crystal to the naaru A'dal instead.
+
+                In time, the Zaxxis cut their relationship with the Consortium, going into business for themselves by siphoning off business and trade from their parent organization. After he was tasked by Nexus-Prince Haramad to deal with the rogue group, Nether-Stalker Khay'ji infiltrated the Zaxxis and took out their leader, or at least he thought, then escaped to Area 52. He later tasked adventurers to kill Zaxxis agents and recover their insignias, and to eliminate Warp-Raider Nesaad who had survived his first assassination attempt.
+
+                At some point, Nexus-Prince Shaffar was convinced that vast riches resided within the depths of the Mana-Tombs, and spent untold amounts of his own considerable fortune to move his army within the shadows halls of Auchindoun, in order to keep competing ethereals out and uncover the mysteries of the tombs. They were later encountered by adventurers, who were tasked by Artificer Morphalius of the Consortium to reduce their numbers and kill Shaffar on the orders of Nexus-Prince Haramad.
+
+                In Nagrand, the Vir'aani was a band led by the dangerous criminal Gava'xi, who ordered the rogue ethereals to dislodge large fragments from Oshu'gun until they were defeated by the heroes.
+
+                Ultimately, the Ethereum was attacked by both the Alliance and the Horde heroes at the behest of the Protectorate. Not only were all their operations stopped, but their leader, Nexus-King Salhadaar, was killed as well. On the other hand, Dimensius itself arrived in the exploded ruins of Manaforge Ultris in the Netherstorm, where he was defeated by the Protectorate aided by adventurers.
+
+                A group of Ethereum later aided Kael'thas and the Burning Legion in the Magisters' Terrace, likely led by Yazzai who served Priestess Delrissa as a loyal acolyte.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Nexus War, Ethereum, Dragon Aspect, Malygos, blue dragonflight, Moonrest Gardens
+            -- zones = { "" },
+            text = [=[
+                By the time of the Nexus War in 27 ADP, the Ethereum appeared to have started negotiations with the Dragon Aspect Malygos and the blue dragonflight. In the Moonrest Gardens of Dragonblight, their ambassador Wind Trader Mu'fah was seen waiting for an audience with the blue dragonspawn Goramosh and seemed to have been there for a while, since he was threatening to call off the negotiations. Despite Archmage Modera's orders to assassinate both representatives, in order to prevent an agreement between both sides, the ethereals still used this connection a few years later in a second attempt to "become void".
+
+                When the blue dragonflight attacked Dalaran, the arcane weapons dealer Xevozz was freed from his cell in the Violet Hold. He attempted to escape and get back to servicing the Burning Legion, only for him to be defeated by heroes.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Shrine of Seven Stars, Cataclysm, Twisting Nether, Alliance, Horde, adventurer
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm in 28 ADP, groups of entrepreneurial ethereals emerged from the Twisting Nether to offer new technologies and services, which would allow the Alliance and Horde adventurers to customize and store their equipment. Ethereal warpweavers, vaultkeepers, and thaumaturges first set up shop in Stormwind City and Orgrimmar, giving access to Transmogrification, Void Storage, and Reforging, for nominal fees. In the following years, they established themselves in all capitals of Azeroth, even following the adventurers to alternate Draenor and in the Shadowlands.
+
+                For unknown reasons, K'areshi Traders were also found coming out of portals at Mazthoril in Winterspring.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Alliance-Horde war, Nexus-Prince Haramad, Consortium, Black Market Auction House, Pandaria
+            -- zones = { "" },
+            text = [=[
+                By the time of the Alliance-Horde war in 30 ADP, Nexus-Prince Haramad had expanded the Consortium's business to the Black Market Auction House in Pandaria.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Nexus War, Malygos, Ethereum, blue dragonflight, Nexus
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion in 32 ADP, it was revealed that in exchange for their aid in the Nexus War, Malygos had promised the Ethereum access to the blue dragonflight's treasures within the Nexus. As the Ethereum sought to become an unstoppable force—to become void, they were using the surge needles in Coldarra to bore into the Twisting Nether and call up void energies. After their leader, Nexus-Prince Bilaal, transformed into a void revenant and was defeated by arcane mages and discipline priests in search of Aluneth and Light's Wrath, the blue dragon Azuregos decided to remain in the Nexus so it would not fall into the wrong hands again.
+
+                During the Argus Campaign, ethereals called the Shadowguard, led by Viceroy Nezhar, could be found in Eredath on Argus. They are of a certain subset of the race that have tragically succumbed to the call of the Void. Drawn by the shadow energies of the naaru L'ura, they called the Void to Eredath but were eventually stopped before they could cause all of Argus to fall to darkness. In the meantime, Locus-Walker had hoped to find more ethereals among the Shadowguard who possessed the necessary strength of mind to resist the Void, and was disappointed to find such an utter lack of resistance.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Netherguard, Nether-Prince Durzaan, Magister Umbric, Telogrus Rift, Alleria Windrunner
+            -- zones = { "" },
+            text = [=[
+                Prior to the Fourth War in 33 ADP, the Netherguard, led by Nether-Prince Durzaan, attacked Magister Umbric and his followers on Telogrus Rift, in an attempt to transform them into ethereals. The process was interrupted by Alleria Windrunner, which left them in a state in-between and prompted them to call themselves void elves. Locus-Walker and Shadreen later joined the void elves in Telogrus. Both races seemed to have developed a mutually beneficial connection.
+
+                During the course of the conflict, Consortium arcanists were hired by the Horde and the Alliance to maintain portals to Shattrath City within the Pathfinder's Den of Orgrimmar and the Wizard's Sanctum of Stormwind City.
+
+                In the Brawler's Guild, Shadreen tasked an agent called Xan-Sallish to record everything related to the local adventurers, especially the way they fight and equip themselves.
+
+                The efforts of the heroes in the Vision of Orgrimmar and Vision of Stormwind eventually captured the attention of Zarhaal. The ethereal sought to extract power from the mind of the Old God N'Zoth, exchanging odd crystals for rewards.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: war against the Primalists, Shadowguard, Xal'atath, Ulduar, Dark Descension, Telogrus Rift
+            -- zones = { "" },
+            text = [=[
+                Following the war against the Primalists in 40 ADP, the Shadowguard returned under the leadership of Xal'atath. They attacked both the gates of Ulduar and Telogrus Rift, but were fought off by Alleria Windrunner with the help of the void elves and the adventurers. Locus-Walker aided the void elves in fighting off Xal'atath at Telogrus and informed Alleria that he saw similarities with what was happening on Azeroth now to what had happened on the ethereal homeworld K'aresh before it was destroyed.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: K'aresh, Dalaran, Xal'atath, Zovex, Violet Hold, Isle of Dorn
+            -- zones = { "" },
+            text = [=[
+                After Dalaran was destroyed by Xal'atath in 42 ADP, the ethereal Zovex was among the prisoners of the Violet Hold who escaped on the Isle of Dorn.
+
+                Nexus-Princess Ky'veza established herself as a confidant of Xal'atath's ally, Queen Ansurek of the nerubians. She assigned Abductor Arzda to lead Ansurek's efforts to kidnap and ascend the nerubians from the Burrows. In truth, she was working for an unknown master and planned to eventually betray the Queen. However, she was defeated by the Severed Threads and their allies before she could enact her plan and retreated.
+
+                A group of ethereals seemingly led by Phase-Thief Azir stalked the streets of Undermine searching for the Dark Heart. In time, they launched an assault on the Steamwheedle Laboratories, where they were defeated by Alleria Windrunner and her allies. Nevertheless, the Phase-Thief overheard the location of the Dark Heart within the city and ultimately claimed it from Jastor Gallywix. After Azir departed from the city, Alleria sought to track down the Dark Heart. Alleria and Gallywix both thought that Azir worked for Xal'atath, but in truth the ethereals had their own agenda. Later, Azir was looking over the remains of K'aresh, Dark Heart in hand.
+            ]=],
+        },
+        {
+            title = "Ghosts of K'aresh",
+            -- Mentioned: Wastelanders, Dimensius, Ve'nari, K'aresh, broker, Cartel Om
+            -- zones = { "" },
+            text = [=[
+                At some point, Ve'nari's vision of restoring K'aresh had become a prevailing idea among the brokers, gaining her enough influence to take over Cartel Om and enough fortune to outright purchase Tazavesh as a shipping port. With her newfound societal and financial power, Ve'nari founded the K'aresh Trust, reuniting ethereals and brokers for the first time in millenia through the union of various broker cartels, along with the Consortium and Protectorate, all with the common purpose of revitalizing the remains of their homeworld. Meanwhile, Nexus-Prince Azir took the Dark Heart to Manaforge Omega, a colossal Shadowguard facility in K'aresh, which was designed for the return of Dimensius. With the artifact in place, the process of resurrection began in earnest, and once more the Void lord's voice could be heard across the broken world.
+
+                In the wake of Azir's death, Salhadaar himself appeared and revealed that Dimensius had recreated him in the Void after his death in Netherstorm. He invoked the oath the Wastelanders had made to him, commanding them to obey or die as oath-breakers. Their leader Soul-Scribe obeyed and commanded her forces to turn on their allies, while she departed with the Nexus-King.
+
+                Within Manaforge Omega, the heroes took out the great beast Loom'ithar that created the Shadowguard's wraps and Soulbinder Naazindhri, the ethereal responsible for binding untethered souls to them. Forgeweaver Araz's death later hastened the Void Lord's return, as he gave his own essence as a final surge of power to the Manaforge, completing the resurrection ritual. At the Shadow Docks, the void elves battled the Shadowguard under the command of Salhadaar, who was ultimately defeated by the heroes. The Nexus King's untethered soul was ultimately absorbed by Xal'atath, who saw him as a loyal and tractable servant.
+
+                After the defeat of Dimensius, the Wastelanders ethereals discovered that Eco-Dome Al'dani had been built atop one of the most sacred sites of ancient K'aresh, the former High Temple of K'aresh; still upholding their oath to Salhadaar and furious at the Ravel building atop the High Temple of K'aresh, they launched an assault against the K'aresh Trust. After the heroes defeated them, Ve'nari arrived and revealed the last fragment of K'aresh's worldsoul, leading Soul-Scribe to willingly give her life and the last of her energy to heal it. The K'areshi remained in cursed bodies, and many still followed the Shadowguard into the Void of their own accord, but K'aresh itself would endure and live once more.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Nexus-King Salhadaar, Shadowguard, Xal'atath, Devouring Host, Supremacy, Quel'Danas
+            -- zones = { "" },
+            text = [=[
+                After being captured, Nexus-King Salhadaar and the Shadowguard resisted Xal'atath, refusing to let their people be enslaved once again. In response, the Harbinger revealed the truth of her origins, explaining that she too had once been mortal and had watched her world and people consumed by the Void. Xal'atath promised salvation for all the races of the Void, including the void ethereals, and offered Salhadaar a place at her side leading the Devouring Host. The Nexus-King prostrated himself before her and pledged the service of his ethereals.
+
+                The Shadowguard joined the Devouring Host as they invaded Quel'Danas, intent on claiming the Sunwell. They pillaged the isle for the Sin'dorei's artifacts, but were stopped by the Vanguard of the Light.
+
+                Within the Voidstorm, they captured the naaru T'era and were tasked with making her fall to the Void. Despite Xal'atath's promise, the Shadowguard were placed under the strict oversight of the Domanaar. As Alleria Windrunner closed in on them, Salhadaar voiced his concerns to Xal'atath, but she dismissed his warnings. When Alleria, Lothraxion, Arator Windrunner, and Decimus learned of their plans, they headed Nexus-Point Mid'Ar to free her. They placed manacells to destroy the barrier imprisoning T'era, but were too late, resulting in the naaru falling to the Void. Salhadaar ordered her to destroy the intruders and retreated to the Voidspire to claim her prize from Xal'atath.
+
+                However, Xal'atath betrayed the Nexus-King and deposed him as leader of the Shadowguard. She "rewarded" him by overloading him with Void energy, leaving him to be experimented by the ethereals he once commanded. When the Vanguard of the Light laid siege to the Voidspire, they found Salhadaar in a delirious state and ended the fallen king's reign.
+
+                While some ethereals remained loyal to Xal'atath, others began to desert the Shadowguard and sought refuge with the Singularity.
+            ]=],
+        },
+    },
+})
+-- === END: ethereal ===
+
+-- === ENTRY: eye_of_kilrogg ===
+-- generated: c6d66e592b53
+NS.RegisterSpecies("eye_of_kilrogg", {
+    kind = "species",
+    title = "Eye of Kilrogg",
+    subtitle = "Species",
+    source = "Eye of Kilrogg",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "eye of kilrogg" },
+    facts = {},
+    summary = [=[
+        Eyes of Kilrogg are floating eyeball creatures. They are named after the orc Kilrogg Deadeye, the former chieftain of the Bleeding Hollow clan.
+
+        Different eyes are classified as demons, aberrations or are uncategorized creatures.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Eye of Kilrogg",
+        },
+        {
+            name = "Tehd Shoemaker's Eye of Kilrogg",
+        },
+        {
+            name = "Shadowmoon Eye of Kilrogg",
+        },
+        {
+            name = "Wandering Eye of Kilrogg",
+        },
+        {
+            name = "Arcane Eye",
+        },
+        {
+            name = "Arcane Watcher",
+        },
+        {
+            name = "Azsh'ir Monitor",
+        },
+        {
+            name = "Darkglare Watcher",
+        },
+        {
+            name = "Eye of Ga'trul",
+        },
+        {
+            name = "Eye of Grillok",
+        },
+        {
+            name = "Eye of Gul'dan",
+        },
+        {
+            name = "Eye of Immol'thar",
+        },
+        {
+            name = "Eye of Keletress",
+        },
+        {
+            name = "Eye of Ogzor",
+        },
+        {
+            name = "Eye of the Citadel",
+        },
+        {
+            name = "Eye of the Corruptor",
+        },
+        {
+            name = "Eye of the Depths",
+        },
+        {
+            name = "Eye of the Legion",
+        },
+        {
+            name = "Eye of Xirus",
+        },
+        {
+            name = "Eye of Zamaya",
+        },
+        {
+            name = "Eye Sentry",
+        },
+        {
+            name = "Sightless Eye",
+        },
+        {
+            name = "Witness of Doom}}",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Companion pets",
+            text = [=[
+                The following are floating eye companion pets with the same appearance as Eyes of Kilrogg but are not specifically named as such:
+                - Arcane Eye can be caught from pet battles in Deadwind Pass.
+                - Darkmoon Eye is a rare drop from Darkmoon Pet Supplies.
+                - Eye of Chaos (companion) is a rare drop from Valeera's Corrupted Chest in Horrific Visions.
+                - Eye of Corruption is a rare drop from N'Zoth the Corruptor in Ny'alotha, the Waking City.
+                - Eye of the Legion is a rare loot card from the Trading card game.
+            ]=],
+        },
+    },
+})
+-- === END: eye_of_kilrogg ===
+
+-- === ENTRY: eye_stalk ===
+-- generated: 9b80b7065b55
+NS.RegisterSpecies("eye_stalk", {
+    kind = "species",
+    title = "Eye stalk",
+    subtitle = "Species",
+    source = "Eye stalk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "eye stalk" },
+    facts = {},
+    summary = [=[
+        Eye stalk (or eyestalk) is a general class of creatures that generally appear as a stalk body with a single large eye atop coming out of the ground with some unknown possibly larger segments below. They are part of a larger class of creatures called tentacles.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Common eye stalks",
+            text = [=[
+                - Cyclopean Terror
+                - Darkened Creation - spawned by Cho'gall
+                - Disturbing Echo
+                - Eye Stalk - found in Naxxramas
+                - Fel Eye Stalk - found in Blade's Edge Mountains
+                - Eye of Go'rath - found in Go'rath
+                - Shadow Borer
+            ]=],
+        },
+        {
+            title = "[[C'Thun]]'s eye stalks",
+            text = [=[
+                - Eye Tentacle - spawned by C'Thun
+                - Giant Eye Tentacle - spawned by C'Thun
+            ]=],
+        },
+        {
+            title = "[[Il'gynoth]]'s eye stalks",
+            text = [=[
+                - Deathglare Tentacle
+                - Shriveled Eyestalk
+            ]=],
+        },
+    },
+})
+-- === END: eye_stalk ===

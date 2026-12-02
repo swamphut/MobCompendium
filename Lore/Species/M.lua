@@ -1,0 +1,1003 @@
+-- Species & Faction lore entries (M) for MobCompendium.
+-- Adapted from Warcraft Wiki (https://warcraft.wiki.gg), licensed under CC BY-SA 4.0.
+-- Safe to hand-edit in any text editor; save and type /reload in WoW to see changes.
+local _, NS = ...
+
+-- === ENTRY: mace ===
+-- generated: cacf078581a1
+NS.RegisterSpecies("mace", {
+    kind = "species",
+    title = "Mace",
+    subtitle = "Species",
+    source = "Mace",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mace" },
+    facts = {},
+    summary = [=[
+        A mace is a one-handed or two-handed blunt weapon, usually in the form of a large heavy metal piece (with a varying set of short edges, points, or protrusions) on a short rod.
+
+        A popular sub-type is the hammer which resembles the more practical tool used in some professions.
+
+        One-handed maces are often used by combat rogues because of their high delay and high damage range, and priests, shaman, and druids because many exist that give procs or attribute bonuses beneficial to casters. They can also be used by death knights, paladins, warriors, and monks.
+
+        Two-handed maces can be used by death knights, druids, paladins, shamans, and warriors. According to Warcraft lore, the two-handed warhammer was the favored weapon of the Knights of the Silver Hand, led by Uther the Lightbringer.
+
+        Humans and dwarves once had Mace Specialization, which increased Expertise in that weapon slot by 1% when wielding a mace.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Notable maces",
+            text = [=[
+                - Maul of the Earthborn and Bloodhoof totem, weapons of Baine Bloodhoof
+                - The Doomhammer, the legendary weapon of the orc Warchief Orgrim Doomhammer and his successor Thrall
+                - The Hammer of the Lightbringer, the legendary weapon of Uther the Lightbringer
+                - Gavel of the First Arbiter, mace of Zovaal
+                - Hammer of the High King, hammer of Modimus Anvilmar
+                - Ironfel and Ironfoe, two of the Dark Iron dwarves' most sacred artifacts
+                - Gorefiend's Truncheon is Teron Gorefiend's jeweled truncheon
+                - The Unstoppable Force, available at Exalted reputation with respective Alterac Valley factions
+                - The Black Hand, slag hammer of Warlord Blackhand
+                - Sulfuras, hammer of Ragnaros
+                - Might of Menethil, an epic two-hand mace that dropped from Kel'Thuzad in Naxxramas
+                - Hammer of the Naaru, another epic two-hand mace that drops from High King Maulgar in Gruul's Lair in the Blade's Edge Mountains
+                - Light's Vengeance, the two-handed paladin warhammer of Arthas Menethil
+                - Krolmir, Hammer of Storms, weapon of Thorim, the Titanic watcher of the Temple of Storms
+                - Val'anyr, Hammer of Ancient Kings, a mace created by the titans themselves
+                - Fearbreaker, an ancestral hammer of the Bronzebeard clan
+                - The Silver Hand (artifact), weapon of Tyr and The Infinite Hand weapon of Tyr from alternate timeline
+                - Sharas'dal, Scepter of Tides, a mace created by Queen Azshara
+                - Shockwave Truncheon, mace of Murmur
+                - Mithrios, Bronzebeard's Legacy, mace of Muradin Bronzebeard
+                - The Hammer of Twilight, hammer forged for Cho'gall by enslaved Wildhammer smiths and imbued with power of the Old Gods
+                - Hammer of Khaz'goroth one of the Pillars of Creation
+                - Wrenchcalibur, weapon of Gelbin Mekkatorque
+            ]=],
+        },
+    },
+})
+-- === END: mace ===
+
+-- === ENTRY: makrura ===
+-- generated: 233ef8ac4a24
+NS.RegisterSpecies("makrura", {
+    kind = "species",
+    title = "Makrura",
+    subtitle = "Species",
+    source = "Makrura",
+    aliases = { "lobstrok" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "makrura" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Faction", "Independent, Unshackled, Horde, Coilfang tribe, Various groups" },
+    },
+    summary = [=[
+        The makrura, sometimes known as lobstrok, are a race of aquatic humanoid crustaceans that live in colonies along the shores of Azeroth and in the deeper oceans.
+
+        Lobstrok (sometimes pluralized as lobstroks), also called bogstroks, are a race of humanoid lobsters native to Draenor (and its alternate Draenor) before its destruction. During the destruction of Draenor many of these creatures were killed, however, fortunate ones that were living near the Zangar Sea managed to survive in what later would be called Zangarmarsh. Lobstrok are well adapted to living underwater, but are usually found on beaches and islands similar to the makrura and murlocs of Azeroth. Lobstrok are ravenous carnivores and a large specimen has the capability to devour prey at least as large as a Broken. The insubordination of the naga's Broken slaves is often punished by the feeding of offenders to these monsters.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Arkkoran",
+            leader = "Lord Arkkoroc",
+            location = "Temple of Arkkoran",
+            zones = { "Temple of Arkkoran" },
+        },
+        {
+            name = "Bittertide",
+            leader = "Unknown",
+            location = "Southern Zuldazar",
+            zones = { "Zuldazar" },
+        },
+        {
+            name = "Brineclaw",
+            leader = "Unknown",
+            location = "Redsilt Wash",
+            zones = { "Redsilt Wash" },
+        },
+        {
+            name = "Brineshell",
+            leader = "Unknown",
+            location = "Whispering Reef",
+            zones = { "Whispering Reef" },
+        },
+        {
+            name = "Clackbrine",
+            leader = "Unknown",
+            location = "Clackbrine Coast",
+            zones = { "Clackbrine Coast" },
+            requireName = true,
+        },
+        {
+            name = "Clacksnap",
+            leader = "Kliklak",
+            location = "Kelp'thar Forest",
+            zones = { "Kelp'thar Forest" },
+        },
+        {
+            name = "Coast Crawl",
+            leader = "Diamond Head",
+            location = "Clackbrine Coast",
+            zones = { "Clackbrine Coast" },
+            requireName = true,
+        },
+        {
+            name = "Drysnap",
+            leader = "Unknown",
+            location = "Sar'theris Strand",
+            zones = { "Sar'theris Strand" },
+        },
+        {
+            name = "Kil'karrok",
+            leader = "Elder Unu",
+            location = "Kal'methir Citadel",
+            zones = { "Kal'methir Citadel" },
+        },
+        {
+            name = "Mak'rana",
+            leader = "Queen Kraklaa",
+            location = "Mak'rana",
+            zones = { "Mak'rana" },
+        },
+        {
+            name = "Makrinni",
+            leader = "Unknown",
+            location = "Coastline of Azshara",
+            zones = { "Azshara" },
+        },
+        {
+            name = "Mistclaw",
+            leader = "Unknown",
+            location = "Cove of Nashal",
+            zones = { "Cove of Nashal" },
+        },
+        {
+            name = "Muckshell",
+            leader = "Lord Angler",
+            location = "Tidefury Cove",
+            zones = { "Tidefury Cove" },
+        },
+        {
+            name = "Murkshallow",
+            leader = "Unknown",
+            location = "Drowned Sacellum",
+            zones = { "Drowned Sacellum" },
+        },
+        {
+            name = "Rockclaw",
+            leader = "Clawspishus",
+            location = "Ravenperch Cove",
+            zones = { "Ravenperch Cove" },
+        },
+        {
+            name = "Rockshell",
+            leader = "Unknown",
+            location = "Shelf of Mazu",
+            zones = { "Shelf of Mazu" },
+        },
+        {
+            name = "Rocksnap",
+            leader = "Unknown",
+            location = "Misty Coast",
+            zones = { "Misty Coast" },
+        },
+        {
+            name = "Slimeshell",
+            leader = "Unknown",
+            location = "Merchant Coast",
+            zones = { "Merchant Coast" },
+        },
+        {
+            name = "Unshackled",
+            leader = "Neri Sharpfin",
+            location = "Newhome",
+            zones = { "Newhome" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Brann Bronzebeard believes that the makrura may be descendants of a lobster Ancient Guardian, though for the moment this is only a theory.
+
+                Makrura are aquatic creatures that superficially resemble enormous crayfish, and uneducated observers have mistakenly dubbed them "lobster men". They sport two strong pincers used solely for combat, as well as six small tentacles close to the head that can be used for finer manipulation. They walk on four small legs that extend out from under a flat, flippered tail. Their carapaces come in many colors, including shades of red, blue, and black. Makrura don't have bones.
+
+                Omnia scholars have suggested that the makrura have some capacity in magic. Some even possess a crude shamanic power, fighting with the force of water itself.
+
+                Recently the makrura have shown increased activity on the shores of Pandaria, which suggests a possible future attack.
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                - Makrura Prawn
+                - Makrura Pooldweller
+                - Makrura Tidecaller
+                - Makrura Deepseer
+                - Makrura Snapper
+                - Makrura Tidal Lord
+            ]=],
+        },
+    },
+})
+-- === END: makrura ===
+
+-- === ENTRY: mana_wyrm ===
+-- generated: b00e395a7c98
+NS.RegisterSpecies("mana_wyrm", {
+    kind = "species",
+    title = "Mana wyrm",
+    subtitle = "Species",
+    source = "Mana wyrm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mana wyrm" },
+    facts = {},
+    summary = [=[
+        Mana wyrms, also known as arcane wyrms, are serpentine, glowing magical beasts that float around feeding off of stray pockets of arcane energy. In Azeroth, they are mainly found in Quel'Thalas, Northrend, Suramar, and the Azure Span. In Outland, they can be found in the Netherstorm, and some can even be found on Argus, having thrived there many millennia ago.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Most mana wyrms are small, harmless creatures, and rarely does the sight of one cause a seasoned adventurer concern. Few wyrms find sufficiently stable sources of arcane power to grow to truly huge sizes. The ones that do are called greatwyrms and have an unmatched appetite for mana. A wyrmling's temperament hinges primarily on how long it's been since it fed on mana. The extremely rare shimmering wyrmling species is prized for its unique coloration and even temperament. The ethereal Dealer Rashaad began breeding mana wyrmlings after learning of their ability to feed on arcane. Their essences can be used by mages to gain mana.
+
+                It is implied that the mana wyrms found on Sunstrider Isle were created by the high elves along with tenders and arcane wraiths. This is reinforced by the fact that the arcane-feeding creatures guarded the Burning Crystals that powered the isle's experimentation before the Scourge invasion of Quel'Thalas drove them errant from the blood elves' magical control.
+
+                When the Sunreaver Onslaught journeyed to the Dawnseeker Promontory on the Isle of Thunder, they brought mana wyrms with them. Though small in size, the wyrms had the ability to cripple the Kirin Tor Offensive casters in combat, and many learned the hard way not to underestimate them.
+
+                The nightborne of Suramar City house mana wyrms at the Twilight Vineyards. The wyrms prey on the insects that prey on the elves' trees, keeping the precious plants whole.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Mana wyrms are tamable by hunters as part of the serpent family.]=],
+        },
+    },
+})
+-- === END: mana_wyrm ===
+
+-- === ENTRY: manari_eredar ===
+-- generated: fb16eb76498b
+NS.RegisterSpecies("manari_eredar", {
+    kind = "species",
+    title = "Man'ari eredar",
+    subtitle = "Species",
+    source = "Man'ari eredar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "man'ari eredar" },
+    facts = {
+        { "Leader", "Arzaal" },
+        { "Faction", "Burning Legion (Shadow Council, Sargerei), Alliance (Penitents), Nethersent, Illidari, Black Harvest, Independent" },
+    },
+    summary = [=[
+        The man'ari eredar ( ) (or simply the man'ari), are eredar that have been turned into demons by the Burning Legion. 13,000 years ago, the Dark Titan Sargeras shattered the tranquility of Argus by offering the eredar immeasurable knowledge and power. He then bathed the eredar in his fel might and corrupted them into his service.
+
+        The man'ari eredar acted as some of the most powerful weapons in the Legion's arsenal. Skilled sorcerers in both fel and shadow magics, they were often found in command of contingents of demon forces. When facing the eredar of great power, large armies are useless for the most part. Their corruptive powers over mortal souls are such that only the strongest-willed can even stand face to face with them. Cunning and powerful, they became the most stalwart enemies of the draenei, a faction of uncorrupted eredar who fled Argus to escape the corruption of their brethren.
+
+        Following the third invasion of the Burning Legion, which led to the imprisonment of Sargeras and ended the Burning Crusade, a group of man'ari eredar led by Arzaal, named the Penitents, wished redemption for their past sins. After they met Prophet Velen and proved themselves by securing the :Brilliant Star, they were ultimately allowed to join the draenei and thus the Alliance. Man'ari eredar are now accessible as a playable option in the form of a skintone for the draenei race upon the first completion of the Seeing Red (achievement) achievement.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                Eredar society ceased to exist after Sargeras' corruption, and while the draenei still carry on many parts of eredar culture, the man'ari eredar were incorporated into the ranks of the Burning Legion and thus are more a military force than a people nowadays. High-ranking man'ari often take on the title of lord/lady. The most powerful man'ari wear :Twisted Runebindings to amplify their abilities.
+
+                Like the old eredar, some man'ari still believe in the value of phrenology - the measurement of skulls in order to divine mental aptitude. Believing that an eredar's mental faculties, such as willpower, memory, and perception, could be attributed to the shape and size of various protuberances on that individual's skull, it was theorized that skulls of proficient spellcasters could channel magical energies even after death.
+
+                Eredun was once the language of the eredar; however, after their corruption, the man'ari eredar declared that it would become the Burning Legion's common language, knowing that other sentient beings would inevitably join the ranks of the demons.
+            ]=],
+        },
+        {
+            title = "Name",
+            text = [=[
+                "Man'ari" is an Eredun term that translates to "unnatural beings". It was originally described as a word with no specific translation, used to describe something considered "horrifically wrong, something twisted and unnatural and defiled". "Man'ari" is most often used by the draenei to describe the eredar followers of Kil'jaeden and Archimonde, as the draenei believe that these demonic minions are no longer recognizable as true eredar, but it could reasonably be used to describe any species that Sargeras has twisted from their natural state to a demonic one (such as a satyr).
+
+                Demonic eredar also appear to refer to themselves as "man'ari", and usage of it as a species name to refer to the eredar of the Burning Legion can be considered grammatically correct as Kil'jaeden appropriated the term for his own use, though the man'ari mostly refer to themselves simply as "eredar".
+            ]=],
+        },
+        {
+            title = "Biology",
+            text = [=[
+                The man'ari eredar are bipedal ungulates, physically similar to their original shape, with a few minor differences (the original eredar shape has been preserved in the draenei). The most obvious difference is their skin color; though several man'ari eredar, such as Archimonde and Lady Sacrolash, retain a blue-gray skin color, most have blood-red skin but can also be brown, orange, and green. Their eyes glow fel-green; much like draenei, the glow in an eredar's eyes will fade away when they die. Many male man'ari lack cranial hair, and man'ari females have longer tails than their draenei counterparts. Eredar hands are clawed.
+
+                Any draenei that allows themselves to become corrupted can become a man'ari eredar, transforming from humanoid to demon. Two recent examples are Levixus, an eredar who was born as a draenei, and Exarch Othaar, who became a man'ari and took the name Socrethar when he swore himself to the Burning Legion. The poison of the deathweb spiders in Talador was shown to be able to transform a draenei into a man'ari.
+
+                Most significantly, many man'ari eredar tend to be larger than draenei, though few could match Archimonde's preferred height (he has been shown to be capable of changing his size at will). Kil'jaeden notably shows a greater amount of physical variation, having sprouted both horns and wings in his most recent incarnation in addition to the more regular man'ari mutations, though these additional appendages could be a result of his shape-altering abilities rather than the influence of fel magic.
+
+                While some demons slake their lust with coupling, just like mortals, the man'ari eredar prefer to do so with violence instead.
+
+                There exists a special kind of eredar, a select few, such as Eradication, trained by Kil'jaeden himself as covert assassins, that are capable of traversing the Twisting Nether unseen, something considered impossible for other demons, and disguising themselves at a whim. They have blackened, dead eyes that emit smoke, and they erode to dust when killed.
+
+                Sub-species
+                Some man'ari eredar go through further transformations, becoming even more demonic:
+                - Wrathguard — Mutated man'ari that serve as elite frontline troops for the Burning Legion.
+                - Demonic tyrant — Man'ari eredar who undergo a transformation that turns them into hulking brutes.
+                - Doommaiden — Powerful winged female man'ari eredar.
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                Born of the eredar race, warlocks are absolutely corrupt and unimaginably powerful. Their chaos magics have burnt out whole worlds and annihilated countless species over the aeons. Kil'jaeden taught the orcs the secrets of warlock magics, but the orcs could never master the powers of entropy and destruction as well as the wicked eredar. Under Archimonde's command, the warlocks serve as the Legion's tacticians and strategists.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Novel Lore",
+            -- Mentioned: Velen, Archimonde, Sargeras, Bringer of the Light, Argus, Burning Legion
+            -- zones = { "" },
+            text = [=[
+                Thirteen thousand years ago, the dark titan Sargeras came to Argus seeking to have the eredar join his Burning Legion. The eredar were highly advanced, a race far more intelligent than any other Sargeras had encountered. They hungered for knowledge above all else. By attaining it, they believed they could shape the universe into a better and more benevolent place. Sargeras communed with them under the guise of a radiant and elegant being, promising their three leaders, Archimonde, Kil'jaeden, and Velen, knowledge and unimaginable power. He showed them worlds beyond count over which they might hold dominion, primitive places that the eredar could transform into sanctuaries of peace and intellectual thought. Sargeras vowed to share with the eredar not only the most obscure secrets of existence but also the final answer to what he believed was the fundamental flaw in creation. In return, the denizens of Argus would devote themselves to Sargeras's grand work and help him remedy that flaw.
+
+                The offer awed both Archimonde and Kil'jaeden, who were honored to be part of this grand undertaking. Velen, however, was not convinced. He sensed something strange about the seemingly beautiful and all-knowing creature who had appeared to them. A troubling vision soon came to Velen, who saw the eredar transformed into unspeakable demons. But despite Velen's misgivings, Archimonde and Kil'jaeden agreed to join Sargeras' Legion. Kil'jaeden was one of the eredar race's most beloved leaders. When he joined the demonic Burning Legion, a good deal of eredar blindly followed his path.
+
+                Velen despaired at the fate of his people. In this moment of desperation, the same beings who had granted him his vision of the eredar's downfall reached out to him. One of the naaru, K'ure, contacted the eredar leader and offered to shepherd him and his closest allies to safety. Filled with renewed hope, Velen sought out other eredar whom he believed he could trust. Velen specifically asked Talgath, an old friend and member of the Council to the Triumvirate, to bring his wife and son to the highest mountain of the land. Unfortunately, Talgath was himself seduced by Sargeras' promises and betrayed Velen and his cohorts to Kil'jaeden. As Sargeras arrived on Argus to corrupt the unsuspecting eredar, Velen and his followers made their daring escape. They gathered aboard a massive naaru dimensional fortress known as the Genedar and fled their homeworld forever. From that day forward, Velen and his followers would be known as the draenei, or "exiled ones."
+
+                On Argus, Sargeras bent the other eredar to his unholy will. Fanatical fel whisperings surged through the minds of the world's inhabitants, drowning out their ability to reason. Sargeras also infused the eredar with fel energies, twisting their forms to resemble hideous demons. The draenei would call their demonic brethren "man'ari" from that point on, meaning "unnatural beings" in their tongue. Sargeras found quick use for his new fel-corrupted converts. The eredar settled in as commanders within the Burning Legion. Kil'jaeden and Archimonde would stand as the most gifted and powerful among them. The eredar primary language, Eredun, would become the Legion's common language. Argus became a demon world and the stronghold of the Legion.
+
+                Under the eredars' leadership, the ranks of the Burning Legion swelled with new demonic races, gathered from the Twisting Nether and the worlds of the Great Dark Beyond. Pleased with his burgeoning forces, Sargeras launched the demons into the Great Dark, renewing his Burning Crusade against creation. In the ages to come, the Legion would scour countless worlds and civilizations from existence.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Malorne, War of the Ancients, Well of Eternity, Highborne, Queen Azshara, The Sundering
+            -- zones = { "" },
+            text = [=[
+                Ten thousand years ago, many man'ari eredar participated in the War of the Ancients. The reckless experimentation on the Well of Eternity by the Highborne attracted the attention of the Burning Legion. Discovering Azeroth's location, Sargeras mobilized his demonic legions and sought a way to reach the world. As he had done with the eredar on Argus, Sargeras reached out to the Highborne and capitalized on their hubris. He promised them immense power in exchange for summoning his agents to Azeroth. Enthralled, Queen Azshara and the Highborne used the Well's energies to bring the Legion's minions into their world, unleashing a wave of destruction.
+
+                Archimonde himself was eventually summoned into the world. Under his direction, the Burning Legion's portal to Azeroth grew increasingly powerful, allowing more demonic reinforcements to flood through. He then personally led the charge against the defenders of Azeroth. One of Archimonde's most significant acts in the war was his battle against Malorne, the great demigod stag and father of Cenarius. In a brutal confrontation, Archimonde utilized his immense magical prowess to grow in size and power, ultimately overpowering and killing Malorne.
+
+                During this conflict, Sargeras sought to break the will of the people of Azeroth with Ulthalesh, a weapon of unfathomable strength, which he gave to Sataiel, the first necrolyte. Sargeras commanded her to reap the souls of Azeroth's rebellious denizens, starting with the area that would later be known as Deadwind Pass. Countless trolls were methodically slain, their spirits consumed by Ulthalesh, fueling its power to murder more. Sataiel also turned the blade on the land itself, draining it of life. The explosive force from the ritual carved a massive crater into the ground, and it roiled with unnatural energies, forming a magical nexus. Being notoriously ambitious and fearless to the point of arrogance, Sataiel decided to keep the magical nexus for herself, and she cast potent wards to hide it from the outside world. Then she cut off all contact with the Legion, biding her time until she and Ulthalesh had the strength to challenge Sargeras himself.
+
+                Despite the initial success of the Legion under Archimonde's command, the resistance, bolstered by the efforts of the night elves, their allies, and the intervention of powerful beings like the dragon Aspects, managed to slow their advance. Eventually, a desperate assault against Zin-Azshari itself was executed, which culminated with the destruction of the Well of Eternity and the Legion portal it was sustaining, sucking Archimonde and the demonic invaders back into the Nether.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: cosmos, warlock, Fanlin'Deskor, Prophet's Lesson, Shar'gel, priest
+            -- zones = { "" },
+            text = [=[
+                Velen's rejection of Sargeras's grand vision and his subsequent escape had enraged Kil'jaeden. Even though the draenei had vanished without a trace, the Deceiver vowed never to stop hunting them, bent on vengeance for what he saw as Velen's betrayal. The Legion hounded Velen and the draenei across dozens of worlds for thousands of years. Every time it seemed that the draenei had found a new home, the Burning Legion would fall upon them. The indigenous races of these worlds were oftentimes mutated by the eredar's malevolent warlock powers and turned into demons, marking these twisted beings as man'ari themselves. One such world was Fanlin'Deskor, whose surface was ripped apart by the Legion, after which nothing was left behind.
+
+                Another was Shar'gel, where the draenei were only able to escape through the heroic sacrifice of the priestess Askara, the wielder of :T'uure, Beacon of the Naaru, and seventy other draenei who were able to distract the Legion and buy the rest of their kin enough time to escape from Shar'gel. After the battle, T'uure fell into the Burning Legion's hands. Kil'jaeden bestowed the staff to Lady Calindris, a man'ari priestess with an intimate knowledge of T'uure and the holy magics of the draenei.
+
+                Twelve years BDP, Talgath, who had been personally tasked by Kil'jaeden to track down the draenei, discovered them on the world known as Draenor, where they had settled after crash-landing their dimensional ship on the planet a couple hundred years prior. When the Genedar crashed on Draenor, the impact sent waves of holy energy surging through the Twisting Nether. Talgath sensed this influx of power and investigated the strange phenomenon. For more than a century, Talgath tracked the contrails of holy power until he reached Draenor. Talgath relayed information about the draenei and their way of life to Ki'jaeden, along with details of the orcs and the world's other indigenous races.
+
+                Kil'jaeden initially desired to immediately annihilate the draenei, but he refrained from doing so. Under the direct orders of Sargeras, he and the other commanders of the Burning Legion were tasked with discovering new races to join their forces. Kil'jaeden saw potential in the orcs for this purpose. Consequently, he instructed Talgath to continue monitoring Draenor and its inhabitants. Kil'jaeden needed to gather more information about the orcs and their customs before making any further decisions.
+
+                Kil'jaeden learned that the orcs are a resilient and manipulable race, ideal for vengeance against the draenei and future use in the Legion. He recruited Gul'dan, an exiled orc, promising power in exchange for corrupting the orcs. Gul'dan mastered fel magic and created chaos among the orcs, leading to their desperation and uniting them under false pretenses against the draenei. Kil'jaeden's manipulations led to the formation of the Horde, with Gul'dan influencing the orc leader Ner'zhul and later appointing Blackhand as the Horde's leader. Kil'jaeden facilitated the orcs' corruption by having them drink Mannoroth's demon blood, binding them to the Legion.
+
+                The orcs waged a genocidal war against the draenei, destroying their cities and forcing Velen and survivors into hiding. Sargeras, pleased with the results, saw the orcs as a force to weaken Azeroth's defenses for a future Legion invasion, leading to the opening of the Dark Portal and the start of the First War.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: First War, Balaadur, Council of Tirisfal, Twisting Nether, Arrexis, Medivh
+            -- zones = { "" },
+            text = [=[
+                In the years before the First War, the man'ari Balaadur and his minions attacked mages loyal to the Council of Tirisfal. He created rifts in reality, forcing powerful conjurers and archmages into the Twisting Nether, where he killed them and took their weapons as trophies. As orcs rampaged through Stormwind, the mage Arrexis, following advice from Medivh who had been possessed by Sargeras, conducted a ritual at Karazhan meant to protect against demonic incursions. Instead, it opened a path to the Twisting Nether, leading to Balaadur's minions slaughtering Arrexis and his apprentices. Balaadur took Arrexis' staff, :Ebonchill, as a trophy.
+
+                Following Orgrim Doomhammer's takeover of the Horde and resulting in its victory in the First War, Kil'jaeden reestablished contact with Gul'dan, telling the warlock to support Doomhammer. However, Gul'dan abandoned the Horde at a crucial moment, having grown disillusioned with Kil'jaeden's promises, by going after the power within the Tomb of Sargeras instead. This led to the defeat of the Horde by the Alliance during the Second War, thus dooming what would have also been a momentous victory for the Burning Legion.
+
+                Meanwhile, Talgath also made his way to Azeroth. There, he stumbled upon an effective method of corruption: targeting the selfish, greedy, and ruthless to compete for power. This tactic proved effective with Azeroth's pirates. Talgath created a pair of nimble cutlasses to corrupt them to the Burning Legion's cause. The Dreadblades would eventually end up in the hands of Admiral Eliza Goreblade who, under Talgath's direction, terrorized the South Seas for many years.
+
+                After the Horde's defeat in the Second War, Kil'jaeden sought to avoid past mistakes by finding a powerful and loyal spirit to lead a puppet army. He chose Ner'zhul, who was captured and tortured, agreeing to serve Kil'jaeden in exchange for release. Transformed into the Lich King, Ner'zhul was bound to armor and a runeblade, tasked with creating a necromantic plague to weaken Azeroth's defenses for a Legion invasion. Kil'jaeden sent the Lich King to Icecrown Glacier in Northrend and assigned dreadlords to oversee him. While appearing loyal, the Lich King manipulated the dreadlords, hiding his true power and intentions, and planning his eventual revenge against Kil'jaeden.
+
+                The Lich King proved to be an effective agent for Kil'jaeden, enveloping Northrend and Lordaeron in death and chaos and eventually opening the way for a new demonic invasion on Azeroth. However, though Kil'jaeden had laid the foundations for the Legion's second incursion to Azeroth, it was Archimonde, being the more seasoned battle commander, who would lead it. After being summoned on Azeroth near Dalaran, Archimonde immediately targeted the city and cast a spell, reducing it to rubble, fearing the magi would hinder the Legion's plans. He then transferred control of the Scourge to the dreadlords, believing the Lich King had fulfilled his purpose by creating an undead army for the Legion. He also ordered his forces assembled in Lordaeron to annihilate the remaining Alliance forces, ensuring no resistance would follow the Legion to Kalimdor. Archimonde sent Mannoroth and Tichondrius ahead to Kalimdor to prepare the way for the Legion's invasion.
+
+                The invasion of Kalimdor began after the death of Cenarius, which was caused by Mannoroth's machinations. Archimonde left some demons and undead in the Eastern Kingdoms to maintain control while launching the rest of his forces into Ashenvale. Despite some resistance, the demon army made swift progress. However, Archimonde, who was a seasoned war leader, sought every advantage. He ordered Tichondrius, who possessed the Skull of Gul'dan, to corrupt the forests and clear a path to the second Well of Eternity. This led to the creation of Felwood.
+
+                As the Legion advanced up Mount Hyjal toward the second Well of Eternity, thousands of night elf Sentinels and druids, along with forest spirits, gathered to defend it, joined by Horde and Alliance forces. Despite their numbers, the defenders were fragmented and mistrustful. Sensing victory, Archimonde was unaware of Medivh's presence and plans. Medivh united the Thrall, Jaina Proudmoore, Tyrande Whisperwind, and Malfurion Stormrage, convincing them to set aside their differences. Malfurion proposed a drastic plan to ignite the powerful enchantments within the World Tree Nordrassil, causing an explosion that would destroy Archimonde and the Legion but also strip the night elves of their immortality. As the defenders fought to buy time, many perished. When Archimonde reached Nordrassil, the druids had completed their work. Wisps emerged and channeled their energies into the World Tree, creating a shockwave that destroyed Archimonde and most of his forces, ending the Legion's hopes of seizing the second Well of Eternity.
+
+                Despite their defeat, Kil'jaeden believed the Burning Legion could still succeed using the Lich King, the remaining dreadlords, and the Scourge. However, the Lich King, growing independent, rallied Arthas Menethil, Kel'Thuzad, and the Scourge in Lordaeron, forcing the dreadlords to flee. Kil'jaeden realized the Lich King was a significant threat and sought a new weapon: Illidan Stormrage. After consuming the Skull of Gul'dan, Illidan gained immense power and caught Kil'jaeden's attention. Kil'jaeden offered him anything to destroy the Lich King, unaware of Illidan's true goal to destroy the Legion. Illidan pretended to ally with Kil'jaeden, seeing it as a chance to learn more about the Legion and eliminate the Lich King, a Legion-created weapon.
+
+                Illidan failed to destroy the Lich King, however, and, fearing Kil'jaeden's wrath, sought refuge in Outland. There, he overthrew Magtheridon with his allies' help. Kil'jaeden, learning of Illidan's actions, appeared before him and demanded he return to Azeroth to kill the Lich King, threatening to destroy him if he disobeyed. Illidan obeyed but, despite his best efforts, failed again, stopped by Arthas Menethil. He retreated to Outland again, drawing Kil'jaeden's ire, who eventually launched an attack on Outland to punish Illidan.
+
+                In Outland, Illidan built a formidable army and found ways to attack Legion-controlled worlds. Kil'jaeden realized Illidan aimed to destroy the Legion, possibly even striking Argus. To counter Illidan, Kil'jaeden sent an army led by Highlord Kruul. However, Illidan had closed many portals, delaying the Legion's advance. Fearing Illidan's potential attacks, Kil'jaeden devised a new strategy. He planned to manipulate the Horde and the Alliance into attacking Illidan, using their fear of his demon-fueled army. This would distract them and leave Azeroth vulnerable to a Legion invasion on a second front.
+
+                Kil'jaeden decided to lead this attack himself, recognizing that previous failures required his direct involvement. Instead of targeting the heavily guarded Well of Eternity, Kil'jaeden saw an opportunity with the Sunwell, which Kael'thas Sunstrider, an ally of Illidan who had helped him defeat Magtheridon and the leader of the blood elves, had destroyed but which could be restored. Kil'jaeden learned of Anveena Teague, an avatar containing the Sunwell's energy, through his spies in Quel'Thalas. Kael'thas Sunstrider was crucial to Kil'jaeden's plan. Kil'jaeden eventually managed to sway Kael'thas to his side and planned to use him to transform the Sunwell into a gateway for the Legion's invasion.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Karazhan, Khadgar (quest), Prince Malchezaar, Twisting Nether, A Demonic Presence, Exodar
+            -- zones = { "" },
+            text = [=[
+                At some point after the death of Medivh, the tower of Karazhan sealed itself. Before the closing, demonic agents of the Burning Legion, led by Prince Malchezaar, managed to enter into Karazhan, as the tower is a portal into the Twisting Nether.
+
+                When Velen and his followers decided to commandeer the Exodar and seek allies in Azeroth, Kil'jaeden, aware of their plan, chose not to intervene; despite his desire to exterminate the draenei, he believed that them reaching Azeroth would incite its inhabitants to fight Illidan and inadvertently aid the Legion. While the draenei managed to take control of the vessel and take off for Azeroth, a man'ari eredar named Sironas, alongside a group of blood elves who had been inside the Exodar when it left the Netherstorm sabotaged the Exodar causing it to crash-land in Azuremyst Isle. After surviving the crash, Sironas rounded up the blood elven survivors of the wreck and retreated to what became Bloodmyst Isle. From there, they began causing major problems for the budding outpost of Blood Watch.
+
+                In year 26 ADP, Kil'jaeden ordered the demon forces in Outland and what demons remained in Azeroth from the Third War to gather on their respective sides of the Dark Portal. Kil'jaeden guided them in a great ritual that led to the opening of the portal for the first time since the Second War. Soon after, the Horde and the Alliance mobilized their armies and launched them into Outland. While at first their focus was on the gathered Burning Legion forces, soon they set their eyes on Illidan and his forces, who had also caused much harm to the inhabitants of Outland.
+
+                Quite a few man'ari eredar were present in Outland throughout this campaign. In Hellfire Peninsula, adventurers faced Arazzius the Cruel, who commanded the Legion ground forces in Hellfire. In Terokkar Forest, Levixus, a draenei turned man'ari, had been binding the tortured souls of Auchindoun to his will. In Nagrand, Reth'hedron the Subduer lorded over Twilight Ridge, while Demos oversaw Forge Camp: Hate. In Blade's Edge Mountains, Baelmon the Hound-Master maintained the ritual that kept the portal in Death's Door functioning, a portal from which Wrath Hounds were being summoned. Another man'ari of note in the area was Terrordar the Tormentor, who used to lead the demon forces at Forge Camp: Terror.
+
+                In Netherstorm, the Burning Legion forces there were led by Socrethar, who was once Exarch Othaar but betrayed the draenei at some unknown point after their arrival in Draenor. A wrathguard named Azarad served as the overseer of Manaforge Ara. Furthermore, inside the Arcatraz, Wrath-Scryer Soccothrates, who held a position of honor among the wrathguards, was being detained. In Shadowmoon Valley, Warbringer Razuun served as the Legion's overseer in Legion Hold. While most man'ari in Outland served as commanders and overseers for the Burning Legion troops, some, such as Illidari Lord Balthas served Illidan instead.
+
+                Eventually, Illidan and his forces fell against the combined efforts of the Alliance and the Horde. Though Kil'jaeden had expected this outcome, he made sure that his minions returned the fallen prince, Kael'thas Sunstrider, to life. While the Horde and the Alliance directed their forces at the Black Temple, Kael'thas was sent to Azeroth, where he infiltrated Silvermoon City, took the dark naaru M'uru, and traveled to the Isle of Quel'Danas, where he planned to use the Sunwell as a gateway for Kil'jaeden to enter the world. Adventurers fought their way through Kael's minions and Burning Legion demons, including many man'ari such as Grand Warlock Alythess and Lady Sacrolash, to reach the Sunwell, just in time to see Kil'jaeden begin pulling himself through. Anveena was held in an arcane barrier, her powers being drained to feed the portal, but later in the battle she sacrificed herself to weaken the Deceiver, who was then successfully banished back into the Nether.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: war against the Lich King, Lord Jaraxxus, Grand Warlock Wilfred Fizzlebang, doomguard, Trial of the Crusader, adventurer
+            -- zones = { "" },
+            text = [=[
+                At the time of the war against the Lich King, Lord Jaraxxus was summoned by Grand Warlock Wilfred Fizzlebang in an attempt to summon a doomguard for the next challenge of the Trial of the Crusader. Jaraxxus killed Fizzlebang for his efforts, and next planned to kill the adventurers and open a portal to let the Burning Legion invade Azeroth once more. However, Archmage Timear of the Kirin Tor had foreseen the event, and the Council of Six had therefore sent adventurers to participate in the trial and kill Jaraxxus, which they also succeeded at doing.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: Garrosh Hellscream, Siege of Orgrimmar, Kairoz, Blood Curse, Iron Horde, Tanaan Jungle
+            -- zones = { "" },
+            text = [=[
+                After Garrosh Hellscream's defeat in the Siege of Orgrimmar and subsequent escape to an alternate timeline of Draenor with the help of the bronze dragon Kairoz, he convinced alternate Grommash Hellscream to distrust alternate Gul'dan, preventing the orcs' corruption by the Blood Curse and ruining Kil'jaeden's plans. Garrosh and Grommash gathered the orc clans, creating the Iron Horde and building a new Dark Portal in Tanaan Jungle. They launched an invasion of Azeroth, quickly overtaking parts of the Blasted Lands. However, the Alliance and Horde united to repel the Iron Horde and managed to push the invaders back through the portal and into this alternate Draenor, where they waged a war against the Iron Horde. With Kil'jaeden's plan falling to pieces, Archimonde took control of the Legion's invasion of Draenor himself. Under Archimonde, the Burning Legion was much more forceful and out in the open than they were in the main timeline.
+
+                Just like in the main timeline, Exarch Othaar betrayed the draenei and became a servant of the Burning Legion, transforming into a man'ari and changing his name to Socrethar. However, this time around, he also formed the Sargerei, a faction consisting of draenei loyal to his cause, a lot of whom transformed into man'ari as well. Before the reveal of his betrayal, he unsuccessfully tried to get rid of alternate Exarch Maladaar by giving him up to the Iron Horde and assassinated alternate Exarch Hataaru. Sargeri agents helped the Shadow Council infiltrate alternate Auchindoun where Teron'gor feasted on the souls of the dead. In Shadowmoon Valley, they had opened a summoning portal where they were planning on summoning an army of demons. Eventually, the Sargerei were able to take over alternate Shattrath City, but their occupation was short-lived, and Socrethar was killed in the offensive.
+
+                After Gul'dan claimed control of the Iron Horde, he brought his "gift" to the Sargerei, transforming them all into man'ari when before only a few had been. Soon thereafter, the Sargerei, led by Tyrant Velhari, assaulted Auchindoun again and blew a hole into its lower grounds in order to find Teron'gor. They also attacked the Temple of Sha'naar in Tanaan. The Sargerei relocated to alternate Hellfire Citadel, where most of them were killed by the champions of the Alliance and Horde when they raided the fortress, including Tyrant Velhari and Socrethar, who was able to return by inserting his soul inside a fel-twisted vigilant body.
+
+                Ultimately, Gul'dan summoned Archimonde himself into Draenor, but the demon lord was defeated by the combined efforts of the Alliance, the Horde, and their allies. Before his death, Archimonde launched Gul'dan through a portal to the main timeline Azeroth.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Tomb of Sargeras, Broken Shore, Khadgar, The Tomb of Sargeras, Eastern Kingdoms, Kalimdor
+            -- zones = { "" },
+            text = [=[
+                After Archimonde's defeat, Gul'dan was guided telepathically by Kil'jaeden to the Tomb of Sargeras on the Broken Shore, where he was to open a portal to the Twisting Nether and start a new demon invasion of Azeroth. There, Gul'dan faced Archmage Khadgar in battle, whom he was able to defeat after convincing Kil'jaeden to infuse him with the tomb's power. After his victory, instead of opening the portal for the Legion, Gul'dan used his new power to confront Kil'jaeden directly, accusing him of betrayal. Kil'jaeden, however, managed to convince Gul'dan to stay loyal to the Legion this time, unlike what happened with the main timeline Gul'dan, and thus the portal was opened and the Burning Legion's third great invasion of Azeroth began.
+
+                Countless man'ari were deployed in this invasion, many of whom were present in the Broken Shore during the Alliance-Horde offensive, and were later seen all around Azeroth. After the joined faction assault in the Broken Shore failed, the Legion launched invasions in different parts of the Eastern Kingdoms and Kalimdor, plenty of these invasions were commanded by man'ari lords, and scores of other man'ari served under them as soldiers. The Vault of the Wardens was also assaulted by a Legion army led by the man'ari Bastillax, forcing the wardens to release the demon hunters that had been imprisoned there after Illidan's defeat in the Black Temple.
+
+                After Dalaran was moved to the skies above the Broken Isles, the champions of Azeroth gathered under the banners of different Class Orders and went seeking powerful artifact weapons that would aid them in the war, some of which claimed after defeating various powerful man'ari eredar. The Tirisgarde tracked down Balaadur and claimed Ebonchil from him. The Council of the Black Harvest faced off against Lady Tyrana and Pain Mistress Nikta while hunting for the :Skull of the Man'ari and :Spine of Thal'kiel. The Conclave defeated Lady Calindris and restored T'uure to the light. Yu'lon bestowed :Fu Zan, the Wanderer's Companion upon the monks of the Temple of Five Dawns after they helped defend the Temple of the Jade Serpent from a demonic invasion led by Lord Korithis. And the Uncrowned defeated Akaari Shadowgore and take the Fangs of the Devourer from her.
+
+                Soon, the Alliance and the Horde set their eyes upon the rest of the Broken Isles, where they hoped that by collecting the Pillars of Creation they might be able to stop the demonic invasion, there they faced more man'ari along the way. Notably, in Highmountain, Marakhan corrupted the Bloodtotem tribe, making them allies of the Legion. In Stormheim, Azariah was leading the Drekirjar into corrupting and enslaving the Thorignir, and personally captured and was in the process of subduing Thrymjaris. And in Suramar, Azoran was in charge of Felsoul Hold and planned to use the Burning Legion command ship, the Lightbreaker, to destroy Dalaran.
+
+                Some powerful man'ari were also faced by the class orders later in their campaigns. The Eredar Twins were subdued by the Netherlord, with the help from the rest of the Council of the Black Harvest, weakening Mephistroth's army. Lady Ran'zara led the invasion of Ulduar battling against the titan watchers and the Battlelord and even taking the Keeper Hodir prisoner in Niskara. And Lady Keletress fought against the monk order leading the invasion of the Peak of Serenity, Tian Monastery, and the Wandering Isle.
+
+                In the Battle for the Exodar, High General Rakeesh laid siege to the draenei city, causing much chaos and destruction, and even killing the naaru O'ros, before he himself was vanquished by the champions who had come to defend the draenei. In the final confrontation with Rakeesh, Velen came to the realization that Rakeesh was his long-lost son, who had been taken away from him after Talgath betrayed Velen during the flight of the draenei, and who had been twisted by Kil'jaeden into a man'ari eredar.
+
+                When demons once again infiltrated Karazhan, Elux'ara Darkscorn led the Legion force stationed outside Karazhan, having been ordered by Viz'aduum the Watcher to keep any mortals out of the tower while he completed a ritual that would anchor the structure to the myriad of worlds held by the Legion.
+
+                When the Nighthold was raided in order to topple Grand Magistrix Elisande and her loyalists, who had decided to ally with the Burning Legion, a group of man'ari summoned the doom lord Krosus in an attempt to kill the invaders.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Legion ship, Armies of Legionfall, Assault on Broken Shore (quest), Defending Broken Isles, Lord Commander Alexius, Assault on Stormheim
+            -- zones = { "" },
+            text = [=[
+                After all the Pillars of Creation were gathered, the Armies of Legionfall organized a new assault on the Broken Shore, aiming to break into the Tomb of Sargeras and close the portal from where the demonic tide was flowing through into Azeroth. In response, Kil'jaeden ordered major invasions around the Broken Isles. The man'ari were again present in vast numbers both in the Broken Shore and in other areas of the Broken Isles. Notably, Lord Commander Alexius was a powerful man'ari eredar in charge of the Assault on Stormheim, where he fought against the Valarjar forces there led by Odyn. The druids of the Dreamgrove, meanwhile, had to face off against Commander Katith'rax, who organized and led attacks on the wild gods Aviana and Goldrinn. The Tirisgarde, too, had another encounter with a powerful man'ari during their quest to strengthen Dalaran's defenses; they fought against a coven of extremely powerful Felborne abjurers led by Lady Remor'za.
+
+                Eventually, the Tomb of Sargeras was breached, and the champions successfully defeated the demonic forces inside and placed the Pillars of Creation in certain locations around the ancient temple in order to close the portal deep within the titan facility that the structure had been built on top of. When the defenders of Azeroth eventually reached the place where the Avatar of Sargeras had been imprisoned, Kil'jaeden himself showed up and awoke the ancient terror. When the avatar was defeated, Kil'jaeden escaped through the portal with Velen following after him, determined this time to put an end to Kil'jaeden once and for all. And so a great battle was fought on top of Kil'jaeden's command ship in the Twisting Nether, near Argus, culminating in his defeat. After Kil'jaeden's defeat and as his ship crashed toward Argus, he admitted envy of Velen's faith. Velen forgave Kil'jaeden, releasing his hatred. Kil'jaeden died in a fel explosion, destroying him and his ship. Before the ship was destroyed, Illidan used the :Sargerite Keystone to create a massive tear in space, which transported the planet of Argus close to Azeroth.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Vindicaar, Xenedar, The Vindicaar (quest), Chief Engineer Ishkar, Antoran High Command, Into the Night
+            -- zones = { "" },
+            text = [=[
+                With Argus now looming in space, close enough to Azeroth to even be clearly visible with the naked eye, a new opportunity arose for the champions of Azeroth; it was now time to bring the war to the Burning Legion's main world. After the Battle for the Exodar, Velen had ordered the construction of a new space-faring vessel, the Vindicaar, similar in design to the naaru dimensional ships. Aboard this vessel, a new expeditionary force was formed and set off for Argus, aiming to meet up with the Army of the Light on board the Xenedar. The Xenedar was, however, shot down on the order of Chief Engineer Ishkar, a member of the Antoran High Command, after it revealed its location trying to rendezvous with the Vindicaar.
+
+                This being their homeworld and the Burning Legion's main base of operation, the man'ari eredar presence on the planet was greater than anywhere else in the universe, and droves of them would fall fighting the Army of the Light and the Azerothian forces throughout the Argus Campaign. In Krokuun, one particularly important man'ari faced was Lord Nath'raxas, who ruled over Nath'raxas Hold, one of the Legion's chief military fortifications on Argus. Defeating Nath'raxas and taking the hold bought the Army of the Light valuable time to prepare for a full assault on Antorus, Sargeras' seat of power.
+
+                In Eredath, Talgath once again made his appearance. Velen's forces, pursuing the Crest of Knowledge, clashed with Talgath's troops in the Arinor Gardens. This culminated with a confrontation with Talgath at Kil'jaeden's Terrace. Before Talgath was killed, Velen was able to deduce the Crest's location from him.
+
+                While the Burning Legion focused their defenses on Argus, Illidan tasked adventurers to take the fight to the Legion on other worlds. By sending his forces through Invasion Points on Argus, Illidan engineered numerous offensives on other Legion worlds where the adventurers faced crowds of man'ari eredar who had been deployed to those worlds.
+
+                Finally, after making the necessary preparation, the attack on Antorus began. Many man'ari fell in the raid, including all the members of the Antoran High Command: General Erodus, Admiral Svirax, and Chief Engineer Ishkar, who in the past had used their military expertise to help orchestrate a Burning Crusade that ravaged countless worlds. And also Portal Keeper Hasabel, who had maintained the nexus through which the Legion had unleashed its insidious armies upon countless worlds. In the end, Sargeras himself was subdued through the power of the Pantheon of Order, after they were freed from captivity in the Temple of Anguish inside Antorus, signaling the fall of the Burning Legion.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Arzal'kal, third invasion, Penitents, Chieftain Hatuun, Argussian Reach, Opening Wounds
+            -- zones = { "" },
+            text = [=[
+                In the wake of the Legion's defeat during the third invasion of Azeroth, a new man'ari faction arose named the Penitents. The Penitents were man'ari who over time grew horrified by the bloodshed and ashes left in the Legion's wake but continued to serve due to fearing for their own lives more than their sin, since Kil'jaeden had a way of invading the mind. Any doubt would have been known to the Deceiver, which he considered as betrayal and therefore punishable by death. The leader of the Penitents, Arzal'kal, recognized that he couldn't undo his crimes and sought to prove that he was no longer a coward by openly fighting against the Legion in penitence. Seeking to speak with Velen and knowing that Chieftain Hatuun and the Argussian Reach had been in contact with the Prophet, he personally fought off several Legion ambushes by their side to win their trust.
+
+                By the time of the war against the Primalists, Hatuun called upon Velen to meet him on Argus, where he formally introduced the Prophet to Arzal'kal. After a tense first meeting, Arzal'kal was allowed to prove himself true, where he and his allies secured the :Brilliant Star, one of the shards of the Ata'mal crystal, from a man'ari cult led by Speaker Nalridun, and delivered it to Velen. Upon receiving the shard, a grateful Velen made the decision to invite the Penitents to join with the draenei, an offer that was accepted, with Arzal'kal reclaiming his former name: Arzaal.
+
+                While man'ari adventurers went to Azeroth, Arzaal and the other Penitents stayed back on Argus, aiding the Krokul there, as they didn't want to upset the draenei on Azeroth with their presence. Nevertheless, Arzaal later came to Azeroth, upon Velen's invitation, to aid their kin with a problem on Bloodmyst Isle, which ended up being another plot from Sironas, who had come back from the Twisting Nether, to destroy the draenei. After the defeat of Sironas, the Penitents attended the Tishamaat at the Exodar.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Nethersent, domanaar, Voidstorm, The Nethersent
+            -- zones = { "" },
+            text = [=[Legion defector man'ari were among the Nethersent abducted by the domanaar within the Voidstorm.]=],
+        },
+    },
+})
+-- === END: manari_eredar ===
+
+-- === ENTRY: marsh_beast ===
+-- generated: 18cb3e5d1712
+NS.RegisterSpecies("marsh_beast", {
+    kind = "species",
+    title = "Marsh beast",
+    subtitle = "Species",
+    source = "Marsh beast",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "marsh beast" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Marsh beasts, also spelled marshbeasts, are bog beast-like creatures native to Zangarmarsh. They have recently invaded Funggor Cavern, the home of the sporeloks, leading the Cenarion Expedition to send adventurers to intervene. The marsh beasts are led by Lord Klaq.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: marsh_beast ===
+
+-- === ENTRY: mechanical ===
+-- generated: 46f317e44078
+NS.RegisterSpecies("mechanical", {
+    kind = "species",
+    title = "Mechanical",
+    subtitle = "Species",
+    source = "Mechanical",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechanical" },
+    creatureTypes = { "Beast", "Mechanical" },
+    facts = {},
+    summary = [=[
+        Mechanical is a creature type used for machines and constructs made of inorganic or manufactured parts, especially metal. Mechanicals include intelligent creations like mechagnomes, basic automatons like harvest golems, and ordinary machines like gyrocopters.
+
+        Some mechanicals can be salvaged by engineers after they're slain. Hunters that know how to tame mechanicals can also track them.
+
+        In , most mechanicals are immune to bleed type melee attacks: Rend, Garrote, etc. They are also immune to Fear, as well as draining abilities such as a warlock's Drain Life. Most mechanicals can be controlled using the Gnomish Universal Remote.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Examples of mechanicals",
+            text = [=[
+                - Aquatic vehicles
+                  - River boat
+                - Flying Vehicles
+                  - Bomber
+                  - Flying machine
+                  - Gnomish copter
+                  - Hot air balloon
+                  - Mogul Razdunk's head
+                  - Aerial Command Unit/Mimiron's Head
+                - Land vehicles
+                  - Catapult
+                  - Chopper
+                  - Demolisher
+                  - Demolisher
+                  - Flame Leviathan
+                  - Glaive thrower
+                  - Hot Rod
+                  - Iron star
+                  - Mechano-tank
+                  - Mechanostrider
+                  - Siege engine
+                  - Stage coach
+                  - Trike
+                  - V0-L7R-0N
+
+                - Robots
+                  - Bipedal robots
+                  - Smaller bipedal robots
+                  - Alarm-O-Bot
+                  - Blingtron
+                  - Bombling
+                  - Clockwork robot
+                  - Mechagnome
+                  - Bigger bipedal robots
+                  - Arcane titan
+                  - Apexis guardian
+                  - Blood golem
+                  - Clockwork giant
+                  - Crowd pummeler
+                  - Gnomebot
+                  - Pounder robot
+                  - Fel reaver
+                  - Iron Reaver
+                  - Reaves
+                  - Harvest golem
+                  - Shredder
+                  - Vigilant
+                  - Fel vigilant
+                  - Warframe
+                  - Mechanized animal
+                  - Gold Beetle
+                  - Iron juggernaut (name may be incorrect)
+                  - Mechanical chicken
+                  - Mechanical gorilla
+                  - Mechanical rabbit
+                  - Mechanical sheep
+                  - Mechanical wolf
+                  - Mechanical spider
+                  - Mechanical squirrel
+                  - Mechanical dragon
+                  - Mechanical Pandaren Dragonling
+
+                - Cannons and turrets
+                  - Cannon
+                  - Brass cannon
+                  - Fel cannon
+                  - Flak cannon
+                  - Goblin cannon
+                  - Harpoon gun
+                  - Siege turret
+                  - VX-001
+                - Other
+                  - Titan orb
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Mechanicals were added as a family of tamable hunter pets with the release of the World of Warcraft: Legion pre-patch. Gnome, goblin and mechagnome hunters are the only ones who can tame mechanical pets from the start; hunters of other races need to use a Mecha-Bond Imprint Matrix (craftable by engineers) in order to acquire a mechanical companion.
+            ]=],
+        },
+    },
+})
+-- === END: mechanical ===
+
+-- === ENTRY: mechanical_sheep ===
+-- generated: 8194dd624871
+NS.RegisterSpecies("mechanical_sheep", {
+    kind = "species",
+    title = "Mechanical sheep",
+    subtitle = "Species",
+    source = "Mechanical sheep",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechanical sheep" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[Mechanical sheep are robots in the form of a sheep created by engineers.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mechanical_sheep ===
+
+-- === ENTRY: moarg ===
+-- generated: 581a67f18c11
+NS.RegisterSpecies("moarg", {
+    kind = "species",
+    title = "Mo'arg",
+    subtitle = "Species",
+    source = "Mo'arg",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mo'arg" },
+    facts = {
+        { "Faction", "Burning Legion, Illidari, Fel Horde, Independent" },
+    },
+    summary = [=[
+        The mo'arg are powerful and highly intelligent demon members of the Burning Legion. They are extremely diverse, with subspecies ranging from stunted gan'arg and imposing felguard to colossal brutes and fel lords. A demonic species hailing from the Twisting Nether, the mo'arg were some of Sargeras' opponents when he was still the defender of the Pantheon of Order. After Sargeras betrayed the Pantheon, the highly resourceful and industrious mo'arg were recruited into the Legion to serve as armorers, forging fel-infused weaponry and constructs to besiege the worlds of the cosmos.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                Brutish though they may seem, these iron-stitched horrors are exceedingly brilliant engineers and forge-smiths. Their black iron constructs have sown death across a thousand worlds. Many mo'arg are tinkerers, scientists, blacksmiths, and engineers that have "improved" their own bodies with bionic parts. Others instead serve the Legion armies as felguard. Fel lords are speculated by some scholars of the Legion to be an evolved version of the felguard.
+
+                Even with muscular, tall, and broad build, many mo'arg have improved their own bodies with bionic parts. A sickly green substance runs through their veins, bleeding from their sharp-toothed mouths and from incisions in the torso and around the neck; metal stitches barely maintain their patchwork skin. They are hairless, and their feet display two front claws and a rear single claw. When not replaced with a bionic part, mo'arg eyes are white and seemingly without a pupil.
+
+                So-called "mo'arg brutes", such as Smashspite the Hateful, forego the engineering that their race is known for in favor of wielding massive weapons and fighting on the front lines. They are much more imposing and powerful than other mo'arg.
+
+                The gan'arg sub-race bears little resemblance to their mother race, being stunted and weak compared to the gargantuan demons of the Legion. Smart and fast-thinking, the gan'arg make new inventions and delight in using them to further their own purposes. These stunted mo'arg are very clever and are often employed as helpers for their larger brethren. Mischievous by nature, they are fond of employing their own hastily-constructed technologies.
+
+                Not all mo'arg are loyal to the Burning Legion, such as the The Maker who served the Fel Horde, members of the Illidari loyal to Illidan Stormrage, and at least one independent mo'arg has even been allowed inside the walls of Shattrath City.
+            ]=],
+        },
+    },
+})
+-- === END: moarg ===
+
+-- === ENTRY: moth ===
+-- generated: 27fa3824b8a3
+NS.RegisterSpecies("moth", {
+    kind = "species",
+    title = "Moth",
+    subtitle = "Species",
+    source = "Moth",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "moth" },
+    facts = {},
+    summary = [=[
+        Moths are flying insects with powdery wings that can be found on Azeroth, Outland/alternate Draenor, and Argus.
+    ]=],
+    -- Field Guide sections (biology, culture, background).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Giant moths are usually peaceful, unless they are provoked. Though large in size, one of their defenses is the ability to emit some type of chemical that pacifies aggressors. Enemies are unable to attack for a short time.
+
+                Blue Moths are delicate denizens of Azuremyst Isle who are rumored to have healing abilities. A product of exposure to wild magical energies, the Red Moth is the unexpectedly colorful result of Azerothian moth species being released into the eco-domes of the Netherstorm. Jinyu assassins employ the Ashwing Moth as both a portable decoy and a light source to reveal weak spots in their enemy's armor. The curious Skywisp Moth is sometimes found interrupting the spells of a wandering mage or warlock.
+
+                Silkworms are the first stage in a silk moth's life. After being fed, they can produce raw silk. Prized for their ability to spin cocoons of silk in the wild, to the untrained eye, they can be difficult to discern.
+            ]=],
+        },
+        {
+            title = "Subtypes",
+            text = [=[
+                - Ardenmoth, a type of moth found in Ardenweald.
+                - Underlight moth, a type of moth found in underground areas.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Moths are tameable by hunters as part of the Moth pet family.]=],
+        },
+    },
+})
+-- === END: moth ===
+
+-- === ENTRY: mouse ===
+-- generated: 82538e34af29
+NS.RegisterSpecies("mouse", {
+    kind = "species",
+    title = "Mouse",
+    subtitle = "Species",
+    source = "Mouse",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mouse" },
+    facts = {},
+    summary = [=[
+        Mice are small furry rodents with short fur, a sharp face, and a thin tail, similar to rats, found all around Azeroth. Rock mice are a type of mouse found in underground areas such as Zaralek Cavern.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mouse ===
+
+-- === ENTRY: murloc ===
+-- generated: 3e6178a7e840
+NS.RegisterSpecies("murloc", {
+    kind = "species",
+    title = "Murloc",
+    subtitle = "Species",
+    source = "Murloc",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "murloc" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Leader", "Tribal chieftains" },
+        { "Environment", "Shorelines, lakes, rivers, and seas" },
+        { "Organization", "Various clans and tribes" },
+        { "Faction", "Independent, Unshackled, Horde" },
+    },
+    summary = [=[
+        Aaaaaughibbrgubugbugrguburgle! aka RwlRwlRwlRwl (Blizzard spelling)(MP3 sound)
+
+        Murlocs (known as gmmmlmrmrgmg or Mmmurlok in their language) are a bipedal, amphibious humanoid race mostly residing along coastlines, lakeshores, and riverbeds.
+
+        Murlocs tend to dwell in amply-populated coastal settlements, and it is unusual to find individuals wandering too far from their compatriots. According to Brann Bronzebeard, murlocs are smarter than what other races think—smart enough to not let anyone know.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Murlocs possess bulbous bodies, large mouths lined with rows of sharp fangs, clawed hands and feet, slime-coated skin, and can breathe underwater. Individuals range in coloration from turquoise to darkish grey, and while their heights vary from 3.5 ft. to 6 ft, they stand at an average of just 4 ft. Females tend to be slightly larger than the males. Depending on the variety, murlocs may lean towards a closer resemblance to frogs or to fish; the iconic green murloc, for example, has coloration similar to the Cuban tree frog.
+
+                Murlocs have an excellent underwater vision and can see in almost pitch blackness. Originally from the sea, murlocs' movement inland has resulted in some groups adapting to freshwater lakes and rivers.
+
+                Small scent glands on the murloc body produce a foul-smelling pheromone. According to Cannary Caskshot, "they get that smell on stuff, and when another murloc smells it, they go all crazy! Makes great bait for 'em." When the Mosshide Representative was splashed in a bottle of potent pheromones, the nearby murlocs entered a violent frenzy and soon attacked and killed the gnoll.
+
+                According to Apothecary Renzithen, murlocs retain their free will in undeath, though it is unclear whether this is caused by a natural resistance to the will of the Lich King or if the undead murlocs, like the Forsaken, broke away at some point from the greater Scourge. Despite this, the Scourge were able to bolster their ranks with the mur'ghoul: a group of undead murlocs.
+            ]=],
+        },
+        {
+            title = "Young",
+            text = [=[
+                Baby murlocs are referred to as tadpoles. They are less hostile than the adults, and some are even collected by other races as pets and companions. Baby murlocs are usually kept close to the adults, but can sometimes be found inside large clams, such as those off the east coast of Durotar or in the Narsong Trench in Krasarang Wilds. During November, the secretive Squigglefin tribe of murlocs often sends young tadpoles out to explore, adventure, and begin their tale.
+
+                The young ones have bigger eyes and are bright green, darkening when getting older. When they are young and useless, they are carried on murlocs' back.
+
+                Infant murlocs have a large buck tooth and also possess a small tail. The latter is a feature adults lose, giving birth to the speculation that murloc larvae are purely aquatic, but as the individual grows their water-adapted features gradually disappear, making them more capable of living on land. Baby murlocs are prone to high-pitched infantile babbling and gurgling, often in a sing-song style, and have also been known to dance.
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                For many years, these enigmatic creatures appeared to be capable of only the most basic magic. The fish-men are fully capable of casting potent earth and water spells (elemental), and their numbers on land increase by the day.
+            ]=],
+        },
+        {
+            title = "Intelligence",
+            text = [=[
+                Murlocs may appear colorful and simple to the casual observer, and their supposed intelligence has been debated. Some argue that, since their guttural language is impossibly difficult to decipher, they have limited intelligence. However, their use of weaponry and uncanny fighting abilities imply a rather sinister racial intellect. Murlocs may not be as dumb as everyone thinks they are. Several clues point to the fact that their steady infiltration of the world's land masses may be a coordinated effort. Whether or not this enterprise has been undertaken strictly of their own accord is not yet known.
+
+                Additionally, D.E.H.T.A. representative King Mrgl-Mrgl discovered, after he had learned their language, that the Winterfin tribe of murlocs in the Borean Tundra of Northrend are as intelligent as any of Azeroth's more "civilized" races. Whether this is scientifically true, or if he is just too attached to the murloc species, is yet to be seen. According to Brann Bronzebeard, murlocs are smarter than what other races think—smart enough to not let anyone know.
+            ]=],
+        },
+        {
+            title = "Variants and descendants",
+            text = [=[
+                - Mutant murloc
+                - Mur'gul
+                - Murhulk
+                - Mur'ghoul - The mur'ghoul are a group of undead murlocs found at the Chillmere Coast in the Howling Fjord.
+                - Deep sea murloc - The deep sea murlocs live in the ocean depths strongly resembling an anglerfish, with sharp fangs and bioluminescent growths protruding from their foreheads.
+                - Jinyu - The jinyu originated from murlocs who were fortunate enough to live near the enchanted pools of the Vale of Eternal Blossoms. The magic of the pools expanded their minds and grew their bodies until they became one of the great ancient cultures of Pandaria.
+                  - Ankoan - The ankoan are an ancient species of deep sea warriors who evolved from jinyu that left Pandaria long ago. They inhabit the deepest and most dangerous parts of the ocean.
+                  - Kobyss - The kobyss were once an ankoan tribe, the only members of their race who could match the viciousness of their naga nemeses. They live deep in the Undersea in Khaz Algar.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Murlocs pass down their history orally, which given how incomprehensible their language is to other races (although some are capable of learning and speaking it fluently), adds to the mystery surrounding them. Just adding to the confusion, murlocs do not measure time like most other races do, so pinpointing dates of important events is very difficult for historians. Nonetheless, most of the currently accepted knowledge of murlocs comes from outside observation.
+
+                According to Thalyss Greyoak, a murloc has no more valuable possession than his or her nets.
+            ]=],
+        },
+        {
+            title = "Languages",
+            text = [=[
+                Murlocs speak Nerglish, a language shared by the makrura, that is incomprehensible to other races (although some are capable of learning and speaking it fluently). There are recorded instances of murlocs capable of more structured speech, as evidenced by the conversations held by the Murloc Sorcerer and Thrall during the Horde's stopover in the Darkspear Islands. The Winterfin tribe is known to speak a dialect that is apparently different enough to not make it usable with common Nerglish.
+            ]=],
+        },
+        {
+            title = "Religion",
+            text = [=[
+                Murlocs have been known, in certain instances, to worship enigmatic sea-deities (sometimes including naga). The Rockpool tribe of the Blasted Lands worship Neptulon the Tidehunter as a god. When the dryad Taryndrella died, the murloc Murky hoped that she was eating a fish feast at the feet of the great tide gods. The murlocs in Highmountain revere mountain puffers.
+            ]=],
+        },
+        {
+            title = "Cuisine",
+            text = [=[
+                Siamese Cats are considered a delicacy by giant murlocs. The Winterfin tribe are known to make a form of stew made from orca blubber. Deep in Nazjatar, however, murlocs only eat three things: crabs, fish, and people.
+            ]=],
+        },
+        {
+            title = "Territories, villages and tribes",
+            text = [=[
+                Murlocs congregate on shorelines in tribes and villages. In recent times, the murlocs have spread to many regions in both the Eastern Kingdoms and Kalimdor. On Kalimdor, the murlocs are most commonly found inhabiting inland lakes and the eastern shores, though a few tribes do prowl the long beaches between Teldrassil and Darkshore. Additionally, some lived on the Isle of Quel'Danas. In the Eastern Kingdoms, murlocs can be found terrorizing almost every coastal shore and inland body of water. In Northrend, the Winterfin murlocs tolerate the presence of outsiders, although their trust must be earned before one is truly accepted.
+            ]=],
+        },
+        {
+            title = "Cultural notes",
+            text = [=[
+                - Many murlocs are known to wear jewelry to attract a mate.
+                - If threatened, murlocs are more than willing to help one another.
+                - "Fish in the Stream" and "My Favorite Pearl" are murloc songs that Taryndrella somehow knew and sang them to Murky.
+                - When Taryndrella died, Murky hoped that she is eating a fish feast at the feet of the great tide gods and that she has a home among the tides.
+            ]=],
+        },
+        {
+            title = "Other",
+            text = [=[
+                - The Murloc Costume is a toy that was provided for all BlizzCon 2007 attendees.
+                - The Big Blizzard Bear mount was provided for all BlizzCon 2008 attendees. It has a small murloc riding in front of the player character and holding a BlizzCon banner.
+                  - The Harmonious Salutations Bear is a similar mount, available exclusively for China realms. It features the same murloc holding a different flag.
+                - Baby Murlocs in a Murloc Cage, object of Have You Ever Seen One of These?.
+            ]=],
+        },
+        {
+            title = "Popularity",
+            text = [=[
+                Outside of the game, murlocs have been used as a mascot for Blizzard Entertainment, given away as in-game pets at BlizzCon. The murloc has also been used to advertise products outside of the Warcraft series, such as a advertising StarCraft II. A song has also been written, with Murlocs as the subject, named "I am Murloc" by Samwise Didier. The Korean player Jang Min Chul sometimes wears a murloc suit after winning a game. In addition, J!NX has created a murloc plushie which can be bought here, and a murloc vinyl figure which may be bought here.
+
+                The mini-game Failoc-alypse, released during BlizzCon 2009, involves battling waves of "failocs" to defend BlizzCon.
+
+                Murlocs have spawned a large following of fans in the Warcraft community. This had led to the creation of websites, fan fiction, videos, and games like the ones below!
+
+                - Murloc game
+                - Save the Murlocs
+                - Vid
+                - Vid no.2
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                Murlocs may be another one of the numerous references to H.P. Lovecraft found in World of Warcraft. In his story The Shadow Over Innsmouth, a man encounters an ancient, fish-human hybrid race known as "The Deep Ones." The story implies that they have been living in the ocean for centuries, and slowly advancing to land, where they will claim it as their own by breeding with coastal humans. Furthermore, the Murlocs' implied worship of deep-sea monstrosities is reminiscent of "The Deep Ones"' fervent worship of their Deep-Sea god, Dagon.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Introduction",
+            -- Mentioned: Blacksilt, Clopper Wizbang, Explorers' League, Pilfered Equipment, Azeroth, troll
+            -- zones = { "" },
+            text = [=[
+                Murlocs are a very ancient race of Azeroth who evolved to survive in Azeroth's dangerous aquatic environments. Based on several accounts and clues, it is now believed that murlocs (or, more appropriately, their ancestors) may pre-date trolls. These ancient murlocs lived in the oceans' depths and therefore were never known to the world's early land-dwelling races. According to the dwarven explorer Brann Bronzebeard, murlocs are believed to be descended from gorlocs, who are in turn speculated to be descended from an unknown frog Ancient Guardian.
+
+                There are some who believe that murlocs are new to Azeroth.
+            ]=],
+        },
+        {
+            title = "Background",
+            -- Mentioned: Warcraft III — manual, naga
+            -- zones = { "" },
+            text = [=[
+                Murlocs' history is shrouded in mystery. This is due not only to the fact that these creatures appeared on Azeroth's shores fairly recently but also because murlocs shun mortals, holding little tolerance for other races, and rarely, if ever, speak anything but their own garbled language. In recent times, these creatures have been moving inland steadily from their oceanic dwelling places and inhabiting more areas of Lordaeron and the rest of Azeroth. This movement inland has resulted in them adapting to freshwater lakes and rivers. Several clues point to the fact that their steady infiltration of the world's landmasses may be a coordinated effort. Whether or not this enterprise has been undertaken strictly of their own accord is not yet known. In the last few years, the vile naga have begun reemerging from their watery abodes, causing historians to speculate that their migration may have triggered the murlocs' slow encroachment onto land. Some also guessed that the murlocs might be working in concert with the sinister amphibians; the naga may not be the only nightmarish horrors lurking in the seemingly bottomless oceans of the world. Several indicators from the murlocs themselves point to the possibility that the fish-men are but worshippers or underlings of perhaps several deep-sea monstrosities that currently lie sleeping, or at least waiting, in the murky fathoms — and even more disturbing, that the murlocs' emergence is an indication of their incipient awakening.
+
+                According to some old stories, murlocs rose up from the deep seas of Azeroth.
+            ]=],
+        },
+        {
+            title = "Third War",
+            -- Mentioned: Third War, Horde, Darkspear tribe, orc, warchief, Thrall
+            -- zones = { "" },
+            text = [=[
+                By the time of the Third War, murlocs also became unwittingly responsible for the shape of the present-day Horde. Murlocs attacks on the troll Darkspear tribe spurred the orcish warchief Thrall, at the time waylaid on the Darkspear Islands, and his warriors to drive off the marauding fish-men worshipping the naga Zar'jira. This troll-orc alliance would form the heart of the modern-day Horde.
+
+                A small murloc encampment was located south of Strahnbrad, near the Blackrock Camp. It was raided by Arthas Menethil and his footmen.
+
+                A group of murlocs living near Hearthglen captured the farmer Mark.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: naga, Atrocities, Deep murloc, Lady Naz'jar, Vashj'ir storyline, Throne of the Tides
+            -- zones = { "" },
+            text = [=[
+                Murlocs are sometimes forcibly enslaved by the naga, killed if they do not submit. Deep murlocs were also seen serving the naga under Lady Naz'jar both during the Vashj'ir storyline and in the Throne of the Tides.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: Lunarfall, Frostwall
+            -- zones = { "" },
+            text = [=[
+                Murlocs were brought to the alternate Draenor and became a part of the Lunarfall and Frostwall shipyard crews.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Bilgefin, Burning Legion, vrykul, Morheim, Reclaiming Morheim, Felfin
+            -- zones = { "" },
+            text = [=[
+                The Bilgefin tribe of murlocs was corrupted by the Burning Legion and used against the vrykul of Morheim. There are more corrupted murlocs, the Felfin tribe, at the Broken Shore.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Queen Azshara, King Mrgl-Mrgl, Murloc Eye (quest)
+            -- zones = { "" },
+            text = [=[
+                Murlocs continue to serve the naga under Queen Azshara. According to King Mrgl-Mrgl, the naga have been dismembering their own murloc slaves and wiping out entire murloc tribes to use as ritual and spell components, as well as using them in terrifying magical experiments. He also claims that the murlocs have fled from a certain area of the ocean with ferociously bubbling water and unbearably high heat, but has no idea what is causing it.
+            ]=],
+        },
+    },
+})
+-- === END: murloc ===
+
+-- === ENTRY: mutated_abomination ===
+-- generated: 310a80cf3cd4
+NS.RegisterSpecies("mutated_abomination", {
+    kind = "species",
+    title = "Mutated abomination",
+    subtitle = "Species",
+    source = "Mutated abomination",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mutated abomination" },
+    facts = {},
+    summary = [=[
+        Mutated abominations are a form of giant, powerful abominations. They were first created by the Scourge scientist Professor Putricide, but a few have also been created by the Forsaken. They have existed since at least the Third War, as a specimen named Blightgut participated in the Scourge invasion of Quel'Thalas.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Other",
+            text = [=[
+                - Mutated Abominations
+                - Corpsebeasts
+                - Flesh Horrors
+                - Abominations
+                - Grotesque Abominations
+                - Unleashed Nightmares
+            ]=],
+        },
+    },
+})
+-- === END: mutated_abomination ===

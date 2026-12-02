@@ -26,7 +26,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { writeFileAtomic } from "./write-file-atomic.mjs";
 import { fetchZone } from "./fetch-zone.mjs";
-import { ROOT_DIR, ZONES_XML_FILE, SPECIES_FILE } from "./fetch-wiki.mjs";
+import { ROOT_DIR, ZONES_XML_FILE, listSpeciesFiles } from "./fetch-wiki.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const MANIFEST_PATH = path.join(__dirname, "zones-manifest.json");
@@ -424,9 +424,11 @@ async function main() {
             `  New zone files in ${path.relative(ROOT_DIR, ZONES_XML_FILE)}: ${totals.newlyRegisteredFiles.size} (restart WoW once to load new files)`
         );
     }
-    if (fs.existsSync(SPECIES_FILE)) {
-        const spKB = (fs.statSync(SPECIES_FILE).size / 1024).toFixed(1);
-        console.log(`  Species.lua size:      ${spKB} KB`);
+    const speciesFiles = listSpeciesFiles();
+    if (speciesFiles.length > 0) {
+        const spBytes = speciesFiles.reduce((sum, f) => sum + fs.statSync(f).size, 0);
+        const spKB = (spBytes / 1024).toFixed(1);
+        console.log(`  Species files size:    ${spKB} KB (${speciesFiles.length} files)`);
     }
     if (!opts.verbose) {
         console.log(`  (Zone & mob names hidden to stay spoiler-free. Pass --verbose to inspect.)`);

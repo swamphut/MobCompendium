@@ -1,0 +1,1169 @@
+-- Species & Faction lore entries (B) for MobCompendium.
+-- Adapted from Warcraft Wiki (https://warcraft.wiki.gg), licensed under CC BY-SA 4.0.
+-- Safe to hand-edit in any text editor; save and type /reload in WoW to see changes.
+local _, NS = ...
+
+-- === ENTRY: banshee ===
+-- generated: 770b9a2991aa
+NS.RegisterSpecies("banshee", {
+    kind = "species",
+    title = "Banshee",
+    subtitle = "Undead (Incorporeal)",
+    source = "Banshee",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "banshee" },
+    creatureTypes = { "Undead" },
+    facts = {
+        { "Type", "Undead (Incorporeal)" },
+        { "Faction", "Scourge, Forsaken (Horde), Knights of the Ebon Blade, Independent" },
+    },
+    summary = [=[
+        Banshees are incorporeal undead elf and human women, known for their unholy screams and the unsettling ability to possess the bodies of their enemies. Highborne and night elf banshees have existed since the time of the War of the Ancients, but many were also created when the Scourge invaded Quel'Thalas and slaughtered the majority of the kingdom's high elf inhabitants during the Third War. After being freed from the grasp of the Lich King, many banshees joined the ranks of the Forsaken, once led by the "Banshee Queen" Sylvanas Windrunner.
+
+        The male counterpart of the banshee is the spectre.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                The spectral banshees can fly and are fond of hammering their enemies with tortured blasts of sonic force. Their unnerving, unholy screams can be heard from miles away.
+            ]=],
+        },
+        {
+            title = "Abilities",
+            text = [=[
+                - By channeling the powers of their unholy screams, banshees can cause their enemies to temporarily lose their honed combat skills. As a result of this terrible curse, the victims of this spell find themselves unable to hit their targets.
+                - By melding the powers of necromancy and the warped music of their screams, banshees can form protective shells around any creatures. The uncanny shell makes those creatures impervious to all magics for a short period of time.
+                - Banshees have an unsettling ability to force their way into the bodies of living creatures, thus replacing the creatures' spirits with their own. While this ability causes the banshees' bodies to dissipate, it does give them permanent control over their new forms. As shown by Lady Nightswood's possession of the Bone Witch, Vardmadra and then the Bone Witch again, banshees are able to shift back and forth from different bodies at will.
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[Creep units Ghost and Wraith are also banshees.]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: night elves, demon, fall of Kalimdor, Lich King, Ner'zhul, undead
+            -- zones = { "" },
+            text = [=[
+                Banshees were once beautiful female night elves who were brutally murdered by demons during the fall of Kalimdor. Their restless spirits were left to wander the world for many ages in silent, tortured lamentation. Over the years they became jealous of the living and seeded a deep hatred for all life. Yet when the Lich King, Ner'zhul, became aware of them, he gathered them together and promised them vengeance upon the living. Ner'zhul gave them terrible voices so that the living would finally hear their timeless anguish. Thus, the banshees pledged themselves to the undead cause and began serving as valuable warriors in the Scourge.
+
+                A large amount of high elf banshees were raised by the Scourge during Arthas Menethil's conquest of Quel'Thalas during the Third War. The most notable of these victims of the undead was the Ranger-General of Silvermoon, Sylvanas Windrunner, who was killed and raised by Arthas himself, though she later managed to reclaim her physical body. When the Lich King's grasp of the Scourge began to weaken some time after the war's end, Sylvanas and several of her undead servants broke free from the Scourge and eventually managed to establish the Forsaken.
+            ]=],
+        },
+    },
+})
+-- === END: banshee ===
+
+-- === ENTRY: basilisk ===
+-- generated: e17af1662cc1
+NS.RegisterSpecies("basilisk", {
+    kind = "species",
+    title = "Basilisk",
+    subtitle = "Species",
+    source = "Basilisk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "basilisk" },
+    facts = {},
+    summary = [=[
+        Basilisks are heavily armored, six-legged reptiles with the ability to petrify a person with their stare. They are primarily found in Azeroth and Outland, though a few, fel-infused basilisks have even been discovered in Argus and Mardum.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "On Azeroth",
+            text = [=[
+                Basilisks are multi-legged predatory reptiles, scaly beasts easily twice the size of a dwarf whose gaping jaws can crush plate armor. They have glowing eyes that beam brilliantly and a deadly gaze that turns anyone caught by it to stone because they feed on rocks. These powerful, enchanted creatures are something of an anomaly throughout the land of Azeroth. They are not known for their ill temper, but if provoked, they will defend themselves and their nesting grounds with ferocity.
+
+                Their eyes contain Ocular Crystals, full of potent focusing energies, that can be used to enhance paramental abilities. Basilisk eyes are also an ingredient used in seawalking draughts. Even after being taken out of the basilisk, the eyes appear to maintain some of their petrification ability and can be used to slow down a person. The basilisks in Deepholm petrify stone bats that fly too close and snack on them when they grow hungry. One particular basilisk in there, Gorgonite, had become so potent as to petrify some of Kor the Immovable sons.
+
+                Basilisk scales are thick. Even a thinned version of them is enough to repel any sword or spear attack. A fully matured basilisk has the strongest scales. The scales of a basilisk's tail harden with age without becoming brittle. The hardened scales are ideal for the production of certain armors. The centaurs in the Ohn'ahran Plains make bucklers out of interlinked basilisk scales that are able to stop arrows. Basilisk spikes can pierce plate armor with ease. Basilisk Crystals can be used in the concoction of truth serums. The crystals can only be harvested after the basilisk has become docile from gorging on food. Killing the basilisk would just break its crystals. The tauren of Highmountain have battled the basilisks of the mesas below Thunder Totem for centuries and have adapted to the basilisks as thoroughly as the basilisks have to them. What was once a soft, simple scale has evolved into spined scales that can pierce tauren armor.
+
+                Basilisk humor can be used in the making of a carbon-dating potion. The Bilgewater Harbor Science and Explosions journal has in the past promoted basilisk urethra as a valuable reagent.
+
+                Basilisk can be found all across the world. In the Eastern Kingdoms they have been seen in the Blasted Lands, inside Uldaman in the Badlands, and in Stranglethorn Vale. In Kalimdor they live in Azshara, Desolace, Mount Hyjal, and Tanaris, as well as Thousand Needles and Stonetalon Mountains before the Cataclysm. In Pandaria they are in the Dread Wastes, Isle of Thunder, Jade Forest and Townlong Steppes. They are all over the Broken Isles, the Dragon Isles, the Isle of Dorn, and other smaller isles scattered around the Great Sea. They can also be found in Zul'Drak in Northrend, Deepholm, and even the Emerald Dream.
+
+                The basilisks in Stranglethorn have learned that consuming the legendary "singing crystals" gives them exceptional powers to lull their prey to sleep or even turn them to stone. As a side effect of eating the crystals, the basilisks have mutated: the mystical crystals now grow from their scaly hides, giving them even greater power against their enemies. Their crystal spines can be used to increase resistance to frost and shadow magic. They are often attacked by lashtail raptors. Crystal Spine Basilisk Blood mixed with Whispering Blue Stones was used by Kurzen medicine men in the creation of an elixir to quelch insubordination.
+
+                The Redstone basilisks found in the Blasted Lands have adapted and flourished more so than any of the other wildlife within the region. They exhibit a thought process more complex than even some humanoids. Their Basilisk Brain is one of the ingredients needed for Lung Juice Cocktail and Cerebral Cortex Compound. Furthermore Redstone Basilisk Blood, mixed with hyena blood, can be used in blood magic rituals to summon demons.
+
+                The Broken Isles is home to various types of basilisks. Basilisks inhabiting the areas corrupted by the Burning Legion have become imbued with fel energies. Once common on the Broken Isles, felslate basilisks have been hunted heavily by miners seeking their precious skins. Basilisks who have consumed Leystone Ore have become imbued with arcane energies instead. These basilisks are often hunted for the magical properties of their organs. Fortunately for the basilisks, their connection to ley lines gives them a prescient sense of approaching predators. Aquamarine basilisk feast on a variety of coastal crystals and oceanic rocks. Slag basilisks originally dwelling deep underground where their diet consisted of obsidian and basalt surfaced when their homes were disturbed by the Legion.
+
+                Captive Basilisks are featured in the Suramar Menagerie's Desolate Deserts exhibit. Basilisks used to be all over Suramar, but aggressive culling and hunting for their eyes made them endangered, and only a few species struggle for survival in remote locations. The captive basilisks are fed a regular diet of rocks and flowers to maintain their brilliant scales. The basilisks that remain in the Suramar wilds prey upon creatures such as the local nightsabers.
+
+                Various races in Azeroth are known to keep basilisks as pets. The sand trolls of Tanaris breed Sul'lithuz basilisks. The stone troggs that live in Deepholm have taken to keeping basilisks as pets and even riding them into battle. Normal troggs have also been known to keep basilisk pets such as Grimlok's Jadespine Basilisk in Uldaman or Chomper in Gnomeregan, who helped his master Grubbis sniff out gas leaks, fungi, and intruders. The Basilisk Bazaar is a very dangerous event held by the drogbar where they trade, fight, and skin their lizard pets. Others include the Gunksnout kobolds, some earthen in Khaz Algar, and Darkfuse Enforcement.
+
+                Basilisk Liverdog is a dish made from Basilisk "Liver". One of Angus Stern's most famous dishes is Chilled Basilisk in Lime Vinaigrette. The centaurs of Desolace are also known to eat basilisk meat. Basilisk meat is chewy and poisonous when uncooked. Basilisk Eggs are used for various dishes in the Dragon Isles.
+            ]=],
+        },
+        {
+            title = "On Outland",
+            text = [=[
+                Basilisks are also found on Outland; they have stone-encrusted scales and, like their Azerothian counterparts, can turn their enemies into stone. Their skin comes in smooth, bright colors, and they have three glowing eyes. Before the destruction of Draenor, they could be found in Frostfire Ridge, Gorgrond, and the Spires of Arak. In Outland, they have been seen in Blade's Edge Mountains, Zangarmarsh, Terokkar Forest and the Netherstorm. In the Terokkar Forest, basilisks don't tend to live very long due to poaching from various groups.
+
+                While they appear reptilian, they do in fact suckle their young, as evidenced by the Canyon Icemother. Their eyes can be used in an elixir to help clairvoyants focus their power. The blood of a very old basilisk can be used in a traditional draenei cure for blindness. The hearts of powerful basilisks, which are made of stone, can be used to imbue weapons of power.
+
+                Blackened Basilisk, made out of seared Chunk o' Basilisk, is a dish eaten in Outland.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Basilisks are tameable by hunters as part of the Basilisk pet family.]=],
+        },
+    },
+})
+-- === END: basilisk ===
+
+-- === ENTRY: bat ===
+-- generated: 0b9a4def5d0f
+NS.RegisterSpecies("bat", {
+    kind = "species",
+    title = "Bat",
+    subtitle = "Species",
+    source = "Bat",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bat" },
+    facts = {},
+    summary = [=[
+        Bats are nocturnal, flying mammals that are found in all regions of Azeroth. These foreboding creatures stalk the night skies, feeding on carrion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Bats are found in Tirisfal Glades, Blackrock Depths, Shadowfang Keep, Zul'Gurub, Razorfen Kraul, Eastern Plaguelands, Ghostlands, Karazhan, and Uldaman. The monstrous, flesh-eating bloodwing bat hails from the misty jungle islands of the South Seas, where it is the undisputed ruler of the night sky. Tirisfal batlings can sense an opponent's heartbeat through echolocation.
+
+                Many bats can also be found in areas around alternate Draenor, such as Frostfire Ridge, Zorammarsh in Tanaan Jungle, and the depths of the Shadowmoon Burial Grounds. The vampire bats known as echo hunters, who dwell in the woods of Spires of Arak, don't use their eyes to hunt and can hear travelers approaching from a mile away. The forces of the alternate Shadow Council sometimes use bats as mounts.
+
+                Vampire bats have been trained as scouts and mounts by the Forsaken of the Undercity and the Amani trolls of Zul'Aman. Troll bat riders are often used as reconnaissance for the Horde since the aftermath of the Third War. Following the Third War, the Forsaken stable masters began training the large bats from Lordaeron to obey them, using them to ferry those who pay for their service throughout the region. The Highborne used monstrous, elusive bats known as shadowbats as mounts during the War of the Ancients. Razorquills were a type of massive quadrupedal bat that lived on Mount Hyjal in ancient times and were adopted by haranir druids for their flight form.
+
+                During the Battle for Darkshore, Dire Bats were used as mounts by the Forsaken in their battles against the Army of the Black Moon.
+
+                A bat's meat and wings are suitable for consumption. They can eat dead insects. Their wings can also be used to fashion armor, and find use in some forsaken alchemy. Their hide can be used to fashion blankets.
+
+                Some bats' eyes are capable of seeing creatures from the Nightmare.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Bats are tameable by hunters as part of the bat pet family.]=],
+        },
+    },
+})
+-- === END: bat ===
+
+-- === ENTRY: beetle ===
+-- generated: 89ead1e9d0a1
+NS.RegisterSpecies("beetle", {
+    kind = "species",
+    title = "Beetle",
+    subtitle = "Species",
+    source = "Beetle",
+    aliases = { "scarab" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "beetle" },
+    facts = {},
+    summary = [=[
+        Beetles, also known as scarabs, are insects found in a few areas of Azeroth. Some small beetles are critters, while larger ones are beasts.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                A hardy insect that can dwell in just about any climate, the beetle is known to thrive on battlefields after the fighting has ended. Beetles commonly feed on plants and other smaller insects, though some species have developed very strange appetites. Fire Beetles feed entirely on ash, while a Lava Beetles in the Burning Steppes feast on rolled-up balls of cooled magma. Twilight Beetles are said to feed off the chaotic energies of the Old Gods, while Crystal Beetles feed on crystals that resonate with ancient energies. Tol'vir Scarabs can even go long periods of time without eating at all. The Dung Beetle is a desert-dwelling forager attracted to areas rich with dung. The Savory Beetle is the most delicious of the beetle family.
+
+                Easily mistaken for a common beetle, the sting of a sand scarab will quickly clear up the misconception should you be unlucky enough to be stung by one. Gold Beetles are in fact not beetles at all, but tiny, autonomous machines created by the Titans to clean and maintain their mighty edifices. The stinkbug is a desert-dwelling insect that defends its eggs by spraying a foul, ogre-like scent. The shells of scarabs of Tanaris are very hard. Because of that, they were hunted down to near extinction, and some of them moved to Zul'Farrak.
+            ]=],
+        },
+        {
+            title = "Subtypes",
+            text = [=[
+                - Aqir scarab, beetles connected to the aqir.
+                - Carrion beetle, carrion-eating beetles mainly connected to the Azjol-Nerub nerubians.
+                - Silithid scarab, beetles connected to the silithid.
+                - Stagshell, beetles connected to the Azj-Kahet nerubians.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Beetles are tameable by hunters as part of the Beetle pet family.]=],
+        },
+    },
+})
+-- === END: beetle ===
+
+-- === ENTRY: black_dragon ===
+-- generated: ea5bd87de85b
+NS.RegisterSpecies("black_dragon", {
+    kind = "species",
+    title = "Black dragon",
+    subtitle = "Species",
+    source = "Black dragon",
+    aliases = { "black_whelp" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "black dragon" },
+    facts = {},
+    summary = [=[
+        Black dragons are dragons with black scales who were given powers over the earth. Most of them can breathe magma, though some instead breathe fire or sometimes hot ash. Some powerful, corrupt black dragons can breathe shadowflame. Led by the Dragon Aspect Neltharion, later known as Deathwing, the black dragons were charged by the titans with protecting the earth. The ambitious Neltharion was chosen by the Old Gods to be their ultimate tool of destruction, and their corruption eventually spread to the entire dragonflight. Following the creation of the Demon Soul during the War of the Ancients, the black dragons and their minions became one of the most prominent reoccurring threats to the mortal races of Azeroth.
+
+        Black dragons have gone through many iterations of service to the Old Gods, with their race having believed to have been wholly corrupted away from their once noble purpose. In spite of this, several black dragons remained loyal to the original cause of their kindred. Among them, Wrathion, a black whelp purified of the Old Gods' corruption, saw to the death of nearly every other black dragon, including his father, and claimed his wishes to protect Azeroth. On the Broken Isles, the uncorrupted dragon Ebyssian has long lived among the Highmountain tauren under the guise of a spiritwalker named "Ebonhorn". Meanwhile in Outland, Deathwing's former Prime lieutenant, Sabellian, shepherded the growth of the Obsidian Brood, a clutch of black dragons somehow purified from their corruption by Sabellian's efforts.
+
+        When the Dragon Isles were uncovered, the Obsidian Brood returned to Azeroth and helped the Blacktalon to regain control of the Obsidian Citadel from the djaradin. In the aftermath, Wrathion and Sabellian competed to become the new Aspect of the black dragonflight. However, after they discovered Aberrus, the Shadowed Crucible and the reality of Neltharion's dark legacy, it was Ebyssian who was chosen by his brothers as the new leader of their flight. Following Fyrakk's defeat in the Emerald Dream, Ebyssian was blessed by Azeroth herself with Aspectral powers for the defense of Amirdrassil.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Life cycle and appearance",
+            text = [=[
+                Black dragons, as with all other dragons, go through various life stages before they are fully grown. These stages are divided into whelps, drakes and dragons. Whelps are the children of their kind, while drakes are adolescents and young adults. The oldest of their kind become dragons, though they appear to still grow in some capacity, as far older dragons are usually larger than their younger kindred. Traditional dragons look largely the same, akin to an immense lizard with four legs and wings sprouting along their spine. In their youthful stages, whelps seem to exclusively travel by way of flight, with older dragons flying or walking depending on their whims. The wyrm denotation usually signifies a mature dragon more than 500 years old, or simply refers to the adult stage of the dragon life cycle.
+
+                Adult black dragons' usage of magma also appears to affect some of them. While this may be a symptom of Old God corruption, as it was for their aspect, Deathwing, a number of adult black dragons show signs of glowing magma within, such as Atramedes, Sintharia, and a corrupted version of Wrathion, the Black Emperor.
+
+                Several of these dragons also take unorthodox forms to those traditionally found, such as the wylderdrake and velocidrake. As these are specified as drakes, it is unknown what their 'dragon' forms or whelp forms would look like, though they are presumably just smaller and larger variations of these appearances. With the advent of Zaralek Cavern being explored, some slitherdrakes have also been found bearing black scales, and were discovered to have been created by Neltharion within Aberrus
+
+                Black dragonkin are sometimes referred to as obsidian or onyx. The scales of the black dragonflight almost always retain their heat.
+            ]=],
+        },
+        {
+            title = "As a toy",
+            text = [=[
+                - Orb of the Blackwhelp can be purchased for from in Blade's Edge Mountains, if wearing Overseer Disguise.
+            ]=],
+        },
+    },
+})
+-- === END: black_dragon ===
+
+-- === ENTRY: blood_elf ===
+-- generated: b00416087498
+NS.RegisterSpecies("blood_elf", {
+    kind = "species",
+    title = "Blood elf",
+    subtitle = "Species",
+    source = "Blood elf",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "blood elf" },
+    facts = {
+        { "Leader", "Lor'themar Theron, Scryers" },
+        { "Faction", "Kingdom of Quel'Thalas, Horde, Illidari, Scryers, Silversun Compact, Shattered Sun Offensive, Kirin Tor, Argent Crusade, Burning Legion, Cult of the Damned, Pirate groups, Formerly:, Sunreavers, Magocracy of Dalaran, Alliance resistance" },
+    },
+    summary = [=[
+        For elves in general, see elf.
+
+        The blood elves, or sin'dorei ( , , or ) (meaning "children of the blood" in Thalassian), are high elves who changed their name after the Scourge invasion of Quel'Thalas. Their new name is a dirge, referencing both the blood of their brethren slain during the Fall, and their royal lineage.
+
+        For nearly 7,000 years, high elven society centered on the sacred Sunwell, a magical fount that was created using a vial of pure arcane energy from the first Well of Eternity. Nourished and strengthened by its potent energies, the enchanted kingdom of Quel'Thalas prospered within the verdant forests north of Lordaeron. During the Third War, however, Arthas Menethil and the Scourge slaughtered almost ninety percent of the population, then used the Sunwell to resurrect Archlich Kel'Thuzad, irrevocably tainting the fount in the process. When Prince Kael'thas Sunstrider rushed to his homeland's aid, he renamed the survivors into the "blood elves" in honor of their fallen people, then destroyed the corrupted Sunwell. The sin'dorei, however, had grown addicted to its energies and were left weakened and despondent without them. Before his departure, the Sun King left Quel'Thalas in the hands of his regent, Lor'themar Theron, while he traveled to avenge his people and find a cure to sate their hunger for magic.
+
+        The blood elves strove to rebuild Quel'Thalas and reclaimed much of their land from the Scourge. Although Kael'thas had assured his people that one day he would return to Quel'Thalas and lead them to paradise, time revealed that his promises were nothing more than lies. On the broken world of Outland, the lord of the blood elves was twisted due to his reliance on fel energy, and eventually came under the sway of the Burning Legion's supreme commander, Kil'jaeden. The blood elves fought a civil war to determine their fate, which culminated in the battle for Quel'Danas. There, the mad prince sought to usher his new master into Azeroth through a Sunwell restored but defiled, and was ultimately killed by the Shattered Sun Offensive. Prophet Velen of the draenei later used the essence of the naaru M'uru to purify the Sunwell as a fount of both arcane and holy energy.
+
+        Inspired by the Sunwell's rebirth, the blood elves entered into a shining new era in their ancient race's history. Although some remained hesitant to abandon their dependence on arcane magic, others embraced change for the betterment of Quel'Thalas; and like the phoenix that is their blazon, the blood elves and their kingdom rose from the ashes of the Fall. The blood elves' tale is one of reclamation: a return to glory for an ancient people, defined not by the tragedies of their past, but by their ability to overcome them.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Population",
+            text = [=[
+                The Scourge invasion of Quel'Thalas ended with the slaughter of roughly 90% of the high elven people. When he returned to his kingdom, Prince Kael'thas Sunstrider rallied roughly 90% of the survivors, whom he proclaimed the "blood elves" in honor of their perished king and kin. With the Scourge rampant in Lordaeron, Kael'thas formed the blood elves' healthiest warriors and magi into the Sunfury cohort and took up arms with the Alliance resistance, then joined the Illidari on Outland. 85% of the sin'dorei remained on Azeroth to reclaim Quel'Thalas. The sin'dorei in Quel'Thalas were bolstered by repatriating high elves absent during the Fall, along with Sunfury blood elves pardoned by the regent lord after the prince's betrayal. However, political strife and struggles to balance their arcane addiction divided the Azerothian blood elves, leading to the exile of dissidents (some of whom would become the void elves) and the epidemic of the Wretched.
+
+                Of the 15% of the blood elf population that went to Outland, one faction became felblood elves, with another becoming the neutral Scryers faction who remained in Shattrath City.
+            ]=],
+        },
+        {
+            title = "Physical appearance",
+            text = [=[
+                Blood elves are, biologically and physiologically, high elves.
+
+                On average, blood elven women are 5'9" tall while blood elven men usually stand around 6'3" in height, with males typically having slender, muscular, and athletic bodies. Blood elven females can possess much the same, albeit typically sporting a slim elven physique. Like the other elves, they have unusually acute senses and are able to see clearly even in low-light conditions with their keen sight. Their sharp eyes can notably see farther than those of humans. As a general rule, elves are also slim, athletic, and graceful. They are taller than most humans. Like all elves, they are considered highly attractive by the standards of most mortal races.
+
+                They typically have fairly long hair, and generally do not grow their facial hair to gigantic proportions until old age. They possess long, pointy ears, and while night elves have long, slanted ears, blood elves' ears are shorter and tend to point upwards. Furthermore, their pointed ears have been greeted with admiration or mockery by other races. Their hearing is so sharp that they can pick up the sound of a butterfly landing on a nearby flower. Humans and dwarves often make fun of their ears by comparing them to those of donkeys, swine, or—worst of all—goblins.
+            ]=],
+        },
+        {
+            title = "Eyes",
+            text = [=[
+                Blood elves' eyes are well-attuned to the dark and "pierce the gloom," a trait they thank their night elven ancestry for. They can also visually identify the hue of arcane energy around objects or people. Their eyes glow with magical energy, the color of which depends on the individual elf's source of power, or prolonged exposure to a certain kind of magic.
+
+                In World of Warcraft, blood elves have access to varying shades of eye colors:
+                - Green, denoting fel corruption. When the Sunwell was destroyed, the blood elf magisters rebuilt Silvermoon using demonic energies; living in proximity to this gave many blood elves fel-green eyes. The corruption will fade eventually, but the process takes time.
+                - Gold, signalling a connection to the Light-infused Sunwell. With the blood elves' fount of power restored, the well has cleansed some blood elves' fel corruption. Blood elf paladins and priests, who are attuned to the Light and linked closely to the Sunwell, are commonly depicted with golden eyes.
+                - Blue, their natural high elven eye color. This was a character customization option added in Shadowlands, to give the blood elves (and void elves) high elf customization options. By the time of the war against the Primalists, enough years had passed for some blood elves' eyes to return to their original blue color.
+                - Light purple, likely representing arcane energy, as the raw substance of arcane power is often depicted as violet. They also have a defined iris and white sclera.
+
+                Some sources depict them differently, and with other eye colors:
+
+                - Several blood elves in Hearthstone (and the old Trading Card Game) are depicted with fiery orange eyes. Lady Liadrin's appearance in Hearthstone is generally thought to have been a precursor to players receiving golden eyes in World of Warcraft.
+                - In The Frozen Throne, blood elven eyes were depicted white and pupil-less, both in-game and in official artwork. A possible explanation for this is that when the blood elves were first exposed to fel magic, it took a while for their eyes to change. In classic World of Warcraft, blood elves had normal white eyes with pupils, which was also depicted in the Sunwell Trilogy and on some Hearthstone cards.
+                - Some blood elves have been shown with deep purple eyes, which seems to be associated with several power sources. When Valeera Sanguinar absorbed the magic of a naga sea witch's trident, her eyes instantly turned purple like the magic of the weapon. Similarly, an artwork by Red Knuckle showed a blood elf with purple eyes due to his warlock powers. Several pieces in Hearthstone show blood elves with purple eyes, some with an explicit link to the Void. In World of Warcraft, void elves have access to both light and dark purple eyes, but blood elves only have the light; this is likely because while light purple indicates arcane magic, dark purple is associated with the void, which is outlawed in Quel'Thalas.
+                - The novels Tides of Darkness and Beyond the Dark Portal did not suggest there was a magical component to high elven eyes; for example, Lor'themar Theron's were described as dark brown and Alleria Windrunner's were described as emerald green. This idea has not been revisited since, and newer material tends to depict all pre-Third War high elves with blue eyes (with exceptions, such as Anasterian's golden eyes in Reforged).
+            ]=],
+        },
+        {
+            title = "Aging",
+            text = [=[
+                Blood elves can potentially reach up to several thousand years of life. It appears that physical maturation is roughly on par with human aging, as seen with several young elves (such as Valeera Sanguinar, who was a child during the Scourge invasion yet physically mature a few years later), but only up to a point. The aging process appears to even out at around their physical peak before their aging becomes more sporadic and typically elven.
+
+                How fast they age precisely is unknown, but the oldest of their kind seem to be roughly 3,000 years old. Anasterian Sunstrider, the High King of Quel'Thalas, was extremely long-lived, having presided over a number of long-standing conflicts and died in around his three-thousandth year. By this time, his physical appearance had become elderly and wizened, suggesting that typical blood/high elven old age is induced around that time period. Lady Liadrin specifically attributed his elderly appearance to his 3,000 years of age in Blood of the Highborne.
+
+                In addition to this, the blood elven engineers in the Secret Level Powerup told Prince Kael'thas that they "built Dalaran's original defenses". Given that the events of the Secret Level Powerup take place in the Third War and the original defenses of Dalaran were erected almost 2700 years prior to this, this would lead us to assume that the engineers themselves were older than this. However, because of the fact that the blood elven engineers only exist in a secret level, the extent of which they are canonical is debatable, as specified in their article. Jaina Proudmoore also mentions that the Sunreavers contain members who had taught humans magic to begin with, implying that some among them are over two thousand years old. This was further muddied by the addition of Lorash Sunbeam, a blood elf whose backstory explicitly puts his age at over 7,000: he was born after the exile of the Highborne, but before Quel'Thalas was founded, meaning that he was a Highborne night elf and among those who gained high elf forms after the creation of the Sunwell. This would make Lorash by far the oldest known Thalassian elf in the lore, but also creates inconsistencies.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                The term "blood elf" itself is a cultural identity: a show of respect and honor for the fall of the high elves, the destruction of the Sunwell, the near-annihilation of their kingdom, and their rebirth from its ashes. It is also a reference to their royal lineage—their bloodline—as descendants of the Highborne. As a culture, the sin'dorei have retained the look and feel of their fallen quel'dorei kingdom, but they have developed a greater penchant for red. Crimson-red robes, decor, and armor have become far more commonplace within their society, a reference to the blood of their many brethren who perished in the Third War.
+
+                The traditional blood elven colors are red, gold, and to a lesser extent blue, all of which can be seen on their racial crest, the Icon of Blood.
+
+                In general, the blood elves are a proud, pragmatic, and somewhat jingoistic people; they place great emphasis on their love for their homeland and are ruthless to their enemies, as demonstrated by many of their in-game quotes. Their reputation for isolationism is well-earned, and many prefer to keep to their own kind. Esara Verrinde was described as a misfit among her people, since most of the sin'dorei are content to live out their entire lives in the confines of Silvermoon City, while she spends most of her time on the road as the Magisters' Seeker of Wisdom. However, they are not an evil people. Blood elves are a resilient race of survivors, and their most prominent figures stand as beacons of courage, tenacity, and the strength to fight on, regardless of what foes stand in their way.
+
+                The Sunwell was a defining aspect of blood elf culture. The founder of their kingdom's testament to their Highborne heritage, and the Well of Eternity their forebears gloried in, the Sunwell conferred power and longevity upon the elves and blessed their land. Its loss in the Third War compounded the misery of the survivors, who incorporated its remembrance into their quest to recover whatever slivers of its power they could. Its eventual restoration heightened spirits among the beleaguered blood elves and greatly contributed to their rebuilding efforts in Quel'Thalas. For the clergy and the Blood Knights, the restored Sunwell provided a tangible source of power through which the Light could be drawn. To many blood elves, there is no cultural distinction between the Sunwell and the Light; their paladins consider themselves chosen champions of the sun.
+
+                The blood elves reflect differently on the pursuit of power and sustenance that dominated their society during the years the Sunwell was lost to them. The fall of Kael'thas, whose addiction to fel magic ended his reign in disgrace and nearly damned their people, was a harsh lesson to many blood elves and reinforced the value of their arcane traditions, while the sacrifice of M'uru and the restoration of the Sunwell inspired the Blood Knights towards redemption. With this renewed focus on the blood elves' restored Sunwell and a bitter awareness of the risks of pursuing power, dark sorceries that might imperil their people and power source are subject to sanctions where they are not forbidden. Yet some blood elves, whether hesitant to embrace change or seeking power to bolster Silvermoon independently of the Sunwell, instead delve deeper into the mysteries of dark magics. Those who disregard these strictures entirely risk exile, but those who act within their confines are at least tolerated. Blood elf culture can be said to have come full circle in this regard, as the irony of descendants of the Highborne regulating dangerous magic as their night elf banishers once did is not lost on historians.
+
+                The loss of the Sunwell as a source of pure arcane energy, its restoration as a font of Light, and the purification of the Darkwell into the Dawnwell marked periods of change in blood elf culture. Theirs is the blood of the Highborne, and the sin'dorei inherited their forebears' hesitance to relinquish the wells of power that both sustained their way of life and attracted powerful and malevolent forces bent on their corruption. Encouraged to trust in the resilience of their people, the sin'dorei ultimately joined their fellow elves in the creation of a lesser well, harmonized in its magical properties. Although hallmarks of sin'dorei culture persist in the retention of its arcane and Light components, the Dawnwell is not the inexhaustible font of power the Sunwell was.
+
+                The intricate dance of sin'dorei politics is as pertinent to the Thalassian aristocracy as it is to the regency. In wartime, the crown sends representatives of the Silvermoon Court to curry favor with the blood elven nobility in the hope of additional funding and support for its military factions. While much of the quel'dorei nobility was annihilated during the Scourge invasion of Quel'Thalas, and estates were lost even to survivors, others survived the Scourging and reclaimed their holdings; the restoration of Quel'Thalas to its splendor saw a resurgence of the noble soirees that shaped the fates of generations. The haughty nobles and prestigious Magisters of Silvermoon can be as ruthless as the assassins of Murder Row, whose "services" they have been known to render in the settlement of political disputes.
+
+                The blood elves celebrate Midsummer; the holiday is known as Dawnsummer Festal to the sin'dorei. It is a time to both revel and reflect before the bonfires, with an eye towards the rising Dawn. A cherished and ancient tradition, Dawnsummer Festal did not go uncelebrated even in the days after the Fall, for the people of Tranquillien strived to maintain the custom and defy the cold dark of the Ghostlands. Celebrants engage in such festivities as the Midsummer Ball on the Eve of the Phoenix, held on the Isle of Quel'Danas. The festival, known to the blood elves' ancestors as the Summer Festal, predates Silvermoon itself and was once hosted by the House of Sunstrider. It is said the Sunstriders conjured billowing pyres on each evening of the celebration.
+
+                In the past, Quel'Thalas hosted bright, pompous ceremonies with mock battles and pageantry, but the various calamities the former high elves have had to endure have caused them to become much grimmer and more bitter. While they still love their luxuries and comforts, they now consider such excessive displays to be distasteful in the wake of the tragedies suffered by their people.
+
+                Blood elven architecture is of the same illustrious and elegant design as it was when High King Dath'Remar Sunstrider founded Quel'Thalas. It involves pendulous creations of wondrous curves and columns, their designs involving natural, floral, flowing, and animal motifs. Their fountains seem to defy physical boundaries, creating or warping water in impossible ways.
+
+                A frequent consumer of bloodthistle is called a "thistlehead" and looked down upon in polite blood elf society.
+            ]=],
+        },
+        {
+            title = "Language",
+            text = [=[
+                Blood elves speak Thalassian, the language of their ancient race. They originally spoke Darnassian, leading to some overlap and linguistic similarities between the two languages, but with time their language evolved to the modern one. By the time of the Second War, their elder tongue had been almost forgotten.
+
+                In World of Warcraft, blood elf players speak Thalassian and Orcish. Several of their common sayings have been translated by the Warcraft Encyclopedia and can be found here.
+
+                In contrast to their night elven cousins, blood elven naming conventions tend to favor the concepts of the day, the sun, and brightness/light/fire over the night, the moon, and darkness. A prefix referencing one in some way ("Brightwing," "Sunhallow," "Dawnglow," "Blazefeather," etc.) is characteristic of many blood elven surnames. However, others eschew this altogether and have fairly standard elven names that evoke no such imagery; Lor'themar Theron himself is a prominent example of this.
+
+                Some blood elves changed their surnames as a further homage to their fallen people and loved ones, taking names such as "Bloodvalor," "Bloodblade," and "Bloodwrath." This custom is particularly prevalent within the Blood Knight order. A number of blood elven ranks, titles, and organization names are similarly fashioned, such as bloodwarderss, blood mages, blood lords, and, most prominently, the Blood Knights.
+            ]=],
+        },
+        {
+            title = "Classes",
+            text = [=[
+                Blood elves are often represented through the hunters of the Farstriders, the mages of the Magisters, and the paladins of the Blood Knights. They can also become rogues, warlocks, warriors, priests, death knights, monks, and demon hunters. The Frozen Throne marked the debut of blood elven blood mages, spellbreakers, dragonhawk riders, priests, and sorceresses, the latter three being the post-Third War incarnations of their high elven selves. Blood elf members of the Cult of the Damned have demonstrated the ability to become necromancers, while High Botanist Freywinn is an arcanist close to the plants of Outland. The nethermancers study the stars and the space between them, allowing them to channel energy between objects. Blood elves are one of only three races to successfully complete demon hunter training, along with the night elves and void elves.
+            ]=],
+        },
+        {
+            title = "Technology",
+            text = [=[
+                The blood elves keep and control a large number of arcane-imbued golems to reinforce the Silvermoon Guard. These hulking, robotic constructs serve as Silvermoon City's elite patrol force, with the ability to seek out enemies wherever they hide. They were once used as a propagandistic tool by the Magisters to periodically remind the citizens that the laws of Silvermoon must be obeyed. The golems were created by the blood elves' quel'dorei forefathers many years before the Fall, which left several in states of disrepair. Courtesy of Magister Astalor Bloodsworn's experimentation, some arcane golems have been strengthened with anguish.
+
+                As part of the Thalassian navy, the blood elves use elven destroyers crewed with highly-skilled elven seafarers; these swift-sailing vessels were prepared to engage the enemy wherever they might be found. Lord Admiral Daelin Proudmoore of Kul Tiras described them as faster and lighter than human ships; carrying fewer weapons but compensating with their speed.
+
+                The blood elves under Prince Kael'thas and Kil'jaeden's command created bulkier golems surging with fel power. The Sunreaver Onslaught later elaborated upon this design, creating new constructs capable of more diverse and powerful abilities, absent the infusion of fel magic. Furthermore, the blood elves have acquired the use of blood golems, titanis constructs forged in the Throne of Thunder. Individual golems are activated by infusions of anima, which can be performed manually by crystals attuned to the essence, but proficient manipulators of blood magic can activate the golems in rapid succession.
+
+                On Outland, the Sunfury blood elves created the mana bomb, an arcane-based weapon capable of great destruction. Both Kirin'Var Village and the Cenarion Thicket were annihilated by the mana bombs' force, while another was engineered for an attack on Theramore Isle; further empowered by the Focusing Iris, the bomb destroyed the entire isle. The blood elf Sunreavers collaborated with the mages of the Kirin Tor to produce Tactical mana bombs, but their volatile nature makes them ill-suited for use by rank-and-file soldiers.
+
+                Floating crystals adorn several blood elven cities and outposts. These come in two flavors: the fel crystals (referred to as Burning Crystals on Sunstrider Isle) and mana crystals (sometimes called arcane crystals). The former is a device created by the Magisters to store the demonic energy used to empower Silvermoon in lieu of the Sunwell. They were once strewn around Quel'Thalas, but were removed after the Sunwell was restored and thenceforth redeployed sparsely on battlefields abroad. The mana crystals are a less corruptive creation (and implicitly the original form of the fel crystals), used to manipulate arcane energy. Additionally, the mana crystals can be used to scry, power defenses, strike at aerial enemies, and create magical shields over towns and outposts. The mana crystals are blue in their natural state, but the blood elves occasionally color them red for aesthetic purposes.
+
+                An Orb of Translocation is a swirling red orb device used to teleport oneself either short or far distances within the world. The one in the courtyard of the Ruins of Lordaeron is a gift from the sin'dorei to the Forsaken.
+            ]=],
+        },
+        {
+            title = "Familiars",
+            text = [=[
+                The blood elves' most common mount is the hawkstrider, a cockatrice-like creature that appears to be native to the forests of Quel'Thalas, found nowhere else in Azeroth aside from in the blood elves' care. When Prince Kael'thas led his followers to the ruined world of Outland, the vibrant hawkstriders that were brought with them proved to be welcome reminders of the blood elves' beauteous home in Quel'Thalas. Valued for their trustworthiness and speed, these colorful avian creatures embody the inherent splendor of the forests within the blood elven kingdom. While tragedy has befallen Quel'Thalas in recent years, the hawkstriders remain an integral part of the elves' day-to-day lives.
+
+                Dragonhawks are another creature the blood elves have a positive relationship with. They have been used as flying mounts and have battled alongside their elven masters in several conflicts. Farstriders trained as dragonhawk riders mounted them for an aerial assault against the Scourge, and the blood elves employed this tactic against Arthas in Northrend during both their visits.
+
+                Prior to the Third War, the mana wyrms served as guardians to the various crystals and arcane structures around the elven kingdom; however, many fell into madness after the Scourge invasion of Quel'Thalas. The lynxes and treants were also once allies of the elves, but many became hostile in the wake of the kingdom's fall. More recently, mana wyrms have been deployed by the blood elves on the Isle of Thunder, as a countermeasure against hostile magic-users. The mana wyrm molt is of ecological significance in Eversong, as it regulates the flow of arcane magic from the ley lines in the blood elves' forest.
+
+                Some time after the restoration of the Sunwell, Ranger-General Halduron Brightwing renovated the grounds formerly owned by Magister Duskwither into a conservation for the lynxes, dragonhawks, hawkstriders, mana wyrms, and butterflies, along with unicorns returned to Eversong since the healing of the Ghostlands.
+
+                During the Third War, blood mages had the ability to call phoenixes from the Firelands. Kael'thas Sunstrider was loyally served by the "Phoenix God" Al'ar, whose child Belo'ren guards the Sunwell Plateau. The sin'dorei mage Jeron Emberfall is a summoner of phoenixes, and Grand Magister Rommath also has a phoenix familiar.
+
+                Blood elves have been shown to keep cats and dogs around their cities and settlements, while employing all manners of arcane-empowered indulgences, such as magical brooms to sweep the streets, and flower ornaments found in magical levitation.
+            ]=],
+        },
+        {
+            title = "Symbolism",
+            text = [=[
+                The blood elves use a phoenix as their main motif. It can be found on their banners, their racial crest), weaponry, buildings, tents, and many other sightings. Metaphorically, the nature of the phoenix represents their "rebirth" from the ashes of their sundered brethren — they metaphorically 'died' as high elves and were reborn as blood elves, stronger for having been broken. There are several variations of the crest:
+                - Gold phoenixes on red backgrounds represent the blood elf capital of Silvermoon City and the Kingdom of Quel'Thalas. The banners and tabards of the city and its Court are emblazoned with this design.
+                - The Blood Knight order also uses the phoenix of Quel'Thalas emblazoned on their tabards, only recolored a deep crimson against a black background.
+                - The Sunfury forces expand on this design, portraying the phoenix with two heads instead of one.
+                - The tabard of the Sunreavers appears to depict a more abstract phoenix (although its avian design could also be based on a dragonhawk).
+                - A gold-on-blue variation of the phoenix, ambiguously used by the Silver Covenant, also decorates the blue versions of sin'dorei tents.
+                - The neutral areas of Silvermoon City are marked with gold phoenixes against blue/grey backgrounds.
+                - The Silversun Compact is represented by a silver phoenix.
+            ]=],
+        },
+        {
+            title = "Faith and customs",
+            text = [=[
+                The blood elves venerate the sun in their culture, and have incorporated it into their social greetings and farewells. This reverence is traced to the blood elves' Highborne forebears, who forsook the moon and embraced the sun in a final rejection of kaldorei faith.
+
+                As high elves, many blood elves were once followers of the Light and members of the Thalassian priesthood. They were taught to revere the Light when they were young. The technique of channeling the positive energies into healing energy waves was notably developed first by the high elves, and later taught to humans. Vandellor was known as the High priest of Quel'Thalas, and some were part of the original Order of the Silver Hand. The Thalassian priesthood warned strongly against the hazards of the Void.
+
+                Following the Scourge invasion of Quel'Thalas, however, most of the survivors became disillusioned with the Light, holding it in contempt for failing their homeland in its hour of greatest need. One of the most prominent followers of this mindset was the High priestess Liadrin, who renounced her vows to the Light, and later came to incorporate the notion of "bending" the Light to her will. Though some blood elven priests remained faithful in the Light's guidance, the Blood Knights saw themselves as its true masters as a result of this dominion: the other paladins of the world were forced to live by a strict moral doctrine when wielding the Light and its blessings, yet they had cunningly circumvented this by using Prince Kael'thas' teachings on the captured naaru M'uru, siphoning his Light-given energy to fuel their paladin abilities.
+
+                By the time of the invasion of Outland, the priest trainers of Quel'Thalas said that the path of a priest was often misconstrued as a path of pacifism; and for the blood elves, this couldn't be further from the truth. Not only do they mend bone and spirit, but they also act as a fist of vengeance for those who would transgress against the sin'dorei. The trainers also refer to giving "sermons," a phrasing largely associated with holy blessings and, by extension, Light worship. Note that blood elven priests are separated from the Magisters.
+
+                Following the restoration of the Sunwell, now a mixture of both holy and arcane power, the Blood Knights abandoned wielding holy energies by force and returned to their old ways. Through the Sunwell, they would ask for the Light's blessing to wield their powers. It is a harmonious relationship, free of the pain and discord of their previous method, they no longer suffer from its associated negative effects. To wield the Light through the Sunwell, a typical Blood Knight must have strong willpower and faith in their own ability. Although possible to "steal" the Light from the Sunwell in the same way they did from M'uru, Lady Liadrin has moved the Blood Knights away from that type of abuse.
+
+                The Magisters, the Farstriders, the Blood Knights, and the rogues of Murder Row often find themselves at odds for their differing beliefs, ideals, and methods.
+
+                Every year, a champion of the blood elves is asked to perform an act of remembrance in honor of those who fell to the Scourge. That champion then carries a lantern containing flames of remembrance taken from the Sunwell itself.
+            ]=],
+        },
+        {
+            title = "Magic addiction",
+            text = [=[
+                For seven thousand years, the elves of Quel'Thalas have been sustained by the Sunwell, slowly becoming dependent upon its power. After its destruction in the Third War, the sin'dorei were forced to deal with the sudden relapse of their addiction to arcane energy. Like their Highborne ancestors after the Well of Eternity was destroyed, the sin'dorei spent their waking days struggling with their curse. Through Illidan Stormrage in Outland, Prince Kael'thas Sunstrider acquired the teachings of stripping magic from other sources, then instructed Grand Magister Rommath to spread these teachings back home in Quel'Thalas, as a way to sate—but not cure—the elves' addiction to magic. The knowledge was passed down until all blood elves had learned the techniques necessary to draw arcane energies from crystals, artifacts, creatures, or even mortals who commanded such power. It became an increasingly essential part of the elves' lives. While they did not abstain from draining arcane power directly, they were careful to keep their addictions under control, keeping the power their new abilities offer while maintaining self-discipline. Those who lost control over their addiction were changed into wretched, and invariably fell into insanity and corruption.
+
+                On several occasions after the Sunwell's defilement, Prince Kael'thas publicly asserted that his people would die unless they found a new source of magic. While there can be no doubt that withdrawal from prolonged exposure to arcane magic was a very unpleasant process, technically, though, the prince was mistaken. According to the top priests and medics on Azeroth, the only high elves who perished due to the Sunwell's loss were the very old, the very young, and those already in poor health. This is not to say, however, that withdrawal from magic would leave the elves unharmed. On the contrary, permanent mental or physical damage is possible. Even so, the prince's relatively quick acceptance of dire measures (e.g., draining magic from demons) was by no means characteristic of blood elves in general. Those who knew of Kael'thas' agreement with Illidan were for the most part convinced of its necessity. Those on Azeroth only drained magic from small mana-bearing vermin, which was a far cry from draining magic from demons. Yet, as their hunger grew, blood elves were becoming increasingly inured to the things they must do in order to obtain more magic.
+
+                Spymaster Mathias Shaw reported that blood elves were addicted to both arcane and fel magic. However, this is nothing but a misconception, as the demonic nature of the crystals within Quel'Thalas was not disclosed to the public, the Magisters knowing their people would not embrace fel magic as their desperate brethren in Outland had. Notably, fel was dismissed as an alternative to arcane magic by Magister Duskwither, whose attempts to purify it for consumption ended in failure. In the end, Kael'thas Sunstrider's addiction to fel magic was the very reason his brethren in Silvermoon turned against him.
+
+                Since Prophet Velen used the essence of the naaru M'uru to purify the Sunwell, now a fount of both arcane and holy energy, the blood elves have entered into a shining new era. With this inspiring turn of events, the elven addiction has - for the most part - begun to come back under control, as it was before the well's loss. With Regent Lord Lor'themar Theron's encouragement, the ability to sate their addiction conveniently via the Sunwell, and the plight of the Reliquary to free the elves of what remains of their addiction for good, the blood elves are on a far more efficient (and less dangerous) path to be free of their bane. Although some elves remain hesitant to abandon their dependence on arcane magic, others have embraced change for the betterment of Quel'Thalas. The blood elves no longer required draining magic to keep in good health, and their crippling addiction is sated once more, if not conquered completely.
+
+                The innate addiction to magic the Sunwell instilled in the Thalassian people was altered with the advent of the Dawnwell, whose components include an extract of the arcan'dor tree. Gifted to the blood elves by their nightborne allies, arcan'dor extract brought the shal'dorei's own arcane thirst into balance. A period of adjustment was expected for the sin'dorei.
+            ]=],
+        },
+        {
+            title = "Leadership",
+            text = [=[
+                Prior to the Third War, Quel'Thalas was ruled by a monarchy, with High King Anasterian Sunstrider as the last high elven monarch. His long rule, which lasted at least roughly 2,800 years, was complemented by the Convocation of Silvermoon, a high council of elven lords who had vowed to assist House of Sunstrider in keeping Quel'Thalas safe.
+
+                In the wake of the utter destruction of Quel'Thalas' leadership, Prince Kael'thas Sunstrider went on to become the sole leader of the newly named blood elves. Though still essentially a monarch, Kael'thas did not appear to officially take the elven crown, instead styling himself as the "Lord of the blood elves" and "The Sun King." He also decided not to revitalize the Convocation, and instead commanded Lor'themar Theron, the former second in command to Ranger General Sylvanas Windrunner, to act as Quel'Thalas' regent while he traveled to Outland.
+
+                After the betrayal and death of Prince Kael'thas, Lor'themar has become the sole leader of the blood elven people. With the Sunstrider dynasty defunct, the crown is unclaimed, and even Lor'themar himself has opted not to take it - or restore the Convocation - instead retaining his role as the "Regent Lord." He finds ruling Quel'Thalas to be a difficult balancing act between practical necessities and higher ideals for his people, and as such has no intention of starting his own dynasty. Furthermore, he believes that no one remains with a right to the crown of Quel'Thalas, and has respected Kael'thas' decree that Anasterian would be its last king. The regent lord presides over the Silvermoon Court, whose major factions comprise the blood elf government, and whose leaders also serve as advisors to the regent.
+            ]=],
+        },
+        {
+            title = "Relations",
+            text = [=[
+                The blood elves took their name to honor the high elves slain during the Scourge invasion of Quel'Thalas, and have divided opinions on those who remained outside the kingdom after its fall. Some high elves absent for the Fall rejoined the blood elves, but others remained loyal to the Alliance, and turned away from Quel'Thalas in its hour of need. Some such quel'dorei consider the sin'dorei traitors for allying with the races of the Horde, whom they originally left Quel'Thalas to fight. Among the elves within Quel'Thalas, the ethics of draining mana was also a contentious issue; dissension from the commander of Quel'Lithien Lodge and his followers resulted in their banishment. For their opposition to the sin'dorei in Dalaran, and later their indiscriminate violence against the Sunreavers when the blood elves were expelled from the city, the high elves of the Silver Covenant were reviled as traitors and murderers by the blood elves in Silvermoon. This long-standing feud came to a close during the War of Light and Shadow, when the Sunreavers and the Silver Covenant -- what remained of high elves as they once were -- united to defend Silvermoon from the Devouring Host and disbanded their factions in the battle's aftermath. Their leaders then formed the Silversun Compact, a union of blood elves and high elves oathbound to defend Azeroth together.
+
+                In addition to the cosmic opposition of their favored magics, the blood elves and void elves have incompatible philosophies and divergent loyalties. Disagreements on policy in the wake of the Sunwell's restoration led to splintering between the sin'dorei: most embraced the restored Sunwell and saw the downfall of Kael'thas as a warning against corruptive sorcery, but some denounced the Sunwell as a flawed and complacent solution to their need for sources of power, believing the blood elves ought to harness many -- no matter how taboo or corruptive -- to allay the loss of any one. The Void was one such power. For the threat his chosen course of study posed to the Sunwell, and pursuing it with research owed to the betrayer of Quel'Thalas, Magister Umbric and his followers were exiled from Silvermoon. Some void elves were deeply embittered by their exile, and came to despise the blood elves and Silvermoon.
+
+                In turn, some blood elves scorned the void elves for endangering the prosperity their people had fought to reclaim. Families were divided and estates were confiscated from the exiles, whose asylum in the Alliance put them at further odds with their brethren in the Horde. The void elves' ranks were bolstered with sin'dorei defectors and quel'dorei wanderers, some of whom willingly replicated the ritual that transformed the first generation of void elves; the bitterest ren'dorei would rather stand apart from the sin'dorei in the Great Dark Beyond than live at the mercy of the Magisters in a city of the Horde. Yet not all sin'dorei consider the ren'dorei lost, and some void elves hope to improve the blood elves' opinion of their people. For their contributions during the War of Light and Shadow, the blood elf leaders awarded ren'dorei in good standing with Silvermoon an embassy, improving relations between their peoples.
+
+                The sin'dorei have longstanding strife with their neighbors, the Amani forest trolls. The blood elves' Highborne forebears were killed on sight when their quest to claim a new homeland led them into Amani territory, provoking a conflict that devastated the Amani at its zenith and redrew the border between their territories to the Amani Pass. The losses inflicted by Arthas upon the elves upset the balance of power between Silvermoon and Zul'Aman, but the blood elves' entry into the Horde thwarted the Amani's renewed aggression. This alliance exacerbated the Amani tribe's enmity towards both the elves and the Horde, for the Old Horde had failed to drive the elves from Quel'Thalas, and the New Horde had accepted those same elves as allies. Only faced with the Devouring Host's threat to both their nations were the ancient enemies compelled to cooperate and uphold a peace treaty, but the blood spilled across millennia of conflict is not easily forgotten.
+
+                For 2,000 years the elves of Quel'Thalas studied, served, and even helped govern in Dalaran. Relations between the two magical kingdoms deteriorated during the Third War, when surviving leaders of the Kirin Tor were alleged to have enabled the Alliance resistance's attempted massacre of the sin'dorei fighting for Dalaran at the Kirin Tor's request. Relations were further strained when Quel'Thalas joined the Horde, but the Nexus War prompted the re-establishment of diplomacy. During the Alliance-Horde war, however, the blood elves' representatives in Dalaran were purged from the city, and the forces of Silvermoon and Dalaran clashed as enemies. Years after the war, the Kirin Tor's new leadership once more declared Dalaran neutral ground from which the factions of Azeroth could combat a threat to their world, but the regency of Quel'Thalas was hesitant to return, citing the murder of blood elf magi under the same auspices. Though sharing those misgivings, the Horde's Warchief committed their faction to the war effort, and with notable exceptions the Sunreaver blood elves rejoined the Kirin Tor. At the behest of Esara Verrinde, the blood elf Magisters also assisted the Tirisgarde in their efforts, although Grand Magister Rommath, onetime archmage of the Kirin Tor and a fierce critic of his people's involvement with Dalaran, expressed little faith in the Kirin Tor's ability to remain impartial.
+
+                The Thalassian elves have some history with the red dragonflight, most of whom prefer to transform into elves (specifically sin'dorei) when assuming their visage forms. It was Alexstrasza who personally gifted Quel'Delar to Anasterian Sunstrider. Her consort Korialstrasz also maintained an interest in the elves' affairs, arriving only narrowly too late to save the Sunwell from Arthas. For their shared Highborne heritage and addiction to magic, the Sunfury blood elves developed a kinship with the naga, but the sin'dorei left behind on Azeroth found only enemies in their serpentine kin. Naga are troublesome foes for blood elves, as their proficiency in draining magic makes them hazardous to the blood elves' arcane life essence. The blood elves established Azeroth's first major contact with the haranir, whom they declared honorary citizens of Silvermoon for saving Eversong Woods from the Lightbloom.
+            ]=],
+        },
+        {
+            title = "Diplomacy with the Horde",
+            text = [=[
+                The blood elf nation was committed to the Horde by its regent lord, on the authority of its prince, in Year 25, at a time when the blood elves faced ruin and their former allies in the Alliance were no longer willing to fight for Quel'Thalas. Despite the elves' history of warfare with the orcs, Lor'themar Theron came to recognize Thrall's Horde and the Old Horde as separate entities, while Thrall and Cairne Bloodhoof saw great promise in the blood elves and considered it an act of honor to support a race facing extinction. Thrall, who sympathized with the betrayal the elves had suffered during the Third War, was apprised of blood elf history by his fellow Horde leader Sylvanas Windrunner -- a key advocate of the sin'dorei -- and acknowledged their quest to reclaim their glory and identity as a struggle familiar to the orcs. Pragmatically, the blood elves offered the Horde quel'dorei skills, weaponry, and knowledge of magic. Their arcane mastery was particularly valuable to the Horde, as it had previously lacked in that area.
+
+                An insular and isolationist people by nature, some blood elves view their deployment outside of Quel'Thalas as a nuisance, but others have integrated fairly well into the wider Horde, coming to appreciate its vastly different cultures that still permit theirs to exist in its own right. An alliance out of convenience and survival has grown much warmer with time, enough that the blood elves have turned down offers to rejoin the Alliance on multiple occasions. Modern blood elves are largely proud to be a part of the Horde after the struggles the faction supported them through, with Silvermoon now having a lucrative place at the Horde Council table. The blood elves' historical association with Dalaran notably benefited the Horde, who gained access to the city through the efforts of their elven allies. The blood elves later formed the Reliquary as a Horde counterpart to the Explorer's League.
+
+                After the Cataclysm, Ashra Valandril was chosen by the blood elven leadership to represent the blood elves in the new Horde militia, the Garad'kra. In addition to the sin'dorei diplomats and advisors stationed in territories of the eastern and western Horde, some blood elves joined the Horde's core military and rose to such ranks as general. Blood elves have also been inducted into the Kor'kron Guard, bodyguards to the warchief and the Horde's elite fighting force. In return, orc soldiers reinforced Quel'Thalas; and as long-term members of the Horde, the blood elves have come to lament conflicts they cannot call upon the orcs to solve.
+
+                The relationship between the Darkspear tribe and the sin'dorei is a complicated one. Some blood elves (such as Paelarin) appear openly hostile to the trolls, going as far as to refuse them service despite their shared allegiance. On the other hand, Chieftain Vol'jin himself had an amiable and respectful relationship with both Lor'themar Theron and Halduron Brightwing, who were among the first blood elves to shed the haughty prejudices of their kind in the aftermath of the Scourge invasion. As time has gone on, relations with both trolls as well as the other Horde races have improved. In the aftermath of the failed Broken Shore excursion, various blood elves expressed concern for the well-being of Horde soldiers and Vol'jin. Numerous blood elves attended the funeral for the latter and answered the call to arms to avenge him, their Regent Lord additionally serving as one of the slain Warchief's pallbearers. Having suffered oppression and subjugation at the hands of the Amani Empire, the Darkspear delegation added their grievances to the blood elves' in Harandar, where their shared heritage was revealed. As allies in the Horde, the Darkspear and the blood elves have blunted Amani aggression towards Quel'Thalas together.
+            ]=],
+        },
+        {
+            title = "Forsaken",
+            text = [=[
+                The blood elves developed a relationship with the Forsaken due to Sylvanas Windrunner, the former Ranger-general of Silvermoon, who was slain in defense of their kingdom and raised into undeath by Arthas Menethil. The banshee queen claimed to consider herself one of the foremost protectors of Quel'Thalas even in death, and repeatedly offered assistance in the form of supplies and troops. The blood elves initially feared a trick, but ultimately relented and allowed Sylvanas to station Forsaken troops in the Ghostlands to reinforce the overstretched sin'dorei military. Some citizens of Quel'Thalas hailed their former Ranger General as a hero and a loyal ally, who'd given her life to protect Silvermoon and continued to assist it in undeath, but others scrutinized her motives. Sylvanas had fraught relations with the Silvermoon Court, among whom she counted two of her closest friends in life, and some blood elves struggled to reconcile the dark rangers of the Forsaken with the brethren they'd seen die. Yet however uncomfortable a reminder of the Scourge their undead allies may be, the blood elves and Forsaken stand united against their common foes in the Eastern Kingdoms. The darkfallen of the Forsaken stand with the sin'dorei even if the Ruins of Lordaeron have become more their home than Silvermoon.
+            ]=],
+        },
+        {
+            title = "Nightborne",
+            text = [=[
+                The blood elves formed a special kinship with the nightborne, both due to their shared history of magical withdrawal issues and being descended from fellow Highborne elves. The blood elf expedition force joining the resistance to liberate Suramar City heightened camaraderie between the two groups, for contrary to the distrustful and pragmatic attitude the night elves took to the conflict, the blood elf army led by Lady Liadrin expressed messages of hope and empathy to the nightborne. After the Nightfallen rebellion, the blood elf leaders agreed that the sin'dorei and shal'dorei kingdoms had much in common, and courted them for alliance. The blood elves endorsed the Horde as a means of preserving the nightborne's cultural autonomy, and as a reliable force to help ensure the safety of both of their people's against the outside world; something that could be a great benefit to the nightborne as it had come to be for the blood elves. This contributed greatly to the nightborne choosing to join the faction. The marriage of Lor'themar Theron and First Arcanist Thalyssra united the two Highborne kingdoms further, but the respect and loyalty between their peoples run deeper than simply the union of their leaders: as the blood elves rode to the nightborne's aid in their hour of need, the nightborne have vowed to honor their debt to Quel'Thalas and stand by the blood elves through thick and thin.
+            ]=],
+        },
+        {
+            title = "Diplomacy with the Alliance",
+            text = [=[
+                Historically, the humans were the high elves' first allies after the Great Sundering, and an oath of loyalty was sworn by the high king of Quel'Thalas to the Empire of Arathor for their aid in the Troll Wars. However, the high elves' regard for that compact did not survive the empire's collapse into the Seven Kingdoms, and by the Great Wars many high elves had grown isolationist. Relations were at a nadir when the high elves became the blood elves, for Anasterian's acrimonious secession from the Alliance of Lordaeron had prejudiced it against the elves, and the sin'dorei faced discrimination in the Alliance resistance. An attempted massacre of the blood elves by the human grand marshal and the blood elf prince's subsequent alliance with Illidan Stormrage soured their relations with the Alliance further, causing the blood elves to accept overtures of peace from the New Horde. At the height of Garrosh Hellscream's tyranny, the regency of Quel'Thalas reconsidered membership in the Alliance, but discussions with Varian Wrynn were derailed by the Purge of Dalaran. Years later, his son and successor Anduin extended the blood elves another offer to rejoin the Alliance at the urging of his emissary Alleria Windrunner; however, this proposed defection was rejected, as Quel'Thalas had determined to strengthen its position in the Horde with another alliance.
+
+                When Quel'Thalas stood without allies, a number of blood elves claimed the dwarves had never been friends to the elven kingdom. Certainly, the Ironforge ambassador Anvilward was revealed and executed as a spy, and the dwarven Explorer's League found rivals in the blood elven Reliquary. However, race is no bar to friendship between individual dwarves and blood elves, and the archaeological rivals united their organizations in the Dragonscale Expedition to both their gain.
+
+                The blood elves have a convoluted history with the draenei. Kael'thas' blood elven forces were responsible for the bewildered draenei fleeing Outland in the Exodar, and furthermore responsible for its crash landing into Azeroth. They later attempted to summon reinforcements from Tempest Keep in order to conquer the Exodar completely and slaughter the remaining draenei. Prophet Velen, however, had seen a vision of what was to come - including the fate of M'uru, Lady Liadrin's plight, and Silvermoon City's future in the wake of Kael'thas' betrayal. Despite the grievances perpetrated by Kael'thas' blood elves against the draenei, Velen himself would be the one to purify the Sunwell for the sin'dorei with M'uru's final spark. The Shattered Sun Offensive showcased what the coalition of the Aldor and the Scryers can do when of a like mind, and the two races fought together once again during the war in Draenor. Forces of the Shattered Sun were redeployed during the War of Light and Shadow, and draenei joined the blood elves as priests of the Sunwell.
+            ]=],
+        },
+        {
+            title = "Night elves",
+            text = [=[
+                Blood elves and night elves are particularly hostile towards one another: the elves of the sun and the elves of the moon are so at odds that the conflict between the Alliance and the Horde is said to fade in the shadow of their enmity. Night elves generally regard blood elves with suspicion, disgust, or outright hostility, while the blood elves view their kaldorei cousins as savages. To night elves, the sin'dorei stink of desperation and arcane magic, and the heart of blood elven culture stands as a monument to Highborne folly. After the Fall, Tyrande Whisperwind grieved for the losses the blood elves suffered and counselled Kael'thas Sunstrider against despair, but her words went unheeded, and the sin'dorei and kaldorei met as enemies on Outland. Malfurion Stormrage notably abhors conflict with the sin'dorei, whom he regards as brothers and sisters who ought to stand united with the kaldorei; but the exile of the Highborne was a brutal ordeal for the blood elves' ancestors, and some sin'dorei resent the kaldorei for their lack of aid in the darkest hours of Quel'Thalas.
+
+                Relations between the sin'dorei and kaldorei worsened after Kael'thas sided with Illidan, and hostile night elven spies were forcibly expelled from Quel'Thalas. Since then, the blood elves have expressed outrage at the return of the Highborne into kaldorei society, and clashed with the night elves in Azshara over their Highborne heritage. Kaldorei high-general Shandris Feathermoon and sin'dorei ranger-general Halduron Brightwing have exchanged arrows on several battlefields. The blood elves' failure to aid Teldrassil heightened the animosity between the two races, and sin'dorei were unwelcome in Bel'ameth; however, their contributions to its establishment were judged as redeeming, and Shandris counselled Lor'themar Theron as Tyande once did Kael'thas Sunstrider, extolling the resilience of the blood elf people and urging them towards a brighter future. The sin'dorei and kaldorei were reconciled with the advent of the Dawnwell, but some of their leaders expect to stand opposed on distant battlefields.
+            ]=],
+        },
+        {
+            title = "Ancestry and offshoots",
+            text = [=[
+                The blood elves of today descended from the night elves. Though the sin'dorei style themselves as having been "reborn" from the ashes of the fallen quel'dorei, they belong to the high elf race. Blood elves are the hosts of several other emergent races and offshoots.
+                - UndeadElf - The raised undead elves originally created by Arthas Menethil to serve the Scourge, including the dark rangers of the Forsaken and the vampiric San'layn.
+                - Wretched - If a blood elf fails to control their addiction, they will often succumb to the thralls of it and gorge themselves excessively on power without thought for constraint. Physically warped from their elven appearance, this savage degeneration represents the bane of their society and serves as a warning to balance their arcane addiction.
+                - FelbloodElf - The demonic offshoot who, like the orcs before them, have been corrupted by the Burning Legion. After returning to Azeroth with the corrupted Prince Kael'thas, these loyal remnants of his army were allowed to gorge themselves on colossal amounts of demon blood. The felblood elves have taken on various demonic traits, among them black wings, demonic skin colors, and horns.
+                - VoidElf - The blood elves who were transformed through the power of the Void. They were recruited into the Alliance thanks to Alleria Windrunner.
+            ]=],
+        },
+        {
+            title = "In the TCG",
+            text = [=[
+                The Raesa Morningstar card is interesting, as her character quote suggested some blood elf priests did not approve of the Blood Knights' abandonment of the Light in The Burning Crusade and continued to embrace it as traditional priests and priestesses.
+
+                Like the comics, the TCG diversified the blood elves' eye colors at a time when World of Warcraft depicted them as ubiquitously green. Some had purple eyes; mages, paladins, and others were drawn with golden eyes.
+
+                Furthermore, a blood elf mage is seen with glowing red eyes while casting an invisibility spell. Whether the eye color has any correlation with arcane or the specific spell being used is unknown.
+            ]=],
+        },
+        {
+            title = "Inspirations",
+            text = [=[
+                Blood elves appear inspired by a blend of other fictional settings such as Middle Earth and of real-life cultural elements such as Orientalism, Islamic culture, motifs invoking the Eastern Roman Empire, Germanic mythology, and French historical elements.
+                - Game developers described blood elves as "Legolas as if he went down a pretty heavy path".
+                - The "Elves living in a magic forest"-theme inherited from Tolkien is ultimately based on the Seelie from Scottish folklore. Some place names are Celtic-derived (like Caer Darrow).
+                - The reforging of Felo'melorn by Kael'thas is comparable to the reforging of Anduril for Aragorn in The Lord of the Rings.
+                - Blood elves might also echo Hyperboreans, as described by the ancient Greek poet Pindar: People with an extremely long lifespan, living in the far north in eternal spring, and favored by the sun god Apollo.
+                - Blood elf aesthetics resemble Art Nouveau while other architectural elements resemble Byzantine and Ottoman period architecture.
+                - There are hookahs in most blood elf inns and other locations, similar to many Middle Eastern cultures.
+                - Blood elven ships resemble Byzantine dromon, Chinese Junk ships, Arab dhow and baghlah.
+                - The phoenix motif is rooted in Greek and Egyptian/North African myth.
+                - Various names of the blood elves derive from either mythology, such as Sylvanas (Silvanus, the Roman god), Alleria (an ancient variation of the Roman name Aurelian) and Halduron (Haldir from Lord of the Rings)
+                - The description of Kael'thas as the "Sun King" could be a reference to Louis XIV of France, nicknamed "the Sun King".
+                - The garden layouts in both Quel'Thalas and Quel'Danas resemble French formal gardens.
+                - The name sin'dorei resembles Sindar, the name of an ethnic subdivision of Tolkien's Elves.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: War of the Ancients, night elves, druidism, arcane, Highborne, Great Sundering
+            -- zones = { "" },
+            text = [=[
+                In the centuries following the War of the Ancients, the night elves adopted druidism and outlawed the practice of arcane magic, which became punishable by death. However, many Highborne who survived the Great Sundering grew restless, since they viewed magic as their birthright and suffered from magical withdrawal. At their head, Dath'Remar Sunstrider chafed at the restrictions that weighed on his kind, and they eventually began to practice the arcane arts without fear or restraint. Around 7,300 BDP, the kaldorei could not bring themselves to put so many of their kin to death, and instead exiled them from their lands, cutting them off from the Well of Eternity's energies on Mount Hyjal. Glad to be rid of their conservative cousins and free to practice the arcane with impunity, Dath'Remar's followers built a fleet of mighty ships and set sail upon the seas until they made landfall on a new continent some years later, which would one day become known as the Eastern Kingdoms.
+
+                In 6,800 BDP, when they reached the nexus of ley lines they had been seeking since their arrival, Dath'Remar poured a vial of water from the Well of Eternity into a small lake at the center of the nexus. A brilliant fount of energy tore through the skies of Azeroth, which the Highborne dubbed this glorious cradle of power the Sunwell; a name chosen in honor of Dath'Remar and his bold quest to reignite their culture. They called their new land Quel'Thalas or "High Home" in Thalassian, and declared that it would dwarf the late Kaldorei Empire and stand as a monument for the ages. In time, they would even be known by a new name: high elves, and from that point on, all had access to the Sunwell's powers from anywhere on Azeroth. Over time, the Sunwell's unique energies became part of them acutely, and they came to regard its waters as holy. The elves then prospered for thousands of years in their enchanted kingdom, under the rule of the Sunstrider dynasty and the Convocation of Silvermoon. Although they were constantly at war with the Amani trolls of Zul'Aman, who begrudged the elves their colonized land, the mighty kingdom of Quel'Thalas stood strong for 7,000 years to come.
+            ]=],
+        },
+        {
+            title = "Fall of Quel'Thalas",
+            -- Mentioned: Third War, Arthas Menethil, Scourge, invaded Quel'Thalas, Sunwell, Kel'Thuzad
+            -- zones = { "" },
+            text = [=[
+                During the Third War in 20 ADP, Arthas Menethil and the Scourge invaded Quel'Thalas, corrupting the Sunwell after the ressurection of Kel'Thuzad. Despite their best efforts, most of the quel'dorei population was eradicated during the conflict, leaving only about ten percent after the genocide. When Prince Kael'thas Sunstrider returned from Dalaran, he rallied the survivors and attended his father's funeral, succeeding him as leader of a kingdom on the brink of extinction. The survivors greeted their prince with thinly veiled resentment, and Kael'thas made no excuses for being absent in Quel'Thalas' hour of need. In remembrance of their fallen brethren, the survivors renamed themselves as the "sin'dorei" ("children of the blood" in Thalassian), and swore to avenge their fallen race. Upon discovering that the Sunwell had been tainted by necromantic energies, Prince Kael'thas concluded that the fount had to be destroyed before it could kill them all. With the aid of the most powerful remaining Magisters, who had come to the same conclusion, Kael'thas destroyed the Sunwell through a great ritual, however, it also resulted in a withdrawal-based lethargy for the elven race.
+
+                Prior to his departure, Kael'thas commanded his regent, Lor'themar Theron, to safeguard the elven homeland, while Halduron Brightwing was named the new Ranger-general of Silvermoon. The elven prince then took fifteen percent of their remaining forces, including some of his most powerful and gifted magisters, to fight alongside the Alliance resistance across the ruins of Lordaeron. This tenuous alliance, however, would not last under the bigoted scrutiny of Othmar Garithos, a human who had felt wronged by the high elves' conduct in the past. The grand marshal consistently gave the blood elves either meager tasks beneath their capabilities, or worse, suicidal missions devoid of reinforcements in order to rid himself of the sin'dorei. Kael'thas and his forces were eventually offered aid from an unlikely source: the naga under Lady Vashj, who shared a common ancestry with the elves and a common enemy in the Scourge. When Garithos discovered this alliance, the blood elves were imprisoned in the Dungeons of Dalaran and sentenced to death for "conspiring with the enemy", until they escaped with the aid of the naga.
+
+                In the extra-dimensional wastes of Outland, the remnants of Draenor, Kael'thas beseeched Illidan Stormrage for a cure to the blood elves' addiction to magic. The Betrayer had a different proposal in mind, though: in return for the blood elves' loyalty, he would teach them to drain magic from powerful alternative sources, including demons. It was an offer Kael'thas felt he had to accept; he was certain his people would die without either a cure or a new source of magic. After they conquered the broken world, the Sunfury blood elves followed Illidan to the Icecrown Glacier in an attempt to destroy the Lich King; however, they were defeated by Arthas who wounded Illidan with Frostmourne, forcing the blood elves and naga to retreat. During the battles in Northrend, several of the deceased blood elves, including the powerful bearer of Quel'Delar, Lana'thel, were raised into undeath by Arthas, to serve him as his "San'layn".
+
+                In Quel'Thalas, the blood elves were undergoing their own tribulations. Retaking their homeland seemed a daunting task, as the Scourge was still occupying it in large numbers, and the kingdom was still a wasteland. Weakened by their addiction to magic, the general blood elf populace relied heavily on the Farstriders for protection, who were relatively unaffected by the withdrawal.
+            ]=],
+        },
+        {
+            title = "Rise of the sin'dorei",
+            -- Mentioned: Third War, Grand Magister Rommath, Eversong Woods, Silvermoon City, Ghostlands, overindulgence
+            -- zones = { "" },
+            text = [=[
+                In time, Prince Kael'thas sent back Grand Magister Rommath and a group of magisters to Quel'Thalas, to spread Illidan's teachings (smoothly attributed to Kael) and to reclaim Quel'Thalas with their powerful magic. They also passed a message of hope for the survivors, that one day Kael'thas would return to lead his people to paradise. Invigorated by the formidable new techniques at their disposal, such as forcibly taking the magic and power of arcane-bearing creatures, the blood elves were able to retake much of Eversong Woods and even restore much of Silvermoon City. Unlike their brethren on Outland, the blood elves of Azeroth employed this technique only on mana crystals and small mana-bearing vermin. Others were not content with this and traveled south to the Ghostlands in order to drive the undead from Quel'Thalas. The blood elves were encouraged to deal with their magical addiction sensibly and with good judgment, to walk the line between deficiency and overindulgence. The remaining Scourge eventually proved little match for the Magisters, who then rebuilt the city "almost overnight." Emboldened by the notion of the prince's promised return to lead his people to power and glory, the blood elves began to focus on regaining all of their homeland and their strength to this end.
+
+                Meanwhile, the blood elves in Outland under Prince Kael'thas dispersed—most, such as the powerful Sunfury forces, remained with the prince and took over the mana-rich area of the Netherstorm. Others, such as the Eclipsion, traveled to serve Illidan Stormrage's ambitions in Shadowmoon Valley. Several were trained as demon hunters under the Betrayer himself. They were sons, daughters, mothers, and fathers. Some were trained in the arts of war, others were simple artisans, but one thing they had in common was the hatred that burned in their souls. They had all lost someone to the Legion, and they were all consumed by a need for vengeance. Each were forced to eat the flesh of a demon and bind their spirit with the creature. The elves transformed, sprouting horns and wings much like Illidan's, and from that point on, each demon hunter would fight an inner struggle against the monster that lurked in their soul. The success rate of this training was mixed: some were driven to insanity, while others fully succeeded in their training and became elite members of Illidan's retinue.
+
+                When Illidan decided to strike against Shattrath City, believing the naaru's holdings could threaten his own sovereignty over Outland, he left the matter to Prince Kael'thas and his blood elves. Under the leadership of Voren'thal the Seer, an elder magister and advisor to the prince, a Sunfury contingent moved towards Shattrath City. En route to the battle, Voren'thal was struck by a vision that forever changed him: his homeland of Quel'Thalas, restored to its golden glory by the grace of a radiant light; and his people, at last freed from the shackles of addiction and despair, their torments eased by the naaru from whence flowed this Holy Light. The magister shared this vision with his followers, who began to consider that their race's salvation lay not with their increasingly volatile prince or the capricious Betrayer, but with the very naaru they'd been commanded to slay. As the regiment of blood elves approached Shattrath, the unexpected happened - the blood elves put down their weapons before the Aldor defenders. During an audience with the naaru A'dal, Voren'thal pledged himself and his followers to the cause of the Sha'tar. Their defection was the largest loss ever incurred by Kael'thas' forces, as many of the strongest and brightest scholars and magisters had been swayed by Voren'thal's influence. They became known as the Scryers.
+
+                Publicly, Kael'thas condemned the act as treason and an attack on his sovereignty as prince. Privately, he saw Voren'thal's defection as evidence of his own failure. This incident widened the rift between the prince and the Lord of Outland, who paid little attention to Voren'thal's army. Under the influence of Kil'jaeden, Kael'thas lost all faith in his former master and looked to the demon lord as a new benefactor. The prince knew that he should not trust the Burning Legion, especially after what it had done to his kingdom, but he could not resist the temptation of fel magic. In return, Kil'jaeden granted the prince what he sought most: more knowledge about using fel magic, but also promised him salvation for his people and ultimate power. In secret, Kael'thas began harvesting the great power coursing through the Netherstorm, and his judgment—and actions—became increasingly callous, notably when he ordered the slaughter of the people of Kirin'Var Village.
+
+                Despite his allegiance to Kil'jaeden, Kael'thas still cared for his people and decided that the naaru M'uru he captured at Tempest Keep power could sate the elves' cravings for magic. However, his people had mixed feelings and were troubled by the idea of leeching energy from a being of the Holy Light. Others experimented on it for months until they learned how to force out its holy energies to wield the Light themselves. In addition to their traditional Magisters and Farstriders, the blood elves expanded their power base with the Blood Knights, a group of paladins under the lead of Lady Liadrin.
+
+                Having rebuilt much of their kingdom, the blood elves looked to finding new allies. They had once been part of the Alliance of Lordaeron, but the Alliance no longer cared to defend Quel'Thalas. The blood elves were offered aid from an unexpected source: the free-willed Forsaken undead. The blood elves were initially wary of their intentions, fearing a trick; but the elves eventually acquiesced, as no one else was willing to fight for Quel'Thalas at all. Their aid included reinforcements, a number of outposts in and around the reclaimed blood elf territories, and a teleportation device between the Undercity and Silvermoon. The Banshee Queen Sylvanas Windrunner herself later claimed to have retained a great love for her homeland and its people.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Third War, Quel'Thalas, Azeroth, Ferelyn Bloodscorn, Argent Dawn, Scourge
+            -- zones = { "" },
+            text = [=[
+                A few years after the Third War, some blood elves continued to leave Quel'Thalas and travel across Azeroth, such as Ferelyn Bloodscorn who joined the Argent Dawn to fight against the Scourge. An expedition led by Magus Rimtori notably traveled to Azshara searching for a rune, hiring and later betraying several orcish guards of the Horde. Meanwhile, the night elf Gershala Nightwhisper was worried that by toiling with demonic magic, the blood elves would follow the naga and satyr of Kalimdor into deformity. Wishing to avoid the rise of another vile race of monsters, he studied the brain stems of naga and satyr in the hope of correlating his theory.
+
+                At some point, the blood elf Lethtendris was drawn to Dire Maul and created a device to gather magical power that siphoned the energies of the place, in order to satisfy her cravings for arcane magic and ultimately destroy her enemies. Master Telmius Dreamseeker himself was incinerated by Prince Tortheldrin while trying to gain knowledge from the Shen'dralar ancients found within the place.
+
+                In the Blasted Lands, the blood mage siblings Drazial and Lynnore studied fel-corrupted beasts, while Ambassador Ardalan tried to convince the Alliance to put aside their "petty squabbles" with the Horde, and to instead unite against the Burning Legion.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: wretched, magic addiction, Thirst Unending, Amani, troll, Sylvanas Windrunner
+            -- zones = { "" },
+            text = [=[
+                By Year 26 ADP, siphoning from external sources resulted in the birth of the wretched, disorganized magical addicts who became a reminder to the blood elves of the importance of controlling their magic addiction. Caught in the throes of constant combat with the Scourge and the Amani trolls, the kingdom of Quel'Thalas needed allies, and the answer came from Sylvanas Windrunner who introduced Regent Lord Lor'themar Theron to the reformed Horde. Despite the elves' history of warfare with the orcs, Lor'themar knew the modern Horde was not the Orcish Horde of the past, and he was painfully aware that time was running out for both his people and his prince. On the other hand, Warchief Thrall and High Chieftain Cairne Bloodhoof saw great promise in the blood elves who had proved their courage and resolve to protect their kingdom from the Scourge, and both believed that helping the blood elves would be an act of honor: like many races of the Horde, the sin'dorei were a people brought near to extinction and were trapped in a struggle between restoring their once-glorious kingdom and their addiction to magic. This alliance allowed the Horde to gain another foothold on the Eastern Kingdoms and the blood elven mastery of the arcane to their arsenal, while the Horde's support would allow the blood elves to reach their missing prince on Outland.
+
+                Concurrent with failed negotiations with the Alliance, and night elven incursions into Quel'Thalas, the neutralization of Dar'Khan Drathir and his mortal cultists in Deatholme allowed the sin'dorei to take an equal seat at the Horde's political table. Within sin'dorei society, Grand Magister Rommath and the Magisters quickly went about silencing any dissidents speaking against the new direction Silvermoon was taking, and the blood elves enforced what bordered on a totalitarian police state to better keep their people united.
+
+                More blood elves from Quel'Thalas eventually began their travels into Outland, however, what awaited them was not the paradise that was promised, but the barren wasteland of Hellfire Peninsula. After dismantling the Sunfury's presence in the Netherstorm, the allegiance of Kael'thas to the Burning Legion was uncovered by the Scryers, and the prince himself was cornered in Tempest Keep. After being left for dead, the lord of the blood elves appeared before the naaru A'dal in Shattrath City, berating him for not finishing the job. Announcing his loyalties to all those present, Kael'thas resolved to usher Kil'jaeden into Azeroth. The mad prince returned to Quel'Thalas and briefly attacked Silvermoon with his felblood minions. Retaking M'uru from its chambers, Kael'thas set the stage for his final stand on the Isle of Quel'Danas. He also spirited Anveena away from her undisclosed location in Quel'Thalas, and leeched both her and M'uru's powers to restore the Sunwell, performing a ritual fortified by the arcane energies harvested from the Netherstorm. Lady Liadrin witnessed her prince's attack on Silvermoon herself; and now without a power source for the Blood Knights, she traveled to Shattrath to meet with A'dal. She learned that M'uru had resigned himself to this fate a long time ago and pledged the blades of the Blood Knights to ending the prince's dark ambitions and restoring Silvermoon to its glory.
+
+                Silvery moon, washed in blood, led astray into the night, armed with sword of broken Light. Broken, then betrayed by one, standing there bestride the sun. At the darkest hour, redemption comes, in knightly lady sworn to blood.
+                &mdash; Velen's prophecy
+
+                The Shattered Sun Offensive, a coalition of the Scryers' blood elves and the Aldor's draenei, marched to liberate Quel'Danas. Prior to this turn of events, the prophet Velen foretold the revelations to come, tied to the sin'dorei and their fate. Kael'thas made his final stand in the Magisters' Terrace, little more than a shadow of his former self, reduced to a wretched himself. He was cut down, and the Shattered Sun Offensive took the battle to the Sunwell - now occupied by the most powerful blood elves under Kael's command, the Shadowsword, allowed to gorge themselves upon unlimited fel power, and defeated them, along with their Burning Legion allies. Ultimately, the heroes relieved the Sunwell from the Legion and banished Kil'jaeden back to the Twisting Nether.
+
+                After the encounter involving Kil'jaeden, the Sunwell was once more fouled by corruptive energies. The tainted well threatened to engulf both the blood elves and their kingdom, and Quel'Thalas' regent was forced to consider destroying it, as Kael'thas had done years before. However, Prophet Velen and Lady Liadrin appeared on the scene shortly afterwards, and the draenei prophet presented another solution: Velen recovered M'uru's heart, alone unblemished in the naaru's fall to the void, and cast the small flickering "spark" into the Sunwell. With that, the Sunwell was cleansed, and a huge pillar of light emerged from the fount, to which Velen declared: "In time, the light and hope within, will rebirth more than this mere fount of power... Mayhap - they will rebirth the soul of a nation."
+
+                Inspired by the Sunwell's rebirth, the blood elves have since entered into a shining new era in their ancient race's history. Although some elves remained hesitant to abandon their dependence on arcane magic, others embraced change for the betterment of Quel'Thalas. Yet only time would tell if the blood elves can avoid repeating the tragic mistakes of their past. The blood elves no longer required draining magic to keep in good health, and their crippling addiction was sated once more. With the Sunwell's rebirth, the Blood Knights engaged in a far more harmonious relationship with the Light, which they channelled directly through the Sunwell itself, wielding the Light in a healthy way, instead of dominating it. They have resolved to embrace their new source of power, as they forge for themselves a new identity as they lead their people into a more promising future.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Lor'themar Theron, Ultimate Visual Guide, In the Shadow of the Sun, rebuilding efforts, Isle of Quel'Danas, high elves
+            -- zones = { "" },
+            text = [=[
+                With the betrayal and demise of Kael'thas, power passed to his regent, whom the sin'dorei turned to for guidance in their prince's stead. Lor'themar Theron spent the following years repairing his kingdom's relations abroad. Rather than proclaim a new elven dynasty, which he claimed neither he nor any other elf had a right to do, Lor'themar opted to retain his title of regent lord.
+
+                As the rebuilding efforts began on the Isle of Quel'Danas, the regent lord attempted to mend bridges with what the high elves, some of whom had been trapped beyond the Dark Portal after the Second War. Of these returning veterans, some parted ways with the Alliance Expedition and rejoined their brethren in Quel'Thalas, declaring themselves sind'dorei; others remained with the Alliance and returned to its territories after visiting their homeland. After the Battle for Quel'Danas, surviving Sunfury soldiers were pardoned by the regency, and relieved the Farstriders' efforts to secure the Ghostlands.
+
+                After the Sunwell was restored partly as a font of Light, the Magisters outlawed rituals of the Void in Quel'Thalas, with many embracing its sanctity as the salvation of their kingdom. Some observed hypocrisy in their conduct, for certain of the Magisters hailing the Sunwell had been responsible for M'uru's torture.
+
+                In response to the Nexus War, Archmage Aethas Sunreaver petitioned the leaders of Quel'Thalas to formalize involvement with their historical ally, the Magocracy of Dalaran. Unresolved incidents between both nations frustrated negotiations, and Lor'themar was wary of blood elf citizens entrusting their safety to the Council of Six's jurisdiction. However, the regent knew many sin'dorei would welcome the chance to rejoin the Kirin Tor, and that as the de facto leader of blood elves in Northrend it would be better if Aethas acted with obligations to Silvermoon. Incidentally committed to the Northrend campaign at Sylvanas Windrunner's insistence, Theron commanded Aethas to look after their people, while rangers, magi, and Blood Knights were mustered to accompany the Forsaken fleet.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Northrend campaign, Warsong Offensive, Archmage Aethas Sunreaver, sanctuary, Dalaran, Sunreavers
+            -- zones = { "" },
+            text = [=[
+                During the Northrend campaign in 27 ADP, sin'dorei forces accompanied the Warsong Offensive, while Archmage Aethas Sunreaver hosted his faction in a sanctuary of Dalaran. Under his leadership, the Sunreavers sought to have their people readmitted into the Kirin Tor, but found opposition from both their disapproving kindred in Silvermoon and quel'dorei who had sworn a covenant to oppose the Horde. Nonetheless, thanks to the Sunreavers' actions against the Scourge and the Kirin Tor's political agenda to renew ties with Quel'Thalas, the blood elves gained readmittance into the conclave. The Sunreavers hosted the Horde during the Argent Tournament, with Eressea Dawnsinger representing the sin'dorei as the Grand Champion of Silvermoon.
+
+                Other blood elves eventually contributed to the Argent Crusade in their quest to avenge Quel'Thalas and bring Arthas to justice. A handful of blood elf magi also sided with Malygos in the Nexus War and defected to the blue dragonflight.
+
+                After the Prismatic Blade Quel'Delar was discovered in Icecrown, Blood-Queen Lana'thel of the San'layn shattered it, leading both the Sunreavers and Silver Covenant to see Thalorien Dawnseeker's legendary sword restored, The journey eventually led the adventurers to the Sunwell, and after they purified the reforged blade, Lady Liadrin publicly encouraged her brethren to completely conquer their addiction to magic through the holy waters.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Isle of Quel'Danas, Shattering, Sunwell, Light, curse, arcane
+            -- zones = { "" },
+            text = [=[
+                By the Year 28 ADP, unprecedented changes unrelated to the Shattering had swept Quel'Thalas. With the encouragement of their regent lord and the hope that the Sunwell's Light might cure their curse, the blood elves strove toward the redemption of their ancient race's soul and the restoration of their nation, even as hesitancies to relinquish the arcane magic they had procured lingered.
+
+                Under the leadership of High Examiner Tae'thelan Bloodwatcher, an order of archaeologists known as the Reliquary rose to prominence. Resolved to restore his people's reputation on the world stage through applications of non-corruptive magic and the acquisition of ancient, powerful artifacts, Bloodwatcher sought to free his race from their addiction to magic and unify them as the proud and indomitable people they once were.
+
+                Since their exile from Kalimdor was due to their unwillingness to forsake magic, the sin'dorei were outraged to hear that the kaldorei had welcomed the Highborne back and were tolerating the practice of arcane magic again. After witnessing the "rookie" mistakes made by the new magi, however, the blood elves anxiously awaited whatever messes their distant cousins were going to put themselves in.
+
+                In Winterspring, the Crystal of Zin-Malor addressed the intertwining plights of the Highborne, their fallen quel'dorei descendants, and the ill-fated venture of blood elven warriors and scholars, all of whom met their end on the icy shores of Lake Kel'Theril. The blood elves' story was told by the Sin'dorei Spirit.
+
+                When Prophet Zul of the Zandalari attempted to recruit the Amani into a resurgent troll empire, Ranger-General Halduron Brightwing called upon Vereesa Windrunner and the Silver Covenant for support, to the regent lord's displeasure, along with support from Chieftain Vol'jin and the Atal-Mhuto. A regiment of Farstriders secured the Amani Pass while Vol'jin, Halduron, and Vereesa plotted a strike into Zul'Aman to prevent the accord.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Warchief Garrosh Hellscream, conquer, Theramore Isle, Sylvanas Windrunner, blood elf regent, Jaina Proudmoore: Tides of War
+            -- zones = { "" },
+            text = [=[
+                When Warchief Garrosh Hellscream declared his intent to conquer Theramore Isle, Sylvanas Windrunner objected on the grounds that the Forsaken and the blood elves would suffer reprisals; however, her concerns were not echoed by the blood elf regent, who had strengthened his position in the Horde with Garrosh's favor and was not obliged to do the Banshee Queen's bidding, as once had been his predicament. The warchief privately praised the regent's loyalty, to which Lor'themar affirmed that the Horde took Quel'Thalas in and thus commanded the blood elves' loyalty. A distinction between the Horde and its warchief did not escape Garrosh's notice, and ensured the regent's subsequent actions were watched.
+
+                The Blood Knight Kelantir Bloodblade and two ships of sin'dorei warriors were later sent to support the attack on Theramore. The blood elven Sunreavers were also embroiled in the conflict: Aethas Sunreaver and Rhonin chose to dispatch a contingent of Kirin Tor magi to aid Theramore as a deterrent to Horde aggression, but the archmage the pair nominated for the task—Thalen Songweaver—was revealed to be Garrosh's spy. The latter had engineered a mana bomb for the warchief, which, augmented by the power of the Focusing Iris, was dropped over Theramore and destroyed the city-state.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Isle of Thunder, Pandaria, Lorewalker Cho, pandaren, Family Tree, invasion of Pandaria
+            -- zones = { "" },
+            text = [=[
+                In Pandaria, Lorewalker Cho performed a ritual that acquainted him with the blood elves' ancestry. The pandaren offered commentary on the suffering the race had endured, the reason behind their moniker, the great power they wield, and the burdens that come with it.
+
+                During the invasion of Pandaria in 30 ADP, the blood elves joined the Horde's war effort; their Spellbreakers were invaluable to the Horde's defense stratagems. Regent Lord Lor'themar Theron himself led a retinue of Farstriders and Blood Knights to the continent. The Reliquary was also deployed, dispersing to uncover secrets long-hidden on the continent. Relations between the regent lord and the warchief deteriorated due to multiple instances of the blood elves' welfare being disregarded by Warchief Garrosh Hellscream.
+
+                The tension came to a head in Silvermoon City, where Grand Magister Rommath and Aethas Sunreaver clashed regarding the blood elves' future: Sunreaver argued that the sin'dorei ought to preserve their friendship with Dalaran and break from the Horde; Rommath posited that the ascension of Jaina Proudmoore to the Kirin Tor's head aligned the citadel with the Alliance, who had once before attempted to massacre the sin'dorei in Dalaran. A mogu device was released in the city; and while the danger of the sha was contained, Lor'themar confirmed his misgivings and frankly asserted his duty to protect the sin'dorei above all else. Faced with the same bigotry and mistrust that had originally driven Quel'Thalas to the Horde, the regent lord reconsidered old alliances.
+
+                While the regent lord engaged in diplomacy with High King Varian Wrynn, Garrosh sabotaged the blood elves' potential defection by compromising the neutrality of the Sunreavers; agents acting on his orders enabled the Horde's theft of the Divine Bell from Darnassus and focused blame on the sin'dorei. Every elf allied to the Horde in Dalaran was subsequently purged from the city by Jaina and her Silver Covenant enforcers. In response, Grand Magister Rommath infiltrated Dalaran in an effort to rescue Aethas Sunreaver from the Violet Citadel, and evacuated many other Sunreavers from the city. Though Jaina's Purge ended Lor'themar's negotiations with the Alliance, the blood elf regent was just as incensed at Garrosh, and Quel'Thalas' grand magister and ranger-general were commanded to assemble the blood elves' forces.
+
+                Reinforced by the military might of Quel'Thalas, the Sunreaver Onslaught opposed the tyrannical Thunder King on the Isle of Thunder, but the conflict also presented an opportunity for the sin'dorei to arm themselves with titanic artifacts in order to guarantee their survival. The onslaught eventually acquired their sought-after leverage with the defeat of the Dark Animus in the Throne of Thunder. The extraction of its essence allowed Lor'themar to animate a construct unearthed on the isle, which he assigned its study to Aethas and his top archmagi to make functional blood golems of their own. While they were finishing up on the isle, Vol'jin made contact with the blood elves and gained their support in the Darkspear Rebellion.
+
+                During the Siege of Orgrimmar, Lor'themar pledged his forces to the Darkspear Rebellion against Garrosh and the True Horde. In Durotar, the regent lord, Sylvanas, and Aethas made landfall with the Sunreaver Onslaught troops and battled the Dragonmaw clan to claim Bladefist Bay. After warchief was defeated, the regent lord pledged the loyalty of the sin'dorei to Vol'jin as their new warchief.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: war in Draenor, Sunsworn, Lady Liadrin, Burning Legion, Iron Horde, Blood Knights
+            -- zones = { "" },
+            text = [=[
+                During the war in Draenor in 31 ADP, the Sunsworn forces traveled to alternate Draenor under Lady Liadrin's command, where they they fought with the alternate Auchenai to defend alternate Auchindoun and alternate Shattrath City from the Burning Legion. After alternate Gul'dan's takeover of the Iron Horde, the Matriarch and her Blood Knights sought for a way to cure the fel orcs.
+
+                The Reliquary also made their way to Draenor, where Examiner Remy Starminder and his excavators were tasked with using this once-in-a-lifetime chance to acquire the lost artifacts of power on the continent. However, they soon clashed with the Explorers' League and Steamwheedle Preservation Society on Ashran, opposing the former in a race for an ancient artifact and the latter over the ethics of hoarding versus selling magical items.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: demon hunter, third invasion of the Burning Legion, Illidari, Horde, fel, magic
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion in 32 ADP, Illidari blood elf demon hunters made their return and were eventually recruited into the Horde. While their demonic features and heavy reliance on fel magic caused them to be frowned upon by their people, their great powers proved invaluable in the battle against the Burning Legion.
+
+                Following the Battle for Broken Shore, many blood elven heroes joined the class orders to repel the demons. Ranger-General Halduron Brightwing notably pledged the support of the Farstriders to the Unseen Path, while Lady Liadrin pledged the Blood Knights to the reformed Order of the Silver Hand. Despite their strained relations with Dalaran, several Magisters joined the ranks of the Tirisgarde, with Esara Verrinde ensuring diplomacy between both sides. With the Kirin Tor's recommitment to neutrality, Aethas Sunreaver also seized the chance to secure the Sunreavers' readmission into Dalaran.
+
+                During the Nightfallen rebellion, Lady Liadrin and Grand Magister Rommath led the sin'dorei forces to Suramar City, where they supported the Nightfallen rebels in their attempt to reclaim the capital from the Legion. A formal, if tense, truce was eventually made with the Alliance troops led by Vereesa Windrunner and Tyrande Whisperwind. The blood elves found kindred spirits in the shal'dorei, whose struggles with betrayal and addiction were familiar to their people. In time, the combined elven army fought its way to the foot of the Nighthold itself, where the kaldorei, sin'dorei, quel'dorei and shal'dorei rebels were confronted by Grand Magistrix Elisande. As she turned to address Liadrin, Elisande expressed her disappointment that of all the elves she thought the sin'dorei would understand her choices, but insted, allied with "misfits and monsters". She then unleashed her time magic, trapping the entire elven army in a time stasis, which was ultimately freed after Elisande's defeat at the hands of the adventurers.
+
+                After the liberation of Suramar, Liadrin and Aethas Sunreaver sailed the Sunstrider to Azuremyst Isle, where blood elf forces joined the expedition to Argus aboard the Vindicaar. The shared history of the blood elves with the nightborne, as well as their assistance with the Nightfallen rebellion, eventually played a major role in bringing the kingdom of Suramar into the Horde prior to the Fourth War.
+
+                After an altercation with void ethereals, the exiled blood elf Magister Umbric and his followers were transformed into void elves. Upon her failure to convince the blood elf nation to defect to the Alliance, Alleria sought out these exiles instead, whom she promised tutelage in return for loyalty to the Alliance. Telogrus Rift became their home in the Great Dark Beyond, and other blood elves chafing at their race's strictures concerning Void magic sought it out.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: War of Thorns, Archdruid, Malfurion Stormrage, Lorash Sunbeam, Highborne, trolls
+            -- zones = { "" },
+            text = [=[
+                During the War of Thorns, Archdruid Malfurion Stormrage was sorrowful to face Lorash Sunbeam, feeling that divisions between their people were senseless and that blood elves warring against night elves was unconscionable, as the kaldorei would never have dreamed of invading Quel'Thalas. Yet the exile of the Highborne had bred contempt for the kaldorei in Quel'Thalas, and some blood elves felt taking the fight to the night elves was justice overdue, for the Highborne slain in the harsh winters of their exile and the high elves killed by trolls and Scourge without kaldorei aid.
+
+                At the end of the Battle for Lordaeron, Sylvanas sacrificed the Undercity to deny the Alliance a strategic victory, leaving Quel'Thalas as one of the last bastions of Horde power in the Eastern Kingdoms. To prevent incursions into their lands, Lady Liadrin and her Blood Knights clashed in the Battle for Stromgarde, while sin'dorei soldiers contributed to the Faction Assaults.
+
+                On Zandalar, the Reliquary expedition was a joint blood elf-nightborne led by Tae'shara Bloodwatcher in an effort to excavate the bones of Xibala, first of the devilsaurs and mother to the great loa Rezan. During the expedition, the blood elves have been teaching their nightborne allies the art of the dig, though some were particularly rather out of their element.
+
+                Amidst the war, blood elf champions were recalled to Quel'Thalas to conduct an annual ceremony, in which they carry a lantern imbued with the Light of the Sunwell to illuminate the past and remember their losses during the Fall. Both Lor'themar Theron and Lady Liadrin took part in the ceremony and offered commentary on the tribulations and the perseverance characteristic of their people.
+
+                Following the Nazjatar Campaign in 34 ADP, and Sylvanas' intended execution of Baine Bloodhoof, Lor'themar sided with Thrall and Varok Saurfang in their opposition to the warchief. Although some blood elves remained loyal to Sylvanas, the regent lord Lor'themar had resolved to weather the consequences of rebellion and returned to Quel'Thalas to inform his people, in the hope that the sin'dorei would stand with the rebellion. After the battle at the Gates of Orgrimmar, Lor'themar dispatched Farstriders to hunt down the Banshee Queen and Nathanos Blightcaller, while Lady Liadrin led a retinue of Blood Knights in ensuring that the Banshee loyalists were gone from Orgrimmar.
+
+                In time, the Horde leaders gathered in Orgrimmar and decided they would govern as a council, with each leader representing their people's interests at the head of the Horde. With the Fourth War ended and Quel'Thalas secure, Lor'themar was encouraged by the other blood elf leaders to accept amorous overtures from First Arcanist Thalyssra, which led to a courtship that eventually bound the sin'dorei and shal'dorei kingdoms in marriage.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: war against the Jailer, Scourge, san'layn, Vorath, Quel'Thalas, Dead Scar
+            -- zones = { "" },
+            text = [=[
+                Following the war against the Jailer in 36 ADP, a resurgence of Scourge was led by the san'layn warlord Vorath in Quel'Thalas, with undead pouring from the Dead Scar to besiege Tranquillien. Rather than wait for Horde support and risk its loss, Silvermoon's leaders agreed to call upon Blood Knight trainees as reinforcements, who eventually defeated Vorath in Deatholme. In the aftermath, Regent Lord Lor'themar lauded the efforts of his people, as they stood strong and held the line.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Dragon Isles, Horde Council, Reliquary, Naleidea Rivergleam, Explorer's League, Dragonscale Expedition
+            -- zones = { "" },
+            text = [=[
+                With the re-emergence of the Dragon Isles in 40 ADP, at the behest of the Horde Council, the Reliquary under Naleidea Rivergleam worked alongside the Explorer's League to form the Dragonscale Expedition. On the other hand, a number of blood elves joined the Primalists and launched an attack across the Dragon Isles. They were ultimately fought off by the natives of the Isles, aided by adventurers of the Alliance and Horde.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: war in Khaz Algar, Xal'atath, Kaheti, nerubian, Dalaran, Sunreavers
+            -- zones = { "" },
+            text = [=[
+                At the start of the war in Khaz Algar in 42 ADP, when Xal'atath and the Kaheti nerubians invaded Dalaran, the Sunreavers defended the city and its citizens alongside the Silver Covenant and the Kirin Tor. Among the victims, some blood elves were either killed or captured to be taken into the depths of Azj-Kahet. Ranger General Halduron Brightwing and the Blood Knights were later amongst the Horde forces that Thrall brought to fight against Xal'atath. Lady Liadrin later arrived to aid the Arathi when the nerubians launched an all-out assault on Hallowfall, during which she declared her contribution to the battle an acknowledgment of Quel'Thalas' debt to Arathor.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Xal'atath, Devouring Host, Sunwell, Silvermoon Court, Eversong, Dead Scar
+            -- zones = { "" },
+            text = [=[
+                Nearly two decades after the restoration of the Sunwell, the gleaming capital of the sin'dorei was fully restored to its former glory. The Silvermoon Court's actions expanded their presence in the capital, and the blood elves made strides in the reclamation of Eversong. With the Dead Scar healed into the Path of Dawn and the Ghostlands greatly receded, the Gardens of Remembrance were constructed to honor the many lives lost in their people's darkest hour and the tribulations of their resurgam. From the training grounds of Sunstrider Isle to a Thalassian Pass hung once more with the heraldry of Quel'Thalas, the Farstriders, the Blood Knights, and the Magisters have striven to secure the safety and prosperity of their kingdom, always deferent to the intricate dance of sin'dorei politics.
+
+                When the Sunwell was beset by Xal'atath and the Devouring Host, Regent Lord Lor'themar Theron and Lady Liadrin led its defense, until Azeroth answered the Blood Matriarch's call and summoned the Vanguard of the Light to their aid. With reinforcements inbound, the blood elves and their new allies pushed back the forces of the Void across the Isle of Quel'Danas. It was then decided that Silvermoon would host the Vanguard and its Alliance members to repel the Void, provided the blood elves' sovereignty in Silvermoon be respected and its guests keep to the Bazaar.
+
+                The blood elf regent's directive to preserve Silvermoon occasionally brought him into conflict with Turalyon and the paladin orders, as the regent lord's duty to the city and its people outweighed any greater victory the Vanguard of Light hoped to achieve at Silvermoon's expense. Commanded to protect Silvermoon at all costs, Lady Liadrin and the Blood Knights rallied to both the city's defense and the reinforcement of the Vanguard, so as to strike at the Void and bring lasting peace to the blood elves. In response to the conflict, the Silvermoon Court curried favor with the nobles of Quel'Thalas in the hope of gaining funds and patronage to bolster the war effort.
+
+                In Eversong Woods, the Thalassian army fought back the rampant Lightbloom and an Amani incursion, emerging victorious and accepting the trolls' surrender. In Zul'Aman, Lady Liadrin worked with the Amani against the Twilight's Blade and assisted Chieftain Zul'jarra in reconnecting with the loa, while Halduron Brightwing returned from Harandar armed with seeds from the Rift of Aln, which held the key to stemming the Lightbloom's corruption. The blood elves eventually brokered a peace treaty with the Amani, while haranir reinforcements bearing Alndust allowed the sin'dorei to reclaim control of their forests.
+
+                From his sanctum in Murder Row, Astalor Bloodsworn staged a manhunt for Silvermoon's enemies, seeking to fuel the city's defenses with the extraction of Anguish from his victims. Judging the force potent enough to bolster personal power, versatile enough to cleanse magical corruption, and its side effects manageable, the magister boasted that Azeroth would fear the might of Silvermoon in the coming years.
+
+                After the battle at the Voidspire, Xal'atath tore the dark naaru L'ura out of Alleria Windrunner's body and used it to corrupt the Sunwell, turning it into the Darkwell. With the loss of the Vanguard, and Silvermoon's anti-telemancy runes preventing the large-scale summoning of Horde support, the blood elves looked to the other elves of Azeroth for both military might and magical expertise. Among them, High General Shandris Feathermoon agreed to lend them Sentinels, but urged Lor'themar Theron to strongly reconsider reactivating the Sunwell once the crisis had passed. When the Silver Covenant forces arrived, they were confronted at Silvermoon's gates by Aethas Sunreaver, who raised a shield to bar entry to the city and denounced the high elves as traitors and murderers; however, Sunreaver relented at Arator Windrunner's encouragement to unite their people in High King Anasterian Sunstrider's place, allowing reluctantly Vereesa to joined the Regent Lord's council for war.
+
+                Following the March on Quel'Danas, the elven forces consulted their greatest scholars, who devised a plan to purify the well using powerful artifacts. Among them, Aethas and Vereesa agreed to contribute the Crown of the High King, Thalyssra offered a fruit from the Arcan'dor tree, Shandris provided waters from a sacred moonwell, and Magister Umbric placed a Void Crystal. Lady Liadrin then summoned a portion of the Light to cleanse the corrupted well and thusly renamed it the Dawnwell.
+
+                In the aftermath, Vereesa and Aethas found themselves in agreement that the Sunreavers and the Silver Covenant could no longer afford to fight one another. After much discussion, negotiations, and even a handful of duels, the elven factions of fallen Dalaran devised the Silversun Compact in order to unite where they had once been divided. To move past the hatred of the Horde that had defined and consumed them, Vereesa declared the end of the Silver Covenant, and Aethas disbanded the Sunreavers. After consecrating their new covenant in the Flames of Remembrance, the charter of the Silversun Compact was witnessed and signed.
+            ]=],
+        },
+    },
+})
+-- === END: blood_elf ===
+
+-- === ENTRY: bog_beast ===
+-- generated: d7ab734600a5
+NS.RegisterSpecies("bog_beast", {
+    kind = "species",
+    title = "Bog beast",
+    subtitle = "Species",
+    source = "Bog beast",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bog beast" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Bog beasts, also known as fen creepers, spore beasts, or cave beasts, are large plant creatures often found in the temperate marshes and damp sun-starved caverns of Azeroth, Deepholm, Outland, alternate Draenor and Argus. They have been described several times as elemental beings.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Bog beasts are weak to fire and fear the suffering it causes them.
+
+                Tiny Bog Beasts are described as small elementals clinging to the backs of larger mire beasts, picking off nasty bugs and mites.
+
+                A bog beast's roots, which grow on the outside of their bodies, are suitable for consumption. The moss from bog beasts in Silverpine Forest proved to be useful for the creation of the New Plague. The fungus that also grows on them can be combined with the heart of a panther and the blood of a green dragon to make a truth serum, while dew glands found within the bog beast can be used as a makeshift water sac.
+
+                Since they have no traditional method of excreting their waste, they produce misshapen pieces of mushroom-like fungus with an overwhelming stench.
+
+                With the exception of Rethiel the Greenwarden who can speak Common, bog beasts do not appear to communicate through regular language. However, when Rethiel met the Alliance adventurers, he told them that "the roots and ferns speak well of [them]", implying that bog beasts commune with nature, and therefore in this way with each other.
+
+                Depending on their environment, bog beasts can appear in different color variations; some are covered with foliage, others with mushrooms; while their mouths are either covered with foliage or tentacles.
+
+                Covered with foliage
+
+                Covered with mushrooms
+            ]=],
+        },
+        {
+            title = "Variants",
+            text = [=[
+                Loatheb is an undead bog beast as the hideous result of fusing the living Plague of Undeath of the Plaguelands with the bog beasts of Azeroth in Naxxramas. In a twisted mockery of the plant kingdom's natural ability to regenerate, it summoned deadly spores that quickly spread a sickening miasma that turns magical healing arts against those who wield them. Its body was covered in small pods capable of spreading blighted fungal spores up to 1000 yards given proper wind conditions.
+
+                For ages, fungi and other benign forms of life have thrived in Ahn'kahet's damp sun-starved caverns, until Yogg-Saron spread its oppressive will into this isolated ecosystem. The Old God used its immense corruptive powers to warp one of Ahn'kahet's native beasts into a monstrous creature known as Amanitar, an unthinking terror bristling with the destructive energies of its master.
+
+                The mirebeasts of the Wetlands are symptoms of the earth's disturbance, a foulness of rot given form. They take the shape of bog beasts, infested within with decaying spores, forcing out flourished life in the swamp taking all and leaving only rot.
+
+                The Fen Creepers of the Wetlands were diseased, fevered blisters on the land, who had to be dispatched and allowed to settle back into the marshes.
+
+                Some creatures and elementals in Azeroth and Outland resemble bog beasts but are distinct species:
+                - The marsh beasts are creatures native to Zangarmarsh in Outland.
+                - The tar beasts are elementals that live around the Lakkari Tar Pits in Un'Goro Crater.
+                - The thistleshrubs are creatures that could be found in the Thistleshrub Valley in Tanaris.
+                - The timberlings were elementals of nature that reflected the natural order of plants and animals on Teldrassil.
+            ]=],
+        },
+    },
+})
+-- === END: bog_beast ===
+
+-- === ENTRY: bombling ===
+-- generated: 01ea1b9ea491
+NS.RegisterSpecies("bombling", {
+    kind = "species",
+    title = "Bombling",
+    subtitle = "Species",
+    source = "Bombling",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bombling" },
+    facts = {},
+    summary = [=[
+        A bombling, also known as a bomb bot, is a bomb attached to robotic legs for traveling around. The typical bombling is a simple black, round bomb with a fuse out its top, headlight-like eyes, and a pair of small legs (reminiscent of an alarm-o-bot) to get around. The bomb section seems to be held by a separate robotic section with a claw, but the two parts may be connected beyond that. The fuse is seemingly for looks or redundant as a timer can also be seen on the front.
+
+        Siegecrafter Blackfuse introduced a new version of this destructive device with spider-like legs rather than walker legs of the normal bombling. The explosive device is also capable of digging itself into the ground becoming a mine.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Known bomblings",
+            text = [=[
+                Gnome bomblings
+                - Bomb Bot
+                - Boom Bot
+                - Boomer XP-500
+                - Pet Bomb (summoned by Goblin Bomb Dispenser)
+                - Rizzle's Depth Charge
+                - Walking Bomb
+                - XE-321 Boombot
+
+                Goblin bomblings
+                - Crawler Mine
+            ]=],
+        },
+    },
+})
+-- === END: bombling ===
+
+-- === ENTRY: bone_golem ===
+-- generated: 886f446d4486
+NS.RegisterSpecies("bone_golem", {
+    kind = "species",
+    title = "Bone golem",
+    subtitle = "Species",
+    source = "Bone golem",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bone golem" },
+    facts = {
+        { "Faction", "Scourge, Black dragonflight, Independent" },
+    },
+    summary = [=[
+        Bone golems are undead constructs made of bones. They are one of the deadlier types of undead employed by the Scourge. Their long, scythe-like arms can cleave through the heaviest of armors. Fortunately, despite their strength, they seem to be rather rare. The Taam rune is often used in their creation.
+
+        Nefarian's reanimated bone constructs were an effective way to combat the many adventurers that plagued him, and especially their mages.
+
+        They spawned in large numbers and in unlikely places during the Scourge Invasion event, for instance in Silithus.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Animated Bone Warrior",
+        },
+        {
+            name = "Blazing Bone Construct",
+        },
+        {
+            name = "Bone Construct",
+        },
+        {
+            name = "Bonescythe Ravager",
+        },
+        {
+            name = "Bony Construct",
+        },
+        {
+            name = "Dreadbone Construct",
+        },
+        {
+            name = "Frostblight Skeleton",
+        },
+        {
+            name = "Plagued Construct",
+        },
+        {
+            name = "Restless Skeleton",
+        },
+        {
+            name = "Risen Construct",
+        },
+        {
+            name = "Shadowy Construct",
+        },
+        {
+            name = "Skeletal Shocktrooper",
+        },
+        {
+            name = "Skeletal Soldier",
+        },
+        {
+            name = "Skeletal Trooper",
+        },
+        {
+            name = "Smoldering Construct",
+        },
+        {
+            name = "The Damned",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: bone_golem ===
+
+-- === ENTRY: bone_worm ===
+-- generated: f698e42952de
+NS.RegisterSpecies("bone_worm", {
+    kind = "species",
+    title = "Bone worm",
+    subtitle = "Species",
+    source = "Bone worm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bone worm" },
+    facts = {},
+    summary = [=[
+        Bone worms are a type of sand worm that were once found on Draenor and managed to survive its destruction to later be found in the Bone Wastes of Terokkar Forest.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Child of Shui Halad",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - - - The Corpse Mauler
+                -
+            ]=],
+        },
+    },
+})
+-- === END: bone_worm ===
+
+-- === ENTRY: broken ===
+-- generated: 310b84a7fb4a
+NS.RegisterSpecies("broken", {
+    kind = "species",
+    title = "Broken",
+    subtitle = "Species",
+    source = "Broken",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "broken" },
+    facts = {
+        { "Leader", "Akama, Hatuun, Nobundo, Arechron" },
+        { "Faction", "Exodar (Alliance), Sha'tar, Earthen Ring, Argussian Reach, Void-Touched, Nethersent, Illidari, Burning Legion, Independent" },
+    },
+    summary = [=[
+        The Broken (also known as Broken Ones and Krokul or krokul in Draenei) are devolved draenei who live in Outland, mutated after being exposed to the fel energies wielded by orc warlocks. Many tribes have joined or become enslaved by the Illidari. When the Dark Portal reopened, several of them tried to get to it and escape Outland.
+
+        Another tribe of Broken, the Argussian Reach, have been hiding on Argus since the draenei flight from the Burning Legion. They look slightly different than Outland's Broken, having upright bodies and hooves, likely because they were mutated by Argus's fel energies instead of the red mist. But it might just be an updated and more logical model for all Broken.
+
+        While they are referred to as "Broken", even by themselves, many, including Akama himself, still consider themselves draenei. Some are trying to find a cure to return them to their original forms.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Argussian Reach",
+            text = [=[Corrupted survivors of the original eredar who were left stranded on Argus]=],
+        },
+        {
+            name = "Kurenai",
+            text = [=[
+                This group of Broken, whose name means "redeemed", have attempted to re-establish contact with their "pure" cousins from the Exodar. They are enemies of the Horde, much like the majority of their race. Their home ground is the city of Telaar in Nagrand; their other major outpost is the Orebor Harborage in Zangarmarsh. Led by Arechron
+            ]=],
+        },
+        {
+            name = "Murkblood tribe",
+            text = [=[
+                The Murkblood tribe is a tribe of hostile Broken located in the Underbog of Coilfang Reservoir, as well as Nagrand. They destroyed the Mag'har village of Sunspring Post and framed the Kurenai for the deed, making them enemies of both factions. They are led by the hunter Swamplord Musel'ek. Some of the tribe has also been enslaved by the Dragonmaw clan and are kept working in the Netherwing mines. These Murkblood have secretly allied with Netherwing in an attempt to drive away the Dragonmaw
+            ]=],
+        },
+        {
+            name = "Dreghood tribe",
+            text = [=[
+                This tribe of Broken has been almost completely enslaved by the naga in Zangarmarsh and the Illidari demons. They were enslaved when one of the tribe betrayed them to the Illidari. However many have escaped to the Temple of Telhamat and are relearning the ways of the light. Their capital was Sha'naar in Hellfire Peninsula before they were enslaved
+            ]=],
+        },
+        {
+            name = "Greyheart tribe",
+            location = "The Serpentshrine Cavern of Coilfang Reservoir",
+            zones = { "Serpentshrine Cavern" },
+        },
+        {
+            name = "Wrekt",
+            text = [=[
+                This tribe of hostile Broken were partially enslaved by the naga in Zangarmarsh. The ones that remained free have allied with the Tuurem Lost Ones
+            ]=],
+        },
+        {
+            name = "Ashtongue tribe",
+            text = [=[
+                The Ashtongue is the faction of Broken in the service of Illidan Stormrage. They are the most evil tribe of Broken and their leader, Akama, is considered to be the most evil traitor against the draenei people. These Broken were handpicked by Akama himself to maintain his evil facade with Illidan Stormrage
+            ]=],
+        },
+        {
+            name = "Ashtongue Deathsworn",
+            text = [=[
+                The Ashtongue Deathsworn are Akama's personal guard, they are a subdivision of the tribe that knows Akama's true intention. They are seeking adventurers to aid their master for the final battle against Illidan
+            ]=],
+        },
+        {
+            name = "Broken exiles",
+            text = [=[
+                This tiny group led by Magtoor went through the Dark Portal when it was first opened. They made a home for themselves in the Swamp of Sorrows. Despite having received emissaries from the Exodar they remain neutral to both the Horde and the Alliance. They are enemies of the insane Lost Ones of the Swamp of Sorrows, that went with them through the Dark Portal
+            ]=],
+        },
+        {
+            name = "Wastewalker tribe",
+            text = [=[Enslaved by the naga of Coilfang Reservoir]=],
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Racial hatred?",
+            text = [=[
+                Despite the (in most cases) accidental regression into Broken draenei, many draenei not only distrust them but despise them. Although understandable of those Broken draenei who remain corrupted or in service to the Legion, one would think that the draenei would be willing to welcome any of their people that survived the orcs' genocide. Talking with Nobundo, however, reveals a possible reason for this distrust and hatred. Broken draenei are unable to draw upon the Light's powers, being infused with fel energies. The draenei, being deeply religious, could view this in a very negative context. For some draenei, the shamanistic teachings of the Broken were even considered as heretical.
+
+                However, some draenei such as Velen, work to reintegrate Broken into draenei society. The fact there are so many Broken draenei working in and on the Exodar is a testament to Velen's unending compassion for his people. Yet sometimes even in societies such as Shattrath, the social rejection from other draenei can turn Broken suicidal, while uncorrupted draenei guards watch, presumably viewing an ended life as better than a Broken life.
+
+                Still despite this rejection, Broken are in general accepted more than the Lost One draenei.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origins",
+            -- Mentioned: genocide by the orcish Horde, fel energies, orc, warlock, shaman, Ner'zhul
+            -- zones = { "" },
+            text = [=[
+                Years ago, the draenei narrowly survived a horrific genocide by the orcish Horde. Blinded by rage, the Horde slaughtered most of the draenei race and forced the survivors into hiding. After being exposed to the fel energies wielded by orc warlocks, many draenei were mutated into physically deteriorated forms known as the Krokul, or the "Broken". Years later, the shaman Ner'zhul opened magical portals throughout Draenor, and the resulted energies shattered the dying world.
+                Although the Broken in Outland (the shattered remnants of Draenor) were thought by many to have been completely wiped out by the orcs' genocide and the world's cataclysm, some survived and have formed various tribes. However, many still fought for survival from the Burning Legion, who had claimed Outland with the aid of their fel orcs. Illidan and his forces discovered a surviving Broken village in Outland during their flight from Azeroth. The village's inhabitants, ruled by Akama, swore allegiance to Illidan in return for him liberating them from orcish and demonic oppression. Having been corrupted by demonic influences, they lost some of their former draenei abilities, and their already Broken forms were further altered, causing them to become the sub-species known as the Broken draenei.
+
+                Broken draenei are often rejected from draenei society due to their deformities, and inability to use the Light, leading them to eke out miserable existences in Outland's wastes. It is not uncommon for Broken living in Shattrath to throw themselves off elevators, committing suicide as the draenei guards simply watch.
+
+                It is unknown how many Broken draenei are in Outland, though there are several groups not serving Akama. Nobundo is a notable Broken draenei shaman, though he is not a follower of Akama. A number of Broken draenei serve as laborers in a crystal mine beneath the Exodar, and appear to be loyal to Velen.
+            ]=],
+        },
+        {
+            title = "Farseer Nobundo",
+            -- Mentioned: Unbroken, Vindicator, naaru, Exodar, blood elves, Azeroth
+            -- zones = { "" },
+            text = [=[
+                From Velen's Vision
+                In recent years, Velen, the noble leader of the draenei, was granted a vision...in it he saw the Broken; formerly healthy draenei who had devolved during the orcs' murderous crusade to wipe out the draenei race. According to Velen's vision, the Broken would rise to power once again and aid their displaced brethren.
+                Velen's vision was given substance in the form of Nobundo, a one-time draenei Vindicator who had devolved while the orcs decimated his race and tore the planet apart. Like his fellow Broken, Nobundo had lost contact with the Light, and so he ventured far into the deserts of Outland to meditate and pray for guidance.
+                After decades of silence, an unfamiliar voice finally answered his prayers. It was not the Light that whispered to him, but the wind. The breeze spoke to him of lost truths, of the might of the elements – of the delicate balance of power embraced by the shaman.
+                Nobundo listened eagerly and learned all he could. When he judged the time was right, he departed the desert determined to use this knowledge to help the draenei race. However, most draenei refugees greeted the sight of a Broken with skepticism and outright prejudice. Only one of the healthy draenei did not shun the Broken: the wise and perceptive Velen.
+                Velen had heard the philosophy of the shaman before, but Nobundo revealed new truths. The elements were timeless; they stretched across the cosmos to inhabit every world they touched. With the proper training, the draenei might learn to wield this overlooked, seemingly inexhaustible source of power.
+                Velen rejoiced to realize that his vision was coming to pass. Accordingly he took Nobundo with him when he and his fellow refugees took possession of the naaru satellite structure Exodar from the blood elves. Thus it was that Nobundo journeyed with the draenei to the world of Azeroth.
+                Nobundo found that unlike the desolate wastes of Outland, Azeroth possessed abundant elemental energies. He shared his knowledge of shamanism with the draenei on Azeroth, and all who adopted its path flourished.
+                The time for the draenei shaman to test themselves draws near, for the battle against the Burning Legion is once again at hand. And the fate not only of Azeroth, but of all worlds, hangs in the balance.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Alliance, invaded Outland, draenei, Kurenai, Orebor Harborage, The Orebor Harborage
+            -- zones = { "" },
+            text = [=[
+                When the Alliance invaded Outland, many draenei sought to reconnect with and redeem their Broken kin. Some of these Broken they reached out to included the Kurenai in the Orebor Harborage and the Feralfen Lost Ones in the Boha'mu Ruins. While the Feralfen refused to re-assimilate with draenei society, the Kurenai were more receptive to reconciliation.
+
+                The Alliance would later solidify diplomatic relations with the Kurenai in Nagrand after helping them secure their home of Telaar from various threats. However, the Kurenai and the draenei didn't always see eye to eye, particularly on the issue of the Lost Ones. While the Kurenai were content to help the Lost Ones who sought them out, they didn't pursue them and those who went too far were immediately put down. Some of the draenei, on the other hand, were intent on 'redeeming' them all. The Kurenai appear to be fierce enemies of the Daggerfen tribe — whose use of poisons and deceit they found distasteful — and later on the Murkblood tribe for their role in harming their ecosystem and creating hostile relations with the Mag'har. The Kurenai were also not fond of the Horde due to the orcs' role in the genocide of the draenei people.
+
+                Many of the other Broken tribes appear to have been conquered or sold into slavery by the Illidari. This appears to be the case for the Wrekt, Wastewalker tribe, and the Dreghood tribe, although some Broken were enticed to betray their Broken kin in exchange for promises of power.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Dark Portal, Broken exiles, Azeroth, Swamp of Sorrows, Harborage, Anchorite Avuun
+            -- zones = { "" },
+            text = [=[
+                Sometime after the reopening of the Dark Portal, Broken exiles crossed the portal into Azeroth and made a home for themselves in the Swamp of Sorrows. They settled in the Harborage, and sometime during that time, Anchorite Avuun came to live with them and study their transformation. Avuun worked for years to try to cure the affliction of the Broken. The foul energies that corrupted them did more than twist their bodies - it took the comfort of the Light from them so they cannot feel its warmth. Avuun was also eager to help Magtoor who grew ill and weaker every second. Avuun desperately sought a remedy to cure Magtoor but despaired when his remedy failed. As Magtoor began to pass away, Avuun pondered why the Light forsook the innocent. A portal from the Exodar opened and Prophet Velen stepped through. Velen explained that the Light wishes suffering on none, but it does not reign unopposed in their realm. As Magtoor had embraced his plight bravely he was ready to return to the embrace of the Light. In his final moments, Velen performed an unction on Magtoor as he passed away.
+
+                The Broken of the Harborage were also harassed by the Lost Ones of the Fallow Sanctuary despite being their former brethren. The rigors of the difficult journey made these former Broken exiles violent, full of hatred, and furthered their corruption. They became enemies of the Harborage when they began to kidnap their former brothers.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Argus, Army of the Light, Armies of Legionfall, Chieftain Hatuun, Argussian Reach, Signs of Resistance
+            -- zones = { "" },
+            text = [=[
+                During the joint attack on Argus by the Army of the Light and Armies of Legionfall, the heroes of Azeroth came across Krokul led by Chieftain Hatuun, the Argussian Reach. They had lived on Argus all this time, having sought escape but finding themselves trapped in a nightmare. They changed and endured without choice, hidden underground in hovels they moved to and from every time the Legion discovered them, and resent the draenei who fled for abandoning them. When the Army of the Light's flagship, the Xenedar, fell, they brought High Exarch Turalyon to safety in their current home, the Krokul Hovel. They seem inclined to elemental magic and have a Sacred Stone within Krokul Hovel from which they hear the faint whispers of Argus, the worldsoul of their planet. The Burning Legion uses the Krokul both as a labor force and tortures them for fun. Their mount of choice is the talbuk.
+
+                One of two fates awaits Krokul prisoners taken to Nath'raxas Hold. Consume the fel, and become a willing soldier of the Infinite Army, or be mutated into a disfigured abomination, an ur'zul.
+
+                The Krokul in Eredath have been mutated by Void energies by the Shadowguard ethereals.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Burning Legion, Argussian Reach, Uncertainty (quest), man'ari eredar, Arzal'kal, Opening Wounds
+            -- zones = { "" },
+            text = [=[
+                Following the Burning Legion's defeat during the third invasion, the Argussian Reach continued to battle the remnants of the Legion in their quest to reclaim their homeworld. In the midst of this situation, a group of man'ari eredar led by Arzal'kal, seeking redemption for the atrocities they committed over millennia, aided the Krokul in repentance for their deeds. In time, Hatuun called upon Velen to meet him on Argus, where he formally introduced the Prophet to Arzal'kal.
+
+                After the Brilliant Star was retrieved, one of the shards of the Ata'mal crystal, Hatuun witnessed Velen welcome Arzal'kal and his like-minded man'ari into draenei society in recognition of their deeds. As the Prophet and Arzaal departed together, Velen called upon Hatuun to think on his offer. For his part, Hatuun was surprised that Velen had decided to accept the man'ari into the fold and reflected that things were different now and that he could allow himself to hope.
+
+                Later, the Broken of Outland and krokul of Argus were both invited to the Tishamaat celebration on the Exodar. Several notable ones attended, such as Hatuun, Nobundo, and Akama. Hatuun and Nobundo exchanged stories about their people. Several other Outland Broken and Argussian krokul could be seen speaking during the festivities.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Nethersent, Genedar
+            -- zones = { "" },
+            text = [=[
+                There are some krokul among the Nethersent, a group of draenei who were separated from the Genedar long ago during a Burning Legion attack. It is not explained how these ones mutated.
+            ]=],
+        },
+    },
+})
+-- === END: broken ===
