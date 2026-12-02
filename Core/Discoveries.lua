@@ -130,6 +130,23 @@ function Core.NotifyNewSpell(npcID, spellID)
     })
 end
 
+local function FindUnlockToastForSpell(unlockToasts, spellID)
+    if type(unlockToasts) ~= "table" or #unlockToasts == 0 or type(spellID) ~= "number" then
+        return nil
+    end
+    local info = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
+    local lowerName = info and type(info.name) == "string" and info.name:lower() or nil
+    for _, abToast in ipairs(unlockToasts) do
+        if abToast.spellID == spellID then
+            return abToast
+        end
+        if lowerName and type(abToast.title) == "string" and abToast.title:lower() == lowerName then
+            return abToast
+        end
+    end
+    return nil
+end
+
 -- Fires post-kill discovery toasts in natural priority order:
 -- New Creature -> Buffered/Pending Spells -> Studied Curated Abilities -> Named Sections -> Species Unlocks -> Field Insight.
 -- Returns true if the creature toast had to be deferred because the mob was first logged as "Unknown (Looted)".
@@ -151,20 +168,34 @@ function Core.DispatchKillDiscoveries(ctx)
         end
     end
 
-    if type(ctx.newSpellsToToast) == "table" then
-        for _, sID in ipairs(ctx.newSpellsToToast) do
-            Core.NotifyNewSpell(npcID, sID)
-        end
-    end
-
+    local newAbilityUnlocks = nil
     if ctx.beforeAbilitySnap and NS.LoreEngine then
-        local newAbilityUnlocks = NS.LoreEngine.DiffNamedAbilities(
+        newAbilityUnlocks = NS.LoreEngine.DiffNamedAbilities(
             npcID,
             entry.name,
             ctx.beforeAbilitySnap,
             location.parentMapName,
             location.zoneName
         )
+    end
+
+    -- A spell that also unlocks a curated ability gets only the unlock toast. Their dedupeKeys
+    -- differ whenever the curated ability matched by name rather than spellID.
+    if type(ctx.newSpellsToToast) == "table" then
+        for _, sID in ipairs(ctx.newSpellsToToast) do
+            local unlockToast = FindUnlockToastForSpell(newAbilityUnlocks, sID)
+            if unlockToast then
+                if not unlockToast.icon then
+                    local info = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(sID)
+                    unlockToast.icon = info and info.iconID or nil
+                end
+            else
+                Core.NotifyNewSpell(npcID, sID)
+            end
+        end
+    end
+
+    if newAbilityUnlocks then
         for _, abToast in ipairs(newAbilityUnlocks) do
             if type(abToast.spellID) == "number" then
                 entry.spells = entry.spells or {}
