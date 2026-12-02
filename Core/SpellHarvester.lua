@@ -493,7 +493,29 @@ end
 --
 -- Open-world back-to-back pulls can be merged by Blizzard into the SAME sessionID, so we track
 -- per-spell totalAmount & row-count deltas rather than skipping whenever sessionID is unchanged.
-local function HarvestDamageMeterSpells(foughtNpcs, allowRetry, seq, hasUnknownSource)
+--
+-- Delays before attempts 2 and 3. pendingHarvest stays set until the last attempt so that if the
+-- meter flushes late and the player re-aggros first, OnCombatStart carries this pull over instead
+-- of its spells leaking into the next fight's delta.
+local HARVEST_RETRY_DELAYS = { 0.5, 2.0 }
+local HarvestDamageMeterSpells
+
+local function RetryOrAbandonHarvest(foughtNpcs, attempt, seq, hasUnknownSource)
+    local delay = HARVEST_RETRY_DELAYS[attempt]
+    if not delay then
+        if pendingHarvest and pendingHarvest.seq == seq then
+            pendingHarvest = nil
+        end
+        return
+    end
+    C_Timer.After(delay, function()
+        if pendingHarvest and pendingHarvest.seq == seq then
+            HarvestDamageMeterSpells(foughtNpcs, attempt + 1, seq, hasUnknownSource)
+        end
+    end)
+end
+
+function HarvestDamageMeterSpells(foughtNpcs, attempt, seq, hasUnknownSource)
     if Core.inCombat then
         return
     end
@@ -523,9 +545,7 @@ local function HarvestDamageMeterSpells(foughtNpcs, allowRetry, seq, hasUnknownS
         pGUID
     )
     if not ok or not src or not src.combatSpells or #src.combatSpells == 0 then
-        if pendingHarvest and pendingHarvest.seq == seq then
-            pendingHarvest = nil
-        end
+        RetryOrAbandonHarvest(foughtNpcs, attempt, seq, hasUnknownSource)
         return
     end
 
@@ -548,20 +568,16 @@ local function HarvestDamageMeterSpells(foughtNpcs, allowRetry, seq, hasUnknownS
     -- If the sessionID and every spell's damage total are unchanged, either the player took 0
     -- damage (e.g. a 1-shot kill) or C_DamageMeter hasn't finished flushing yet.
     if isSameSession and not anyDamageDelta then
-        if allowRetry then
-            C_Timer.After(0.5, function()
-                if pendingHarvest and pendingHarvest.seq == seq then
-                    HarvestDamageMeterSpells(foughtNpcs, false, seq, hasUnknownSource)
-                end
-            end)
-        elseif pendingHarvest and pendingHarvest.seq == seq then
-            pendingHarvest = nil
-        end
+        RetryOrAbandonHarvest(foughtNpcs, attempt, seq, hasUnknownSource)
         return
     end
 
     if pendingHarvest and pendingHarvest.seq == seq then
         pendingHarvest = nil
+    end
+
+    if Core.debugMode and attempt > #HARVEST_RETRY_DELAYS then
+        print("|cffffaa00[MobC Debug]|r Late damage meter flush caught on the final harvest retry")
     end
 
     lastProcessedDMState = {
@@ -885,7 +901,7 @@ function Core.OnCombatEnd()
         if not pendingHarvest or pendingHarvest.seq ~= mySeq then
             return
         end
-        HarvestDamageMeterSpells(foughtSnapshot, true, mySeq, unknownSourceSnapshot)
+        HarvestDamageMeterSpells(foughtSnapshot, 1, mySeq, unknownSourceSnapshot)
         ScanPostCombatPlayerDebuffs(foughtSnapshot, unknownSourceSnapshot)
     end)
 end
