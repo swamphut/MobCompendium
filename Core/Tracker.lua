@@ -1,0 +1,397 @@
+local _, NS = ...
+
+NS.Core = NS.Core or {}
+local Core = NS.Core
+
+-- =========================================================================
+-- Engage-Only Unit Observation, Boss Kills & Corpse Looting
+-- =========================================================================
+
+-- Session-only caches keep the compendium strictly "engage-only": observing a creature via
+-- targeting, mouseover, or nameplates enriches metadata in memory, but nothing is persisted
+-- to MobCompendiumDB until the mob is actively fought and defeated or looted.
+local npcMetaCache = {}    -- [npcID] = { name, rank, type, lastSeen }
+local engagedGUIDs = {}    -- [guid]  = { npcID, name, rank, type, time }
+local seenAliveGUIDs = {}  -- [guid]  = true; stops already-dead world corpses from firing a false kill
+local killedGUIDs = {}     -- [guid]  = true; deduplicates live unit death against subsequent corpse looting
+local recentBossKills = {} -- [npcID] = timestamp; deduplicates BOSS_KILL against looting the boss corpse
+local lootCache = {}       -- [guid]  = { [itemID] = true }; prevents duplicate loot writes on re-opening a corpse
+
+local lastPlayerActionTime = 0
+local lastTargetGUID = nil
+local lastThreatScanTime = 0
+
+local INSPECT_UNITS = { "target", "mouseover", "focus", "softenemy", "boss1", "boss2", "boss3", "boss4", "boss5" }
+
+-- Wipes per-zone transient state on loading screens while intentionally keeping npcMetaCache
+-- intact so corpse runs or phasing transitions do not erase recently observed creature names.
+function Core.ResetTrackerSession()
+    engagedGUIDs = {}
+    seenAliveGUIDs = {}
+    killedGUIDs = {}
+    recentBossKills = {}
+    lootCache = {}
+    lastTargetGUID = nil
+end
+
+function Core.GetUnitMeta(npcID)
+    return npcID and npcMetaCache[npcID] or nil
+end
+
+function Core.GetNpcMetaCache()
+    return npcMetaCache
+end
+
+function Core.GetEngagedGUIDs()
+    return engagedGUIDs
+end
+
+function Core.TouchPlayerActionTime()
+    lastPlayerActionTime = GetTime()
+end
+
+function Core.NotePlayerAction()
+    lastPlayerActionTime = GetTime()
+    Core.ObserveUnit("target")
+end
+
+function Core.MarkGUIDKilled(guid)
+    if not guid then
+        return
+    end
+    killedGUIDs[guid] = true
+    engagedGUIDs[guid] = nil
+    seenAliveGUIDs[guid] = nil
+end
+
+-- =========================================================================
+-- Unit Metadata & Engagement Checks
+-- =========================================================================
+
+function Core.CacheUnitMetadata(unit, npcID)
+    local name = Core.SafeUnitName(unit)
+    local rank = Core.ResolveRank(unit)
+    local cType = Core.SafeVal(UnitCreatureType(unit))
+
+    local existing = npcMetaCache[npcID]
+    if not existing then
+        existing = {}
+        npcMetaCache[npcID] = existing
+    end
+
+    if name then
+        existing.name = name
+    end
+    if rank and rank ~= "unknown" then
+        existing.rank = rank
+    elseif not existing.rank then
+        existing.rank = "unknown"
+    end
+    if cType then
+        existing.type = cType
+    end
+    existing.lastSeen = GetTime()
+
+    Core.UpgradeExistingEntryMetadata(npcID, existing.name, existing.rank, existing.type)
+    return existing
+end
+
+local function IsUnitTargetingGroup(unit)
+    local targetUnit = unit .. "target"
+    if not Core.SafeVal(UnitExists(targetUnit)) then
+        return false
+    end
+    if Core.SafeVal(UnitIsUnit(targetUnit, "player")) then
+        return true
+    end
+    if Core.SafeVal(UnitIsUnit(targetUnit, "pet")) then
+        return true
+    end
+    if Core.SafeVal(UnitInParty(targetUnit)) or Core.SafeVal(UnitInRaid(targetUnit)) then
+        return true
+    end
+    return false
+end
+
+-- Without CLEU damage events, engagement is inferred from threat, enemy targeting, or shared
+-- combat state on the current target. Tap-denied mobs are rejected upfront so bystanders'
+-- kills nearby are never mistakenly attributed to the player.
+function Core.IsUnitEngagedWithGroup(unit)
+    local tapDenied = Core.SafeVal(UnitIsTapDenied(unit))
+    if tapDenied == true then
+        return false
+    end
+
+    local threat = Core.SafeVal(UnitThreatSituation("player", unit))
+    if threat ~= nil then
+        return true
+    end
+
+    if IsUnitTargetingGroup(unit) then
+        return true
+    end
+
+    local unitInCombat = Core.SafeVal(UnitAffectingCombat(unit))
+    if unitInCombat and Core.inCombat and Core.SafeVal(UnitIsUnit(unit, "target")) then
+        return true
+    end
+
+    return false
+end
+
+function Core.MarkEngaged(guid, npcID, meta)
+    engagedGUIDs[guid] = {
+        npcID = npcID,
+        name = meta and meta.name or nil,
+        rank = meta and meta.rank or "unknown",
+        type = meta and meta.type or nil,
+        time = GetTime(),
+    }
+    if npcID and Core.RecordCombatNpc then
+        Core.RecordCombatNpc(npcID)
+    end
+end
+
+-- Confirms a kill when a tracked unit transitions to dead. Beyond normal threat engagement,
+-- a short 4-second player-action window catches instant 1-shots (critters or legacy mobs)
+-- that die before threat or combat flags ever tick.
+local function TryConfirmKillFromUnit(unit, guid, npcID, meta)
+    if killedGUIDs[guid] then
+        return
+    end
+
+    if Core.SafeVal(UnitIsTapDenied(unit)) == true then
+        return
+    end
+
+    -- Boss fights in instances can last much longer than open-world skirmishes.
+    local inInstance = select(1, IsInInstance())
+    local timeout = inInstance and 1800 or 180
+    local now = GetTime()
+
+    local eng = engagedGUIDs[guid]
+    local isEngaged = eng and ((now - eng.time) < timeout)
+
+    local isRecentOneShot = false
+    if not isEngaged and seenAliveGUIDs[guid] then
+        local recentAction = (now - lastPlayerActionTime) < 4
+        if recentAction and (guid == lastTargetGUID or Core.SafeVal(UnitIsUnit(unit, "target"))) then
+            isRecentOneShot = true
+        end
+    end
+
+    if isEngaged or isRecentOneShot then
+        local name = (eng and eng.name) or (meta and meta.name) or Core.SafeUnitName(unit)
+        local rank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or Core.ResolveRank(unit)
+        local cType = (eng and eng.type) or (meta and meta.type) or Core.SafeVal(UnitCreatureType(unit))
+        Core.RecordMobKill(npcID, name, rank, cType, guid)
+    end
+end
+
+function Core.ObserveUnit(unit)
+    if not NS.IsSafe(unit) or type(unit) ~= "string" then
+        return
+    end
+    if not Core.SafeVal(UnitExists(unit)) then
+        return
+    end
+
+    local guid = Core.SafeUnitGUID(unit)
+    local npcID = Core.SafeParseCreatureGUID(guid)
+    if not npcID then
+        return
+    end
+
+    -- Filter out friendly NPCs while still allowing hostile/neutral corpses whose canAttack flag
+    -- may flip false upon death.
+    local canAttack = Core.SafeVal(UnitCanAttack("player", unit))
+    local isFriend = Core.SafeVal(UnitIsFriend("player", unit))
+    if isFriend == true and canAttack ~= true then
+        return
+    end
+
+    local meta = Core.CacheUnitMetadata(unit, npcID)
+    local isDead = Core.SafeVal(UnitIsDead(unit))
+
+    if isDead == true then
+        TryConfirmKillFromUnit(unit, guid, npcID, meta)
+        return
+    end
+
+    if canAttack == true then
+        seenAliveGUIDs[guid] = true
+
+        if not Core.inCombat and Core.ScanPreCombatUnitAuras then
+            Core.ScanPreCombatUnitAuras(unit, guid)
+        end
+
+        if unit == "target" then
+            lastTargetGUID = guid
+        end
+
+        if Core.IsUnitEngagedWithGroup(unit) then
+            Core.MarkEngaged(guid, npcID, meta)
+        end
+    end
+end
+
+-- Sweeps fixed tokens and visible nameplates at combat boundaries so AoE pulls and mobs that
+-- died off-target are caught even if the player never moused over them mid-fight.
+function Core.ScanActiveUnits()
+    for _, unit in ipairs(INSPECT_UNITS) do
+        Core.ObserveUnit(unit)
+    end
+    for i = 1, 40 do
+        local unit = "nameplate" .. i
+        if Core.SafeVal(UnitExists(unit)) then
+            Core.ObserveUnit(unit)
+        end
+    end
+end
+
+-- UNIT_THREAT_SITUATION_UPDATE fires with unitTarget == "player" (or "pet"/nil) when
+-- the player gains or loses threat on an enemy; sweep active units/nameplates so newly
+-- aggroed mid-fight mobs are immediately recorded in combatSessionNpcIDs.
+function Core.OnThreatSituationUpdate(unitTarget)
+    if NS.IsSafe(unitTarget) and unitTarget ~= "player" and unitTarget ~= "pet" then
+        Core.ObserveUnit(unitTarget)
+    else
+        local now = GetTime()
+        if (now - lastThreatScanTime) >= 0.25 then
+            lastThreatScanTime = now
+            Core.ScanActiveUnits()
+        end
+    end
+end
+
+-- =========================================================================
+-- Boss Kills & Corpse Looting
+-- =========================================================================
+
+-- BOSS_KILL provides an encounter name rather than an npcID; matching it against engaged or
+-- pre-pull observed units resolves the real creature ID needed by the 3D model viewer.
+local function TryRecordBossByName(encounterName)
+    if not NS.IsSafe(encounterName) or encounterName == "" then
+        return false
+    end
+
+    local lowerEnc = strlower(encounterName)
+
+    for guid, eng in pairs(engagedGUIDs) do
+        if eng.name and strlower(eng.name) == lowerEnc and not killedGUIDs[guid] then
+            recentBossKills[eng.npcID] = GetTime()
+            Core.RecordMobKill(eng.npcID, eng.name, "boss", eng.type, guid)
+            return true
+        end
+    end
+
+    -- Fall back to the most recently seen matching creature (such as a boss targeted before pull
+    -- whose combat unit tokens were later masked by instance secrets).
+    local bestNpcID, bestMeta, bestTime = nil, nil, 0
+    for npcID, meta in pairs(npcMetaCache) do
+        if meta.name and strlower(meta.name) == lowerEnc and (meta.lastSeen or 0) > bestTime then
+            bestNpcID = npcID
+            bestMeta = meta
+            bestTime = meta.lastSeen or 0
+        end
+    end
+
+    if bestNpcID and (GetTime() - bestTime) < 1800 then
+        recentBossKills[bestNpcID] = GetTime()
+        Core.RecordMobKill(bestNpcID, bestMeta.name, "boss", bestMeta.type, nil)
+        return true
+    end
+
+    return false
+end
+
+function Core.OnBossKill(_, encounterName)
+    Core.ScanActiveUnits()
+    if TryRecordBossByName(encounterName) then
+        return
+    end
+
+    -- Defer a brief retry because instance unit GUIDs often become non-secret immediately after
+    -- the encounter concludes.
+    C_Timer.After(0.5, function()
+        Core.ScanActiveUnits()
+        TryRecordBossByName(encounterName)
+    end)
+end
+
+-- Listens to both LOOT_READY and LOOT_OPENED because fast auto-loot addons can close the loot
+-- window before LOOT_OPENED finishes processing. Looting also acts as a fallback kill signal
+-- for off-screen AoE kills or instanced trash whose live combat state was secret.
+function Core.OnLootAvailable()
+    local numItems = GetNumLootItems()
+    if not numItems or numItems <= 0 then
+        return
+    end
+
+    local location = Core.GetLocationData()
+    local foundNewData = false
+
+    for i = 1, numItems do
+        -- GetLootSourceInfo returns alternating (sourceGUID, quantity) pairs when stacked items
+        -- are AoE-looted from multiple corpses, so stepping by 2 credits every contributing mob.
+        local sources = { GetLootSourceInfo(i) }
+        for s = 1, #sources, 2 do
+            local sourceGUID = sources[s]
+            local npcID = Core.SafeParseCreatureGUID(sourceGUID)
+
+            if npcID and location.encounterKey then
+                if not lootCache[sourceGUID] then
+                    lootCache[sourceGUID] = {}
+                end
+
+                local eng = engagedGUIDs[sourceGUID]
+
+                if not killedGUIDs[sourceGUID] then
+                    local recentBossTime = recentBossKills[npcID]
+                    local alreadyCountedAsBoss = recentBossTime and (GetTime() - recentBossTime < 60)
+
+                    if alreadyCountedAsBoss then
+                        killedGUIDs[sourceGUID] = true
+                        local canonicalBossID = NS.ResolveCanonicalNpcID(npcID)
+                        Core.FlushSpellsToEntry(MobCompendiumDB[canonicalBossID], sourceGUID, canonicalBossID)
+                    else
+                        local meta = npcMetaCache[npcID]
+                        local existingEntry = MobCompendiumDB[NS.ResolveCanonicalNpcID(npcID)]
+                        local name = (eng and eng.name) or (meta and meta.name) or (existingEntry and existingEntry.name) or "Unknown (Looted)"
+                        local rank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or "unknown"
+                        local cType = (eng and eng.type) or (meta and meta.type)
+                        Core.RecordMobKill(npcID, name, rank, cType, sourceGUID)
+                    end
+                end
+
+                if GetLootSlotType(i) == Enum.LootSlotType.Item then
+                    local link = GetLootSlotLink(i)
+                    if NS.IsSafe(link) then
+                        local itemID = NS.GetItemInfoInstant(link)
+                        if itemID and not lootCache[sourceGUID][itemID] then
+                            local canonicalID = NS.ResolveCanonicalNpcID(npcID)
+                            local meta = npcMetaCache[npcID] or npcMetaCache[canonicalID]
+                            local fallbackRank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or nil
+                            local fallbackType = (eng and eng.type) or (meta and meta.type) or nil
+                            local _, _, _, _, lootQuality = GetLootSlotInfo(i)
+
+                            if Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbackRank, fallbackType) then
+                                lootCache[sourceGUID][itemID] = true
+                                foundNewData = true
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    if foundNewData then
+        if NS.Accolades and NS.Accolades.Evaluate then
+            NS.Accolades.Evaluate()
+        end
+        if NS.UpdateUI then
+            NS.UpdateUI()
+        end
+    end
+end

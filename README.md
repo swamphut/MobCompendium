@@ -69,8 +69,8 @@ Load order in `MobCompendium.toc`:
 - `Lore/LoreEngine.lua`, `Lore/FieldInsights.lua`, `Lore/LoreLinks.lua`, `Lore/LoreCommands.lua` — 3-layer lore resolution, progression evaluation, Zone Field Insights, and Fog-of-War cross-links.
 - `Accolades.lua` — Declarative 110-accolade registry, single-pass `ComputeStats()` engine, persistence (`MobCompendiumDB.accolades` & `accoladeProgress`), and live/retroactive evaluation.
 - `Data/CreatureSounds.lua` — Lazy-loaded delta-encoded creature vocalization lookup table.
-- `UI/*.lua` — `LootList`, `SpellList`, `LoreWidgets`, `LorePanel`, `RightColumn`, `Details`, `FilterBar`, `List`, `Accolades`, `Main`, `MinimapButton`, `Toast`.
-- `Core.lua` — Combat/kill/loot/spell tracking, canonical `npcID` merging, and unit tooltip integration.
+- `UI/*.lua` — `LootList`, `SpellList`, `LoreWidgets`, `LorePanel`, `RightColumn`, `Details`, `FilterBar`, `List`, `Accolades`, `Main`, `MinimapButton`, `Toast`, `UnitTooltip`.
+- `Core/*.lua` + `Core.lua` — Modular tracking engine (`Utils`, `Deduplication`, `Discoveries`, `Database`, `SpellHarvester`, `Tracker`, `Commands`) and top-level event router (`Core.lua`).
 
 ---
 

@@ -1,8 +1,8 @@
-## Interface: 120001
+## Interface: 120107
 ## Title: MobCompendium
 ## Notes: A World of Warcraft Addon that acts as a living compendium for mobs you slay.
-## Author: Michael Zauchinger
-## Version: 3.0
+## Author: Mumb0 (Michael Zauchinger)
+## Version: 3.1
 ## SavedVariables: MobCompendiumDB
 ## IconTexture: Interface\AddOns\MobCompendium\icon.tga
 
@@ -29,4 +29,12 @@ UI\Accolades.lua
 UI\Main.lua
 UI\MinimapButton.lua
 UI\Toast.lua
+UI\UnitTooltip.lua
+Core\Utils.lua
+Core\Deduplication.lua
+Core\Discoveries.lua
+Core\Database.lua
+Core\SpellHarvester.lua
+Core\Tracker.lua
+Core\Commands.lua
 Core.lua
