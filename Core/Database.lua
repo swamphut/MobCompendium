@@ -156,6 +156,9 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
     -- Never overwrite a previously resolved creature name with the loot fallback placeholder.
     if finalName and finalName ~= "Unknown (Looted)" then
         entry.name = finalName
+        if Core.IndexMobName then
+            Core.IndexMobName(npcID, finalName)
+        end
     end
 
     if not entry.encounters[location.encounterKey] then
@@ -297,6 +300,9 @@ function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
         entry.name = name
         changed = true
         upgradedName = true
+        if Core.IndexMobName then
+            Core.IndexMobName(npcID, name)
+        end
         if NS.LoreEngine and NS.LoreEngine.InvalidateMobSpecies then
             NS.LoreEngine.InvalidateMobSpecies(npcID)
         end
