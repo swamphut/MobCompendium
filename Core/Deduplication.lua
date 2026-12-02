@@ -196,6 +196,14 @@ function Core.MergeEntryInto(sourceID, targetID)
                 if not dstEnc.mapID and srcEnc.mapID then
                     dstEnc.mapID = srcEnc.mapID
                 end
+                -- Legacy encounters lack firstTime; fall back to lastTime so a merge never moves "first" later.
+                local srcFirst = srcEnc.firstTime or srcEnc.lastTime
+                local dstFirst = dstEnc.firstTime or dstEnc.lastTime
+                if type(srcFirst) == "string" and (type(dstFirst) ~= "string" or srcFirst < dstFirst) then
+                    dstEnc.firstTime = srcFirst
+                elseif type(dstFirst) == "string" and type(dstEnc.firstTime) ~= "string" then
+                    dstEnc.firstTime = dstFirst
+                end
                 if srcEnc.lastTime and (not dstEnc.lastTime or srcEnc.lastTime >= dstEnc.lastTime) then
                     dstEnc.lastTime = srcEnc.lastTime
                     if srcEnc.mapID then

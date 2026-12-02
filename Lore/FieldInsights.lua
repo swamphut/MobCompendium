@@ -36,12 +36,19 @@ local function IsValidInsightZoneName(name)
     return norm ~= "" and not INVALID_INSIGHT_ZONES[norm]
 end
 
+-- ResolveRank reports wild pets as "wildpet" before checking creature type, so exclude both ranks.
 function LoreEngine.IsCritterEncounter(rank, creatureType)
-    if type(rank) == "string" and rank:lower() == "critter" then
-        return true
+    if type(rank) == "string" then
+        local lowerRank = rank:lower()
+        if lowerRank == "critter" or lowerRank == "wildpet" then
+            return true
+        end
     end
-    if type(creatureType) == "string" and creatureType:lower() == "critter" then
-        return true
+    if type(creatureType) == "string" then
+        local lowerType = creatureType:lower()
+        if lowerType == "critter" or lowerType == "wild pet" then
+            return true
+        end
     end
     return false
 end

@@ -1405,14 +1405,28 @@ local function ResolveBestCompletionStatus(npcID, mobData)
     return best
 end
 
+-- "2026-12-02 14:52" -> 202612021452: still sorts chronologically and keeps comparisons numeric.
+local function EncounterSortTime(enc)
+    if type(enc) ~= "table" then
+        return 0
+    end
+    local stamp = (type(enc.firstTime) == "string" and enc.firstTime)
+        or (type(enc.lastTime) == "string" and enc.lastTime)
+        or nil
+    if not stamp then
+        return 0
+    end
+    local digits = stamp:gsub("%D", "")
+    return tonumber(digits) or 0
+end
+
 local function EarliestEncounterTimestamp(mobData)
     local earliest = nil
     if type(mobData.encounters) == "table" then
         for _, enc in pairs(mobData.encounters) do
-            if type(enc) == "table" and type(enc.lastSeen) == "number" and enc.lastSeen > 0 then
-                if not earliest or enc.lastSeen < earliest then
-                    earliest = enc.lastSeen
-                end
+            local ts = EncounterSortTime(enc)
+            if ts > 0 and (not earliest or ts < earliest) then
+                earliest = ts
             end
         end
     end
@@ -1750,6 +1764,12 @@ function Accolades.ComputeStats()
     local bestFullyMasteredTime = nil
     local bestPatientTime = nil
     local bestCritterTime = nil
+
+    -- ResolveItemQuality writes here; adding a new key to MobCompendiumDB mid-pairs() is undefined.
+    if MobCompendiumDB and type(MobCompendiumDB.itemQualities) ~= "table" then
+        MobCompendiumDB.itemQualities = {}
+    end
+
     for npcID, mobData in pairs(MobCompendiumDB) do
         if type(npcID) == "number" and type(mobData) == "table" then
             stats.uniqueEntriesCount = stats.uniqueEntriesCount + 1
@@ -1845,7 +1865,7 @@ function Accolades.ComputeStats()
                                     seenInstances[normInst] = true
                                     stats.instancesVisited = stats.instancesVisited + 1
                                 end
-                                local ts = type(enc.lastSeen) == "number" and enc.lastSeen or 0
+                                local ts = EncounterSortTime(enc)
                                 if not stats.firstInstanceName
                                     or (ts > 0 and (not bestInstanceTime or bestInstanceTime == 0 or ts < bestInstanceTime))
                                     or (ts == bestInstanceTime and cleanInst < stats.firstInstanceName) then

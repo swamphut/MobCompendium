@@ -57,7 +57,7 @@ function Core.ResetDatabase()
     end
     Core.ResetDatabaseSession()
     if Core.ResetTrackerSession then
-        Core.ResetTrackerSession()
+        Core.ResetTrackerSession(true)
     end
     if Core.ResetSpellHarvesterSession then
         Core.ResetSpellHarvesterSession()
@@ -169,6 +169,7 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
             kills = 0,
             rank = finalRank,
             type = finalType,
+            firstTime = currentTime,
         }
     end
 
@@ -270,6 +271,7 @@ function Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbac
             kills = 0,
             rank = resolvedRank or "unknown",
             type = resolvedType,
+            firstTime = date("%Y-%m-%d %H:%M"),
         }
     end
 

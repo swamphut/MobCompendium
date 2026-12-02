@@ -15,7 +15,10 @@ local engagedGUIDs = {}    -- [guid]  = { npcID, name, rank, type, time }
 local seenAliveGUIDs = {}  -- [guid]  = true; stops already-dead world corpses from firing a false kill
 local killedGUIDs = {}     -- [guid]  = true; deduplicates live unit death against subsequent corpse looting
 local recentBossKills = {} -- [npcID] = timestamp; deduplicates BOSS_KILL against looting the boss corpse
+local recentUnitKills = {} -- [npcID] = timestamp; deduplicates a live unit death against the BOSS_KILL name fallback
 local lootCache = {}       -- [guid]  = { [itemID] = true }; prevents duplicate loot writes on re-opening a corpse
+
+local BOSS_DEDUPE_WINDOW = 60
 
 local lastPlayerActionTime = 0
 local lastTargetGUID = nil
@@ -25,13 +28,17 @@ local INSPECT_UNITS = { "target", "mouseover", "focus", "softenemy", "boss1", "b
 
 -- Wipes per-zone transient state on loading screens while intentionally keeping npcMetaCache
 -- intact so corpse runs or phasing transitions do not erase recently observed creature names.
-function Core.ResetTrackerSession()
+-- killedGUIDs/lootCache survive too, so looting a corpse after zoning back in is not a second kill.
+function Core.ResetTrackerSession(fullReset)
     engagedGUIDs = {}
     seenAliveGUIDs = {}
-    killedGUIDs = {}
-    recentBossKills = {}
-    lootCache = {}
+    recentUnitKills = {}
     lastTargetGUID = nil
+    if fullReset then
+        killedGUIDs = {}
+        recentBossKills = {}
+        lootCache = {}
+    end
 end
 
 function Core.GetUnitMeta(npcID)
@@ -164,10 +171,22 @@ local function TryConfirmKillFromUnit(unit, guid, npcID, meta)
         return
     end
 
+    local now = GetTime()
+
+    -- Already recorded by BOSS_KILL's name fallback while the boss GUID was still secret.
+    local recentBossTime = recentBossKills[npcID]
+    if recentBossTime and (now - recentBossTime) < BOSS_DEDUPE_WINDOW then
+        killedGUIDs[guid] = true
+        engagedGUIDs[guid] = nil
+        seenAliveGUIDs[guid] = nil
+        local canonicalBossID = NS.ResolveCanonicalNpcID(npcID)
+        Core.FlushSpellsToEntry(MobCompendiumDB[canonicalBossID], guid, canonicalBossID)
+        return
+    end
+
     -- Boss fights in instances can last much longer than open-world skirmishes.
     local inInstance = select(1, IsInInstance())
     local timeout = inInstance and 1800 or 180
-    local now = GetTime()
 
     local eng = engagedGUIDs[guid]
     local isEngaged = eng and ((now - eng.time) < timeout)
@@ -184,6 +203,7 @@ local function TryConfirmKillFromUnit(unit, guid, npcID, meta)
         local name = (eng and eng.name) or (meta and meta.name) or Core.SafeUnitName(unit)
         local rank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or Core.ResolveRank(unit)
         local cType = (eng and eng.type) or (meta and meta.type) or Core.SafeVal(UnitCreatureType(unit))
+        recentUnitKills[npcID] = now
         Core.RecordMobKill(npcID, name, rank, cType, guid)
     end
 end
@@ -297,7 +317,13 @@ local function TryRecordBossByName(encounterName)
     end
 
     if bestNpcID and (GetTime() - bestTime) < 1800 then
-        recentBossKills[bestNpcID] = GetTime()
+        local now = GetTime()
+        recentBossKills[bestNpcID] = now
+        -- Already recorded via its live unit, which also removed it from engagedGUIDs above.
+        local unitKillTime = recentUnitKills[bestNpcID]
+        if unitKillTime and (now - unitKillTime) < BOSS_DEDUPE_WINDOW then
+            return true
+        end
         Core.RecordMobKill(bestNpcID, bestMeta.name, "boss", bestMeta.type, nil)
         return true
     end

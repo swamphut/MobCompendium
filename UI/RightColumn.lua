@@ -156,7 +156,8 @@ end
 
 -- Loot is filtered to the selected zone/difficulty context because boss drops vary by difficulty,
 -- whereas abilities are stored globally per npcID and lore layers individual, regional, and species data.
-function NS.UI.RightColumn.Update(npcID, filterParent, filterZone, isInstance)
+-- isRefresh: re-render after a data change, not a user selection (Lore panel keeps link history).
+function NS.UI.RightColumn.Update(npcID, filterParent, filterZone, isInstance, isRefresh)
     npcID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
     local data = MobCompendiumDB and MobCompendiumDB[npcID]
 
@@ -167,6 +168,6 @@ function NS.UI.RightColumn.Update(npcID, filterParent, filterZone, isInstance)
         NS.UI.SpellList.Update(data, isInstance, npcID, filterParent, filterZone)
     end
     if NS.UI.LorePanel then
-        NS.UI.LorePanel.Update(npcID, filterParent, filterZone, isInstance)
+        NS.UI.LorePanel.Update(npcID, filterParent, filterZone, isInstance, isRefresh)
     end
 end

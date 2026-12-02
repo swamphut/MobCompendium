@@ -355,18 +355,19 @@ function LorePanel.Reset()
     scrollFrame:SetVerticalScroll(0)
 end
 
-function LorePanel.Update(npcID, filterParent, filterZone, isInstance)
+function LorePanel.Update(npcID, filterParent, filterZone, isInstance, isRefresh)
     if not scrollChild then
         return
     end
 
-    -- Selecting a new mob from the list resets cross-link navigation history.
-    local sameMob = currentView
-        and currentView.kind == "mob"
-        and currentView.npcID == npcID
-        and currentView.filterParent == filterParent
-        and currentView.filterZone == filterZone
-        and currentView.isInstance == isInstance
+    -- Selecting a mob resets cross-link history; a data refresh keeps the reader on a followed link.
+    local rootView = (isRefresh and #history > 0 and history[1]) or currentView
+    local sameMob = rootView
+        and rootView.kind == "mob"
+        and rootView.npcID == npcID
+        and rootView.filterParent == filterParent
+        and rootView.filterZone == filterZone
+        and rootView.isInstance == isInstance
 
     if not sameMob then
         history = {}

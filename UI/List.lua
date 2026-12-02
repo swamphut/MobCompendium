@@ -390,7 +390,7 @@ function NS.UI.List.RefreshSelected()
         NS.UI.Details.ShowMob(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance)
     end
     if NS.UI.RightColumn and NS.UI.RightColumn.Update then
-        NS.UI.RightColumn.Update(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance)
+        NS.UI.RightColumn.Update(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance, true)
     end
 end
 
