@@ -167,6 +167,9 @@ async function fetchWikiPage(title) {
     }
 
     const data = await res.json();
+    if (data?.error) {
+        throw new Error(`Wiki API error ${data.error.code || "unknown"} fetching "${title}": ${data.error.info || "no details"}`);
+    }
     const page = data?.query?.pages?.[0];
     if (!page || page.missing) {
         throw new Error(`Warcraft Wiki page not found: "${title}"`);

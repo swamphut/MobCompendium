@@ -534,13 +534,17 @@ async function wikiQuery(params, retries = 3) {
                 await sleep(2000 * attempt);
                 continue;
             }
+            // An error body or an empty fallback would read as "no zones" and shrink the manifest.
+            if (data.error) {
+                throw new Error(`Wiki API error ${data.error.code || "unknown"}: ${data.error.info || "no details"}`);
+            }
             return data;
         } catch (err) {
             if (attempt === retries) throw err;
             await sleep(800 * attempt);
         }
     }
-    return {};
+    throw new Error("Exhausted retries querying warcraft.wiki.gg");
 }
 
 async function listSubcats(categoryTitle) {

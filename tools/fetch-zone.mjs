@@ -174,6 +174,11 @@ async function apiQuery(paramsObj, retries = 4) {
                 await sleep(2500 * attempt);
                 continue;
             }
+            // MediaWiki reports API errors inside an HTTP 200 body; returning them would read as
+            // "no results" and let the batch importer mark the category completed.
+            if (data?.error) {
+                throw new Error(`Wiki API error ${data.error.code || "unknown"}: ${data.error.info || "no details"}`);
+            }
             return data;
         } catch (err) {
             if (attempt === retries) throw err;
