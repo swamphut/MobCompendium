@@ -120,20 +120,26 @@ end
 
 function Core.FlushSpellsToEntry(entry, guid, npcID)
     if not entry or not guid or not tempSpellCache[guid] then
-        return
+        return false
     end
     if not entry.spells then
         entry.spells = {}
     end
+    local addedAny = false
     for spellID, _ in pairs(tempSpellCache[guid]) do
         if not entry.spells[spellID] then
             entry.spells[spellID] = true
+            addedAny = true
             if npcID then
                 Core.NotifyNewSpell(npcID, spellID)
             end
         end
     end
     tempSpellCache[guid] = nil
+    if addedAny and npcID and NS.LoreEngine and NS.LoreEngine.InvalidateForMob then
+        NS.LoreEngine.InvalidateForMob(npcID)
+    end
+    return addedAny
 end
 
 function Core.CollectPendingSpellsForKill(entry, sourceGUID, rawNpcID, canonicalNpcID)
@@ -422,6 +428,9 @@ local function ScanPostCombatPlayerDebuffs(foughtNpcs, hasUnknownSource)
     end
 
     if addedAny then
+        if NS.LoreEngine and NS.LoreEngine.InvalidateForMob then
+            NS.LoreEngine.InvalidateForMob(singleCanonicalID)
+        end
         if NS.Accolades and NS.Accolades.Evaluate then
             NS.Accolades.Evaluate()
         end
@@ -587,6 +596,9 @@ local function HarvestDamageMeterSpells(foughtNpcs, allowRetry, seq, hasUnknownS
             if not entry.spells[spellID] then
                 entry.spells[spellID] = true
                 addedAny = true
+                if NS.LoreEngine and NS.LoreEngine.InvalidateForMob then
+                    NS.LoreEngine.InvalidateForMob(targetNpcID)
+                end
                 Core.NotifyNewSpell(targetNpcID, spellID)
                 if Core.debugMode then
                     print(string.format("|cff00ff00[MobC Debug]|r Recorded post-combat spell %d (%s) for npcID %d", spellID, spellName, targetNpcID))
@@ -670,6 +682,9 @@ local function HarvestDamageMeterSpells(foughtNpcs, allowRetry, seq, hasUnknownS
     end
 
     if addedAny then
+        if NS.LoreEngine and NS.LoreEngine.InvalidateForMob then
+            NS.LoreEngine.InvalidateForMob(singleCanonicalID)
+        end
         if NS.Accolades and NS.Accolades.Evaluate then
             NS.Accolades.Evaluate()
         end
@@ -773,6 +788,9 @@ function Core.OnUnitSpellCast(event, unitTarget, _, spellID)
             end
             if not MobCompendiumDB[canonicalID].spells[resolvedSpellID] then
                 MobCompendiumDB[canonicalID].spells[resolvedSpellID] = true
+                if NS.LoreEngine and NS.LoreEngine.InvalidateForMob then
+                    NS.LoreEngine.InvalidateForMob(canonicalID)
+                end
                 Core.NotifyNewSpell(canonicalID, resolvedSpellID)
                 if Core.debugMode then
                     print("|cff00ff00[MobC Debug]|r Saved spell " .. resolvedSpellID .. " directly to npcID " .. canonicalID)
@@ -870,4 +888,8 @@ function Core.OnCombatEnd()
         HarvestDamageMeterSpells(foughtSnapshot, true, mySeq, unknownSourceSnapshot)
         ScanPostCombatPlayerDebuffs(foughtSnapshot, unknownSourceSnapshot)
     end)
+
+    if NS.Accolades and NS.Accolades.FlushDeferred then
+        NS.Accolades.FlushDeferred()
+    end
 end

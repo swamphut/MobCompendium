@@ -701,9 +701,6 @@ function LorePanel.Render(resetScroll)
     end
 
     local function RefreshAfterInsightSpend()
-        if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
-            NS.LoreEngine.InvalidateCache()
-        end
         if NS.Accolades and NS.Accolades.Evaluate then
             NS.Accolades.Evaluate()
         end

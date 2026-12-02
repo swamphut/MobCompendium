@@ -393,7 +393,11 @@ function LoreEngine.SpendFieldInsightOnAbility(npcID, ability, abilityIndex, fil
         mobData.insightUnlocks.abilities["name:" .. ability.name:lower()] = true
     end
 
-    LoreEngine.InvalidateCache()
+    if LoreEngine.InvalidateForMob then
+        LoreEngine.InvalidateForMob(resolvedID)
+    else
+        LoreEngine.InvalidateCache()
+    end
 
     return true, {
         npcID = resolvedID,
@@ -457,7 +461,11 @@ function LoreEngine.SpendFieldInsightOnNamedSection(npcID, section, filterParent
     mobData.insightUnlocks.sections = mobData.insightUnlocks.sections or {}
     mobData.insightUnlocks.sections[titleKey] = true
 
-    LoreEngine.InvalidateCache()
+    if LoreEngine.InvalidateForMob then
+        LoreEngine.InvalidateForMob(resolvedID)
+    else
+        LoreEngine.InvalidateCache()
+    end
 
     return true, {
         npcID = resolvedID,

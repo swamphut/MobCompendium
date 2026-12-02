@@ -310,9 +310,6 @@ end
 -- and post-combat harvested spells appear immediately if the window is already open.
 -- When the window is closed, skip expensive list/panel rebuilds (re-opening calls UpdateUI).
 function NS.UpdateUI()
-    if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
-        NS.LoreEngine.InvalidateCache()
-    end
     if not mainFrame or not mainFrame:IsShown() then
         return
     end

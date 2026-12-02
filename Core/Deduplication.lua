@@ -322,6 +322,16 @@ function Core.MergeEntryInto(sourceID, targetID)
             aliasToCanonical[aID] = targetID
         end
     end
+    if NS.LoreEngine then
+        if NS.LoreEngine.InvalidateMobSpecies then
+            NS.LoreEngine.InvalidateMobSpecies(sourceID)
+            NS.LoreEngine.InvalidateMobSpecies(targetID)
+        end
+        if NS.LoreEngine.InvalidateForMob then
+            NS.LoreEngine.InvalidateForMob(sourceID)
+            NS.LoreEngine.InvalidateForMob(targetID)
+        end
+    end
     return true
 end
 
