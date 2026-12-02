@@ -71,6 +71,52 @@ function Core.MarkGUIDKilled(guid)
     seenAliveGUIDs[guid] = nil
 end
 
+-- Loot from these casts comes from a living mob (Pick Pocket) or a corpse someone may already
+-- have counted (gathering), so it is never a kill signal. Matched by name because every
+-- expansion ships its own gathering spell IDs under the same name.
+local PICK_POCKET_SPELL_ID = 921
+local NON_KILL_LOOT_SPELL_IDS = { PICK_POCKET_SPELL_ID, 8613, 2575, 2366 } -- Pick Pocket, Skinning, Mining, Herb Gathering
+local NON_KILL_LOOT_WINDOW = 2
+local nonKillLootSpellNames = nil -- [name] = true, or "pickpocket"
+local lastNonKillLootCastTime = 0
+local lastNonKillLootIsPickPocket = false
+
+local function GetSpellNameSafe(spellID)
+    local info = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
+    local name = info and info.name
+    if NS.IsSafe(name) and type(name) == "string" and name ~= "" then
+        return name
+    end
+    return nil
+end
+
+function Core.NotePlayerSpellSucceeded(spellID)
+    if not NS.IsSafe(spellID) or type(spellID) ~= "number" then
+        return
+    end
+    if not nonKillLootSpellNames then
+        nonKillLootSpellNames = {}
+        for _, id in ipairs(NON_KILL_LOOT_SPELL_IDS) do
+            local name = GetSpellNameSafe(id)
+            if name then
+                nonKillLootSpellNames[name] = (id == PICK_POCKET_SPELL_ID) and "pickpocket" or true
+            end
+        end
+    end
+    local name = GetSpellNameSafe(spellID)
+    local kind = name and nonKillLootSpellNames[name]
+    if kind then
+        lastNonKillLootCastTime = GetTime()
+        lastNonKillLootIsPickPocket = (kind == "pickpocket")
+    end
+end
+
+-- One-shot: a regular corpse looted right after skinning must still count as a kill.
+function Core.OnLootClosed()
+    lastNonKillLootCastTime = 0
+    lastNonKillLootIsPickPocket = false
+end
+
 -- =========================================================================
 -- Unit Metadata & Engagement Checks
 -- =========================================================================
@@ -361,6 +407,11 @@ function Core.OnLootAvailable()
 
     local location = Core.GetLocationData()
     local foundNewData = false
+    local isNonKillLoot = (GetTime() - lastNonKillLootCastTime) < NON_KILL_LOOT_WINDOW
+    -- Pickpocket loot is a generic class table, not something the creature drops.
+    if isNonKillLoot and lastNonKillLootIsPickPocket then
+        return
+    end
 
     for i = 1, numItems do
         -- GetLootSourceInfo returns alternating (sourceGUID, quantity) pairs when stacked items
@@ -377,7 +428,7 @@ function Core.OnLootAvailable()
 
                 local eng = engagedGUIDs[sourceGUID]
 
-                if not killedGUIDs[sourceGUID] then
+                if not killedGUIDs[sourceGUID] and not isNonKillLoot then
                     local recentBossTime = recentBossKills[npcID]
                     local alreadyCountedAsBoss = recentBossTime and (GetTime() - recentBossTime < 60)
 

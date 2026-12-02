@@ -67,6 +67,7 @@ frame:RegisterEvent("UNIT_SPELLCAST_CHANNEL_START")
 frame:RegisterEvent("UNIT_SPELLCAST_EMPOWER_START")
 frame:RegisterEvent("LOOT_READY")
 frame:RegisterEvent("LOOT_OPENED")
+frame:RegisterEvent("LOOT_CLOSED")
 frame:RegisterEvent("BOSS_KILL")
 
 frame:SetScript("OnEvent", function(_, event, arg1, arg2, arg3)
@@ -134,6 +135,11 @@ frame:SetScript("OnEvent", function(_, event, arg1, arg2, arg3)
 
     if event == "LOOT_READY" or event == "LOOT_OPENED" then
         Core.OnLootAvailable()
+        return
+    end
+
+    if event == "LOOT_CLOSED" then
+        Core.OnLootClosed()
         return
     end
 

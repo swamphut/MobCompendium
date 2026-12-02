@@ -709,6 +709,9 @@ function Core.OnUnitSpellCast(event, unitTarget, _, spellID)
         if Core.NotePlayerAction then
             Core.NotePlayerAction()
         end
+        if unitTarget == "player" and event == "UNIT_SPELLCAST_SUCCEEDED" and Core.NotePlayerSpellSucceeded then
+            Core.NotePlayerSpellSucceeded(spellID)
+        end
         return
     end
 
