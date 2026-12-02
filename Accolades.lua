@@ -1745,9 +1745,16 @@ function Accolades.ComputeStats()
     local progStore = MobCompendiumDB.accoladeProgress
     if type(progStore) == "table" then
         if type(progStore.voicesHeard) == "table" then
-            for _, heard in pairs(progStore.voicesHeard) do
+            -- Resolved through aliases so saves from before merges moved voice records count once.
+            local countedVoices = {}
+            for heardID, heard in pairs(progStore.voicesHeard) do
                 if heard then
-                    stats.voicesHeardCount = stats.voicesHeardCount + 1
+                    local canonical = (type(heardID) == "number" and NS.ResolveCanonicalNpcID)
+                        and NS.ResolveCanonicalNpcID(heardID) or heardID
+                    if not countedVoices[canonical] then
+                        countedVoices[canonical] = true
+                        stats.voicesHeardCount = stats.voicesHeardCount + 1
+                    end
                 end
             end
         end

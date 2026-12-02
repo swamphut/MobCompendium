@@ -280,12 +280,17 @@ function Core.MergeEntryInto(sourceID, targetID)
     if type(MobCompendiumDB.unreadDiscoveries) == "table" and MobCompendiumDB.unreadDiscoveries[sourceID] then
         local srcUnread = MobCompendiumDB.unreadDiscoveries[sourceID]
         local dstUnread = MobCompendiumDB.unreadDiscoveries[targetID]
-        if type(dstUnread) ~= "table" then
-            MobCompendiumDB.unreadDiscoveries[targetID] = srcUnread
-        elseif type(srcUnread) == "table" then
+        if type(srcUnread) == "table" then
+            if type(dstUnread) ~= "table" then
+                dstUnread = {}
+            end
             local seen = {}
             for _, label in ipairs(dstUnread) do
                 seen[label] = true
+            end
+            -- The target already existed, so the source's "new creature" marker is false for it.
+            if NS.UNREAD_NEW_CREATURE_LABEL then
+                seen[NS.UNREAD_NEW_CREATURE_LABEL] = true
             end
             for _, label in ipairs(srcUnread) do
                 if not seen[label] and #dstUnread < 12 then
@@ -293,8 +298,18 @@ function Core.MergeEntryInto(sourceID, targetID)
                     table.insert(dstUnread, label)
                 end
             end
+            if #dstUnread > 0 then
+                MobCompendiumDB.unreadDiscoveries[targetID] = dstUnread
+            end
         end
         MobCompendiumDB.unreadDiscoveries[sourceID] = nil
+    end
+
+    local voicesHeard = type(MobCompendiumDB.accoladeProgress) == "table"
+        and MobCompendiumDB.accoladeProgress.voicesHeard
+    if type(voicesHeard) == "table" and voicesHeard[sourceID] then
+        voicesHeard[sourceID] = nil
+        voicesHeard[targetID] = true
     end
     aliasToCanonical[sourceID] = targetID
     for aID, mapped in pairs(aliasToCanonical) do

@@ -12,6 +12,7 @@ local LoreEngine = NS.LoreEngine
 local speciesStatsCache = {}
 local allSpeciesStatsBuilt = false
 local mobToSpeciesCache = {}
+local mobToSpeciesCacheName = {} -- [npcID] = name the cached species was resolved with
 local speciesScheduleCache = {}
 local mobCompletionCache = {}
 local speciesCompletionCache = {}
@@ -114,12 +115,14 @@ function LoreEngine.InvalidateCache(fullReset)
     speciesCompletionCache = {}
     if fullReset then
         mobToSpeciesCache = {}
+        mobToSpeciesCacheName = {}
     end
 end
 
 function LoreEngine.InvalidateMobSpecies(npcID)
     if npcID ~= nil then
         mobToSpeciesCache[npcID] = nil
+        mobToSpeciesCacheName[npcID] = nil
     end
 end
 
@@ -365,7 +368,15 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
         return nil
     end
 
+    local resolvedName = mobName
+    if not resolvedName and npcID and MobCompendiumDB and MobCompendiumDB[npcID] then
+        resolvedName = MobCompendiumDB[npcID].name
+    end
+
+    -- Keyed by name too: a result cached under "Unknown (Looted)" must not outlive the real name,
+    -- whichever path (kill, merge, metadata upgrade) renamed the entry.
     if npcID and mobToSpeciesCache[npcID] ~= nil
+        and mobToSpeciesCacheName[npcID] == resolvedName
         and (not creatureTypeOverride or (MobCompendiumDB and MobCompendiumDB[npcID])) then
         return Normalize(mobToSpeciesCache[npcID] or nil)
     end
@@ -377,15 +388,12 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
         if sp then
             if npcID then
                 mobToSpeciesCache[npcID] = sp
+                mobToSpeciesCacheName[npcID] = resolvedName
             end
             return Normalize(sp)
         end
     end
 
-    local resolvedName = mobName
-    if not resolvedName and npcID and MobCompendiumDB and MobCompendiumDB[npcID] then
-        resolvedName = MobCompendiumDB[npcID].name
-    end
     local lowerName = type(resolvedName) == "string" and resolvedName:lower() or ""
     local mobType = creatureTypeOverride or GetMobCreatureType(npcID)
     local lowerType = (type(mobType) == "string" and mobType ~= "") and mobType:lower() or nil
@@ -400,6 +408,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
                 for _, id in ipairs(species.npcIDs) do
                     if id == npcID then
                         mobToSpeciesCache[npcID] = species
+                        mobToSpeciesCacheName[npcID] = resolvedName
                         return Normalize(species)
                     end
                 end
@@ -447,6 +456,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
 
     if npcID then
         mobToSpeciesCache[npcID] = bestSpecies or false
+        mobToSpeciesCacheName[npcID] = resolvedName
     end
     return Normalize(bestSpecies)
 end

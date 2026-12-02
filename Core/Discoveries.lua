@@ -8,6 +8,7 @@ local Core = NS.Core
 -- =========================================================================
 
 local MAX_UNREAD_LABELS_PER_MOB = 12
+NS.UNREAD_NEW_CREATURE_LABEL = "New creature discovered"
 
 function NS.MarkUnreadDiscovery(rawNpcID, label)
     if not rawNpcID or not MobCompendiumDB then
@@ -85,7 +86,7 @@ end
 -- =========================================================================
 
 function Core.EnqueueCreatureToast(npcID, mobName, rank, zoneLabel)
-    NS.MarkUnreadDiscovery(npcID, "New creature discovered")
+    NS.MarkUnreadDiscovery(npcID, NS.UNREAD_NEW_CREATURE_LABEL)
     if not (NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue) then
         return
     end
@@ -163,7 +164,7 @@ function Core.DispatchKillDiscoveries(ctx)
                 or location.parentMapName
             Core.EnqueueCreatureToast(npcID, entry.name, ctx.rank, toastZone)
         else
-            NS.MarkUnreadDiscovery(npcID, "New creature discovered")
+            NS.MarkUnreadDiscovery(npcID, NS.UNREAD_NEW_CREATURE_LABEL)
             deferCreatureToast = true
         end
     end

@@ -99,7 +99,7 @@ function Core.ResolveRank(unitToken)
         return "rare"
     elseif c == "minus" then
         return "minion"
-    elseif c == "normal" then
+    elseif c == "normal" or c == "trivial" then
         return "normal"
     end
 
