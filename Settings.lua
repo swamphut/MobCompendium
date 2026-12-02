@@ -57,7 +57,7 @@ function NS.InitSettings()
     else
         for k, v in pairs(defaultSettings) do
             if MobCompendiumDB.settings[k] == nil then
-                MobCompendiumDB.settings[k] = v
+                MobCompendiumDB.settings[k] = (type(v) == "table") and CopyTable(v) or v
             end
         end
 
