@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "completed": {
+    "Blade's Edge Mountains mobs": {
+      "completedAt": "2026-12-02T09:37:03.091Z",
+      "targetFile": "Outland\\BladesEdgeMountains.lua",
+      "mobsAdded": 214,
+      "mobsExisting": 1,
+      "speciesAdded": 41
+    },
+    "Hellfire Peninsula mobs": {
+      "completedAt": "2026-12-02T09:37:08.685Z",
+      "targetFile": "Outland\\HellfirePeninsula.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 146,
+      "speciesAdded": 0
+    },
+    "Nagrand mobs": {
+      "completedAt": "2026-12-02T09:37:13.661Z",
+      "targetFile": "Outland\\Nagrand.lua",
+      "mobsAdded": 109,
+      "mobsExisting": 6,
+      "speciesAdded": 16
+    },
+    "Netherstorm mobs": {
+      "completedAt": "2026-12-02T09:37:22.091Z",
+      "targetFile": "Outland\\Netherstorm.lua",
+      "mobsAdded": 184,
+      "mobsExisting": 1,
+      "speciesAdded": 22
+    },
+    "Shadowmoon Valley mobs": {
+      "completedAt": "2026-12-02T09:37:29.664Z",
+      "targetFile": "Outland\\ShadowmoonValley.lua",
+      "mobsAdded": 199,
+      "mobsExisting": 1,
+      "speciesAdded": 10
+    },
+    "Shattrath City mobs": {
+      "completedAt": "2026-12-02T09:37:30.835Z",
+      "targetFile": "Outland\\ShattrathCity.lua",
+      "mobsAdded": 4,
+      "mobsExisting": 1,
+      "speciesAdded": 2
+    },
+    "Terokkar Forest mobs": {
+      "completedAt": "2026-12-02T09:37:36.995Z",
+      "targetFile": "Outland\\TerokkarForest.lua",
+      "mobsAdded": 145,
+      "mobsExisting": 5,
+      "speciesAdded": 13
+    },
+    "Zangarmarsh mobs": {
+      "completedAt": "2026-12-02T09:37:41.048Z",
+      "targetFile": "Outland\\Zangarmarsh.lua",
+      "mobsAdded": 98,
+      "mobsExisting": 2,
+      "speciesAdded": 8
+    },
+    "Eversong Woods (Burning Crusade) mobs": {
+      "completedAt": "2026-12-02T09:37:43.672Z",
+      "targetFile": "EasternKingdoms\\EversongWoods.lua",
+      "mobsAdded": 51,
+      "mobsExisting": 3,
+      "speciesAdded": 7
+    },
+    "Isle of Quel'Danas (Burning Crusade) mobs": {
+      "completedAt": "2026-12-02T09:37:45.549Z",
+      "targetFile": "EasternKingdoms\\IsleOfQuelDanas.lua",
+      "mobsAdded": 29,
+      "mobsExisting": 1,
+      "speciesAdded": 3
+    },
+    "Silvermoon City (Burning Crusade) mobs": {
+      "completedAt": "2026-12-02T09:37:46.719Z",
+      "targetFile": "EasternKingdoms\\SilvermoonCity.lua",
+      "mobsAdded": 3,
+      "mobsExisting": 3,
+      "speciesAdded": 3
+    },
+    "Arcatraz mobs": {
+      "completedAt": "2026-12-02T09:37:49.372Z",
+      "targetFile": "Outland\\Arcatraz.lua",
+      "mobsAdded": 44,
+      "mobsExisting": 0,
+      "speciesAdded": 6
+    },
+    "Auchenai Crypts mobs": {
+      "completedAt": "2026-12-02T09:37:51.225Z",
+      "targetFile": "Outland\\AuchenaiCrypts.lua",
+      "mobsAdded": 20,
+      "mobsExisting": 1,
+      "speciesAdded": 1
+    },
+    "Black Temple mobs": {
+      "completedAt": "2026-12-02T09:37:55.471Z",
+      "targetFile": "Outland\\BlackTemple.lua",
+      "mobsAdded": 96,
+      "mobsExisting": 3,
+      "speciesAdded": 5
+    },
+    "Blood Furnace mobs": {
+      "completedAt": "2026-12-02T09:37:57.118Z",
+      "targetFile": "Outland\\BloodFurnace.lua",
+      "mobsAdded": 19,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Botanica mobs": {
+      "completedAt": "2026-12-02T09:37:59.087Z",
+      "targetFile": "Outland\\Botanica.lua",
+      "mobsAdded": 39,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Gruul's Lair mobs": {
+      "completedAt": "2026-12-02T09:38:00.018Z",
+      "targetFile": "Outland\\GruulsLair.lua",
+      "mobsAdded": 9,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Hellfire Ramparts mobs": {
+      "completedAt": "2026-12-02T09:38:00.978Z",
+      "targetFile": "Outland\\HellfireRamparts.lua",
+      "mobsAdded": 16,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Karazhan mobs": {
+      "completedAt": "2026-12-02T09:38:05.806Z",
+      "targetFile": "EasternKingdoms\\Karazhan.lua",
+      "mobsAdded": 101,
+      "mobsExisting": 3,
+      "speciesAdded": 10
+    },
+    "Magisters' Terrace mobs": {
+      "completedAt": "2026-12-02T09:38:07.017Z",
+      "targetFile": "EasternKingdoms\\MagistersTerrace.lua",
+      "mobsAdded": 17,
+      "mobsExisting": 0,
+      "speciesAdded": 4
+    },
+    "Magisters' Terrace (Burning Crusade) mobs": {
+      "completedAt": "2026-12-02T09:38:08.992Z",
+      "targetFile": "EasternKingdoms\\MagistersTerraceBurningCrusade.lua",
+      "mobsAdded": 33,
+      "mobsExisting": 1,
+      "speciesAdded": 3
+    },
+    "Magtheridon's Lair mobs": {
+      "completedAt": "2026-12-02T09:38:09.935Z",
+      "targetFile": "Outland\\MagtheridonsLair.lua",
+      "mobsAdded": 4,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Mana-Tombs mobs": {
+      "completedAt": "2026-12-02T09:38:11.772Z",
+      "targetFile": "Outland\\ManaTombs.lua",
+      "mobsAdded": 18,
+      "mobsExisting": 2,
+      "speciesAdded": 1
+    },
+    "Mechanar mobs": {
+      "completedAt": "2026-12-02T09:38:13.555Z",
+      "targetFile": "Outland\\Mechanar.lua",
+      "mobsAdded": 20,
+      "mobsExisting": 1,
+      "speciesAdded": 1
+    },
+    "Serpentshrine Cavern mobs": {
+      "completedAt": "2026-12-02T09:38:16.136Z",
+      "targetFile": "Outland\\SerpentshrineCavern.lua",
+      "mobsAdded": 50,
+      "mobsExisting": 0,
+      "speciesAdded": 3
+    },
+    "Sethekk Halls mobs": {
+      "completedAt": "2026-12-02T09:38:17.947Z",
+      "targetFile": "Outland\\SethekkHalls.lua",
+      "mobsAdded": 24,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Shadow Labyrinth mobs": {
+      "completedAt": "2026-12-02T09:38:19.544Z",
+      "targetFile": "Outland\\ShadowLabyrinth.lua",
+      "mobsAdded": 23,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Shattered Halls mobs": {
+      "completedAt": "2026-12-02T09:38:21.170Z",
+      "targetFile": "Outland\\ShatteredHalls.lua",
+      "mobsAdded": 31,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Slave Pens mobs": {
+      "completedAt": "2026-12-02T09:38:22.778Z",
+      "targetFile": "Outland\\SlavePens.lua",
+      "mobsAdded": 22,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Steamvault mobs": {
+      "completedAt": "2026-12-02T09:38:23.985Z",
+      "targetFile": "Outland\\Steamvault.lua",
+      "mobsAdded": 18,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Tempest Keep mobs": {
+      "completedAt": "2026-12-02T09:38:26.253Z",
+      "targetFile": "Outland\\TempestKeep.lua",
+      "mobsAdded": 39,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Underbog mobs": {
+      "completedAt": "2026-12-02T09:38:28.043Z",
+      "targetFile": "Outland\\Underbog.lua",
+      "mobsAdded": 22,
+      "mobsExisting": 1,
+      "speciesAdded": 1
+    }
+  },
+  "errors": {},
+  "updatedAt": "2026-12-02T09:38:28.043Z"
+}

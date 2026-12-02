@@ -315,3 +315,162 @@ NS.RegisterSlashCommand({
         end
     end,
 })
+
+-- =========================================================================
+-- Playthrough QA Issue Logger (/mobcflag [note | list | undo | clear])
+-- =========================================================================
+
+NS.RegisterSlashCommand({
+    id = "MobCompendiumFlag",
+    command = "/mobcflag",
+    usage = "/mobcflag [note | list | undo | clear]",
+    description = "Bookmark a mob (selected in UI, current target, or explicit npcID) or current zone with a note into SavedVariables for batch fixing later.",
+    category = "Lore & Authoring",
+    order = 22,
+    handler = function(msg)
+        if not MobCompendiumDB then
+            print("|cffff6666MobCompendium:|r Database not initialized yet.")
+            return
+        end
+        MobCompendiumDB.flaggedIssues = MobCompendiumDB.flaggedIssues or {}
+        local flags = MobCompendiumDB.flaggedIssues
+
+        local raw = (msg or ""):match("^%s*(.-)%s*$")
+        local lower = raw:lower()
+
+        if lower == "list" then
+            if #flags == 0 then
+                print("|cff00ffffMobCompendium:|r No flagged issues saved. Use |cffffd24d/mobcflag <note>|r while targeting or viewing a mob.")
+                return
+            end
+            print(string.format("|cff00ffffMobCompendium — Flagged Issues (%d):|r", #flags))
+            local shown = math.min(#flags, 25)
+            for i = #flags, #flags - shown + 1, -1 do
+                local f = flags[i]
+                local idTag = f.npcID and ("[" .. tostring(f.npcID) .. "] ") or "[Zone] "
+                local spTag = f.speciesTitle and (" · " .. f.speciesTitle) or ""
+                local noteStr = (f.note and f.note ~= "") and (" — " .. f.note) or ""
+                print(string.format(
+                    "  |cffaaaaaa#%d|r |cffffd24d%s%s|r |cff888888(%s%s)|r%s",
+                    i,
+                    idTag,
+                    f.name or f.zone or "Unknown",
+                    f.zone or "Unknown Zone",
+                    spTag,
+                    noteStr
+                ))
+            end
+            if #flags > shown then
+                print(string.format("  |cff888888...and %d older flags saved in MobCompendiumDB.flaggedIssues.|r", #flags - shown))
+            end
+            return
+        elseif lower == "undo" then
+            if #flags == 0 then
+                print("|cffffaa00MobCompendium:|r No flagged issues to remove.")
+                return
+            end
+            local removed = table.remove(flags)
+            print(string.format(
+                "|cff00ffffMobCompendium:|r Removed flag #%d (%s).",
+                #flags + 1,
+                removed.name or removed.zone or "Unknown"
+            ))
+            return
+        elseif lower == "clear" then
+            local count = #flags
+            MobCompendiumDB.flaggedIssues = {}
+            print(string.format("|cff00ffffMobCompendium:|r Cleared %d flagged issue%s.", count, count == 1 and "" or "s"))
+            return
+        end
+
+        -- Resolve subject: explicit numeric npcID prefix -> open UI selection -> current target -> current zone
+        local npcID = nil
+        local mobName = nil
+        local note = raw
+        local source = "zone"
+
+        local leadingID, rest = raw:match("^(%d+)%s*(.*)$")
+        if leadingID then
+            npcID = tonumber(leadingID)
+            note = rest or ""
+            source = "arg"
+        end
+
+        if not npcID and NS.UI and NS.UI.MainFrame and NS.UI.MainFrame:IsShown()
+            and NS.UI.List and NS.UI.List.GetSelectedNpcID then
+            local selID = NS.UI.List.GetSelectedNpcID()
+            if type(selID) == "number" then
+                npcID = selID
+                source = "ui"
+            end
+        end
+
+        if not npcID and NS.Core and NS.Core.SafeUnitGUID and NS.Core.SafeParseCreatureGUID then
+            local guid = NS.Core.SafeUnitGUID("target")
+            local targetNpcID = NS.Core.SafeParseCreatureGUID(guid)
+            if targetNpcID then
+                npcID = targetNpcID
+                mobName = NS.Core.SafeUnitName and NS.Core.SafeUnitName("target") or nil
+                source = "target"
+            end
+        end
+
+        local loc = (NS.Core and NS.Core.GetLocationData) and NS.Core.GetLocationData() or nil
+        local zoneName = (loc and loc.zoneName) or "Unknown Zone"
+        local parentMap = (loc and loc.parentMapName) or nil
+        local mapID = (loc and loc.mapID) or nil
+        local instType = (loc and loc.instType) or "none"
+
+        local named = nil
+        local species = nil
+        if npcID then
+            local canonical = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+            local mobData = MobCompendiumDB[canonical] or MobCompendiumDB[npcID]
+            if not mobName and mobData and mobData.name then
+                mobName = mobData.name
+            end
+            named = LoreEngine.GetNamedMob(canonical, mobName, parentMap, zoneName)
+            species = LoreEngine.ResolveSpeciesForMob(canonical, mobName)
+            if not mobName and named and named.name then
+                mobName = named.name
+            end
+            if source == "ui" and mobData then
+                zoneName = GetPrimaryZoneForMob(mobData)
+            end
+        end
+
+        local entry = {
+            timestamp = time and time() or 0,
+            date = date and date("%Y-%m-%d %H:%M") or "",
+            source = source,
+            npcID = npcID,
+            name = mobName,
+            zone = zoneName,
+            parentMap = parentMap,
+            mapID = mapID,
+            instType = instType,
+            namedKey = named and named.key or nil,
+            speciesID = species and species.id or nil,
+            speciesTitle = species and species.title or nil,
+            note = (note ~= "") and note or nil,
+        }
+        table.insert(flags, entry)
+
+        local label = npcID
+            and string.format("%s [%d]", mobName or ("NPC " .. npcID), npcID)
+            or string.format("Zone: %s", zoneName)
+        local loreInfo = npcID
+            and string.format("Named=%s, Species=%s", named and "yes" or "NONE", species and species.title or "NONE")
+            or string.format("MapID=%s, Type=%s", tostring(mapID or "?"), tostring(instType))
+        local notePreview = entry.note and (" — \"" .. entry.note .. "\"") or ""
+
+        print(string.format(
+            "|cff00ff88[MobC Flag #%d]|r Saved |cffffd24d%s|r (%s · %s)%s",
+            #flags,
+            label,
+            zoneName,
+            loreInfo,
+            notePreview
+        ))
+    end,
+})

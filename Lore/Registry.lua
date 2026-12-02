@@ -77,11 +77,21 @@ local function NormalizeEntryText(data)
     end
 end
 
+-- Lazily dedents an entry's prose blocks the first time it is accessed rather than
+-- eagerly at addon load, keeping login and /reload fast across hundreds of zone files.
+function NS.EnsureLoreNormalized(data)
+    if type(data) ~= "table" or data._normalized then
+        return data
+    end
+    NormalizeEntryText(data)
+    data._normalized = true
+    return data
+end
+
 function NS.RegisterSpecies(id, data)
     if type(id) ~= "string" or type(data) ~= "table" then
         return
     end
-    NormalizeEntryText(data)
     data.id = id
     NS.Lore.Species[id] = data
 
@@ -99,7 +109,6 @@ function NS.RegisterNamedMob(idOrKey, data)
     if (idType ~= "number" and (idType ~= "string" or idOrKey == "")) or type(data) ~= "table" then
         return
     end
-    NormalizeEntryText(data)
     local key = (idType == "string") and idOrKey:lower() or idOrKey
     data.key = key
     data.npcID = (idType == "number") and idOrKey or nil

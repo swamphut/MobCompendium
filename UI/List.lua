@@ -17,6 +17,10 @@ local initializedTabs = {}
 local selectionByTab = {}
 local selectedNpcID = nil
 local selectedContext = nil
+
+function NS.UI.List.GetSelectedNpcID()
+    return selectedNpcID, selectedContext
+end
 local searchTimer = nil
 local searchMenu = nil
 local searchCheckboxes = {}

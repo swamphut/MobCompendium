@@ -22,16 +22,19 @@
  */
 
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import {
     API_URL,
     USER_AGENT,
     ROOT_DIR,
     SPECIES_FILE,
     ZONES_XML_FILE,
+    CRITTERS_FILE,
     FILE_HEADERS,
     slugify,
     normalizeZoneLabel,
     getZoneFilePath,
+    getZoneFilePathBySlug,
     makeZoneFileHeader,
     ensureZoneRegisteredInXml,
     parseArticle,
@@ -47,7 +50,7 @@ const BATCH_SIZE = 20;
 const BATCH_DELAY_MS = 350;
 
 const SKIP_MOB_CATEGORY_RE =
-    /removed from world of warcraft|removed npc|unimplemented|unused|in beta|in alpha|ptr only|warcraft iii|hearthstone/i;
+    /removed from world of warcraft|removed npc|unimplemented|unused|in beta|in alpha|ptr only|warcraft iii|hearthstone|season of discovery|world of warcraft: forever|forever npc|forever mobs|plunderstorm/i;
 
 const INVALID_SPECIES_NAMES = new Set([
     "unknown",
@@ -67,6 +70,11 @@ function parseArgs(argv) {
     const opts = {
         zone: null,
         category: null,
+        targetFile: null,
+        continentFolder: null,
+        zoneLabel: null,
+        crittersOnly: false,
+        noCritters: false,
         overwrite: false,
         dryRun: false,
         noSpecies: false,
@@ -79,6 +87,16 @@ function parseArgs(argv) {
         const arg = argv[i];
         if ((arg === "--category" || arg === "-c") && argv[i + 1]) {
             opts.category = argv[++i];
+        } else if ((arg === "--target-file" || arg === "--output" || arg === "-o") && argv[i + 1]) {
+            opts.targetFile = argv[++i];
+        } else if (arg === "--continent" && argv[i + 1]) {
+            opts.continentFolder = argv[++i];
+        } else if (arg === "--zone-label" && argv[i + 1]) {
+            opts.zoneLabel = argv[++i];
+        } else if (arg === "--critters-only") {
+            opts.crittersOnly = true;
+        } else if (arg === "--no-critters") {
+            opts.noCritters = true;
         } else if (arg === "--overwrite") {
             opts.overwrite = true;
         } else if (arg === "--dry-run") {
@@ -99,7 +117,7 @@ function parseArgs(argv) {
         }
     }
 
-    if (!opts.zone && !opts.category) {
+    if (!opts.zone && !opts.category && !opts.crittersOnly) {
         printHelp();
         process.exit(1);
     }
@@ -113,33 +131,56 @@ MobCompendium Batch Zone Fetcher
 Usage:
   node tools/fetch-zone.mjs "<Zone Name>" [options]
   node tools/fetch-zone.mjs --category "<Category Name>" [options]
+  node tools/fetch-zone.mjs --critters-only [options]
 
 Options:
-  --category, -c <name>  Fetch an exact Warcraft Wiki category (without "Category:" prefix)
-  --no-species           Skip auto-fetching missing Species referenced by the zone's mobs
-  --overwrite            Replace existing entries instead of preserving them
-  --dry-run              Preview counts without modifying Lore/Zones/*.lua or Lore/Species.lua
-  --verbose, -v          Print individual mob and species names (may contain zone spoilers!)
-  --include-trivia       Include "Notes and trivia" sections
-  --all-sections         Keep sections normally skipped
-  -h, --help             Show this help message
+  --category, -c <name>       Fetch an exact Warcraft Wiki category (without "Category:" prefix)
+  --target-file, -o <slug>    Write entries to Lore/Zones/<slug>.lua (for merges or WorldEvents)
+  --zone-label <label>        Header label for newly created target file
+  --critters-only             Fetch Category:Critters directly into Lore/Zones/Critters.lua
+  --no-critters               Skip broad Category:Critters search (for instances/merges/bulk runs)
+  --no-species                Skip auto-fetching missing Species referenced by the zone's mobs
+  --overwrite                 Replace existing entries instead of preserving them
+  --dry-run                   Preview counts without modifying Lore/Zones/*.lua or Lore/Species.lua
+  --verbose, -v               Print individual mob and species names (may contain zone spoilers!)
+  --include-trivia            Include "Notes and trivia" sections
+  --all-sections              Keep sections normally skipped
+  -h, --help                  Show this help message
 `);
 }
 
-async function apiQuery(paramsObj) {
+async function apiQuery(paramsObj, retries = 4) {
     const params = new URLSearchParams({
         action: "query",
         format: "json",
         formatversion: "2",
+        maxlag: "5",
         ...paramsObj,
     });
-    const res = await fetch(`${API_URL}?${params.toString()}`, {
-        headers: { "User-Agent": USER_AGENT },
-    });
-    if (!res.ok) {
-        throw new Error(`HTTP ${res.status} querying warcraft.wiki.gg`);
+    for (let attempt = 1; attempt <= retries; attempt++) {
+        try {
+            const res = await fetch(`${API_URL}?${params.toString()}`, {
+                headers: { "User-Agent": USER_AGENT },
+            });
+            if (res.status === 429 || res.status >= 500) {
+                await sleep(1200 * attempt);
+                continue;
+            }
+            if (!res.ok) {
+                throw new Error(`HTTP ${res.status} querying warcraft.wiki.gg`);
+            }
+            const data = await res.json();
+            if (data?.error?.code === "maxlag") {
+                await sleep(2500 * attempt);
+                continue;
+            }
+            return data;
+        } catch (err) {
+            if (attempt === retries) throw err;
+            await sleep(1000 * attempt);
+        }
     }
-    return res.json();
+    throw new Error("Exhausted retries querying warcraft.wiki.gg");
 }
 
 async function fetchCategoryMembers(categoryName) {
@@ -243,11 +284,21 @@ function isMultiZoneCritterLocation(location, zoneLabel) {
 }
 
 async function resolveZoneCategories(opts) {
+    if (opts.crittersOnly) {
+        const members = await fetchCategoryMembers("Critters");
+        return {
+            zoneLabel: opts.zoneLabel || "Widespread Critters",
+            usedCategories: ["Critters"],
+            titles: members,
+            critterSearchOnlyTitles: new Set(),
+        };
+    }
+
     if (opts.category) {
         const cleanCat = opts.category.replace(/^Category:/i, "").trim();
         const members = await fetchCategoryMembers(cleanCat);
         return {
-            zoneLabel: normalizeZoneLabel(cleanCat),
+            zoneLabel: opts.zoneLabel || normalizeZoneLabel(cleanCat),
             usedCategories: [cleanCat],
             titles: members,
             critterSearchOnlyTitles: new Set(),
@@ -292,8 +343,8 @@ async function resolveZoneCategories(opts) {
         await sleep(150);
     }
 
-    // Optionally check "<Zone> critters" too if it exists
-    if (matchedBase) {
+    // Optionally check "<Zone> critters" and widespread Category:Critters search unless --no-critters
+    if (matchedBase && !opts.noCritters) {
         const critterCat = `${matchedBase} critters`;
         const critterMembers = await fetchCategoryMembers(critterCat);
         if (critterMembers.length > 0) {
@@ -325,7 +376,7 @@ async function resolveZoneCategories(opts) {
     }
 
     return {
-        zoneLabel: normalizeZoneLabel(matchedBase || opts.zone),
+        zoneLabel: opts.zoneLabel || normalizeZoneLabel(matchedBase || opts.zone),
         usedCategories,
         titles: allTitles,
         critterSearchOnlyTitles,
@@ -388,8 +439,7 @@ async function fetchPagesBatch(titles) {
     return { pagesByFinalTitle, requestToFinal };
 }
 
-async function main() {
-    const opts = parseArgs(process.argv.slice(2));
+async function fetchZone(opts) {
     const {
         zoneLabel,
         usedCategories,
@@ -398,21 +448,27 @@ async function main() {
     } = await resolveZoneCategories(opts);
 
     if (titles.length === 0) {
-        console.error(
-            `No pages found for "${opts.category || opts.zone}". ` +
-            `Check the Warcraft Wiki category name (e.g. --category "Wandering Isle mobs").`
-        );
-        process.exit(1);
+        const msg =
+            `No pages found for "${opts.category || opts.zone || "Critters"}". ` +
+            `Check the Warcraft Wiki category name (e.g. --category "Wandering Isle mobs").`;
+        throw new Error(msg);
     }
 
-    const zoneFilePath = getZoneFilePath(zoneLabel);
-    const zoneHeader = makeZoneFileHeader(zoneLabel);
+    const zoneFilePath = opts.crittersOnly
+        ? CRITTERS_FILE
+        : opts.targetFile
+            ? getZoneFilePathBySlug(opts.targetFile, opts.continentFolder)
+            : getZoneFilePath(zoneLabel, opts.continentFolder);
+    const zoneHeader = makeZoneFileHeader(opts.zoneLabel || zoneLabel);
+    const crittersHeader = makeZoneFileHeader("Widespread Critters");
     const touchedZoneFiles = new Set();
     const newlyRegisteredZones = [];
 
-    console.log(
-        `Fetching ${titles.length} articles from ${usedCategories.map((c) => `Category:${c}`).join(" + ")}...`
-    );
+    if (!opts.quiet) {
+        console.log(
+            `Fetching ${titles.length} articles from ${usedCategories.map((c) => `Category:${c}`).join(" + ")}...`
+        );
+    }
 
     const { pagesByFinalTitle, requestToFinal } = await fetchPagesBatch(titles);
 
@@ -434,6 +490,7 @@ async function main() {
     const stats = {
         mobsAdded: [],
         mobsUpdated: [],
+        mobsRoutedToCritters: [],
         mobsSkippedExisting: [],
         mobsSkippedNoId: [],
         mobsSkippedRemoved: [],
@@ -464,17 +521,29 @@ async function main() {
         });
 
         const isFromCritterSearch = critterOnlyFinalTitles.has(page.title);
+        const isCritterCategory =
+            opts.crittersOnly ||
+            isFromCritterSearch ||
+            page.categories.some((c) => /^critters$/i.test(c)) ||
+            (parsed.creatureType && /^critter$/i.test(parsed.creatureType));
+
+        let routeToSharedCritters = opts.crittersOnly;
+
         if (isFromCritterSearch) {
             // Only keep Category:Critters search hits whose {{Npcbox}} |location= actually lists this zone.
             if (!parsed.hasNpcBox || !locationMentionsZone(parsed.location, zoneLabel)) {
                 stats.mobsSkippedOtherZone.push(page.title);
                 continue;
             }
-            // Strip multi-zone Location/zone fields on widespread critters so unvisited regions are never spoiled.
-            if (isMultiZoneCritterLocation(parsed.location, zoneLabel)) {
-                parsed.location = null;
-                parsed.facts = parsed.facts.filter(([label]) => label !== "Location");
-            }
+        }
+
+        // For any critter whose infobox lists multiple zones (or in --critters-only mode),
+        // strip the multi-zone Location/zone fields so unvisited regions are never spoiled,
+        // and route it into Lore/Zones/Critters.lua instead of whichever zone happened to be fetched first.
+        if (isCritterCategory && isMultiZoneCritterLocation(parsed.location, zoneLabel)) {
+            parsed.location = null;
+            parsed.facts = parsed.facts.filter(([label]) => label !== "Location");
+            routeToSharedCritters = true;
         }
 
         if (!parsed.npcID && !parsed.hasNpcBox) {
@@ -498,7 +567,8 @@ async function main() {
             }
         }
 
-        const existingFile = findNamedMobInZones(entryKey, parsed.title, zoneFilePath);
+        const defaultTargetFile = routeToSharedCritters ? CRITTERS_FILE : zoneFilePath;
+        const existingFile = findNamedMobInZones(entryKey, parsed.title, defaultTargetFile);
         if (existingFile && !opts.overwrite) {
             stats.mobsSkippedExisting.push(label);
             continue;
@@ -507,11 +577,18 @@ async function main() {
         const block = generateNamedMobLua(parsed, { speciesId: null });
         if (opts.dryRun) {
             (existingFile ? stats.mobsUpdated : stats.mobsAdded).push(label);
+            if (routeToSharedCritters && !existingFile) {
+                stats.mobsRoutedToCritters.push(label);
+            }
         } else {
-            const destFile = existingFile || zoneFilePath;
+            const destFile = existingFile || defaultTargetFile;
+            const destHeader =
+                path.resolve(destFile) === path.resolve(CRITTERS_FILE)
+                    ? crittersHeader
+                    : zoneHeader;
             const action = upsertEntryBlock(
                 destFile,
-                zoneHeader,
+                destHeader,
                 entryKey,
                 block,
                 opts.overwrite
@@ -521,6 +598,9 @@ async function main() {
                 stats.mobsUpdated.push(label);
             } else {
                 stats.mobsAdded.push(label);
+                if (path.resolve(destFile) === path.resolve(CRITTERS_FILE) && !opts.crittersOnly) {
+                    stats.mobsRoutedToCritters.push(label);
+                }
             }
         }
     }
@@ -543,7 +623,9 @@ async function main() {
         }
 
         if (missingSpecies.length > 0) {
-            console.log(`Checking ${missingSpecies.length} referenced species...`);
+            if (!opts.quiet) {
+                console.log(`Checking ${missingSpecies.length} referenced species...`);
+            }
             const fetchTitles = missingSpecies.map((s) => s.fetchTitle);
             const { pagesByFinalTitle: spPages, requestToFinal } = await fetchPagesBatch(fetchTitles);
 
@@ -626,63 +708,89 @@ async function main() {
         }
     }
 
-    const prefix = opts.dryRun ? "[DRY RUN] " : "";
-    console.log("");
-    console.log(`${prefix}Zone Fetch Summary (${usedCategories.join(" + ")})`);
-    console.log(`  Mobs added:            ${stats.mobsAdded.length}`);
-    if (stats.mobsUpdated.length > 0) {
-        console.log(`  Mobs updated:          ${stats.mobsUpdated.length}`);
-    }
-    console.log(`  Mobs already existed:  ${stats.mobsSkippedExisting.length} (preserved)`);
-    if (stats.mobsSkippedNoId.length > 0) {
-        console.log(`  Skipped (non-NPC):     ${stats.mobsSkippedNoId.length}`);
-    }
-    if (stats.mobsSkippedRemoved.length > 0) {
-        console.log(`  Skipped (removed/ptr): ${stats.mobsSkippedRemoved.length}`);
-    }
-    if (!opts.noSpecies) {
-        console.log(`  Species added:         ${stats.speciesAdded.length}`);
-        if (stats.speciesUpdated.length > 0) {
-            console.log(`  Species updated:       ${stats.speciesUpdated.length}`);
+    if (!opts.quiet) {
+        const prefix = opts.dryRun ? "[DRY RUN] " : "";
+        console.log("");
+        console.log(`${prefix}Zone Fetch Summary (${usedCategories.join(" + ")})`);
+        console.log(`  Mobs added:            ${stats.mobsAdded.length}`);
+        if (stats.mobsRoutedToCritters.length > 0) {
+            console.log(`  -> Shared Critters:    ${stats.mobsRoutedToCritters.length} (Lore/Zones/Critters.lua)`);
         }
-        if (stats.speciesAliased.length > 0) {
-            console.log(`  Species aliased:       ${stats.speciesAliased.length}`);
+        if (stats.mobsUpdated.length > 0) {
+            console.log(`  Mobs updated:          ${stats.mobsUpdated.length}`);
         }
-        if (stats.speciesSkipped.length > 0) {
-            console.log(`  Species skipped:       ${stats.speciesSkipped.length}`);
+        console.log(`  Mobs already existed:  ${stats.mobsSkippedExisting.length} (preserved)`);
+        if (stats.mobsSkippedNoId.length > 0) {
+            console.log(`  Skipped (non-NPC):     ${stats.mobsSkippedNoId.length}`);
         }
-    }
-    console.log(
-        `  Files: ${path.relative(ROOT_DIR, zoneFilePath)}, ${path.relative(ROOT_DIR, SPECIES_FILE)}`
-    );
-    if (newlyRegisteredZones.length > 0) {
-        console.log(
-            `  Manifest: Registered ${newlyRegisteredZones.join(", ")} in ${path.relative(ROOT_DIR, ZONES_XML_FILE)} (restart WoW once to load new zone files).`
-        );
-    }
-    if (!opts.verbose) {
-        console.log(`  (Names hidden to keep your playthrough spoiler-free. Pass --verbose to list them.)`);
-    } else {
-        const dump = (label, arr) => {
-            if (arr.length > 0) {
-                console.log(`\n${label} (${arr.length}):`);
-                for (const item of arr) console.log(`  - ${item}`);
+        if (stats.mobsSkippedRemoved.length > 0) {
+            console.log(`  Skipped (removed/ptr): ${stats.mobsSkippedRemoved.length}`);
+        }
+        if (!opts.noSpecies) {
+            console.log(`  Species added:         ${stats.speciesAdded.length}`);
+            if (stats.speciesUpdated.length > 0) {
+                console.log(`  Species updated:       ${stats.speciesUpdated.length}`);
             }
-        };
-        dump("Mobs added", stats.mobsAdded);
-        dump("Mobs updated", stats.mobsUpdated);
-        dump("Mobs already existed", stats.mobsSkippedExisting);
-        dump("Skipped (non-NPC)", stats.mobsSkippedNoId);
-        dump("Skipped (removed/ptr)", stats.mobsSkippedRemoved);
-        dump("Skipped (critter not in zone)", stats.mobsSkippedOtherZone);
-        dump("Species added", stats.speciesAdded);
-        dump("Species updated", stats.speciesUpdated);
-        dump("Species aliased", stats.speciesAliased);
-        dump("Species skipped", stats.speciesSkipped);
+            if (stats.speciesAliased.length > 0) {
+                console.log(`  Species aliased:       ${stats.speciesAliased.length}`);
+            }
+            if (stats.speciesSkipped.length > 0) {
+                console.log(`  Species skipped:       ${stats.speciesSkipped.length}`);
+            }
+        }
+        const fileList = [
+            path.relative(ROOT_DIR, zoneFilePath),
+            ...(stats.mobsRoutedToCritters.length > 0 ? [path.relative(ROOT_DIR, CRITTERS_FILE)] : []),
+            path.relative(ROOT_DIR, SPECIES_FILE),
+        ];
+        console.log(`  Files: ${fileList.join(", ")}`);
+        if (newlyRegisteredZones.length > 0) {
+            console.log(
+                `  Manifest: Registered ${newlyRegisteredZones.join(", ")} in ${path.relative(ROOT_DIR, ZONES_XML_FILE)} (restart WoW once to load new zone files).`
+            );
+        }
+        if (!opts.verbose) {
+            console.log(`  (Names hidden to keep your playthrough spoiler-free. Pass --verbose to list them.)`);
+        } else {
+            const dump = (label, arr) => {
+                if (arr.length > 0) {
+                    console.log(`\n${label} (${arr.length}):`);
+                    for (const item of arr) console.log(`  - ${item}`);
+                }
+            };
+            dump("Mobs added", stats.mobsAdded);
+            dump("Routed to Critters.lua", stats.mobsRoutedToCritters);
+            dump("Mobs updated", stats.mobsUpdated);
+            dump("Mobs already existed", stats.mobsSkippedExisting);
+            dump("Skipped (non-NPC)", stats.mobsSkippedNoId);
+            dump("Skipped (removed/ptr)", stats.mobsSkippedRemoved);
+            dump("Skipped (critter not in zone)", stats.mobsSkippedOtherZone);
+            dump("Species added", stats.speciesAdded);
+            dump("Species updated", stats.speciesUpdated);
+            dump("Species aliased", stats.speciesAliased);
+            dump("Species skipped", stats.speciesSkipped);
+        }
     }
+
+    return {
+        zoneLabel,
+        zoneFilePath,
+        usedCategories,
+        newlyRegisteredZones,
+        stats,
+    };
 }
 
-main().catch((err) => {
-    console.error("Error:", err.message);
-    process.exit(1);
-});
+export { fetchZone };
+
+const isDirectRun =
+    process.argv[1] &&
+    path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
+
+if (isDirectRun) {
+    const opts = parseArgs(process.argv.slice(2));
+    fetchZone(opts).catch((err) => {
+        console.error("Error:", err.message);
+        process.exit(1);
+    });
+}

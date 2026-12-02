@@ -125,6 +125,13 @@ local function EntryZoneMatchesCandidates(entryZone, candidates)
     return false
 end
 
+local function Normalize(entry)
+    if entry and NS.EnsureLoreNormalized then
+        return NS.EnsureLoreNormalized(entry)
+    end
+    return entry
+end
+
 -- Resolves a creature to its NamedMob lore entry:
 --   1. Exact npcID match in Lore/Zones/*.lua
 --   2. Explicit aliasIDs registration on a NamedMob entry
@@ -140,27 +147,27 @@ function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
     local resolvedID = (type(lookupKey) == "number" and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(lookupKey)) or lookupKey
 
     if resolvedID and lore.NamedMobs and lore.NamedMobs[resolvedID] then
-        return lore.NamedMobs[resolvedID]
+        return Normalize(lore.NamedMobs[resolvedID])
     end
     if lookupKey and lookupKey ~= resolvedID and lore.NamedMobs and lore.NamedMobs[lookupKey] then
-        return lore.NamedMobs[lookupKey]
+        return Normalize(lore.NamedMobs[lookupKey])
     end
 
     if resolvedID and lore.NamedMobByAlias and lore.NamedMobByAlias[resolvedID] then
-        return lore.NamedMobByAlias[resolvedID]
+        return Normalize(lore.NamedMobByAlias[resolvedID])
     end
     if lookupKey and lookupKey ~= resolvedID and lore.NamedMobByAlias and lore.NamedMobByAlias[lookupKey] then
-        return lore.NamedMobByAlias[lookupKey]
+        return Normalize(lore.NamedMobByAlias[lookupKey])
     end
 
     local mobData = (type(resolvedID) == "number") and MobCompendiumDB and MobCompendiumDB[resolvedID] or nil
     if mobData and type(mobData.aliasIDs) == "table" then
         for aliasID, _ in pairs(mobData.aliasIDs) do
             if lore.NamedMobs and lore.NamedMobs[aliasID] then
-                return lore.NamedMobs[aliasID]
+                return Normalize(lore.NamedMobs[aliasID])
             end
             if lore.NamedMobByAlias and lore.NamedMobByAlias[aliasID] then
-                return lore.NamedMobByAlias[aliasID]
+                return Normalize(lore.NamedMobByAlias[aliasID])
             end
         end
     end
@@ -192,7 +199,7 @@ function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
                     local hasEntryZone = (type(entry.zone) == "string" and entry.zone ~= "")
                     if hasZones and hasEntryZone then
                         if EntryZoneMatchesCandidates(entry.zone, zoneSet) then
-                            return entry
+                            return Normalize(entry)
                         end
                     elseif not hasEntryZone and not globalMatch then
                         globalMatch = entry
@@ -202,7 +209,7 @@ function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
                 end
             end
             if globalMatch then
-                return globalMatch
+                return Normalize(globalMatch)
             end
         end
     end
@@ -266,7 +273,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
     end
 
     if npcID and not creatureTypeOverride and mobToSpeciesCache[npcID] ~= nil then
-        return mobToSpeciesCache[npcID] or nil
+        return Normalize(mobToSpeciesCache[npcID] or nil)
     end
 
     -- Tier 1: Named mob explicitly declares its species/faction (supporting redirect aliases).
@@ -277,7 +284,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
             if npcID then
                 mobToSpeciesCache[npcID] = sp
             end
-            return sp
+            return Normalize(sp)
         end
     end
 
@@ -298,7 +305,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
                 for _, id in ipairs(species.npcIDs) do
                     if id == npcID then
                         mobToSpeciesCache[npcID] = species
-                        return species
+                        return Normalize(species)
                     end
                 end
             end
@@ -336,7 +343,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
     if npcID then
         mobToSpeciesCache[npcID] = bestSpecies or false
     end
-    return bestSpecies
+    return Normalize(bestSpecies)
 end
 
 function LoreEngine.GetSpecies(speciesID)
@@ -344,14 +351,14 @@ function LoreEngine.GetSpecies(speciesID)
         return nil
     end
     if NS.Lore.Species and NS.Lore.Species[speciesID] then
-        return NS.Lore.Species[speciesID]
+        return Normalize(NS.Lore.Species[speciesID])
     end
     local lowerID = speciesID:lower()
     if NS.Lore.Species and NS.Lore.Species[lowerID] then
-        return NS.Lore.Species[lowerID]
+        return Normalize(NS.Lore.Species[lowerID])
     end
     if NS.Lore.SpeciesByAlias and NS.Lore.SpeciesByAlias[lowerID] then
-        return NS.Lore.SpeciesByAlias[lowerID]
+        return Normalize(NS.Lore.SpeciesByAlias[lowerID])
     end
     return nil
 end
@@ -724,6 +731,7 @@ local function GetSpeciesSchedule(species)
     if not species or not species.id then
         return nil
     end
+    Normalize(species)
     local cached = speciesScheduleCache[species.id]
     if cached and cached.sourceRef == species then
         return cached
@@ -1057,6 +1065,7 @@ function LoreEngine.EvaluateSections(entry, stats, filterParent, filterZone, ins
     if not entry then
         return {}
     end
+    Normalize(entry)
     local groupLabel = entry.title or entry.name or "this creature"
     local plans = nil
     if IsSpeciesEntry(entry) then
@@ -1073,6 +1082,7 @@ function LoreEngine.EvaluateHistory(entry, stats, filterParent, filterZone)
     if not entry then
         return {}, 0, 0
     end
+    Normalize(entry)
     local groupLabel = entry.title or entry.name or "this creature"
     local plans = nil
     if IsSpeciesEntry(entry) then
@@ -1220,6 +1230,7 @@ function LoreEngine.EvaluateAbilities(entry, npcID)
     if not entry or type(entry.abilities) ~= "table" then
         return results, 0, 0
     end
+    Normalize(entry)
 
     local observedCount = 0
     for idx, ab in ipairs(entry.abilities) do
@@ -1303,6 +1314,7 @@ function LoreEngine.EvaluateSubgroups(species, stats, filterParent, filterZone)
     if not species or type(species.subgroups) ~= "table" then
         return results, 0, 0
     end
+    Normalize(species)
 
     local discoveredCount = 0
     for index, sg in ipairs(species.subgroups) do

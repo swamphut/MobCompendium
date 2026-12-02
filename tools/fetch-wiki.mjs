@@ -1430,10 +1430,10 @@ function inferZoneFromLocation(location) {
         .filter(Boolean);
     if (parts.length === 0) return "Misc";
 
-    // Prefer an existing Lore/Zones/<Zone>.lua file if any comma segment matches it.
+    // Prefer an existing Lore/Zones/**/<Zone>.lua file if any comma segment matches it.
     for (let i = parts.length - 1; i >= 0; i--) {
         const fn = zoneToFileName(parts[i]);
-        if (fn !== "Misc.lua" && fs.existsSync(path.join(ZONES_DIR, fn))) {
+        if (fn !== "Misc.lua" && (fs.existsSync(getZoneFilePath(parts[i])) || fs.existsSync(path.join(ZONES_DIR, fn)))) {
             return parts[i];
         }
     }
@@ -1446,9 +1446,64 @@ function inferZoneFromLocation(location) {
     return candidate;
 }
 
-function getZoneFilePath(zoneName) {
-    return path.join(ZONES_DIR, zoneToFileName(zoneName));
+let cachedManifestFolders = null; // Map<lowerZoneOrSlug, continentFolder>
+
+function getManifestContinentFolder(zoneNameOrSlug) {
+    if (!zoneNameOrSlug) return null;
+    if (!cachedManifestFolders) {
+        cachedManifestFolders = new Map();
+        const manifestPath = path.join(__dirname, "zones-manifest.json");
+        if (fs.existsSync(manifestPath)) {
+            try {
+                const m = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+                for (const e of m.entries || []) {
+                    if (!e.continentFolder) continue;
+                    if (e.name) cachedManifestFolders.set(e.name.toLowerCase(), e.continentFolder);
+                    if (e.fileSlug) cachedManifestFolders.set(e.fileSlug.toLowerCase(), e.continentFolder);
+                }
+            } catch {
+                // ignore malformed manifest
+            }
+        }
+    }
+    const clean = String(zoneNameOrSlug)
+        .replace(/\.lua$/i, "")
+        .replace(/^the\s+/i, "")
+        .trim()
+        .toLowerCase();
+    return cachedManifestFolders.get(clean) || cachedManifestFolders.get(String(zoneNameOrSlug).toLowerCase()) || null;
 }
+
+function sanitizeContinentFolder(folder) {
+    if (!folder) return null;
+    const clean = String(folder).replace(/[^a-zA-Z0-9_-]/g, "");
+    return clean || null;
+}
+
+function getZoneFilePath(zoneName, continentFolder = null) {
+    const fileName = zoneToFileName(zoneName);
+    const slug = fileName.replace(/\.lua$/i, "");
+    const folder = sanitizeContinentFolder(continentFolder)
+        || getManifestContinentFolder(zoneName)
+        || getManifestContinentFolder(slug);
+    return folder ? path.join(ZONES_DIR, folder, fileName) : path.join(ZONES_DIR, fileName);
+}
+
+function getZoneFilePathBySlug(fileSlug, continentFolder = null) {
+    const clean = String(fileSlug || "")
+        .replace(/\.lua$/i, "")
+        .replace(/[^a-zA-Z0-9_-]/g, "");
+    if (!clean) return path.join(ZONES_DIR, "Misc.lua");
+    // Shared root-level files stay directly in Lore/Zones/
+    if (/^(critters|worldevents|misc)$/i.test(clean)) {
+        return path.join(ZONES_DIR, `${clean}.lua`);
+    }
+    const folder = sanitizeContinentFolder(continentFolder) || getManifestContinentFolder(clean);
+    return folder ? path.join(ZONES_DIR, folder, `${clean}.lua`) : path.join(ZONES_DIR, `${clean}.lua`);
+}
+
+const CRITTERS_FILE = path.join(ZONES_DIR, "Critters.lua");
+const WORLD_EVENTS_FILE = path.join(ZONES_DIR, "WorldEvents.lua");
 
 function makeZoneFileHeader(zoneLabel) {
     const clean = normalizeZoneLabel(zoneLabel);
@@ -1468,34 +1523,29 @@ function listZoneFiles() {
     if (!fs.existsSync(ZONES_DIR)) {
         return [];
     }
-    return fs
-        .readdirSync(ZONES_DIR)
-        .filter((f) => f.toLowerCase().endsWith(".lua"))
-        .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }))
-        .map((f) => path.join(ZONES_DIR, f));
+    const out = [];
+    const walk = (dir) => {
+        for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+            const full = path.join(dir, entry.name);
+            if (entry.isDirectory()) {
+                walk(full);
+            } else if (entry.isFile() && entry.name.toLowerCase().endsWith(".lua")) {
+                out.push(full);
+            }
+        }
+    };
+    walk(ZONES_DIR);
+    return out.sort((a, b) =>
+        path.relative(ZONES_DIR, a).localeCompare(path.relative(ZONES_DIR, b), "en", { sensitivity: "base" })
+    );
 }
 
-function ensureZoneRegisteredInXml(zoneFilePath) {
-    fs.mkdirSync(ZONES_DIR, { recursive: true });
-    const fileName = path.basename(zoneFilePath);
-    const existingFiles = new Set();
+function toWoWXmlRelPath(zoneFilePath) {
+    return path.relative(ZONES_DIR, path.resolve(zoneFilePath)).replace(/\//g, "\\");
+}
 
-    if (fs.existsSync(ZONES_XML_FILE)) {
-        const xml = fs.readFileSync(ZONES_XML_FILE, "utf8");
-        for (const m of xml.matchAll(/<Script\s+file="([^"]+)"\s*\/>/gi)) {
-            existingFiles.add(m[1]);
-        }
-    }
-
-    const alreadyRegistered = Array.from(existingFiles).some(
-        (f) => f.toLowerCase() === fileName.toLowerCase()
-    );
-    if (alreadyRegistered) {
-        return false;
-    }
-
-    existingFiles.add(fileName);
-    const sorted = Array.from(existingFiles).sort((a, b) => {
+function writeZonesXml(relPaths) {
+    const sorted = Array.from(new Set(relPaths)).sort((a, b) => {
         if (a.toLowerCase() === "misc.lua") return 1;
         if (b.toLowerCase() === "misc.lua") return -1;
         return a.localeCompare(b, "en", { sensitivity: "base" });
@@ -1509,7 +1559,95 @@ function ensureZoneRegisteredInXml(zoneFilePath) {
         "",
     ];
     fs.writeFileSync(ZONES_XML_FILE, lines.join("\n"), "utf8");
+}
+
+function ensureZoneRegisteredInXml(zoneFilePath) {
+    fs.mkdirSync(ZONES_DIR, { recursive: true });
+    const relPath = toWoWXmlRelPath(zoneFilePath);
+    const existingFiles = new Set();
+
+    if (fs.existsSync(ZONES_XML_FILE)) {
+        const xml = fs.readFileSync(ZONES_XML_FILE, "utf8");
+        for (const m of xml.matchAll(/<Script\s+file="([^"]+)"\s*\/>/gi)) {
+            existingFiles.add(m[1].replace(/\//g, "\\"));
+        }
+    }
+
+    const alreadyRegistered = Array.from(existingFiles).some(
+        (f) => f.toLowerCase() === relPath.toLowerCase()
+    );
+    if (alreadyRegistered) {
+        return false;
+    }
+
+    existingFiles.add(relPath);
+    writeZonesXml(existingFiles);
     return true;
+}
+
+// In-memory indexes to avoid re-reading hundreds of zone files and a large Species.lua
+// on every entry during multi-zone batch imports.
+let cachedZoneIndex = null; // { byKey: Map<string, string>, bySource: Map<string, string> }
+let cachedSpeciesIndex = null; // { filePath: string, keys: Set<string> }
+
+function invalidateZoneIndex() {
+    cachedZoneIndex = null;
+}
+
+function invalidateSpeciesIndex() {
+    cachedSpeciesIndex = null;
+}
+
+function indexZoneFileContent(filePath, text, index) {
+    const resolved = path.resolve(filePath);
+    for (const m of text.matchAll(/^-- === ENTRY: ([^\r\n]+?) ===$/gm)) {
+        index.byKey.set(m[1].trim().toLowerCase(), resolved);
+    }
+    for (const m of text.matchAll(/NS\.RegisterNamedMob\(\s*(\d+)\s*,/g)) {
+        index.byKey.set(m[1], resolved);
+    }
+    for (const m of text.matchAll(/NS\.RegisterNamedMob\(\s*"([^"]+)"\s*,/g)) {
+        index.byKey.set(m[1].toLowerCase(), resolved);
+    }
+    for (const m of text.matchAll(/\bsource\s*=\s*"((?:\\.|[^"\\])*)"\s*,/g)) {
+        const unescaped = m[1].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
+        index.bySource.set(unescaped.toLowerCase(), resolved);
+    }
+}
+
+function ensureZoneMobIndex() {
+    if (cachedZoneIndex) return cachedZoneIndex;
+    const index = { byKey: new Map(), bySource: new Map() };
+    for (const filePath of listZoneFiles()) {
+        const text = fs.readFileSync(filePath, "utf8");
+        indexZoneFileContent(filePath, text, index);
+    }
+    cachedZoneIndex = index;
+    return index;
+}
+
+function ensureSpeciesIndex(filePath) {
+    const resolved = path.resolve(filePath);
+    if (cachedSpeciesIndex && cachedSpeciesIndex.filePath === resolved) {
+        return cachedSpeciesIndex.keys;
+    }
+    const keys = new Set();
+    if (fs.existsSync(resolved)) {
+        const text = fs.readFileSync(resolved, "utf8");
+        for (const m of text.matchAll(/^-- === ENTRY: ([^\r\n]+?) ===$/gm)) {
+            keys.add(m[1].trim().toLowerCase());
+        }
+        for (const m of text.matchAll(/NS\.RegisterSpecies\(\s*"([^"]+)"/g)) {
+            keys.add(m[1].toLowerCase());
+        }
+        for (const m of text.matchAll(/aliases\s*=\s*\{([^}]*)\}/g)) {
+            for (const a of m[1].matchAll(/"([^"]+)"/g)) {
+                keys.add(a[1].toLowerCase());
+            }
+        }
+    }
+    cachedSpeciesIndex = { filePath: resolved, keys };
+    return keys;
 }
 
 function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
@@ -1522,6 +1660,7 @@ function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
     const startIdx = existing.indexOf(startMarker);
     const endIdx = existing.indexOf(endMarker);
 
+    let resultAction = "added";
     if (startIdx !== -1 && endIdx !== -1) {
         if (!overwrite) {
             throw new Error(
@@ -1533,13 +1672,27 @@ function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
         const after = existing.slice(endIdx + endMarker.length).trim();
         const updated = [before, block, after].filter(Boolean).join("\n\n") + "\n";
         fs.writeFileSync(filePath, updated, "utf8");
-        return "updated";
+        resultAction = "updated";
+    } else {
+        const trimmed = existing.trimEnd();
+        const updated = `${trimmed}\n\n${block}\n`;
+        fs.writeFileSync(filePath, updated, "utf8");
     }
 
-    const trimmed = existing.trimEnd();
-    const updated = `${trimmed}\n\n${block}\n`;
-    fs.writeFileSync(filePath, updated, "utf8");
-    return "added";
+    // Keep warm in-memory indexes synchronized without re-reading disk.
+    const resolved = path.resolve(filePath);
+    if (cachedZoneIndex && resolved.startsWith(path.resolve(ZONES_DIR))) {
+        indexZoneFileContent(resolved, block, cachedZoneIndex);
+    }
+    if (cachedSpeciesIndex && cachedSpeciesIndex.filePath === resolved) {
+        cachedSpeciesIndex.keys.add(String(entryKey).toLowerCase());
+        for (const m of block.matchAll(/aliases\s*=\s*\{([^}]*)\}/g)) {
+            for (const a of m[1].matchAll(/"([^"]+)"/g)) {
+                cachedSpeciesIndex.keys.add(a[1].toLowerCase());
+            }
+        }
+    }
+    return resultAction;
 }
 
 function mergeSpeciesAliases(filePath, entryKey, newAliases) {
@@ -1590,6 +1743,11 @@ function mergeSpeciesAliases(filePath, entryKey, newAliases) {
 
     const updated = existing.slice(0, startIdx) + updatedBlock + existing.slice(endIdx + endMarker.length);
     fs.writeFileSync(filePath, updated, "utf8");
+    if (cachedSpeciesIndex && cachedSpeciesIndex.filePath === path.resolve(filePath)) {
+        for (const a of addedAliases) {
+            cachedSpeciesIndex.keys.add(a.toLowerCase());
+        }
+    }
     return { added: addedAliases };
 }
 
@@ -1597,17 +1755,8 @@ function speciesExistsInFile(filePath, speciesId) {
     if (!speciesId || !fs.existsSync(filePath)) {
         return false;
     }
-    const text = fs.readFileSync(filePath, "utf8");
-    if (text.includes(`-- === ENTRY: ${speciesId} ===`) || text.includes(`NS.RegisterSpecies("${speciesId}"`)) {
-        return true;
-    }
-    const aliasRegex = /aliases\s*=\s*\{([^}]*)\}/g;
-    for (const m of text.matchAll(aliasRegex)) {
-        if (m[1].includes(`"${speciesId}"`)) {
-            return true;
-        }
-    }
-    return false;
+    const keys = ensureSpeciesIndex(filePath);
+    return keys.has(String(speciesId).toLowerCase());
 }
 
 // =========================================================================
@@ -1735,20 +1884,23 @@ function namedMobExistsInFile(filePath, idOrKey, sourceTitle = null) {
 }
 
 function findNamedMobInZones(idOrKey, sourceTitle = null, preferredFile = null) {
-    const checked = new Set();
+    if (!idOrKey && !sourceTitle) {
+        return null;
+    }
+    const index = ensureZoneMobIndex();
+    if (idOrKey != null) {
+        const hit = index.byKey.get(String(idOrKey).toLowerCase());
+        if (hit) return hit;
+    }
+    if (sourceTitle) {
+        const hit = index.bySource.get(String(sourceTitle).toLowerCase());
+        if (hit) return hit;
+    }
+    // Check preferredFile directly only if it lives outside Lore/Zones/
     if (preferredFile) {
         const resolvedPref = path.resolve(preferredFile);
-        checked.add(resolvedPref.toLowerCase());
-        if (namedMobExistsInFile(resolvedPref, idOrKey, sourceTitle)) {
+        if (!resolvedPref.startsWith(path.resolve(ZONES_DIR)) && namedMobExistsInFile(resolvedPref, idOrKey, sourceTitle)) {
             return resolvedPref;
-        }
-    }
-    for (const filePath of listZoneFiles()) {
-        const resolved = path.resolve(filePath);
-        if (checked.has(resolved.toLowerCase())) continue;
-        checked.add(resolved.toLowerCase());
-        if (namedMobExistsInFile(resolved, idOrKey, sourceTitle)) {
-            return resolved;
         }
     }
     return null;
@@ -1761,15 +1913,20 @@ export {
     SPECIES_FILE,
     ZONES_DIR,
     ZONES_XML_FILE,
+    CRITTERS_FILE,
+    WORLD_EVENTS_FILE,
     FILE_HEADERS,
     slugify,
     normalizeZoneLabel,
     zoneToFileName,
     inferZoneFromLocation,
     getZoneFilePath,
+    getZoneFilePathBySlug,
     makeZoneFileHeader,
     listZoneFiles,
     ensureZoneRegisteredInXml,
+    invalidateZoneIndex,
+    invalidateSpeciesIndex,
     fetchWikiPage,
     parseArticle,
     generateSpeciesLua,
