@@ -419,13 +419,13 @@ NS.RegisterSpecies("entropic_elemental", {
 -- === END: entropic_elemental ===
 
 -- === ENTRY: eredruin ===
--- generated: 9afee65f785d
+-- generated: e8d7b6caca9d
 NS.RegisterSpecies("eredruin", {
     kind = "species",
     title = "Ered'ruin",
     subtitle = "Species",
     source = "Ered'ruin",
-    aliases = { "doomguard" },
+    aliases = { "doomguard", "doomlord" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "ered'ruin" },
     facts = {
@@ -856,3 +856,323 @@ NS.RegisterSpecies("eye_stalk", {
     },
 })
 -- === END: eye_stalk ===
+
+-- === ENTRY: eagle ===
+-- generated: 5b1785a30fd4
+NS.RegisterSpecies("eagle", {
+    kind = "species",
+    title = "Eagle",
+    subtitle = "Species",
+    source = "Eagle",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "eagle" },
+    facts = {},
+    summary = [=[Eagles are birds found primarily in mountainous areas throughout Azeroth.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The eagle is a national emblem for both the human nations of Alterac (a single-headed version) and Lordaeron (both a single and a mythical twin-headed version). Forest trolls also worship two eagle loa named Akil'zon and Akil'darah, with the former watching over the regal species of Zul'Aman's eagles.
+
+                Giant eagles are used as mounts by Frostborn and Highmountain tauren. The Skyhorn's chieftain, Lasan Skyhorn, rides his own eagle named Aviash. These eagles can quietly infiltrate enemy cities, as well as pick up and drop enemies from the sky. Hunters who upgrade their Order Hall can use giant eagles to gain additional flight points around the Broken Isles.
+
+                Harpies create vile rocs from cursed eagles.
+
+                Eagle meat and eggs are suitable for consumption, the eggs even being a delicacy among tauren.
+
+                Their feathers are commonly used in taunka fortune-telling ceremonies and to help with crafting arrows.
+            ]=],
+        },
+        {
+            title = "As a companion",
+            text = [=[
+                - Fledgling Kingfeathers and Fledgling Olivebacks can be captured in the wilds of Azsuna.
+                - Golden Eaglets can be captured in the wilds of Stormheim.
+                - Imperial Eagle Chick can be captured in the wilds of the Grizzly Hills.
+                - Skyhorn Nestling is a reward from Empty Nest.
+                - Akil Fledglings can be captured in the wilds of Zul'Aman.
+                - Scruffbeak drops from Weathered Eagle Egg.
+                - Emberwing Hatchling is rewarded from A Quiet Farewell.
+                - Void-Scarred Eaglet can be acquired in the Broken Throne Ritual Site after using the Void-Corrupted Hex Eagle.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Eagles are tameable by hunters as part of the Bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: eagle ===
+
+-- === ENTRY: elk ===
+-- generated: 1bbae3fe3637
+NS.RegisterSpecies("elk", {
+    kind = "species",
+    title = "Elk",
+    subtitle = "Species",
+    source = "Elk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "elk" },
+    facts = {},
+    summary = [=[Elk are a large deer species found in Azeroth and Bonich.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: elk ===
+
+-- === ENTRY: elemental ===
+-- generated: bd84a09d6e9b
+NS.RegisterSpecies("elemental", {
+    kind = "species",
+    title = "Elemental",
+    subtitle = "Species",
+    source = "Elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Elementals are ageless and unchanging elemental spirits who have attained raw physical form. Their spirit - made of volatile elemental energies - remain at the core. On Azeroth, the elementals have been bound to the Elemental Plane by the Keepers, with the most powerful ones being the Elemental Lords. Although they are imprisoned, they can still be summoned to Azeroth by those who seek to use their power. The elementals in Draenor are called furies and seek to keep their world in balance.
+
+        Elementals exist in many forms across all the Great Dark Beyond, each adapted to its world and environment, with some even being manifestations of the cosmic forces.
+
+        Shaman are spiritual guides who commune with the ancestors and seek to balance the raging elemental forces. Acting as moderators with the very elements of earth, fire, water, and air, shaman use elemental magic and summon totems, which focus the elements to support their allies or punish those who threaten them.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                In the early days of the Great Dark Beyond's formation, shards of fractured Light were sent through the universe, infusing the planets they'd encounter with the spark of life. The most common and primordial form of life to appear was the elementals, who now populate nearly every world of the Great Dark. The elementals are nourished by the Spirit energy of the planet they live on.
+
+                Elementals can also be brought into existence in other ways. When forging enchanted steel, bits of magic seep into the coals. Over a period of years, decades even, the unbound energy slowly takes form, creating a tiny elemental being of immense fortitude. Some have been created by mogu sorcerers who preferred more solid companions over beastly familiars. The cosmic forces can manifest as elemental beings, for example, entropic elementals are born from demonic magic, while arcane elementals can appear in areas saturated with raw, chaotic arcane energy.
+
+                Conglomerates refer to elementals formed from multiple elements. Manifesting only under particular conditions, these beings possess both traits and powers associated with their constituent elements.
+
+                An elemental's core retains some semi-sentient properties after death, and the heart of an elemental noble can grant whoever holds it the characteristics of that elemental. Traces of power remain within Latent Elemental Cores, making them a valuable focus for shamanistic rituals. Since their imprisonment within the Elemental Plane, most Azerothian elementals have been compelled to wear bracers of binding. Elementals are capable of feeling pain. Exposure to Order magic can drive elementals into a rampage.
+
+                Azeroth's elementals are extremely violent and chaotic because its worldsoul had consumed much of the planet's Spirit energy, which nourishes the elements. In contrast, a large abundance of Spirit energy leads to slumbering elementals. The Furies of Draenor were harmonious and worked together, indicating a fair level of Spirit, as the greatest of them had convened peacefully at the Throne of the Elements since the dawn of the world. Spirit is also the force used by shaman to commune with the elements, while Decay, its opposite, is used by dark shaman to bind them to their will.
+
+                Only the most powerful shamans can summon and command a greater elemental, or else the greater elemental may turn on them and punish them for their hubris.
+
+                It is a natural part of the elementals' life cycle that impurities are accumulated in the elemental body over time. When enough contamination has taken place, an elemental becomes unstable and in some cases volatile. A necessary part of their rebirth is pure, living essence, which can be found in the body of other elementals. Elementals bound to the Elemental Plane can only truly die when slain there, after which their power can be absorbed by another elemental. If they are killed in the physical world, they are simply banished back to their corresponding plane.
+
+                The Azerothian elementals have developed a form of hierarchy, many bearing titles such as Baron, Lord, and Duke. The most powerful offspring of the Elemental Lords are also known as Princes and Princesses. Some Elemental Lords are assisted by groups of powerful elementals, such as the Conclave of Wind, the Stone Lords, and the Tribunal of the Tides.
+
+                Kalimag is the primary language of elementals. Ignan is a dialect of Kalimag used by fire elementals.
+            ]=],
+        },
+        {
+            title = "In World of Warcraft",
+            text = [=[
+                Elementals are a creature type found throughout World of Warcraft. They are commonly associated with one of the classical elements, and are usually encountered in environments related to their nature. They are affected by several abilities and effects that specifically target their creature type; for example, warlocks can banish elementals, and certain enchantments such as Lesser Elemental Slayer and Elemental Slayer increase damage dealt against them. The remains of elementals may contain elemental essences, such as the Heart of Fire and Essence of Water. Most elementals cannot be skinned, although the remains of some earth elementals may be mined.
+
+                Note: For gameplay purposes, however, some creatures are classified as elementals despite not necessarily being true elementals in lore:
+
+                Plants
+                - Ancients
+                - Botani
+                - Florafaun
+                - Genesaur
+                - Lasher
+                - Lashroom
+                - Mandragora
+                - Mistlurker
+
+                - Orchid
+                - Podling
+                - Squashling
+                - Singing Sunflower
+                - Spitter
+                - Sprite
+                - Spore
+                - Tirnenn
+                - Treant
+
+                Constructs (mechanical)
+                - Arcane golem
+                - Dwarven golem
+                - Drakkari golem
+                - Iron golem
+                - Stone golem
+                - Terracotta warrior
+                - Wax golem
+                - Zandalari golem
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Primordial Azeroth",
+            -- Mentioned: titan-forged, Draenor, Spirit, elemental spirit, Azeroth, Primal Flamesaber
+            -- zones = { "" },
+            text = [=[
+                Nearly all worlds in existence are home to elemental spirits of fire, air, earth, and water. These primordial beings are sometimes highly destructive, taking on physical forms to wage war against each other. Such was not the case on Draenor, where an abundance of the fifth element, the Spirit, had saturated the world and exerted a natural calming influence on the elemental spirits. It tempered their violent nature and even prevented them from taking on physical forms.
+
+                The primal landscape of Azeroth was once swarming with elemental creatures of all types. Unlike on Draenor, the elemental spirits became more and more erratic, as the Spirit became less available across the planet. The slumbering worldsoul had consumed much of it, rendering the elementals extremely violent, destructive, and chaotic by nature.
+
+                During the elemental wars, the elementals raged freely on primordial Azeroth, waging war upon one another for endless millennia, and the four Elemental Lords reigned supreme over innumerable lesser spirits. The Windlord Al'Akir used to send his minions to spy on his enemies and sow distrust to weaken them. The Firelord Ragnaros embraced brute force, seeking to boil the seas, reduce mountains to slag, and choke the skies with ash. The Stonemother Therazane was reclusive, entrenching herself behind towering mountain ranges before attacking her exhausted foes. The Tidehunter Neptulon fought strategically, allowing the forces of the other elements to clash before crushing his divided rivals.
+
+                When the Old Gods plummeted down from the Great Dark Beyond, they slammed into Azeroth's surface and embedded themselves in the continent of Ancient Kalimdor. For the first time in history, the four Elemental Lords banded together in an attempt to fight the Old Gods' fledgling empire. Though the elementals were mighty, they could not stand against the constant swarm of n'raqi and aqir, and they were enslaved by the Old Gods. Without the native spirits of Azeroth to counter the Old Gods' influence, the borders of the Black Empire crept over much of the world.
+
+                Following the war between the titans and the Old Gods, the titan-forged chose not to destroy the elementals, since they were bound to Azeroth and would manifest again. Instead, Highkeeper Ra of the Keepers set out to imprison the elementals, and with the help of the sorceress Helya, they crafted four interlinked domains within a pocket dimension known as the Elemental Plane. Four domains were created within this primordial realm to serve as ideal environments for each type of elemental - Skywall (air), Deepholm (earth), the Abyssal Maw (water), and the Firelands (fire). They then banished the elemental lords and nearly all of their servants to this enchanted prison realm and used The Highkeeper's Ward to seal off the pocket dimension from Azeroth.
+
+                When the Keepers sealed off the Elemental Plane, however, some elementals still managed to escape banishment. The fury of these spirits ebbed over time, and they eventually became creatures of flesh and blood. It was from these former elementals that some forms of wildlife, such as proto-dragons, came to be.
+            ]=],
+        },
+        {
+            title = "Elemental Sundering",
+            -- Mentioned: Elemental Sundering, Geddon, Garr, Thunderaan, Sulfuras, :Bindings of the Windseeker
+            -- zones = { "" },
+            text = [=[
+                The Elemental Sundering was a 5,000-year-long battle at the core of Azeroth, during which the lieutenants of Ragnaros, Geddon and Garr, perpetrated the betrayal against the Prince of Air Thunderaan. The Firelord's advances were wholly unknown to Thunderaan, and before he could react, the legendary hammer Sulfuras struck an unmerciful blow, and Thunderaan fell, utterly defeated. The Firelord feasted upon the essence of Thunderaan but was unable to consume him entirely. He stored what little remained of Thunderaan's essence within a talisman of elemental binding, then shattered the talisman into two flawless pieces, called the Bindings of the Windseeker, and assigned them to his lieutenants.
+            ]=],
+        },
+        {
+            title = "War of the Three Hammers",
+            -- Mentioned: Dark Iron Dwarves, Blackrock Mountain, War of the Three Hammers, BDP, Sorcerer-Thane Thaurissan, Dark Iron kingdom
+            -- zones = { "" },
+            text = [=[
+                During the War of the Three Hammers in 230 BDP, when Sorcerer-Thane Thaurissan wove a great spell to save the Dark Iron kingdom, he unwittingly ripped Ragnaros from the Elemental Plane and summoned him to the surface of Azeroth. The Firelord's violent entry sparked a series of apocalyptic explosions that scarred the surrounding Redridge Mountains, creating Blackrock Mountain, the Burning Steppes, and the Searing Gorge. From his lair in the Molten Core, Ragnaros enslaved the surviving Dark Iron dwarves and ordered them to carve out a new fortress under the mountain: Shadowforge City.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Ragnaros, Nefarian, Blackrock Mountain, Firelands, Azeroth, Exploring Azeroth: The Eastern Kingdoms
+            -- zones = { "" },
+            text = [=[
+                By the Year 25 ADP, Ragnaros and Nefarian waged a brutal war for supremacy and control of Blackrock Mountain. The Firelord led his armies from the volcanic core, which acted as a gateway from the Firelands to Azeroth. After her husband's death, Moira Thaurissan planned the liberation of the Dark Iron clan from Ragnaros' tyranny, spreading the news that the Firelord was amassing an army. She also told of riches and artifacts hidden in his stronghold, the Molten Core, knowing this would attract adventurous adventurers. With support from Duke Hydraxis and the Hydraxian Waterlords, who offered their own rewards for striking against Ragnaros, powerful champions broke into Ragnaros' lair, destroyed his protective runes, and banished him back to the Firelands.
+
+                Meanwhile, elemental incursions in different parts of Kalimdor were increasing, with waves of elementals blasting every few days into the regions of Silithus, Un'Goro Crater, Azshara, and Winterspring. During these Elemental Invasions, portals were opened from the Elemental Plane and elemental invaders began to pass through, ostensibly, for the sole reason of seeing just how far into these territories they can penetrate before being beaten back by the forces of the Horde or the Alliance.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Midsummer Fire Festival, Twilight's Hammer, Ahune the Frost Lord, An Innocent Disguise, Earthen Ring, Slave Pens
+            -- zones = { "" },
+            text = [=[
+                During the Midsummer Fire Festival, the Twilight's Hammer planned to summon Ahune the Frost Lord into the world, so that he may face Ragnaros, bringing an elemental war to the world once again. The Earthen Ring eventually sent heroes to face Ahune in the Slave Pens and defeat him before he could gain full strength and begin his attack on the Firelord.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Firelands, Cataclysm, N'Zoth, Elemental Lord, war, Neptulon
+            -- zones = { "" },
+            text = [=[
+                Prior to the Cataclysm in 28 ADP, N'Zoth reached out the Elemental Lords to prepare for war, however, Neptulon and Therazane defied the Old God, ready to fight with all their fury against any attempts by the entity or its servants to enslave them. On the other hand, Ragnaros and Al'Akir relished the prospect of war, and N'Zoth promised to release them from their prisons. In Deepholm, the Black Aspect Deathwing recovered at a startling pace, but absorbing the Elemental Plane's power had destabilized the realm and thrown the elementals into turmoil. Their pain and confusion spread to the surface of Azeroth, where the oceans churned in anger. Freak storms howled down from the mountains and blanketed normally temperate regions in ice. The earth heaved and groaned, triggering earthquakes across the world. These natural disasters did not stop; in fact, they grew ever more frequent and severe to the point that travel became perilous.
+
+                Amidst all this chaos, the elements refused to answer the calls of the Earthen Ring shaman, while the mysterious tauren Shotoa advocated for a more commanding role with the elements. Their leader, Muln Earthfury, eventually discovered that Shotoa was in reality a fire elemental sent by Ragnaros to destroy the organization. Upon confronting the traitor, Muln motivated all the elements to work together, telling them that they'd all be threatened with slavery under Shotoa and his fire elementals.
+
+                When Deathwing emerged from Deepholm, the World Pillar was shattered, causing the Elemental Plane to manifest in the real world. During the Elemental Unrest, the Elemental Lords discovered a way to break through their prison, using Elemental Rifts, and sent their armies into major cities throughout Azeroth. Al'Akir ordered his lieutenant and herald, Prince Sarsarun, to collaborate with the Twilight Hammer in their invasions of Stormwind City and Thunder Bluff. These city assaults were then rebuffed by their defenders as King Varian Wrynn and High Chieftain Cairne Bloodhoof led the charge against Sarsarun's hideout in the Ahn'Qiraj Terrace.
+
+                Though Therazane has no love for mortals, she recognized the role that these races might play in restoring Deepholm and evicting the Twilight's Hammer, who have flocked to her kingdom to bask in the glory of Deathwing's former sanctum. After the Earthen Ring recovered the fragments and convinced the Stonemother to help them, the cultists were defeated and the World Pillar was repaired within the Temple of Earth. If it had not been restored in time, Deepholm would have collapsed into Azeroth.
+
+                Far to the south of Kalimdor, Al'Akir and his air elementals emerged from their domain, the Skywall, through a rift in the ancient land of Uldum. They sought the Forge of Origination and its power to scour every creature from the planet. At the request of the Earthen Ring, the heroes secured the ancient forge, but also vanquished the Windlord himself within his own domain.
+
+                Beneath the Great Sea, Queen Azshara sent Lady Naz'jar and her naga to Vashj'ir, where appeared a rift to the Abyssal Maw, the realm of Neptulon. Rather than just destroying the elemental lord, N'zoth coveted his power to control the world's seas and splinter the world's nations into isolated enclaves. While the water elementals defended their domain, the adventurers ventured beneath the waves and broke the strength of the naga and their allies. Although they could not save Neptulon from Ozumat, the Tidehunter eventually defeated the patriarch of all kraken.
+
+                After Deathwing and Twilight's Hammer led a great ritual that tore a rift into the Firelands, Ragnaros and his army of fire elementals emerged to assault Mount Hyjal. As the sworn guardians of nature, the druids of the Cenarion Circle, the green dragonflight, the night elves, and the legendary Wild Gods united under the banner of the Guardians of Hyjal to push back the fire elementals to their realm. After Nordrassil was empowered, Archdruid Malfurion Stormrage rallied Hyjal's defenders in a massive counterattack, carving out the Molten Front in the Firelands. With the reinforcements from the Horde and the Alliance, the Avengers of Hyjal forces reached Sulfuron Keep, where Ragnaros ultimately fell before the onslaught of Azeroth's defenders.
+
+                In the wake of the Cataclysm, Thrall and the Earthen Ring shaman sequestered themselves within the Maelstrom, where they labored tirelessly to repair the damage dealt to the Elemental Plane by Deathwing. This was urgent and necessary work, for without it a second Cataclysm would have certainly followed the first.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Heart of Azeroth, Ragnaros, Return to the Firelands, Trial of the Firelord, Smolderon, Pyroth
+            -- zones = { "" },
+            text = [=[
+                Following the death of Ragnaros, the Firelands were left in utter chaos, where the fire elementals were engaged in an epic battle for supremacy. From this conflict emerged Smolderon and Pyroth, the son of Lord Rhyolith, as the top contenders for the position of Firelord. The demise of Al'Akir also caused Skywall to descend into civil war. The battle raged on for months with no true victor in sight, until a djinn named Typhinius recovered the Fists of the Heavens, and with brute force alone, he crowned himself as the new lord of Skywall. The Fists of the Heavens, however, eventually pushed Typhinius to madness. Despite the pleas of his fellow air elementals, Typhinius attempted to launch an assault on Uldum and finish what his predecessor had started, forcing his weakened forces into battle with the Ramkahen. The air elementals were eventually defeated, while Typhinius was ultimately destroyed by Chen Stormstout and the monk champion.
+
+                During the third invasion of the Burning Legion in 32 ADP, the Earthen Ring sought to recruit the Elemental Lords against the Legion. They first convinced Neptulon to support their cause, then helped Therazane to repel the Twilight's Hammer from her realm. The shaman later chose to back Smolderon as the new Firelord, since he was more willing to work with mortals over Pyroth, and used the Heart of Skywall to resurrect Thunderaan as the new Windlord. The Elemental Lords later gathered at the Heart of Azeroth and pledged their armies to defeat the Legion.
+
+                During the Assault on Broken Shore, the man'ari eredar abused the power of all of Azeroth's elements, enslaving them with fel magic and cores of power that correspond to each element. With the help of Therazane, the Earthen Ring shaman were able to interrupt the demonic rituals, preventing the Legion from assembling more infernals from the planet's stone.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Azerite, Azeroth, Elemental Plane, Elemental Core (quest), Venture Co., Anvil-Thane Thurgaden
+            -- zones = { "" },
+            text = [=[
+                The emergence of Azerite across Azeroth threw the Elemental Plane into tumult, with the lesser elemental lords seeing it as a sign of elemental rebirth, each seeking to overthrow the current lords and take the plane for themselves.
+
+                After a Venture Co.'s attack in 33 ADP, Anvil-Thane Thurgaden and the Alliance emissary worked to repair the Black Anvil of Shadowforge City, and were required to re-energize a Fragment of the Molten Core into the Firelands. Within Sulfuron Keep, the duo encountered High Justice Grimstone and the Cult of Ragnaros, who attempted to resurrect Ragnaros. Smolderon was absent during these events, a fact Thurgaden noted and to which Grimstone evasively answered "All in due time".
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: war against the Primalists, Primalists, elemental planes, The Forward Push, Fyrakk, Amirdrassil
+            -- zones = { "" },
+            text = [=[
+                During the war against the Primalists in 40 ADP, many elementals were called forth by the Primalists, who summoned them as their reinforcements through elemental gateways linked to the elemental planes. The Firelord Smolderon eventually joined Fyrakk's attack on Amirdrassil, seeking to incinerate the Emerald Dream. The fire elementals were ultimately defeated by the dragonflights, the Dream Wardens and their allies of the Alliance and the Horde, with Smolderon himself being slain by the adventurers.
+
+                The Primalist Future is an alternate timeline where the Primalists achieved their goal: a primal world of ice, earthquakes, and fire.
+            ]=],
+        },
+    },
+})
+-- === END: elemental ===
+
+-- === ENTRY: eye ===
+-- generated: 87fab0e03f16
+NS.RegisterSpecies("eye", {
+    kind = "species",
+    title = "Eye",
+    subtitle = "Species",
+    source = "Eye",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "eye" },
+    facts = {},
+    summary = [=[
+        Eye refers to multiple things. Which one do you mean?
+
+        Artifacts
+        - Eye of Azora
+        - Eye of Dalaran
+        - Eye of Sargeras
+        - Eye of the Storm (crystal)
+
+        Locations
+        - The Eye of Eternity, a subzone of the Nexus.
+          - Eye of Eternity, a subzone of the Dragon Soul raid.
+        - The Eye, a subzone of the Maelstrom in Lands of Mystery RPG.
+        - The Eye, a subzone of Tempest Keep.
+        - The Eye of the Vortex, a subzone of Darkshore.
+        - The Eye of Ysera, a subzone of the Emerald Dream.
+        - The Eye of Azshara a zone of the Broken Isles.
+        - Eye of the Storm, a battleground located above the Netherstorm.
+
+        Battles
+        - The Eye of Dalaran (WC2 Orc)
+
+        Items
+        - Eye of Observation
+        - Eye of Prophecy
+        - Eye of Sulfuras
+
+        Creatures
+        - Darkglare
+        - Beholder
+          - Beholder eye
+        - Guardian eye
+        - Eye of Kilrogg
+        - Eye stalk
+        - Observer
+        - Soul seeker
+        - Sleepy Willy (companion pet only)
+        - Other floating eyes
+          - Eye of Occu'thar
+          - Festering Eye
+          - The Ocular
+          - Zen'shar
+
+        Other objects
+        - Eye (Skyreach)
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: eye ===

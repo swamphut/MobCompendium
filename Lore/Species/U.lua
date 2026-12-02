@@ -4,13 +4,13 @@
 local _, NS = ...
 
 -- === ENTRY: unbound_elemental ===
--- generated: dfdb849f5b2b
+-- generated: c5eb3d375b98
 NS.RegisterSpecies("unbound_elemental", {
     kind = "species",
     title = "Unbound elemental",
     subtitle = "Species",
     source = "Unbound elemental",
-    aliases = { "unbound_air_elemental", "unbound_earth_elemental" },
+    aliases = { "unbound_air_elemental", "unbound_earth_elemental", "unbound_water_elemental", "unbound_fire_elemental" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "unbound elemental" },
     creatureTypes = { "Elemental" },
@@ -245,3 +245,28 @@ NS.RegisterSpecies("urzul", {
     },
 })
 -- === END: urzul ===
+
+-- === ENTRY: undead_raptor ===
+-- generated: c40947240849
+NS.RegisterSpecies("undead_raptor", {
+    kind = "species",
+    title = "Undead raptor",
+    subtitle = "Species",
+    source = "Undead raptor",
+    aliases = { "skeletal_raptor" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "undead raptor" },
+    creatureTypes = { "Undead" },
+    facts = {},
+    summary = [=[Undead raptors are reanimated raptors. Some come in skeletal form while others are mummified.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Undead raptors are tameable by hunters as part of the raptor pet family. They are classed as undead beasts; only undead hunters can tame them by default while hunters of other races must first learn the skill from a Simple Tome of Bone-Binding.
+            ]=],
+        },
+    },
+})
+-- === END: undead_raptor ===

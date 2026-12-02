@@ -1036,13 +1036,13 @@ NS.RegisterSpecies("dragonhawk", {
 -- === END: dragonhawk ===
 
 -- === ENTRY: dragonspawn ===
--- generated: dbe021d9806d
+-- generated: c472d3b0ea24
 NS.RegisterSpecies("dragonspawn", {
     kind = "species",
     title = "Dragonspawn",
     subtitle = "Species",
     source = "Dragonspawn",
-    aliases = { "black_dragonspawn" },
+    aliases = { "black_dragonspawn", "infinite_dragonspawn" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "dragonspawn" },
     facts = {
@@ -1686,3 +1686,174 @@ NS.RegisterSpecies("dwarf", {
     },
 })
 -- === END: dwarf ===
+
+-- === ENTRY: deepsea_crab ===
+-- generated: d0a6f6c0dbe8
+NS.RegisterSpecies("deepsea_crab", {
+    kind = "species",
+    title = "Deepsea crab",
+    subtitle = "Species",
+    source = "Deepsea crab",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "deepsea crab" },
+    facts = {},
+    summary = [=[
+        Deepsea crabs are a type of crab that are found both deep underwater and also on various beaches in Azeroth and alternate Draenor. Ghostshell crabs have developed an advanced form of camouflage that causes their skin to appear translucent. Spineclaw crabs of Pandaria have existed for thousands of years and remain one of the continent's oldest creatures.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Deepsea crabs are tameable by hunters as part of the Crab pet family.]=],
+        },
+    },
+})
+-- === END: deepsea_crab ===
+
+-- === ENTRY: deer ===
+-- generated: 67b2388840b7
+NS.RegisterSpecies("deer", {
+    kind = "species",
+    title = "Deer",
+    subtitle = "Species",
+    source = "Deer",
+    aliases = { "stag" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "deer" },
+    facts = {},
+    summary = [=[
+        Deer are hoofed, plant-eating mammals, known for their slender legs, keen senses, and bony antlers that grow and drop off every year. They are found all over Azeroth. Male deer are called stags, females are called does, and younglings are called fawns. Despite being herbivores, stags are tough, fast, and territorial and can provide a challenge for any hunter. Cooked deer meat is called venison.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Dreamstags are a type of deer found",
+            location = "The Emerald Dream",
+            zones = { "Emerald Dream" },
+        },
+        {
+            name = "Runestags are a type of deer native to Ardenweald",
+        },
+        {
+            name = "Thornbucks are thornborn deer found",
+            location = "Drustvar",
+            zones = { "Drustvar" },
+        },
+        {
+            name = "Cervids are protoform deer found",
+            location = "Zereth Mortis",
+            zones = { "Zereth Mortis" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Deer are tameable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: deer ===
+
+-- === ENTRY: direhorn ===
+-- generated: 1b77785bc57e
+NS.RegisterSpecies("direhorn", {
+    kind = "species",
+    title = "Direhorn",
+    subtitle = "Species",
+    source = "Direhorn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "direhorn" },
+    facts = {},
+    summary = [=[
+        Direhorns, also known as triceratops, are three-horned dinosaurs found mainly on Zandalar, the Isle of Giants and the Isle of Thunder.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                These saurian titans populate many islands in the South Seas. Though they can seem like gentle giants, they are among the toughest and strongest of all things that walk on Azeroth. Even at a tiny size, direhorns are known to wreak havoc on unsuspecting victims.
+
+                The Zandalari trolls are regarded for their beast taming, and one of their greatest allies is that of the direhorn. With plated skin that can be harder than plate armor and spikes protruding from various directions, direhorns offer protection both for themselves and their masters. It was customary for a direhorn's future master to be the first to see it when it broke free from its shell. The Zandalari breed specific direhorn species for their small size for use as mounts. A common coming-of-age rite among the Zandalari is to travel to one of the violent, beast-ruled islands near the capital to steal or subdue a wild creature, such as a direhorn or devilsaur. Before a Zandalari sets out to tame a direhorn, they are known to traditionally carve sigils into their arm with ceremonial horns, speak to a bestial loa, drink a wild draught, wear a twin-tusk mask, and "roar with the inner voice". There is an old Zandalari saying about wild direhorns: "Run!"
+
+                The Zandalari recently deployed direhorns for use as living war engines to aid them in defending the Throne of Thunder and their mogu allies on the Isle of Thunder.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Direhorns are tameable by hunters as part of the Direhorn pet family. In order to tame a direhorn, hunters need to find an Ancient Tome of Dinomancy, which drops from the Zandalari Dinomancers on the Isle of Giants. The exception is Zandalari troll hunters, who can tame direhorns by default.
+            ]=],
+        },
+    },
+})
+-- === END: direhorn ===
+
+-- === ENTRY: dire_troll ===
+-- generated: 12bed7c757c6
+NS.RegisterSpecies("dire_troll", {
+    kind = "species",
+    title = "Dire troll",
+    subtitle = "Species",
+    source = "Dire troll",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dire troll" },
+    facts = {
+        { "Leader", "Troll Troll chieftains" },
+        { "Faction", "Varies" },
+    },
+    summary = [=[Dire trolls or berserkers are especially large and powerful trolls.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                A small number of trolls are strikingly larger and more heavily muscled than the rest of their brethren, though there is no racial distinction between them and the rest of the troll race. A variety of reasons might be behind this unusual size and musculature. For example, they might have been altered alchemically or magically, or they might also simply have been born larger than average. Regardless of the day-to-day prejudices that these trolls must contend with from other races, dire trolls are not regarded as monstrous by other trolls. Zandalari troll children can be seen riding upon the backs of dire troll children.
+
+                Among the military of Zandalar are the elite dire trolls. These trolls are warriors who have perfected their arts, traded portions of their lives for the dark gift of brutal strength, and serve Zandalar as her greatest weapons of war. Long ago it was decided that the Zandalari dire trolls should always have a seat on the Zanchuli Council, to ensure that those specials needs of the elite warriors were met by the government, and to provide the wisdom of war to those councilors who may seldom see a battlefront. Dire trolls are short lived.
+
+                During the Gurubashi War, Zan'non used the forbidden blood magic of Hakkar the Soulflayer — a trick he had learned from his father Jok'non — to transform a few Gurubashi trolls into hulking berserkers possessed of otherwordly strength. These mutated giants climbed the walls of Stormwind City and proceeded to rip its soldiers to pieces. This is similar to how the alternate Bleeding Hollow clan transform orcs into dire orcs with blood magic.
+
+                In Zul'Drak, the Scourge attempted to create dire trolls known as "Blightblood Trolls" by infusing Drakkari ice trolls with crystallized blight, but their efforts were eventually stopped by adventurers.
+
+                Female dire trolls can be found within blood troll society. Aka'ali the Conqueror was a female Zandalari dire troll princess.
+
+                Some trolls are capable of turning into dire trolls and back at will.
+            ]=],
+        },
+    },
+})
+-- === END: dire_troll ===
+
+-- === ENTRY: demolisher ===
+-- generated: 7f934c83baea
+NS.RegisterSpecies("demolisher", {
+    kind = "species",
+    title = "Demolisher",
+    subtitle = "Species",
+    source = "Demolisher",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "demolisher" },
+    facts = {},
+    summary = [=[
+        The demolisher (officially demolisher-class catapult) is an orcish siege weapon. They replaced the orcish catapults after the Third War. Capable of hurling fiery projectiles over great distances, demolishers are a standing asset of the Horde and have been the doom of many Alliance regiments. Though a small team of orcs must always be available to man them, the demolishers unerringly serve as the Horde's greatest siege weapon. Unlike catapults, demolishers' stone projectiles can be equipped with burning oil (or napalm) which sets the ground on fire wherever the projectiles land. A single demolisher can wreak havoc on enemy ground units.
+
+        Despite theoretically being an improvement over the catapult, there were no demolishers in World of Warcraft until , although catapults were (and still are) quite common.
+
+        As can be seen with the Hired Demolitionists and the Horde Demolitionists, the drivers of demolishers are called demolitionists.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In World of Warcraft",
+            text = [=[
+                The demolisher appears in World of Warcraft: Wrath of the Lich King as a siege weapon. It is the baseline vehicle upon which the rest are based. It has both a long-range attack and a short-ranged spike ramming attack. The vehicle can also carry up to 3 passengers as well as a driver. In this vehicle, the passengers are exposed allowing them to be targeted and attacked — but also allowing them to do the same. The driver is also in control of both weapons.
+
+                The Iron Horde utilized their own version of the demolisher, which took the form of a large cannon powered by an iron star.
+            ]=],
+        },
+    },
+})
+-- === END: demolisher ===

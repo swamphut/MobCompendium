@@ -483,3 +483,113 @@ NS.RegisterSpecies("lynx", {
     },
 })
 -- === END: lynx ===
+
+-- === ENTRY: lightning_elemental ===
+-- generated: 8e11601d4996
+NS.RegisterSpecies("lightning_elemental", {
+    kind = "species",
+    title = "Lightning elemental",
+    subtitle = "Species",
+    source = "Lightning elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lightning elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Lightning elementals are a type of elemental made of lighting and related to the air elementals.
+
+        In Northrend, the iron dwarves counted lightning elementals among their ranks, gathering them at Dun Argol in preparation for war. They also featured heavily in the Electromancer Ju'le and Lei Shen's encounters on the Isle of Thunder. When the Stormriders summoned the stormrooks at Dhar Oztan, the moutain was overrun with lightning elementals, since that place is close to the Elemental Plane.
+
+        In her undisciplined attempts to bind elementals into servitude, Hagara the Stormbinder was ensnared and twisted by the Windlord Al'Akir, allowing her to summon Bound Lightning Elementals. Runemaster Molgeim of the Assembly of Iron also demonstrated the ability to summon lightning elementals to fight by his side.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: lightning_elemental ===
+
+-- === ENTRY: lizard ===
+-- generated: dfd400598cc2
+NS.RegisterSpecies("lizard", {
+    kind = "species",
+    title = "Lizard",
+    subtitle = "Species",
+    source = "Lizard",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lizard" },
+    facts = {},
+    summary = [=[
+        Lizards are a diverse group of scaly-skinned reptiles characterized by elongated bodies, long tails, and typically four legs. The family encompasses various types, including skinks, iguanas, and newts. Chameleons are lizards with the ability to change color. Other larger lizard species include saurolisks, thunder lizards, and salamanders.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The Ash Lizard gets its name from the way its shed skin looks, with an appearance like burnt cinders.
+
+                In Stranglethorn Vale, if a female lizard does not lay her clutch in a well-camouflaged area, her eggs will likely be devoured by Lashtail Raptors.
+
+                While stationary, the Plains Monitor in Kun-Lai Summit will continuously flick its tail back and forth. From a distance, this mimics the appearance of swaying tallgrass, camouflaging the lizard from aerial predators.
+
+                The coloration of the Spiky Lizard allows it to blend in seamlessly with the desert sands of Silithus.
+
+                The children of Orgrimmar frequently capture Spiny Lizards as pets.
+
+                Although most reptiles enjoy basking in sunlight, Twilight Iguanas love bathing in the glow of Azeroth's twin moons.
+            ]=],
+        },
+    },
+})
+-- === END: lizard ===
+
+-- === ENTRY: lava_worm ===
+-- generated: 4a7c0b2705a6
+NS.RegisterSpecies("lava_worm", {
+    kind = "species",
+    title = "Lava worm",
+    subtitle = "Species",
+    source = "Lava worm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lava worm" },
+    facts = {},
+    summary = [=[
+        Lava worms are gigantic worms from the Firelands. Like the gyreworms of Deepholm, these worms too are considered pests by the natives of the Firelands.
+
+        While they are often seen within lava rivers or pools, they are capable of burrowing through the Firelands rock islands as well, bursting up at any location.
+
+        Lava worms can also be found in Frostfire Ridge on alternate Draenor.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ancient Lava Dweller",
+        },
+        {
+            name = "Kindleworm",
+        },
+        {
+            name = "Lava Burster",
+        },
+        {
+            name = "Lava Dweller",
+        },
+        {
+            name = "Lava Monstrosity",
+        },
+        {
+            name = "Lava Parasite",
+        },
+        {
+            name = "Plump Lava Worm",
+        },
+        {
+            name = "Subterranean Magma Worm",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: lava_worm ===

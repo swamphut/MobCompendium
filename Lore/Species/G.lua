@@ -614,3 +614,1310 @@ NS.RegisterSpecies("ground_squirrel", {
     },
 })
 -- === END: ground_squirrel ===
+
+-- === ENTRY: gyreworm ===
+-- generated: f32f569c9efa
+NS.RegisterSpecies("gyreworm", {
+    kind = "species",
+    title = "Gyreworm",
+    subtitle = "Species",
+    source = "Gyreworm",
+    aliases = { "kyparite_worm" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gyreworm" },
+    facts = {},
+    summary = [=[
+        Gyreworms are earth elementals in the shape of a tunneling worm and are native to Deepholm. Their purpose appears to simply be eating away rock and minerals. Earth elementals serving under Therazane the Stonemother consider these worms as vermin. The earth elementals also fear them and consider them dangerous. They have ground the Scoured Reach into sand.
+
+        They have also appeared in Kezan literally eating away at the Kajaro Trading Company's profits, Kaja'mite.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Enormous Gyreworm",
+        },
+        {
+            name = "Ruby Gemstone Cluster",
+        },
+        {
+            name = "Gorged Gyreworm",
+        },
+        {
+            name = "Gyreworm",
+        },
+        {
+            name = "Ravenous Tunneler",
+        },
+        {
+            name = "Tunneling Worm",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Kyparite",
+            text = [=[
+                A new creature know as Kyparite worms appear in the Dread Wastes of Pandaria using the gyreworm model. It's unknown if these creatures are one and the same with just another name or if they are just mutations made of amber known as Kyparite.
+
+                Known
+                - Amber Parasite
+                - Kypa'rak
+                - Kyparite
+                - Kypari Crawler
+                - Norvakess
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Gyreworms are tamable by hunters as part of the shale beast family.]=],
+        },
+    },
+})
+-- === END: gyreworm ===
+
+-- === ENTRY: grouper ===
+-- generated: 49c50f3854b3
+NS.RegisterSpecies("grouper", {
+    kind = "species",
+    title = "Grouper",
+    subtitle = "Species",
+    source = "Grouper",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "grouper" },
+    facts = {},
+    summary = [=[
+        A grouper is a medium-sized species of fish. Originally they were only found through fishing, but mobs were added during the Cataclysm expansion. The highest concentration of groupers can be found in Vashj'ir, but they have a presence throughout the world.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bloodtail Groupers can be found",
+            location = "The Blackfathom Deeps",
+            zones = { "Blackfathom Deeps" },
+        },
+        {
+            name = "Bloodthirsty Razorfins can be found",
+            location = "The south of alternate Shadowmoon Valley",
+            zones = { "alternate Shadowmoon Valley" },
+            requireName = true,
+        },
+        {
+            name = "Coldwater Goldscales",
+            location = "The waters below Thunder Totem and at the Sylvan Falls in Highmountain",
+            zones = { "Thunder Totem", "Sylvan Falls", "Highmountain" },
+        },
+        {
+            name = "Dangerfishs and Fiendishfishs",
+            location = "Darkshore. They are possibly the same species as the edible Darkshore Grouper",
+            zones = { "Darkshore", "Darkshore Grouper" },
+        },
+        {
+            name = "Deepwater Gars and Riverbend Gars",
+            location = "Azj-Kahet",
+            zones = { "Azj-Kahet" },
+        },
+        {
+            name = "Dreadmaw Groupers",
+            location = "The south-east of the Dread Wastes",
+            zones = { "Dread Wastes" },
+        },
+        {
+            name = "Golden Stonefishes",
+            location = "Thunder Ridge, after it was flooded during the Cataclysm",
+            zones = { "Thunder Ridge", "Cataclysm" },
+        },
+        {
+            name = "Glittergill Groupers and Luxscale Groupers",
+            location = "Kelp'thar Forest",
+            zones = { "Kelp'thar Forest" },
+        },
+        {
+            name = "Gracila Groupers and Stygoxenic Salmons",
+            location = "Hallowfall",
+            zones = { "Hallowfall" },
+        },
+        {
+            name = "Landlocked Groupers",
+            location = "The Infectis Scar, in the Eastern Plaguelands",
+            zones = { "Infectis Scar", "Plaguelands" },
+        },
+        {
+            name = "Mirefin Gars can be found",
+            location = "The west coast of Spires of Arak",
+            zones = { "Spires of Arak" },
+            requireName = true,
+        },
+        {
+            name = "Nibblefin Groupers can be found",
+            location = "The northern section of the Gilded Fan in the Valley of the Four Winds",
+            zones = { "Gilded Fan", "Valley of the Four Winds" },
+        },
+        {
+            name = "Shadowmoon Darters can be found",
+            location = "The north of alternate Shadowmoon Valley",
+            zones = { "alternate Shadowmoon Valley" },
+            requireName = true,
+        },
+        {
+            name = "Shallow Groupers",
+            location = "The south-west of Krasarang Wilds",
+            zones = { "Krasarang Wilds" },
+        },
+        {
+            name = "Snapjaw Groupers are brown groupers found",
+            location = "The Shimmering Expanse",
+            zones = { "Shimmering Expanse" },
+        },
+        {
+            name = "Tiny Bluefins are living",
+            location = "a pool in Spires of Arak center",
+            zones = { "Spires of Arak" },
+            requireName = true,
+        },
+        {
+            name = "Zangar frenzies are living",
+            location = "The alternate Zangar Sea",
+            zones = { "alternate Zangar Sea" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As items",
+            text = [=[
+                - Darkshore Groupers can be fished for in Darkshore. It is possible they are Dangerfish.
+                - Rockfin Groupers are a species of coastal fish that can be fished for in all areas of Northrend.
+            ]=],
+        },
+    },
+})
+-- === END: grouper ===
+
+-- === ENTRY: giant_remora ===
+-- generated: 811e18a54a33
+NS.RegisterSpecies("giant_remora", {
+    kind = "species",
+    title = "Giant remora",
+    subtitle = "Species",
+    source = "Giant remora",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "giant remora" },
+    facts = {},
+    summary = [=[
+        Giant remoras are a shark version of the common remora and live in waters of Azeroth. They were first added as part of the Cataclysm expansion. Almost all species of Giant Remora swim close to the bottom of their respective waters. Giant Remoras are most common in Vashj'ir, though they appear in other regions as well.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Barbfin Skimmers",
+            location = "The bottom of Silver Tide Trench in the Shimmering Expanse of Vashj'ir",
+            zones = { "Silver Tide Trench", "Shimmering Expanse", "Vashj'ir" },
+            requireName = true,
+        },
+        {
+            name = "Deep Remoras",
+            location = "The Scalding Chasm in the Abyssal Depths of Vashj'ir",
+            zones = { "Scalding Chasm", "Abyssal Depths", "Vashj'ir" },
+            requireName = true,
+        },
+        {
+            name = "Dread Remoras",
+            location = "The west of Dread Wastes",
+            zones = { "Dread Wastes" },
+        },
+        {
+            name = "Isle Remora Sharks",
+            location = "The waters around the Broken Isles.",
+            zones = { "Broken Isles" },
+        },
+        {
+            name = "Muckdwellers",
+            location = "west of Lake Everstill in Redridge Mountains. They have bladders that produce chloroform",
+            zones = { "Lake Everstill", "Redridge Mountains" },
+        },
+        {
+            name = "Remora Scroungers",
+            location = "Thousand Needles",
+            zones = { "Thousand Needles" },
+        },
+        {
+            name = "Scourgut Remoras",
+            location = "Seabrush in the Abyssal Depths of Vashj'ir",
+            zones = { "Seabrush", "Abyssal Depths", "Vashj'ir" },
+            requireName = true,
+        },
+        {
+            name = "Slickback Remoras",
+            location = "Beth'mora Ridge in the Shimmering Expanse of Vashj'ir",
+            zones = { "Beth'mora Ridge", "Shimmering Expanse", "Vashj'ir" },
+            requireName = true,
+        },
+        {
+            name = "Spindlegrin Remora",
+        },
+        {
+            name = "Spindlegrin Hatchling",
+        },
+        {
+            name = "Elder Spindlegrin",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: giant_remora ===
+
+-- === ENTRY: gazelle ===
+-- generated: 4e482747b206
+NS.RegisterSpecies("gazelle", {
+    kind = "species",
+    title = "Gazelle",
+    subtitle = "Species",
+    source = "Gazelle",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gazelle" },
+    facts = {},
+    summary = [=[
+        Gazelles are swift-horned ungulates who travel in herds. They are mostly found in the Barrens, Desolace, Mulgore, Vale of Eternal Blossoms, Uldum, and Vol'dun. Like deer, they are fearful and escape when danger comes. Young gazelles quickly learn to flee when they hear the war cries of tauren hunters in Mulgore. They don't hear the good hunters, unfortunately. Some gazelles can become poisoned by corrupted waters and require the aid of a healing salve to restore them to normal.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Gazelles are tameable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: gazelle ===
+
+-- === ENTRY: goat ===
+-- generated: 2e273b719d2e
+NS.RegisterSpecies("goat", {
+    kind = "species",
+    title = "Goat",
+    subtitle = "Species",
+    source = "Goat",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "goat" },
+    facts = {},
+    summary = [=[
+        Goats are small livestock, mainly found in Pandaria, Alterac Valley, the Broken Isles, Kul Tiras, and the Azure Span.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Goats are often found perched high atop impossibly high and remote stone outcroppings. There are few creatures as sure of foot. It takes unflagging patience and a gentle touch to train obstinate mountain goats for riding.
+
+                Although not as wise as the local frost wolves, the goats of Alterac willingly surrendered wool, milk, and sometimes even their life in return for the Frostwolf clan's protection.
+
+                Sour Goat Cheese is sold by food vendors in Northrend. Their fur can be used to make clothes, such as cloaks.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Goats are tameable by hunters as part of the Gruffhorn pet family.]=],
+        },
+    },
+})
+-- === END: goat ===
+
+-- === ENTRY: gnoll ===
+-- generated: 984121acc75d
+NS.RegisterSpecies("gnoll", {
+    kind = "species",
+    title = "Gnoll",
+    subtitle = "Species",
+    source = "Gnoll",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gnoll" },
+    facts = {
+        { "Leader", "See below" },
+        { "Organization", "Clans, Packs, Tribes" },
+        { "Faction", "Gnoll groups, Independent, Blackrock clan, Defias Brotherhood, Scourge, Southsea Freebooters, Venture Company" },
+    },
+    summary = [=[
+        Gnolls are a warlike race of vicious but simple-minded hyena-like humanoids who dwell mainly in the Eastern Kingdoms, Kalimdor, and the Dragon Isles. They are spread into various packs, tribes, and clans. Brutish and belligerent, gnolls value strength above all else.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Blackpaw",
+            leader = "Unknown",
+            location = "Underlight Mines, Ghostlands",
+            zones = { "Underlight Mines", "Ghostlands" },
+        },
+        {
+            name = "Drysnout",
+            leader = "Unknown",
+            location = "Badlands",
+            zones = { "Badlands" },
+        },
+        {
+            name = "Mosshide",
+            leader = "Sagepaw",
+            location = "Mosshide Fen, Wetlands",
+            zones = { "Mosshide Fen", "Wetlands" },
+        },
+        {
+            name = "Mudsnout",
+            leader = "Ro'Bark",
+            location = "Nethander Stead, Hillsbrad Foothills",
+            zones = { "Nethander Stead", "Hillsbrad Foothills" },
+        },
+        {
+            name = "Redridge",
+            leader = "Yowler",
+            location = "Redridge Canyons, Redridge Mountains",
+            zones = { "Redridge Canyons", "Redridge Mountains" },
+            requireName = true,
+        },
+        {
+            name = "Redpine",
+            leader = "Unknown",
+            location = "Redpine Dell, Western Plaguelands",
+            zones = { "Redpine Dell", "Plaguelands" },
+        },
+        {
+            name = "Riverpaw",
+            leader = "Hogger",
+            location = "Hogger Hill, Elwynn Forest\n Dust Plains, Westfall",
+            zones = { "Hogger Hill", "Elwynn Forest", "Dust Plains", "Westfall" },
+        },
+        {
+            name = "Rot Hide",
+            leader = "Thule Ravenclaw",
+            location = "Garren's Haunt, Tirisfal Glades",
+            zones = { "Garren's Haunt", "Tirisfal Glades" },
+        },
+        {
+            name = "Shadowhide",
+            leader = "General Fangore",
+            location = "Redridge Mountains",
+            zones = { "Redridge Mountains" },
+            requireName = true,
+        },
+        {
+            name = "Wildpaw",
+            leader = "Grimtooth",
+            location = "Wildpaw Cavern, Alterac Valley",
+            zones = { "Wildpaw Cavern", "Alterac Valley" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Physiology",
+            text = [=[
+                Gnolls are hyena-like humanoids. They possess short snouts, sharp spiky teeth, and pointed ears. Naturally heavily muscled, they have powerful hind legs capable of explosive leaps. While capable of walking upright, they frequently drop to all fours to increase speed or to track scents, especially in dense terrain. Gnoll males and females alike are somewhat shorter than the human average. Some of the larger gnolls, such as Jaggal of the Woodpaw, can reach near 6 feet in height.
+
+                Gnolls have a signature cackling laugh, a rising hyena-like call that ends in heavy panting. They pant heavily when excited, similar to a dog. They also produce growls, rumbles, low whines, and bark-like sounds used to communicate various emotions such as fear, excitement, and aggression.
+
+                They exhibit a sharp sense of smell, frequently employing it to detect danger, locate prey, or follow the tracks of allies and enemies.
+
+                Gnolls are not very bright by the standards of civilized races. However, there is animal cunning among them, and some are more perceptive than expected. They have been described as being as resilient as they are brutish and stupid. They can endure heavy blows and remain capable of fighting.
+
+                Gnolls can have heterochromia, such as Hackle, a gnoll with a light-blue eye and a dark-brown eye.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Brutish and belligerent, gnolls value strength above all else. They are organized into packs, tribes, or clans, the terms being interchangeable. Gnoll pups grow into warriors. Warriors grow into alphas: the biggest, strongest, and most ruthless members that claw their way to dominance. And above them all stand the ones who rule: a matriarch when one exists, and the brute, the war leader and champion, who enforces the clan's will with teeth and club. Leadership changes are often violent, and disputes can erupt if the brute or matriarch is seen as weak.
+
+                Gnolls who fail to provide for or defend the clan are called "runts"; such individuals may be exiled or killed if they cannot prove themselves. If an exiled runt tries to return, they will be killed and eaten by the tribe. It is also a common tradition that when a gnoll dies, the members of their clan devour the body.
+
+                They wear ragged wool or leather clothing and crude iron armor pieces. Some individuals wear ear piercings, feathers, or metal rings. Others decorate themselves with trophies taken from kills or battles. The Woodpaw gnoll Sivet, for example, wore a necklace of severed fingers and ears.
+
+                Gnolls love to let others do the hard work for them.
+            ]=],
+        },
+        {
+            title = "Food",
+            text = [=[
+                Gnolls are omnivorous hunters. Their common prey includes horses, boars, deer, bears, and squirrels, depending on habitat and scarcity. They also readily eat yeti meat, which they consider similar to bear meat, but refuse to eat ogre flesh, describing it as "rancid." Hard-boiled chicken eggs pickled in brine are considered delicacies.
+
+                The Grimtail gnolls produce smoked and dried foods—most notably their boar jerky and preserved rockscale cod, which are apparently quite popular with the quilboar, tauren, and centaur alike. The Woodpaw also make boar jerky and ale. Furthermore, gnoll cooks are capable of more elaborate dishes as well, such as Karrion's Dragonbreath Chili.
+            ]=],
+        },
+        {
+            title = "Relations",
+            text = [=[
+                Some gnoll groups, such as the Riverpaw pack and Mosshide tribe, have been known to enslave kobolds.
+
+                Abandoned gnoll pups in the Azure Span sometimes roll into tuskarr settlements. The tuskarr are wary but tolerant, so long as the pups are kept fed. Eventually, the pups leave, either to find their own kind or hunt alone.
+
+                Though most clans are not open to trading, those who are require a show of strength and respect before trading can begin, often through combat with a chosen representative or the clan leader. These fights can lead to friendly relations afterward, where gnolls and outsiders may feast and laugh together. Some gnolls maintain long-term diplomatic relationships when profitable.
+
+                Gnolls are susceptible to being controlled through magic. There are at least a few known cases. A Kirin Tor mage once gained the favor of a gnoll clan leader in Redridge by performing a simple spell. For a day, the gnoll was very friendly to the sorcerer, until he forgot the trick and sent hunters after him. The warlock Morganth made the gnolls of the Shadowhide clan his servants. The Grand Magus Doane also enslaved them after him.
+
+                Gnolls have been known to join organizations such as the Southsea Freebooters and the Venture Company.
+            ]=],
+        },
+        {
+            title = "Warfare",
+            text = [=[
+                Although fierce and formidable in battle, gnolls are not the most intelligent of races. They may fight each other over absurd matters such as "whose shadow is larger." It has often been stated that the gnolls would be quite a fearsome race if they ever stopped tearing each other to pieces long enough to organize themselves into an army. Gnolls have been employed as mercenaries, but their ferocity and limited discipline require constant oversight.
+
+                Gnolls often favor surprise ambushes, coordinated howling charges, and scent-based tracking to flank or run down enemies.
+
+                Typically armed with clubs, spears, axes, and bolos, often decorated with iron spikes and barbs. Gnolls usually lack functional ironworks, so they highly value scrap iron, broken blades, and nails to forge into weapon barbs.
+
+                During the Third War, many gnolls encountered in Lordaeron were armed with crossbows. This remains true among gnolls of the Azure Span and the Woodpaw clan.
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                When they can be bothered to pay attention long enough, gnolls tend to focus on elemental shamanism. Decatriarch Wratheye of the Brackenhide clan discovered decay magic, a dark form of shamanism, which she then spread to the rest of her clan and nearby gnoll groups.
+
+                The Redpine tribe was learning necromancy through items supplied by Magus Bisp.
+
+                Gnolls consider portraits as a form of magic; portraits they like are considered "good magic," while an unfinished piece is considered "bad magic" and a bad omen.
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                Gnolls are creeps that can be encountered in the Lordaeron Summer, Fall, and Winter tilesets. Notably, a gnoll named Snarlmane the Bloodgorger appears in Misconceptions leading a large group that included a Gnoll Warlord among its ranks. While another similarly named gnoll, Snarlmane, appears in The Dark Lady. A Gnoll Gold Miser appears in The Fires Down Below.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: BDP, Maruuk Centaur, Ohn'ahran Plains, Dragon Isles, ohuna, The Gnoll Wars
+            -- zones = { "" },
+            text = [=[
+                Circa 10,000 BDP, when the Maruuk Centaur arrived in the Ohn'ahran Plains on the Dragon Isles, they discovered they were not alone; gnolls were already lurking in the shadows and setting their snares. The centaur' ohuna, soaring overhead, watched their migration. The gnolls fought with fury and hatred, acting as if they had nothing to lose. The centaur lost many, but they lost more. Eventually, the Maruuk pushed the gnolls from the plains.
+
+                Around 2,700 BDP, gnolls were among the threats that early human settlers faced in Tirisfal Glades.
+
+                During the Gurubashi civil war, around 1,500 BDP, gnoll packs near the Gurubashi trolls in Stranglethorn Vale were attacked and captured by the Hakkari to use in ritual sacrifices in the name of their god.
+            ]=],
+        },
+        {
+            title = "The Gnoll War",
+            -- Mentioned: First War, Redridge pack, Garfang, Stormwind City, farm, Westfall
+            -- zones = { "" },
+            text = [=[
+                75 years prior to the First War, the Redridge pack was led by Garfang. Garfang had spent years conquering the other gnoll packs in the surrounding regions until he had an entire army of vicious raiders at his command. The gnolls began launching vicious attacks on Stormwind City itself, but only as a distraction—while the city soldiers were busy holding off the gnoll attacks, farmsteads in Westfall would burn. The numbers of raiders attacking the capital were so great that the kingdom could not afford to send troops to protect the outer agricultural areas, and these events would come to be referred to as the Gnoll War.
+
+                In order to stop the Redridge packlord, King Barathen Wrynn and a small party of elite knights rode east to the Redridge Mountains, where Garfang's camp was located. The camp had been left exposed and undefended; the packlord had sent nearly all of his raiders to attack the capital but had not accompanied them himself; like other gnolls, Garfang preferred to let others do his hard work for him. The battle between the king's knights and Garfang and his personal guards lasted for a full day and night until King Barathen himself sank his blade into the packlord's neck. With Garfang's death, the gnolls fell to infighting. Though several new self-proclaimed packlords arose, none had Garfang's cunning, and before long the gnolls had decimated their own numbers, allowing King Barathen to further decimate what remained of the gnoll packs. Though pockets of gnolls would remain in the distant corners of the kingdom, they would never again rise to become a major threat to Stormwind.
+            ]=],
+        },
+        {
+            title = "The Third War",
+            -- Mentioned: Third War, Arathi Highlands, Chasing Visions (WC3 demo), Lordaeron, Departures (WC3 demo), Darkspear Islands
+            -- zones = { "" },
+            text = [=[
+                Around the time of the Third War in 20 ADP, bands of gnolls were encountered in battlefields in various parts of Lordaeron: the Arathi Highlands, near the Lordaeron coast, on the Darkspear Islands, near a Blackrock orc village in southern Strahnbrad, in the outskirts of Andorhal, in the forested borderlands of Quel'Thalas, in the outskirts of the elves' capital of Silvermoon, in the outskirts of Dalaran, along the banks of the River Arevass in Silverpine Forest and more.
+
+                Notably, while on his mission to stop the spreading of the Plague of Undeath, Prince Arthas Menethil of Lordaeron defeated a pack of gnolls close to Strahnbrad. The half-starved gnolls had pillaged a farmhouse, stealing livestock and kidnapping a young boy, who was rescued by the prince.
+
+                After the Third War, Prince Kael'thas and his blood elf troops encountered a large number of gnolls, including a number of gnoll overseers and a gnoll warlord, led by Snarlmane the Bloodgorger, in the arcane observatory on the northwestern shore of Lordamere Lake, which the elves had been sent to repair on orders from Grand Marshal Garithos so the Alliance could spy on the Scourge forces in the east.
+
+                During the Plaguelands civil war, Sylvanas Windrunner used one of her banshees to possess the leader of a gnoll group in the Plaguelands, also called Snarlmane, to make him aid her against the Dreadlord Insurgents.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Riverpaw pack, Third War, Hogger, village, Elwynn Forest, kobold clan
+            -- zones = { "" },
+            text = [=[
+                In the years after the Third War, the Riverpaw pack, led by Hogger, became an ominous threat to Stormwind, raiding farms and human villages throughout Elwynn Forest. Many speculated that the gnolls had conspired with another force, which was equipping them with weapons, tactical leadership, and magic. The pack enslaved a kobold clan from the Redridge Mountains, making them take over and mine gold in the various mines in Elwynn Forest and Westfall. The Riverpaw were also active in great numbers in Westfall, where it was revealed they were working with the Defias Brotherhood.
+
+                In the Redridge Mountains, the Redridge pack was prowling the canyons north of Lakeshire. They were led by Yowler and were snatching the horses of stable master Verner Osgood whenever the animals strayed from the safety of the stables. Furthermore, the pack hijacked the caravan carrying a shipment requested from Stormwind City by Foreman Oslow for the reconstruction of the Everstill Bridge. The Shadowhide clan led by Lieutenant Fangore could also be found in Galardell Valley. They were being controlled by the fallen mage Morganth, who resided atop the Tower of Ilgalar.
+
+                In Tirisfal Glades, the undead Rot Hide gnolls were roaming around Garren's Haunt and exhuming corpses from the Mass Grave. The corpses were being sent to Fenris Isle in Silverpine Forest, where their leader, the necromancer Thule Ravenclaw, planned to use them to bolster the Scourge's undead armies. In Silverpine, other than on the island, the Rot Hide were also found in the Dead Fields.
+
+                In the Wetlands, the Mosshide tribe had lived peacefully for many years, but their population growth eventually broke this balance, leading to them stamping flat the Mosshide Fen's vegetation and clear-cutting wood near the Dwarven gate of Dun Algaz, which prompted Rethiel the Greenwarden to take action against them.
+
+                In the Hillsbrad Foothills, the Mudsnout gnolls had moved into Nethander Stead after it was abandoned. They were known to grow Mudsnout Blossoms, which are toxic to living things but provide a restorative boost to the undead.
+
+                In Alterac Valley, the Wildpaw tribe could be found. They were a nuisance to the Horde forces at Frostwolf Village. They once controlled a large swath of land known as Wildpaw Ridge, but a huge avalanche buried it, killing most of their population.
+
+                On the other side of the Great Sea in Kalimdor, the Palemane gnolls had settled in Mulgore. The gnolls showed disrespect for the tauren's attempts to communicate and were ruthlessly slaying the wildlife of Mulgore without restraint.
+
+                In Feralas, the indigenous Woodpaw clan posed a threat to Camp Mojache, as well as other inhabitants in the region, as they had been spreading and becoming more savage because of the Zukk'ash silithid in the Writhing Deep to the south, who they were also fighting against.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Invasion of Outland, Blackpaw clan, Underlight Mines, Ghostlands, Trouble at the Underlight Mines, :Underlight Ore
+            -- zones = { "" },
+            text = [=[
+                During the Invasion of Outland in 26 ADP, the Blackpaw clan took over the Underlight Mines in the Ghostlands, carrying Underlight Ore which could only be found in those mines.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: war against the Lich King, Savage Hill, Snowblind Hills, Storm Peaks, goblin, K3
+            -- zones = { "" },
+            text = [=[
+                During the war against the Lich King in 27 ADP, the Savage Hill gnolls had become an increasing menace in the Snowblind Hills of the Storm Peaks, creeping closer to the goblin town of K3 and stealing vital parts and supplies.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, In Defense of Westfall, Hot On the Trail: The Riverpaw Clan, Stormwind Stockade, WANTED: "Hogger", Dust Plains
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm in 28 ADP, the Riverpaw pack was still active in Elwynn and Westfall and was once again working with the Defias Brotherhood. Hogger, however, was captured and sent to the Stormwind Stockade. The Riverpaw in Westfall, on the other hand, continued to cause trouble for the humans of the region. There, they had made the Dust Plains their unofficial capital and were led by Jango Spothide. Eventually, Hogger attempted a prison break with his followers.
+
+                In the Redridge Mountains, the town of Lakeshire had been facing a sudden and alarming increase in the Redridge pack's activity. The Blackrock clan had "wised up," joining forces with the gnolls and planning an attack on the town. The gnolls were also receiving Ettin Control Orbs from the Blackrocks, which allowed them to control the Canyon Ettins.
+
+                Meanwhile, the Shadowhide clan had fallen under the control of a new master, Grand Magus Doane. Doane was, in fact, the black dragon Darkblaze in disguise, who turned out to be the one behind the Blackrock invasion of Redridge.
+
+                The Rot Hide gnolls had been mostly routed from Silverpine Forest, though they could still be found in the Tirisfal Glades.
+
+                Also during this period, parts of the Mosshide tribe moved to Loch Modan, where they took control of the Tunnel Rat kobolds, who in turn made the Stonesplinter troggs work for them using magic. They also brought the Bluegill murlocs along, with whom they planned to form an alliance and take over the Loch from the dwarves. Back in the Wetlands, the Mosshide gnolls there were being hunted and captured by the Dark Iron clan and made to do their bidding. They stole a shipment of Ironforge Ingots that were part of the Royal Treasury.
+
+                In the Western Plaguelands, the Redpine tribe had recently moved back into the region. They had lived in the area years ago but left when the Plague of Undeath arrived. The gnolls began causing some trouble to the Argent Crusade lumberjacks based out of the Northridge Lumber Camp and appeared to be preparing for an attack. Another group of Redpine, near Taelan's Tower, had started practicing necromancy with the help of supplies given to them by Magus Bisp.
+
+                The Palemane were still active and causing trouble in Mulgore. And so were the Woodpaw in Feralas, both to the people in Camp Mojache and also to the Sentinels, which caused them to enter their lands and build a covert camp there.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: invasion of Pandaria, Zandalari Invaders, Zouchin Province, Kun-Lai Summit, Blackmane Mercenaries, Checking In
+            -- zones = { "" },
+            text = [=[
+                During the invasion of Pandaria in 30 ADP, when the Zandalari Invaders attacked the Zouchin Province in Kun-Lai Summit, they brought the Blackmane Mercenaries along. The gnolls led by Captain Ripflesh plundered the fishing village in Zouchin Strand and killed most of the pandaren living there.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Battle for Lordaeron, Fourth War, Westfall Brigade, World of Warcraft: Exploring Azeroth: The Eastern Kingdoms, Kalimdor, Palemane
+            -- zones = { "" },
+            text = [=[
+                After the Battle for Lordaeron in 33 ADP, the Rot Hide disappeared from Garren's Haunt and the Mass Graves.
+
+                Following the Fourth War in 34 ADP, the Riverpaw were still causing trouble for the Westfall Brigade, who were keeping them at bay but could not get them to go away.
+
+                In Kalimdor, the Palemane gnolls in Mulgore were reported to be still an active threat to the tauren. Meanwhile, the Woodpaw gnolls were still locked in a tug-of-war between them, the yetis, the silithid, and the Horde forces in Feralas. The constant Woodpaw raids, especially on Camp Mojache and Camp Ataya, had pushed the Horde in Feralas to the brink.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Brackenhide, decay, magic, war against the Primalists, Dragon Isles, Brackenhide clan
+            -- zones = { "" },
+            text = [=[
+                During the war against the Primalists in 40 ADP, after the rediscovery of the Dragon Isles, the Brackenhide clan became a force to be reckoned with in the Azure Span. Led by Decatriarch Wratheye, they harnessed the power of decay, threatening the local tuskarr, with whom they had fought for generations, and the entire region. They were gathering and spreading the rot from their home in Brackenhide Hollow as well as Brackenhide Outskirts and Brackenhide Brambles. Meanwhile, their attacks on the tuskarr had become more frequent and vicious.
+
+                In the Brackenhide Waterhole, the Gnawbone, Duskpaw, and Stormfang gnolls had gathered under the Brackenhide banner. Posing another great threat to the Span. While in Creektooth Den, a gnoll calling themselves Mon-Ark sought to take charge of the Brackenhide gnolls there and lead them away from the decay and back to the old ways.
+
+                The Brackenhide also spread their decay magic to the Shadepaw pack in the Big Tree Hills, which turned the tribe from a nuisance to the tuskarr into a serious danger.
+
+                Further to the east, the Darktooth tribe in Darktooth Pond and the Snowhide tribe in the Upper Frostlands had not been touched by the decay yet, but they were still a danger. The Darktooth were ambushing tuskarr caravans and taking prisoners while the Snowhide were attacking the tuskarr in Grimtusk's Hideaway.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Arathi Highlands, ogre, kobold, Alliance, Horde, Hammerfall
+            -- zones = { "" },
+            text = [=[
+                Gnolls in the Arathi Highlands assisted ogres and kobolds in their attack on the Alliance and Horde settlements. They raided Hammerfall, claimed High Perch, and assaulted the gates of Stromgarde Keep. Many of them were defeated by Thrall, Jaina Proudmoore, and adventurers.
+            ]=],
+        },
+    },
+})
+-- === END: gnoll ===
+
+-- === ENTRY: gorilla ===
+-- generated: bbaef2410454
+NS.RegisterSpecies("gorilla", {
+    kind = "species",
+    title = "Gorilla",
+    subtitle = "Species",
+    source = "Gorilla",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gorilla" },
+    facts = {},
+    summary = [=[
+        Gorillas (or apes) are primates found mainly in Stranglethorn Vale, Feralas, Un'Goro Crater, Sholazar Basin, the Jade Forest, and Zandalar.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Da'kani",
+            location = "Gorilla Gorge in Zuldazar, led by King Da'ka and later Grond",
+            zones = { "Gorilla Gorge", "Zuldazar", "King Da'ka", "Grond" },
+        },
+        {
+            name = "Groddocs",
+            location = "Feralas, led by the Groddoc Matriarch",
+            zones = { "Feralas", "Groddoc Matriarch" },
+        },
+        {
+            name = "Hardknuckles",
+            location = "Hardknuckle Clearing in Sholazar Basin, led by the Hardknuckle Matriarch",
+            zones = { "Hardknuckle Clearing", "Sholazar Basin", "Hardknuckle Matriarch" },
+        },
+        {
+            name = "Knucklebumps",
+            location = "Island Expeditions, presumably led by Elder Chest-Thump",
+            zones = { "Island Expedition", "Elder Chest-Thump" },
+        },
+        {
+            name = "Mistvales",
+            location = "Mistvale Valley in the Cape of Stranglethorn, led by Mokk the Savage",
+            zones = { "Mistvale Valley", "Cape of Stranglethorn", "Mokk the Savage" },
+        },
+        {
+            name = "Ridgebacks",
+            location = "Antul'Mita Plateau in Nazmir, led by the Ridgeback Alpha",
+            zones = { "Antul'Mita Plateau", "Nazmir", "Ridgeback Alpha" },
+        },
+        {
+            name = "Skymanes",
+            location = "Jaguero Isle, led by King Mukla",
+            zones = { "Jaguero Isle", "King Mukla" },
+        },
+        {
+            name = "Thumpknuckles",
+            location = "Mugamba Overlook in Zuldazar, led by King Bagumba",
+            zones = { "Mugamba Overlook", "King Bagumba" },
+        },
+        {
+            name = "Thunderfists",
+            location = "Thunderwood in the Jade Forest",
+            zones = { "Thunderwood", "Jade Forest" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Young apes quickly learn to hang from branches with their feet, leaving both hands free to fling objects at interlopers. The gorillas at Gorilla Gorge in Zuldazar are highly intelligent due to the presence of kaja'mite.
+
+                Jungle trolls of the Bloodscalp tribe worship a gorilla-like earth spirit named Tsul'Kalu that grants his shamaninstic followers control over earth.
+
+                An enormous gorilla named King Mukla dwells on Jaguero Island in southeast Stranglethorn Vale, holding a tauren named Princess Poobah captive.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Gorillas are tameable by hunters as part of the Gorilla pet family.]=],
+        },
+    },
+})
+-- === END: gorilla ===
+
+-- === ENTRY: gyrocopter ===
+-- generated: 710788d9f26b
+NS.RegisterSpecies("gyrocopter", {
+    kind = "species",
+    title = "Gyrocopter",
+    subtitle = "Species",
+    source = "Gyrocopter",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gyrocopter" },
+    facts = {},
+    summary = [=[A gyrocopter (AKA a gyro or gyrochoppa) is a type of flying machine.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Third War",
+            text = [=[
+                The ingenious dwarven engineers, taking a nod from their inventive gnomish cousins, constructed the ultimate airborne scout vehicle. The gyrocopters are small but versatile flying machines that can cover great distances at speed and evade enemy ground forces. Though the contraptions are somewhat rickety, they are armed with mounted cannons and bombs, and piloted by the daring – if not insane – dwarven pilot corps.
+
+                During the events of The Frozen Throne, dwarves replaced their gyrocopters with upgraded flying machines.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            text = [=[
+                There exists gyrocopters of both gnomish and goblin origins. The dwarves of the Ironforge Brigade wanted to deploy gyrocopters for the opening of the Gates of Ahn'Qiraj.
+
+                They are often carried by Alliance gunships, such as the Skyseeker and the Skyfire. These squadrons can then be deployed independently, as with what happened in the Strongarm Airstrip.
+
+                Naval carriers can also transport full squadrons of gyrocopters and bombers.
+            ]=],
+        },
+        {
+            title = "List of gyrocopters",
+            text = [=[
+                - Milo's Gyro - Dun Morogh
+                - Gyrochoppa - Lost Isles
+                - Military Gyrocopter - Azshara
+                - Friz's Gyrocopter - Azshara
+                - Blitz's Gyrocopter - Azshara
+                - Honor's Stand Gyrocopter - Southern Barrens
+                - Krazzworks Gyrocopter - Twilight Highlands
+                - Strongarm Gyrocopter - Jade Forest
+                - Skyfire Gyrocopter - Jade Forest
+                - Rell's Gyrocopter - Jade Forest
+                - Admiral Rogers' Personal Gyrocopter - Jade Forest
+                - Recovered Gyrocopter - Jade Forest
+                - Skyfire Gyrocopter X2 - Krasarang Wilds
+                - Gyrocopter - Siege of Orgrimmar
+                - Kwiven's Gyrocopter - Spires of Arak
+                - Garrison Gyrocopter - Talador
+                - Carrier Gyrocopter - alternate Shadowmoon Valley, Frostfire Ridge
+                - Gnomeregan Gyrocopter - Stormwind City
+                - The Blades of Vengeance - Stormheim
+                - Alliance Gyrocopter - Stormheim
+            ]=],
+        },
+    },
+})
+-- === END: gyrocopter ===
+
+-- === ENTRY: great_white_shark ===
+-- generated: bafcc5231715
+NS.RegisterSpecies("great_white_shark", {
+    kind = "species",
+    title = "Great white shark",
+    subtitle = "Species",
+    source = "Great white shark",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "great white shark" },
+    facts = {},
+    summary = [=[
+        Great white sharks are one of the biggest and most dangerous predators of the seas of Azeroth. These sharks are easily recognizable by their large conical snout and light-grey dorsal area. They were given a new model in the Cataclysm expansion. Before they were given a new model, Maws, the most notable great white, used one of the two existing shark models.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Great Grey Shark",
+        },
+        {
+            name = "Shrouded Carcharodon",
+        },
+        {
+            name = "Savage Great White",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: great_white_shark ===
+
+-- === ENTRY: geode ===
+-- generated: 8ecfa8d0bc93
+NS.RegisterSpecies("geode", {
+    kind = "species",
+    title = "Geode",
+    subtitle = "Species",
+    source = "Geode",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "geode" },
+    facts = {},
+    summary = [=[
+        Geodes are small crystal-like elemental creatures. Often confused by miners as a rare gem, the geode initially makes its presence known by emitting melodic reverberations. Therazane wore the spunky crimson geodes as jewelry before the azure craze swept through Deepholm.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Crystal Shard",
+        },
+        {
+            name = "Energized Geode",
+        },
+        {
+            name = "Luminous Azerite",
+        },
+        {
+            name = "Lunar Crystal",
+        },
+        {
+            name = "Pulsing Geode",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: geode ===
+
+-- === ENTRY: goblin ===
+-- generated: 79d3b38ddc95
+NS.RegisterSpecies("goblin", {
+    kind = "species",
+    title = "Goblin",
+    subtitle = "Species",
+    source = "Goblin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "goblin" },
+    facts = {
+        { "Leader", "Monte Gazlowe, Marin Noggenfogger, Baron Revilgaz, Grimla Fizzlecrank" },
+        { "Faction", "Independent, Trade Coalition (Cartels), Horde, Argent Crusade, Defias Brotherhood, Kirin Tor, Burning Legion, Old Gods' forces, Armies of Legionfall, Primalists" },
+    },
+    summary = [=[
+        The goblins (collectively known as goblinhood or goblinity) are small green humanoids from the Isle of Kezan. Their love of money, explosives, and technology makes them a very dangerous race, both to their enemies and themselves. A number of trade princes rule over the various goblin cartels and holdings around the world. In turn, each controls rings of trade, mining, deforestation, slave rings, and poaching to mention just a few of the many businesses they handle. Trade Prince Monte Gazlowe is the leader of the Bilgewater Cartel of goblins who are part of the Horde - though most goblins retain their neutrality, preferring to sell their contraptions, knowledge, and services to other races for the right price.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Subspecies",
+    subgroups = {
+        {
+            name = "Hobgoblin",
+            text = [=[
+                Mutated goblins altered by some foul alchemy to become bigger, tougher, and dumber. Often act as guards in goblin settlements
+            ]=],
+        },
+        {
+            name = "Gilgoblin — Aquatic goblins mostly found",
+            location = "Nazjatar, Vashj'ir and a number of coastal areas",
+            zones = { "Nazjatar", "Vashj'ir" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Goblins are slight and wiry, with female goblins on average standing at 4'1" while males tend to be around 3'11", to 4 feet in height. Some goblins do reach a "tallish" height of 4'6". Female goblins are on average taller than males. They have three fingers and one thumb on one hand and four toes on one foot. Their noses grow larger as they age. Goblins' green skin can tan; Grizzek Fizzwrench's pale yellow-green skin turned into a rich forest-emerald due to exposure to the Tanaris sun. They apparently also have green blood. They have sharp teeth and small, pointed nails. Although small, they are extremely strong for their size.
+
+                Goblins that have hair often have it as mohawks, ponytails, or spiky.
+
+                According to the gnome Gaxim Rustfizzle, goblins seem to reproduce like rabbits.
+            ]=],
+        },
+        {
+            title = "Society",
+            text = [=[
+                Goblin society is split into various different groups, with the most powerful of these known as the cartels. Cartels often compete with each other, such as in the Trade Wars. These organizations are normally led by trade princes, but they don't have to be; for example, although the Venture Company is a cartel, its former leader, Mogul Razdunk, was not a trade prince. Since cartels are companies, goblins can and do change from one cartel to another if offered a better deal.
+
+                The Trade Coalition is the name of the goblin merchant empire. Which presumably encompasses all goblin organizations.
+            ]=],
+        },
+        {
+            title = "Organizations",
+            text = [=[
+                Cartels
+
+                Other
+            ]=],
+        },
+        {
+            title = "Relations",
+            text = [=[
+                Goblins tolerate carrying armed passengers in their zeppelins, however, they don't transport cannons or heavy artillery in their zeppelins because that could compromise their neutrality.
+
+                Though it's true that the goblins' primary loyalties lie with those who have the largest coin purses, they also know and respect the value of diplomacy, if anything, it provides them with repeat customers.
+
+                Alliance
+
+                Goblins don't like gnomes much, as they are the two races that are best at engineering. It is hard to say who is the best at engineering, the goblins or gnomes. Despite this, a rare marriage between a goblin and a gnome is known - Grizzek Fizzwrench and Sapphronetta Flivvers.
+
+                There is at least one goblin affiliated with the Alliance and that is SI:7 agent Renzik "The Shiv", Spymaster Mathias Shaw's second in command, who despises what goblins have become under Jastor Gallywix.
+
+                Horde
+                Even before the Cataclysm, there were many goblins still working with the Horde found in Ashenvale, Orgrimmar, Camp Mojache, and Thousand Needles; even then, goblins working for the Horde run the zeppelin system. During the war against the Lich King some goblins joined the Warsong Offensive, some even displaying the Horde symbol on their tabard (Chief Engineer Leveny and Horde Infra-green Engineers) and fighting on the front lines (Injured Warsong Engineers). During the final battle in the Icecrown Citadel, goblin members of the Kor'kron (Kor'kron Rocketeer) were seen participating in the gunship fight.
+
+                Following the Cataclysm, the goblins of the Bilgewater Cartel joined the Horde after an encounter on the Lost Isles.
+
+                Other
+                Other goblins are found in even the darker factions of the world, such as the Burning Blade, black dragonflight, and Dark Horde.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Shrewd, greedy, and ruthless, goblins have a long-standing reputation for being neutral in the rest of the world, despite the Steamwheedle Cartel allying with the Old Horde during the Second War and the Bilgewater Cartel joining the Horde after the Cataclysm. Heroes of goblin society are not bastions of honor or integrity. Instead, goblins tend to admire the ruthless acquisition of profit, by any means necessary. Goblins are gifted engineers and accomplished seafarers, but are best known for their unabashed avarice.
+
+                Goblins have their own currency named macaroons. They refer to money as "moolah". Galleons were a beloved goblin currency until they were lost to time and newer forms of barter. Goblin merchants are usually open to haggling.
+
+                The goblin's capitalistic society is ruthless, but not lawless. Lawyers are known to exist and enforce the comprehensive contracts they make, lest they end up in costly lawsuits. Of course, goblins might try to weasel out of these contracts' rules anyway in order to make more money.
+
+                Goblins seem to be into using drums as musical instruments. They are also rather fond of palm tree prints and other gaudy decorations, as can be seen by their old buildings and even their clothes.
+
+                According to Harleen Chirpsnide, goblins are superstitious about hoping for the best. Because of this, she wishes the adventurer bad luck instead of good, seemingly in hopes that it'll have the opposite effect.
+            ]=],
+        },
+        {
+            title = "Language",
+            text = [=[Goblins speak Goblin, Orcish, and Common.]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                The Old Wizard's Almanac claims that goblins lack the capacity to understand the arcane and tend to be distrustful of magic, preferring to focus on technological ventures instead. However, this is disproven by the existence of many goblin magi across the world, including accomplished wizards like Gazban and the Great Akazamzarak.
+
+                Goblin warlocks pragmatically treat fel energy as a cheap, renewable, and reliable energy source, and they view the accompanying risk of losing one's soul to interdimensional horrors as a case of "risk versus reward".
+
+                Goblin priests use willpower to wield the Light, driven by greed. They administer blessings at a price and often ask for gold donations in the form of tithes. The airborne priests of the Bilgewater Battalion serve a military role, acting as pilots, as battlefield medics who resurrect dead soldiers (for a fee), and performing blessings (and if necessary, exorcisms) on machinery. Blessed flareguns are used to signal members of the priesthood to airdrop in. Mother Goldskimmer runs her own sewer-side chapel in Undermine, where she is attended by an accountant and a altar oaf.
+
+                Goblin shaman follow the motto of "Controlling the Elements for Fun and Profit". They are an extension of their society's single-minded devotion to making profit; to a goblin shaman, elementals are potential customers with whom they can negotiate and enter contracts, as exemplified by the contract between Initiate Goldmine and Magmatooth. They tend to be a bit more forceful in their negotiations than the other shamanic races (especially the tauren) would like, though not as forceful as the taunka.
+
+                Goblins have found ways to imbue their mechanical devices with the energy of elemental spirits. Instead of lugging around large totems, they have keyrings (probably the same rings on which they keep their house and motorbike keys) with small totems they've tinkered to serve as conduits for the elementals they do business with. Some goblin shaman mechanically modify both their totems and their elemental minions. To shaman of other races, these methods can seem unorthodox or outrageously disrespectful to the elements.
+            ]=],
+        },
+        {
+            title = "Funeral rites",
+            text = [=[
+                Status is supreme in goblin society, which is reflected in their funeral practices; the higher the deceased's status, the larger and more extravagant the funeral. Tradition dictates that goblins be buried with their most valuable possessions so they can enjoy them at the Everlasting Party, the goblin afterlife. The reading of the list of assets that belonged to the deceased in life serves as the highlight of the event. All of this is performed in full view of the deceased's family and rivals in order to inspire feelings of jealousy. The only thing more important than being buried with one's possessions is the burial gifts bequeathed to the dead by other goblins, which serve as a reflection of wealth and social standing and consist of everything from coins, pearls, furniture, and clothing to weapons, food, and alcohol. In at least some cases, the goblin can draft a list of burial gifts they demand from the attendees. Wealthy funeralgoers bring their gifts in chests or butler-pushed wheelbarrows that they then empty into the coffin (which can consist of a simple metal container hammered into a funerary shape). After the gifting ends, the attendees dance on top of the coffin to usher the deceased on to the Everlasting Party before lowering it into a hole at a burial site. Prominent goblins serve as pallbearers at the head of the coffin, while goblins contractually obligated to serve as pack mules carry the rear. The burial is followed by partying and feasting; it's common knowledge that a goblin funeral is nothing more than an excuse to throw a party with someone else footing the bill. As was the case with Trade Prince Donais, the goblin can pick out the musicians and refreshments that will be present at their funeral.
+            ]=],
+        },
+        {
+            title = "Folklore",
+            text = [=[
+                - Even the bravest goblins fear the Uninvited Guest, an invisible monster which is attracted to those who excessively flaunt their wealth. The Uninvited consumes thoughts of money and greed, compelling its victims to give away everything they own until they become completely penniless. The only way to protect oneself and one's fortune from the creature is to throw discs called tossaways behind oneself, and every smart goblin carries a few tossaways with them.
+                - Goblins have their own version of the legend of Goldrinn, the wolf Ancient.
+                - A local story from Pyrix, a sluicetown in Undermine, tells of an encounter between the kaja'miner Miz and the monster Rakalaz.
+            ]=],
+        },
+        {
+            title = "Games",
+            text = [=[
+                Goblins took part in the Mirage Raceway with the Goblin Drag Car prior to the flooding of the Thousand Needles in the Cataclysm, after the flooding goblins take part in boat races at the Fizzle and Pozzik's Speedbarge located on the new Shimmering Deep. The goblins of Kezan played their own sport footbomb in Kajaro Field just prior to the Cataclysm.
+            ]=],
+        },
+        {
+            title = "In Warcraft II",
+            text = [=[
+                The maniacal and brilliant Goblin Alchemists are masters of volatile chemicals, explosives, and strange mechanical devices. Having constructed Zeppelins to soar above the battlefield, as well as inventing watertight pilot-shacks for use on the enslaved race of giant Sea Turtles, the Goblins have defied the very laws of nature. They also create the devastating explosives used by their cousins, the Goblin Sappers. The Alchemists take a peculiar delight in these intellectual endeavors that few understand, but all in the Horde respect the havoc that they produce.
+
+                Troll Berserkers, suffering numerous experiments with strange chemicals and potions by the Goblin Alchemists, have had many strange abilities bestowed upon them that make them all but unstoppable in the heat of battle.
+
+                The mischievous Goblin Sappers are known throughout the Horde for their incredible aptitude for destruction. These diabolical Goblins are invariably armed with extremely volatile explosives, which enable them to level enemy structures and weapon emplacements. Although the Sappers are highly unpredictable and insubordinate, they have become necessary to the plans of conquest maintained by the Horde.
+
+                Zeppelins are ingenious inventions that allow small teams of Goblins to soar above the countryside and spy on enemy positions. The Zeppelins are cumbersome, awkward, and maintain no armament. Their airborne capabilities, extensive line of sight, and ability to spot underwater units (as with all flying units), however, make them an integral part of the Horde's spy network.
+
+                The daring Goblins who control the Giant Turtles are dedicated to destroying enemy ships by launching hazardous, steam-driven canisters containing highly volatile liquids that can shred even the strongest of armor.
+
+                Units
+
+                Buildings
+
+                - Goblin Alchemist
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                The Goblins were former allies of the Horde, but their greed has inspired them to strike out on their own. Goblin Merchants sell various magic items to visiting Heroes. The Goblin Laboratory is a house of knowledge where one can purchase Goblin Zeppelins and Goblin Sappers. Goblin Shipyard is a bustling place full of Goblins eager to sell transport ships capable of carrying units over water.
+
+                Goblin Alchemists ride on the backs of their Ogre slaves. Despite undergoing a series of chemical "treatments" to enforce compliance, the Ogre sometimes shows signs of independence and even outright defiance. However, these outbursts are swiftly quelled by the Goblin master, who can be like his concoctions -- harsh and volatile. Though personal differences may at times distract this duo, when it comes to biological warfare and raw, brute strength, the Goblin Alchemist and his Ogre slave are truly at the top of their game!
+
+                Goblins are known for their mechanical expertise and clever, though sometimes peculiar, inventions, and the Tinker is certainly no exception. With his Claw-Pack/Hammer-Tank combo, the Tinker's ingenuity is undeniable. Though his parts may sometimes fail, and the occasional explosion does occur, the spirit and enthusiasm of this Hero are never diminished. There truly is more to the Goblin Tinker than meets the eye!
+
+                Units
+
+                Buildings
+
+                - Goblin Laboratory
+                - Goblin Shipyard
+                - Goblin Merchant
+            ]=],
+        },
+        {
+            title = "Development",
+            text = [=[
+                Warcraft III was originally planned to have six playable races. While the fifth race was planned to be the Burning Legion, "deciding on a sixth race was like a game of roulette, with the development ball stopping on various ideas", one of which were the goblins, who had been first introduced in Warcraft II. Early plans for a fleshed-out goblin race played up their kamikaze mentality with designs such as a catapult that flung units across the map. However, as six and even five races proved too difficult for Blizzard to balance, the amount of playable races was eventually scaled down to four; the goblins and Legion remained in the game, but not as fully playable factions.
+
+                In Warcraft III, the playable races of the Horde were designed to have distinct colors in order to stand out from each other (green orcs, blue trolls, brown tauren). Goblins were 'allowed' to remain green for the game due to their diminutive size compared to the orcs, despite the identical pigmentation.
+
+                Alongside demons and naga, goblins were also initially planned to be a playable race in classic World of Warcraft, which was developed at the same time as Warcraft III. Chris Metzen stated that Blizzard went back and forth on whether or not to make goblins or gnomes the fourth playable Alliance race. The developers all thought it would be very cool to play from the goblins' perspective, but since they were already widespread as neutral NPCs that got along well with both Alliance and Horde, it would be tough to fit them into a two-faction system, and so gnomes became a better fit.
+
+                Johnathan Staats also explained that the goblins proved "too intensive". Blizzard wanted to implement the goblin capital of Undermine, but due to a lack of goblin art assets, doing so would have required "a ton" of work, causing the playable goblins to be cut from classic WoW. He also stated that before they were cut, Blizzard considered the idea of making the goblins a neutral race that was neither Horde nor Alliance.
+
+                Years later, goblins were eventually implemented as a playable race in the Cataclysm expansion. During the development of Cataclysm, there were talks about goblins being available to both factions, with players picking a faction. In the end, the goblins added more to the Horde than they would have added to the Alliance since the Alliance's pint-sized comic relief spot was already ably filled by gnomes. The concept of a neutral race would later be realized in Mists of Pandaria in the form of playable pandaren.
+            ]=],
+        },
+        {
+            title = "Inspirations",
+            text = [=[
+                - Goblins are a combination of some Italian-American, Jewish, and New Yorker stereotypes, as well as being based on European folklore and derivatives in other media. Furthermore, their love and reckless use of technology seem like a parody of the Cyberpunk genre. Often, goblin engineers resemble the Mad scientist stock character.
+                  - Goblins are commonly heard speaking with a Brooklyn or New Jersey-style accent.
+                  - In Cataclysm, male goblin NPCs sometimes say "G.T.L, friend...Gambling, Tinkering, Laundry!" when clicked upon. This is a reference to the show Jersey Shore, where G.T.L stands for "Gym, Tan, Laundry." It is most likely that the goblins' use of the word "laundry" implies the act of laundering money, and not washing clothes.
+                  - In European folklore, a goblin is an evil, neurotic, or mischievous creature, often described as a grotesquely disfigured human of short stature.
+                  - While the real-world association of goblins to money are due to folklore of goblin markets, immortalized in the 19th century poem Goblin Market, there are parallel dynamics of hook-nosed goblins as bankers or merchants due to antisemitic tropes in the 19th and early 20th century.
+                  - Goblins seem to take some inspiration or at least show similarities to the Gremlins, for their destructive nature and looks; and to the Ferengi of Star Trek, for their industrialized society, where a person's worth is equal to the belongings he can gather and hold, though this trait seemed to only develop after Warcraft II.
+                  - Though lacking in similarities, the global reach of goblin folklore that led to their use in Warhammer and Warcraft could be attributed to their featuring in Tolkien's books.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Early history",
+            -- Mentioned: Hearthstone, Keeper, Mimiron, kaja'mite, Ulduar, pygmies
+            -- zones = { "" },
+            text = [=[
+                In ancient times, Keeper Mimiron had discovered kaja'mite and, attempting to determine its properties, he experimented on various races. He found that the ore was extremely potent and that it increased the intellect of his subjects. One of these subjects was a small primitive life race that roamed around the forests near Ulduar. By consuming kaja'mite, they were transformed into a new, highly intelligent race known as the goblins, which share a common ancestor with pygmies.
+
+                During the War of the Ancients, Neltharion created the Dragon Soul (and earlier, its prototype) with the help of goblin artificers led by Meklo. The goblins also fashioned adamantium plates to hold Neltharion's body together when the Demon Soul's power began to overwhelm him, and the enslaved drogbar placed those plates onto his body.
+
+                When the Great Sundering happened thousands of years after the goblins' creation, they were cut from their supply of kaja'mite ore. In just a few short generations, most changes and boosts to their intelligence vanished. The goblins then took refuge on the Isle of Kezan and they had already forgotten the influence kaja'mite once had on their society.
+
+                After the Sundering, the Zandalari trolls that once ruled a large part of Azeroth started exploring numerous islands that dotted the newly formed sea. During one of these trips, they discovered Kezan and the goblin race, who were very primitive but still possessed some intellect. Initially, the two races kept a distance as the Zandalari only came to the island in order to mine kaja'mite. They didn't really know too much about it, but they realized that it was very potent, so they saw it as a sacred component in their rituals and ceremonies. For many centuries the trolls mined and occasionally even paid goblins in trinkets in order to work for them, but this arrangement was soon to change. At some point the trolls, while digging, discovered that Kezan possessed an unimaginable deposit of kaja'mite underground, more than they would ever need. So rather than digging themselves, they enslaved the goblins and forced them to drill in frightful conditions. For thousands of years the goblins, too weak to resist, suffered under the rule of the Zandalari.
+            ]=],
+        },
+        {
+            title = "Liberation and Trade Wars",
+            -- Mentioned: Dark Portal, cartel, World of Warcraft: Cataclysm Game Manual
+            -- zones = { "" },
+            text = [=[
+                Finally, it was kaja'mite that led the goblins to their salvation. Over time, the goblin workers breathed in the dust of the ore that clouded the mines they worked in and eventually it started to awake the goblins' intelligence. Secretly they plotted to start a rebellion, gathering any materials they could find and hiding in order to create a wide range of weapons, traps, and explosives. One hundred years before the opening of the Dark Portal, the troll overseers were caught completely off guard, when goblin masses stormed out from the mines, armed with technology that the Zandalari couldn't even imagine at the time. The trolls' hold over Kezan was shattered completely, their mining operation failed and the surviving Zandalari fled. The goblins were now free and in order to celebrate their liberation they turned on each other, creating chaos as countless allegiances were formed. Soon enough they were split into various different groups, and the most powerful of these groups were known as cartels. As the battles were getting completely out of hand and no one was actually winning, the cartels brokered a truce. However, the conflict would never really cease as the goblins would now turn to trade, battling in the economic arena. For the years to come the cartels were rivals, constantly outshining and outsmarting each other as they continued in their quest for wealth and power.
+
+                With their newfound intellect, goblins became renowned for producing a number of ingenious inventions. Eventually, kaja'mite supplies ran low and as the goblins' heightened intelligence vanished, their inventions became increasingly unreliable. As a result, the goblins turned to mercantilism as a source of income and transformed Kezan into a profitable trading hub.
+            ]=],
+        },
+        {
+            title = "Great Wars",
+            -- Mentioned: First War, :File:Chronicle2 Eastern Kingdoms Before the First War.jpg, Steamwheedle Cartel, Stranglethorn Vale, Blackwater Cove, Stormwind
+            -- zones = { "" },
+            text = [=[
+                By the time of the First War, the goblins of the Steamwheedle Cartel had taken over a Stranglethorn Vale settlement named Blackwater Cove that had been abandoned by Stormwind after it was overrun by trolls. Upon claiming the town as their own, the goblins renamed it Booty Bay.
+
+                During the war, the goblins witnessed the Old Horde's arrival and the conquest of Stormwind. With more conflicts on the horizon, they were determined to profit from it. Trade Prince Steamwheedle allied his Steamwheedle Cartel with Orgrim Doomhammer's Horde and offered aid in form of new technologies, maps, and other useful information to the orcs for the right price. Orgrim treated his new allies as equals, and paid them gold from Stormwind's coffers. The Warchief also hired them to oversee the construction of the Horde's fleet. However, following the war and the Horde's defeat, the Steamwheedle Cartel and other goblins realized that it was much better to remain neutral due to thriving trades. Still, this made diplomacy difficult, as most of the nations of the Alliance were now wary of their loyalty, with ambassador Wiklish not being seriously considered at the court of Lordaeron.
+
+                Approximately four years after the Second War, the goblin city of Gadgetzan had already been built in Tanaris on Kalimdor, as it was visited by Greydon Thorne. By the time of the Battle of Grim Batol, Deathwing also still had goblin servitors, just as he did during the War of the Ancients. The three known ones were Kryll, Nullyn, and Voyd.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Third War, Alliance, Horde, adventurer, Eastern Kingdoms, Kalimdor
+            -- zones = { "" },
+            text = [=[
+                Four years after the Third War, a new world order had formed in Azeroth, with the Alliance and Horde emerging as its two dominant powers. Despite this, many lands remained plagued by old dangers and new threats alike. In response, members of both factions rose to the challenge, setting out into the world as adventurers. During this period in the Eastern Kingdoms and Kalimdor there was no shortage of goblin activity, especially among members of the Steamwheedle Cartel and the Venture Company.
+            ]=],
+        },
+        {
+            title = "Eastern Kingdoms",
+            -- Mentioned: Deadmines, Westfall, Defias Brotherhood, Defias Juggernaut, Stormwind City, Sneed
+            -- zones = { "" },
+            text = [=[
+                In the Deadmines in Westfall, several goblins were working for the Defias Brotherhood. They had been hired to construct the Defias Juggernaut, a ship the Brotherhood intended to use to attack Stormwind City. Notable among these goblins were Sneed, the lumbermaster; Gilnid, the head smelter; and Captain Greenskin, who was slated to command the vessel upon its completion. Additionally, another goblin known as the Dockmaster had taken over operations at Jerod's Landing in Elwynn Forest after it fell under Defias control.
+
+                In Gnomeregan, Kernobee sent word to Nogg from Nogg's Machine Shop in Orgrimmar that the leper gnomes had constructed a super rig superior to all their shredder models combined. Sovik, Scooty, and Sprok assisted Horde adventurers, tasked by Nogg with finding more about the super rig, in transporting themselves to the former gnomish capital. The adventurers then rescued Kernobee, who revealed that the super rig had been developed with the assistance of the Dark Iron dwarves.
+
+                In Stranglethorn Vale during this time, the Blackwater Raiders in Booty Bay faced numerous challenges. Krazek, Baron Revilgaz's secretary, assigned adventurers tasks such as delivering supplies to Rebel Camp to aid efforts against Colonel Kurzen, and investigating Nesingwary's Expedition. Meanwhile, Mogul Kebok, overseer of operations on Azeroth (the continent), dealt with issues involving the Bloodscalp tribe, the Skullsplitter tribe, and the Venture Company at Lake Nazferiti and Crystalvein Mine, where they were deforesting the jungle and mining singing crystals.
+
+                On the haunted isle northwest of Stranglethorn, the goblin ghost mage Gazban possessed the legendary Stone of the Tides. With assistance from Archmage Ansirem Runeweaver and Catelyn the Blade, adventurers retrieved the artifact for Revilgaz.
+
+                The Blackwater Raiders also foiled an attack by the Bloodsail Buccaneers. First Mate Crazz and Fleet Master Seahorn enlisted adventurers to uncover the Buccaneers' plans, raid their command post, and eliminate their leaders. Conversely, some adventurers allied with the Buccaneers and attempted to assassinate Seahorn and Revilgaz.
+
+                Other goblin residents of Booty Bay had their own endeavors. Caravaneer Ruzzgot aided Velinde Starsong's journey to Duskwood, Drizzlik tasked adventurers with gathering crocolisk skins for a special order from the head of the Tinker Union, and Sprogger helped locate Negolash to recover Captain Hecklebury Smotts's stolen cutlass and take revenge for their destroyed ship. Pix Xizzix, from the Lost Isles, sought help retrieving lost Tarnished Undermine Reals, while Landro Longshot managed the Black Flame, which specialized in providing the finest services and entertainment money can buy.
+
+                The Blackwater Raiders were also active in Faldir's Cove in the Arathi Highlands where an expedition led by Captain O'Breen had sought an elven treasure. A tide caused by the Daggerspine naga sank two of their three ships, leaving the Harbinger stranded. Adventurers helped recover navigation logs, locate elven gems using the Goggles of Gem Hunting, and fought off a naga attack on the cove.
+
+                In the Badlands, Rigglefuzz ran a camp in the Valley of Fangs. He taught adventurers to craft flash bombs and cook barbecued buzzard wings. He also tasked them with collecting mysterious stones from the Dark Iron dwarves near Uldaman, which served as power sources.
+
+                In the Blasted Lands, goblins appeared among the Shadowsworn.
+
+                In the Burning Steppes, Gorzeeki Wildeyes instructed warlock adventurers on the rituals needed to summon a dreadsteed. On the region's eastern side, goblins gathered at Flame Crest. Tinkee Steamboil, a student of Vectus, had adventurers unwittingly help her study dragon whelps and eggs, which were then supposed to be used in experiments to create a plagued dragonflight. Maxwort Uberglint pursued legends of The Seven in hopes of uncovering wealth. Meanwhile, Kibler tracked and domesticated exotic animals to sell.
+
+                Within Blackrock Mountain, Rezznik was part of Theldren's gladiator team in the Blackrock Depths arena. Ribbly Screwspigot, hiding in the Grim Guzzler, had a bounty placed on him by Baron Revilgaz, with adventurers sent by his sisters to collect it. In the Lower Blackrock Spire, Bijou worked as an operative for both K.E.F. and Kibler. Goblins served as technicians in Nefarian's Crimson Laboratories, while Master Elemental Shaper Krixix, who also worked for Nefarian assisted shaman adventurers in crafting Terrestris.
+            ]=],
+        },
+        {
+            title = "Kalimdor",
+            -- Mentioned: lumberjack, Emerald Dream, Dreamengine, Boss "Gobb" Goldnick, shredder
+            -- zones = { "" },
+            text = [=[
+                A company of goblin lumberjacks crossed into the Emerald Dream using a Dreamengine. Boss "Gobb" Goldnick led the various shredders of the operation.
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: Netherstorm, invasion of Outland, Venture Company, Azuremyst Isle, Geezle, Exodar
+            -- zones = { "" },
+            text = [=[
+                During the invasion of Outland, a group of Venture Company goblins in the Azuremyst Isle, led by Geezle, were hired to strip-mine the Exodar.
+
+                In Hellfire Peninsula, Megzeg Nukklebust was hired by the Horde to repair fortifications and build explosives, tasks he had adventurers help him with. Foreman Razelcraz, who had been running a mining operation in the Thrallmar Mine, faced attacks from helboars, demons, and fel orcs. While "Screaming" Screed Luckheed and Legassi sought help after the Legion shot down their zeppelin en route to Terokkar Forest.
+
+                In Nagrand, the Laughing Skull Ruins became the site of Gurgthock's deathmatch arena. Elsewhere in the region, Wazat, near Clan Watch, sought to retrieve some mysterious eggs.
+
+                In the Netherstorm, B.O.O.M., an independent goblin organization led by Rocket-Chief Fuselage, established Area 52 to construct the X-52 Nether-Rocket seeking to use it to explore the Twisting Nether. They enlisted adventurers from both the Horde and Alliance to gather resources, build components, and tackle problems such as dealing with malfunctioning bots, collecting rare materials, and combating threats like Dr. Boom and the Burning Legion.
+
+                During this period, the Steamwheedle Fighting Circuit launched operations, taking over the Ring of Trials in Nagrand and the Circle of Blood in the Blade's Edge Mountains, later expanding to the Ruins of Lordaeron. Additionally, a group also from the Steamwheedle Cartel organized the first Horde Brewfest celebration outside Orgrimmar, establishing the annual tradition.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Warsong Hold, war against the Lich King, Steamwheedle Fighting Circuit, Underbelly, Circle of Wills, Ring of Valor
+            -- zones = { "" },
+            text = [=[
+                During the war against the Lich King, the Steamwheedle Fighting Circuit expanded its operations into the Underbelly, managing the Circle of Wills arena, as well as the Ring of Valor in Orgrimmar. The Steamwheedle zeppelin, The Mighty Wind, transported passengers between Orgrimmar and Warsong Hold, while The Cloudkisser, operated routes from the west zeppelin tower in Tirisfal Glades to Vengeance Landing.
+
+                Many goblins were employed by the Horde to construct its siege engines. In the Borean Tundra, goblin Siege Engineers worked at Warsong Hold under the leadership of Chief Engineer Leveny and Blakelow. At Garrosh's Landing, Mobu, a goblin mechanic responsible for repairing the tanks, enlisted Horde adventurers to prepare the tanks for combat against the Scourge in the Plains of Nasam. Later, in Taunka'le Village, Fezzix Geartwist tasked adventurers with repairing a crashed gnomish flying machine from Fizzcrank Airstrip.
+
+                In the Howling Fjord, the Alliance shot down Harrowmeiser's zeppelin, the Lady Lug, as it was transporting men and materiel for the Horde. They captured Harrowmeiser and forced the Lady Lug to circle the Shattered Straits to bomb the Northsea Freebooters. The Freebooters were also in conflict with the nearby tuskarr village of Kamagua, where pirate mercenary Grezzix Spindlesnap had allied with the tuskarr after receiving food and shelter. Adventurers aiding Kamagua were directed to Grezzix for assistance in infiltrating Scalawag Point, the Freebooters' base.
+
+                In the Dragonblight, a group of goblins had established Nozzlerust Post, supplying weapons and materials to the Horde and Alliance armies. They enlisted adventurers to gather resources for sale, eliminate threats such as the undead in Galakrond's Rest and the Coldwind harpies, assist in building a flying war machine, and attempt to recruit the ice giants in the Crystal Vice to work for them.
+
+                In the Grizzly Hills, the Venture Company operated a large logging operation spanning the Blue Sky Logging Grounds, the Blackriver Logging Camp, and Venture Bay. However, the operation ceased, and its employees fled when the camps became contested territory between the Alliance and Horde armies. Meanwhile, in Conquest Hold, Grennix Shivwiggle operated a pit-fighting arena called the Conquest Pit. Similarly, in Zul'Drak, Gurgthock hosted deadly gladiatorial games in the Amphitheater of Anguish.
+
+                The Venture Co. also operated Swindlegrin's Dig in Sholazar Basin, led by Foreman Swindlegrin. They were strip-mining yellow gems from the Suntouched Pillar and harassing the nearby Nesingwary Base Camp.
+
+                In the Storm Peaks, goblins, presumably led by Ricket, founded the town of K3 to claim their share of the titan machines scattered across the region. However, faced with threats from the Savage Hill tribe, the Snowblind snobolds, and the Garm herd, they made little progress. They called on adventurers to help deal with these threats, establish a mining operation in the Crystalweb Cavern, and rescue captured goblin men from the Hyldnir in Sifreldar Village.
+
+                In Icecrown, Siegemaster Fezzik oversaw the Argent Vanguard's defenses against the Scourge. The Horde gunship Orgrim's Hammer, built by goblin engineers under Chief Engineer Copperclaw, served as an aerial base. At Ymirheim, Blast Thunderbomb enlisted help for a jumpbot king of the mountain contest. Meanwhile, Fringe Engineer Tezzla in Aldur'thar: The Desolation Gate had adventurers bomb Scourge forces in the Bombardment and the Valley of Lost Hope. Later, Chief Engineer Copperclaw devised a plan to deal with the Frostbrood Skytalons at the Broken Front using his Volatile Oil and tasked adventurers with sabotaging the Cult of the Damned cauldrons in Aldur'thar.
+
+                During the construction of the Crusaders' Coliseum, Bezzle and Bozzle Blastbolt were hired to acquire materials for the project.
+
+                In the battlegrounds of Wintergrasp and the Isle of Conquest, the Horde utilized goblin mechanics. While in the Strand of the Ancients, Gorgril Rigspark and Rigger Sparklight supplied demolishers to whichever side was attacking. During the Icecrown Citadel raid's Gunship Battle, the Kor'kron employed goblin rocketeers, while B.O.O.M. member Zafod Boombox provided champions from both factions with Goblin Rocket Packs.
+
+                It was also around this period that the Venture Company struck a business deal with the Crown Chemical Company. Acting as the public face, the goblins organized the Love is in the Air event to mask the Crown Chemical Company's sinister intentions. However, investigators from the Steamwheedle Cartel, with the help of adventurers, uncovered the scheme and put a stop to it.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: War Against the Nightmare, dreamform army, Stormrage
+            -- zones = { "" },
+            text = [=[During the War Against the Nightmare, several goblins were part of the dreamform army.]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Magni Bronzebeard, Cataclysm, Ironforge, The Shattering: Prelude to Cataclysm, Kaja'Cola, Deathwing
+            -- zones = { "" },
+            text = [=[
+                After Magni Bronzebeard was turned into a diamond shortly before the Cataclysm, several goblin representatives attended the ceremony in Ironforge.
+
+                The goblins of the Bilgewater Cartel, having recently created an intelligence-boosting beverage called Kaja'Cola, were going about their daily lives. Suddenly the dragon Deathwing appears over Bilgewater Port claiming that the Hour of Twilight will soon fall. Launching a molten projectile into Kezan's volcanic Mount Kajaro, Deathwing departs as suddenly as he arrived. The goblins, not very concerned with the vague threats, continued with their party preparations but it soon became increasingly clear that Mount Kajaro was about to erupt. Being goblins, many naturally tried to cash in on the ensuing disaster. Trade Prince Jastor Gallywix of the Bilgewater Cartel requested a bazillion macaroons from the CEO of the Kajaro Trading Company in order to save the civilians who came to him and lead them to safety, however, Gallywix was not true to his word and instead took the money only to make all of those civilians, and the CEO, slaves.
+
+                Gallywix and his new goblin slaves set sail for Azshara, but were spotted by Alliance ships attempting to capture the Horde Warchief Thrall. The goblin's ship is sunk and they become stranded on the Lost Isles. The survivors cobble together a small base on the shore and while scouting the island they discovered an orcish journal mentioning a base camp established by the orc survivors. The goblins send a representative to ask for help from the orcs and Aggra agrees to assist the goblins in turn if they would assist the orcs. The human fleet too had made landfall on the smaller of the islands, but the combined orcs and goblins thwarted the Alliance agents and rescued Thrall.
+
+                The goblins later decided to go to the larger of the two isles and deployed a Town-In-A-Box so they could have a location to rest themselves, but were met with hostilities from local naga and pygmies, but were able to fight them back. The goblins looked to slay the pygmy's turtle "god" Volcanoth, but this makes the island's volcano violently erupt. The goblins, having incidentally caused the destruction of their Town-In-A-Box with the volcanic eruption, return to Thrall and the orcs just in time to help stave off the Alliance assault. Impressed with the goblins cunning and strength the orcs agreed to take the fight to Trade Prince Gallywix, which had enslaved the majority of the members of the Bilgewater Cartel and put them to work mining resources. After disrupting Gallywix's operations, the free goblins overthrow Gallywix himself with the assistance of Thrall. Surrendering himself, Gallywix promises the Bilgewater Cartel will reform and become a part of the Horde. Thrall accepts, offering to send a representative to the Horde's new Warchief Garrosh Hellscream and promises them a new home in Azshara and a place within the Horde.
+
+                The goblins of the Bilgewater Cartel now reside chiefly in Azshara, which they have massively altered. Goblins have also been seen assisting their allies in other areas such as Northern Barrens, Stonetalon Mountains, and Felwood. The goblins have made a home in Orgrimmar where Boss Mida runs the Goblin Slums an area of filth, pollution, and technology, just how the goblins like it. Notably, during the Ashenvale war, they created a foul-smelling mist to halt the Alliance.
+
+                The Bilgewater Cartel goblins terraformed Azshara's coast to resemble the Horde symbol and established Bilgewater Harbor. In the mainland, they built the Rocketway and the Gallywix Pleasure Palace with a sculpted Jastor's giant head.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Garrosh Hellscream, Attack on Theramore Isle, Pandaria, Darkspear Rebellion, True Horde, Blackfuse Company
+            -- zones = { "" },
+            text = [=[
+                The goblins of the Bilgewater Cartel assisted the Horde in the Attack on Theramore Isle and then on the invasion campaign of Pandaria. Although they initially assisted Garrosh in excavating Pandaria, they ultimately joined the Darkspear Rebellion. Garrosh and the True Horde, however, hired the Blackfuse Company.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: Siege of Orgrimmar, Iron Horde, an expedition, Ratchet, Frostwall, garrison
+            -- zones = { "" },
+            text = [=[
+                Although the Blackfuse Company was defeated in the Siege of Orgrimmar, the remaining goblins joined the Iron Horde on the alternate Draenor. The Steamwheedle Cartel sent an expedition to the alternate world. Units of the Bilgewater Cartel followed the Horde to the alternate Draenor as well. The goblins of Ratchet also helped the Horde establish the Frostwall garrison.
+
+                In the Spires of Arak, the Steamwheedle Cartel built two settlements: Pinchwhistle Gearworks and Pinchwhistle Point. When Pinchwhistle Point is overwhelmed by invading fungus and its citizens zombified by fungal spores, the goblins of Pinchwhistle Gearworks ask for aid from the Alliance and Horde to save their brethren.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Azshara, Legion Invasions, Battle for Broken Shore, Ratchet, Burning Legion, third invasion
+            -- zones = { "" },
+            text = [=[
+                The Bilgewater Cartel defended Azshara during Legion Invasions and fought in the Battle for Broken Shore while the Steamwheedle Cartel defended Ratchet. The Horde goblins participated in the defense of the Burning Legion's third invasion of Azeroth, joining various class orders and battling on the Broken Shore.
+
+                In Silithus: The Wound Horde goblins are mining Azerite.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Zandalar, kaja'mite, Gorilla Gorge, Gob Squad, Nazmir, blood troll
+            -- zones = { "" },
+            text = [=[
+                Bilgewater Cartel goblins are seen on Zandalar. In Zuldazar they discovered kaja'mite in Gorilla Gorge. The Gob Squad is sent to Nazmir to aid in the fight against the blood trolls.
+
+                It's implied that the Steamwheedle Cartel in Ratchet supported the Horde in the new war against the Alliance.
+
+                The Venture Company can be found in Stormsong Valley running an oil rig, they've come into conflict with the Tortollan Seekers. The Company also attacked Blackrock Depths and stole Ironfoe, earning the Dark Iron dwarves' and Alliance's ire. On Kezan, Mogul Razdunk started great dig sites in search of Azerite. The Company can show up on island expeditions looking for Azerite. Crapopolis is later seen as now belonging to the Bilgewater Cartel.
+
+                Near the very end of the Fourth War, Sylvanas and Gallywix abandoned their people following the rebellion of Varok Saurfang, leaving Thrall to promote Gazlowe as the successor to Gallywix as trade prince of the Bilgewater Cartel.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Venture Company, Azj-Kahet, Monte Gazlowe, Mmarl, adventurer, Nothing Ventured
+            -- zones = { "" },
+            text = [=[
+                After hearing that goblins from the Venture Company were in Azj-Kahet, Monte Gazlowe went to Mmarl to investigate. Since the workers refused to talk to him, he asked an adventurer to try instead. They learned that the Venture Company had swapped the incense that kept the spiders away, resulting in the town being overrun. In exchange for their help in restoring the incense, the Venture Company became more open to talking and revealed that they had tunneled in from Undermine.
+
+                Goblins from Darkfuse Enforcement took control of an ancient golem manufacturing plant, until High Speaker Brinthe, Dagran Thaurissan II, and ZZ-01-47 returned control of it to the earthen.
+
+                Gazlowe later learned of another large gathering of goblins at Opportunity Point and went to investigate. He and an adventurer stole work permits from Haxle Drillbit and infiltrated the work site. They questioned the workers from Opportunity Acquisitions about the purpose of the job, but only the foreman knew. However, the workers noted that their new fuel was causing issues with their machines. Renzik "The Shiv" was also investigating the gathering of goblins and agreed to collaborate if they took out the haywire mech running amok. Gazlowe was attacked by the mech but was saved by Orweyna. They regrouped outside the work site, where Orweyna revealed her findings. While scouting, she heard a peculiar sound coming from the other side of the wall, which Renzik identified as a rocket drill. She then snuck into the foreman's office and activated a projector, revealing that Jastor Gallywix had returned and was in charge of Opportunity Acquisitions. Gazlowe questioned how Gallywix had the resources for an operation of this scale without the Bilgewater Cartel, but Renzik revealed that the former trade prince had been making deals to rebuild his influence. Gazlowe and Orweyna returned to the surface to report their findings, while Renzik continued to locate the origin of the sound.
+
+                At some point after battle for Hallowfall, Gallywix entered into a deal with Xal'atath. While the exact details remain unclear, it is known that he was tasked with repairing the Dark Heart for her, which had been damaged during the battle, in exchange for access to the Black Blood. However, as he worked on the Dark Heart, he grew frustrated—no matter how much Black Blood he used, it wouldn't heal and continued depleting his reserves. Eventually, he informed Xal'atath that he needed more time, additional Black Blood, and help. In response, she directed him to where he could acquire all three, along with the exact person he needed, Marin Noggenfogger. He arranged for the kidnapping of his wife, Sprinkle Noggenfogger, forcing Marin to work on repairing the Dark Heart. During the process, he accidentally discovered that kaja'mite stabilized the Black Blood. As a result, Gallywix seized control of the Bilgewater Cartel's operation on the Kaja'Coast to ensure a steady supply of kaja'mite. Believing he could now repair her artifact, manufacture enough weapons to seize control of Undermine, and more, Gallywix felt emboldened.
+
+                He also orchestrated the abductions of Fleet Master Seahorn, to keep the Blackwater Cartel in line, and Hobart Grapplehammer, forcing him to develop Black Blood weapons for Darkfuse Enforcement to control Undermine. Laslo Overbite, who had been placed in charge of Bilgewater's operations in Undermine by Monte Gazlowe, found himself forced into bad deals, as many of his friends were manipulated by Gallywix. Nikki the Fixer of the Venture Company willingly aligned with Gallywix in pursuit of power. With the Cartels of Undermine under his control, Gallywix declared himself the "Overboss of Undermine" and fueled internal conflict among the goblins by promising rewards to those who sided with him.
+
+                Over time, Laslo sought to rally the other cartel leaders against Gallywix and negotiate a new deal. While Nikki's ambition led her to support Gallywix, his leverage forced Marin and Revilgaz into compliance. In response, Gallywix had Laslo executed as an example to the others. As the remaining goblins departed, Xal'atath confronted Gallywix, demanding progress on the Dark Heart. When he attempted to justify the delays, she warned him not to disappoint her. Because of Laslo's defiance, Gallywix placed extra pressure on the Bilgewater Cartel.
+            ]=],
+        },
+        {
+            title = "Undermined",
+            -- Mentioned: suspicious wall, Ringing Deeps, Monte Gazlowe, Renzik "The Shiv", When Opportunity Explodes, Split Venture
+            -- zones = { "" },
+            text = [=[
+                After learning that the suspicious wall in the Ringing Deeps had been breached, Monte Gazlowe, Renzik "The Shiv", and their allies set out to investigate. They eventually arrived in Undermine, where Renzik stressed the need to rally the cartel leaders against Gallywix. Despite the risks, both Revilgaz and Marin subtly defied Gallywix by providing valuable information. Revilgaz's intel led to the disruption of the Black Blood operation in the Heaps, while Marin's efforts helped return control of the Kaja'Coast to the Bilgewater Cartel. While Nikki remained loyal to Gallywix and continued to oppose Gazlowe and Renzik, Grimla Fizzlecrank and Pamsy aided them, showing that not all of Venture Co. supported the Overboss.
+
+                During this time, Renzik led a covert operation to stop Darkfuse Enforcement and the Venture Company from siphoning power from the Waterworks to power Gallywix's schemes.
+
+                At some point, Gallywix retreated to the Hoardroom and successfully repaired the Dark Heart. However, after his hostages were freed, Gazlowe, Renzik, and their allies confronted him. Gallywix activated a barrier to keep them at bay, but before he could celebrate his triumph, Phase-Thief Azir unexpectedly appeared. Gallywix handed him the Dark Heart, believing him to be an agent of Xal'atath. Gazlowe warned Gallywix that whatever Xal'atath had promised him wasn't worth it, but Gallywix dismissed the warning. Declaring Undermine as his town, he vowed that when he returned, he would bury them beneath it.
+
+                While Gazlowe was content to leave Undermine behind, Renzik urged him to stay and finish dealing with Gallywix. As the two argued, Gallywix gave the order to Nikki to assassinate Gazlowe. Renzik saw her lining up her shot and intercepted it. His death motivated Gazlowe to unite the cartels and end Gallywix's tyranny. They rallied the people of Undermine and destroyed Gallywix's stockpile of Black Blood throughout the city. As they marched on the Gallagio, Gallywix ordered Nikki and Darkfuse to end their rebellion.
+
+                After they killed Nikki, Xal'atath appeared before him, demanding the Dark Heart. Confused, Gallywix told her that he gave it to her ethereal friend, but the Harbinger denied that she was working with the ethereals. Trying to salvage the situation, Gallywix promised to fix things if she helped him stop their rebellion, but Xal'atath believed he had outlived his usefulness. She quickly departed, remarking that she would enjoy watching them tear him apart. Furious, Gallywix declared that he didn't need anyone and promised that they would all pay in blood. He then proceeded to hunker down within his fortress and called in every favor owed to protect him.
+
+                Gazlowe and the adventurers stormed Gallywix's fortress, eliminating his forces and eventually cornering the former Trade Prince himself. Left with no other options, Gallywix piloted a giant robot and faced his enemies himself. When the mech was destroyed by the heroes, Gallywix became enraged and exited its remains, repeatedly kicking it while demanding it come back online. Gazlowe tried to warn him that the mech was about to collapse, but Gallywix, refusing to admit defeat, ignored the warnings. The mech promptly gave way and fell atop Gallywix, crushing him to death.
+
+                In the aftermath of his defeat, the cartel leaders gathered to build a new tomorrow for Undermine.
+            ]=],
+        },
+    },
+})
+-- === END: goblin ===
+
+-- === ENTRY: guardian_eye ===
+-- generated: 58093a2200ea
+NS.RegisterSpecies("guardian_eye", {
+    kind = "species",
+    title = "Guardian eye",
+    subtitle = "Species",
+    source = "Guardian eye",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "guardian eye" },
+    creatureTypes = { "Demon" },
+    facts = {
+        { "Faction", "Burning Legion" },
+    },
+    summary = [=[
+        Guardian eyes (aka floating eyes and occuli) are animate, demonic eyeballs that accompany the inquisitors. They are summoned by them from the Twisting Nether. They come in green, red and blue colors. They use fel magic for examining.
+
+        There were Lurking Observers titled as and classified as aberrations.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Warlock glyph",
+            text = [=[- Glyph of the Inquisitor's Eye]=],
+        },
+    },
+})
+-- === END: guardian_eye ===
+
+-- === ENTRY: gemstone_colossus ===
+-- generated: fbfd8782e213
+NS.RegisterSpecies("gemstone_colossus", {
+    kind = "species",
+    title = "Gemstone colossus",
+    subtitle = "Species",
+    source = "Gemstone colossus",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gemstone colossus" },
+    facts = {},
+    summary = [=[
+        Gemstone colossi (extrapolated from "emerald colossi") are enormous earth elementals and the greatest of the Stone Mother's creatures. They are mostly found in Deepholm.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: gemstone_colossus ===

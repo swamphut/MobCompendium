@@ -1167,3 +1167,497 @@ NS.RegisterSpecies("broken", {
     },
 })
 -- === END: broken ===
+
+-- === ENTRY: bone_spider ===
+-- generated: 4f2f89fd79ce
+NS.RegisterSpecies("bone_spider", {
+    kind = "species",
+    title = "Bone spider",
+    subtitle = "Species",
+    source = "Bone spider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bone spider" },
+    facts = {},
+    summary = [=[
+        Bone spiders are a type of spider characterized by distinctive legs that look as if they are made out of bone. They can be found all over Azeroth, alternate Draenor, and even in the Shadowlands.
+
+        The giant bone spiders found in Maexxna's lair are already undead when they hatch.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Burrow Spiderlings can be captured in the wilds of Highmountain.
+                - Desert Spiders can be captured in the wilds of various desert zones.
+                - Dusty Clutch of Eggs can be looted on Maexxna in Naxxramas.
+                - Nursery Spider is sold by Breanni in Dalaran for .
+                - Spectral Spinners can be captured in the Garrison during Hallow's End after using the Creepy Crawlers, purchased from Izzy Hollyfizzle for .
+                - Wad of Spider Web can be purchased for 100 Polished Pet Charms from Nigel Rifthold in Drustvar or Olly in Dazar'alor.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Bone spiders are tameable by hunters as part of the Spider pet family.]=],
+        },
+    },
+})
+-- === END: bone_spider ===
+
+-- === ENTRY: beaver ===
+-- generated: d453cbe10376
+NS.RegisterSpecies("beaver", {
+    kind = "species",
+    title = "Beaver",
+    subtitle = "Species",
+    source = "Beaver",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "beaver" },
+    facts = {},
+    summary = [=[
+        Beavers are large, semi-aquatic rodents known for their stocky bodies, dense fur, broad flat scaly tails, and large front teeth found primarily in Pandaria. Timbertooths are a type of beaver found on the Dragon Isles.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: beaver ===
+
+-- === ENTRY: bloodworm ===
+-- generated: ecd6a8aca3bc
+NS.RegisterSpecies("bloodworm", {
+    kind = "species",
+    title = "Bloodworm",
+    subtitle = "Species",
+    source = "Bloodworm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bloodworm" },
+    facts = {},
+    summary = [=[
+        Bloodworms are blood-sucking worms making their first appearance as pets of the death knight class in Wrath of the Lich King.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bloodworm (Death Knight)",
+        },
+        {
+            name = "Blood-filled Leech",
+        },
+        {
+            name = "Blood Parasite",
+        },
+        {
+            name = "Blood Worm",
+        },
+        {
+            name = "Fetid Bloodworm",
+        },
+        {
+            name = "Vicious Leech",
+        },
+        {
+            name = "Worn Bloodworm",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: bloodworm ===
+
+-- === ENTRY: bear ===
+-- generated: 9b92e5ca6c26
+NS.RegisterSpecies("bear", {
+    kind = "species",
+    title = "Bear",
+    subtitle = "Species",
+    source = "Bear",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bear" },
+    facts = {},
+    summary = [=[
+        Bears are a very common, bulky, furry, four-legged carnivorous beast found in countless areas across Azeroth. They come in brown, black, or grey fur variants. Sickened or corrupted bears usually have blisters on their bodies. They are a common animal form that druids in Azeroth shapeshift into.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The Forsaken despise bears, considering them soulless beasts put upon the earth to torment them. They have devised a way to make use of the bears so that they may serve some purpose — they use the living bears at their spider farm as living egg feeders. The spiders lay their eggs in the bear's flesh, and the eggs thrive off of the meat and blood of the beasts. Infested cubs still listen for the telltale buzzing of bees even though they can no longer taste honey.
+
+                Though bears normally appear to be solitary, the Shardtooth bears of Winterspring hunt in packs to bring down chimaeras or owlbears.
+
+                The fearsome Darkmoon dancing bears have a habit of suddenly breaking out into dance amid battle, much to the annoyance of their riders. The armored brown bear's swiftness is enhanced by its heavy armor, imbued with magic from Kirin Tor magi. The bears of Dun Morogh are prized for their hardiness, loyalty, and combat prowess. Their time among the dwarves does little to curb their ferocity.
+
+                The Amani trolls decorate the ferocious Amani battle bears in magic amulets and ceremonial masks as a way to venerate the bear god Nalorakk.
+
+                The fur of the Darkshore bears owes to the almost perpetual gloom they live in, and their vision in the darkness is uncanny. The bear cubs of Hyjal suffered much during the Cataclysm. On the bright side, the devastation also led to their newfound love of heights and daredevil stunts.
+
+                A bear's meat is suitable for consumption and can be used to prepare Blood Sausage. It's even a delicacy to the frostsabers of Winterspring.
+
+                A bear's tongue is surprisingly very toxic, which may be the reason it finds use in many blight potions. Their brain is used in a powerful serum to help feral worgen return to their human form, their hide is used in taunka funeral rites, and to fashion armor, their heart can be combined with spider blood to form a deadly poison, their claws make for a great spirit-warding totem when combined with a spider's eyes, and their musk is a popular fragrance among Stormwind nobles.
+            ]=],
+        },
+        {
+            title = "Subtypes",
+            text = [=[
+                - Bramblebear, part-plant bears living in Drustvar.
+                - Bristlebruin, a type of bear found in the Emerald Dream that have foliage-covered manes.
+                - Panda, a type of bear characterized by their black and white manes.
+                - Polar bear, a species of white-pelted bear that resides in cold regions.
+                  - Ice bear, a type of polar bear found in the Azure Span on the Dragon Isles that has elemental ice powers.
+                - Dire bear, a type of gigantic bears.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Bears are tameable by hunters as part of the bear pet family.]=],
+        },
+    },
+})
+-- === END: bear ===
+
+-- === ENTRY: blood_golem ===
+-- generated: 79e4338df70a
+NS.RegisterSpecies("blood_golem", {
+    kind = "species",
+    title = "Blood golem",
+    subtitle = "Species",
+    source = "Blood golem",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "blood golem" },
+    facts = {
+        { "Leader", "Lor'themar Theron" },
+        { "Faction", "Kingdom of Quel'Thalas (Horde), Formerly:, Mogu empire" },
+    },
+    summary = [=[
+        Blood golems, also known as anima golems, are mechanical creations of Archritualist Kelada, under the Thunder King's command, and were forged in the Throne of Thunder. They were made animate through anima, a vital substance used by the Mogu in their flesh-shaping rituals. The small golems serve the great Dark Animus. After its defeat, the blood elves acquired the Dark Animus' power source and began empowering blood golems for the interests of the kingdom of Quel'Thalas.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Isle of Thunder, Lor'themar Theron, Dark Animus, Depleted Animus Golem, uprising, Warchief
+            -- zones = { "" },
+            text = [=[
+                During the fights on the Isle of Thunder, agents under Lor'themar Theron defeated the Dark Animus and secured its power source within a crystal. Blood elf archmagi were tasked with uncovering the secrets behind the origin of the animus golems' powers, also allowing the elves to empower functional blood golems of their own. The animus' power was adequate leverage for Lor'themar, who had sought to find powerful weapons on the isle to prepare for an uprising against Warchief Garrosh Hellscream.
+
+                Although no blood golems from the blood elves were seen during the assault on Orgrimmar, Garrosh had acquired several blood golems as the spoils of war and had them stored in the Artifact Storage of the Underhold where they were destroyed by the Alliance and Horde.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: war in Draenor, Sunsworn, Lady Liadrin, Talador, Holding the Line (Horde), Magister Astalor Bloodsworn
+            -- zones = { "" },
+            text = [=[
+                During the war in Draenor, the blood golems were employed by the Sunsworn. Lady Liadrin fielded groups of animus golems to help purge the demonic corruption in Talador and to defend alternate Auchindoun. Magister Astalor Bloodsworn could also be found empowering dormant golems at Exarch's Refuge, and later sent them to supplement the allied soldiers fighting the Burning Legion forces.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Burning Legion, third invasion, animus golems, Blood Knights, Nightfallen, Suramar City
+            -- zones = { "" },
+            text = [=[
+                During the Burning Legion's third invasion, the animus golems were once again a part of the Blood Knights' forces fighting alongside the Nightfallen rebels within Suramar City.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Nazmir, Faction Assaults, Assault in the Vale of Eternal Blossoms, Dokani, mogu
+            -- zones = { "" },
+            text = [=[
+                During the course of the Fourth War, blood golems were used by the sin'dorei in Nazmir during the Faction Assaults.
+
+                During the Assault in the Vale of Eternal Blossoms, hostile blood golems were employed by the Dokani mogu. Masters of blood magic, they fueled their golems with the life essence of those they conquered.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: Son of Animus, Castle Nathria, Lady Inerva Darkvein, Dark Animus
+            -- zones = { "" },
+            text = [=[
+                When a Son of Animus was brought to Castle Nathria fighting Lady Inerva Darkvein, the Son of Animus started casting "Absorbing Anima", and when the channeling was done, it turned into a Dark Animus.
+            ]=],
+        },
+    },
+})
+-- === END: blood_golem ===
+
+-- === ENTRY: ballista ===
+-- generated: 61b56d8b6716
+NS.RegisterSpecies("ballista", {
+    kind = "species",
+    title = "Ballista",
+    subtitle = "Species",
+    source = "Ballista",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ballista" },
+    facts = {},
+    summary = [=[
+        Ballistae (sometimes incorrectly pluralized ballistas) are siege weapons used primarily by humans and elves. They were first built by the night elves, but the forces of the Alliance of Lordaeron later developed ballistae of their own design.
+
+        Based on the same mechanical principles as the crossbow but on a larger scale, ballistae are siege weapons that hurl stones or metal projectiles toward their targets. After cranking back lever arms held tight in skeins of leather or sinew, the crew loads a projectile into the ballista's central track. When the trigger is released, the stored tension in the skeins of the ballista propels the projectile downrange at incredible speed.
+
+        Ballistae were also used during the fall of Shattrath on Draenor, the assault on Nazjatar and during the War of the Thorns and the Fourth War.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Scarlet Ballista",
+            text = [=[Plaguelands: The Scarlet Enclave]=],
+        },
+        {
+            name = "New Hearthglen Ballista",
+            text = [=[Dragonblight]=],
+        },
+        {
+            name = "Northwatch Siege Engine",
+            text = [=[Southern Barrens]=],
+        },
+        {
+            name = "Osul Treelauncher",
+            text = [=[Kun-Lai Summit]=],
+        },
+        {
+            name = "Osul Ballista",
+            text = [=[Townlong Steppes]=],
+        },
+        {
+            name = "Thunderlord Ballista",
+            text = [=[Frostfire Ridge]=],
+        },
+        {
+            name = "Auchenai Ballista",
+            text = [=[Talador]=],
+        },
+        {
+            name = "Rickety Ballista",
+            text = [=[Val'sharah]=],
+        },
+        {
+            name = "Abandoned Ballista",
+            text = [=[Suramar]=],
+        },
+        {
+            name = "Pocket Ballista",
+        },
+        {
+            name = "Brutal Ballista",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Alliance ballista",
+            text = [=[
+                Ballistae launched steel-tipped bolts to impale all in their path. As they required an awesome amount of force to be placed upon their tremendous bowstrings, these machines of war were reinforced with lumber from the precious Ironwood trees. The ballista, a product of human design and elven craftsmanship, was a symbol of the unity between all those who have allied themselves against the Horde. The dwarves proved to be another valuable ally, in that they could be employed to design improved missiles which made the ballista the most devastating weapon of the Alliance.
+
+                During the Third War, the Alliance favored the steam tanks and siege engines instead, but nowadays modern ballistae similar to the original ones can be found nearly anywhere human military forces are. Destroyed ballistae are also common to find whether on old Second War battlefields or in any of the abandoned cities of Lordaeron. Others can be seen defending Scarlet Crusade and Onslaught locations in Northrend.
+
+                The Fourth War again saw these weapons used to great effect by both sides. During their assault on the Undercity, the Alliance deployed a line of siege weapons including ballistae to reinforce their infantry divisions as they marched on the Forsaken capital.
+            ]=],
+        },
+        {
+            title = "Night elven ballista",
+            text = [=[
+                Crafted from the sturdy ashenwood trees, the night elves' ballistae are deadly siege machines built to fling heavy bolts of ironwood at both enemy forces and structures. Ballistae are considered an invaluable asset to the night elf Sentinels due to their mobility and accuracy in tense combat situations.
+
+                Night elves largely replaced the weapons with glaive throwers after the Third War.
+            ]=],
+        },
+        {
+            title = "High elven and blood elven ballista",
+            text = [=[
+                The high elves used ballistae to fend off Arthas Menethil as he tried to attack their capital of Silvermoon City in Warcraft III: Reign of Chaos. It was a siege unit that had a long range, built from the high elven barracks. The blood elves did not have ballistae in their own Warcraft III: The Frozen Throne campaign, although they strangely did have glaive throwers in the Scourge campaign.
+
+                Several blood elven ballistae can be seen in World of Warcraft, such as outside Silvermoon City.
+            ]=],
+        },
+        {
+            title = "Troll ballista",
+            text = [=[
+                The trolls of the Zandalar, Darkspear and Amani tribes utilize ballistae of their own. Darkspear ballistae were first seen during the Siege of Orgrimmar and were subsequently deployed on alternate Draenor during the war in Draenor.
+            ]=],
+        },
+        {
+            title = "Orc ballista",
+            text = [=[The orcs of the alternate Thunderlord clan are known to have used ballista in Frostfire Ridge.]=],
+        },
+        {
+            title = "Yaungol ballista",
+            text = [=[The yaungol have created a form of ballista also known as treelauncher or ballista spearthrower.]=],
+        },
+        {
+            title = "Draenei ballista",
+            text = [=[
+                The draenei of alternate Draenor were known to use ballistae in their battle. The draenei of Azuremyst Isle were eventually able to build up their own ballistae in time for the third invasion, being worked on by Exodar Artificers. They are also used at the Battle for Lordaeron; specifically they are identified as being Auchenai ballistae.
+            ]=],
+        },
+        {
+            title = "Naga ballista",
+            text = [=[
+                The Sashj'tar naga brought ballistae (or harpoon guns) to Suramar on the Broken Isles. These were utilized to assault various locations within that region. Weapons of this type were also utilized by naga forces during repeated encroachments into Kul Tiras and Zandalar, as well as to defend Azshara's bastion of Nazjatar.
+            ]=],
+        },
+        {
+            title = "Forsaken ballista",
+            text = [=[
+                These ballistae are employed by Forsaken forces during the War of the Thorns. They are defensive emplacements intended to protect Horde encroachments into areas of Darkshore, most notably the ruins of Bashal'Aran.
+            ]=],
+        },
+        {
+            title = "Shadowlands ballista",
+            text = [=[
+                Multiple types of ballista appear during the campaign against the Jailer. One variant is utilized in Maldraxxus, besieging the Seat of the Primus. A second variant can be seen in Revendreth, employed by the forces of Prince Renathal to entrap and slay the dreaded Harika the Horrid.
+            ]=],
+        },
+        {
+            title = "Maruuk centaur ballista",
+            text = [=[Clan Nokhud used dragon-killer ballistae against the green dragonflight.]=],
+        },
+        {
+            title = "Warcraft Adventures: Lord of the Clans",
+            text = [=[
+                In Warcraft Adventures, a ballista was seen protecting a gryphon aviary alongside some Wildhammer clan dwarves.
+            ]=],
+        },
+    },
+})
+-- === END: ballista ===
+
+-- === ENTRY: boat ===
+-- generated: 59d28601eef2
+NS.RegisterSpecies("boat", {
+    kind = "species",
+    title = "Boat",
+    subtitle = "Species",
+    source = "Boat",
+    aliases = { "ship" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "boat" },
+    facts = {},
+    summary = [=[
+        Boats, also known as ships or sea vessels, are a form of transportation designed to float and move on water. They can be powered by oars, sails, or engines, and are mainly used by sailors for various purposes, such as fishing, or military and commercial activities. In World of Warcraft, boats stay docked in harbors for exactly 60 seconds, then depart to take players to other zones.
+
+        Fleets are organized groups of ships operated by nations and organizations for purposes such as naval warfare, exploration, or transportation. They are built in shipyards.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Active ferry routes",
+            text = [=[
+                Eastern Kingdoms &#8596; Kalimdor
+                - The Maiden's Fancy: Booty Bay, Stranglethorn Vale &#8596; Ratchet, Northern Barrens
+                - The Lady Mehley: Menethil Harbor, Wetlands &#8596; Theramore Isle, Dustwallow Marsh
+
+                Eastern Kingdoms &#8596; Northrend
+                - The Kraken: Stormwind Harbor, Stormwind City &#8596; Valiance Keep, Borean Tundra
+                - Northspear: Menethil Harbor, Wetlands &#8596; Valgarde, Howling Fjord
+
+                Northrend
+                - Walker of Waves: Unu'pe, Borean Tundra &#8596; Moa'ki Harbor, Dragonblight
+                - Green Island: Moa'ki Harbor, Dragonblight &#8596; Kamagua, Howling Fjord
+
+                Eastern Kingdoms &#8596; Kul Tiras
+                - The Relentless: Stormwind Harbor &#8596; Boralus Harbor, Tiragarde Sound
+
+                Kalimdor &#8596; Zandalar
+                - The Golden Skipper: Echo Isles, Durotar &#8596; Port of Zandalar, Zuldazar
+
+                Eastern Kingdoms &#8596; Dragon Isles
+                - Rugged Dragonscale: Stormwind Harbor, Stormwind City &#8596; Wild Coast, Waking Shores
+                - Moonlit Rose: Stormglen Village, Gilneas &#8596; Belanaar, Amirdrassil
+
+                Dragon Isles
+                - Old Belfyr: Iskaara, Azure Span &#8596; Kiopo's island, Azure Span
+                - Lost Arvillo: Uktulut Pier, Waking Shores &#8596; Uktulut Backwater, Waking Shores
+
+                Dragon Isles &#8596; Various
+                - Young Belvo: Iskaara, Azure Span &#8596; Bloodmoon Isle, Grizzly Hills &#8596; Isle of the Watchers, Azsuna &#8596; Western Watch, Drustvar &#8596;
+                 Abyssal Breach, Vashj'ir &#8596; Shatterstone Harbor, Vol'dun &#8596; Isle of Reckoning, Kun-Lai Summit &#8596; Bay of Storms, Azshara
+            ]=],
+        },
+        {
+            title = "Defunct routes",
+            text = [=[
+                Feralas
+                - Feathermoon Ferry: Forgotten Coast, Feralas &#8596; Feathermoon Stronghold, Sardor Isle, Feralas (Removed in patch 4.0.3a)
+
+                Kalimdor &#8596; Teldrassil
+                - The Moonspray: Auberdine, Darkshore &#8596; Rut'theran Village, Teldrassil (Removed in patch 4.0.3a)
+
+                Kalimdor &#8596; Eastern Kingdoms
+                - The Bravery: Stormwind Harbor (formerly Menethil Harbor) &#8596; Rut'theran Village, Teldrassil (formerly Auberdine, Darkshore) (Removed in patch 8.0.1)
+
+                Kalimdor &#8596; Azuremyst Isle
+                - Elune's Blessing: Rut'theran Village, Teldrassil (formerly Auberdine, Darkshore) &#8596; Valaar's Berth, Azuremyst Isle (Removed in patch 8.0.1)
+            ]=],
+        },
+        {
+            title = "Alliance ships",
+            text = [=[
+                - The Frostbreaker: Strand of the Ancients "Passenger ship" &mdash;
+                - The Graceful Maiden: Strand of the Ancients "Passenger ship" &mdash;
+            ]=],
+        },
+        {
+            title = "Horde ships",
+            text = [=[
+                - The Blightbringer: Strand of the Ancients Passenger ship &mdash;
+                - The Casket Carrier: Strand of the Ancients Passenger ship &mdash;
+            ]=],
+        },
+        {
+            title = "Independent ships",
+            text = [=[- Sister Mercy: Circling Garvan's Reef, Howling Fjord "Ghost ship" &mdash;]=],
+        },
+    },
+})
+-- === END: boat ===
+
+-- === ENTRY: beholder ===
+-- generated: c8a4a4a47649
+NS.RegisterSpecies("beholder", {
+    kind = "species",
+    title = "Beholder",
+    subtitle = "Species",
+    source = "Beholder",
+    aliases = { "beholder_eye" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "beholder" },
+    facts = {},
+    summary = [=[
+        Beholders are floating one-eyed creatures introduced in Mists of Pandaria. They are classified as aberrations or demons.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: beholder ===
+
+-- === ENTRY: blood_orb ===
+-- generated: 819a5fe00168
+NS.RegisterSpecies("blood_orb", {
+    kind = "species",
+    title = "Blood orb",
+    subtitle = "Species",
+    source = "Blood orb",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "blood orb" },
+    facts = {},
+    summary = [=[
+        Blood orbs are globules of coalesced blood. They come in red and purple colors and are filled with the power of blood magic.
+
+        Orcs of the alternate Bleeding Hollow clan in Tanaan Jungle on alternate Draenor used them to empower themselves, and blood trolls in Nazmir on Zandalar use them to spread G'huun's corruption. They also used them in their rituals to drain blood and to corrupt Krag'wa's tadpoles into crawgs.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: blood_orb ===

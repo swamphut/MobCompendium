@@ -698,12 +698,13 @@ NS.RegisterSpecies("moarg", {
 -- === END: moarg ===
 
 -- === ENTRY: moth ===
--- generated: 27fa3824b8a3
+-- generated: b4dd7b8c9900
 NS.RegisterSpecies("moth", {
     kind = "species",
     title = "Moth",
     subtitle = "Species",
     source = "Moth",
+    aliases = { "silkworm" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "moth" },
     facts = {},
@@ -1001,3 +1002,807 @@ NS.RegisterSpecies("mutated_abomination", {
     },
 })
 -- === END: mutated_abomination ===
+
+-- === ENTRY: mistlurker ===
+-- generated: 41c424d3df96
+NS.RegisterSpecies("mistlurker", {
+    kind = "species",
+    title = "Mistlurker",
+    subtitle = "Large Elemental",
+    source = "Mistlurker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mistlurker" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Type", "Large Elemental" },
+        { "Leader", "Orbiss" },
+        { "Environment", "Mists" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Mistlurkers, also known as fog beasts, as their name implies, are creatures that lurk within the fog and mists and appear to be made of it. Normally mindless and predatory, the ones of the Townlong Sumprushes show signs of intelligence. Mistlurkers, specifically known as fog beasts, are found in the Ringing Deeps as well.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                The mistlurkers are primitive peaceful creatures living in the Lower and Upper Sumprushes of Townlong Steppes. At some point, the yaungol shaman, who used special torches to communicate with them, started working alongside them. However, recently the mist-shaman started using those same torches to control and kill the mistlurkers who refused their orders. Most of them do not speak the languages spoken by humans or orcs, however a few like Orbiss have learned to speak it.
+
+                The mist helps sustain their bodies. Mist that is warm and fragrant, like the mist in the Upper Sumprushes, is nutritive to them. They also ingest plants and plant-like creatures, like the nature spirits and drink the blood of creatures they can capture.
+
+                The crew of the Barnacle encountered a mistlurker when venturing into the caves of the Timeless Isle. They were surprised when the moss and lichen lining the wall detached itself and began shambling toward them. A choking gas billowed from the mistlurker's many fungal blossoms. The vines and ferns making up its hide regrew rapidly wherever it was struck.
+
+                Mistlurkers are also found on the fungus-covered world Naigtal accessed through Invasion Points. One Mistlurker is known to live on Argus, the Tar Spitter.
+
+                The fog beasts of the Ringing Deeps are noted to be largely passive, dwelling in various areas. The Machine Speakers are not fond of fog beasts, as their fog tends to rust things. A number of them came to inhabit Camp Murroch; causing issues for the camp's 'owner', Clive DelGizmo. They were scared away with static discharge as an idea from the earthen, Danagh, telling Clive that harming them was illogical. When questioned as to where fog beasts came from, Danagh claims their origins are unknown. The earthen believe they are creations or byproducts of titan work. His mentor, Foreman Arbauch, was more superstitious concerning the fog beasts. He claimed harming them would bring bad luck and that they were the byproduct of memories overflowing from the earthen.
+            ]=],
+        },
+    },
+})
+-- === END: mistlurker ===
+
+-- === ENTRY: mushan ===
+-- generated: 0e84d3daaa3f
+NS.RegisterSpecies("mushan", {
+    kind = "species",
+    title = "Mushan",
+    subtitle = "Species",
+    source = "Mushan",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mushan" },
+    facts = {},
+    summary = [=[
+        Mushan, also called mushan beasts, are reptilian beasts found on Pandaria. They are used as beasts of burden by many of the races on the land, including the pandaren and yaungol, as well as some saurok.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Mushan have thick skulls and large teeth as big as daggers. For years, pandaren believed these creatures to be untameable. The first pandaren to do so was Henshi "Limp Along" Homebrew. Though they can be tamed, mushan are voracious beasts that require frequent meals. Mushan merchants claim that riding an ashhide mushan will result in favorable health and increased prosperity. Pandaren raise them as livestock on farms such as those in the Heartland, while the yaungol army keeps easily scared mushan, called Steppebeasts, as a source of food. The saurok train them from a young age to carry an entire warband into battle, as with Galleon and Salyis's Warband.
+
+                Mushan tongue is rich in the nutrients that promote brain growth in kunchong, but they normally eat the beasts whole and fill up quickly. The kunchong matriarch Karanosh has reduced countless mushan to pulp for her hatchlings. Mushan Ribs are an ingredient in Black Pepper Ribs and Shrimp. Mushan Tail Stew is stringy and tasteless unless cooked at high elevation. Mushan Shoulder Steak is dark, gamy, muscular meat that is not terribly appetizing but can make for good livestock feed. While mushan t-bone steak is juicy and fatty meat that is quite tasty. Palehide mushans are considered the tastiest variety. Mushan urine is a great, natural antiseptic.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Mushan are tamable by hunters as part of the Scalehide family, along with kodos, stegodons, and thunder lizards.
+            ]=],
+        },
+    },
+})
+-- === END: mushan ===
+
+-- === ENTRY: mantid ===
+-- generated: 2a25dfcc0d7b
+NS.RegisterSpecies("mantid", {
+    kind = "species",
+    title = "Mantid",
+    subtitle = "Species",
+    source = "Mantid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mantid" },
+    facts = {
+        { "Faction", "Klaxxi, Mantid Empire, Old Gods' forces, Independent" },
+    },
+    summary = [=[
+        The mantid are a race of insectoid creatures native to Pandaria, originally descended from a group of aqir — insect-like spawn of the Old Gods — that settled in the southern parts of ancient Kalimdor. The mantid forced the yaungol out of their homeland Townlong Steppes and devour everything in their path in order to build their own crystalline empire of ruthless warriors and scheming feudal lords.
+
+        During the invasion of Pandaria, the mantid's hundred-year cycle of aggression kicked off a decade too early, leaving the pandaren reeling as the greatest mantid warriors burst through the Serpent's Spine. As the pandaren fought off the worst swarm in recorded history with the aid of the newly arrived Alliance and Horde, it was revealed that Grand Empress Shek'zeer and many of her subjects had been corrupted by the Sha of Fear. The uncorrupted Klaxxi eventually worked with the adventurers to replace the corrupted empress, and later allied themselves with Garrosh Hellscream after he resurrected the Heart of Y'Shaarj. Their paragons took up guard beneath Orgrimmar to protect the heart of their dark former god, but were ultimately defeated during the Siege of Orgrimmar.
+
+        At the time of the Fourth War, Grand Empress Shek'zara ascended the throne, and after N'Zoth was released, she pledged her swarm to the Old God's will. In service of the rising Black Empire, the Grand Empress unleashed her forces upon the Vale of Eternal Blossoms to claim Pandaria in N'Zoth's name, only to be defeated by the Shado-Pan and champions of Azeroth.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Mantid",
+        },
+        {
+            name = "Kunchong",
+        },
+        {
+            name = "Mantid queen",
+        },
+        {
+            name = "Mantid vizier",
+        },
+        {
+            name = "Mantid lord",
+        },
+        {
+            name = "Mantid general",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology and culture",
+            text = [=[
+                The mantid are an intelligent and highly evolved race of insect-like creatures who have menaced the people of Pandaria since prehistoric times. While their society has a queen, they don't operate as a hive mind. They are sentient beings, capable of constructing tall buildings and mastering weapons.
+
+                Mantid act with individual cunning, making them formidable in single combat and unstoppable when their numbers converge. Every mantid generation, the young hatch in incredible numbers and then swarm toward the rest of Pandaria, devouring anything in their path. Only the strongest return. Although the ancient mogu managed to protect their lands by building a gigantic wall between themselves and the mantid, the generational swarms require an all-hands defense of the wall or the very heart of Pandaria will be lost.
+
+                The mantid have poison that chews through the skin and infects the blood. It makes for slow, excruciating death when not treated.
+
+                Newly hatched mantid have only two instincts: kill and feed. They turn on one another, devouring the weak and leaving the strongest to mature. Those hatched during a swarm - the swarmborn - are turned loose on their enemies instead.
+            ]=],
+        },
+        {
+            title = "Kypari trees and amber",
+            text = [=[
+                Amber is the cornerstone of mantid society. Harvested from the great kypari amber trees, they use this material in their architecture, their art, and their technology. Amber is fashioned by ambersmiths into sharpened blades and weapons. Some heroes among the mantid are even preserved in amber for a time in need.
+
+                The empress and her council of Klaxxi safeguard the great trees of Townlong Steppes - known as the "kypari" - as the only source of their precious amber. Legend has it that the kypari once flourished east of the wall, but the mogu cut them all down in their never-ending war against the mantid swarm. The mantid prefer to age Kypari sap before consumption, and use special devices for the process. The design has not changed much over time.
+
+                The kypari trees are sacred to the mantid and are regarded as living shrines steeped in their culture. They are the foundation of mantid society. Each tree carries with it a name bestowed upon it by the mantid. The mantid who live at that tree, be it in the roots, in the branches, in the nooks and crannies, share a name with that tree.
+            ]=],
+        },
+        {
+            title = "Society",
+            text = [=[
+                Mantid society is organized by caste.
+
+                Mantid assaults on the Serpent's Spine are a terrible thing to experience, both as a defender, and as a mantid. Only the smartest, strongest, or most agile of the mantid survive this encounter, and pandaren defenders are slaughtered outright in terrible numbers.
+
+                Mantid survivors make their way back to the great tress, often bearing trophies of their conquests. There, they are welcomed back into the mantid society and take their place among their civilization according to the level of their deeds. With each cycle, the mantid grow stronger. Those who travel beyond the wall are forewarned: any mantid you encounter beyond the wall is a hardened veteran, to be feared and respected.
+
+                Mantid are born with little on their mind but a lust for battle. Participation in a swarm is not only a cultural rite of passage - it is the catalyst for their physical maturation. Only those who return from battle can develop from a swarmborn into a fully aware, individual citizen. Most mantid shed their wings as a rite of passage once they grow strong enough to wield heavy armor and weapons.
+
+                The mantid view other races such as pandaren as "lesser creatures", and take pleasure in slaughtering them by the thousand. However, they do not consider these lesser creatures to be entirely without purpose, nor is their defeat the mantid's true aim. Rather, the mantid make use of their enemies' defenses to cull the weak from their numbers and hone the skills of the strong. As the mantid say: "Battle is an efficient mentor." The purpose of the cycle is not death. It is knowledge.
+
+                While the mantid do use windwool and imperial silk, their preferred material is a type of "fabric" fashioned from the wings of various insectoid creatures - including themselves.
+            ]=],
+        },
+        {
+            title = "The empress",
+            text = [=[
+                Go together. Swarm the Wall.
+                The strong will return. The weak will not.
+                The lesser creatures must die. Sweep them away.
+
+                The empress of the mantid is a force to be feared throughout Pandaria. From her, the nearly endless hosts of the mantid are spawned. The empress sings to her swarm, giving them purpose, her words filling their minds. Her desires are their desires, and they do not hesitate to obey.
+
+                The mantid empress gives orders and direction to her swarm from a distance, speaking directly into their minds. She appears to communicate with them through some form of sound, although one that is apparently inaudible to other races. Her communication can be blocked through sufficient disruption of the sound of this kind.
+
+                Though mantid empresses are long-lived, they are not immortal. A council of mantid elders, known as the Klaxxi, see to the organized transfer of power from one empress to the next. The exact nature of the exchange is extremely secretive, but it appears to involve a trial by combat, with empresses traditionally displaced in their old age by a carefully chosen successor. Remains of the previous empress are fed to her successor. For this reason, the unbroken line of power has extended throughout the entire history of the mantid civilization. Though few in number, the Klaxxi evidently play a pivotal role in shaping and protecting mantid culture. It is unclear if they can directly countermand the will of the empress, however.
+
+                Young mantid "swarmborn" are extremely dependent on the voice of the empress. Without her constant communication, they are left in a fugue, milling aimlessly around, and will not even act to defend themselves or their empress. Indeed, the swarmborn are unable even to recognize the empress without her voice speaking from within their minds.
+
+                Imperial Vizier Zor'lok is the Voice of the Empress, and his words alone inspire the insectoid race's warriors to give their lives without question.
+            ]=],
+        },
+        {
+            title = "Kunchong",
+            text = [=[
+                The cycle of mantid birthing and building revolves around the kunchong, a colossal insect large enough to threaten whole towns by itself. The mantid revere this enormous creature, and when instinct compels it to stampede throughout the continent, eating earth, trees, and lakes, they follow behind, collecting the amber-colored resin it secretes, birthing their young and creating their homes in its wake. If other races’ homes are trampled by the kunchong, it is of little consequence to the mantid. Where the kunchong's shadow falls, they walk. Where they walk, the land is transformed.
+
+                Many of the more mundane pieces of mantid furniture, though amber in color, are actually made from kunchong secretions.
+            ]=],
+        },
+        {
+            title = "Weaponry",
+            text = [=[
+                Mantid weaponry is characterized by large, curving blades of honed amber. Ideal for slicing, these weapons are lightweight and no less durable than those forged from metal. The sword techniques of the mantid are a carefully guarded secret.
+
+                Compared to their Aqir brethren, the mantid are quite adept at using technology to turn the tide of battle, and several sappers, saboteurs, and bombardiers can be found among their ranks. They also use catapults and war wagons.
+            ]=],
+        },
+        {
+            title = "Sound",
+            text = [=[
+                Mantid can generate and hear sounds from a much broader spectrum than those available to the other mortal races. Their innate understanding of extremely high and low frequencies allows mantid to create weapons such as the Sonic Pulse Generator. The sonic pulses delivered from this apparatus can actually tear muscle and organs apart at the cellular level; direct hits can liquefy one’s innards.
+
+                Masters of sound, the mantid long ago found a way to use amber to extend the range of their acoustic casting. In this way, they are able to communicate over vast distances. No army has successfully marched on mantid lands undetected, and even lone travelers are urged caution as their movements are no doubt being watched the moment they venture beyond the wall. The technology behind mantid sound beacons is incomprehensible for non-mantid races. They seem to rely on mantid physiology.
+            ]=],
+        },
+    },
+})
+-- === END: mantid ===
+
+-- === ENTRY: mogu ===
+-- generated: 22dae2ae6d5d
+NS.RegisterSpecies("mogu", {
+    kind = "species",
+    title = "Mogu",
+    subtitle = "Large humanoid",
+    source = "Mogu",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mogu" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Large humanoid" },
+        { "Leader", "Numerous warlords" },
+        { "Organization", "Various clans" },
+        { "Faction", "Mogu empire, Independent" },
+    },
+    summary = [=[
+        The mogu are powerful, magical titan-forged who live in Pandaria. Proud, hateful, and powerful both physically and magically, the mogu are the foremost enemies of the pandaren. They have fought over the future of Pandaria since time immemorial.
+
+        They were created by the Keepers during the ordering of Azeroth to shape and protect the land. An extension of Keeper Ra's will, they were agents of order, obedient and mighty. They would later be afflicted by the Curse of Flesh becoming mortal, eventually losing their way and valuing power and control above all else. Under the reign of Lei Shen the mogu empire was formed and came to dominate Pandaria. They used the Engine of Nalak'sha to form new creatures. They were even able to reverse the curse of flesh among themselves. After the Pandaren revolution and the downfall of the empire, the mogu clans scattered.
+
+        Following the arrival of the Alliance and the Horde, the mogu clans made various attacks to reclaim their former glory from the pandaren in the ensuing chaos. Shan Bu and Zhao-Jin the Bloodletter in particular led their clans against the pandaren-controlled Vale of Eternal Blossoms and Townlong Steppes. After the fall of the newly resurrected Thunder King, the mogu were again defeated.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Clans",
+    subgroups = {
+        {
+            name = "Baruk",
+            leader = "Solux",
+        },
+        {
+            name = "Dojani clan",
+            leader = "Tsah'tal",
+        },
+        {
+            name = "Dokani clan",
+            leader = "Groundbreaker Brojai",
+        },
+        {
+            name = "Gormali clan",
+            leader = "Subjugator Gormal",
+        },
+        {
+            name = "Gurthan clan",
+            leader = "Kuai the Brute",
+        },
+        {
+            name = "Harthak clan",
+            leader = "Ming the Cunning",
+        },
+        {
+            name = "Kao-Tien",
+            leader = "Warlord Kao",
+        },
+        {
+            name = "Kargesh clan",
+            leader = "Haiyan the Unstoppable",
+        },
+        {
+            name = "Korjan clan",
+            leader = "Groundbreaker Brojai",
+        },
+        {
+            name = "Korune clan",
+            leader = "Shan Kien",
+        },
+        {
+            name = "Krasari clan",
+            leader = "Unknown",
+        },
+        {
+            name = "Lei-zhi",
+            leader = "Unknown",
+        },
+        {
+            name = "Rajani",
+            leader = "Stormspeaker Qian",
+        },
+        {
+            name = "Shan'ze clan",
+            leader = "Shan Bu",
+        },
+        {
+            name = "Shao-Tien",
+            leader = "Unknown",
+        },
+        {
+            name = "Stonebound",
+            leader = "Unknown",
+        },
+        {
+            name = "Zan-Tien clan",
+            leader = "Xigan",
+        },
+        {
+            name = "Zian-Ti",
+            leader = "Unknown",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                The Mogu'shan Palace, located in the Vale of Eternal Blossoms, contains some of the secrets of their lost empire, including the titan facilities and libraries. Mogu culture is very heavily influenced by their former masters. Over time, the mogu developed aspects of culture on their own, although main titan principles are still practiced by mogu to this day.
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                Unlike "lesser races" that need schooling in the arts of magic, the ability was innate in the mogu. From what is known about mogu usage of magic, it is clear that their magic users did not fall into known categories, such as mage or warlock. Special emphasis was placed on flesh-shaping or spirit-capture magic. The mogu are flesh-shapers and can create other creatures. They are known to have created the saurok and grummles.
+
+                Death was not final for some mogu, instead being a mere stopover on the path to a new body. Spiritbinders used their foul magic to transfer these spirits from one shell to the next.
+            ]=],
+        },
+        {
+            title = "Slavery",
+            text = [=[
+                In many ways, the mogu are based on brutal strength and terrible cunning. Even with powerful magic at their disposal, the mogu often preferred to use slaves to build their massive monuments. Enslaved humanoids were marked with branding irons. Forged of iron and imbued with spells of subjugation and pain, manacles with inward-facing spikes were forced onto the slave races of the mogu. The blood of many mogu slaves were shed with a bone whip fashioned from the spine of some large and ancient creature. An anatomical dummy of a pandaren was used to document torture techniques.
+
+                When the mogu had exhausted their options for enslaved mortal warriors, they turned their attention to creating armies of animated constructs to do their fighting for them. These terracotta warriors would sometimes sit dormant for centuries.
+
+                In contrast to the unarmed combat and simple weapons of the first pandaren monks, the favored weapons of the mogu were based on fear rather than practicality. They were large, cumbersome, and difficult to wield.
+            ]=],
+        },
+        {
+            title = "Companions",
+            text = [=[
+                Favorite pets of the ancient mogu princes, the dog-like quilen make loyal and fearless companions and mounts. Mogu sorcerers, keepers of the secret to bringing stone to life, prefer stolid stone companions over more beastly familiars.
+            ]=],
+        },
+        {
+            title = "Customs",
+            text = [=[
+                - Mogu warriors often wore heavy "jewelry" such as the Iron Amulet as a demonstration of strength.
+                - The rituals for desecrating a fallen opponent are a well-established part of mogu culture.
+                - Mogu mummify their dead.
+                - Across mogu art and literature, one legend is found, repeated and embellished again and again. It is the legend of Shadow, Storm, and Stone.
+            ]=],
+        },
+        {
+            title = "Government",
+            text = [=[
+                The mogu empire was a meritocracy as well as an absolute monarchy/dictatorship, where the previous regime and/or dynasty must be overpowered and executed. As a part of mogu culture, when a clan's leader is killed, it is customary for rivals to immediately murder his family and thus exterminate the clan lineage forever.
+            ]=],
+        },
+        {
+            title = "Valley of Emperors",
+            text = [=[
+                The mogu view their dead as a collection of parts. Souls could be bound to stone for later use. Flesh and blood could be reforged to extend the lives of those loyal to the emperor. To be buried intact was a symbol of great power and respect. The Valley of Emperors serves as the resting grounds for a hundred generations of warlords, kings, and emperors who once ruled Pandaria.
+            ]=],
+        },
+        {
+            title = "Relations with the Zandalari",
+            text = [=[
+                When the mogu still ruled over Pandaria, they were allied with the Zandalari. However, both the mogu and Zandalari held contempt for one another. The mutual contempt between the two would grow to polite indifference. They trusted the other not to attack because they were confident they would defeat the other. While Zandalari and mogu stood back to back, they did not watch the other and did not see the other falter. The Zandalari assisted them against the embryonic Pandaren empire. Despite being defeated and pushed from the island now called Pandaria, the Zandalari, just like the mogu, remained in Pandaren lore, and slowly turned into Pandaren children's "bogeymen".
+
+                With the mists that once shrouded Pandaria now gone, the Zandalari, curious about Pandaria and their ancient mogu allies, have dispatched forces to Pandaria in an attempt to re-connect with the mogu. It seems they want to help them retake the land from the Pandaren and once again bring it under mogu rule. However, the Zandalari seem too desperate to acquire Pandaren territory and appear to have more motives than just helping out their ancient mogu allies.
+            ]=],
+        },
+        {
+            title = "Appearance",
+            text = [=[
+                Khal'ak once met a mogu, a head and a half taller than she, ebon skinned, strongly built. [He] possessed a leonine aspect that was uniquely suited to Pandaria. His brows, beard, and hair were as white as his flesh was black. When she'd first seen statuary depicting the mogu, she had thought it highly stylized. Meeting them in the flesh dispelled that notion, and seeing them in action suggested that any round softness of form hid only a sharpness of purpose and courage.
+
+                Male mogu stand between a head to a head and a half taller than Zandalari women. In rare cases, they can be taller than a male Zandalari. Some mogu are only about a foot taller than a jungle troll.
+
+                A mogu that is a foot taller than a jungle troll would be around 9'4" tall.
+
+                Mogu blood is black in color.
+            ]=],
+        },
+        {
+            title = "Inspirations",
+            text = [=[
+                - Mogu are inspired by Chinese, Japanese, and Mongolian cultural elements.
+                  - Mogu (魔古, mógǔ) is Chinese for, roughly, "occult ancient" or "devil ancient," and Mogu'shan (魔古山, Mógǔshān) is Chinese for "Mogu Mountain". Although Chinese World of Warcraft uses "魔古" as the official translation, mogu can also mean "mushroom"(蘑菇, mógu)
+                  - The inspiration behind Mogu are likely a combination of Chinese Mogwai/Mogui and Japanese Oni.
+                  - Lei Shen is likely derived of Leishen.
+                  - The conquest by the Mogu in Pandaria resembles the Mongol conquest of China.
+                  - The endless stone mogu army in Mogu'shan Vaults is based on the Terracotta Army.
+                  - Jiang-shi, a special kind of undead mogu, was slated to appear in Pandaria. However, any mention of it was removed and there has been no mention of the creature name in-game. The model has since then been used as spectral creatures for different creatures, even outside Pandaria. Despite this, the jiang-shi have an entry in the bestiary of Mists of Pandaria Signature Series Guide alongside the other Mists of Pandaria races.
+                  - The name "jiang-shi" is a reference to the jiangshi (殭屍, jiāngshī), a nocturnal, vampire-like creature from Chinese folklore that is typically depicted as a reanimated corpse that moves by hopping and drains the life energy of living creatures.
+                  - The mogu, like their quilen pets, bear a striking resemblance to the Chinese guardian lions (also known as Shishi lions or "Foo Dogs"). Indeed, early concept art for the race is labeled "Foo Dog Warrior."
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origin",
+            -- Mentioned: titan-forged, Forge of Wills, Azeroth, World of Warcraft: Chronicle Volume 1, Highkeeper Ra, the Fist of Ra-den
+            -- zones = { "" },
+            text = [=[
+                The mogu are a titan-forged race manufactured by the Forge of Wills during the ordering of Azeroth. They were created to dig out the myriad waterways and rivers of the world. Highkeeper Ra used the artifact known as the Fist of Ra-den, which could channel the fury of storms, to bestow life upon the mogu. Some say that the mogu race was created in the image of Norushen. They were once a legion of stone, heartless and obedient, and by their masters' command, the mogu fought the terrible servants of the Old Gods, shaped the mountains and carved the rivers of the land. The mogu created a magical cradle of life in a hidden valley now known as the Vale of Eternal Blossoms. One of the mogu from this time was Gong'tze the Riverhewer, part of a work-crew led by the earthen known as Commander Artrude.
+
+                For many ages, the mogu guarded the work of the titans, fighting against the mantid swarms. The mogu served the titanic watcher Ra-den when the titans left Azeroth. Those who answered directly to Ra were known as the Rajani. When the Old Gods used the Curse of Flesh on the mogu, they became terrified as their stone forms transformed them into mortal beings. They soon began to breathe, to bleed and to die. But with the flesh came the other curses of mortality: pride and greed, fear and anger. No longer united in purpose, the mogu fought amongst themselves. Powerful mogu warlords gathered up followers and made war on one another. Their battles scorched the land, terrifying the other mortal races.
+
+                Though the curse made the mogu mortal, they later found a way to reverse the process. Despite this, the vast majority of mogu, including Lei Shen, appeared to remain fleshy, though with stone-like features.
+            ]=],
+        },
+        {
+            title = "The Thunder King",
+            -- Mentioned: Age of a Hundred Kings, necromancy, tribe, Ancient Crypt Key (quest), Lei Shen, Thundering Mountain
+            -- zones = { "" },
+            text = [=[
+                During the Age of a Hundred Kings, the mogu found necromancy. Powerful mogu necro-lords ruled their tribes from crypts dug deep beneath the surface.
+
+                It was during this time that Lei Shen was born. Son of a warlord, when he came of age and commanded his own legions, he announced his intent to awaken the gods. Only his most loyal of followers accompanied him where no mogu had dared tread: into the very heart of the Thundering Mountain, the sacred home of the one the mogu had called their master. History does not record what Lei Shen found when he ascended the mountain and disappeared into its vaults. But when he returned, he wielded the power of a thousand storms and declared the mount to be his seat of power. Atop its summit he built a majestic and forbidden city. Armed with the power of storms, Lei Shen, now known as the Thunder King, gathered together his followers and rose to power "the mogu way", eliminating his rivals one by one. Many mogu saw in Lei Shen the unity of purpose that had been lacking in the generations since their masters had fallen silent. They flocked around the Thunder King's banner and eagerly did his bidding as he enslaved the other races, believing - as Lei Shen did - that the "lesser" races should serve the mogu, just as the mogu had once served their masters.
+
+                Possessed of immense size and strength, the mogu built an empire based on might, in which the weak – other races – were subjugated, and the strong – always mogu – ascended to power. Imposing stone monuments and titanic siege engines displayed the power of the mogu to the rest of the land. They turned their strength on the lesser inhabitants of Pandaria, shaping flesh to their whims as they shaped rock. The great Serpent's Spine wall, which separates the Townlong Steppes and the Dread Wastes from the rest of Pandaria, was built by the mogu's slaves during the rule of Lei Shen.
+            ]=],
+        },
+        {
+            title = "Pandaren revolution",
+            -- Mentioned: An Ancient Legend, Pandaria, pandaren, Vol'jin: Shadows of the Horde, Emperor Tsao, Emperor Lao-Fe
+            -- zones = { "" },
+            text = [=[
+                12,000 years ago, mogu emperors ruled Pandaria, keeping the gentle pandaren as their slaves. The lucky ones clowned enough to entertain their mogu masters. Those pandaren lived in stone palaces, and their lives knew relative luxury. But that luxury ended when a joke offended and only the snapping of a spine or the popped removal of a head could inspire more mogu laughter. Throughout many emperors' reigns, the pandaren may have attempted several failed uprisings. Although Emperor Tsao reformed the slave laws, allowing the pandaren more freedom, his successor's actions led to the downfall of the mogu empire. Emperor Lao-Fe was brutal and had very severe and strict rules on slaves. He ruled with a no-weapon policy, but the pandaren, through tenacity, diplomacy, and a unique form of unarmed combat, staged a successful revolution that deposed the mogu and established an empire that would prosper for thousands of years. One hundred years after the downfall of the mogu empire, the Zandalari launched a full-scale invasion of Pandaria to destroy the Pandaren empire and restore the rule of the land to their mogu allies. The mogu clans, no longer led by a central ruler, began to break up and fall. However, the majority of mogu clans assisted the Zandalari in their invasion, launching raids of pandaren towns, villages, and farms. The Zandalari penetrated deep into Pandaria, and besieged Dawn's Blossom. Despite their attempts, the attacking forces eventually lost the battle, turning the tide of the war and causing a Zandalari retreat. After the war, the mogu clans scattered completely, and most of them were not seen again for centuries. Warlords and emperors that were killed, were buried in Tu Shen Burial Ground by pandaren.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Xin the Weaponmaster, Vale of Eternal Blossoms, Townlong Steppes, First Emperor, Zandalari, Lei Shen
+            -- zones = { "" },
+            text = [=[
+                After millennia of prosperous rule by the pandaren, mogu scouts returned to the land. However, it seems the mogu had something much grander planned than just scouting the world. A few mogu clans began attacking regions of Pandaria, gaining control of small towns and farmlands. A few clans had become united by a new king, Xin the Weaponmaster, whose lofty dreams of conquest threatened the region. However, despite his attempts, Xin was killed before any of his plans could come to fruition.
+
+                The mogu later stepped up their attacks, launching full-scale assaults on the Vale of Eternal Blossoms and Townlong Steppes, besieging Niuzao Temple. Every defeat they suffered seemed to strengthen them, as new waves of mogu began to appear, now reunited with the Zandalari, who had returned to Pandaria. Having rebuilt their former alliance, the Zandalari began to fulfill an ancient prophecy to resurrect the First Emperor. The mogu launched a full-scale assault in a last attempt to reconquer Pandaria.
+
+                The mogu craved the domain they once held, and to regain it were willing to sweep usurpers and invaders alike into the dust. Awakened from his tomb by his old Zandalari allies, Lei Shen returned, promising to reclaim his ancient empire. The Thunder King reemerged on the Throne of Thunder that served as his seat of power, gathering armies from all over Pandaria to his island citadel.
+
+                Once more the heroes of the Horde and Alliance were called forth to take on this threat, doing so in the midst of their own dark and bloody war reignited by the decimation of Theramore and the betrayal that split the Kirin Tor. Waging war on two fronts isn’t easy and the Shado-Pan had no interest in anything more than using the power of both factions to put down a more clear and present danger.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Baruk, Dokani, Zan-Tien, Zul, Kao-Tien, Warlord Kao
+            -- zones = { "" },
+            text = [=[
+                Following Lei Shen's defeat at the Throne of Thunder, the mogu splintered and began warring for dominance. Many new clans arose from the ashes, including the Baruk, Dokani, and Zan-Tien.
+
+                Promised a new empire by Zul, the Kao-Tien mogu led by Warlord Kao and Vilnak'dor, attacked the Zandalari at Warport Rastari in Zuldazar. In truth, it was a distraction so that Zul could begin his coup against Rastakhan. At the Temple of the Prophet and the Temple of Rezan, more mogu appeared to aid Zul after his rebellion became public. The Lei-zhi mogu aided some of Zul's followers in leading a mutiny aboard several ships at the Isle of Fangs and Tusk Isle.
+
+                The Shado-Pan followed the mogu to Zandalar and spied on them at Warport Rastari.
+
+                In addition to aiding Zul in his revolt, several mogu clans have sought the power of the Azerite, claiming that, similar to the tol'vir and black dragonflight, the power of the earth is theirs by right. The powerful mogu necromancers known as the necrolords were disturbed from their rest recently by the world's wound in unknown numbers.
+
+                In the years following the Siege of Orgrimmar, the Vale of Eternal Blossoms was restored to its original state and the Rajani clan loyal to Highkeeper Ra was restored. However, with N'Zoth released from his prison, the warring Baruk, Dokani, and Zan-Tien took advantage of the chaos and descended upon the Vale to claim it. In addition, the Zan-Tien sought to capture the Engine of Nalak'sha. Together with adventurers, the Rajani, Shado-Pan, and Golden Lotus defended the vale.
+            ]=],
+        },
+    },
+})
+-- === END: mogu ===
+
+-- === ENTRY: merciless_one ===
+-- generated: d4cc033e27b5
+NS.RegisterSpecies("merciless_one", {
+    kind = "species",
+    title = "Merciless one",
+    subtitle = "Species",
+    source = "Merciless one",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "merciless one" },
+    facts = {
+        { "Environment", "Underwater" },
+        { "Faction", "Old Gods' forces" },
+    },
+    summary = [=[
+        Merciless ones, also called mindbenders, mind-squids, mindstealers, and zoatroids, are octopus-like cyclopean parasitic aberrations related to the Old Gods, primarily found alongside naga forces. They are capable of attaching themselves to (and/or devouring) the heads of sapient beings in order to enslave them. Part of the process involves using an internal organ to assail their victim's minds with a deafening psychic scream. These octopus-like creatures have long been one of Azeroth's mysteries, and seem to be built for the sole purpose of serving the Old Gods and drive people insane. They are apparently somehow related to the squid-like kraken, who physically resemble them but are far larger. Artisan Itanu refers to mindbenders as the "children" of the kraken patriarch Ozumat, who once attached himself to the head of Neptulon in a manner similar to a merciless. In addition, the spawn of the kraken Jiao are also merciless ones.
+
+        Merciless ones have beaks. Apparently they are also quite smelly.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Amorphic Cognitor",
+        },
+        {
+            name = "Ancient Mindbender",
+        },
+        {
+            name = "Deep Subjugator",
+        },
+        {
+            name = "Infesting Mindeater",
+        },
+        {
+            name = "Jiao Spawn",
+        },
+        {
+            name = "Lesser Zoatroid",
+        },
+        {
+            name = "Merciless Aberration",
+        },
+        {
+            name = "Merciless Mindeater",
+        },
+        {
+            name = "Merciless One",
+        },
+        {
+            name = "Parasitic Mindstealer",
+        },
+        {
+            name = "Primordial Mindbender",
+        },
+        {
+            name = "Sunken Terror",
+        },
+        {
+            name = "Writhing Willbreaker",
+        },
+        {
+            name = "Zoatroid",
+        },
+        {
+            name = "Zoatroid",
+        },
+        {
+            name = "Zoatroid Harvester",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Ozumat, faceless ones, kvaldir, Visions of the Past: The Slaughter of Biel'aran Ridge, adventurer, Abyssal Maw
+            -- zones = { "" },
+            text = [=[
+                Merciless ones fought alongside Ozumat and faceless ones against the kvaldir in the past.
+
+                In the present, the merciless ones were first seen by the adventurer before the assault on the Abyssal Maw, recruiting/possessing gilgoblins. Following Neptulon's capture, Erunak Stonespeaker was abducted by the naga and enslaved by the merciless one Mindbender Ghur'sha within the Throne of the Tides.
+
+                The Sashj'tar naga used Writhing Willbreakers to control captured vrykul from Jandvik.
+
+                Merciless ones infected shipments at Anglepoint Wharf in Tiragarde Sound, latching onto the workers who are then controlled to in turn spread more merciless ones into the shipments.
+
+                A great many merciless ones were seen in the service of Queen Azshara and N'Zoth during Nazjatar storyline. Called "zoatroids," they are bred in massive numbers in two locations: The Chamber of Harvesters in the deep tunnels of northern Nazjatar and watched over by the Shirakess naga, and The Hatchery which is protected by a massive merciless one known as Orgozoa.
+            ]=],
+        },
+    },
+})
+-- === END: merciless_one ===
+
+-- === ENTRY: molten_giant ===
+-- generated: 82d333315217
+NS.RegisterSpecies("molten_giant", {
+    kind = "species",
+    title = "Molten giant",
+    subtitle = "Species",
+    source = "Molten giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "molten giant" },
+    creatureTypes = { "Giant" },
+    facts = {
+        { "Environment", "Warm mountains and underground" },
+        { "Faction", "Smolderon's forces, Independent, Formerly:, Ragnaros' forces (Old Gods' forces)" },
+    },
+    summary = [=[
+        Molten giants, also known as magma giants or magma destroyers, are enormous fire elementals that resemble titan-forged mountain giants. They are native to the Firelands, but some have been pulled into Azeroth by . Though ultimately loyal to Ragnaros, the giants are kept in line by the heavy-handed rule of .
+
+        These elementals are powerful, unpredictable and violent. The summoning and controlling of molten giants is forbidden by the Earthen Ring, as the use of such coercion could anger the elements and trigger an event similar to the Cataclysm. However, during the attack on Theramore Isle, ordered his dark shaman to force molten giants into battle.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Fiery Behemoth",
+        },
+        {
+            name = "Flarecore Golem",
+        },
+        {
+            name = "Molten Colossus",
+        },
+        {
+            name = "Molten Destroyer",
+        },
+        {
+            name = "Molten Flamefather",
+        },
+        {
+            name = "Molten Giant",
+        },
+        {
+            name = "Molten Lord",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In the TCG",
+            text = [=[
+                Molten destroyers are the stronger, tougher brethren of the molten giants, and stand guard deeper in the Molten Core.
+            ]=],
+        },
+    },
+})
+-- === END: molten_giant ===
+
+-- === ENTRY: mongoose ===
+-- generated: 4f823b595029
+NS.RegisterSpecies("mongoose", {
+    kind = "species",
+    title = "Mongoose",
+    subtitle = "Species",
+    source = "Mongoose",
+    aliases = { "mongoose_creature" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mongoose" },
+    facts = {},
+    summary = [=[
+        Mongooses are dangerous carnivores, well known for their ability to hunt venomous snakes that could kill much larger creatures, contrary to their benign appearance. The mongooses are even prized for their ability to drive off the poisonous reptiles. Mongoose pups prefer long grass where only their mothers can find them.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mongoose ===
+
+-- === ENTRY: marmot ===
+-- generated: de035fa8d818
+NS.RegisterSpecies("marmot", {
+    kind = "species",
+    title = "Marmot",
+    subtitle = "Species",
+    source = "Marmot",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "marmot" },
+    facts = {},
+    summary = [=[A marmot is generally a large ground squirrel. The brown marmot is the most well known.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In World of Warcraft",
+            text = [=[
+                In World of Warcraft, the most common type of marmot, the Brown Marmot, is only seen in the Blade's Edge Mountains area.
+
+                You can control another type of marmot besides the Brown Marmot, simply called a Marmot, when you are on the quest The Smallest Creatures by using the Kodohide Drum by a cave near Bloodmaul Camp. Note that the "Brown Marmot" become the "Marmot" when controlled by a player.
+
+                The Borean Marmot can be found around the Borean Tundra.
+
+                In Ulduar, Brann Bronzebeard yells to Archmage Rhydian, "Sneak?! What do you think we are, marmots?"
+            ]=],
+        },
+        {
+            title = "As a companion",
+            text = [=[
+                - Alloyed Alleyrat can be captured in pet battles in Operation: Mechagon.
+                - Borean Marmot can be captured in pet battles in Borean Tundra.
+                - Brown Marmot can be captured in pet battles in The Hinterlands.
+                - Mechagon Marmot, Scrapyard Tunneler and Specimen 97 can be captured in pet battles on Mechagon Island.
+                - Rooter (item) is a mechanical marmot rewarded from Pet Emporium.
+                - Sneaky Marmot is purchased from Griftah in the Hall of Shadows for 10,000 Coins of Air.
+                - Vale Marmot can be captured in pet battles in Stormsong Valley.
+                - Yellow-Bellied Marmot can be captured in pet battles in Twilight Highlands.
+            ]=],
+        },
+    },
+})
+-- === END: marmot ===
+
+-- === ENTRY: mastiff ===
+-- generated: 421595685a83
+NS.RegisterSpecies("mastiff", {
+    kind = "species",
+    title = "Mastiff",
+    subtitle = "Species",
+    source = "Mastiff",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mastiff" },
+    facts = {},
+    summary = [=[
+        Mastiffs are a breed of dogs found primarily in Lordaeron. They appear to be common pets and companions of human societies, including vrykul. While mostly found domesticated, wild mastiffs can also be found in Gilneas. The Alterac brewhound is a type of mastiff bred for rescue.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Mastiffs are tameable by hunters as part of the Hound pet family.]=],
+        },
+    },
+})
+-- === END: mastiff ===
+
+-- === ENTRY: maghar_orc ===
+-- generated: e0328f2b10a0
+NS.RegisterSpecies("maghar_orc", {
+    kind = "species",
+    title = "Mag'har orc",
+    subtitle = "Species",
+    source = "Mag'har orc",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mag'har orc" },
+    facts = {
+        { "Leader", "Outland:, - Alternate Draenor / Azeroth:" },
+        { "Organization", "Clans" },
+        { "Faction", "Horde, The Mag'har (Bleeding Hollow clan, Warsong clan, Frostwolf clan), Warsong Offensive, Earthen Ring, Lower City, True Horde, Alternate Draenor:, alternate Mag'har (alternate Blackrock clan, alternate Bleeding Hollow clan, alternate Burning Blade clan, Frostwolf clan, Laughing Skull clan, alternate Shadowmoon clan, alternate Shattered Hand clan, alternate Thunderlord clan, alternate Warsong clan), Iron Horde" },
+    },
+    summary = [=[
+        The Mag'har orcs ("uncorrupted" in Orcish), also known as "brown orcs", are the orcs that escaped the corruption of the Burning Legion and thereby retained their natural brown or gray skin color. On Draenor, they were a result of isolation from the Old Horde due to being quarantined in Garadar, as a virulent plague known as the "red pox" spread among the orcish clans. They have a noble shamanistic tradition cultivating a mighty tribal society that was centered around survival, regulating themselves through ritualized combat and personal honor. On the alternate Draenor, the orcs did not take up the fel because of the intervention of Garrosh Hellscream, causing them to remain uncorrupted.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Architecture",
+            text = [=[
+                The architecture of the Mag'har seems to be inspired from the orcish buildings from Warcraft: Orcs & Humans. This suggests that during the First War, orcs used similar building types to those back at home on Draenor. However, over time, their buildings become more and more "warlike" and less nomadic. Those back on Draenor/Outland never changed their building style.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Outland Mag'har",
+            -- Mentioned: Blood Pact, Mannoroth, red pox, clan, Geyah, village
+            -- zones = { "" },
+            text = [=[
+                Years prior to the Blood Pact with Mannoroth, a virulent plague known as the "red pox" spread among the orcish clans, and Geyah established a quarantine village in Nagrand, naming it Garadar after Garad. Those who were quarantined managed to avoid the corruption that plagued even their parents and the rest of the world. The orcs, and Nagrand, came to be referred to as "Mag'har" — which in Orcish means "uncorrupted".
+            ]=],
+        },
+        {
+            title = "The Burning Crusade",
+            -- Mentioned: invasion of Outland, Greatmother Geyah, Garrosh Hellscream, Grommash Hellscream, Jorin Deadeye, Kilrogg Deadeye
+            -- zones = { "" },
+            text = [=[
+                By the time of the invasion of Outland, the leader of the Mag'har was still the venerable Greatmother Geyah, an old and wise orc, yet she recently fell extremely ill. Garrosh Hellscream, the son of Grommash Hellscream, served as the Mag'har's military chief, aided by Jorin Deadeye, son of Kilrogg Deadeye, the former chieftain of the Bleeding Hollow clan. Garrosh was to succeed Geyah as chieftain of the Mag'har should she pass. When Warchief Thrall of the New Horde met with the Mag'har, he reconnected with the old traditions, and the Mag'har subsequently joined the Horde, where they taught the orcs about their past and the old ways.
+
+                Several Mag'har orcs also traveled to Shattrath City, allying with Lower City. The Laughing Skull Ruins were once inhabited by the Mag'har before the location was taken by the Warmaul.
+
+                The Mag'har outpost of Sunspring Post was sacked by the Murkblood tribe of Broken. They killed roughly a thousand Mag'har orcs and dumped their bodies in the lake. Otonbu the Sage worried that catastrophe would set back any chance of peace between the Mag'har and the Kurenai, another tribe of Broken, for years.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Orgrimmar, Lich King, Alliance, Deathwing, Pandaren Campaign, Azeroth
+            -- zones = { "" },
+            text = [=[
+                Garrosh was the first Mag'har to set foot in Orgrimmar. A number of Mag'har joined the Horde's war effort, notably during the campaign against the Lich King and the Alliance, Deathwing, and in the Pandaren Campaign. Mag'har orcs in the Horde became a more common sight once Garrosh became its Warchief.
+
+                Among the Mag'har who joined Garrosh on Azeroth are Dranosh Saurfang, Cromush, Grebo, Glubgok, Lucretia, Saurboz, Gash'nul, Rok'nah, Dalgan, and Ishi. Even children like Namond and Gogu ventured beyond the Portal. Korgol Crushskull can be found at the Darkmoon Faire. Mag'har war drummers also participate in the assault on the Seething Shore.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Horde, Garrosh Hellscream, Warchief, Underhold, Kor'kron, True Horde
+            -- zones = { "" },
+            text = [=[
+                While many members of the Horde rebelled against Garrosh Hellscream's reign as Warchief, many loyal Mag'har sided with him and could be found in Orgrimmar and the Underhold as part of the Kor'kron and the True Horde.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Burning Legion, third invasion, several Mag'har orcs, Broken Shore
+            -- zones = { "" },
+            text = [=[During the Burning Legion's third invasion, several Mag'har orcs were captured on the Broken Shore.]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Kosh'harg, Durotar, Outland, Jorin Deadeye, Azeroth, Bleeding Hollow clan
+            -- zones = { "" },
+            text = [=[
+                When the Kosh'harg festival tradition was renewed in Durotar, many Mag'har made the trip from Outland. Jorin Deadeye intended to reunite the Azerothian and Mag'har branches of the Bleeding Hollow clan, seeing that the future of the orcs was there.
+            ]=],
+        },
+        {
+            title = "Alternate Draenor Mag'har",
+            -- Mentioned: Alliance, Horde
+            -- zones = { "" },
+            text = [=[
+                For untold generations, the orc clans of alternate Draenor battled one another in endless war. But when alternate Gul'dan offered them the blood of his demonic masters, the disparate tribes of Mag'har—the orcish word for "uncorrupted"—refused the dark bargain and banded together to drive out the Burning Legion. United under the leadership of alternate Grommash Hellscream, the Mag'har pledged to one day repay Azeroth's heroes for aiding their cause. As war against the Alliance intensifies, the Horde must call upon the might of the Mag'har to seize victory.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Eitrigg, Varok Saurfang, Sylvanas Windrunner, Overlord Geya'rah, battle at the Gates of Orgrimmar, Mak'gora
+            -- zones = { "" },
+            text = [=[
+                A lot of Mag'har from the alternate Draenor, enough to field a significant force, have joined the Horde through efforts of Eitrigg.
+
+                As the Horde divided itself between Varok Saurfang and Sylvanas Windrunner, Overlord Geya'rah and the majority of the Mag'har sided with Sylvanas. During the battle at the Gates of Orgrimmar, Saurfang challenged Sylvanas to Mak'gora, which ended with his death and Sylvanas abandoning the Horde. In the aftermath, Geya'rah and the Mag'har bent the knee to Saurfang's revolutionaries and took to patrolling Orgrimmar in order to help secure the city from the Banshee loyalists.
+
+                Following the death of N'Zoth, the leaders of the Horde gathered together within the Orgrimmar Embassy with Geya'rah representing the Mag'har and subsequently joined the Horde Council, a conglomerate of leaders who would represent their people's interests, which was created to lead the Horde.
+
+                Amid the armistice at the end of the Fourth War, Overlord Geya'rah and her Mag'har were granted Hammerfall.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Khaz Algar, Xal'atath, The Fleet Arrives, Warsong, Horde embassy, Dornogal
+            -- zones = { "" },
+            text = [=[
+                Geya'rah and the Mag'har were amongst the Horde reinforcements that arrived to Khaz Algar for the fight against Xal'atath, with the Warsong serving as guards for the Horde embassy within Dornogal.
+            ]=],
+        },
+    },
+})
+-- === END: maghar_orc ===

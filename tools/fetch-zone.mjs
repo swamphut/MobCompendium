@@ -45,6 +45,8 @@ import {
     generateNamedMobLua,
     upsertEntryBlock,
     mergeSpeciesAliases,
+    filterSafeAliasIDs,
+    reclaimPrimaryNpcIdFromAliases,
     findSpeciesFileForCanonical,
     speciesExists,
     findNamedMobInZones,
@@ -585,6 +587,10 @@ async function fetchZone(opts) {
             continue;
         }
 
+        if (parsed.aliasIDs && parsed.aliasIDs.length > 0) {
+            parsed.aliasIDs = filterSafeAliasIDs(entryKey, parsed.aliasIDs);
+        }
+
         const block = generateNamedMobLua(parsed, { speciesId: null });
         if (opts.dryRun) {
             (existingFile ? stats.mobsUpdated : stats.mobsAdded).push(label);
@@ -604,6 +610,9 @@ async function fetchZone(opts) {
                 block,
                 opts.overwrite
             );
+            if (parsed.npcID != null) {
+                reclaimPrimaryNpcIdFromAliases(parsed.npcID, entryKey);
+            }
             touchedZoneFiles.add(destFile);
             if (action === "updated") {
                 stats.mobsUpdated.push(label);

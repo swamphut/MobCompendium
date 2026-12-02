@@ -2196,3 +2196,139 @@ NS.RegisterSpecies("furies", {
     },
 })
 -- === END: furies ===
+
+-- === ENTRY: fly ===
+-- generated: d6e8db65c57a
+NS.RegisterSpecies("fly", {
+    kind = "species",
+    title = "Fly",
+    subtitle = "Species",
+    source = "Fly",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fly" },
+    facts = {},
+    summary = [=[Flies are largely unimportant but can be a nuisance. Bloodflies are found in Drustvar.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: fly ===
+
+-- === ENTRY: fire_spider ===
+-- generated: ddb45c31bb80
+NS.RegisterSpecies("fire_spider", {
+    kind = "species",
+    title = "Fire spider",
+    subtitle = "Species",
+    source = "Fire spider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fire spider" },
+    facts = {},
+    summary = [=[Fire spiders are elemental fire spiders found in the Firelands, Azeroth, and alternate Draenor.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Despite being native to the Firelands, they aren't that much different from the spiders found on Azeroth, aside from being slightly more fire-oriented. They bite, they spin webs, they spit burning venom, and they capture their prey in cocoons of searing silk for later consumption. The fire spiders grow to huge sizes — the 12-foot-long ones in the Molten Front are actually the small ones. Fire spider venom is boiling hot, and the fluid they use to spin their webs is unbelievably viscous.
+
+                Beth'tilac, the enormous matriarch of the Cinderweb brood, and her merciless offspring feed by sucking the magma and fire from the corpses of fire elementals. Not only are the Cinderweb spiders vicious and predatory, but their numbers appear to be endless. The Cinderweb Spinners appear to be the caretakers of Beth'tilac's brood, and they lay their eggs among the stone pillars of the Widow's Clutch in the Molten Front. Cinderweb eggs are squishy, gel-like sacs in which tiny spiders incubate.
+
+                Fire spiders are not allied with Ragnaros in a literal sense, but they are still a danger to the cause of the druids of Mount Hyjal and should be treated as such.
+
+                The blisteringly hot molten hatchlings of Searing Gorge camouflage themselves by blending in with oozing magma.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Fire spiders are tameable by hunters as part of the Spider pet family. Only the smaller ones are tameable.
+            ]=],
+        },
+    },
+})
+-- === END: fire_spider ===
+
+-- === ENTRY: frost_wolf ===
+-- generated: 709995334a83
+NS.RegisterSpecies("frost_wolf", {
+    kind = "species",
+    title = "Frost wolf",
+    subtitle = "Species",
+    source = "Frost wolf",
+    aliases = { "frost_wolves" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "frost wolf" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Frost wolves (or frostwolves) are a species of arctic wolves native to Draenor and especially the cold heights of Frostfire.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Wild frostwolves usually hunt anything they can catch, with the fastest among them eating well, but some wolves also established a deeper bond with the so-called Frostwolf clan. These wolves hunt with their orcish partners, keeping them warm when their clothes are not enough, alerting them about strangers. And in return, the clan makes sure the wolves are well fed, that their injuries are healed, and their cubs need not fear predators scouring the mountains during the birthing times. The clan's wolves eventually followed their partners in Azeroth following their exile to Alterac Valley.
+
+                A first-fang is the first of many shed by an adolescent frost wolf pup when their adult teeth begin growing. The Frostwolf Orcs often keep the first-fang of their animal companion as good luck charms.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Frost wolves are tameable by hunters as part of the Wolf pet family.]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[Frost wolves are creeps that can be encountered in the Northrend tileset.]=],
+        },
+    },
+})
+-- === END: frost_wolf ===
+
+-- === ENTRY: felbat ===
+-- generated: 0e9a182ff505
+NS.RegisterSpecies("felbat", {
+    kind = "species",
+    title = "Felbat",
+    subtitle = "Species",
+    source = "Felbat",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "felbat" },
+    creatureTypes = { "Demon" },
+    facts = {
+        { "Faction", "Burning Legion, Illidari" },
+    },
+    summary = [=[
+        Felbats or fel bats are a race of winged, gargoyle-like demons. The Burning Legion breeds them as flying mounts for their soldiers, but many felbats have also been enslaved by the Illidari as mounts.
+
+        A felbat's fire never burns its master. Felbats breed like rabbits. They see light on a different wavelength than most other races, as seen when Lixahl observed the Slayer and the Illidari. It seems that their vision is focused on magic or fel. Their bodies stink of sulfur. While adult felbats have two wings, two arms, and two legs, their pups resemble normal bats in that they have only two wings and two legs.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Novel Lore",
+            -- Mentioned: Xaraax, Hidden citadel, Hellfire Peninsula, Cataclysm, Azeroth, Makasa Flintwill
+            -- zones = { "" },
+            text = [=[
+                Several felbats served Highlord Xaraax in the Hidden citadel in Hellfire Peninsula some time after the Cataclysm on Azeroth. They fought against Makasa Flintwill's army when they attacked the stronghold in order to free Aramar and Greydon Thornes. After Malus killed Xaraax on the top of the citadel and was transformed by fel, he called his demonic minions and the felbats came, fighting against the former Hidden and Makasa's closest friends. As they fought, Karrga and Throgg played the whack-a-bat game. Eventually, most demons were defeated and when Malus died, the rest of the felbats dispersed in all directions, fleeing the citadel.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion, Azeroth, Mardum, Lixahl, Slayer, To Fel and Back (quest)
+            -- zones = { "" },
+            text = [=[
+                A vast number of felbats participated in the third invasion of Azeroth.
+
+                A large felbat breeding ground is located on Mardum. The Illidari have been capturing the pups and trying to train them up for their efforts against the Legion, but have recently also captured the matriarch, Lixahl, which the Slayer must pummel into submission, pursue and finally defeat before being able to bond with her.
+
+                They were also encountered on Niskara, Argus, and Invasion Points.
+            ]=],
+        },
+    },
+})
+-- === END: felbat ===

@@ -446,3 +446,29 @@ NS.RegisterSpecies("rylak", {
     },
 })
 -- === END: rylak ===
+
+-- === ENTRY: raccoon ===
+-- generated: 96435031f496
+NS.RegisterSpecies("raccoon", {
+    kind = "species",
+    title = "Raccoon",
+    subtitle = "Species",
+    source = "Raccoon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "raccoon" },
+    creatureTypes = { "Critter" },
+    facts = {},
+    summary = [=[
+        Raccoons are small mammals native to Pandaria.
+
+        Some druids say pandaren and raccoons are distant cousins, but never when a pandaren can hear them. Many young raccoons rail against their strict curfews, complaining that dawn is way too early to go to bed. A goblin alchemist once claimed that the bite of a raccoon gave him the gift of prophecy. Turns out, it was just rabies.
+
+        There's a raging debate over whether tanukis are raccoons or dogs, but the distinction seems trivial when they're gnawing on your femur.
+
+        The taciturn bandicoon's diet consists mostly of apples. Bandicoons are considered master thieves, and they love snacking on fish, and for that they are loathed by anglers.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: raccoon ===

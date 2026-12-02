@@ -296,3 +296,296 @@ NS.RegisterNamedMob(9699, {
     },
 })
 -- === END: 9699 ===
+
+-- === ENTRY: 64807 ===
+-- generated: 75bd25e89ebf
+NS.RegisterNamedMob(64807, {
+    name = "Resilient Roach",
+    subtitle = "Roach",
+    aliasIDs = { 64238, 117502 },
+    species = "roach",
+    source = "Resilient Roach",
+    facts = {
+        { "Race", "Roach" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Resilient Roaches are roaches found in the Dread Wastes, Broken Shore, and Antorus, the Burning Throne.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                The roaches of the Dread Wastes dwell in the shadows. Some people swear the shadows travel with them.
+            ]=],
+        },
+    },
+})
+-- === END: 64807 ===
+
+-- === ENTRY: 58696 ===
+-- generated: 66d5bcff6a07
+NS.RegisterNamedMob(58696, {
+    name = "Garden Frog",
+    subtitle = "Frog",
+    aliasIDs = { 63002 },
+    species = "frog",
+    source = "Garden Frog",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Garden Frogs are frogs located at the Arboretum in the Jade Forest and in Highmountain.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                One of the stranger nuisances to horticulturalists, garden frogs can cause untold damage to gardens.
+            ]=],
+        },
+    },
+})
+-- === END: 58696 ===
+
+-- === ENTRY: 64761 ===
+-- generated: bb3b2a0864ec
+NS.RegisterNamedMob(64761, {
+    name = "Jumping Spider",
+    subtitle = "Spider",
+    aliasIDs = { 63715 },
+    species = "spider",
+    source = "Jumping Spider",
+    facts = {
+        { "Race", "Spider" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Jumping Spiders are spiders located throughout the Jade Forest and in Leyhollow in Azsuna.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                This terrifying and highly venomous species leaps onto its prey from the Jade Forest's dense canopy.
+            ]=],
+        },
+    },
+})
+-- === END: 64761 ===
+
+-- === ENTRY: 64774 ===
+-- generated: 83dbc69030c2
+NS.RegisterNamedMob(64774, {
+    name = "Leopard Tree Frog",
+    subtitle = "Frog",
+    aliasIDs = { 63919 },
+    species = "frog",
+    source = "Leopard Tree Frog",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Leopard Tree Frogs are frogs located in Serpent's Heart in the Jade Forest and in Gorgrond.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[The leopard tree frog was named for the way it pounces from branch to branch.]=],
+        },
+    },
+})
+-- === END: 64774 ===
+
+-- === ENTRY: 64775 ===
+-- generated: 06d8bd6ab8d2
+NS.RegisterNamedMob(64775, {
+    name = "Masked Tanuki",
+    subtitle = "Raccoon",
+    aliasIDs = { 151988, 63003 },
+    species = "raccoon",
+    source = "Masked Tanuki",
+    facts = {
+        { "Race", "Raccoon" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Masked Tanuki are raccoons found throughout the Jade Forest. They also appear in Snowblossom Village.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                There's a raging debate over whether tanukis are raccoons or dogs, but the distinction seems trivial when they're gnawing on your femur.
+            ]=],
+        },
+    },
+})
+-- === END: 64775 ===
+
+-- === ENTRY: 64800 ===
+-- generated: 2e56413421ab
+NS.RegisterNamedMob(64800, {
+    name = "Spiny Terrapin",
+    subtitle = "Dragon turtle",
+    aliasIDs = { 63293 },
+    species = "dragon_turtle",
+    source = "Spiny Terrapin",
+    facts = {
+        { "Race", "Dragon turtle" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Spiny Terrapins are dragon turtles located in the Krasarang Wilds, the Jade Forest, and Unga Ingoo.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                "Angering a spiny terrapin will cause it to withdraw into its shell and begin to spin wildly towards an attacker."
+            ]=],
+        },
+    },
+})
+-- === END: 64800 ===
+
+-- === ENTRY: 110951 ===
+-- generated: 8202495459fa
+NS.RegisterNamedMob(110951, {
+    name = "Jungle Grub",
+    subtitle = "Caterpillar",
+    aliasIDs = { 63304 },
+    species = "caterpillar",
+    source = "Jungle Grub",
+    facts = {
+        { "Race", "Caterpillar" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Jungle Grubs are caterpillars located throughout the Krasarang Wilds. Others appear in Suramar.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                These little green grubs are native to wilds of Pandaria. Its verdant coloration camouflages it from would-be predators.
+            ]=],
+        },
+    },
+})
+-- === END: 110951 ===
+
+-- === ENTRY: 64784 ===
+-- generated: faec1eebcf69
+NS.RegisterNamedMob(64784, {
+    name = "Malayan Quillrat",
+    subtitle = "Porcupine",
+    aliasIDs = { 63094 },
+    species = "porcupine",
+    source = "Malayan Quillrat",
+    facts = {
+        { "Race", "Porcupine" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Malayan Quillrats are porcupines located throughout the Valley of the Four Winds, Veiled Stair, and eastern Krasarang Wilds.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Many believe that the quillrat is able to shoot its spines at aggressors.]=],
+        },
+    },
+})
+-- === END: 64784 ===
+
+-- === ENTRY: 60761 ===
+-- generated: 4fecdac7fc51
+NS.RegisterNamedMob(60761, {
+    name = "Shore Crab",
+    subtitle = "Crab",
+    aliasIDs = { 61158 },
+    species = "crab",
+    source = "Shore Crab",
+    facts = {
+        { "Race", "Crab" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Shore Crabs are crabs located on various shores around Azeroth.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=["These arthropods line many Azerothian shores and seek to fulfill their one true desire: to pinch."]=],
+        },
+    },
+})
+-- === END: 60761 ===
+
+-- === ENTRY: 65757 ===
+-- generated: e290e15530cf
+NS.RegisterNamedMob(65757, {
+    name = "Azure Flutterwing",
+    subtitle = "Moth",
+    species = "moth",
+    source = "Azure Flutterwing",
+    facts = {
+        { "Race", "Moth" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Azure Flutterwings are moths found in the Townlong Steppes and the Valley of the Four Winds.]=],
+    sections = {
+    },
+})
+-- === END: 65757 ===
+
+-- === ENTRY: 65759 ===
+-- generated: aa62ab12d896
+NS.RegisterNamedMob(65759, {
+    name = "Iridescent Flutterwing",
+    subtitle = "Moth",
+    species = "moth",
+    source = "Iridescent Flutterwing",
+    facts = {
+        { "Race", "Moth" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Iridescent Flutterwings are moths found in the Townlong Steppes and the Valley of the Four Winds.]=],
+    sections = {
+    },
+})
+-- === END: 65759 ===
+
+-- === ENTRY: 65760 ===
+-- generated: f1b830cd0566
+NS.RegisterNamedMob(65760, {
+    name = "Sun-Touched Flutterwing",
+    subtitle = "Moth",
+    aliasIDs = { 144919 },
+    species = "moth",
+    source = "Sun-Touched Flutterwing",
+    facts = {
+        { "Race", "Moth" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Sun-Touched Flutterwings are moths located throughout the Valley of the Four Winds and in the Townlong Steppes.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 65760 ===
+
+-- === ENTRY: 44338 ===
+-- generated: 4a590779290c
+NS.RegisterNamedMob(44338, {
+    name = "White Chicken",
+    subtitle = "Chicken",
+    species = "chicken",
+    source = "White Chicken",
+    facts = {
+        { "Race", "Chicken" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        White Chickens are chicken critters found in Orgrimmar, Ruins of Gilneas, and Valley of the Four Winds.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 44338 ===

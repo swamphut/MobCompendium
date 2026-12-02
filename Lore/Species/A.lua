@@ -872,3 +872,190 @@ NS.RegisterSpecies("arcane_titan", {
     },
 })
 -- === END: arcane_titan ===
+
+-- === ENTRY: amber_scorpion ===
+-- generated: badcf991b97d
+NS.RegisterSpecies("amber_scorpion", {
+    kind = "species",
+    title = "Amber scorpion",
+    subtitle = "Species",
+    source = "Amber scorpion",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "amber scorpion" },
+    facts = {},
+    summary = [=[
+        Amber scorpions are scorpids fed kyparite by the mantid, causing a mutation in which their armor is infused with amber. The Klaxxi ride massive scorpions into battle against their enemies. A carapace hardened by amber provides superior protection while on the battlefield.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Scorpids are tameable by hunters as part of the Scorpid pet family.]=],
+        },
+    },
+})
+-- === END: amber_scorpion ===
+
+-- === ENTRY: albatross ===
+-- generated: c85c1ae886d4
+NS.RegisterSpecies("albatross", {
+    kind = "species",
+    title = "Albatross",
+    subtitle = "Species",
+    source = "Albatross",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "albatross" },
+    facts = {},
+    summary = [=[
+        Albatrosses are large, coastal-dwelling birds similar to seagulls. Many sailors believe that harming an albatross will bring terrible luck upon their voyage.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Albatrosses are tameable by hunters as part of the Bird of prey pet family. They were previously part of the Carrion bird pet family.
+            ]=],
+        },
+    },
+})
+-- === END: albatross ===
+
+-- === ENTRY: alemental ===
+-- generated: f75273161bd9
+NS.RegisterSpecies("alemental", {
+    kind = "species",
+    title = "Alemental",
+    subtitle = "Species",
+    source = "Alemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "alemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Alementals are brew elementals that made their first appearance with the World of Warcraft: Mists of Pandaria expansion.
+
+        They have appeared inside the Stormstout Brewery, where Uncle Gao mistakenly created them, as well as on the Timeless Isle.
+
+        The pandaren brewmasters accidentally brought a barrel of Uncle Gao's last sentient batch of brew with them to Brewfest.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bloated Brew Alemental",
+        },
+        {
+            name = "Brew Alemental",
+        },
+        {
+            name = "Bubbling Brew Alemental",
+        },
+        {
+            name = "Fizzy Brew Alemental",
+        },
+        {
+            name = "Fizzy Yellow Alemental",
+        },
+        {
+            name = "Skunky Brew Alemental",
+        },
+        {
+            name = "Stout Brew Alemental",
+        },
+        {
+            name = "Sudsy Brew Alemental",
+        },
+        {
+            name = "Unruly Alemental",
+        },
+        {
+            name = "Yeasty Brew Alemental",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: alemental ===
+
+-- === ENTRY: august_celestial ===
+-- generated: 716f13e1dc51
+NS.RegisterSpecies("august_celestial", {
+    kind = "species",
+    title = "August Celestial",
+    subtitle = "Species",
+    source = "August Celestial",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "august celestial" },
+    facts = {},
+    summary = [=[
+        The August Celestials (also known as the August Ones or simply the celestials) are four powerful Wild Gods who dwell in and watch over Pandaria. They consist of Chi-Ji the Red Crane, Niuzao the Black Ox, Xuen the White Tiger, and Yu'lon the Jade Serpent.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Temples",
+            text = [=[
+                Each Celestial possesses a temple dedicated to them.
+                - The Temple of the Red Crane in the Krasarang Wilds, southern Pandaria, is dedicated to Chi-Ji and houses the Crane Wing order.
+                - Niuzao Temple in the Townlong Steppes, western Pandaria, is dedicated to Niuzao and houses the Niuzao Sentinels.
+                - The Temple of the White Tiger in Kun-Lai Summit, northern Pandaria, is dedicated to Xuen and houses an elite force of martial priests.
+                - The Temple of the Jade Serpent in the Jade Forest, eastern Pandaria, is dedicated to Yu'lon and protected by the Order of the Cloud Serpent.
+            ]=],
+        },
+        {
+            title = "Early history",
+            text = [=[
+                Much like the other Wild Gods, Chi-Ji, Niuzao, Xuen, and Yu'lon emerged from the great enclaves of life created by Freya during the ordering of Azeroth. They were drawn to and gathered near the Vale of Eternal Blossoms, and Freya noticed that these four shared a deep commitment to peace and wisdom. She knew their compassion would aid the region well. One day, the Keeper came to the celestials with concern in her heart. There was a great darkness in the north, and she believed a confrontation was near. She gave them her staff for safekeeping. Freya never returned, and Yu'lon, the Jade Serpent, vowed to keep the staff safe.
+
+                Under their care, many different life forms emerged near the Vale of Eternal Blossoms. Among them were the wise jinyu, the mischievous hozen, and the peaceful pandaren. They worshipped the August Celestials, and in return, the spirits offered them knowledge and guidance. For a time, there was peace.
+
+                During the Age of a Hundred Kings, 15,000 years before the opening of the Dark Portal, numerous races settled in the lands surrounding the Vale of Eternal Blossoms. This emergence of life piqued the interest of the four Wild Gods, and though they were troubled by the mogu's constant warfare, they grew to enjoy watching the other races flourish. One race in particular, the wise pandaren, developed close ties with Xuen and his fellow Wild Gods due to their peaceful nature. Referring to the four Wild Gods as the "August Celestials", the pandaren developed a system of worship and philosophy centered around the powerful beings.
+            ]=],
+        },
+        {
+            title = "The Thunder King's conquest",
+            text = [=[
+                During the reign of Lei Shen, the mogu empire would seize Pandaria from the celestials. Xuen attempted to protect the people of Kun-Lai Summit from the Thunder King's rule. The battle ended with Xuen's defeat and imprisonment. Niuzao also faced the mogu in combat, but failed and was imprisoned as well. Chi-Ji was captured and used to mock the despairing Pandaren slaves. Lastly, Yu'lon was struck down by Lei Shen's lightning, only surviving by transferring her essence into a jade statue of herself in Serpent's Heart.
+
+                The celestials would build temples to train monks in their respective styles after the Pandaren revolution. Niuzao emphasized fortitude in his teachings, the strength to endure any hardship. Xuen taught strength and how physical prowess was not the same as true inner strength. Chi-Ji espoused the importance of hope, even in the darkest of times. Yu'lon spoke of the wisdom of knowing when, and when not, to act.
+            ]=],
+        },
+        {
+            title = "The Burdens of Shaohao",
+            text = [=[
+                After being crowned ruler of Pandaria, Emperor Shaohao received a prophecy from a Jinyu Waterspeaker that showed a disastrous future for the world. Shaohao then traveled to the four corners of Pandaria, receiving wisdom from each of the Celestials that would help him overcome his negative emotions, become one with the land, and save his people. He learned to conquer his doubt from Yu'lon, his despair from Chi-Ji, his fear from Niuzao, and his anger, violence, and hatred from Xuen. Believed to now be a being of complete harmony by all, including himself, he used his newfound power to withdraw Pandaria from the world before the Great Sundering could destroy it. However, even the Celestials did not know this was all the doing of the Sha of Pride, who cloaked Pandaria in mists, isolating it and ensuring a future of stagnation for all who lived within. The Celestials would continue doing their best to protect Pandaria from the mogu and mantid armies for 10,000 years.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            text = [=[
+                Following the Cataclysm, the Sha of Pride's mist disappeared as the Alliance-Horde war was continually intensifying. When General Nazgrim and Admiral Taylore led their forces against each other in the Jade Forest, the sha primes began to erupt across Pandaria.
+
+                The Sha of Doubt attacked the Temple of the Jade Serpent, corrupting her servants and priests until it was killed by adventurers, as Yu'lon believed they would. Yu'lon proved kind and forgiving toward the outsiders and guided them toward the Valley of the Four Winds. The heroes eventually came across the Temple of the Red Crane, where Chi-Ji had succumbed to the Sha of Despair. Aided by Anduin Wrynn and Koro Mistwalker, the Sha of Despair was vanquished and Chi'ji thanked the brave heroes, promising them his support. He would later allow adventurers to participate with his monks in training at the Cradle of Chi-Ji.
+
+                Later, Xuen was convinced by the Horde and Alliance that the sha should no longer be contained, but faced and defeated, and that the Vale of Eternal Blossoms should be opened. After the four celestials united and opened the gates of the Vale, the Shao-Tien mogu rushed the vale as well, stealing the three treasures of the Thunder King. The celestials later granted their blessings to the heroes and the Golden Lotus to drive them back and kill their leader Zhao-Jin the Bloodletter.
+
+                As the Sha of Fear continued to use the mantid and Grand Empress Shek'zeer as his puppets against the pandaren, Niuzao was besieged by the Shan'ze mogu led by the Thunder King's herald, Shan Bu. The Shado-Pan received aid from the heroes, freed Niuzao from Shan Bu's grasp, and forced the mantid and mogu back. The celestials (or at least their essences) aided in the fall of the Thunder King during the Twin Consorts battle.
+
+                After Lei Shen and the remaining sha primes, not counting Pride who had yet to reveal itself, were killed, the young black dragon Wrathion sought wisdom from each of the celestials in his quest to better understand how to prepare the world for the coming conflict with the Burning Legion. He also planned to create a cloak imbued with the power of the Celestials. Such a vessel required the blessings of all the August Celestials, which was only granted to those who completed their challenges. At Niuzao Temple, Niuzao tested the adventurer's fortitude; at the Temple of the Red Crane, Chi-Ji tested their hope; at the Temple of the White Tiger, Xuen tested their strength; and at the Temple of the Jade Serpent, Yu'lon tested their wisdom. With their blessings, Wrathion created the Cloak of Virtue at Mason's Folly, which he gifted to his champion, while he was still searching for a way to imbue his own draconic power onto it. He later challenged his champion to showcase their capabilities to the public of the Celestial Court by defeating the August Celestials in combat.
+
+                Following the Siege of Orgrimmar, the August Celestials joined the heroes and Lorewalker Cho to witness Emperor Shaohao planting a magic tree in the Vale of Eternal Sorrows, providing hope that the vale would one day heal. Speaking with Yu'lon afterward, the adventurer found that Pandaria would no longer have to live in fear of the seven breaths of Y'Shaarj, declaring the threat of the sha to be over.
+            ]=],
+        },
+        {
+            title = "War Crimes",
+            text = [=[
+                The August Celestials chose to hold a trial involving the members of the Alliance and Horde rather than sentence Garrosh Hellscream among themselves.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            text = [=[
+                Several years later, when the Old God N'Zoth was freed during the Fourth War, the Vale of Eternal Blossoms came under assault by the Black Empire. All four August Celestials helped to defend the Vale.
+            ]=],
+        },
+    },
+})
+-- === END: august_celestial ===

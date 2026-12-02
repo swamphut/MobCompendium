@@ -623,3 +623,538 @@ NS.RegisterSpecies("wretched", {
     },
 })
 -- === END: wretched ===
+
+-- === ENTRY: wasp ===
+-- generated: ec3819706a62
+NS.RegisterSpecies("wasp", {
+    kind = "species",
+    title = "Wasp",
+    subtitle = "Species",
+    source = "Wasp",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wasp" },
+    facts = {},
+    summary = [=[
+        Wasps are an arthropod type found on Azeroth and other places. They are stinging insects. A wide variety of silithid wasps are found all over Kalimdor.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Silithid wasps are the flying attack troops of the silithid",
+        },
+        {
+            name = "Vespoids are wasp protoforms found",
+            location = "Zereth Mortis",
+            zones = { "Zereth Mortis" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Wasps are tameable by hunters as part of the Wasp pet family.]=],
+        },
+    },
+})
+-- === END: wasp ===
+
+-- === ENTRY: wagon ===
+-- generated: 1d8ff6168607
+NS.RegisterSpecies("wagon", {
+    kind = "species",
+    title = "Wagon",
+    subtitle = "Species",
+    source = "Wagon",
+    aliases = { "war_wagon" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wagon" },
+    facts = {},
+    summary = [=[
+        A wagon is a four or more-wheeled, big, open vehicle for transporting heavy loads. In general, beasts of burden such as horses, kodo beasts, nightsabers, clefthooves or ettins draw it. They can also be powered by magic. Wagons are heavy. The vulpera live in wagons.
+
+        A wagon-cage is a cage designed to hold and transport a small number of prisoners over long distances.
+
+        Wagons for human transportation are called carriages, stagecoaches, and palanquins.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Wagon",
+        },
+        {
+            name = "Prison Wagon",
+        },
+        {
+            name = "Krom'gar Wagon",
+        },
+        {
+            name = "Wagon of Unending Agony",
+        },
+        {
+            name = "Horde Hauler / Horde Coffin Hauler",
+        },
+        {
+            name = "Meat wagon",
+        },
+        {
+            name = "Plague Wagon",
+        },
+        {
+            name = "Chemical Wagon",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Usage",
+            text = [=[
+                - Following the Second War, Deathwing used wagons to transport eggs through the Dark Portal to Draenor.
+                - Following the Second War, a wagon full of orcs in a metal cage were transported to Durnholde Keep. They were also chained to its bottom
+                - Following the Second War, Eitrigg was palced into a wagon-cage by Saidan Dathrohan.
+                - Following the Battle of Theramore, bodies of the fallen were placed into wagons to be prepared for funeral.
+                - During the Cataclysm, the gigantic Chromatus was held in a wagon.
+                - On Pandaria, Zandalari trolls led by Khal'ak placed their prisoners, including Vol'jin and Tyrathan Khort, into a wagon.
+                - The Sentinels escort the night elven supply wagons throughout Ashenvale. They once found the body of Windstorm.
+                - King Anduin Wrynn brought barley on wagons as a gift for Ironforge.
+
+                Caravans
+                - During the Battle of Grim Batol, a Dragonmaw caravan tried to flee but was destroyed outside of the Dragonmaw Pass, where the wreckage still remains.
+                - A caravan was used by the refugees of the Lower City in Outland.
+                - Kor'kron Caravans were attacked by the Darkspear Rebellion.
+            ]=],
+        },
+        {
+            title = "War wagons",
+            text = [=[
+                War wagons are used by the Horde as a means of transportation and by the mantid as a type of siege weapons which they used in the areas of Townlong Steppes, including the Siege of Niuzao Temple.
+
+                - Horde War Wagon
+                - Krik'thik War Wagon
+                - Sra'thik War Wagon
+                - Vil'thik War Wagon
+            ]=],
+        },
+        {
+            title = "Carts",
+            text = [=[
+                Smaller wagons are also called carts which have four or two wheels and are drawn by a person or a beast of burden.
+
+                - Ji-Lu's Cart
+                - Delivery Cart
+                - Jade Cart
+                - Domination Point Supply Cart
+                - Garrison Cart
+                - Prisoner Wagon
+                - Mine Cart
+                - Wildseed Cradle
+            ]=],
+        },
+    },
+})
+-- === END: wagon ===
+
+-- === ENTRY: whale_shark ===
+-- generated: 37f14281fe12
+NS.RegisterSpecies("whale_shark", {
+    kind = "species",
+    title = "Whale shark",
+    subtitle = "Species",
+    source = "Whale shark",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "whale shark" },
+    facts = {},
+    summary = [=[
+        Whale sharks are horrific leviathans that typically patrol large bodies of water on both Azeroth and alternate Draenor, such as those of Vashj'ir, Suramar and Tanaan Jungle. They are wholly malicious entities whose sole purpose is the devouring of inattentive or overzealous adventurers. Few have encountered these legendary monstrosities and lived to tell the tale.
+
+        Not all whale sharks are massive; there seem to be several species, some of which are much smaller than the humongous whale sharks encountered in Vashj'ir and Thousand Needles. An example would be the Great Sea Whale Shark, which is small enough to be able to swim around the waters and canals of Suramar City.
+
+        After the Cataclysm, a whale shark was patrolling around the Shimmering Deep in Thousand Needles. It was encountered by Aramar Thorne's and his friends.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Whale Sharks",
+            location = "Vashj'ir",
+            zones = { "Vashj'ir" },
+        },
+        {
+            name = "Whale Shark, dead",
+            location = "Thousand Needles",
+            zones = { "Thousand Needles" },
+        },
+        {
+            name = "Whale Sharks",
+            location = "Pandaria",
+            zones = { "Pandaria" },
+        },
+        {
+            name = "Great Sea Whale Sharks",
+            location = "Suramar",
+            zones = { "Suramar" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Blue posts",
+            text = [=[
+                Specifically talking about the Vashj'ir creatures.
+                - "Whale Shark has asked me to let you know that it is displeased by your tone, and to deliver the following message:
+                "Whale Shark is the devourer of the slow moving and inattentive. This includes plankton, whales, and AFK players.
+
+                Whale Shark swims where and how it pleases. Whale Shark /spits on your science.""
+
+                - "Off the coast of Dun Morogh, beneath the sunlit reaches of the Great Sea, swims the arbiter of the deep. Known to many as simply "the whale shark," this legendary leviathan patrols the sunken ruins of Vashj'ir, casually devouring any inattentive or overzealous adventurers who cross its path."
+            ]=],
+        },
+    },
+})
+-- === END: whale_shark ===
+
+-- === ENTRY: worgen ===
+-- generated: 784891b4d9c5
+NS.RegisterSpecies("worgen", {
+    kind = "species",
+    title = "Worgen",
+    subtitle = "Species",
+    source = "Worgen",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "worgen" },
+    facts = {
+        { "Leader", "Tess Greymane, Various pack leaders" },
+        { "Faction", "Gilneas (Alliance), Various packs, Cenarion Circle, Kirin Tor, Argent Crusade, Scourge (Wolfcult)" },
+    },
+    summary = [=[
+        Worgen are large, lupine humanoids that walk upright, but hunt and howl as wolves, and lope on all fours to run. They primarily inhabit forests and are natural hunters. Being bitten by or drinking the blood of a worgen transmits the worgen curse and causes humans and night elves to be transformed into one. After the transformation, those who are overcome by rage and guilt gradually lose all vestiges of their former lives and turn mindless. By controlling their emotions via medication, magic, and self-discipline, worgen may resist being overcome by their feral instincts. Those that become so by choice, like the members of the Wolf Cult and Wolfcult, embrace their new lives as neither man nor beast and form tribal societies known as "packs", such as the Bloodfang, the Nightbane, and Bloodmoon pack.
+
+        The worgen were created during the War of the Satyr by the grieving priestess Belysra Starbreeze and the rebel druid Ralaar Fangfire. They sought a solution to the wolf pack form, which embodied the full fury of the wolf Ancient Goldrinn, something the druids had never been able to command, and believed that the magic of Elune could tame its uncontrollable rage. Belysra thus created the Scythe of Elune, which mixed the power of the moon goddess with the wolf form, turning Ralaar (now known as Alpha Prime) and the Druids of the Pack into the first worgen. Although they turned the tide in the war, they also attacked the night elves as well, increasing their ranks at an alarming rate. Malfurion Stormrage and the Cenarion Circle were ultimately forced to seal them beneath Daral'nir, within the Emerald Dream.
+
+        Millenia later, the Druids of the Pack were freed from the Dream by Archmage Arugal to defend the human kingdom of Gilneas from the Scourge. While extremely effective against the undead army, the worgen then turned on the Gilneans, prompting them to close the Greymane Wall. While no worgen managed to enter the city, humans who had been bitten by them did, and were hunted by King Genn Greymane and his nobles. For several years, the worgen in Silverpine Forest grew in number while Alpha Prime mounted an invasion to bite as many humans as possible, preparing his revenge against Malfurion.
+
+        During the invasion of Gilneas, the Wolf Cult made an alliance with the Forsaken, using tunnels under the Greymane Wall to attack Gilneas City. As they were about to claim the Scythe of Elune at Tal'doren, Alpha Prime and his forces were eventually defeated by Belysra and her cursed Gilnean allies. Recognizing the evil and chaos that had taken over the world, the Gilneans have begun to acknowledge that they serve an important role in safeguarding the sanctity of Azeroth, and in doing so, have embraced the Alliance cause of fighting for a just and peaceful world. After being taught how to control their inner beast through the Ritual of Balance, these self-disciplined worgen and tenacious humans have rejoined the Alliance as powerful allies, prepared to fight to keep their humanity and their place in society.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                Worgen are wolf-like creatures who possess coarse hair, pointed ears, and long snouts. However, one will also immediately notice their differences from wolves, namely their powerful, two-legged bodies which sport long fangs and dagger-like claws. When worgen shapeshift, their bodies swell, growing a third in girth and height, originally loose-fitting jerkins ripping loudly. A male worgen is at least as tall as a male kaldorei, but nearly twice as wide and far more muscled. Females are on average around 8 feet tall, as are males when hunched over. Unlike the original wolf pack form, the worgen transformation does not cause the individual to grow a tail.
+
+                Worgen are faster and stronger than humans, with better eyesight and an animal instinct inside them that courses through their veins. Due to their ties with the wilds, worgen can travel great distances by sprinting on four limbs at speeds rivaling even the swiftest horses, nightsabers, and mechanostriders. Worgen can leap great distances, across rooftops, between ships at sea, and over battlements.
+            ]=],
+        },
+        {
+            title = "Diet",
+            text = [=[
+                Worgen possess a strong preference to meat. Worgen are omnivorous in human form, and are called carnivores and predators in worgen form.
+
+                Some worgen like their meat raw and fresh from the hunt, and Gilnean worgen hunt boar and deer in packs and on all fours. A worgen's feral side will never be fully at rest, and some fantasize about the hunt even in human form. Livestock went missing months prior to the attack on Gilneas, and worgen without morals or those struggling for control have been tempted by human flesh. Worgen in the Alliance hunt for food in a way that the rest of the Alliance cannot, and can feed upon things others could not, but Genn Greymane still relishes the taste of summer's first fruits.
+            ]=],
+        },
+        {
+            title = "Senses",
+            text = [=[
+                Worgen have heightened senses, including sight, smell, and hearing. The worgen curse does more than heighten physical senses, and worgen can see things that no normal human can, such as auras of spirits. Eyesight increases in worgen form. Even those that once needed glasses can see as never before and more clearly than ever dreamed possible, though may still need glasses in human form. Genn can see better in his worgen form, even through intense rain.
+
+                Worgen have a great sense of smell. Worgen can detect the smell of the earth, the flora, the lingering scents of foraging animals and their waste, and every odor is unique and immediately perceptible and identifiable. Worgen can smell blood, meat, and prey from a great distance, and may be able to smell fear, the scent of fel, and more. Eric Thibeau claims to smell undeath, hatred, violence, and doubt. Mardigan fought a man who sought a potion to mask his scent from worgen.
+
+                Worgen have more sensitive hearing. Darius Crowley could not help but overhear conversations under Tal'doren, thanks to his heightened hearing. Being a worgen, hairs on the back of Genn's neck stood on end to alert him of someone behind him. Odo the Blindwatcher lost his eyesight long ago and adapted to using his other senses, similar to bats.
+            ]=],
+        },
+        {
+            title = "Reproduction",
+            text = [=[
+                The worgen curse is just a curse. Its origins are rooted in the druidic pack form that was later altered by the Scythe of Elune. The end result is worgen we see today, beings that can transmit their affliction to others via a single bite. In theory, if two worgen were to mate and produce an offspring, that offspring would not be a worgen. The child would merely possess the genetic material of his or her parents, like any other child, sans the curse. An oft-forgotten offspring of the Big Bad Wolf exists, though it is unknown how.
+
+                In addition to bites, the curse can also be transferred through the consumption of worgen blood, or cursed directly from the Scythe of Elune.
+            ]=],
+        },
+        {
+            title = "Aging, death, and undeath",
+            text = [=[
+                As with many worgen, Genn Greymane more often than not remained in his lupine form. He felt stronger, younger that way. When in human form, however, he felt the aches of age. There is no healing factor, however, and many worgen are seen with eye patches, several scars, and damaged ears, and bullets must be removed.
+
+                Even in death, worgen still retain their lupine form, something Jarod Shadowsong had not expected. The worgen curse is beyond druidism, and worgen return to worgen form upon death. The worgen curse persists through death into the afterlife, and worgen can return during the Day of the Dead and other cases as worgen ghosts. Worgen appear in the Shadowlands, such as Neena in Maldraxxus.
+
+                Worgen cannot become Forsaken, but can become death knights. The worgen curse makes raising them into undeath far more difficult than it is for normal humans. The worgen curse has roots in both the Emerald Dream (through the wolf Ancient Goldrinn) and the holy power of the goddess Elune. In addition, those worgen who imbibe the waters of Tal'doren — during the Ritual of Balance — have a further resistance to the corruption of undeath. Sylvanas' Val'kyr are less powerful than the Lich King and are unable to overcome this resistance and turn worgen into Forsaken, but the powers of the Lich King himself are sufficient enough to raise worgen as death knights. Worgen death knights can shapeshift, such as Grant Lazarby. Forsaken can be cursed to appear as worgen, like Apothecary Berard.
+            ]=],
+        },
+        {
+            title = "Weaknesses",
+            text = [=[
+                The Wolfsbane plant is deadly to worgen, a weakness that persists in either form. It is known to grow in the Grizzly Hills and Gilneas, and can be found near trees and rocks in the forest. In the Grizzly Hills, trappers in Silverbrook claimed to be allergic to wolfsbane root and asked the Alliance adventurers to remove it for them, only to discover the trappers were actually Bloodmoon worgen. In Gilneas, wolfsbane was gathered by the Forsaken, and later made into oil and applied to weapons, becoming deadly to worgen.
+
+                Worgen are said to hate fire, which can be used to get their attention, and can be extremely effective when caught in their fur and is a much more painful end than the sword. Lord Godfrey used to burn the worgen when he killed them, to make sure that they were dead. Worgen do not fear fire, however, and can navigate through actively burning structures to rescue others. Feral worgen use candles, as well as campfires, bonfires, and torches, as seen in Brightwood Grove.
+            ]=],
+        },
+        {
+            title = "Instinct",
+            text = [=[
+                Worgen are driven by a hunter's instinct in their veins. Many tend to prefer more natural habitats, and are natural hunters with a propensity to hunt. Their feral side will never truly be at rest. As though it satisfies some deep primal urge, worgen tend to prefer running on all fours over using mounts like Azeroth's other races. Worgen can smell blood, and are excited by it.
+
+                Even among non-feral worgen, respect can be earned within their group by the number of prey hunted or by hunting an incredibly elusive or dangerous prey. Alpha Prime describes being unable to hunt as excruciating torture for his kind.
+            ]=],
+        },
+        {
+            title = "Emotion",
+            text = [=[
+                Worgen must always control their emotions lest they lose themselves to their form's feral instincts. Rage and guilt are two known emotions that elicit a worgen's transformation. When a worgen is driven to anger or concentrates with a force of will, the beast within will come forward. Rage is natural to the worgen form.
+
+                Worgen may begin to or even fully shift against their will when taunted, such as Genn Greymane or Tobias Mistmantle. Rage can cause one to take worgen form, such as Grandma Wahl.
+
+                Loss, despair, rage, and guilt can cause someone to remain in their worgen form, such as Darius Crowley who feared rejection from his daughter, Sven Yorgen who found his family butchered, or Lieutenant Thorn who saw her love sacrifice himself for her.
+            ]=],
+        },
+        {
+            title = "Intelligence",
+            text = [=[
+                Most worgen are sentient and present various levels of intelligence depending on sanity and control. Both disciplined and feral worgen have been shown to communicate with words, growls, and howls as well as through nonverbal communication that is often imperceptible to humans, while mindless worgen have been likened repeatedly to having intelligence akin to a wolf. Archmage Arugal had access to enchantments that allowed his favored worgen servants to retain a fair deal of their human intelligence as well. The source of these enchantments remains a mystery to this day, as Arugal took these secrets with him to his grave.
+
+                Disciplined worgen are those that struggle to remain civilized, such as Genn Greymane, Tobias Mistmantle, and Halford Ramsey. Some self-disciplined worgen have rejoined the Alliance as powerful allies, prepared to fight to keep their humanity and their place in society. The Gilnean worgen in the Alliance strive to control their feral nature and use the curse as a force to benefit the Alliance and reclaim their homeland. Gilnean worgen can remain still when needed, although there is an evident urge to run, to hunt. Genn Greymane hunts on all fours, accompanied by other worgen members of surviving Gilnean nobility. A well-disciplined worgen may display the same amount of intelligence they had prior to becoming a worgen.
+
+                Feral worgen are those who embrace the curse and live in the wild full time, such as Alpha Prime and Ivar Bloodfang, and including the Bloodfang, Nightbane, and Terrowulf packs. Feral worgen attacked Gilneas under orders from Alpha Prime, including the Bloodfang pack. Despite living in the wild, feral worgen are capable of speech, magic, diplomacy, and ultimately reasoning despite holding some otherwise primal tendencies. Nightbane worgen steal reading material. The feral worgen of Silverpine and Duskwood are members of the Wolf Cult.
+
+                Mindless worgen are those entirely overcome by the curse, such as Sven Yorgen, Mardigan, and some Gilneans. The rage and instinct of the worgen curse is so strong that, sometimes, reason is lost. The curse's effects on the mind are capable of completely destroying the person that a worgen once was. The condition itself cannot be lifted, but sanity can be restored to those not too far gone. Some worgen go through stages of a mindless state, eventually losing their last vestiges of their former lives, a process that can be irreversible. If panicked, distraught, or enraged, worgen may be vulnerable to the mindless state.
+            ]=],
+        },
+        {
+            title = "Treatments",
+            text = [=[
+                One way worgen can temporarily keep their sanity is by injecting themselves with a serum created by Gilnean chemist, Krennan Aranas. Another method is undertaking the Ritual of Balance, a night elven ritual that makes peace with traumatic events, thus bringing the worgen balance between the human and wolf sides. This ritual involves eating a piece of moonleaf (to help the mind prepare for the ritual) and drinking holy water from moon wells that recalls traumatic and peaceful events so that a person may gain understanding and balance of one's self.
+            ]=],
+        },
+        {
+            title = "Faith",
+            text = [=[
+                Worgen are naturally drawn to and revere the wolf Ancient, Goldrinn, who in a way, is the progenitor of their race. Some worgen, having had a natural connection to nature, have also taken up druidism. Typically, those whose minds have been brought back from wildness will continue to revere the same concepts they did prior to their turning into a worgen, such as the Gilneans who still believe in the Light as part of the Church of the Holy Light. It is seen though that some of those who have been turned also embrace and revere the nature-related spirits that resulted in their current status, such as Genn Greymane and his newly found reverence for Goldrinn.
+
+                The Purity of Essence was a book written by Alpha Prime that included pages of philosophies, rites, rituals, preachings, rantings, and more for the Wolf Cult.
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                Some of the worgen described by Ur were skilled in the mystic arts. According to Ur, "their magic is of darkness and corruption", and curses and supernatural poisons are common. In Duskwood, the Shadow Weavers of the Nightbane pack conjure foul shadows to tear their enemies apart from a distance.
+
+                Harvest witches who contracted the worgen curse (which was druidic in origin) found that their powers were somewhat amplified, and after making first contact with the night elves cursed harvest witches were offered induction into the Cenarion Circle for both study and training as druids.
+
+                Worgen have also been shown to have high regeneration capabilities due to their cursed blood.
+            ]=],
+        },
+        {
+            title = "Naming conventions",
+            text = [=[
+                After being infected by the worgen curse, many keep their human or elven names from before, such as Genn Greymane, Darius Crowley, Eric Davidson, or Tobias Mistmantle. Others keep their given name, but have surnames with lupine themes, notably Ivar Bloodfang, Bodrin Bloodhowl, or Sylva Darkhowl. When he turns into his worgen form, Lord Geoffery Tulvan is known as Lord Geoffery Wildwolf. On the other hand, some take a new name altogether, like Alpha Prime, Blackmange, Bloodeyes, and Eviscerator.
+            ]=],
+        },
+        {
+            title = "Hunter pet",
+            text = [=[
+                was a tamable pet during 3.1 until a hotfix was deployed on 7 July, shortly after the discovery was widely known on the internet. During this time, the tamed Garwal pets were no longer an effective pet as they were stripped of their abilities and could not even be fed.
+
+                Community Manager Zarhym responded on the forums shortly after the hotfix with this statement:
+
+                On 21 July, the Garwal skin (appearance) was changed to a normal white worg for all players who had tamed him, and normal pet abilities were restored for those players.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origin",
+            -- Mentioned: night elf, BDP, war, night elves, demon, satyr
+            -- zones = { "" },
+            text = [=[
+                Around 9,300 BDP, amid a brutal war between the night elves and the demonic satyrs in Kalimdor, a group of druids practiced a powerful yet unwieldy form that embodied the fury of the wolf Ancient Goldrinn. Led by Ralaar Fangfire, these Druids of the Pack sought to temper the uncontrollable rage inherent in their chosen form. With the help of the priestess of the moon Belysra Starbreeze, Ralaar created the Scythe of Elune by affixing one of Goldrinn's fangs to Belysra's staff of Elune. Rather than abate the druids' fury, however, the weapon transformed Ralaar and his followers into worgen: bestial humanoids enslaved by their own primal instincts. Blinded by all-consuming rage, Ralaar's druids tore through friend and foe alike during battle with the satyrs. Night elves wounded by the unruly beasts contracted a virulent curse that turned them into worgen as well. Desperate to stanch the affliction's spread, Archdruid Malfurion Stormrage, a regretful Belysra, and the Cenarion Circle, mournfully banished the worgen beneath Daral'nir within the Emerald Dream, where they would be in peaceful slumber for all eternity.
+            ]=],
+        },
+        {
+            title = "Release",
+            -- Mentioned: Ashenvale, Druids of the Scythe, Fandral Staghelm, Curse of the Worgen Issue 1, The Book of Ur, mage
+            -- zones = { "" },
+            text = [=[
+                Over the years, the Scythe of Elune was hidden in Ashenvale, and the Druids of the Scythe - the original worgen - were forgotten. The only proof that remained was a journal written by Fandral Staghelm in order to make Malfurion's failure public. Before their release, wolf-men were known in human folklore as worgen. They were known in only in the timid whispers or the fanciful embellishments of the old, and a farmer's child was likely to hear myths of beastly wolf-men stalking the fields and marshes outside the village. In his studies, the mage Ur saw the worgen in a homeworld he described as a dark place of nightmare, and although he wished to prove worgen were real, he warned that they should not be summoned. While many remained in the resting state, some kaldorei worgen awoke and traveled the dream some time after their banishment, while others practiced shadow magic some time before their release.
+            ]=],
+        },
+        {
+            title = "Arugal and the Bloodfang",
+            -- Mentioned: Scourge, Arthas Menethil, invaded, Quel'Thalas, ADP, Lordaeron
+            -- zones = { "" },
+            text = [=[
+                While Arthas Menethil invaded Quel'Thalas in 20 ADP, the Scourge roamed the ruins of Lordaeron, with one of these hordes spilling into Silverpine Forest, ravaging the region until they arrived at the Greymane Wall. While a small gathering at first that battered at the mighty wall, the group grew in number over time, until it was clear that an army had amassed. King Genn Greymane had constructed the wall to separate the kingdom of Gilneas from the Alliance of Lordaeron, but as the Scourge numbers grew, he knew they could not remain idle. Archmage Arugal eventually discovered bestial creatures imbued with preternatural strength and ferocity. He sensed that they were in some sort of resting state and wished to be freed, and suggested he could do so with Genn's blessing. The archmage's only hesitation was the ferocity of the worgen, that they may not be capable of being controlled, but as the Gilnean military was being decimated below, there were few other options.
+
+                As the battle between the Gilneans and Scourge raged outside the wall, Arugal performed his summoning, drawing Alpha Prime and the worgen from the Dream into Silverpine Forest. The wolf-men wasted no time in turning their fury on the Scourge, tearing through the undead in a storm of fang and claw, being even more powerful than Arugal had expected. With the undead army in retreat, however, the summoned worgen turned on the Gilnean soldiers as well. After the retreat of the Scourge, Arugal betrayed his nation and swore loyalty to Alpha Prime and developed a loyalty to the worgen. Gilnean soldiers bitten by the worgen were taken inside the wall, and when they became worgen themselves, were hunted and killed, but could not be exterminated.
+
+                Led by Alpha Prime and aided by Arugal, the worgen of Silverpine sieged the keep of the noble Baron Silverlaine, situated above the tiny hamlet of Pyrewood. The keep quickly fell into shadow and ruin and became known as Shadowfang Keep. There, they created the Wolf Cult to search for the missing Scythe of Elune, and recruited humans willing to become worgen. Arugal also used his magic to curse the village people of Pyrewood to turn into worgen whenever the sun went down. Those that followed Alpha Prime would become the Bloodfang Pack, those that served Arugal became the Shadowfang Pack, and those cursed to appear as worgen only at night became the Moonrage Pack.
+
+                Following the Northgate Rebellion, the Wolf Cult infiltrated the kingdom and began terrorizing the forests of Gilneas. Fearful of causing panic following the civil war, King Greymane and several other nobles would secretly hold hunting parties during the full moons into the Blackwald to track down and shoot any feral worgen they came across. Despite this, the worgen lurked throughout the realm for years, isolating the Gilnean harbor towns from support from the rest of the kingdom.
+            ]=],
+        },
+        {
+            title = "Velinde and the Terrowulf",
+            -- Mentioned: Third War, night elf, Sentinel, Velinde Starsong, Felwood, demon
+            -- zones = { "" },
+            text = [=[
+                After the Third War in 21 ADP, the night elf Sentinel Velinde Starsong was given the task of clearing Felwood of demons. While the Scourge ravaged the Eastern Kingdoms, Felwood was under siege by demonic forces, left over from the second invasion of the Burning Legion. She prayed to Elune for a sign, and spent long hours in Darnassian libraries searching for an answer. Velinde had never heard of the Druids of the Scythe, but while searching for an answer to her problem, she discovered the journal of Fandral Staghelm written after the death of his son, describing the Scythe of Elune and wolf-men who had turned the tide in the War of the Satyr. She recalled as well that her aunt had spoken of an ancient artifact secretly entrusted to her before her death, and went to investigate her tomb. There, she prayed once again to Elune and was granted the Scythe of Elune, the very artifact the journal spoke of.
+
+                Upon touching the legendary weapon, Velinde received a vision in which the worgen battled an unflinching enemy, the Lords of the Emerald Flame, in a vicious conflict. In reality, the Lords were the satyr that had fought against the night elves and worgen millennia ago. Using the Scythe of Elune, Velinde was able to summon thirty worgen to fight at her side against the demons, but later began to notice that some of her force were unaccounted for. It was as though the scythe no longer required her presence to perform the summoning process. Perplexed by this development, she ordered the remaining worgen to remain at the Shrine of Mel'Thandris in Ashenvale and began to search for Archmage Arugal, whom she had heard also summoned worgen. From that point on, her fate became a mystery to her comrades, but it was rumored that she was killed in Duskwood, where she lost the Scythe of Elune. The Terrowulf worgen stayed at the Shrine in Ashenvale for a while, and eventually left.
+            ]=],
+        },
+        {
+            title = "Jitters and the Nightbane",
+            -- Mentioned: Booty Bay, Velinde Starsong, Shadowfang Keep, Wolf Cult, Varkas, Scythe of Elune
+            -- zones = { "" },
+            text = [=[
+                Upon her arrival in Booty Bay, Velinde Starsong sent word to Shadowfang Keep of her intention to visit, unaware that Shadowfang Keep had been made a base for the newly forming Wolf Cult. Her missive never reached either of the pack's leaders, however, and instead fell into the hands of Varkas, a follower of Alpha Prime who sought the Scythe of Elune to overthrow the pack leader. When Velinde's caravan reached Duskwood, she felt as if she were being watched and retreated to an abandoned mine called Roland's Doom for shelter. There, Varkas and his two worgen followers attacked, and in the chaos, Velinde dropped her torch, inadvertently lighting old explosives, and all four died in the resulting cave-in.
+
+                Not long after, the Defias Brotherhood began to excavate mines to fund their own nefarious schemes against Stormwind. While excavating Roland's Doom, a paranoid member - named Jitters - found the Scythe of Elune amidst the rubble. Once he touched it, the very shadows erupted with worgen from the Emerald Dream, killing his comrades as they fled. Jitters lost the Scythe in the chaos and hid in a barn in a nearby farmstead owned by Sven Yorgen. Soon the worgen in Duskwood grew in number, and took over the Rotting Orchard, Roland's Doom, and Brightwood Grove. There, the newly forming Nightbane pack initiated humans to grow their numbers, constructed huts, practiced shadow magic, warred amongst themselves, and thrived. The Duskwood and Silverpine worgen made contact, and served Alpha Prime as well, practicing the same rituals and initiations of the Wolf Cult, and searching for the Scythe of Elune for their master. They also used Manor Mistmantle and Roland's Doom as sites for rituals and initiation, respectively.
+
+                It is also known that the fallen mage Morganth was searching for the Scythe of Elune, and stole Ur's Treatise on Shadow Magic as well.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Lordaeron, Silverpine Forest, Alpha Prime, Bloodfang pack, Gilneas, Greymane Wall
+            -- zones = { "" },
+            text = [=[
+                By the Year 25 ADP, the worgen in Lordaeron turned to live in the wilds of Silverpine Forest. During this time, Alpha Prime and his Bloodfang pack had entered Gilneas using tunnels under the Greymane Wall, and had been growing in number inside the nation for years.
+
+                The Kirin Tor eventually sent Sorcerer Ashcrombe to Shadowfang Keep, in order to investigate Arugal's progress with the undead in Silverpine Forest, not knowing that he had lost his sanity along with his worgen. Once Ashcrombe escaped, he rushed to report to Dalaran. While scouting the cursed keep, Deathstalker Adamant was captured and thrown into a cell guarded by a worgen named Rethilgore, while Deathstalker Vincent was killed by the feral beasts. The Horde adventurers eventually invaded Shadowfang Keep, where they fought and decapitated Archmage Arugal.
+
+                In Duskwood, the Carevin family hired Alliance adventurers to hunt the Nightbane pack in Brightwood Grove, the Rotting Orchard, and Roland's Doom. At some point, Jonathan Carevin met an adventurer looking for the Scythe of Elune and sent them to Roland's Doom, where the worgen started appearing. After their report, it was apparent that the Carevin's influence was not large enough to find and destroy the root of the worgen threat, thus Jonathan decided that their first priority would be to contain the worgen's numbers as much as possible in Duskwood.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Scourgewar, Lich King, Arthas Menethil, Arugal, brought him back, Out of Body Experience
+            -- zones = { "" },
+            text = [=[
+                Prior to the Scourgewar in 27 ADP, the Lich King Arthas Menethil had heard of Arugal's activities and brought him back from the dead to work for him. Once at Solstice Village in Grizzly Hills, Arugal was quickly able to convert the Trappers into worgen, and later did the same in Silverbrook. According to Anatoly, the trappers joined the Wolfcult because they believed that everyone would inevitably come to serve the Lich King and that it was better to do so as a worgen than by becoming an undead. Arugal then settled the cult's base of operations in Shadowfang Tower on the Bloodmoon Isle. The adventurers later killed one by one Arugal's lieutenants: Varlam, Selas, and Goremaw. After a ferocious battle at the top of the tower, they ultimately killed the Shade of Arugal.
+
+                Some worgen that served under Arugal have been forced into the service of the Lich King, turning them into death knights, with their minds flooded with his indomitable will. The instincts of the worgen curse were shattered by his power, leaving the logical, human mind in the service of the Scourge. Worgen death knights are entirely of their own minds once freed with their self-control restored. When the Knights of the Ebon Blade were freed from the Lich King after the Second Battle for Light's Hope Chapel, only the human portions of the mind remained, giving the now free, undead worgen control over its destiny, aside from their new Eternal Hunger.
+            ]=],
+        },
+        {
+            title = "Invasion of Gilneas",
+            -- Mentioned: Cataclysm, Greymane Wall, Forsaken, invade Gilneas, Wolfcult, Greymane Court
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm in 28 ADP, the Greymane Wall was destroyed, allowing the Forsaken to invade Gilneas. On the day of the Wolfcult's attack, the capital was put under complete lockdown, and the Greymane Court was the first quarter to fall to the hands of Alpha Prime who orchestrated the attacks across Gilneas City. Among the beasts were the Bloodfang pack who, according to statements from Ivar Bloodfang, held resentment towards Gilneas for having abandoned them and having left them to die beyond the Greymane Wall. While the civilians discreetly left the capital, Darius Crowley and the Northgate rebels fought as many worgen as possible to the Cathedral Quarter, until they were overwhelmed and infected.
+
+                With the aid of the night elf Belysra Starbreeze, many Gilnean worgen traveled to Tal'doren in the Blackwald to perform the Ritual of Balance, helping them control their curse by achieving a balance between man and wolf. Meanwhile, the Royal Chemist Krennan Aranas also created a potion to temporarily restore the sanity of several captured feral worgen in Duskhaven. At Tal'doren in the Blackwood, King Genn Greymane asked Darius and his worgen to help unite Gilneas against the Forsaken, and upon seeing that his old friend was hesitant to accept, Genn revealed that he too had succumbed to the worgen curse. Now united by something even more important than the Gilnean law, they agreed to join forces.
+
+                Following the death of Alpha Prime against Belysra and her allies, King Greymane let his people know that he, too, was afflicted by the curse. Now united, rebels and loyalists, humans and sane worgen, rallied when their king called for a counterattack against the Forsaken, in what would be known as the battle for Gilneas City. By the end of the conflict, most of their citizens fled Gilneas to the safety of Darnassus with the help of the night elves. The Howling Oak was grown there by their druids from a seed taken from Gilneas, now standing for all the Gilneans have endured during the kingdom's fall and all that their people have since accomplished.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Ashenvale war, Horde, Warchief, Garrosh Hellscream, Ashenvale, magnataur
+            -- zones = { "" },
+            text = [=[
+                During the Ashenvale war, when the Horde forces led by Warchief Garrosh Hellscream marched into Ashenvale, the Gilnean forces attacked the enslaved magnataur en masse to aid King Varian Wrynn. With the worgen reinforcements and Varian's leadership, the tide of battle turned, and the Alliance was able to drive out the invading army. In the aftermath of the battle, Varian called for a second Alliance summit, this time being a proponent and supporter for the induction of the worgen. After Gilneas was officially voted into the Alliance, King Varian assured his allies that the Alliance would prevail and would do so with honor, with the worgen at their side. In turn, the Gilneans vowed to fight for their faction and to die for it if need be.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Gilneas, Lord Darius Crowley, Gilneas Liberation Front, Silverpine Forest, Horde, adventurer
+            -- zones = { "" },
+            text = [=[
+                Now in the Alliance, Lord Darius Crowley and his loyal worgen, the Gilneas Liberation Front, renewed the war against the Forsaken and advanced as far as northern Silverpine Forest. When Horde adventurers, along with Agatha, entered Fenris Keep on Fenris Isle to kill the Refugee Leadership, they were met with a surprise. They found Darius and Ivar Bloodfang, and some of their forces, attempting to convince Magistrate Henry Maleb and the refugees of Southshore and Hillsbrad Fields to drink their blood, in order to render the refugees immune to undeath, as well as assist them in retaking Lordaeron for the Alliance. The refugees decided on the lesser of the two evils and drank Darius' blood, becoming worgen and temporarily driving the Horde away. The combined forces of the 7th Legion, Gilnean, and now-allied Bloodfang worgen quickly pushed the Forsaken past the Greymane Wall. However, Crowley had to surrender to Sylvanas Windrunner after she took his daughter hostage, threatening her with undeath. This signaled an end to the Alliance offensive in Silverpine, although the Bloodfang Pack expanded their activities into the Hillsbrad Foothills.
+
+                After the invasion of Gilneas, refugees of Gilneas came to the Tainted Scar of the Blasted Lands, following the dream of an idealistic worgen druid named Marl Wormthorn. Upon their arrival, Wormthorn believed that the Tainted Scar could be healed, and grow it back by creating the great tree Maldraz with his power, allowing the refugees to build Surwich where the Tainted Scar was once present. At some point, a large number of Gilnean ships sailed towards Surwich, with only worgen and human civilians aboard. However, the inhabitants of Nethergarde Keep reported that after a few days a storm brought some ships back to the Shattershore, revealing that they had sunk for unknown reasons and that their drowned occupants now haunt the coast.
+
+                At Mount Hyjal, some Gilnean worgen were corrupted and forced to join the Twilight's Hammer as Lycanthoth Vandals. Others joined the Cenarion Circle and became guardians of the Shrine of Goldrinn. The Lycanthoth vandals attempted to usurp Goldrinn with their own dark wolf god, Lycanthoth, but were defeated by those loyal to Goldrinn. Upon Lycanthoth's defeat, Goldrinn was able to return to the mortal world for the first time since his death ten thousand years ago in the War of the Ancients.
+
+                According to Denmother Ulrica, several worgen of the Talonbranch pack had been around since Velinde Starsong first used the Scythe of Elune, making them former night elven worgen of the Druids of the Scythe. Along with rescaped Gilnean worgen, they sought to heal the tainted forests of Felwood, while repelling both the demons and the goblins in the region.
+
+                In Duskwood, the Carevin family still enlisted heroes to hunt the Nightbane pack and cull their numbers. Meanwhile, Oliver Harris had hired Jitters as hired help, as he caught, tested treatments on, and decapitated mindless Nightbane worgen using a guillotine. One subject turned out to be Sven Yorgen, who was bitten some time after his family was murdered by the Dark Riders.
+
+                At some point, a black drakonid disguised as Lord Hiram Creed manipulated a group of Gilnean humans and worgen named the Blackhowl to control Gilneas City. He secretly infected them with his draconic blood, which made them stronger but also unwittingly slowly turned them into his unwilling servants. The Black Prince Wrathion eventually sent his rogue champion to assassinate Creed.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: war in Draenor, Packleader Vitale, Bloodfang pack, Lunarfall Guard
+            -- zones = { "" },
+            text = [=[
+                During the war in Draenor in 31 ADP, a pack of Gilnean worgen led by Packleader Vitale could be recruited in alternate Shadowmoon Valley, wearing Bloodfang pack warpaint and serving as Lunarfall Guards.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Battle for the Broken Shore, Alliance, King Genn Greymane, Broken Shore, Gilnean Royal Guard, The Battle for Broken Shore (Alliance)
+            -- zones = { "" },
+            text = [=[
+                During the Battle for the Broken Shore in 32 ADP, the Gilnean worgen troops formed a large portion of the Alliance attack force. When King Genn Greymane led a charge onto the Broken Shore in person, he was accompanied by a contingent of the Gilnean Royal Guard in worgen form. After the sacrifice of High King Varian Wrynn, King Genn began to rally his forces, namely the Gilneas Brigade, in preparation for another attack on Stormheim. They notably fought with Sylvanas' Queensguard for both the Aegis of Aggramar and the Warden Towers spread around the Broken Isles.
+
+                During the course of the third invasion of the Burning Legion, Belysra Starbreeze and Valorn Stillbough arrived in Duskwood to investigate the worgen there, bringing the Scythe of Elune with them. The weapon's presence caused the Nightbane pack to become restless. Meanwhile, some of the Druids of the Scythe traveled as a pack in the Emerald Dream until they found their way to Val'sharah, where they went their separate ways. An Archdruid of the Dreamgrove wielding the Scythe of Elune was able to return these feral worgen to their original night elf forms.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Bloodfang pack, Bloodfang Stalkers, Alliance, Gilneas, Deathstalker Hayward
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War in 33 ADP, the Bloodfang pack lent forth Bloodfang Stalkers to aid with the Alliance war effort in the name of Gilneas. After Deathstalker Hayward was defeated, the Bloodfangs re-mobilized back into Silverpine Forest and claimed Fenris Isle. The Gilnean military and Bloodfang pack later supported the Army of the Black Moon against the Forsaken during the Battle for Darkshore. Led by Lorna Crowley and Princess Tess, they were sent by King Genn Greymane, who stated this was to repay the elves for everything they had done for Gilneas.
+
+                At some point, the vicious worgen pirate Jes Howlis was captured alongside his brother Bobby Howlis by the Admiralty of Kul Tiras, with both being locked away in Tol Dagor. After being released in a prison riot, Jes took over as the de facto leader of the gang that controlled the prison's lower levels, until they were defeated by Alliance adventurers.
+
+                One of the Island Expedition's locations was Havenswood, home to an abandoned Gilnean settlement and castle. It was inhabited by feral worgen, Old God minions, and dark necromancers. Whatever remained of the inhabitants have been transformed into worgen, and while the males appeared to almost all be feral, the women druids seemed to have some semblance of control. Lord Woofington was given his title after the rest of the denizens of the island succumbed to madness.
+
+                In Duskwood, Vassandra Stormclaw began working with Oliver Harris to find treatments for the worgen curse, and were catching Nightbane worgen as test subjects. At the time, Duskwood had been plagued by Bloodeyes, a particularly ferocious Nightbane worgen, until a sedative was used to bring the worgen back to Vassandra alive, who deemed her a perfect subject to test cures on.
+
+                When Tess wished to become a worgen, in order to better understand the plight of her people once she becomes queen, her parents refused and asked for the help of Vassandra. The night elf called on the Wild God Goldrinn at the Twilight Glade, who put Tess into a dream scenario within the Emerald Dream, reliving the battle for Gilneas City as a worgen. Unable to save her brother Liam from his fated death, Tess fell into the rage of the curse, and later realized that she did not need to be a worgen to understand her people, for it was being Gilnean in spite of the curse that defined them.
+
+                After the war, a set of Scarlet Brotherhood propaganda pamphlets could be found near the Calston Estate in Tirisfal. They advised members of the order to rally behind King Genn Greymane and help him wipe out the Forsaken, after which they would turn on Greymane and destroy the worgen as well in order to ensure that Lordaeron belongs only to "pure-blooded humans".
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: war against the Jailer, Bronzebeard, Arugal, Wolfcult, Bloodmoon Isle, Exploring Azeroth: Northrend
+            -- zones = { "" },
+            text = [=[
+                After the war against the Jailer in 36 ADP, the brothers Bronzebeard reported that despite Arugal's death, the Wolfcult still continued to linger on Bloodmoon Isle.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Amirdrassil, Netheril Swiftstream, Scythe of Elune, Val'sharah, night elven, arrogance
+            -- zones = { "" },
+            text = [=[
+                After the blooming of Amirdrassil in 40 ADP, Netheril Swiftstream, one of the feral worgen freed by the Scythe of Elune in Val'sharah, had reintegrated himself into night elven society, which may indicate that others have as well. After hundreds of years of mindless animal instinct, Netheril is no longer seeking to fight, but to teach future generations the danger of arrogance.
+
+                During the Reclamation of Gilneas, a group of Scarlet Crusaders led by Consecrator Hennas began to exhume the Gilnean corpses in Aderic's Repose, considering them tainted and warped by the worgen curse. On the orders of Inquisitor Fairbell, they burned their bones in order to "return" them to the Light, all in an effort to purge the curse from the land. They also receive orders to eliminate any worgen and their allies on sight. When King Genn Greymane learned of the Crusade's actions, he ordered Consecrator Hennas to be eliminated, refusing to allow the sacrifice of the Gilneans who died for their homeland to be defiled in this manner.
+            ]=],
+        },
+    },
+})
+-- === END: worgen ===
+
+-- === ENTRY: wyrmtongue ===
+-- generated: 3447dc707fa3
+NS.RegisterSpecies("wyrmtongue", {
+    kind = "species",
+    title = "Wyrmtongue",
+    subtitle = "Species",
+    source = "Wyrmtongue",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wyrmtongue" },
+    creatureTypes = { "Demon" },
+    facts = {
+        { "Faction", "Burning Legion" },
+    },
+    summary = [=[
+        Wyrmtongues are a race of diminutive demons in service to the Burning Legion, mostly used for manual labor.
+
+        Wyrmtongues use their own special kind of portals to haul in treasures. They take their treasures to the Legion ship the Dreadex.
+
+        Sometimes, they carry small spiders in jars.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: wyrmtongue ===

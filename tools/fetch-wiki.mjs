@@ -1704,7 +1704,7 @@ function ensureSpeciesRegisteredInXml(speciesFilePath) {
 
 // In-memory indexes to avoid re-reading hundreds of zone and species files
 // on every entry during multi-zone batch imports.
-let cachedZoneIndex = null; // { byKey: Map<string, string>, bySource: Map<string, string> }
+let cachedZoneIndex = null; // { byKey, bySource, primaryIds, byAliasId }
 let cachedSpeciesIndex = null; // { byCanonical: Map<string, string>, byAnyKey: Map<string, string> }
 
 function invalidateZoneIndex() {
@@ -1715,13 +1715,32 @@ function invalidateSpeciesIndex() {
     cachedSpeciesIndex = null;
 }
 
+const ENTRY_BLOCK_GLOBAL_RE = /^-- === ENTRY: ([^\r\n]+?) ===\r?\n[\s\S]*?^-- === END: \1 ===/gm;
+const ALIAS_IDS_LINE_RE = /^([ \t]*)aliasIDs\s*=\s*\{([^}]*)\},?[ \t]*\r?\n?/m;
+
+function removeZoneAliasClaimsForOwner(index, ownerKey) {
+    const keyStr = String(ownerKey);
+    for (const [aliasId, claims] of index.byAliasId.entries()) {
+        const filtered = claims.filter((c) => c.ownerKey !== keyStr);
+        if (filtered.length === 0) {
+            index.byAliasId.delete(aliasId);
+        } else if (filtered.length !== claims.length) {
+            index.byAliasId.set(aliasId, filtered);
+        }
+    }
+}
+
 function indexZoneFileContent(filePath, text, index) {
     const resolved = path.resolve(filePath);
     for (const m of text.matchAll(/^-- === ENTRY: ([^\r\n]+?) ===$/gm)) {
         index.byKey.set(m[1].trim().toLowerCase(), resolved);
     }
     for (const m of text.matchAll(/NS\.RegisterNamedMob\(\s*(\d+)\s*,/g)) {
+        const idNum = Number(m[1]);
         index.byKey.set(m[1], resolved);
+        if (!Number.isNaN(idNum)) {
+            index.primaryIds.set(idNum, { filePath: resolved, ownerKey: m[1] });
+        }
     }
     for (const m of text.matchAll(/NS\.RegisterNamedMob\(\s*"([^"]+)"\s*,/g)) {
         index.byKey.set(m[1].toLowerCase(), resolved);
@@ -1730,17 +1749,117 @@ function indexZoneFileContent(filePath, text, index) {
         const unescaped = m[1].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
         index.bySource.set(unescaped.toLowerCase(), resolved);
     }
+    for (const blk of text.matchAll(ENTRY_BLOCK_GLOBAL_RE)) {
+        const ownerKey = blk[1].trim();
+        const aliasMatch = blk[0].match(ALIAS_IDS_LINE_RE);
+        if (!aliasMatch) continue;
+        for (const numMatch of aliasMatch[2].matchAll(/\b(\d+)\b/g)) {
+            const aliasId = Number(numMatch[1]);
+            if (Number.isNaN(aliasId)) continue;
+            if (!index.byAliasId.has(aliasId)) {
+                index.byAliasId.set(aliasId, []);
+            }
+            const claims = index.byAliasId.get(aliasId);
+            if (!claims.some((c) => c.ownerKey === ownerKey && c.filePath === resolved)) {
+                claims.push({ filePath: resolved, ownerKey });
+            }
+        }
+    }
 }
 
 function ensureZoneMobIndex() {
     if (cachedZoneIndex) return cachedZoneIndex;
-    const index = { byKey: new Map(), bySource: new Map() };
+    const index = {
+        byKey: new Map(),
+        bySource: new Map(),
+        primaryIds: new Map(),
+        byAliasId: new Map(),
+    };
     for (const filePath of listZoneFiles()) {
         const text = fs.readFileSync(filePath, "utf8");
         indexZoneFileContent(filePath, text, index);
     }
     cachedZoneIndex = index;
     return index;
+}
+
+function filterSafeAliasIDs(entryKey, aliasIDs) {
+    if (!Array.isArray(aliasIDs) || aliasIDs.length === 0) return [];
+    const index = ensureZoneMobIndex();
+    const ownKeyStr = String(entryKey);
+    const seen = new Set();
+    const safe = [];
+    for (const rawId of aliasIDs) {
+        const id = Number(rawId);
+        if (!Number.isInteger(id) || seen.has(id)) continue;
+        seen.add(id);
+        if (String(id) === ownKeyStr) continue;
+        const primaryOwner = index.primaryIds.get(id);
+        if (primaryOwner && primaryOwner.ownerKey !== ownKeyStr) continue;
+        const aliasOwners = index.byAliasId.get(id);
+        if (aliasOwners && aliasOwners.some((c) => c.ownerKey !== ownKeyStr)) continue;
+        safe.push(id);
+    }
+    return safe;
+}
+
+function pruneAliasIDsFromBlock(blockText, idsToRemove) {
+    const aliasMatch = blockText.match(ALIAS_IDS_LINE_RE);
+    if (!aliasMatch) return { block: blockText, removed: [] };
+
+    const currentIds = Array.from(aliasMatch[2].matchAll(/\b(\d+)\b/g)).map((m) => Number(m[1]));
+    const removed = currentIds.filter((id) => idsToRemove.has(id));
+    if (removed.length === 0) return { block: blockText, removed: [] };
+
+    const remaining = currentIds.filter((id) => !idsToRemove.has(id));
+    const hadTrailingNewline = aliasMatch[0].endsWith("\n");
+    const replacement = remaining.length > 0
+        ? `${aliasMatch[1]}aliasIDs = { ${remaining.join(", ")} },${hadTrailingNewline ? "\n" : ""}`
+        : "";
+    const edited = blockText.replace(ALIAS_IDS_LINE_RE, replacement);
+    // Keep tool-generated entries marked unedited when the tool prunes a conflicting aliasID.
+    const finalBlock = isEntryBlockUnedited(blockText) ? stampEntryBlock(edited) : edited;
+    return { block: finalBlock, removed };
+}
+
+function reclaimPrimaryNpcIdFromAliases(npcID, ownerKey) {
+    const idNum = Number(npcID);
+    if (!Number.isInteger(idNum)) return 0;
+    const index = ensureZoneMobIndex();
+    const claims = index.byAliasId.get(idNum);
+    if (!claims || claims.length === 0) return 0;
+
+    const ownKeyStr = String(ownerKey);
+    const toReclaim = claims.filter((c) => c.ownerKey !== ownKeyStr);
+    if (toReclaim.length === 0) return 0;
+
+    let prunedCount = 0;
+    const removeSet = new Set([idNum]);
+    for (const claim of toReclaim) {
+        if (!fs.existsSync(claim.filePath)) continue;
+        const src = fs.readFileSync(claim.filePath, "utf8");
+        const startMarker = `-- === ENTRY: ${claim.ownerKey} ===`;
+        const endMarker = `-- === END: ${claim.ownerKey} ===`;
+        const startIdx = src.indexOf(startMarker);
+        const endIdx = src.indexOf(endMarker);
+        if (startIdx === -1 || endIdx === -1) continue;
+
+        const oldBlock = src.slice(startIdx, endIdx + endMarker.length);
+        const { block: newBlock, removed } = pruneAliasIDsFromBlock(oldBlock, removeSet);
+        if (removed.length > 0) {
+            const updated = src.slice(0, startIdx) + newBlock + src.slice(endIdx + endMarker.length);
+            writeFileAtomic(claim.filePath, updated, "utf8");
+            prunedCount += removed.length;
+        }
+    }
+
+    const remainingClaims = claims.filter((c) => c.ownerKey === ownKeyStr);
+    if (remainingClaims.length === 0) {
+        index.byAliasId.delete(idNum);
+    } else {
+        index.byAliasId.set(idNum, remainingClaims);
+    }
+    return prunedCount;
 }
 
 function indexSpeciesFileContent(filePath, text, index) {
@@ -1924,6 +2043,7 @@ function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
     // Keep warm in-memory indexes synchronized without re-reading disk.
     const resolved = path.resolve(filePath);
     if (cachedZoneIndex && resolved.startsWith(path.resolve(ZONES_DIR))) {
+        removeZoneAliasClaimsForOwner(cachedZoneIndex, entryKey);
         indexZoneFileContent(resolved, writtenBlock, cachedZoneIndex);
     }
     if (cachedSpeciesIndex && resolved.startsWith(path.resolve(SPECIES_DIR))) {
@@ -1989,8 +2109,11 @@ async function main() {
     const parsed = parseArticle(page, opts);
 
     const isNpc = parsed.mode === "npc";
-    const block = isNpc ? generateNamedMobLua(parsed, opts) : generateSpeciesLua(parsed);
     const entryKey = isNpc ? String(parsed.npcKey || parsed.slug) : parsed.slug;
+    if (isNpc && parsed.aliasIDs && parsed.aliasIDs.length > 0) {
+        parsed.aliasIDs = filterSafeAliasIDs(entryKey, parsed.aliasIDs);
+    }
+    const block = isNpc ? generateNamedMobLua(parsed, opts) : generateSpeciesLua(parsed);
     const keyDesc = isNpc
         ? (parsed.npcID != null ? "npcID " + entryKey : "name-keyed '" + entryKey + "'")
         : parsed.mode + " '" + entryKey + "'";
@@ -2043,6 +2166,10 @@ async function main() {
         block,
         opts.overwrite
     );
+
+    if (isNpc && parsed.npcID != null) {
+        reclaimPrimaryNpcIdFromAliases(parsed.npcID, entryKey);
+    }
 
     const registeredInXml = isNpc
         ? ensureZoneRegisteredInXml(targetFile)
@@ -2169,6 +2296,9 @@ export {
     mergeSpeciesAliases,
     stampEntryBlock,
     isEntryBlockUnedited,
+    filterSafeAliasIDs,
+    pruneAliasIDsFromBlock,
+    reclaimPrimaryNpcIdFromAliases,
     findSpeciesFileForCanonical,
     speciesExists,
     speciesExistsInFile,

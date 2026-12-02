@@ -1518,3 +1518,161 @@ NS.RegisterSpecies("night_elf", {
     },
 })
 -- === END: night_elf ===
+
+-- === ENTRY: nraqi ===
+-- generated: f079fc078c21
+NS.RegisterSpecies("nraqi", {
+    kind = "species",
+    title = "N'raqi",
+    subtitle = "Species",
+    source = "N'raqi",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "n'raqi" },
+    facts = {
+        { "Faction", "Old Gods' forces (Black Empire)" },
+    },
+    summary = [=[
+        The n'raqi, commonly known as the faceless ones or the faceless, are monstrous Void beings that arose from the organic matter that seeped from the Old Gods' blighted forms during the primordial era of Azeroth. Cunning and intelligent, they serve their eldritch masters with fanatical loyalty and are known to be virtually unstoppable juggernauts. During times of war, the n'raqi serve as the commanders and taskmasters of the Old Gods' forces, turning the insane worshipers and chaotic forces into a capable military force.
+
+        The faceless ones were first seen serving a forgotten one in the depths of Azjol-Nerub during the events of Warcraft III: The Frozen Throne. They made their first appearance in World of Warcraft with the second expansion, Wrath of the Lich King, and have since become one of the most common sightings in areas influenced by the Old Gods.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Standard faceless",
+            text = [=[
+                N'raqi are vaguely humanoid creatures who, as the name implies, have no discernible faces insofar as other races recognize them. One arm is much larger than the other, grotesque and misshapen, while the other is little more than a prehensile tentacle.
+            ]=],
+        },
+        {
+            title = "Aquatic faceless",
+            text = [=[
+                A type of underwater n'raqi that, unlike their brethren, have much bigger eyes and nautilus-like heads.
+            ]=],
+        },
+        {
+            title = "Faceless spellcaster",
+            text = [=[A type of n'raqi caster that wears masks and has thinner tentacle arms than other types of n'raqi.]=],
+        },
+        {
+            title = "C'Thraxxi",
+            text = [=[
+                C'Thraxxi, or "faceless generals", are massive n'raqi warbringers, larger and more resilient than their lesser brethren.
+            ]=],
+        },
+        {
+            title = "K'thir",
+            text = [=[
+                K'thir are smaller faceless ones able to infiltrate mortal societies. They have hands with opposable thumbs instead of tentacles.
+            ]=],
+        },
+        {
+            title = "Communication",
+            text = [=[
+                The n'raqi speak Shath'Yar, the language of the Old Gods. Their communications are somehow translated directly into the minds of nearby players through telepathic whispers, as evidenced by several powerful n'raqi that were faced by adventurers. Darkspeaker R'khem also communicates with other beings by projecting telepathic thoughts into their mind, together with a wave of soothing, euphoric feelings that are mixed with a sense of pain. After completing Mind Tricks, he disappears with a noise that is translated as laughter in the player's mind. Faceless Lurkers sometimes utter "Shur'nab... shur'nab... Yogg-Saron!" when assaulting their victims, which never appears to be accompanied by telepathic whispers, so it seems only powerful n'raqi can express themselves in this manner.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                The faceless ones may be loosely based on the illithids, or "mind flayers", from Dungeons & Dragons. Both illithids and n'raqi are evil races with an affinity for magic and telepathy, and they have both been described as slimy humanoids with "almost octopus-like heads". Both races also traditionally live underground and are mostly feared by land-dwellers. It is likely that both creatures are based on H. P. Lovecraft's shared Cthulhu Mythos (which the Old Gods and their minions draw heavy inspiration from), or perhaps more accurately, the Cthulhi, the "Star-Spawn" of Cthulhu.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Black Empire, Azeroth, aqir, Y'Shaarj, N'Zoth, C'Thun
+            -- zones = { "" },
+            text = [=[
+                When the Old Gods first embedded themselves into Azeroth, they spread their corruptive influence across the landscape. Two distinct races arose from the organic matter seeping from the Old Gods' blighted forms: the n'raqi and the aqir. As the physical manifestations of the Old Gods' will, both served their masters with fanatical loyalty. The n'raqi acted as ruthless taskmasters, employing the aqir as laborers to erect towering citadels and temple cities around their masters' colossal bulks. The greatest of these bastions was built around the Old God Y'Shaarj. This burgeoning civilization was located near the center of Azeroth's largest continent. As the holdings of Y'Shaarj and the other Old Gods spread across the world, it became known as the Black Empire. Countless eons ago, the n'raqi waged endless wars against each other as part of the forces of N'Zoth, C'Thun, and Yogg-Saron.
+
+                When the Old Gods were sealed below the earth by the titan-forged, many of the n'raqi were imprisoned alongside them.
+            ]=],
+        },
+        {
+            title = "Reawakening in Northrend",
+            -- Mentioned: Scourge, invasion, Azjol-Nerub, Lich King, Yogg-Saron, Adventure Guide
+            -- zones = { "" },
+            text = [=[
+                Amid the Scourge's invasion of Azjol-Nerub, many of the kingdom's denizens tunneled underground to escape the Lich King's minions. Yet some of them dug too deep, exposing the tendrils of Yogg-Saron. Rousing its awareness, the Old God sent his n'raqi under the leadership of Herald Volazj against them, and the nerubians were caught between the proverbial rock and a hard place. The nerubians' misfortune costed them the war against the undead, and ultimately, their home.
+            ]=],
+        },
+        {
+            title = "The Frozen Throne",
+            -- Mentioned: Arthas Menethil, crypt lord, Anub'arak, Lich King, Illidan Stormrage, Scourge
+            -- zones = { "" },
+            text = [=[
+                During the desperate flight of Arthas Menethil and the crypt lord Anub'arak to defend the Lich King from Illidan Stormrage and his armies, the Scourge were forced to make their way through the ancient, underground nerubian kingdom of Azjol-Nerub. At first, the invading undead army preyed only on the pockets of still living Nerubian resistance fighters and dwarves that were left over from Arthas' last journey to Northrend. Yet, as Anub'arak and Arthas journeyed ever deeper into these ruins, they found that the lower regions of the kingdom had become infested by "ancient, horrid things", as the dwarf leader Baelgun had described them, released from the dark below by the earthquakes that were being caused by Illidan's sorcery. These beings appeared as strange, vaguely humanoid creatures, and were accompanied by massive tentacles that seemed to be a part of a single, monstrous entity which Anub'arak referred to as a "forgotten one". The crypt lord seemed to know of these creatures, but was startled to discover they truly existed and warned Arthas to "Look to your defenses, death knight! Fight as you've never fought before!". The two champions of the Lich King and their Scourge forces managed to barely defeat the forgotten one, but as ever more n'raqi emerged from the deeps to stalk the undead army and the caverns began collapsing under the flailing of the massive tentacles, Arthas and Anub'arak were forced to flee from Azjol-Nerub. Eventually, Arthas made it out of fallen kingdom and was able to confront Illidan, but not until making it through the greatest peril he had yet faced.
+            ]=],
+        },
+        {
+            title = "War against the Lich King",
+            -- Mentioned: Theramore, Cho'gall, Med'an
+            -- zones = { "" },
+            text = [=[
+                Theramore came under attack from a n'raqi that had been awakened by Cho'gall to take Med'an with him. During the battle, Med'an intuitively wove together arcane and shamanic magic to defeat the ancient creature.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Northrend, Herald Volazj, Old Gods, Darkspeaker R'khem, vrykul, Saronite Mines
+            -- zones = { "" },
+            text = [=[
+                In Northrend, multiple faceless ones appear, including Herald Volazj, the leader of the Old Gods' forces, and Darkspeaker R'khem, a captive of the vrykul in the Saronite Mines. N'raqi are also encountered underneath Icecrown Citadel in a place called Naz'anak: The Forgotten Depths. Killing the Faceless Lurkers there is required for the quest Time to Hide. In Ulduar, the n'raqi are led by General Vezax, a massive faceless general guarding the twisted passages leading to the Prison of Yogg-Saron.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, Abyssal Depths, Vashj'ir, Throne of the Tides, Old God, naga
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm in 28 ADP, new faceless could be found throughout the Abyssal Depths region of Vashj'ir, as well as inside the Throne of the Tides, where they were sent by the Old Gods in order to aid the naga in capturing Neptulon. N'raqi were also be found in others region of Kalimdor and Eastern Kingdoms, such as Darkshore, Ashenvale, the Stonetalon Mountains, Swamp of Sorrows and Twilight Highlands. Erudax served as boss in Grim Batol and is involved in producing Twilight Hatchlings.
+
+                The Faceless of the Deep appeared in the Lost Isles commanding the naga there against the shipwrecked goblins from Kezan. The goblins, however, believed him to be a deformed naga.
+
+                After the fall of the Bastion of Twilight, Yor'sahj the Unsleeping eagerly assisted Deathwing, providing the Destroyer with the means to release more faceless ones from their prisons deep beneath the earth. Their numbers were endless, and their power was beyond reckoning.
+
+                During the assault on Wyrmrest Temple, Warlord Zon'ozz and Yor'sahj appeared in the maws of Go'rath and Shu'ma, respectively. They were ultimately killed by adventurers.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Kirin Tor, Wardens, Violet Hold, Vault of the Wardens, Burning Legion, third invasion
+            -- zones = { "" },
+            text = [=[
+                The Kirin Tor and the Wardens have kept faceless ones imprisoned in the Violet Hold and the Vault of the Wardens, respectively. During the Burning Legion's third invasion of Azeroth, these n'raqi were set free as a result of the Legion's attacks on these areas.
+
+                More notably, however, the faceless appeared within the Emerald Nightmare under the command of the Nightmare Lord Xavius, providing one of the many indications as to whom the Emerald Nightmare truly belongs. These n'raqi assisted Xavius in his battle against the invading adventurers, both assaulting them ahead of his emergence, and keeping his enemies on their toes with their massive, Nightmare-enhanced size. However, even with the aid of these horrors, Xavius was unable to best the adventurers who assaulted him and was killed.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Ny'alotha, the Waking City, Fourth War, Kul Tiras, Zandalar, Stormsong Valley, N'Zoth
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War in 33 ADP, the faceless ones were present in both Kul Tiras and Zandalar, especially in Stormsong Valley. When N'Zoth assaulted the Vale of Eternal Blossoms and Uldum, faceless ones could be found overseeing the operations or acting as enforcers. In the Visions of N'Zoth, there were many faceless ones in both Stormwind City and Orgrimmar.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Echo of Neltharion, Aberrus, Wrathion, Sabellian, adventurer
+            -- zones = { "" },
+            text = [=[
+                A faceless one took the form of an Echo of Neltharion in Aberrus to trick Wrathion and Sabellian. It was ultimately killed by adventurers.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Maddening Deep, Unseeming, Nerubian Ritualist, Nerl'athekk the Skulking, Skittering Breach, Lamplighters
+            -- zones = { "" },
+            text = [=[
+                Faceless ones appeared in the Maddening Deep in the realm of the Unseeming.
+
+                Nerubian Ritualists summoned Nerl'athekk the Skulking in the Skittering Breach but were stopped by the Lamplighters, Brann Bronzebeard, and adventurers while delving.
+            ]=],
+        },
+    },
+})
+-- === END: nraqi ===

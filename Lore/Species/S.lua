@@ -580,12 +580,13 @@ NS.RegisterSpecies("sayaad", {
 -- === END: sayaad ===
 
 -- === ENTRY: scorpid ===
--- generated: 551fdae1200a
+-- generated: 5fbe217de0e8
 NS.RegisterSpecies("scorpid", {
     kind = "species",
     title = "Scorpid",
     subtitle = "Species",
     source = "Scorpid",
+    aliases = { "scorpion" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "scorpid", "scorpion" },
     facts = {},
@@ -1925,3 +1926,785 @@ NS.RegisterSpecies("squirrel", {
     },
 })
 -- === END: squirrel ===
+
+-- === ENTRY: seahorse ===
+-- generated: 37f5feadd571
+NS.RegisterSpecies("seahorse", {
+    kind = "species",
+    title = "Seahorse",
+    subtitle = "Species",
+    source = "Seahorse",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "seahorse" },
+    facts = {},
+    summary = [=[
+        Seahorses are a type of large fish that dwell in the ocean depths of Vashj'ir, off the coast of the Dread Wastes as well as in the waters around the Broken Isles. A variety of seahorse found in Nazjatar called a tidestallion looks different from others, more closely resembling an actual horse from the waist up. Stubborn until broken, these underwater mounts provide the swiftest means of travel around the depths of Vashj'ir.
+
+        Despite its diminutive size, it is impossible to miss a sea pony cutting through the water.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Brinyfin Darter",
+        },
+        {
+            name = "Brinyfin Patriarch",
+        },
+        {
+            name = "Brinyfin Trumpeter",
+        },
+        {
+            name = "Panicked Seahorse",
+        },
+        {
+            name = "Playful Seahorse",
+        },
+        {
+            name = "Seastrider",
+        },
+        {
+            name = "Baby Seastrider",
+        },
+        {
+            name = "Swift Seahorse",
+        },
+        {
+            name = "Swiftfin Seahorse",
+        },
+        {
+            name = "Tamed Seahorse",
+        },
+        {
+            name = "Wild Seahorse",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: seahorse ===
+
+-- === ENTRY: shark ===
+-- generated: 6c2d958ae362
+NS.RegisterSpecies("shark", {
+    kind = "species",
+    title = "Shark",
+    subtitle = "Medium - Colossal Animal (Aquatic)",
+    source = "Shark",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shark" },
+    facts = {
+        { "Type", "Medium - Colossal Animal (Aquatic)" },
+        { "Leader", "Gral" },
+        { "Environment", "Aquatic" },
+    },
+    summary = [=[
+        Sharks are large aquatic fish-like beasts. They are solitary predators, and are found in all seas of Azeroth, nearly all of them being aggressive.
+
+        Sharks have no true bones, only cartilage. Because their feeding habits involve biting things with a great deal of force, losing teeth is common. Therefore, sharks have multiple rows of teeth which they replace constantly throughout their lifetimes. After birth, newborn sharks quickly flee their hungry mothers. Their early independence makes them dangerous, even while young.
+
+        Old Man Barlo mentions spear-hunting mammoth sharks off the coast of Azshara and needing a special toxin to do it.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Known species",
+            text = [=[
+                There exists many types of sharks, but due to the limited models created, all them tend to look alike except for the new models created for the Cataclysm expansion.
+
+                - Bluewater shark
+                - Basking shark
+                - Blue shark
+                - Coral shark
+                - Cove shark
+                - Daggertooth shark
+                - Giant remora
+                - Great white shark
+                - Hammerhead shark
+                - Reef shark
+                  - Reef Sharks are elite mobs found off the coasts of Westfall, Ashenvale and Silverpine Forest.
+                  - Great Reef Sharks are found off the coasts of Howling Fjord and Borean Tundra.
+                  - Frenzied Reef Sharks are found in Kelp'thar Forest.
+                - Mako shark
+                  - North Sea Makos are found off the coasts of Icecrown.
+                  - Southsea Makos are found off the coasts of The Cape of Stranglethorn.
+                - Sand shark
+                - Sawtooth shark
+                - Thresher shark
+                - Whale shark
+            ]=],
+        },
+        {
+            title = "Notable sharks",
+            text = [=[
+                - Epicus Maximus
+                - Gnaws
+                - Krojek The Shoreprowler
+                - Mobus
+                - Ol' Gummers
+                - Razorgrin
+                - Segacedi
+                - Tank
+                - Tu'u'gwar <"He Who Plays With Food">
+                - Wil'hai
+                - Gral, loa of the sea
+                - Puul, the loa of Peril
+
+                - Maws
+            ]=],
+        },
+    },
+})
+-- === END: shark ===
+
+-- === ENTRY: seagull ===
+-- generated: 8b541116de62
+NS.RegisterSpecies("seagull", {
+    kind = "species",
+    title = "Seagull",
+    subtitle = "Species",
+    source = "Seagull",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "seagull" },
+    facts = {},
+    summary = [=[
+        Seagulls, or gulls, are small birds found in a multitude of coastal areas, including Stormwind City. The seagull is a coastal scavenger often found near the docks. The Rustberg gull is a salty veteran of the endless naval battles surrounding Tol Barad — a veteran who's grown plump from picking through the leftovers, that is. Gulls also nest in the tall grass of Durotar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Seagulls are tameable by hunters as part of the bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: seagull ===
+
+-- === ENTRY: snail ===
+-- generated: 77f8df17a337
+NS.RegisterSpecies("snail", {
+    kind = "species",
+    title = "Snail",
+    subtitle = "Species",
+    source = "Snail",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "snail" },
+    facts = {},
+    summary = [=[
+        Snails are slimy, shelled molluscs. Most are tiny and harmless, but some types are monstrously large.
+
+        Silkbead snails hide in their shell to escape the claws of nearby crabs. Shimmershell snails hunt for food just below the water's surface on the coast of Darkshore. Rapana whelks have been spotted fighting other whelks for prime food sources. Freshwater snails are sometimes cooked up and eaten as an exotic meal by the Forsaken.
+
+        Magma snails are located on the Dragon Isles, mostly found in the Waking Shores.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Brightwater Snail (item)",
+        },
+        {
+            name = "Dreamdew Snail",
+        },
+        {
+            name = "Gastropod",
+        },
+        {
+            name = "Infectis Incher (item)",
+        },
+        {
+            name = "Knobbed Welk",
+        },
+        {
+            name = "Rockchewer Whelk",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: snail ===
+
+-- === ENTRY: skeletal_wind_serpent ===
+-- generated: 7faef45dfe70
+NS.RegisterSpecies("skeletal_wind_serpent", {
+    kind = "species",
+    title = "Skeletal wind serpent",
+    subtitle = "Species",
+    source = "Skeletal wind serpent",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skeletal wind serpent" },
+    facts = {},
+    summary = [=[Skeletal wind serpents are undead wind serpents found on Azeroth and Draenor.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Skeletal wind serpents are tameable by hunters as part of the Wind Serpent family. They are classed as undead beasts; only undead hunters can tame them by default, while hunters of other races must first learn the skill from a Simple Tome of Bone-Binding.
+            ]=],
+        },
+    },
+})
+-- === END: skeletal_wind_serpent ===
+
+-- === ENTRY: saurid ===
+-- generated: bbf7f254950b
+NS.RegisterSpecies("saurid", {
+    kind = "species",
+    title = "Saurid",
+    subtitle = "Species",
+    source = "Saurid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "saurid" },
+    facts = {},
+    summary = [=[
+        Saurid, formerly known as compies, are small, bipedal dinosaurs with a venomous bite native to Zandalar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The Zandalari trolls consider them to be vermin no better than rats, as they frequently gnaw at the trolls' food, poison their waters, hunt their children, and eat their wounded. However, when the Zandalari renewed their alliance with the mogu, they brought saurid with them to the Isle of Thunder and began training them, proving that even the vermin of the Zandalari are a weapon in the trolls' arsenal. Saurid have been known to kill both Kirin Tor Offensive and Sunreaver Onslaught soldiers by sneaking into their tents at night. The Zandalari raptors and saurid represented a substantial threat to their forces, and they were described as superb hunting beasts that can track prey over great distances and are often lethal to encounter when caught unawares.
+
+                Saurid are pack hunters. They stalk their prey, they distract it, and then get the killing blow.
+
+                Jani is a saurid loa. He is the Patron of Scavengers, the Lord of Thieves, the God of Garbage, Master of Minions, and the Keeper of Secrets.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Saurid are tameable by hunters as part of the Raptor pet family.]=],
+        },
+    },
+})
+-- === END: saurid ===
+
+-- === ENTRY: shale_spider ===
+-- generated: 55bbb878fb6c
+NS.RegisterSpecies("shale_spider", {
+    kind = "species",
+    title = "Shale spider",
+    subtitle = "Species",
+    source = "Shale spider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shale spider" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Shale spiders are earth elemental creatures, with four spiderlike legs, that mostly only appear in Deepholm. The elemental shale spider is no true arachnid, but it has durability and ferocity that make it feared even in Deepholm.
+
+        Like normal earth elementals, shale spiders are also capable of leaving the earth plane. Some of these creatures have appeared in the Twilight Highlands devouring Elementium, and others in The Jade Forest in Pandaria devour jade. Pandaren miners refer to them as "nibblers."
+
+        Through experimentation, the mages of Dalaran have discovered that the powered remains of a crimson shale spider will greatly increase the conflagration of their fire spells. Adult amethyst shale spiders prefer to create their nests against the outer walls of Deepholm. Prized by gem crafters, the undamaged carapace of a topaz hatchling can be used to create stunning inlays for rings and bracelets.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Amethyst Shale Hatchling",
+        },
+        {
+            name = "Crimson Shale Hatchling",
+        },
+        {
+            name = "Crimson Shale Spider",
+        },
+        {
+            name = "Deep Spider",
+        },
+        {
+            name = "Elementium Spinner",
+        },
+        {
+            name = "Emerald Shale Hatchling",
+        },
+        {
+            name = "Greenstone Gorger",
+        },
+        {
+            name = "Greenstone Nibbler",
+        },
+        {
+            name = "Greenstone Terror",
+        },
+        {
+            name = "[[Rock Borer (shale spider)|Rock Borer}}",
+        },
+        {
+            name = "Topaz Shale Hatchling",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Shale spiders are tamable by hunters as part of the shale beast family. The family was originally named "shale spiders" but was renamed and expanded to include gyreworms in patch 9.0.1.
+            ]=],
+        },
+    },
+})
+-- === END: shale_spider ===
+
+-- === ENTRY: shredder ===
+-- generated: 577413f68ca8
+NS.RegisterSpecies("shredder", {
+    kind = "species",
+    title = "Shredder",
+    subtitle = "Species",
+    source = "Shredder",
+    aliases = { "goblin_shredder" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shredder" },
+    facts = {},
+    summary = [=[
+        Goblin shredders or simply shredders are goblin inventions designed to harvest lumber often replacing lumberjacks. They are made of iron.
+
+        Goblin shredders already existed in the aftermath of the Second War, but started being more widely used in the Third War and Ashenvale war.
+
+        A Prototype Shredder Unit existed as far back as the early Trade Wars, though it resembles the latest Undermine models.
+
+        During the Fourth War, a new type of shredders appeared, being empowered by Azerite. Siegecrafter Blackfuse's shredder is the basis for advanced modern types.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: shredder ===
+
+-- === ENTRY: sea_turtle ===
+-- generated: 8712384b77d8
+NS.RegisterSpecies("sea_turtle", {
+    kind = "species",
+    title = "Sea turtle",
+    subtitle = "Species",
+    source = "Sea turtle",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sea turtle" },
+    facts = {},
+    summary = [=[
+        Sea turtles are large turtles with paddle-like flippers found in the waters of Azeroth, such as the Veiled Sea. Some sea turtles are used by jinyu as mounts to patrol the Pearl Lake in the Jade Forest. They are the smaller relatives of the more well-known giant sea turtles.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: sea_turtle ===
+
+-- === ENTRY: sand_troll ===
+-- generated: cd12c08973ca
+NS.RegisterSpecies("sand_troll", {
+    kind = "species",
+    title = "Sand troll",
+    subtitle = "Species",
+    source = "Sand troll",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sand troll" },
+    facts = {
+        { "Leader", "Unknown (Sandfury), (Sandscalp)" },
+        { "Environment", "Desert environments" },
+        { "Faction", "Farraki tribe (Zandalari Empire), Sandscalp tribe, Twilight's Hammer" },
+    },
+    summary = [=[
+        Sand trolls are a subgroup of jungle trolls that dwell in the Tanaris desert. The subgroup arose by adapting to the beating of the hot Tanaris sun after being separated from their Eastern Kingdoms brethren in the Great Sundering. A sand troll empire has never been formed - in fact the only known tribes of sand trolls are the Farraki (also known as the Sandfury) and Sandscalp tribes. Sand trolls mostly keep to themselves and attack all outsiders.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Sandfury / Farraki tribe",
+            leader = "Sul the Sandcrawler",
+        },
+        {
+            name = "Sandscalp tribe",
+            leader = "Uzan the Sandreaver",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                To survive the harsh desert lands the Farraki trolls learned the secrets of blood magic - drinking blood allowed them to access the darkest voodoo powers. They also practice necromancy upon their own dead, allowing their ancestors to help the tribe survive in their harsh desert environment. When you need every troll you have to help out to get by, having one of them die is a big problem, which is why the Farraki learned to raise the dead with voodoo. Farraki zombies are imbued with the darkest of mojo.
+
+                The powerful loa Bwonsamdi watches over the spirits of the Darkspear trolls, but many of the Farraki tribe's fallen members are offered no such protection after death. These tortured spirits obey Zum'rah, a cruel witch doctor who uses his dark magic to force the city's dead into unending service.
+
+                Sand trolls are frequently cannibalistic, though not always.
+
+                Sand trolls breed and tame scarabs and Sul'lithuz basilisks to use in battle. The latter also serve as mounts.
+
+                Sand trolls bred cats to keep as pets.
+            ]=],
+        },
+        {
+            title = "Faith",
+            text = [=[
+                The sand trolls have worshiped a monstrous hydra called Gahz'rilla for thousands of years. Ever wary of the beast's icy wrath, the trolls will only rouse Gahz'rilla when they have plentiful sacrifices to sate the ravenous creature's appetite. Within Zul'Farrak, the legendary hydra is a common motif in architecture and ornamentation. The ornamentation modeled after the hydra demigod is Gahz'ridian (as coined by Marvon Rivetseeker).
+
+                Like most other troll cultures, the sand trolls worship the loa: a complex pantheon of primal, often animalistic spirits and gods. It is unknown to what extent the sand trolls retain the Gurubashi pantheon, but they are known to worship at least three loa: Eraka no Kimbul, Ueetay no Mueh'zala and Elortha no Shadra. When Hakkar the Soulflayer was revived the Farraki also swore their allegiance to him.
+            ]=],
+        },
+        {
+            title = "Appearance",
+            text = [=[
+                Sand trolls have coarse, cracked skin tending toward brown and gold colors, (with some sand trolls being an orange-gold) bearing only a rough resemblance to their jungle troll ancestors. Sand trolls also have thinner manes of hair than their brethren. Sand troll females can be 6 feet tall. Whether 6' is short, tall, or average for a female is unknown. Unlike most other trolls, whose tusks are of an ivory (lighter, sometimes darker) color, the tusks of sand trolls vary between dark gray to black.
+
+                Sand trolls have brown and striking blue eyes. Sul the Sandcrawler has white or silvery eyes. Undead sand trolls instead have golden eyes.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Ancient history",
+            -- Mentioned: Tanaris, War of the Ancients, World of Warcraft: Chronicle Volume 1, map, Gurubashi Empire, Great Sundering
+            -- zones = { "" },
+            text = [=[
+                Several thousand years prior to the War of the Ancients, the Sandfury tribe (then known as the Razorbranch tribe) was originally part of the Gurubashi Empire. The Great Sundering split the jungle trolls' territory, which left the Sandfury in the middle of the desert of Tanaris. The capital of the Sandfury is the troll city of Zul'Farrak, but they have few other remaining settlements - Tanaris has long since reclaimed them, leaving it dotted with buried ruins. The trolls have been forced to give up the majority of Tanaris to outsiders, and are thus fierce to defend what remains theirs.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, ADP, Twilight's Hammer, Hydromancer Kulratha, Kai'ju Gahz'rilla, Sandfury tribe
+            -- zones = { "" },
+            text = [=[
+                Shortly prior to the Cataclysm in 28 ADP, the Sandfury allied with the Twilight's Hammer. Under the leadership of Hydromancer Kulratha, they attempted to summon Kai'ju Gahz'rilla for the Twilight cult.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: mercenary, Zathra, Hidden, Greydon Thorne, Aramar Thorne, Chief Ukorz Sandscalp
+            -- zones = { "" },
+            text = [=[
+                The mercenary Zathra was hired by the Hidden to track down the compass owned by Greydon Thorne, and later by his son Aramar Thorne. Chief Ukorz Sandscalp was revealed to still be alive.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Zul, Zandalari troll, Pandaria, Isle of Thunder, Throne of Thunder
+            -- zones = { "" },
+            text = [=[
+                The Sandfury, now calling themselves the Farraki, allied with Zul's Zandalari trolls during their invasion of Pandaria in 30 ADP. A large number of sand trolls can be found on the Isle of Thunder and inside the Throne of Thunder.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: Defector Dazgo, Iron Horde
+            -- zones = { "" },
+            text = [=[A single sand troll, Defector Dazgo, apparently joined the Iron Horde on alternate Draenor.]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Tal'farrak, Zuldazar, Fourth War, General Jakra'zet, Zanchuli Council, Horde
+            -- zones = { "" },
+            text = [=[
+                Once again referred to as the Sandfury, they could be found at Tal'farrak in Zuldazar during the Fourth War in 33 ADP.
+
+                General Jakra'zet was a sand troll on the Zanchuli Council, the leading council of the Zandalari. He earned his place after the Horde crushed his people to dust, and so he did not like the Horde.
+            ]=],
+        },
+    },
+})
+-- === END: sand_troll ===
+
+-- === ENTRY: stone_giant ===
+-- generated: ab27fe075a0d
+NS.RegisterSpecies("stone_giant", {
+    kind = "species",
+    title = "Stone giant",
+    subtitle = "Species",
+    source = "Stone giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stone giant" },
+    creatureTypes = { "Giant" },
+    facts = {},
+    summary = [=[
+        The term stone giant refers to two or more different, yet possibly interconnected titan creations. All are, of course, giants made of stone.
+
+        Stone giants were listed as one of the five types of titan-made giants, and so may be a single race that includes all other types of stone-based giants, such as mountain giants and colossi.
+
+        In ancient times, they were led by the keepers to make war on the Old Gods and free Azeroth from their will.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Stone giants",
+            text = [=[
+                Stone giants (also called wood giants) are found primarily in Northrend. They look like mountain giants with trees sticking out of their backs, and roots wrapped around their heads. These stone giants look more like a type of colossus. Some of the stone giants are rune-inscribed, the runes control the giants.
+
+                Based on his quotes and his association with Kurun, Gavrock (a colossus) may be one, but without the trees.
+
+                Also, the Grizzly Hills Giants who work with Kurun may be the same type of creature, even though they are mountain giants.
+            ]=],
+        },
+        {
+            title = "Stone giant (model)",
+            text = [=[
+                Some of Northrend's stone giants (possibly called rock-giants) look like giant iron dwarves, with carved beards and armor. One of their hands seems to have been replaced with a spiked boulder. These seem the most similar to the other four types of titan-made giant, but rather dissimilar to other "stone giants."
+            ]=],
+        },
+        {
+            title = "Other types",
+            text = [=[
+                - Mountain giant
+                - Ice giant
+                - Molten giant
+                - Colossus
+            ]=],
+        },
+    },
+})
+-- === END: stone_giant ===
+
+-- === ENTRY: spirit_beast ===
+-- generated: 9193b1235ffd
+NS.RegisterSpecies("spirit_beast", {
+    kind = "species",
+    title = "Spirit beast",
+    subtitle = "Species",
+    source = "Spirit beast",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "spirit beast" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Spirit beasts are ancient powerful beasts. The spirit beasts of Mount Hyjal are creatures bound to the Mother Wisp, Aessina. They are always shifting between the physical world and the spirit realm, and many choose to stalk the wild places of the mountain.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Types of spirit beasts",
+            text = [=[
+                - Dire wolf
+                - Grimtotem Spirit Wolf
+                - Spirit wolf
+                - Shadow wolf
+                - Spirit pigs (boars, dire boars)
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Spirit beasts are a rare class of creatures found throughout the regions of Azeroth. Not much is really known about them although more tend to be discovered as the adventurers travel to new regions. Only Beast Mastery Hunters with the level 65 ability Exotic Beasts can tame and summon these exotic beasts.
+            ]=],
+        },
+    },
+})
+-- === END: spirit_beast ===
+
+-- === ENTRY: squashling ===
+-- generated: 4f695dc5d5ab
+NS.RegisterSpecies("squashling", {
+    kind = "species",
+    title = "Squashling",
+    subtitle = "Species",
+    source = "Squashling",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "squashling" },
+    facts = {},
+    summary = [=[
+        Squashlings are carved, walking pumpkins animated through magical means. They are especially associated with Hallow's End; on Azeroth, the Headless Horseman can summon them as his soldiers, while on alternate Draenor they are grown by the Bonefleet. Some pumpkins in the Plaguelands turned into animated squashlings after being infected by the plague of undeath.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Growing Squashling",
+        },
+        {
+            name = "Pumpkin Fiend",
+        },
+        {
+            name = "Pumpkin Soldier",
+        },
+        {
+            name = "Thrashing Pumpkin",
+        },
+        {
+            name = "Carved One",
+        },
+        {
+            name = "Jack",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: squashling ===
+
+-- === ENTRY: soul ===
+-- generated: a7ff83c82b46
+NS.RegisterSpecies("soul", {
+    kind = "species",
+    title = "Soul",
+    subtitle = "Species",
+    source = "Soul",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "soul" },
+    facts = {},
+    summary = [=[
+        The soul (aka spirit or life essence) is the very personification of an individual. In living beings, the soul is anchored to the body by the cosmic force of Life. When a being is resurrected as an undead with necromancy, through the use of necromantic magic, their soul is imperfectly attached to their body through that same power.
+
+        When a being dies, their soul crosses the Veil between life and death, so that they can be judged by the Arbiter in the Crucible atop Oribos. All of the soul's contents—deeds, misdeeds, thoughts, accomplishments, and failures—are laid bare before the Arbiter, who then judges in a mere instant and sends the soul to one of the infinite realms of the Shadowlands. Each soul brings with it a vital force known as anima, the product of all of the soul's experiences and actions in life. Great souls—both good and evil—have a lot of anima, while those who have lived humbler lives have less.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Manifestation",
+            text = [=[
+                After their death, mortal souls usually go to the Shadowlands; however, they may become ghosts, tortured spirits who writhe in the agony of undeath. Unable to realize that they are no longer alive, they roam the Veil, the trackless wastes between the realm of the dead and the physical world, seeking release from their eternal suffering. Though they are not necessarily evil, they hunger for physical contact, often causing great harm to any living beings they touch.
+
+                When a soul is consumed by the Void, an echo of the soul is all that is left behind. Neither in the physical nor in the spiritual sense of the word would these echoes be considered alive. The echo is merely a twisted reverberation of the anguish left behind by the soul as it is consumed. These twisted echoes of the dead are merely the distorted reflections of once noble spirits.
+
+                Wielders of the Light can use Holy magic to appease or grant peace to unrested souls. During an exorcism rite to evict a demon or an evil spirit from a possessed body, the Light purifies the body and the soul from corruption. When Darion Mograine ran the Ashbringer through his own chest, as a final act of faith and love to free his father's soul, this noble action awakened the spirits of thousand heroes interred below Light's Hope Chapel who erupted in pillars of light, purging the hills of all traces of the Scourge with their vengeful fury.
+
+                Fel magic, however, consumes souls. When a soul is devoured by fel energies, it produces more fel and is utterly destroyed. An echo of the soul known as a soul shard (or soul fragment) can be produced by the spell caster. Soul shards can be used to power spells or to create a connection to the Twisting Nether, pulling a demon through against its will. The Burning Legion is known to use soul engines where harvested souls are collected and stored to power their war machines. Some jailer demons are responsible for capturing souls and fueling the engines.
+
+                Souls can also be given physical existence again. This process is called resurrection. There are two main ways to resurrect a person, through necromancy, creating an undead, or through other means, most commonly Holy magic. The souls of the undead are imperfectly attached to their bodies; the dark magic that sustains them is a buffer that prevents their souls from properly joining with their bodies. This is why undead feel only faint sensations of pain or discomfort from most physical stimuli, and why the Light is so painful to their existence. The primary exception to this rule are liches, as liches bind their souls to a phylactery and then use the phylactery to generate a physical form; this process is why lich bodies look nothing like their mortal bodies, and also why it is necessary to destroy a lich’s phylactery to truly kill them.
+
+                When a soul is called from the afterlife, it is free to roam the material realm if it is not restrained within moments of its arrival. Mortal souls that cross over and are brought back do not appear, however, to retain defined memories of what they experienced in the Shadowlands. A spirit in the Shadowlands can, with enough power over other souls, tear a hole into the living world once they are strong enough. This is how Jin'do returned to Azeroth.
+
+                Soul gems were used to entrap the soul of Grommash Hellscream and Yenniku.
+
+                The first generation of death knights were souls of orc warlocks infused into the bodies of human knights.
+            ]=],
+        },
+        {
+            title = "Different types of souls",
+            text = [=[
+                - Demon souls are bound to the Twisting Nether. As such, when demons are slain in the physical world, their soul returns to the Nether, where they recuperate and reform a new body.
+                  - Some souls of the Illidari demon hunters are also bound to the Twisting Nether.
+                - The Wild Gods that Keeper Freya liked the most had their souls bound to the Emerald Dream. When these Wild Gods are slain, their soul returns to the Dream, only after a period of hibernation in Ardenweald.
+                - Liches are bound to a phylactery. When they are killed, their soul returns to their phylactery, where they will reform their corporeal body.
+                - The souls of the titans are called worldsouls. It has been hinted that when titans die, their souls would return to their own Order plane.
+                - The elementals of Azeroth were bound to the Elemental Plane by Highkeeper Ra and Helya. When destroyed in the physical world, they return to the Elemental Plane and gain a new physical body.
+            ]=],
+        },
+        {
+            title = "As a power source",
+            text = [=[
+                - "Soul energy" is a form of energy produced by souls that can be manipulated for both offensive and defensive purposes.
+                  - Soul energy trapped within The Maw for untold ages coalesce into Death elemental, malevolent manifestations that wander the dark reaches of the Jailer's realm.
+                  - After alternate Gul'dan conducted the ritual to sever Illidan Stormrage's soul from his body at Black Rook Hold, the residual soul energy merged them into a massive monstrosity, the Amalgam of Souls.
+                - Demons and warlocks use fel magic, which requires harvesting and manipulating souls, for various spells.
+                  - Athrikus Narassin found that he had been imbued with demonic powers, which he then used to chain the souls of lesser Highborne to himself, granting immortality.
+                - Frostmourne was a demonic runeblade created for the Lich King. An extension of his will, Frostmourne had the ability to steal and imprison souls.
+                - Shadowmourne and its precursor, Shadow's Edge, feed on souls.
+                - The dark industries Bronjahm carried out in the Forge of Souls produced tortured, fragmented spirits. To prevent their escape, and use every scrap of the damned, the Lich King created the Devourer of Souls. The Devourer of Souls hunted and consumed the stray spirits and slowly broke them down within its terrible form. The consumed souls were driven mad with anguish and suffering, but the Devourer's hunger was never sated.
+                - Voodoo figurines were built and animated to assist troll witch doctors in minor, everyday tasks such as washing loincloths or scrubbing blood off the hut floor. They were often powered by flasks of mojo, troll sweat, the flesh of tribal enemies, or by devouring tiny portions of their owners' souls.
+                - A mortal on an unknown world sought to summon and contain Murmur. In order to do so, he devised a method to enhance his summoning through the capture and use of countless souls harvested from whole civilizations.
+                - The mogu discovered how to animate lifeless rock with captured souls, creating the Stoneborn. In order to gather souls, a sect of assassin-priests called the Spiritclaws mastered a deathblow which ensnares the spirit of the enemy, trapping it in a jade bottle for delivery to a Spiritbinder. Gara'jal the Spiritbinder led a band of Zandalar trolls into the Mogu'shan Vaults to learn the mogu's ancient secrets.
+                - Gul'dan drained the life essences of countless draenei prisoners to power the magic needed to open the Dark Portal to cross the large distance to Azeroth.
+                - Khadgar used soul remnants to create portals to help the heroes move deeper in the alternate Hellfire Citadel.
+                - Jailers use their cages to capture both the soul and body of their enemy, which they then send to the Twisting Nether to subject their victims to horrific torture and interrogation.
+                - Witches of Heartsbane Coven in Drustvar use Drust magic and various soul-related spells, either to harm, curse, or manipulate one's soul.
+                  - The Drust learned how to trap souls within objects as well as to create constructs of death in which to trap the souls. Eventually, they started to use souls to empower their constructs, but initially they used the bones of their dead as hosts. Once the ritual was complete, these fetishes were said to emanate an eerie blue light, presumably the essence of the soul's power made manifest. They also created prisons for unrestrained souls for later use in their dark rituals, during which time the soul would suffer within, become a twisted version of what it once had been.
+                - Magister Astalor Bloodsworn discovered a new form of magic called anguish. It is a powerful reflection of the soul extracted from a mortal's will to live. When imbued into a weapon, it can damage a target's physical form and their soul.
+            ]=],
+        },
+        {
+            title = "In World of Warcraft",
+            text = [=[
+                Items are often "soulbound", preventing them from being traded to other characters.
+
+                Utilizing and manipulating souls is a big theme for the warlock class.
+            ]=],
+        },
+    },
+})
+-- === END: soul ===
+
+-- === ENTRY: scourge_troll ===
+-- generated: 46a1f556ba1d
+NS.RegisterSpecies("scourge_troll", {
+    kind = "species",
+    title = "Scourge troll",
+    subtitle = "Species",
+    source = "Scourge troll",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "scourge troll" },
+    facts = {
+        { "Faction", "Drakuru trolls (Scourge), Drakkari tribe, Icetusk tribe, Independent" },
+    },
+    summary = [=[
+        Scourge trolls are undead ice trolls from Zul'Drak that served under Overlord Drakuru after his allegiance to the Scourge.
+
+        After the Lich King's defeat, many undead ice trolls could also be found serving the Drakkari who joined the Zandalari at the Throne of Thunder. They were infected by a deadly plague, and the foul necromantic magics that animated these last remnants of the Drakkari tribe left them bereft of intelligence and purpose, causing them to attack random targets:
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Diseased Drakkari, Grizzly Hills",
+        },
+        {
+            name = "Drakuru Blood Drinker, Zul'Drak",
+        },
+        {
+            name = "Drakuru Prophet, Zul'Drak",
+        },
+        {
+            name = "Drakuru Raptor Rider, Zul'Drak",
+        },
+        {
+            name = "Drakuru's Guard, Zul'Drak",
+        },
+        {
+            name = "Famished Scourge Troll, Grizzly Hills",
+        },
+        {
+            name = "Reanimated Drakkari Tribesman, Dragonblight",
+        },
+        {
+            name = "Risen Drakkari Bat Rider, Drak'Tharon Keep",
+        },
+        {
+            name = "Risen Drakkari Death Knight, Drak'Tharon Keep",
+        },
+        {
+            name = "Risen Drakkari Handler, Drak'Tharon Keep",
+        },
+        {
+            name = "Risen Drakkari Soulmage, Drak'Tharon Keep",
+        },
+        {
+            name = "Risen Drakkari Warrior, Drak'Tharon Keep",
+        },
+        {
+            name = "Servant of Drakuru, Zul'Drak",
+        },
+        {
+            name = "Withered Troll, Zul'Drak}}",
+        },
+        {
+            name = "Risen Drakkari Champion, Throne of Thunder",
+        },
+        {
+            name = "Risen Drakkari Warrior, Throne of Thunder",
+        },
+        {
+            name = "Icetusk Drudge",
+        },
+        {
+            name = "Icetusk Shambler",
+        },
+        {
+            name = "Risen Icetusk Brute",
+        },
+        {
+            name = "Unliving Champion",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[- Ku'ma , Isle of Giants]=],
+        },
+    },
+})
+-- === END: scourge_troll ===

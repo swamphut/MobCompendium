@@ -1385,3 +1385,113 @@ NS.RegisterSpecies("hydra", {
     },
 })
 -- === END: hydra ===
+
+-- === ENTRY: hedgehog ===
+-- generated: 9b2714217ab3
+NS.RegisterSpecies("hedgehog", {
+    kind = "species",
+    title = "Hedgehog",
+    subtitle = "Species",
+    source = "Hedgehog",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "hedgehog" },
+    facts = {},
+    summary = [=[
+        Hedgehogs are small mammals that have sharp quills on their backs and can roll into a tight ball for safety. Harvesthogs are giant hedgehogs. The Spring Harvesthog is at its most energetic in the early morning. It will spend most of its day snuffling for food or bellowing out calls for other harvesthogs.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: hedgehog ===
+
+-- === ENTRY: hammerhead_shark ===
+-- generated: c4ba2dad5fec
+NS.RegisterSpecies("hammerhead_shark", {
+    kind = "species",
+    title = "Hammerhead shark",
+    subtitle = "Species",
+    source = "Hammerhead shark",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "hammerhead shark" },
+    facts = {},
+    summary = [=[Hammerhead sharks are a group of sharks, so named for the hammer-like form of their heads.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Cobalt Hammerheads",
+            location = "Sandy Shallows of the Krasarang Wilds.",
+            zones = { "Sandy Shallows", "Krasarang Wilds" },
+            requireName = true,
+        },
+        {
+            name = "Daggercap Hammerheads",
+            location = "The water of Daggercap Bay in the Howling Fjord",
+            zones = { "Daggercap Bay", "Howling Fjord" },
+        },
+        {
+            name = "Nayeli Hammerheads",
+            location = "Nayeli Lagoon of the Krasarang Wilds.",
+            zones = { "Nayeli Lagoon", "Krasarang Wilds" },
+            requireName = true,
+        },
+        {
+            name = "Oceanic Broadheads",
+            location = "Glimmerdeep Gorge in the Shimmering Expanse of Vashj'ir. The ravenous variation is found in Tranquil Wash",
+            zones = { "Glimmerdeep Gorge", "Shimmering Expanse", "Vashj'ir", "ravenous", "Tranquil Wash" },
+            requireName = true,
+        },
+        {
+            name = "Ravenous Jaws are found Onslaught Harbor",
+            location = "Icecrown",
+            zones = { "Icecrown" },
+        },
+        {
+            name = "Ravenous Lurkers",
+            location = "The Dire Strait of the Lost Isles",
+            zones = { "Dire Strait", "Lost Isles" },
+        },
+        {
+            name = "Spinescale Hammerheads",
+            location = "The Abyssal Depths of Vashj'ir",
+            zones = { "Abyssal Depths", "Vashj'ir" },
+            requireName = true,
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: hammerhead_shark ===
+
+-- === ENTRY: hyena ===
+-- generated: 2cc43c88d739
+NS.RegisterSpecies("hyena", {
+    kind = "species",
+    title = "Hyena",
+    subtitle = "Species",
+    source = "Hyena",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "hyena" },
+    facts = {},
+    summary = [=[Hyenas are large carnivorous beasts found primarily in the barren areas of Kalimdor.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Most dangerous when traveling in packs, they possess tremendous strength in their jowls. Rotting corpses attract hyenas, and from feeding on the dead—such as the Hecklefang Scavenger that savage corpses by tearing at bowels and dragging away limbs—they often have an ability to inflict dangerous diseases on those who fight them. They can be quite noisy, caterwauling through the night, and are considered pests that steal kills, rummage through supplies, and even make off with livestock like stabled pigs, yet they are not considered good for eating.
+
+                They are kept as pets by the Centaur hunters in the Barrens and Desolace, the Gordunni ogres in Feralas, and the Amathet Tol'vir in Uldum. Gnolls, hyena-like humanoids, are also known to do the same when there is enough food to share. Hyenas also serve as mounts and pets for Uldum's desert pygmies, Vol'dun's vulpera, and the goblins of Undermine. The Wastewanders of Uldum use the pelts of local hyenas to make armor.
+
+                They are found in the Azure Span, the Barrens, Blasted Lands, Desolace, Dragonblight, Feralas, Silithus, Tanaris, Thaldraszus, Townlong Steppes, Uldum, Undermine, and Vol'dun.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Hyenas are tameable as part of the Hyena pet family.]=],
+        },
+    },
+})
+-- === END: hyena ===

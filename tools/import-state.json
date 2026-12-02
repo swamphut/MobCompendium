@@ -224,8 +224,176 @@
       "mobsAdded": 22,
       "mobsExisting": 1,
       "speciesAdded": 1
+    },
+    "Dread Wastes mobs": {
+      "completedAt": "2026-12-02T20:08:14.137Z",
+      "targetFile": "DreadWastes.lua",
+      "mobsAdded": 210,
+      "mobsExisting": 2,
+      "speciesAdded": 38
+    },
+    "Isle of Giants mobs": {
+      "completedAt": "2026-12-02T20:08:15.332Z",
+      "targetFile": "IsleOfGiants.lua",
+      "mobsAdded": 8,
+      "mobsExisting": 2,
+      "speciesAdded": 1
+    },
+    "Isle of Thunder mobs": {
+      "completedAt": "2026-12-02T20:08:24.345Z",
+      "targetFile": "IsleOfThunder.lua",
+      "mobsAdded": 212,
+      "mobsExisting": 2,
+      "speciesAdded": 11
+    },
+    "Jade Forest mobs": {
+      "completedAt": "2026-12-02T20:08:33.962Z",
+      "targetFile": "JadeForest.lua",
+      "mobsAdded": 219,
+      "mobsExisting": 10,
+      "speciesAdded": 12
+    },
+    "Krasarang Wilds mobs": {
+      "completedAt": "2026-12-02T20:08:41.031Z",
+      "targetFile": "KrasarangWilds.lua",
+      "mobsAdded": 165,
+      "mobsExisting": 10,
+      "speciesAdded": 4
+    },
+    "Kun-Lai Summit mobs": {
+      "completedAt": "2026-12-02T20:08:52.001Z",
+      "targetFile": "KunLaiSummit.lua",
+      "mobsAdded": 255,
+      "mobsExisting": 9,
+      "speciesAdded": 11
+    },
+    "Pandaren Revolution mobs": {
+      "completedAt": "2026-12-02T20:08:52.896Z",
+      "targetFile": "PandarenRevolution.lua",
+      "mobsAdded": 1,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Timeless Isle mobs": {
+      "completedAt": "2026-12-02T20:08:57.141Z",
+      "targetFile": "TimelessIsle.lua",
+      "mobsAdded": 94,
+      "mobsExisting": 3,
+      "speciesAdded": 6
+    },
+    "Townlong Steppes mobs": {
+      "completedAt": "2026-12-02T20:09:03.665Z",
+      "targetFile": "TownlongSteppes.lua",
+      "mobsAdded": 140,
+      "mobsExisting": 17,
+      "speciesAdded": 2
+    },
+    "Valley of the Four Winds mobs": {
+      "completedAt": "2026-12-02T20:09:12.138Z",
+      "targetFile": "ValleyOfTheFourWinds.lua",
+      "mobsAdded": 193,
+      "mobsExisting": 12,
+      "speciesAdded": 6
+    },
+    "Veiled Stair mobs": {
+      "completedAt": "2026-12-02T20:09:13.369Z",
+      "targetFile": "VeiledStair.lua",
+      "mobsAdded": 8,
+      "mobsExisting": 3,
+      "speciesAdded": 1
+    },
+    "Dagger in the Dark mobs": {
+      "completedAt": "2026-12-02T20:09:14.396Z",
+      "targetFile": "DaggerInTheDark.lua",
+      "mobsAdded": 14,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Gate of the Setting Sun mobs": {
+      "completedAt": "2026-12-02T20:09:15.649Z",
+      "targetFile": "GateOfTheSettingSun.lua",
+      "mobsAdded": 20,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Heart of Fear mobs": {
+      "completedAt": "2026-12-02T20:09:18.076Z",
+      "targetFile": "HeartOfFear.lua",
+      "mobsAdded": 42,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Mogu'shan Palace mobs": {
+      "completedAt": "2026-12-02T20:09:19.779Z",
+      "targetFile": "MogushanPalace.lua",
+      "mobsAdded": 27,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Mogu'shan Vaults mobs": {
+      "completedAt": "2026-12-02T20:09:22.487Z",
+      "targetFile": "MogushanVaults.lua",
+      "mobsAdded": 44,
+      "mobsExisting": 1,
+      "speciesAdded": 3
+    },
+    "Proving Grounds mobs": {
+      "completedAt": "2026-12-02T20:09:24.193Z",
+      "targetFile": "ProvingGrounds.lua",
+      "mobsAdded": 35,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Shado-Pan Monastery mobs": {
+      "completedAt": "2026-12-02T20:09:26.167Z",
+      "targetFile": "ShadoPanMonastery.lua",
+      "mobsAdded": 30,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Siege of Niuzao Temple mobs": {
+      "completedAt": "2026-12-02T20:09:27.231Z",
+      "targetFile": "SiegeOfNiuzaoTemple.lua",
+      "mobsAdded": 20,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Siege of Orgrimmar mobs": {
+      "completedAt": "2026-12-02T20:09:35.039Z",
+      "targetFile": "SiegeOfOrgrimmar.lua",
+      "mobsAdded": 173,
+      "mobsExisting": 1,
+      "speciesAdded": 10
+    },
+    "Stormstout Brewery mobs": {
+      "completedAt": "2026-12-02T20:09:37.075Z",
+      "targetFile": "StormstoutBrewery.lua",
+      "mobsAdded": 32,
+      "mobsExisting": 1,
+      "speciesAdded": 2
+    },
+    "Temple of the Jade Serpent mobs": {
+      "completedAt": "2026-12-02T20:09:39.066Z",
+      "targetFile": "TempleOfTheJadeSerpent.lua",
+      "mobsAdded": 36,
+      "mobsExisting": 0,
+      "speciesAdded": 2
+    },
+    "Terrace of Endless Spring mobs": {
+      "completedAt": "2026-12-02T20:09:40.976Z",
+      "targetFile": "TerraceOfEndlessSpring.lua",
+      "mobsAdded": 24,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Throne of Thunder mobs": {
+      "completedAt": "2026-12-02T20:09:48.131Z",
+      "targetFile": "ThroneOfThunder.lua",
+      "mobsAdded": 151,
+      "mobsExisting": 2,
+      "speciesAdded": 6
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-02T09:38:28.043Z"
+  "updatedAt": "2026-12-02T20:09:48.132Z"
 }

@@ -689,3 +689,605 @@ NS.RegisterSpecies("crystal_spider", {
     },
 })
 -- === END: crystal_spider ===
+
+-- === ENTRY: carp ===
+-- generated: fe4c95abd792
+NS.RegisterSpecies("carp", {
+    kind = "species",
+    title = "Carp",
+    subtitle = "Species",
+    source = "Carp",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "carp" },
+    facts = {},
+    summary = [=[
+        The carp is a fish that has been included in the World of Warcraft for a long time as cooking ingredients or quest items, however, they gained their own model and appearance during the Mists of Pandaria.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Armored Carp",
+        },
+        {
+            name = "Bluescale Cranefish",
+        },
+        {
+            name = "Chillwater Carp",
+        },
+        {
+            name = "Deepflow Carp",
+        },
+        {
+            name = "Flailing Carp",
+        },
+        {
+            name = "Greenscale Cranefish",
+        },
+        {
+            name = "Painted Carp",
+        },
+        {
+            name = "Redscale Cranefish",
+        },
+        {
+            name = "Saltscale Carp",
+        },
+        {
+            name = "Seacarp",
+        },
+        {
+            name = "Overgrown Seacarp",
+        },
+        {
+            name = "Colossal Seacarp",
+        },
+        {
+            name = "Scrawny Carp",
+        },
+        {
+            name = "Sea Monarch",
+        },
+        {
+            name = "Silvery Carp",
+        },
+        {
+            name = "Tiny Blue Carp",
+        },
+        {
+            name = "Tiny Green Carp",
+        },
+        {
+            name = "Tiny Red Carp",
+        },
+        {
+            name = "Tiny White Carp",
+        },
+        {
+            name = "Veridian Carp",
+        },
+        {
+            name = "Whitepetal Carp",
+        },
+        {
+            name = "Whitescale Cranefish",
+        },
+        {
+            name = "Wild Carp",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Notable carp",
+            text = [=[
+                - Carpe Diem
+                - Dos-Ryga
+                - Marley
+                - Su-Shi
+                - The Talking Fish
+                - Thundergill
+            ]=],
+        },
+        {
+            title = "Items",
+            text = [=[
+                - Golden Carp
+                - Sewer Carp
+                - Sunspring Carp
+                - Sandy Carp
+            ]=],
+        },
+    },
+})
+-- === END: carp ===
+
+-- === ENTRY: clam ===
+-- generated: 0cb1af256554
+NS.RegisterSpecies("clam", {
+    kind = "species",
+    title = "Clam",
+    subtitle = "Species",
+    source = "Clam",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "clam" },
+    facts = {},
+    summary = [=[
+        A clam is a creature, which acts like a container item that can usually be fished from the sea and are often dropped by coastal mobs. They usually contain clam meat which can be used for Cooking and rarely a Pearl which can be used in several profession recipes. Giant clams can be found on the sea floor and opened for their items.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Small Barnacled Clam",
+        },
+        {
+            name = "Encrusted Clam",
+        },
+        {
+            name = "Thick-Shelled Clam",
+        },
+        {
+            name = "Soft-Shelled Clam",
+        },
+        {
+            name = "Big-Mouth Clam",
+        },
+        {
+            name = "Jaggal Clam",
+        },
+        {
+            name = "Darkwater Clam",
+        },
+        {
+            name = "Brooding Darkwater Clam",
+        },
+        {
+            name = "Giant Darkwater Clam",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Container Clams",
+            text = [=[
+                These clams can be collected in your inventory, and generally stack up to 20 clams per slot. Unlike other objects that can be opened, opening a clam counts as an action and might interrupt certain channeling abilities. Clams that contain pearls will also provide clam meat. If there is insufficient inventory space for the contents of the clam (both the meat and the pearl, if there is one), the clam will simply remain in your inventory and the opening will "fail." Note that the contents of the clam are determined when successfully opening it. This unusual system is a result of a patch changing clams from regular containers, which could be opened and looted as normal, but could not stack with each-other, generally making looting a clam an annoying hassle.
+
+                Example: You have 0 empty inventory spaces. One stack in your bag contains clams, another stack has less than 20 of the type of clam meat typically found in those clams. If you continue to open clams you are likely to encounter a clam that fails to open despite the stack of clam meat being less than 20; this indicates the clam would have produced a pearl. Attempting to open the same clam again, even with cleared out inventory space is likely to simply produce clam meat and not the pearl it otherwise would have. Thus it is important to have free inventory slots when opening clams if you plan to sell any pearls that happen to drop.
+
+                You cannot "guarantee" pearls by filling your inventory slots and leaving stacks of pearls of less than 20 in your bag without stacks of clam meat of less than 20. Doing so will produce a failed opening attempt every time because even when a pearl would drop, there would be insufficient room for the clam meat.
+            ]=],
+        },
+    },
+})
+-- === END: clam ===
+
+-- === ENTRY: catapult ===
+-- generated: 44660b150872
+NS.RegisterSpecies("catapult", {
+    kind = "species",
+    title = "Catapult",
+    subtitle = "Species",
+    source = "Catapult",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "catapult" },
+    facts = {},
+    summary = [=[Catapults are siege weapons.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Horde Catapult",
+            text = [=[Ironforge]=],
+        },
+        {
+            name = "Dragonmaw Catapult",
+            text = [=[Wetlands]=],
+        },
+        {
+            name = "Wintergrasp Catapult",
+            text = [=[Wintergrasp]=],
+        },
+        {
+            name = "Catapult",
+            text = [=[Isle of Conquest]=],
+        },
+        {
+            name = "Forsaken Catapult",
+            text = [=[Gilneas]=],
+        },
+        {
+            name = "Rageroar Catapult",
+            text = [=[Southern Barrens]=],
+        },
+        {
+            name = "Earthen Catapult",
+            text = [=[Deepholm]=],
+        },
+        {
+            name = "Refurbished Catapult",
+            text = [=[The Jade Forest]=],
+        },
+        {
+            name = "Krik'thik Catapult",
+            text = [=[Dread Wastes]=],
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Orcish catapults",
+            text = [=[
+                Destruction and mayhem were its purpose, and those who were its target would reap only death. Chaos reigned supreme as the ground shook with the approach of these gruesome machines. Walls and buildings proved no barrier to the devastation of the orcish catapult. Although they were sluggish and huge, the orc forces would prove unstoppable when commanding these devices.
+
+                Sharpened horns, crimson with blood of those unfortunate enough to be caught in their path, heralded the advance of the orcish Catapult. Approaching on the battlefield, its grim visage was enough to make the weak human troops flee in stark terror. These cumbersome, wheeled machines launched deadly incendiary shot which exploded upon impact. The sheer destructive force of these great engines of war made them feared and respected throughout the land.
+
+                The orcish catapult has always been a standing asset to the Horde. Capable of hurling fiery projectiles over great distances, the catapults have been the doom of many Alliance regiments. Catapults served as the Horde's greatest siege weapon until the advent of the demolisher.
+
+                Many destroyed orc catapults from the First War and the Second War can be seen all over Azeroth and Outland, one of them even being exhibited in the Ironforge museum. The Rageroar clan still makes use of the war machines. Catapults were also used at the Forsaken Front in Silverpine Forest.
+
+                Under the leadership of Sylvanas Windrunner, orcish technology advanced to an extreme in which their newly-built catapults became weapons of mass destruction. As seen during the beginning of the Fourth War, a few dozen of them were able to fire from hundreds of miles away in the coast of Darkshore, and burn down Teldrassil, a World Tree the size of an island, in mere hours.
+            ]=],
+        },
+        {
+            title = "Forsaken catapults",
+            text = [=[Catapults are used both as blight-spreaders and siege weapons by the Forsaken.]=],
+        },
+        {
+            title = "Human catapults",
+            text = [=[
+                The catapult brought fiery death to all who stood in its way. Capable of destroying any target in its range, the projectile from a catapult could smash the toughest of defenses, or through the sides of buildings. This behemoth was large, slow, and difficult to maneuver, but the power that it held made it an essential part of Human forces during the First War.
+
+                After the First War, humans favored the ballista instead which was a joint collaboration of the Alliance forces.
+            ]=],
+        },
+        {
+            title = "Dwarven catapults",
+            text = [=[
+                Despite the many technological advances of the dwarves, like the siege tanks, some catapults are still used by the Wildhammer clan and the Earthen.
+            ]=],
+        },
+        {
+            title = "Mantid catapults",
+            text = [=[
+                - Mantid Catapult
+                - Krik'thik Catapult
+            ]=],
+        },
+    },
+})
+-- === END: catapult ===
+
+-- === ENTRY: caterpillar ===
+-- generated: d5a7c034640f
+NS.RegisterSpecies("caterpillar", {
+    kind = "species",
+    title = "Caterpillar",
+    subtitle = "Species",
+    source = "Caterpillar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "caterpillar" },
+    facts = {},
+    summary = [=[
+        Caterpillars are the young stage of various flying insects, introduced in Mists of Pandaria that inhabit Pandaria. The silkworms are moth's caterpillar. After being fed they produce some raw silk. Prized for their ability to spin cocoons of silk, in the wild, to the untrained eye, they can be difficult to discern.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bookworm",
+        },
+        {
+            name = "Frenzied Caterpillar",
+        },
+        {
+            name = "Hungry Silkworm",
+        },
+        {
+            name = "Jungle Grub",
+        },
+        {
+            name = "Mottled Caterpillar",
+        },
+        {
+            name = "Siftworm",
+        },
+        {
+            name = "Giant Siftworm",
+        },
+        {
+            name = "Silkwing Larva",
+        },
+        {
+            name = "Spotted Caterpillar",
+        },
+        {
+            name = "Spotted Swarmer",
+        },
+        {
+            name = "Wild Silkworm",
+        },
+        {
+            name = "Mutated Silkworm",
+        },
+        {
+            name = "Foul Larva",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As food",
+            text = [=[- Boiled Silkworm Pupa]=],
+        },
+        {
+            title = "As a companion",
+            text = [=[
+                - Gu'chi Swarmling
+                - Imperial Silkworm
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Main article: Worms as a hunter pet
+                Caterpillars are part of the Worm category of hunter pets and are tamable with Exotic Beasts.
+            ]=],
+        },
+    },
+})
+-- === END: caterpillar ===
+
+-- === ENTRY: condor ===
+-- generated: 78591c6dcc82
+NS.RegisterSpecies("condor", {
+    kind = "species",
+    title = "Condor",
+    subtitle = "Species",
+    source = "Condor",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "condor" },
+    facts = {},
+    summary = [=[Condors are a type of large vulture, found in Azeroth and alternate Draenor.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Condors are tameable by hunters as part of the carrion bird pet family.]=],
+        },
+    },
+})
+-- === END: condor ===
+
+-- === ENTRY: crow ===
+-- generated: 592656e9a8a8
+NS.RegisterSpecies("crow", {
+    kind = "species",
+    title = "Crow",
+    subtitle = "Species",
+    source = "Crow",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crow" },
+    facts = {},
+    summary = [=[
+        Crows are a species of black-feathered birds similar to ravens, found in several areas throughout Azeroth. While smaller than ravens, crows are no less clever or cunning. Storm crows are a type of giant crow and have a special bond with the night elven Druids of the Talon, who are able to take their form. Galeorns are crow-like air elementals said to be born amidst the skies of the Storm Peaks.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Crows using the updated Legion model are tameable by hunters as part of the carrion bird pet family. Crows using the classic storm crow model are tameable as bird of prey.
+            ]=],
+        },
+    },
+})
+-- === END: crow ===
+
+-- === ENTRY: celestial_dragon ===
+-- generated: aa610c036534
+NS.RegisterSpecies("celestial_dragon", {
+    kind = "species",
+    title = "Celestial Dragon",
+    subtitle = "Species",
+    source = "Celestial Dragon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "celestial dragon" },
+    creatureTypes = { "Dragonkin" },
+    facts = {},
+    summary = [=[The Celestial Dragon is rewarded for completing the Littlest Pet Shop achievement.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Breanni in Dalaran, one of the world foremost collectors of exotic pets, will only award the mystical Celestial Dragon to fellow collectors whose obsession rivals her own.
+            ]=],
+        },
+    },
+})
+-- === END: celestial_dragon ===
+
+-- === ENTRY: category_orbs ===
+-- generated: 7556f1985fd8
+NS.RegisterSpecies("category_orbs", {
+    kind = "species",
+    title = "Category:Orbs",
+    subtitle = "Species",
+    source = "Category:Orbs",
+    aliases = { "orb" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "category:orbs" },
+    facts = {},
+    summary = [=[This category is for orbs of both physical and magical varieties in the Warcraft universe.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: category_orbs ===
+
+-- === ENTRY: container ===
+-- generated: 2f5ad04dcf40
+NS.RegisterSpecies("container", {
+    kind = "species",
+    title = "Container",
+    subtitle = "Species",
+    source = "Container",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "container" },
+    facts = {},
+    summary = [=[
+        A container is a general term for any item or object that holds other items.
+
+        Pointers for opening (objects):
+        in range to open out of range
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "[[Bag]]s",
+            text = [=[items that players can equip, that can contain other items at will.]=],
+        },
+        {
+            title = "Lootable objects",
+            text = [=[
+                These objects appear in the world and can be looted. Once they are empty, they disappear.
+                - Chest objects that can be found around the world and looted. Some may be locked. These include various footlockers, baskets, and so on.
+                - Ore veins and Herb objects, which require some level of Mining or Herbalism skill (respectively) in order to open.
+            ]=],
+        },
+        {
+            title = "Lootable items",
+            text = [=[
+                These items are gained in various ways. As with lootable objects, once they are empty, they disappear.
+                - Lockboxes that are acquired as loot, and Junkboxes that are gained by pickpocketing. These items are always locked.
+                - Reward bags, such as the Satchel of Helpful Goods, Sack of Frosty Treasures, and the Keg-Shaped Treasure Chest.
+                - Quests sometimes use containers when there are multiple quest items associated with the quest.
+            ]=],
+        },
+        {
+            title = "Single purpose containers",
+            text = [=[
+                These objects contain some amount of a single item. While the pointer for opening these containers is the same as that for other containers (eg chests), you are not presented with a list of items that you can choose to get; you simply get one of the item the object has.
+                - The water tub objects that appear on the ground during the Hallow's End event, which are looted for water to put out fires.
+                - The Brewfest Keg that appears when the Brewfest Pony Keg item is used, which are looted for a sample of Brewfest brew.
+                - "Group consumable items" such as the Big Berry Pie and the Lovely Cake. These items have a limited number of uses before they are exhausted and disappear. Lightwells and the mage table use the same mechanic.
+            ]=],
+        },
+        {
+            title = "Notional containers",
+            text = [=[
+                These are things that would be considered a container in the real world, but their contents are not represented separately from the item.
+                - The Water Bucket item that appears in your inventory when you loot the water tub. It holds water alright, but when you use the bucket, the bucket disappears from inventory.
+                - The Blue Brewfest Stein and the Yellow Brewfest Stein items hold beer. When you drink (use) the stein, it transforms from a 'full of (beer type)' stein to an 'empty' stein.
+                - Some letters you can read, some you can't.
+                - Similarly, many quest items that are containers (like the Dark Iron Fanny Pack) are only considered in the context of the quest, and thus cannot be opened and examined.
+            ]=],
+        },
+    },
+})
+-- === END: container ===
+
+-- === ENTRY: chest ===
+-- generated: 40160308a46f
+NS.RegisterSpecies("chest", {
+    kind = "species",
+    title = "Chest",
+    subtitle = "Species",
+    source = "Chest",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "chest" },
+    facts = {},
+    summary = [=[
+        A chest is a world object that usually contains money, tradeskill materials, food and drink, or the occasional piece of equipment. Some chests may be locked and will need to be opened with keys, an explosive charge made by engineers, or by the rogue's lockpicking ability.
+
+        Since patch 2.1.0, lootable world objects (such as chests) follow group loot rules, meaning that group members can distribute loot found in chests just as they would on drops from ordinary mobs. For a time, opening chests takes a bit of time, and they cannot be opened while in combat but since around wod or legion, they open after a cast bar and kneeling animation. Since patch 7.1.5, opening chests became more of an instant-interact.
+
+        From vanilla through wotlk, chests were of abundance throughout the world and dungeons. However, between patch 2.1.0 and patch 3.0.2, dungeon chests were quietly removed or relocated such as being moved behind bosses to prevent solo farming. Player recollections remember the Mechanar chest farm being dead by patch 2.4.0.
+
+        Chests from vanilla through cata may contain various kinds of items up to equipment while in later expansions since at least legion, chests typically contain the expansion's resource (e.g. Order Resources), junk, money, and possibility for tradeskill materials.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: chest ===
+
+-- === ENTRY: cannon ===
+-- generated: 717b12ad547d
+NS.RegisterSpecies("cannon", {
+    kind = "species",
+    title = "Cannon",
+    subtitle = "Species",
+    source = "Cannon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cannon" },
+    facts = {},
+    summary = [=[
+        A cannon, plural cannons (but sometimes also simply pluralized cannon), is a type of artillery, usually large and tubular, that uses gunpowder or other explosive-based propellants to launch a projectile over a distance.
+
+        Cannons date at least as far back as the Second War, where they were mounted on cannon towers and various warships. Cannons are operated by cannoneers.
+
+        A massive cannon named Gallywix's Pride can be found at Bilgewater Harbor.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Types of cannons",
+            text = [=[
+                - Cannon
+                  - Blockade Cannon
+
+                - Brass cannon
+                  - Alliance Gunship Cannon
+                  - Alliance Gunship Cannon
+
+                - Harpoon gun
+                - Fel cannons
+
+                - Goblin cannon
+                  - Goblin Cannon
+                  - Goblin Heavy Gun
+                  - Rock-It! Turret
+                  - Krazz Cannon
+                  - Profit-O-Matic
+                  - Kor'kron Suppression Turret
+                  - Keep Cannon
+                  - Antipersonnel Cannon
+                  - Wintergrasp Tower Cannon
+
+                - Siege turret
+                  - Skyfire Cannon
+
+                - Flak cannon
+                  - Kor'kron Flak Cannon
+                  - Horde Gunship Cannon (Isle of Conquest)
+                  - Horde Gunship Cannon
+
+                - Gnomish Flame Turret
+                - Mortar
+                - Siegemaker
+                - Fel cannon
+            ]=],
+        },
+    },
+})
+-- === END: cannon ===
+
+-- === ENTRY: category_barrels ===
+-- generated: a8f04a1844e2
+NS.RegisterSpecies("category_barrels", {
+    kind = "species",
+    title = "Category:Barrels",
+    subtitle = "Species",
+    source = "Category:Barrels",
+    aliases = { "barrel" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "category:barrels" },
+    facts = {},
+    summary = [=[This category contains barrels and kegs in the Warcraft universe.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: category_barrels ===

@@ -91,3 +91,247 @@ NS.RegisterSpecies("jungle_troll", {
     },
 })
 -- === END: jungle_troll ===
+
+-- === ENTRY: jinyu ===
+-- generated: 0370c23153a8
+NS.RegisterSpecies("jinyu", {
+    kind = "species",
+    title = "Jinyu",
+    subtitle = "Species",
+    source = "Jinyu",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "jinyu" },
+    facts = {
+        { "Leader", "See below" },
+        { "Organization", "Tribes" },
+        { "Faction", "Independent, Alliance" },
+    },
+    summary = [=[
+        The jinyu are a race of humanoid fish-like creatures that live in Pandaria. They are an elder and wise race, looked up to even by the pandaren. Masters of the water, they have been known to stick their staffs in rivers and literally hear what the land is saying. The waterspeakers are an upper caste, spiritual leaders that use the river to listen to the future.
+
+        The ankoan are descended from jinyu who left Pandaria long ago to hunt in the depths of the oceans.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Pearlfin tribe",
+            leader = "Elder Lusshan",
+            location = "Pearlfin Village, Jade Forest",
+            zones = { "Pearlfin Village", "Jade Forest" },
+        },
+        {
+            name = "Inkgill tribe",
+            leader = "Unknown",
+            location = "Inkgill Mere, Kun-Lai Summit",
+            zones = { "Inkgill Mere", "Kun-Lai Summit" },
+        },
+        {
+            name = "Fallsong tribe",
+            leader = "Tired Shushen",
+            location = "Fallsong Village, Krasarang Wilds",
+            zones = { "Fallsong Village", "Krasarang Wilds" },
+        },
+        {
+            name = "Razorfin tribe",
+            leader = "Deep Oracle Unani",
+            location = "Rotting Mire, Great Sea",
+            zones = { "Rotting Mire", "Great Sea" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                Pandaria is surrounded by and shot through with clear blue waters, and it is in these bodies of water that the amphibious jinyu flourish. In a sense, the jinyu maintain and cultivate natural water sources, even creating smaller streams with elemental magic. But the jinyu also exercise dominion over Pandaria's rivers and lakes that can bring them into conflict with other races. They regularly stop up rivers to create their homes and breeding pools, and the multifaceted dwellings they create aren't simple mud lodges – they are towns and camps that can extend beneath the water.
+
+                Jinyu society is caste-based. Jinyu are chosen for their roles (such as warriors or priests) at a young age, and final say in all communal decisions is granted to the elder jinyu in a tribe. While this rigid structure can seem constricting, the elders' roles are often deserved: they can speak and listen to the waters that flow throughout Pandaria, making them extremely wise and terribly powerful. Eggs are sorted early on based on the needs of the community. Many jinyu are cast as workers, diligently put to work building dams or other structures. Others are selected to be craftsmen and immediately undergo a rigid apprenticeship on hatching. Only warriors and priests are given access to the most food and finest shelters, and only the most successful of priests can ascend to the role of elder or waterspeaker. It is a taboo for the jinyu castes to intermingle.
+
+                Resourcefulness is a trait admired by the jinyu.
+
+                Jinyu pray over heirlooms or tokens of their dead in order to properly lay them to rest, and move on. Hozen skulls are prized tokens among the jinyu. They use them to perform ceremonial rites, and the older the skull, the more potent its magic.
+
+                Jinyu assassins employ the ashwing moth as both a portable decoy and a light source to reveal weak spots in their enemy's armor.
+
+                While jinyu normally avoid the Crane Wing order, every few years the monks of Chi-Ji manage to find one that subscribes to the way of the Crane, such as Dextrous Izissha.
+            ]=],
+        },
+        {
+            title = "Water forging",
+            text = [=[
+                Unlike the fire and heat forges of the pandaren and mogu, the jinyu have mastered the art of water forging. They shape stone and metal by using the pressures and currents of water. Originally they would scavenge for polished stone and materials in the river. They developed an eye for the places that would provide the best quality baubles and rocks. Over the ages, they have learned to manipulate water through their magics to craft exceptional edifices of the rock and stone that defy rivalry. Their weapons and armor are as hard as any forged steel, and their walls often appear to be constructed without seams.
+            ]=],
+        },
+        {
+            title = "Strider taming",
+            text = [=[
+                Water striders serve an important role in Jinyu culture, acting as mounts, a means of sending communications, and even family pets.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Early history",
+            -- Mentioned: murloc, Vale of Eternal Blossoms, Pandaria, Fish Tails, August Celestial, The Chronicle of Ages#Sheilun, Staff of the Mists
+            -- zones = { "" },
+            text = [=[
+                The jinyu originated from murlocs who were fortunate enough to live near the enchanted pools of the Vale of Eternal Blossoms. The magic of the pools expanded their minds and grew their bodies until they became one of the great ancient cultures of Pandaria. They worshipped the August Celestials, and in return, the spirits offered them knowledge and guidance. For a time, there was peace. The Temple of the Jade Serpent particularly later became sacred to the jinyu, who now use its scrying pool to serve as their eyes and ears throughout the continent.
+
+                In the days before the Sundering, legend has it that all rivers flowed to Pandaria. Few were more aware of this than the clever jinyu. Over time, the wisest of their people learned to commune with the waters of the river and listen for the future and news it would bring. These elders were respected by most races and earned their title of "Waterspeakers". The jinyu also had a written language before the rise of the first mogu dynasty, though today it is not possible to understand it anymore.
+            ]=],
+        },
+        {
+            title = "Empire",
+            -- Mentioned: jinyu empire, Haqin of the Hundred Spears, Vale of Eternal Blossoms, Seeker Arusshi, Lei Shen, mogu
+            -- zones = { "" },
+            text = [=[
+                In time a jinyu empire emerged, ruling all of Pandaria from the Vale of Eternal Blossoms. In the years before Lei Shen's rise to power, the mogu clashed against the other races of Pandaria. The mogu fought against the jinyu empire in a battle that lasted forty days and forty nights. The power of the jinyu waterspeakers nearly defeated the mogu, but at the last moment they were slain by an unknown mogu foot soldier, who hurled the jinyu's own fishing spears back at them, piercing the waterspeakers' shields and deciding the battle. After this, the jinyu resistance ended. During the reign of mogu emperor Lei Shen, the mogu invaded the jinyu kingdoms and slaughtered all who opposed them. Afterwards, the jinyu were enslaved along with the other mortal races of Pandaria.
+            ]=],
+        },
+        {
+            title = "Feud with the hozen",
+            -- Mentioned: hozen, Pearlfin tribe, Pearlfin Aqualyte, The Pearlfin Situation, Pearlfin Village, World of Warcraft: Chronicle Volume 1
+            -- zones = { "" },
+            text = [=[
+                The jinyu have been at war with the hozen for a very long time. Many thousand years ago, the Pearlfin tribe stood on the throne of all Pandaria. At some point, the hozen approached them for help; the jinyu felt sorry for them and taught them how to survive. The jinyu gave them their trust, but over time the hozen grew strong and bold and began taking the land for their own, leading them to betray the ones that had helped them. Over time, the jinyu experienced a waning of their numbers and influence, with Pearlfin Village now all that is left of their people. The jinyu appear to blame the hozen for the fall of their people and have been distrustful of outsiders and at war with the hozen ever since. Facing the hozen's "dirty guerrilla tactics", the jinyu are outwitted by the hozen at every turn. The hozen are vastly superior on land, especially in areas with thick tree cover, but the jinyu have a strong advantage on or near water, allowing them to defend Pearlfin Village. The jinyu consider the hozen "careless, filthy beasts".
+
+                The source of this hatred stems from a betrayal suffered by the jinyu at the hands of the hozen during the war against the Thunder King. During the final battle against the mogu, the hozen betrayed the jinyu, believing that they would receive preferential treatment under the reign of the mogu empire. This betrayal ensured the jinyu's defeat.
+
+                The jinyu eventually took part in the Pandaren Revolution, listening to the waters to divine where the mogu would first respond when the rebellion started. After the revolution, they apparently swore allegiance to the pandaren emperors.
+            ]=],
+        },
+        {
+            title = "Great Sundering",
+            -- Mentioned: Shaohao, waterspeaker, Burning Legion, Great Sundering, Kalimdor, The Burdens of Shaohao
+            -- zones = { "" },
+            text = [=[
+                All pandaren emperors began their reign by consulting great jinyu elders. When Shaohao was crowned emperor, a great waterspeaker consulted the rivers and saw a vision of the Burning Legion and the Great Sundering of Kalimdor.
+
+                Following the Sundering, the Monkey King went home and hurled Fu Zan into a river in a fit of rage because his friend, Emperor Shaohao, had vanished. Eventually, he went to the river to retrieve the staff, but only because those waters were sacred for a jinyu tribe, and they could not remove it themselves-it was too heavy and still belonged to the Monkey King.
+
+                Long ago, the elder of the Razorfin tribe was granted a vision of a great beast. So terrified was he that he named it "Onoho" or "Deep Shadow", and dedicated his tribe to slaying the beast. According to Tired Shushen, they travel from island to island, never staying for long, in their endless quest.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: Alliance-Horde war, Pandaria, Bold Karasshi, Alliance, adventurer, Admiral Taylor
+            -- zones = { "" },
+            text = [=[
+                During the Alliance-Horde war in Pandaria, Bold Karasshi was enlisted by Alliance adventurers in rescuing Admiral Taylor from a Forest Hozen prison. After escaping their captors, they sought sancturary in Pearlfin Village, home of the Pearlfin Jinyu. When they learned that the Forest Hozen allied with the Horde, Rell Nightwind attempted to recruit the Jinyu into the Alliance. After consulting with their water spirits and the spirit of the former Jinyu emperor of Pandaria, Rassharom, the Pearlfin tribe agreed to pledge their support in the Alliance's war against the Horde. The Alliance later trained the Pearlfin in their superior military knowledge and armed them with weaponry. They later fought the hozen forces along the Alliance forces in the Slingtail Pits.
+
+                At some point, Fallsong Village was pillaged by a band of saurok led by Slovan, without provocation or warning. The Temple of the Red Crane usually came to the Fallsong aid when he attacked, but this time they found themselves outmatched and outmaneuvered. During the assault, the saurok stole the cloths off their dead, the trinkets out of their homes, and the ingots out of their forge. Their waterspeaker and leader, Tired Shushen, later tasked adventurers to recover their stolen supplies and kill Slovan.
+
+                For unknown reasons, Elder Shai Hu drank the sha-corrupted waters of the Inkgill Mere, and forced his tribe to do the same. When Waterspeaker Gorai protested, he was confiscated his ritual staff and banished him. Not all of the jinyu villagers were corrupted, as many heeded Gorai's warnings, and rather into hiding, terrified, and intimidated by the guards. After the heroes killed the corrupted jinyu, rescued the uncorrupted jinyu, and recover theur stolen supplies, the waterspeaker called upon an ancient ritual to purify mental corruption on the bodies of several fallen jinyu. Although he wanted to purify all of his corrupted brethren, he couldn't allow leaving the uncorrupted ones to go leaderless, so he decided to cleanse the mere itself, stopping the spread of the corruption. After hearing the spirit of the mere, Gorai and the heroes defeated Shai Hu at the Waterspeaker's Sanctuary.
+
+                When Garrosh Hellscream unleashed the Heart of Y'shaarj, the jinyu wardens of the underground halls became corrupted and were fought by the adventurers.
+
+                In time, the uncorrupted Inkgill jinyu united under Gorai to find a new village to live in and were discussing if they should join the Pearlfin Jinyu. However, they were eventually imprisoned within the Underhold beneath Orgrimmar, and it is unknown if they managed to get there. During the Siege of Orgrimmar, Gorai was freed by the adventurers and assisted them against Thok the Bloodthirsty. However, his water spells only enraged the giant devilsaur who devoured the waterspeaker.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Waterspeaker Ryuli, Grandmaster, Order of the Broken Temple, The River to Ban-Lu, Moon Lilies
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion, Waterspeaker Ryuli assisted the Grandmaster of the Order of the Broken Temple, using Moon Lilies to commune with the river and learn of the location of Ban-Lu.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Boralus Harbor, Boralus, Grand Bazaar, Zuldazar, Razorfin
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War, several jinyu could be found at the Boralus Harbor in Boralus, and the Grand Bazaar in Zuldazar, selling their wares on the two islands.
+
+                A hostile tribe of jinyu called the Razorfin could also be encountered by the adventurers in the Rotting Mire during the Island Expeditions. At some point, the Fallsong tribe found some Azerite washed ashore near their village, which Tired Shushen gave to heroes who brought them the Razorfin Hunting Spear.
+            ]=],
+        },
+    },
+})
+-- === END: jinyu ===
+
+-- === ENTRY: jeweled_panther ===
+-- generated: 6a5cf88dc009
+NS.RegisterSpecies("jeweled_panther", {
+    kind = "species",
+    title = "Jeweled panther",
+    subtitle = "Species",
+    source = "Jeweled panther",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "jeweled panther" },
+    facts = {},
+    summary = [=[Jeweled panthers are a type of cats that appear to be made out of gemstones.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Legends say that an ancient pandaren emperor crafted the first jeweled panther for his son after the boy's twin brother died of an illness.
+
+                Considered to be lucky, tigers carved of jade are prized, but taming a jade tiger itself is an even greater prize. While each sapphire cub is crafted in the same fashion, tiny imperfections in the gemstones create a unique personality when imbued with life. They are, however, always playful and friendly.
+
+                The onyx panther is invisible at night, like a stalking shadow, and disappears with the dawn.
+
+                A rarely seen family of tigers, many believe (perhaps incorrectly) that some residual magic or other event is responsible for the unique color of the zipao tiger.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Jeweled panthers are tameable by hunters part of the Cat pet family.]=],
+        },
+    },
+})
+-- === END: jeweled_panther ===
+
+-- === ENTRY: jailer_demon ===
+-- generated: 9cf56632d2a9
+NS.RegisterSpecies("jailer_demon", {
+    kind = "species",
+    title = "Jailer (demon)",
+    subtitle = "Species",
+    source = "Jailer (demon)",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "jailer (demon)" },
+    creatureTypes = { "Demon" },
+    facts = {
+        { "Faction", "Burning Legion" },
+    },
+    summary = [=[
+        Jailers are a race of demons in service of the Burning Legion that carry fel cages on their backs. As their name suggests, they act as jailers and caretakers of the Legion's prisoners and use their cages to capture both the soul and body of their enemy, which they then send to the Twisting Nether to subject their victims to horrific torture and interrogation.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: invasion of Mardum, ADP, inquisitor
+            -- zones = { "" },
+            text = [=[
+                During the invasion of Mardum in 26 ADP, an inquisitor described the jailers as a "new type of demon".
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Cataclysm, nathrezim, Xaraax, Hidden citadel, Hellfire Peninsula, Greydon Thorne
+            -- zones = { "" },
+            text = [=[
+                Following the Cataclysm in 28 ADP, at least two jailers served the nathrezim Xaraax at the Hidden citadel in Hellfire Peninsula. One was tasked to siphon Greydon Thorne in order to empower the Darkstorm, until Makasa Flintwill led her army against the stronghold. The demon was quickly killed by Murky who threw his spear, hitting the demon's head. The second one brought several chained Gordunni ogres and red imps to Malus who sacrificed them to the Darkstorm.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Legion, Azeroth, Niskara, Shadowgore Citadel, Dreadscar Rift
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion in 32 ADP, a vast number of jailers were among the Legion forces on Azeroth. They were also encountered on Niskara, Shadowgore Citadel, Dreadscar Rift, Argus, and the Invasion Points.
+
+                Anticipating the arrival of the Armies of Legionfall invading the Tomb of Sargeras, Kil'jaeden had called on his best captors, Atrigan and the jailer Belac, to lock down the interlopers and prevent them from using the Pillars of Creation to advance deeper into the dungeon.
+            ]=],
+        },
+    },
+})
+-- === END: jailer_demon ===
