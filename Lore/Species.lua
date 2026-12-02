@@ -476,14 +476,14 @@ NS.RegisterSpecies("water_strider", {
     -- Sub-groups stay hidden as [Undiscovered Type] until encountered.
     subgroupLabel = "Types",
     subgroups = {
-        { name = "Dancing Water Skimmer (critter)" },
-        { name = "Eternal Strider (critter)" },
+        { name = "Dancing Water Skimmer" },
+        { name = "Eternal Strider" },
         { name = "Fallstrider" },
         { name = "Jungle Skitterer" },
         { name = "Jungle Strider" },
         { name = "Lake Strider" },
         { name = "Lightfooted Snapclaw" },
-        { name = "Mirror Strider (critter)" },
+        { name = "Mirror Strider" },
         { name = "River Strider" },
         { name = "Sea Strider" },
         { name = "Stream Strider" },
@@ -2421,8 +2421,6 @@ NS.RegisterSpecies("snake", {
     creatureTypes = { "Critter" },
     facts = {},
     summary = [=[
-        "Cobra" and "viper" redirect here. For elemental cobras, see rock cobra. For the protoform snakes found in Zereth Mortis, see viperid. For the mobs, see Viper (mob).
-
         Snakes, also known as serpents, are legless reptilian beasts and critters found all across Azeroth, Outland, and alternate Draenor. They come in a variety of subtypes such as cobras, pythons, vipers, and more. Many, but not all, are venomous. Most snakes are rather small, but some types have been seen growing to enormous sizes.
     ]=],
     -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
@@ -3583,7 +3581,7 @@ NS.RegisterSpecies("eye_of_kilrogg", {
             name = "Eye of Grillok",
         },
         {
-            name = "Eye of Gul'dan (mob)",
+            name = "Eye of Gul'dan",
         },
         {
             name = "Eye of Immol'thar",
@@ -8589,8 +8587,8 @@ NS.RegisterSpecies("larva", {
                 - Amber Parasite
                 - Bookworm
                 - Giant Sea Grub
-                - Larva (critter)
-                - Maggot (critter)
+                - Larva
+                - Maggot
                 - - Slime Maggot (extinct)
                 - Spewed Larva
                 - Vile Larva

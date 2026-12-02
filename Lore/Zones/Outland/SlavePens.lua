@@ -332,7 +332,7 @@ NS.RegisterNamedMob(17962, {
 
 -- === ENTRY: 17816 ===
 NS.RegisterNamedMob(17816, {
-    name = "Bogstrok (mob)",
+    name = "Bogstrok",
     subtitle = "Lobstrok",
     species = "lobstrok",
     zone = "Slave Pens",

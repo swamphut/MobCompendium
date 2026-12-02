@@ -5798,7 +5798,7 @@ NS.RegisterNamedMob(26222, {
 
 -- === ENTRY: 18975 ===
 NS.RegisterNamedMob(18975, {
-    name = "Wrathguard (mob)",
+    name = "Wrathguard",
     subtitle = "Wrathguard · Burning Legion",
     species = "wrathguard",
     zone = "Legion Front, Hellfire Peninsula",

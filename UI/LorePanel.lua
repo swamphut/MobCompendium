@@ -409,9 +409,20 @@ function LorePanel.Render(resetScroll)
     local seenSources = {}
 
     local function AddSource(src)
-        if src and src ~= "" and not seenSources[src] then
-            seenSources[src] = true
-            table.insert(sources, src)
+        if type(src) ~= "string" or src == "" then
+            return
+        end
+        -- `source` keeps the exact wiki page title (e.g. "Clefthoof (mob)") for tooling;
+        -- hide the redundant "(mob)" / "(critter)" disambiguators in the attribution footer.
+        -- (Lua 5.1 patterns have no `|` alternation, so strip each suffix separately.)
+        local display = src:gsub("%s*%([Mm][Oo][Bb][Ss]?%)", "")
+        display = display:gsub("%s*%([Cc][Rr][Ii][Tt][Tt][Ee][Rr][Ss]?%)", "")
+        if display == "" then
+            display = src
+        end
+        if not seenSources[display] then
+            seenSources[display] = true
+            table.insert(sources, display)
         end
     end
 

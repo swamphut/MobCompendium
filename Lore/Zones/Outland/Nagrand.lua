@@ -235,7 +235,7 @@ NS.RegisterNamedMob(17134, {
 
 -- === ENTRY: 18205 ===
 NS.RegisterNamedMob(18205, {
-    name = "Clefthoof (mob)",
+    name = "Clefthoof",
     subtitle = "Clefthoof",
     species = "clefthoof",
     zone = "Nagrand",
@@ -681,7 +681,7 @@ NS.RegisterNamedMob(17135, {
 
 -- === ENTRY: 213154 ===
 NS.RegisterNamedMob(213154, {
-    name = "Big Game Hunter (mob)",
+    name = "Big Game Hunter",
     subtitle = "Named Creature",
     zone = "Nagrand",
     source = "Big Game Hunter (mob)",
@@ -2314,7 +2314,7 @@ NS.RegisterNamedMob(19201, {
 
 -- === ENTRY: 61366 ===
 NS.RegisterNamedMob(61366, {
-    name = "Rat (critter)",
+    name = "Rat",
     subtitle = "Rat",
     species = "rat",
     zone = "All around Azeroth",
@@ -2756,7 +2756,7 @@ NS.RegisterNamedMob(18211, {
 
 -- === ENTRY: 18661 ===
 NS.RegisterNamedMob(18661, {
-    name = "Terrorguard (mob)",
+    name = "Terrorguard",
     subtitle = "Terrorguard · Burning Legion",
     species = "terrorguard",
     zone = "Oshu'gun, Nagrand",
@@ -3941,7 +3941,7 @@ NS.RegisterNamedMob(18145, {
 
 -- === ENTRY: 18659 ===
 NS.RegisterNamedMob(18659, {
-    name = "Voidwraith (mob)",
+    name = "Voidwraith",
     subtitle = "Voidwraith",
     species = "voidwraith",
     zone = "Oshu'gun, Nagrand",

@@ -3782,7 +3782,7 @@ NS.RegisterNamedMob(22355, {
 
 -- === ENTRY: 22483 ===
 NS.RegisterNamedMob(22483, {
-    name = "Sand Gnome (mob)",
+    name = "Sand Gnome",
     subtitle = "Sand gnome",
     species = "sand_gnome",
     zone = "Bone Wastes, Terokkar Forest",
@@ -4168,7 +4168,7 @@ NS.RegisterNamedMob(21324, {
 
 -- === ENTRY: 6412 ===
 NS.RegisterNamedMob(6412, {
-    name = "Skeleton (mob)",
+    name = "Skeleton",
     subtitle = "Skeleton",
     species = "skeleton",
     zone = "Western Plaguelands; Terokkar Forest",
@@ -4425,7 +4425,7 @@ NS.RegisterNamedMob(18451, {
 
 -- === ENTRY: 17467 ===
 NS.RegisterNamedMob(17467, {
-    name = "Skunk (critter)",
+    name = "Skunk",
     subtitle = "Skunk",
     aliasIDs = { 61255 },
     species = "skunk",

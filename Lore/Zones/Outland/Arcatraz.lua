@@ -1460,7 +1460,7 @@ NS.RegisterNamedMob(20865, {
 
 -- === ENTRY: 21346 ===
 NS.RegisterNamedMob(21346, {
-    name = "Sightless Eye (mob)",
+    name = "Sightless Eye",
     subtitle = "Eye of Kilrogg",
     species = "eye_of_kilrogg",
     zone = "Arcatraz, Netherstorm",

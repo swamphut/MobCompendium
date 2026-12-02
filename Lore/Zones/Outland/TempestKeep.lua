@@ -95,7 +95,7 @@ NS.RegisterNamedMob(20032, {
 
 -- === ENTRY: 21270 ===
 NS.RegisterNamedMob(21270, {
-    name = "Cosmic Infuser (mob)",
+    name = "Cosmic Infuser",
     subtitle = "Animated object",
     species = "animated_object",
     zone = "Tempest Bridge, The Eye",
@@ -337,7 +337,7 @@ NS.RegisterNamedMob(20048, {
 
 -- === ENTRY: 21269 ===
 NS.RegisterNamedMob(21269, {
-    name = "Devastation (mob)",
+    name = "Devastation",
     subtitle = "Animated object",
     species = "animated_object",
     zone = "Tempest Bridge, The Eye",
@@ -1008,7 +1008,7 @@ NS.RegisterNamedMob(20039, {
 
 -- === ENTRY: 21273 ===
 NS.RegisterNamedMob(21273, {
-    name = "Phaseshift Bulwark (mob)",
+    name = "Phaseshift Bulwark",
     subtitle = "Animated object",
     species = "animated_object",
     zone = "Tempest Bridge, The Eye",
@@ -1469,7 +1469,7 @@ NS.RegisterNamedMob(19622, {
 
 -- === ENTRY: 21274 ===
 NS.RegisterNamedMob(21274, {
-    name = "Staff of Disintegration (mob)",
+    name = "Staff of Disintegration",
     subtitle = "Animated object",
     species = "animated_object",
     zone = "Tempest Bridge, The Eye",
@@ -1605,7 +1605,7 @@ NS.RegisterNamedMob(20044, {
 
 -- === ENTRY: 21268 ===
 NS.RegisterNamedMob(21268, {
-    name = "Netherstrand Longbow (mob)",
+    name = "Netherstrand Longbow",
     subtitle = "Animated object",
     species = "animated_object",
     zone = "Tempest Bridge, The Eye",
@@ -2038,7 +2038,7 @@ NS.RegisterNamedMob(18806, {
 
 -- === ENTRY: 21272 ===
 NS.RegisterNamedMob(21272, {
-    name = "Warp Slicer (mob)",
+    name = "Warp Slicer",
     subtitle = "Animated object",
     species = "animated_object",
     zone = "Tempest Bridge, The Eye",

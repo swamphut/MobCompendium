@@ -610,7 +610,7 @@ NS.RegisterNamedMob(23332, {
 
 -- === ENTRY: 23391 ===
 NS.RegisterNamedMob(23391, {
-    name = "Bash'ir (mob)",
+    name = "Bash'ir",
     subtitle = "Ethereal · Bash'ir, Ethereum",
     species = "ethereal",
     zone = "Bash'ir Landing, Blade's Edge Mountains",
@@ -5456,7 +5456,7 @@ NS.RegisterNamedMob(20998, {
 
 -- === ENTRY: rabbit_critter ===
 NS.RegisterNamedMob("rabbit_critter", {
-    name = "Rabbit (critter)",
+    name = "Rabbit",
     subtitle = "Rabbit",
     species = "rabbit",
     zone = "Varies",
@@ -7281,7 +7281,7 @@ NS.RegisterNamedMob(24039, {
 
 -- === ENTRY: squirrel_critter ===
 NS.RegisterNamedMob("squirrel_critter", {
-    name = "Squirrel (critter)",
+    name = "Squirrel",
     subtitle = "Squirrel",
     species = "squirrel",
     zone = "Various",

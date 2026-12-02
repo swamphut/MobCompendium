@@ -440,7 +440,7 @@ NS.RegisterNamedMob(19852, {
 
 -- === ENTRY: 6368 ===
 NS.RegisterNamedMob(6368, {
-    name = "Cat (critter)",
+    name = "Cat",
     subtitle = "Cat",
     aliasIDs = { 62019 },
     species = "cat",
@@ -4147,7 +4147,7 @@ NS.RegisterNamedMob(20215, {
 
 -- === ENTRY: 18880 ===
 NS.RegisterNamedMob(18880, {
-    name = "Nether Ray (mob)",
+    name = "Nether Ray",
     subtitle = "Nether ray",
     species = "nether_ray",
     zone = "Netherstorm",

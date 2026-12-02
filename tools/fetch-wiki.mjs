@@ -349,6 +349,35 @@ function cleanTemplates(text) {
     return result;
 }
 
+/**
+ * Strips Warcraft Wiki's redundant "(mob)" / "(critter)" disambiguation suffixes
+ * (e.g. "Clefthoof (mob)", "Rabbit (critter)") from user-facing names and prose.
+ * Applied only at Lua emission time so parsing heuristics (e.g. `inferCreatureTypes`
+ * spotting "(critter)" sub-groups) still see the raw wiki text. The raw page title is
+ * still written verbatim to `source` so attribution and existing-entry detection
+ * (`findNamedMobInZones`) keep working.
+ */
+function stripDisambiguators(text) {
+    if (text == null || text === "") return text;
+    const original = String(text);
+    const stripped = original.replace(/[ \t]*\((?:mobs?|critters?)\)/gi, "");
+    return stripped.trim() ? stripped : original;
+}
+
+/**
+ * Drops leading wiki hatnote paragraphs (e.g. '"Cobra" and "viper" redirect here. For the
+ * mobs, see Viper (mob).') that are written as plain indented text rather than templates.
+ */
+const HATNOTE_RE = /^(?:(?:"[^"\n]+"(?:,|\s+and|\s+or)?\s*)+redirects?\s+here\b|This (?:article|page) is about\b|For (?:the |other |an? )?[^.\n]{0,80}?, see\b|Not to be confused with\b|See also:)/i;
+
+function stripLeadingHatnotes(text) {
+    const paragraphs = String(text || "").split(/\n{2,}/);
+    while (paragraphs.length > 1 && HATNOTE_RE.test(paragraphs[0].trim())) {
+        paragraphs.shift();
+    }
+    return paragraphs.join("\n\n").trim();
+}
+
 function formatLinkedLabel(baseRaw, secondArg) {
     const base = (baseRaw || "").replace(/\s*\([^)]+\)\s*$/, "").trim() || (baseRaw || "");
     if (!secondArg) {
@@ -944,7 +973,7 @@ function parseArticle(page, opts) {
     }
     if (currentSection) rawSections.push(currentSection);
 
-    const summary = cleanWikitext(leadLines.join("\n"));
+    const summary = stripLeadingHatnotes(cleanWikitext(leadLines.join("\n")));
 
     // Filter and clean sections (extracting structured Abilities for named mobs,
     // zone-gated Sub-Groups, and foldable History entries for species/factions).
@@ -1130,7 +1159,8 @@ function luaString(str) {
  * so text can be edited naturally in any text editor without escaping quotes.
  */
 function luaLongString(str, indent = "            ") {
-    const text = String(str ?? "").trim();
+    // Prose fields drop redundant "(mob)" / "(critter)" disambiguators left by bare wiki links.
+    const text = String(stripDisambiguators(str) ?? "").trim();
     // Always use at least level-1 brackets ([=[ ... ]=]) because Lua 5.1 (WoW)
     // rejects nested `[[` tokens (like our [[species:...|...]] cross-links) inside `[[ ... ]]`.
     let eq = "=";
@@ -1192,7 +1222,8 @@ function generateSpeciesLua(parsed) {
     // Omit static `area` from subtitle so unvisited zones are never spoiled.
     const subtitle = parsed.type || (parsed.mode === "faction" ? "Faction" : "Species");
 
-    const keywords = [parsed.title.toLowerCase()];
+    const displayTitle = stripDisambiguators(parsed.title);
+    const keywords = [displayTitle.toLowerCase()];
     const inferredTypes = parsed.mode === "species" ? inferCreatureTypes(parsed) : [];
 
     // Count how many subgroups share each zone so multi-tribe zones auto-enable requireName = true.
@@ -1208,7 +1239,7 @@ function generateSpeciesLua(parsed) {
     lines.push(`-- === ENTRY: ${id} ===`);
     lines.push(`NS.RegisterSpecies(${luaString(id)}, {`);
     lines.push(`    kind = ${luaString(parsed.mode)},`);
-    lines.push(`    title = ${luaString(parsed.title)},`);
+    lines.push(`    title = ${luaString(displayTitle)},`);
     lines.push(`    subtitle = ${luaString(subtitle)},`);
     lines.push(`    source = ${luaString(parsed.title)},`);
     if (parsed.aliases && parsed.aliases.length > 0) {
@@ -1223,7 +1254,7 @@ function generateSpeciesLua(parsed) {
     if (parsed.facts.length > 0) {
         lines.push(`    facts = {`);
         for (const [label, value] of parsed.facts) {
-            lines.push(`        { ${luaString(label)}, ${luaString(value)} },`);
+            lines.push(`        { ${luaString(label)}, ${luaString(stripDisambiguators(value))} },`);
         }
         lines.push(`    },`);
     } else {
@@ -1238,7 +1269,7 @@ function generateSpeciesLua(parsed) {
         for (const sg of parsed.subgroups) {
             const sharesZone = (sg.zones || []).some((z) => (zoneUsage.get(z.toLowerCase()) || 0) > 1);
             lines.push(`        {`);
-            lines.push(`            name = ${luaString(sg.name)},`);
+            lines.push(`            name = ${luaString(stripDisambiguators(sg.name))},`);
             if (sg.leader) {
                 lines.push(`            leader = ${luaString(sg.leader)},`);
             }
@@ -1314,7 +1345,7 @@ function generateNamedMobLua(parsed, opts) {
     const lines = [];
     lines.push(`-- === ENTRY: ${keyMarker} ===`);
     lines.push(`NS.RegisterNamedMob(${keyLua}, {`);
-    lines.push(`    name = ${luaString(parsed.title)},`);
+    lines.push(`    name = ${luaString(stripDisambiguators(parsed.title))},`);
     lines.push(`    subtitle = ${luaString(subtitle)},`);
     if (parsed.aliasIDs && parsed.aliasIDs.length > 0) {
         lines.push(`    aliasIDs = { ${parsed.aliasIDs.join(", ")} },`);
@@ -1330,7 +1361,7 @@ function generateNamedMobLua(parsed, opts) {
     if (parsed.facts.length > 0) {
         lines.push(`    facts = {`);
         for (const [label, value] of parsed.facts) {
-            lines.push(`        { ${luaString(label)}, ${luaString(value)} },`);
+            lines.push(`        { ${luaString(label)}, ${luaString(stripDisambiguators(value))} },`);
         }
         lines.push(`    },`);
     } else {
@@ -1346,7 +1377,7 @@ function generateNamedMobLua(parsed, opts) {
             if (ab.spellID) {
                 lines.push(`            spellID = ${ab.spellID},`);
             }
-            lines.push(`            name = ${luaString(ab.name)},`);
+            lines.push(`            name = ${luaString(stripDisambiguators(ab.name))},`);
             lines.push(`            text = ${luaLongString(ab.text, "                ")},`);
             lines.push(`        },`);
         }

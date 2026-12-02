@@ -1130,7 +1130,7 @@ NS.RegisterNamedMob(24555, {
 
 -- === ENTRY: 24745 ===
 NS.RegisterNamedMob(24745, {
-    name = "Pure Energy (mob)",
+    name = "Pure Energy",
     subtitle = "Spark",
     species = "spark",
     zone = "Magisters' Terrace",

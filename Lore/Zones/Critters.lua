@@ -29,7 +29,7 @@ NS.RegisterNamedMob("prairie_dog", {
 
 -- === ENTRY: 2914 ===
 NS.RegisterNamedMob(2914, {
-    name = "Snake (critter)",
+    name = "Snake",
     subtitle = "Snake",
     aliasIDs = { 61142 },
     species = "snake",
@@ -53,7 +53,7 @@ NS.RegisterNamedMob(2914, {
 
 -- === ENTRY: 1420 ===
 NS.RegisterNamedMob(1420, {
-    name = "Toad (critter)",
+    name = "Toad",
     subtitle = "Toad",
     aliasIDs = { 61369 },
     species = "toad",
@@ -80,7 +80,7 @@ NS.RegisterNamedMob(1420, {
 
 -- === ENTRY: 6271 ===
 NS.RegisterNamedMob(6271, {
-    name = "Mouse (critter)",
+    name = "Mouse",
     subtitle = "Mouse",
     aliasIDs = { 61143 },
     species = "mouse",
@@ -117,7 +117,7 @@ NS.RegisterNamedMob(6271, {
 
 -- === ENTRY: 620 ===
 NS.RegisterNamedMob(620, {
-    name = "Chicken (critter)",
+    name = "Chicken",
     subtitle = "Chicken",
     aliasIDs = { 62664 },
     species = "chicken",
@@ -206,7 +206,7 @@ NS.RegisterNamedMob(22816, {
 
 -- === ENTRY: 61327 ===
 NS.RegisterNamedMob(61327, {
-    name = "Spider (critter)",
+    name = "Spider",
     subtitle = "Spider",
     aliasIDs = { 14881, 97327 },
     species = "spider",
@@ -235,7 +235,7 @@ NS.RegisterNamedMob(61327, {
 
 -- === ENTRY: 4076 ===
 NS.RegisterNamedMob(4076, {
-    name = "Roach (critter)",
+    name = "Roach",
     subtitle = "Roach",
     aliasIDs = { 61169, 82454 },
     species = "roach",

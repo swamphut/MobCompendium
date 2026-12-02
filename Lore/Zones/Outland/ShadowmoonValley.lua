@@ -3167,7 +3167,7 @@ NS.RegisterNamedMob(21627, {
 
 -- === ENTRY: 21878 ===
 NS.RegisterNamedMob(21878, {
-    name = "Felboar (mob)",
+    name = "Felboar",
     subtitle = "Helboar",
     species = "helboar",
     zone = "Shadowmoon Valley",

@@ -2574,7 +2574,7 @@ NS.RegisterNamedMob(18130, {
 
 -- === ENTRY: 18128 ===
 NS.RegisterNamedMob(18128, {
-    name = "Sporebat (mob)",
+    name = "Sporebat",
     subtitle = "Sporebat",
     species = "sporebat",
     zone = "Zangarmarsh",

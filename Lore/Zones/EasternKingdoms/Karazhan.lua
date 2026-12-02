@@ -2079,7 +2079,7 @@ NS.RegisterNamedMob("baron_rafe_dreuger", {
 
 -- === ENTRY: 16595 ===
 NS.RegisterNamedMob(16595, {
-    name = "Fleshbeast (mob)",
+    name = "Fleshbeast",
     subtitle = "Fleshbeast",
     species = "fleshbeast",
     zone = "Medivh's Chambers, Karazhan",
