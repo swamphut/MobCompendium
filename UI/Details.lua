@@ -11,6 +11,8 @@ local modelLoadToken = 0
 local modelLoadedForToken = false
 local userAdjustedCamera = false
 local captureModelFrame = nil
+local lastCaptureNpcID = nil
+local lastCaptureDisplayID = nil
 
 -- Captures and caches a creature's local DisplayID in MobCompendiumDB while the creature is
 -- warm in the client cache (e.g., on kill), so future Compendium views can use SetDisplayInfo()
@@ -30,11 +32,21 @@ function NS.CaptureCreatureDisplayID(npcID)
         captureModelFrame:SetAlpha(0)
         captureModelFrame:Hide()
     end
+    -- The frame is reused, so a SetCreature that fails (creature not cached) would otherwise
+    -- leave the previous kill's model in place and save it onto this creature permanently.
+    captureModelFrame:ClearModel()
     pcall(captureModelFrame.SetCreature, captureModelFrame, npcID)
     if captureModelFrame.GetDisplayInfo then
         local ok, dispID = pcall(captureModelFrame.GetDisplayInfo, captureModelFrame)
         if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
-            entry.displayID = dispID
+            -- Same ID as the previous, different creature is either a shared model or a stale read.
+            -- Skipping is harmless: the Details view captures it on first open instead.
+            local looksStale = (dispID == lastCaptureDisplayID and npcID ~= lastCaptureNpcID)
+            lastCaptureNpcID = npcID
+            lastCaptureDisplayID = dispID
+            if not looksStale then
+                entry.displayID = dispID
+            end
         end
     end
 end
@@ -451,10 +463,14 @@ function NS.UI.Details.Init(mainFrame)
         if modelFallbackText then
             modelFallbackText:Hide()
         end
-        if currentNpcID and MobCompendiumDB and MobCompendiumDB[currentNpcID] and self.GetDisplayInfo then
+        -- Only fill a missing ID: a late load event from the previously viewed creature must never
+        -- overwrite a known-good one.
+        local entry = currentNpcID and MobCompendiumDB and MobCompendiumDB[currentNpcID]
+        local hasDisplayID = entry and type(entry.displayID) == "number" and entry.displayID > 0
+        if entry and not hasDisplayID and self.GetDisplayInfo then
             local ok, dispID = pcall(self.GetDisplayInfo, self)
             if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
-                MobCompendiumDB[currentNpcID].displayID = dispID
+                entry.displayID = dispID
             end
         end
         if not userAdjustedCamera then
