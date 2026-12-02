@@ -353,18 +353,14 @@ function Core.OnLootAvailable()
                     if alreadyCountedAsBoss then
                         killedGUIDs[sourceGUID] = true
                         local canonicalBossID = NS.ResolveCanonicalNpcID(npcID)
-                        if Core.FlushSpellsToEntry(MobCompendiumDB[canonicalBossID], sourceGUID, canonicalBossID) then
-                            foundNewData = true
-                        end
+                        Core.FlushSpellsToEntry(MobCompendiumDB[canonicalBossID], sourceGUID, canonicalBossID)
                     else
                         local meta = npcMetaCache[npcID]
                         local existingEntry = MobCompendiumDB[NS.ResolveCanonicalNpcID(npcID)]
                         local name = (eng and eng.name) or (meta and meta.name) or (existingEntry and existingEntry.name) or "Unknown (Looted)"
                         local rank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or "unknown"
                         local cType = (eng and eng.type) or (meta and meta.type)
-                        if Core.RecordMobKill(npcID, name, rank, cType, sourceGUID, { batchUI = true }) then
-                            foundNewData = true
-                        end
+                        Core.RecordMobKill(npcID, name, rank, cType, sourceGUID)
                     end
                 end
 

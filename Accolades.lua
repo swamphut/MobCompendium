@@ -1429,11 +1429,6 @@ local function EvaluateSpeciesProgress(species, precomputedStats)
         return false, 0, 0
     end
 
-    if NS.LoreEngine.GetSpeciesCompletionInfo then
-        local info = NS.LoreEngine.GetSpeciesCompletionInfo(species)
-        return info.complete == true, info.subDiscovered or 0, info.histUnlocked or 0
-    end
-
     local isMastered = true
     local subDiscovered = 0
     local histUnlocked = 0
@@ -1497,39 +1492,32 @@ end
 
 local function IsPatientObserverCandidate(npcID, mobData)
     local le = NS.LoreEngine
-    if not le or (not le.GetNamedMobRaw and not le.GetNamedMob) or HasSpentInsightOnMob(mobData) then
+    if not le or not le.GetNamedMob or HasSpentInsightOnMob(mobData) then
         return false
     end
     if type(mobData.encounters) ~= "table" then
         return false
     end
-    local getNamed = le.GetNamedMobRaw or le.GetNamedMob
     local mobStats = nil
     local insightSections = mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
     for _, enc in pairs(mobData.encounters) do
         if type(enc) == "table" and not (NS.IsInstanceType and NS.IsInstanceType(enc.instType)) then
-            local named = getNamed(npcID, mobData.name, enc.parentMap, enc.zoneName)
+            local named = le.GetNamedMob(npcID, mobData.name, enc.parentMap, enc.zoneName)
             if named and type(named.abilities) == "table" and #named.abilities >= 3 then
-                if le.AreNamedMobEntriesComplete then
-                    if le.AreNamedMobEntriesComplete(named, mobData) then
-                        return true
-                    end
-                else
-                    local _, observed, total = le.EvaluateAbilities(named, npcID)
-                    if (total or 0) >= 3 and (observed or 0) >= total then
-                        local sectionsDone = true
-                        if type(named.sections) == "table" and #named.sections > 0 then
-                            mobStats = mobStats or le.GetMobSectionStats(mobData)
-                            for _, item in ipairs(le.EvaluateSections(named, mobStats, enc.parentMap, enc.zoneName, insightSections) or {}) do
-                                if not item.fullyUnlocked then
-                                    sectionsDone = false
-                                    break
-                                end
+                local _, observed, total = le.EvaluateAbilities(named, npcID)
+                if (total or 0) >= 3 and (observed or 0) >= total then
+                    local sectionsDone = true
+                    if type(named.sections) == "table" and #named.sections > 0 then
+                        mobStats = mobStats or le.GetMobSectionStats(mobData)
+                        for _, item in ipairs(le.EvaluateSections(named, mobStats, enc.parentMap, enc.zoneName, insightSections) or {}) do
+                            if not item.fullyUnlocked then
+                                sectionsDone = false
+                                break
                             end
                         end
-                        if sectionsDone then
-                            return true
-                        end
+                    end
+                    if sectionsDone then
+                        return true
                     end
                 end
             end
@@ -2054,15 +2042,6 @@ function Accolades.GetSummary()
 end
 
 local pendingEvaluateTimer = nil
-local deferredUntilCombatEnd = false
-
-function Accolades.ResetSession()
-    if pendingEvaluateTimer then
-        pendingEvaluateTimer:Cancel()
-        pendingEvaluateTimer = nil
-    end
-    deferredUntilCombatEnd = false
-end
 
 local function RunEvaluateNow(opts)
     local store = EnsureStore()
@@ -2079,6 +2058,10 @@ local function RunEvaluateNow(opts)
     end
     if not hasUnearned then
         return {}
+    end
+
+    if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
+        NS.LoreEngine.InvalidateCache()
     end
 
     local silent = opts and opts.silent == true
@@ -2144,53 +2127,23 @@ local function RunEvaluateNow(opts)
 end
 
 -- Evaluates all unearned accolades against the current database.
--- Defers automatically while in combat (flushed once combat ends) and debounces out-of-combat
--- triggers by 0.35s so multi-kill AoE pulls and post-combat spell harvests coalesce into one pass.
--- Pass { silent = true } or { immediate = true } to run synchronously.
+-- By default debounces by 0.35s so mob kills and AoE pulls never hitch the kill frame and
+-- coalesce into a single pass. Pass { silent = true } or { immediate = true } to run synchronously.
 function Accolades.Evaluate(opts)
     if (opts and (opts.silent or opts.immediate)) or not (C_Timer and C_Timer.NewTimer) then
         if pendingEvaluateTimer then
             pendingEvaluateTimer:Cancel()
             pendingEvaluateTimer = nil
         end
-        deferredUntilCombatEnd = false
         return RunEvaluateNow(opts)
     end
 
-    if NS.Core and NS.Core.inCombat then
-        if pendingEvaluateTimer then
-            pendingEvaluateTimer:Cancel()
-            pendingEvaluateTimer = nil
-        end
-        deferredUntilCombatEnd = true
-        return {}
-    end
-
-    deferredUntilCombatEnd = false
     if pendingEvaluateTimer then
         pendingEvaluateTimer:Cancel()
     end
-    local delay = (opts and type(opts.delay) == "number") and opts.delay or 0.35
-    pendingEvaluateTimer = C_Timer.NewTimer(delay, function()
+    pendingEvaluateTimer = C_Timer.NewTimer(0.35, function()
         pendingEvaluateTimer = nil
-        if NS.Core and NS.Core.inCombat then
-            deferredUntilCombatEnd = true
-            return
-        end
         RunEvaluateNow(opts)
     end)
     return {}
-end
-
-function Accolades.FlushDeferred()
-    if not deferredUntilCombatEnd then
-        return
-    end
-    if NS.Core and NS.Core.inCombat then
-        return
-    end
-    deferredUntilCombatEnd = false
-    -- Schedule slightly after the +0.3s C_DamageMeter / debuff harvest so combat kills and
-    -- post-combat harvested abilities coalesce into a single evaluation pass.
-    Accolades.Evaluate({ delay = 0.45 })
 end

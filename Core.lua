@@ -40,9 +40,6 @@ local function OnPlayerEnterWorld()
     -- Snapshot the existing meter segment & per-spell totals so logging in or zoning never
     -- harvests stale combat data, while still catching new damage if Blizzard merges the next pull.
     Core.SnapshotCurrentDamageMeterState()
-    if not Core.inCombat and NS.Accolades and NS.Accolades.FlushDeferred then
-        NS.Accolades.FlushDeferred()
-    end
 end
 
 -- =========================================================================

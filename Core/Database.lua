@@ -62,9 +62,6 @@ function Core.ResetDatabase()
     if Core.ResetSpellHarvesterSession then
         Core.ResetSpellHarvesterSession()
     end
-    if NS.Accolades and NS.Accolades.ResetSession then
-        NS.Accolades.ResetSession()
-    end
     NS.InitSettings()
     if NS.LoreEngine then
         if NS.LoreEngine.InvalidateCache then
@@ -83,7 +80,7 @@ function Core.ResetDatabase()
     end
 end
 
-function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, opts)
+function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
     if not rawNpcID then
         return false
     end
@@ -215,10 +212,6 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
         NS.CaptureCreatureDisplayID(npcID)
     end
 
-    if NS.LoreEngine and NS.LoreEngine.InvalidateForMob then
-        NS.LoreEngine.InvalidateForMob(npcID, matchedSpecies and matchedSpecies.id)
-    end
-
     local deferCreatureToast = Core.DispatchKillDiscoveries({
         npcID = npcID,
         entry = entry,
@@ -236,14 +229,12 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
         pendingCreatureToast[npcID] = true
     end
 
-    if not (opts and opts.batchUI) then
-        if NS.Accolades and NS.Accolades.Evaluate then
-            NS.Accolades.Evaluate()
-        end
+    if NS.Accolades and NS.Accolades.Evaluate then
+        NS.Accolades.Evaluate()
+    end
 
-        if NS.UpdateUI then
-            NS.UpdateUI()
-        end
+    if NS.UpdateUI then
+        NS.UpdateUI()
     end
 
     return true
@@ -362,12 +353,7 @@ function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
         Core.EnqueueCreatureToast(npcID, name, rank, toastZone)
     end
 
-    if changed then
-        if NS.LoreEngine and NS.LoreEngine.InvalidateForMob then
-            NS.LoreEngine.InvalidateForMob(npcID)
-        end
-        if NS.UpdateUI then
-            NS.UpdateUI()
-        end
+    if changed and NS.UpdateUI then
+        NS.UpdateUI()
     end
 end
