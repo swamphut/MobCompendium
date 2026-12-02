@@ -21,6 +21,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { writeFileAtomic } from "./write-file-atomic.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
@@ -1141,7 +1142,7 @@ async function main() {
     };
 
     if (!opts.dryRun) {
-        fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2) + "\n", "utf8");
+        writeFileAtomic(MANIFEST_PATH, JSON.stringify(manifest, null, 2) + "\n", "utf8");
         console.log(`\nWrote manifest: ${path.relative(ROOT_DIR, MANIFEST_PATH)}`);
     } else {
         console.log("\n[dry-run] Manifest not written.");

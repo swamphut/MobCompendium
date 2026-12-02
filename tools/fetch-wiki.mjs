@@ -23,6 +23,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { writeFileAtomic } from "./write-file-atomic.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
@@ -1592,7 +1593,7 @@ function writeZonesXml(relPaths) {
         `</Ui>`,
         "",
     ];
-    fs.writeFileSync(ZONES_XML_FILE, lines.join("\n"), "utf8");
+    writeFileAtomic(ZONES_XML_FILE, lines.join("\n"), "utf8");
 }
 
 function ensureZoneRegisteredInXml(zoneFilePath) {
@@ -1705,12 +1706,12 @@ function upsertEntryBlock(filePath, header, entryKey, block, overwrite) {
         const before = existing.slice(0, startIdx).trimEnd();
         const after = existing.slice(endIdx + endMarker.length).trim();
         const updated = [before, block, after].filter(Boolean).join("\n\n") + "\n";
-        fs.writeFileSync(filePath, updated, "utf8");
+        writeFileAtomic(filePath, updated, "utf8");
         resultAction = "updated";
     } else {
         const trimmed = existing.trimEnd();
         const updated = `${trimmed}\n\n${block}\n`;
-        fs.writeFileSync(filePath, updated, "utf8");
+        writeFileAtomic(filePath, updated, "utf8");
     }
 
     // Keep warm in-memory indexes synchronized without re-reading disk.
@@ -1776,7 +1777,7 @@ function mergeSpeciesAliases(filePath, entryKey, newAliases) {
     }
 
     const updated = existing.slice(0, startIdx) + updatedBlock + existing.slice(endIdx + endMarker.length);
-    fs.writeFileSync(filePath, updated, "utf8");
+    writeFileAtomic(filePath, updated, "utf8");
     if (cachedSpeciesIndex && cachedSpeciesIndex.filePath === path.resolve(filePath)) {
         for (const a of addedAliases) {
             cachedSpeciesIndex.keys.add(a.toLowerCase());

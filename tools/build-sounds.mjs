@@ -24,6 +24,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { writeFileAtomic } from "./write-file-atomic.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
@@ -472,7 +473,7 @@ async function main() {
     }
 
     fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
-    fs.writeFileSync(OUTPUT_PATH, luaSource, "utf8");
+    writeFileAtomic(OUTPUT_PATH, luaSource, "utf8");
     console.log("Wrote Data/CreatureSounds.lua successfully.");
 }
 

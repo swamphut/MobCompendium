@@ -24,6 +24,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { writeFileAtomic } from "./write-file-atomic.mjs";
 import { fetchZone } from "./fetch-zone.mjs";
 import { ROOT_DIR, ZONES_XML_FILE, SPECIES_FILE } from "./fetch-wiki.mjs";
 
@@ -150,7 +151,7 @@ function loadState() {
 
 function saveState(state) {
     state.updatedAt = new Date().toISOString();
-    fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + "\n", "utf8");
+    writeFileAtomic(STATE_PATH, JSON.stringify(state, null, 2) + "\n", "utf8");
 }
 
 function printStatus(manifest, state) {
