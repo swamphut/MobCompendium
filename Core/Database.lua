@@ -80,7 +80,7 @@ function Core.ResetDatabase()
     end
 end
 
-function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
+function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, originLocation)
     if not rawNpcID then
         return false
     end
@@ -90,7 +90,23 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
     local finalRank = (rank and rank ~= "unknown") and rank or (meta and meta.rank) or "unknown"
     local finalType = creatureType or (meta and meta.type)
 
-    local location = Core.GetLocationData()
+    local currentLocation = Core.GetLocationData()
+    local location = currentLocation
+    local posX, posY = nil, nil
+
+    -- Prefer the location snapshotted when combat with this creature began so kiting a mob
+    -- across a zone border attributes both the kill and coordinates to its origin zone.
+    if type(originLocation) == "table" and originLocation.encounterKey
+        and originLocation.isInInstance == currentLocation.isInInstance then
+        location = originLocation
+        posX, posY = location.posX, location.posY
+        if posX == nil and posY == nil and not location.isInInstance and location.mapID
+            and location.mapID == currentLocation.mapID then
+            posX, posY = Core.GetPlayerCoords(location)
+        end
+    else
+        posX, posY = Core.GetPlayerCoords(location)
+    end
 
     -- Fold duplicate same-name / same-rank / same-type / same-zone Blizzard clone IDs into one canonical entry.
     local npcID = Core.FindCanonicalNpcID(rawNpcID, finalName, finalRank, finalType, location)
@@ -112,16 +128,6 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
         ) or nil
     local matchedSpecies = NS.LoreEngine and NS.LoreEngine.ResolveSpeciesForMob(npcID, finalName, finalType)
     local beforeSpeciesSnap = matchedSpecies and NS.LoreEngine.SnapshotSpeciesUnlocks(matchedSpecies.id) or nil
-
-    -- Blizzard blocks player map coordinates inside instances; skip the query there so
-    -- instanced encounters cleanly display the lore-redacted location notice instead.
-    local posX, posY = nil, nil
-    if location.mapID and not location.isInInstance then
-        local pos = C_Map.GetPlayerMapPosition(location.mapID, "player")
-        if pos then
-            posX, posY = pos.x * 100, pos.y * 100
-        end
-    end
 
     local currentTime = date("%Y-%m-%d %H:%M")
     local newMob = false
@@ -180,8 +186,10 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
     if location.mapID then
         encounter.mapID = location.mapID
     end
-    encounter.lastX = posX
-    encounter.lastY = posY
+    if posX and posY then
+        encounter.lastX = posX
+        encounter.lastY = posY
+    end
     encounter.lastTime = currentTime
     encounter.zoneName = location.zoneName
     encounter.parentMap = location.parentMapName
@@ -205,7 +213,7 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
     end
 
     if sourceGUID and Core.MarkGUIDKilled then
-        Core.MarkGUIDKilled(sourceGUID)
+        Core.MarkGUIDKilled(sourceGUID, location)
     end
 
     if NS.CaptureCreatureDisplayID then
@@ -237,7 +245,7 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID)
         NS.UpdateUI()
     end
 
-    return true
+    return true, location
 end
 
 function Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbackRank, fallbackType)
@@ -250,9 +258,33 @@ function Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbac
         entry.encounters = {}
     end
 
-    -- Create the encounter bucket if the kill was logged under a different sub-map
-    -- (for example, stepping across a floor boundary before looting a boss).
-    if not entry.encounters[location.encounterKey] then
+    local targetEncounter = entry.encounters[location.encounterKey]
+
+    -- Avoid creating a phantom kills = 0 encounter when looting or gathering across a zone
+    -- or floor boundary if this creature already has a recorded encounter in the same tab.
+    if not targetEncounter then
+        local wantInstance = (location.isInInstance == true)
+        local bestEnc = nil
+        local bestScore = -1
+        for _, prevEnc in pairs(entry.encounters) do
+            local prevIsInst = NS.IsInstanceType(prevEnc.instType)
+            local diffMatches = (not wantInstance)
+                or ((prevEnc.diffName or "") == (location.shortDiff or "") and (prevEnc.parentMap or "") == (location.parentMapName or ""))
+            if prevIsInst == wantInstance and diffMatches and (prevEnc.kills or 0) > 0 then
+                local score = (prevEnc.kills or 0)
+                if (prevEnc.parentMap or "") == (location.parentMapName or "") then
+                    score = score + 1000000
+                end
+                if score > bestScore then
+                    bestScore = score
+                    bestEnc = prevEnc
+                end
+            end
+        end
+        targetEncounter = bestEnc
+    end
+
+    if not targetEncounter then
         local resolvedRank = fallbackRank
         local resolvedType = fallbackType
         for _, prevEnc in pairs(entry.encounters) do
@@ -263,7 +295,7 @@ function Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbac
                 resolvedType = prevEnc.type
             end
         end
-        entry.encounters[location.encounterKey] = {
+        targetEncounter = {
             mapID = location.mapID,
             zoneName = location.zoneName,
             parentMap = location.parentMapName,
@@ -275,9 +307,11 @@ function Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbac
             type = resolvedType,
             firstTime = date("%Y-%m-%d %H:%M"),
         }
+        entry.encounters[location.encounterKey] = targetEncounter
     end
 
-    entry.encounters[location.encounterKey].drops[itemID] = true
+    targetEncounter.drops = targetEncounter.drops or {}
+    targetEncounter.drops[itemID] = true
     if NS.IsSafe(lootQuality) and type(lootQuality) == "number" then
         MobCompendiumDB.itemQualities = MobCompendiumDB.itemQualities or {}
         MobCompendiumDB.itemQualities[itemID] = lootQuality

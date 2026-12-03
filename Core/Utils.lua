@@ -248,3 +248,29 @@ function Core.GetLocationData()
         isInInstance = isInInstance,
     }
 end
+
+-- Blizzard blocks player map coordinates inside instances; skip the query there so
+-- instanced encounters cleanly display the lore-redacted location notice instead.
+function Core.GetPlayerCoords(location)
+    if not location or not location.mapID or location.isInInstance then
+        return nil, nil
+    end
+    local pos = C_Map.GetPlayerMapPosition(location.mapID, "player")
+    if pos then
+        return pos.x * 100, pos.y * 100
+    end
+    return nil, nil
+end
+
+-- Captures the player's zone and matching map coordinates together so pulling a mob across
+-- a zone border still records its origin zone and spawn-side coordinates.
+function Core.CaptureOriginLocation()
+    local loc = Core.GetLocationData()
+    if not loc then
+        return nil
+    end
+    local posX, posY = Core.GetPlayerCoords(loc)
+    loc.posX = posX
+    loc.posY = posY
+    return loc
+end

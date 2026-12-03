@@ -385,6 +385,69 @@ function Core.FindExistingDBEntryForUnit(npcID, unitName, rank, creatureType, lo
     return MatchCanonicalDBEntry(npcID, unitName, rank, creatureType, location)
 end
 
+-- Folds phantom kills = 0 loot-only encounters (created when looting across a zone or floor
+-- boundary before corpse loot was pinned to the kill's encounter) into a real encounter in
+-- the same tab so no recorded drops are lost.
+function Core.FoldPhantomZeroKillEncounters()
+    if not MobCompendiumDB then
+        return
+    end
+    for id, entry in pairs(MobCompendiumDB) do
+        if type(id) == "number" and type(entry) == "table" and type(entry.encounters) == "table" then
+            local zeroKeys = nil
+            local hasRealEncounter = false
+            for encKey, enc in pairs(entry.encounters) do
+                if type(enc) == "table" then
+                    if (enc.kills or 0) > 0 then
+                        hasRealEncounter = true
+                    else
+                        zeroKeys = zeroKeys or {}
+                        table.insert(zeroKeys, encKey)
+                    end
+                end
+            end
+
+            if zeroKeys and hasRealEncounter then
+                for _, zKey in ipairs(zeroKeys) do
+                    local zEnc = entry.encounters[zKey]
+                    if zEnc then
+                        local zIsInst = NS.IsInstanceType(zEnc.instType)
+                        local bestTarget = nil
+                        local bestScore = -1
+                        for _, cand in pairs(entry.encounters) do
+                            if cand ~= zEnc and type(cand) == "table" and (cand.kills or 0) > 0 then
+                                local candIsInst = NS.IsInstanceType(cand.instType)
+                                local diffOk = (not zIsInst)
+                                    or ((cand.diffName or "") == (zEnc.diffName or "") and (cand.parentMap or "") == (zEnc.parentMap or ""))
+                                if candIsInst == zIsInst and diffOk then
+                                    local score = cand.kills or 0
+                                    if (cand.parentMap or "") == (zEnc.parentMap or "") then
+                                        score = score + 1000000
+                                    end
+                                    if score > bestScore then
+                                        bestScore = score
+                                        bestTarget = cand
+                                    end
+                                end
+                            end
+                        end
+
+                        if bestTarget then
+                            if type(zEnc.drops) == "table" then
+                                bestTarget.drops = bestTarget.drops or {}
+                                for itemID, _ in pairs(zEnc.drops) do
+                                    bestTarget.drops[itemID] = true
+                                end
+                            end
+                            entry.encounters[zKey] = nil
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
+
 -- Merges any pre-existing duplicate same-name/rank/zone entries in SavedVariables on load,
 -- preferring IDs directly registered in Lore/Zones/*.lua as the canonical entry.
 function Core.DeduplicateExistingEntries()
@@ -445,6 +508,7 @@ function Core.DeduplicateExistingEntries()
         end
     end
 
+    Core.FoldPhantomZeroKillEncounters()
     Core.RebuildAliasIndex()
 
     if mergedCount > 0 then

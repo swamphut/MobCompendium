@@ -11,14 +11,15 @@ local Core = NS.Core
 -- targeting, mouseover, or nameplates enriches metadata in memory, but nothing is persisted
 -- to MobCompendiumDB until the mob is actively fought and defeated or looted.
 local npcMetaCache = {}    -- [npcID] = { name, rank, type, lastSeen }
-local engagedGUIDs = {}    -- [guid]  = { npcID, name, rank, type, time }
-local seenAliveGUIDs = {}  -- [guid]  = true; stops already-dead world corpses from firing a false kill
-local killedGUIDs = {}     -- [guid]  = true; deduplicates live unit death against subsequent corpse looting
-local recentBossKills = {} -- [npcID] = timestamp; deduplicates BOSS_KILL against looting the boss corpse
+local engagedGUIDs = {}    -- [guid]  = { npcID, name, rank, type, time, location }
+local seenAliveGUIDs = {}  -- [guid]  = { time, location }; stops already-dead world corpses from firing a false kill
+local killedGUIDs = {}     -- [guid]  = location or true; deduplicates live unit death against subsequent corpse looting
+local recentBossKills = {} -- [npcID] = { time, location }; deduplicates BOSS_KILL against looting the boss corpse
 local recentUnitKills = {} -- [npcID] = timestamp; deduplicates a live unit death against the BOSS_KILL name fallback
 local lootCache = {}       -- [guid]  = { [itemID] = true }; prevents duplicate loot writes on re-opening a corpse
 
 local BOSS_DEDUPE_WINDOW = 60
+local SEEN_ORIGIN_WINDOW = 60
 
 local lastPlayerActionTime = 0
 local lastTargetGUID = nil
@@ -62,11 +63,11 @@ function Core.NotePlayerAction()
     Core.ObserveUnit("target")
 end
 
-function Core.MarkGUIDKilled(guid)
+function Core.MarkGUIDKilled(guid, location)
     if not guid then
         return
     end
-    killedGUIDs[guid] = true
+    killedGUIDs[guid] = location or true
     engagedGUIDs[guid] = nil
     seenAliveGUIDs[guid] = nil
 end
@@ -193,11 +194,14 @@ function Core.IsUnitEngagedWithGroup(unit)
 end
 
 -- Refreshed on every in-combat unit event, so the record is updated in place rather than
--- reallocated each time (avoids constant garbage during fights).
+-- reallocated each time (avoids constant garbage during fights). The origin location is
+-- captured once on first engagement so pulling a mob across a zone border keeps its pull zone.
 function Core.MarkEngaged(guid, npcID, meta)
     local rec = engagedGUIDs[guid]
     if not rec then
-        rec = {}
+        rec = {
+            location = Core.CaptureOriginLocation and Core.CaptureOriginLocation() or nil,
+        }
         engagedGUIDs[guid] = rec
     end
     rec.npcID = npcID
@@ -208,6 +212,17 @@ function Core.MarkEngaged(guid, npcID, meta)
     if npcID and Core.RecordCombatNpc then
         Core.RecordCombatNpc(npcID)
     end
+end
+
+local function ResolveOriginLocation(guid, eng, now)
+    if eng and eng.location then
+        return eng.location
+    end
+    local seen = guid and seenAliveGUIDs[guid]
+    if type(seen) == "table" and seen.location and (now - (seen.time or 0)) < SEEN_ORIGIN_WINDOW then
+        return seen.location
+    end
+    return nil
 end
 
 -- Confirms a kill when a tracked unit transitions to dead. Beyond normal threat engagement,
@@ -225,9 +240,10 @@ local function TryConfirmKillFromUnit(unit, guid, npcID, meta)
     local now = GetTime()
 
     -- Already recorded by BOSS_KILL's name fallback while the boss GUID was still secret.
-    local recentBossTime = recentBossKills[npcID]
+    local recentBoss = recentBossKills[npcID]
+    local recentBossTime = type(recentBoss) == "table" and recentBoss.time or nil
     if recentBossTime and (now - recentBossTime) < BOSS_DEDUPE_WINDOW then
-        killedGUIDs[guid] = true
+        killedGUIDs[guid] = recentBoss.location or true
         engagedGUIDs[guid] = nil
         seenAliveGUIDs[guid] = nil
         local canonicalBossID = NS.ResolveCanonicalNpcID(npcID)
@@ -254,8 +270,9 @@ local function TryConfirmKillFromUnit(unit, guid, npcID, meta)
         local name = (eng and eng.name) or (meta and meta.name) or Core.SafeUnitName(unit)
         local rank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or Core.ResolveRank(unit)
         local cType = (eng and eng.type) or (meta and meta.type) or Core.SafeVal(UnitCreatureType(unit))
+        local originLocation = ResolveOriginLocation(guid, eng, now)
         recentUnitKills[npcID] = now
-        Core.RecordMobKill(npcID, name, rank, cType, guid)
+        Core.RecordMobKill(npcID, name, rank, cType, guid, originLocation)
     end
 end
 
@@ -290,7 +307,12 @@ function Core.ObserveUnit(unit)
     end
 
     if canAttack == true then
-        seenAliveGUIDs[guid] = true
+        if not seenAliveGUIDs[guid] then
+            seenAliveGUIDs[guid] = {
+                time = GetTime(),
+                location = Core.CaptureOriginLocation and Core.CaptureOriginLocation() or nil,
+            }
+        end
 
         if not Core.inCombat and Core.ScanPreCombatUnitAuras then
             Core.ScanPreCombatUnitAuras(unit, guid)
@@ -350,8 +372,8 @@ local function TryRecordBossByName(encounterName)
 
     for guid, eng in pairs(engagedGUIDs) do
         if eng.name and strlower(eng.name) == lowerEnc and not killedGUIDs[guid] then
-            recentBossKills[eng.npcID] = GetTime()
-            Core.RecordMobKill(eng.npcID, eng.name, "boss", eng.type, guid)
+            local _, usedLocation = Core.RecordMobKill(eng.npcID, eng.name, "boss", eng.type, guid, eng.location)
+            recentBossKills[eng.npcID] = { time = GetTime(), location = usedLocation }
             return true
         end
     end
@@ -369,13 +391,18 @@ local function TryRecordBossByName(encounterName)
 
     if bestNpcID and (GetTime() - bestTime) < 1800 then
         local now = GetTime()
-        recentBossKills[bestNpcID] = now
         -- Already recorded via its live unit, which also removed it from engagedGUIDs above.
         local unitKillTime = recentUnitKills[bestNpcID]
         if unitKillTime and (now - unitKillTime) < BOSS_DEDUPE_WINDOW then
+            local existingBoss = recentBossKills[bestNpcID]
+            recentBossKills[bestNpcID] = {
+                time = now,
+                location = (type(existingBoss) == "table" and existingBoss.location) or Core.GetLocationData(),
+            }
             return true
         end
-        Core.RecordMobKill(bestNpcID, bestMeta.name, "boss", bestMeta.type, nil)
+        local _, usedLocation = Core.RecordMobKill(bestNpcID, bestMeta.name, "boss", bestMeta.type, nil)
+        recentBossKills[bestNpcID] = { time = now, location = usedLocation }
         return true
     end
 
@@ -429,11 +456,13 @@ function Core.OnLootAvailable()
                 local eng = engagedGUIDs[sourceGUID]
 
                 if not killedGUIDs[sourceGUID] and not isNonKillLoot then
-                    local recentBossTime = recentBossKills[npcID]
-                    local alreadyCountedAsBoss = recentBossTime and (GetTime() - recentBossTime < 60)
+                    local now = GetTime()
+                    local recentBoss = recentBossKills[npcID]
+                    local recentBossTime = type(recentBoss) == "table" and recentBoss.time or nil
+                    local alreadyCountedAsBoss = recentBossTime and (now - recentBossTime < BOSS_DEDUPE_WINDOW)
 
                     if alreadyCountedAsBoss then
-                        killedGUIDs[sourceGUID] = true
+                        killedGUIDs[sourceGUID] = recentBoss.location or true
                         local canonicalBossID = NS.ResolveCanonicalNpcID(npcID)
                         Core.FlushSpellsToEntry(MobCompendiumDB[canonicalBossID], sourceGUID, canonicalBossID)
                     else
@@ -442,7 +471,8 @@ function Core.OnLootAvailable()
                         local name = (eng and eng.name) or (meta and meta.name) or (existingEntry and existingEntry.name) or "Unknown (Looted)"
                         local rank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or "unknown"
                         local cType = (eng and eng.type) or (meta and meta.type)
-                        Core.RecordMobKill(npcID, name, rank, cType, sourceGUID)
+                        local originLocation = ResolveOriginLocation(sourceGUID, eng, now) or location
+                        Core.RecordMobKill(npcID, name, rank, cType, sourceGUID, originLocation)
                     end
                 end
 
@@ -456,8 +486,10 @@ function Core.OnLootAvailable()
                             local fallbackRank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or nil
                             local fallbackType = (eng and eng.type) or (meta and meta.type) or nil
                             local _, _, _, _, lootQuality = GetLootSlotInfo(i)
+                            local killRecord = killedGUIDs[sourceGUID]
+                            local dropLocation = (type(killRecord) == "table" and killRecord.encounterKey and killRecord) or location
 
-                            if Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbackRank, fallbackType) then
+                            if Core.RecordLootDrop(canonicalID, dropLocation, itemID, lootQuality, fallbackRank, fallbackType) then
                                 lootCache[sourceGUID][itemID] = true
                                 foundNewData = true
                             end

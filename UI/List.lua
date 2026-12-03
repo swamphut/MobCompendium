@@ -1042,7 +1042,13 @@ function NS.UI.List.Update()
                 btn.text:SetFontObject("GameFontHighlightSmall")
                 btn.text:SetText(item.name)
 
-                if item.id == selectedNpcID then
+                local isSelected = (item.id == selectedNpcID)
+                    and selectedContext ~= nil
+                    and item.groupParent == selectedContext.groupParent
+                    and item.groupZone == selectedContext.groupZone
+                    and item.isInstance == selectedContext.isInstance
+
+                if isSelected then
                     btn.text:SetTextColor(0.2, 1, 1, 1)
                     btn.highlight:SetColorTexture(0.2, 1, 1, 0.1)
                 elseif hasUnread then
