@@ -1453,3 +1453,35 @@ NS.RegisterSpecies("vargul", {
     },
 })
 -- === END: vargul ===
+
+-- === ENTRY: void_wolf ===
+-- generated: 960d3faacc81
+NS.RegisterSpecies("void_wolf", {
+    kind = "species",
+    title = "Void wolf",
+    subtitle = "Species",
+    source = "Void wolf",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "void wolf" },
+    facts = {},
+    summary = [=[
+        Void wolves are wolves that have been infused with the void. Most of them were corrupted by the alternate Shadowmoon clan, and many can be found in the Umbral Halls in Tanaan Jungle or Shaz'gul and the Anguish Fortress in alternate Shadowmoon Valley. Rumor has it that these beasts that were touched by the void exist in a space between this world and the next.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Lost Netherpup can be purchased from Tiffy Trapspring or Giada Goldleash at the garrison Pet Menagerie at a cost of 200 Pet Charm.
+                - Void-Link Frostwolf Collar can be looted from the Corrupted Chest in the Vision of Orgrimmar.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Gara is a void wolf tameable by hunters as part of the Spirit Beast pet family. The Lost Netherwolf is intended as a replacement for hunters who have tamed and then lost Gara.
+            ]=],
+        },
+    },
+})
+-- === END: void_wolf ===

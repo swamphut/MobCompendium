@@ -440,3 +440,37 @@ NS.RegisterSpecies("jormungar", {
     },
 })
 -- === END: jormungar ===
+
+-- === ENTRY: juggernaut_mechanical ===
+-- generated: f739034aa84c
+NS.RegisterSpecies("juggernaut_mechanical", {
+    kind = "species",
+    title = "Juggernaut (mechanical)",
+    subtitle = "Species",
+    source = "Juggernaut (mechanical)",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "juggernaut (mechanical)" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Juggernauts are scorpid-like war machines. Concepted by Garrosh Hellscream and made real by his engineers, these weapons of unbridled destruction were crafted in the image of the mighty Kor'kron war scorpion. The Iron Juggernaut acted as the centerpiece of Garrosh's siege weaponry, guarding the gates of Orgrimmar and crushing any who would rise up to challenge Garrosh's True Horde.
+
+        Not all juggernauts are built for war. In at least one case, a juggernaut was the result of engineers asking themselves if they could make a mining and logging machine cooler.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Juggernauts can be tamed as part of the mechanical pet family.
+
+                There are four available colors, each constructed with hunter-exclusive drops from the Siege of Orgrimmar. Once the parts have been assembled, the juggernaut can be activated and tamed.
+                - Blue Juggernaut
+                - Green Juggernaut
+                - Grey Juggernaut
+                - Teal Juggernaut
+            ]=],
+        },
+    },
+})
+-- === END: juggernaut_mechanical ===

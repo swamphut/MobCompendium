@@ -391,13 +391,13 @@ NS.RegisterSpecies("windsteed", {
 -- === END: windsteed ===
 
 -- === ENTRY: wolf ===
--- generated: 90c1d3c931f9
+-- generated: 299ad19dbccc
 NS.RegisterSpecies("wolf", {
     kind = "species",
     title = "Wolf",
     subtitle = "Species",
     source = "Wolf",
-    aliases = { "dire_wolf", "timber_wolf" },
+    aliases = { "dire_wolf", "timber_wolf", "cinder_wolf" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "wolf" },
     facts = {},

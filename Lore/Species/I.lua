@@ -1021,3 +1021,30 @@ NS.RegisterSpecies("iron_vrykul", {
     },
 })
 -- === END: iron_vrykul ===
+
+-- === ENTRY: infested ===
+-- generated: be8c4459841f
+NS.RegisterSpecies("infested", {
+    kind = "species",
+    title = "Infested",
+    subtitle = "Species",
+    source = "Infested",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "infested" },
+    facts = {
+        { "Faction", "Primals" },
+    },
+    summary = [=[
+        The infested are fleshy beings that have been infested by the botani and subsequently transformed into plant-like forms. The species most frequently infested by the botani are the orcs. The early stages of mutation allow the infested humanoid to retain their former appearance, but the specimen will have significant markings of the transformation. Later stages show a significant deformation of the living organism, turning it into a plant-like, muscular zombie obedient to its Primal masters.
+
+        The botani have long cultivated unique plantlife in their irrigated ponds or tree dwellings, but far more terrifying is their ability to cultivate flora within a living host. Unwary natives are captured and seeded in an agonizing process that alters their physical makeup and takes complete control over their bodies, turning them into mindless walking saplings. The entire process is poorly understood, but these grisly infested can be seen guarding botani enclaves or shambling ahead of the botani host as gruesome cannon fodder whose corpses eventually seed new terrain.
+
+        The infested appear to be mere husks animated by plant life. They are slow but very strong. Slaying even one is a strong demonstration of skill.
+
+        Due to the risk of having corpses be raised and infested by the botani, the Laughing Skull Orcs burn their dead.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: infested ===

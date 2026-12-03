@@ -2099,3 +2099,247 @@ NS.RegisterNamedMob(161834, {
     },
 })
 -- === END: 161834 ===
+
+-- === ENTRY: 86914 ===
+-- generated: 8652cd55cd2e
+NS.RegisterNamedMob(86914, {
+    name = "Warspear Cockroach",
+    subtitle = "Roach",
+    species = "roach",
+    source = "Warspear Cockroach",
+    facts = {
+        { "Race", "Roach" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Warspear Cockroaches are found in the Warspear Detention Cell of Warspear Outpost.]=],
+    sections = {
+    },
+})
+-- === END: 86914 ===
+
+-- === ENTRY: 86913 ===
+-- generated: 3677d77b9b00
+NS.RegisterNamedMob(86913, {
+    name = "Stormshield Rat",
+    subtitle = "Rat",
+    species = "rat",
+    source = "Stormshield Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Stormshield Rats are found in the Stormshield Prison of Stormshield Stronghold.]=],
+    sections = {
+    },
+})
+-- === END: 86913 ===
+
+-- === ENTRY: 80440 ===
+-- generated: 125a46a14f52
+NS.RegisterNamedMob(80440, {
+    name = "Ridge Condor",
+    subtitle = "Condor",
+    species = "condor",
+    source = "Ridge Condor",
+    facts = {
+        { "Race", "Condor" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Ridge Condors are condors located in Frostwall and in the Bones of Agurak and Iron Siegeworks in Frostfire Ridge.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 80440 ===
+
+-- === ENTRY: 80421 ===
+-- generated: b03252af63a1
+NS.RegisterNamedMob(80421, {
+    name = "Living Flame (Nagrand)",
+    subtitle = "Fire elemental",
+    species = "fire_elemental",
+    source = "Living Flame (Nagrand)",
+    facts = {
+        { "Race", "Fire elemental" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Living Flames are fire elemental critters found at the alternate Elemental Plateau in alternate Nagrand.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 80421 ===
+
+-- === ENTRY: 74200 ===
+-- generated: 0c88fe30ac6f
+NS.RegisterNamedMob(74200, {
+    name = "Carnivorous Squirrel",
+    subtitle = "Squirrel",
+    species = "squirrel",
+    source = "Carnivorous Squirrel",
+    facts = {
+        { "Race", "Squirrel" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Carnivorous Squirrels are squirrels found in Gloomshade Grove in alternate Shadowmoon Valley. They are guarding the Bubbling Cauldron, which contains the Void-Boiled Squirrel and 10-20x Garrison Resources.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 74200 ===
+
+-- === ENTRY: darktide_rat ===
+-- generated: f3c96a356e31
+NS.RegisterNamedMob("darktide_rat", {
+    name = "Darktide Rat",
+    subtitle = "Rat",
+    species = "rat",
+    source = "Darktide Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Darktide Rats are rats located in Darktide Roost in alternate Shadowmoon Valley.]=],
+    sections = {
+    },
+})
+-- === END: darktide_rat ===
+
+-- === ENTRY: 73683 ===
+-- generated: 32dd22e28423
+NS.RegisterNamedMob(73683, {
+    name = "Gloomshade Owl",
+    subtitle = "Kaliri",
+    species = "kaliri",
+    source = "Gloomshade Owl",
+    facts = {
+        { "Race", "Kaliri" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[The Gloomshade Owl is a kaliri found flying around at the Gloomshade Grove in Shadowmoon Valley.]=],
+    sections = {
+    },
+})
+-- === END: 73683 ===
+
+-- === ENTRY: 81517 ===
+-- generated: f4cb70c466c4
+NS.RegisterNamedMob(81517, {
+    name = "Maple Squirrel",
+    subtitle = "Squirrel",
+    species = "squirrel",
+    source = "Maple Squirrel",
+    facts = {
+        { "Race", "Squirrel" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Maple Squirrels are squirrels found at Socrethar's Rise in Shadowmoon Valley.]=],
+    sections = {
+    },
+})
+-- === END: 81517 ===
+
+-- === ENTRY: 88463 ===
+-- generated: 92ce1338943b
+NS.RegisterNamedMob(88463, {
+    name = "Mossbite Skitterer",
+    subtitle = "Ravager",
+    aliasIDs = { 85005 },
+    species = "ravager",
+    source = "Mossbite Skitterer",
+    facts = {
+        { "Race", "Ravager" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Mossbite Skitterers are ravagers located at Socrethar's Rise in alternate Shadowmoon Valley.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Camouflaged like moss, the skitterer will hide in trees and leap on their victims from above.]=],
+        },
+    },
+})
+-- === END: 88463 ===
+
+-- === ENTRY: 86665 ===
+-- generated: 448b73f03f05
+NS.RegisterNamedMob(86665, {
+    name = "Tiny Bluefin",
+    subtitle = "Grouper",
+    species = "grouper",
+    source = "Tiny Bluefin",
+    facts = {
+        { "Race", "Grouper" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Tiny Bluefins are groupers located in the Spires of Arak. A single one is found swimming with a Zephyr Surfer and a Coldscale Puffer near a Tortollan Tamer in the bay west of Atal'Dazar in Zuldazar.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 86665 ===
+
+-- === ENTRY: 93008 ===
+-- generated: 3afbb55cdf1f
+NS.RegisterNamedMob(93008, {
+    name = "Corpse Maggot",
+    subtitle = "Larva",
+    species = "larva",
+    source = "Corpse Maggot",
+    facts = {
+        { "Race", "Larva" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Corpse Maggots are larvae found in Tanaan Jungle and Maldraxxus.]=],
+    sections = {
+    },
+})
+-- === END: 93008 ===
+
+-- === ENTRY: 94317 ===
+-- generated: 74314b5a3d3e
+NS.RegisterNamedMob(94317, {
+    name = "Shipyard Rat",
+    subtitle = "Rat",
+    species = "rat",
+    source = "Shipyard Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Shipyard Rats can be found in Frostwall Shipyard and Lunarfall Shipyard.]=],
+    sections = {
+    },
+})
+-- === END: 94317 ===
+
+-- === ENTRY: 79793 ===
+-- generated: 913f7cd0ef21
+NS.RegisterNamedMob(79793, {
+    name = "Moonlight Squirrel",
+    subtitle = "Squirrel",
+    species = "squirrel",
+    source = "Moonlight Squirrel",
+    facts = {
+        { "Race", "Squirrel" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Moonlight Squirrels are squirrels located in Lunarfall in alternate Shadowmoon Valley. They disappear as soon as the Alliance garrison is built during Establish Your Garrison (Alliance).
+    ]=],
+    sections = {
+    },
+})
+-- === END: 79793 ===

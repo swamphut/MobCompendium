@@ -1503,3 +1503,167 @@ NS.RegisterSpecies("portal", {
     },
 })
 -- === END: portal ===
+
+-- === ENTRY: podling ===
+-- generated: e7d2d3b84f44
+NS.RegisterSpecies("podling", {
+    kind = "species",
+    title = "Podling",
+    subtitle = "Species",
+    source = "Podling",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "podling" },
+    facts = {
+        { "Leader", "Various kings" },
+        { "Faction", "Primals, Independent" },
+    },
+    summary = [=[
+        From seed to flower, a tiny terror is grown.
+
+        The podlings are a race of small, wide-eyed and extremely vicious plant-creatures native to alternate Draenor. They are members of the Primal faction.
+
+        Podlings can also be found in the Emerald Dream.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Spiteleaf",
+        },
+        {
+            name = "Shadowglen",
+        },
+        {
+            name = "Spinebloom",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                In the aftermath of Botaan's destruction, spores from the Sporemound's corpse settled in the wilds, giving sentience to existing forms of plants. The jungles stirred as new beings took shape and walked the land, among which were the small and simpleminded podlings and sporelings.
+
+                A number of alternate Draenor's indigenous species blur the line between plant and animal, and the so-called podlings are the most vicious and chaotic of their ilk. Small and seemingly harmless, they work together to capture their prey, attacking only when they have numerical superiority. Explorers who pay attention to the color of podlings' flowering buds can ascertain whether they favor poison, ensnaring, or physical attacks to incapacitate their victims. Once podlings have overwhelmed their quarry, they will drag the unlucky creature down into the weeds to fertilize a new generation. The clear lesson for adventurers: looks can be deceiving!
+
+                Podlings appear in a wide range of bright and eye-catching colors. Lively creatures with an aggressive demeanor, podlings often use simple spear-like weapons — crudely adorned with thorns and twigs — to attack enemies. Usually found in groups, these tiny warriors do not seem afraid of taking on prey several times larger than themselves. Podlings are capable of overwhelming and devouring humans and other larger humanoids. Podlings also lay traps for prey such as squirrels, rooting them in place until the podlings return.
+
+                Podlings are able to communicate with the other races, including those from Azeroth, but speak in slightly broken language. Some podlings such as Phlox have been known to speak exclusively in rhyme.
+
+                Some say the podlings of Gloomshade Grove bow to the mad king of the east, Mad "King" Sporeon.
+
+                The "Star Root Sniffer" podlings of Ashran's Gorian Falls seem to be drawn to the Star Root Tuber that grows there.
+
+                A group of podlings, driven mad by elemental energy, is found attacking the Gardens of Unity in Thaldraszus on the Dragon Isles of Azeroth.
+            ]=],
+        },
+        {
+            title = "Sporelings",
+            text = [=[
+                While fungi are not actually a type of plant (despite common misconception), the podlings of alternate Shadowmoon Valley can be seen dancing around an image of a sporeling, projected by Leaf-Reader Kurri, hinting at some sort of connection. Kurri exclaims, "Mushroom show future. Believe!" hinting that podlings may have become sporelings, likely due to being infected by the Zangar encroachment (seemingly despite their apparent allergy to spores). This seems to be supported by Blizzard's statement that the sporelings were not always mushroom creatures.
+            ]=],
+        },
+    },
+})
+-- === END: podling ===
+
+-- === ENTRY: pale_orc ===
+-- generated: da887e754d5e
+NS.RegisterSpecies("pale_orc", {
+    kind = "species",
+    title = "Pale orc",
+    subtitle = "Species",
+    source = "Pale orc",
+    aliases = { "pale" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "pale orc" },
+    facts = {
+        { "Leader", "Cho'gall (alternate), Greyseer" },
+        { "Faction", "Twilight's Hammer, Independent" },
+    },
+    summary = [=[
+        Pale orcs, also called the Pale, are deformed, sickly orcs afflicted with unnaturally pale skin and glowing eyes as a result of Void corruption. They were once found on the main universe's Draenor, where Cho'gall recruited them into the Horde to form the Old God-worshipping Twilight's Hammer clan. Many Pale orcs still plague the alternate Draenor.
+
+        The Pale are wretched creatures who hate the Light and despise all that is good and holy, hiding beneath the ground and plotting against the innocent and those who dwell on the surface. Dangerous and disturbing, the pale orcs are little more than husks of barely living flesh bent by dark magics. They are expert scavengers and are known to eat their victims alive. Many have a close kinship with spiders.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Origins",
+            text = [=[
+                When young orc shaman from around the world come of age, they make a pilgrimage to the Throne of Elements to seek the blessings of the elemental spirits. The entire journey is filled with risk, but the ceremony itself is the most dangerous time of an orc's life. They enter trances to attune their minds to the elements. Some orcs are found worthy; others are not. In the act of reaching beyond the veil of the physical world, some would-be shamans even find themselves communing with dark forces. These poor souls accidentally glimpse a realm beyond Draenor, the Void, and what they see drives them insane. The survivors are exiled from their clans and forced to live in the caverns below Nagrand in seclusion. White skulls are tattooed on their faces, marking them as "dead" to their people.
+
+                Over the generations, the number of exiled shaman increased. When the Genedar and draenei crashed on Draenor, the small society of underground orcs took notice. They expanded their tunnels beneath Oshu'gun, the crashed ship's remains, to investigate the newcomers. In time, they tapped into the Void energies from the fallen naaru K'ure within Oshu'gun that bled from its body and seeped into the ground. Through the study of this power, the outcasts began communing with the void lords, bombarding them with visions of the apocalypse and revealing the secrets of using shadow magic. The influx of Void energies gradually turned the exiles' skin a sickly white.
+            ]=],
+        },
+        {
+            title = "The Twilight's Hammer",
+            text = [=[
+                Two hundred years after the draenei crashed, the Old Horde was rising on Draenor. As they did so, the Pale thrived in catacombs beneath Nagrand. Their dark power rivaled even fel magic in potency, and rumors of the Pale and their otherworldly abilities eventually reached Gul'dan. Though he paid little heed to the stories, his master, the eredar lord Kil'jaeden, was intrigued. Because Kil'jaeden pressed Gul'dan to ensure victory over the draenei at any cost, that meant investigating the Pale to determine if their magic could strengthen the Horde. Gul'dan sent his apprentice Cho'gall to investigate the Pale, and if they proved as mighty as the rumors claimed, to bring them into the Horde.
+
+                Cho'gall stormed into the Underpale expecting a fight, but found none. The Pale did not resist his intrusion for they were eager to share their prophecy of doom: the Hour of Twilight, a time when the shadow would envelop the universe and snuff out all life in existence. Cho'gall had little interest in their prophecy but was very interested in their unfamiliar shadow magic. To win the Pale over, Cho'gall used their beliefs to his advantage and claimed that the Horde was a weapon by which they could bring about the Hour of Twilight. The Pale reveled in the opportunity to serve as agents of the apocalypse. They committed themselves to the Horde and formed a new clan: the Twilight's Hammer clan.
+
+                As he too learned to master shadow magic, Cho'gall would see the truth in the Pale's prophecy. It would take him many years, but he would eventually devote himself to their quest.
+            ]=],
+        },
+        {
+            title = "First War",
+            text = [=[
+                Eventually, the Horde traveled to another world called Azeroth and entered a war with the humans of Stormwind. As the war raged, the Twilight's Hammer became a problem for Warchief Blackhand. The Pale were prone to disobeying orders, and too many wandered off, never to be seen again. Blackhand considered making an example of them and wiping the entire clan out, but Cho'gall intervened; so far, he had only been the Twilight's Hammer's de facto leader, and he offered to become their official chieftain to keep them in line. Blackhand let him try, and was pleasantly surprised when Cho'gall was able to make the Pale into obedient, effective soldiers almost overnight.
+
+                Cho'gall's success was in his understanding of the Pale and their beliefs. They worshiped the powers of the Void, and the moment they had arrived on Azeroth they felt the Void call out louder and clearer than they ever had before. The Twilight's Hammer had been hearing the whispers of the Old Gods, ancient evils imprisoned deep within the earth that served the void lords. Discovering them had overwhelmed the Pale, driving them into a state of pure ecstasy. It was seen by the clan as a sign of destiny, that they had found the place where they belonged: the place where they would bring about the Hour of Twilight. As for Cho'gall, while he had believed the Void was a force, he had cared little at first for his clan's mad ravings about dark gods. But now, he had proof they existed. He agreed to help the Pale and brought them under control with a simple notion: the Hour of Twilight was not far off, and the Horde's success was the best way to bring it to fruition. Until then, they had to keep up appearances to Blackhand and obey their true masters in secret. The Pale agreed, and the Old Gods seemed pleased with the Horde's lust for war and destruction, so it was no great sacrifice to proceed with the conquest of the world.
+
+                As the weeks passed and Cho'gall attuned himself to the Old Gods, he branded the Twilight's Hammer's prophecies onto the skin of the Pale orcs. He then cut off their flesh to form pages, making a book that codified the teachings of the Void: the Twilight Canticle. The book would become a source of power and motivation for the followers of the Old Gods for decades.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            text = [=[
+                In the alternate universe, the pale orcs draw on the power of alternate K'ure and alternate Cho'gall says that they are the key to subjugating him. Cho'gall, referred to as "the master", has taught the Pale how to use the Void and through it enslave elementals. After siphoning K'ure's power, Cho'gall led the pale orcs to attack the ogre capital, Highmaul.
+            ]=],
+        },
+    },
+})
+-- === END: pale_orc ===
+
+-- === ENTRY: peafowl ===
+-- generated: 4fc646d38539
+NS.RegisterSpecies("peafowl", {
+    kind = "species",
+    title = "Peafowl",
+    subtitle = "Species",
+    source = "Peafowl",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "peafowl" },
+    facts = {},
+    summary = [=[
+        Peafowl are colorful birds found on both Azeroth and the alternate Draenor, notable for their fan-like tail feathers. Adult males are called peacocks, females are peahens, and young are peachicks. Azerothian peafowl are found on the Dragon Isles, mainly in Thaldraszus but also parts of the Waking Shores and the Azure Span, as well as on the Isle of Dorn in Khaz Algar. Draenic peachicks can mainly be found as critters in Talador, the Spires of Arak, and the Everbloom.
+
+        The feathers of Dragon Isles peacocks are valued for their colors and can be used by scribes to create pigments, and their soft down can be used as pillow stuffing. On Draenor, a single peacock feather is often laid upon a grave to ward off evil spirits. The bloodfeather type is completely fearless and will charge any threat with fanned-out feathers. The feathers of the golden dawnfeather type are said to glitter like gold in the rising sun.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Peafowl are tameable by hunters as part of the carrion bird pet family.]=],
+        },
+    },
+})
+-- === END: peafowl ===
+
+-- === ENTRY: psyfiend ===
+-- generated: bfc1cb746b7a
+NS.RegisterSpecies("psyfiend", {
+    kind = "species",
+    title = "Psyfiend",
+    subtitle = "Species",
+    source = "Psyfiend",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "psyfiend" },
+    facts = {},
+    summary = [=[Psyfiends are floating Void creatures that resemble a mix between a fleshbeast and a shade.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: psyfiend ===

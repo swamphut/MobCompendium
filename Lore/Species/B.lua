@@ -2184,3 +2184,166 @@ NS.RegisterSpecies("blood_elemental", {
     },
 })
 -- === END: blood_elemental ===
+
+-- === ENTRY: botani ===
+-- generated: a9ac1f24d1bf
+NS.RegisterSpecies("botani", {
+    kind = "species",
+    title = "Botani",
+    subtitle = "Species",
+    source = "Botani",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "botani" },
+    facts = {
+        { "Leader", "Voice of Iyu, Phylarch the Evergreen" },
+        { "Faction", "Primals" },
+    },
+    summary = [=[
+        The botani are a race of intelligent, bark-skinned humanoids native to Draenor. They are members of the group of creatures known as the Primals, who wage an eternal war against the stone giants known as the Breakers and seek to establish dominance over them and all other organic life. The botani fervently serve the enormous genesaur, which they worship as gods, and are notorious for their ability to infest humanoid races, turning them into shambling slaves.
+
+        The botani were seemingly hunted to extinction by the Old Horde in the main universe, but they are still present in the Draenor of an alternate timeline.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description and culture",
+            text = [=[
+                Slender, deliberate, and calculating, these enigmatic living trees single-mindedly tend to the wilds of Draenor. Wise in the ancient ways, they seek lost artifacts of bygone ages to empower the explosive growth of their territory, often at the expense of Draenor's other sentient denizens. The faint memories of the Evergrowth that lingered in the minds of the ancient botani had a profound impact on their culture. The bark-skinned beings reject the sense of self, believing that their individual souls are part of a collective spirit interlinking all plant life on Draenor.
+
+                The botani revere the enormous genesaur as gods, seeing them as echoes of the great Sporemounds, and only the highest-ranking botani (such as the Voice of Iyu) may speak on behalf of the lumbering creatures. Using birthing pools of potent nature energies, the botani are able to transfer the spirits of fallen genesaur into new bodies.
+
+                The botani use wasps and ravagers to pollinate their blooms. The pollen these insects carry has a number of powerful properties, and the Laughing Skull orcs who dwell in Gorgrond have long learned a few secrets of the botani that they can use to grow their own plants. With a dash of a few secret ingredients one can feed an army with the food grown from the pollen, if one knows the secret ways, and there is no such thing as a hungry Laughing Skull for this reason.
+            ]=],
+        },
+        {
+            title = "Infestation and warfare",
+            text = [=[
+                For tens of thousands of years the botani have clashed against the mightiest forces of the world. The botani have long cultured unique plantlife in their irrigated ponds or tree dwellings, but far more terrifying is their ability to cultivate flora within a living host. Unwary natives are captured and seeded in an agonizing process that alters their physical makeup and takes complete control over their bodies, turning them into mindless walking saplings. The entire process is poorly understood, but these grisly infested can be seen guarding botani enclaves or shambling ahead of the botani host as gruesome cannon fodder whose corpses eventually seed new terrain. Phylarch the Evergreen claims to be the inventor of this technique. Orcs and ogron are known victims of this process, but the botani have also been known to create mandragoras by infecting riverbeasts with some kind of strange flesh-eating plant.
+
+                Prisoners that aren't infested are instead fattened up with fruit, honey and mead before being turned into mulch. The Laughing Skull orcs always burn their dead to prevent them from being raised and infested.
+
+                In Tangleheart, the botani use a special sap to quickly grow ancients to full size. The botani known as Ontogen the Harvester works with the ancient saplings, imbuing them with anger and hatred toward creatures unlike them.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Early history",
+            -- Mentioned: Botaan, Sporemound, Draenor, Evergrowth, Grond, colossal
+            -- zones = { "" },
+            text = [=[
+                In the aftermath of Botaan's destruction, spores from the Sporemound's corpse settled in the wilds, giving sentience to existing forms of plants. The jungles stirred as new beings took shape and walked the land. The most intelligent and prolific of these were the botani, who spread through Draenor's wilderness. Faint memories of the Evergrowth lingered in their minds, but they did not know the full truth of the Sporemounds or their battles with Grond and the colossals. Even so, they worshipped their genesaur relatives as gods, seeing them as echoes of the great Sporemounds. The botani, genesaur and other plant-creatures were known collectively as the Primals, and their devotion to protecting the forestlands inevitably caused them to clash with the Breakers, the descendants of Grond. For many long ages, the two factions engaged in sporadic battles with one another, neither side ever managing to destroy the other.
+            ]=],
+        },
+        {
+            title = "The birth of Taala",
+            -- Mentioned: Dark Portal, treant, Gnarlgar, Talador, arakkoa, Apexis
+            -- zones = { "" },
+            text = [=[
+                2,000 years before the opening of the Dark Portal, a treant known as Gnarlgar wandered the forests of Talador, strengthening its fellow Primals and honing its own abilities to influence the minds of its kin. Gnarlgar found the botani to be the most promising of the world's Primals and knew that they could become a force of extraordinary might if cultivated properly. Gnarlgar became the botani's caretaker, refining their culture and teaching them the truth about the Sporemounds, as well as convincing them that they would one day restore the Evergrowth to its former glory. Though the botani existed throughout Draenor, those in Talador were the most numerous and advanced. They became the heart of their race's culture. Gnarlgar taught Talador's botani unique ways to harness nature magic, and they created pools of potent nature energies to transfer the spirits of fallen genesaur into new bodies.
+
+                While the botani battled the Breakers, Gnarlgar became aware of the arakkoan Apexis civilization, which it saw as an immense affront to nature and an even greater threat than the Breakers. After discovering a massive fossilized root — one of the last remaining pieces of Botaan — the treant rallied the botani and proclaimed that to revive the Evergrowth, they must first defeat the Apexis. The treant then told its followers that they would use the root to craft a new Sporemound, greater than any that had come before it, to cast the Apexis from their lofty spire. Gnarlgar planted the root deep within Talador and began a great ritual to nourish it. Thousands of botani willingly sacrificed themselves, and Gnarlgar infused their spirits into the root. Gradually, a Sporemound took shape and Gnarlgar named it Taala. Meanwhile, the Primals prepared for war, with the botani awakening new genesaur from their birthing pools while Gnarlgar created a group of living trees known as the Gnarled.
+
+                After Taala finally awakened, the botani marched on the Apexis spire along with the other Primals, but much like their kin, thousands of them were incinerated by the Breath of Rukhmar.
+            ]=],
+        },
+        {
+            title = "Rise of the Horde",
+            -- Mentioned: Orcish Horde, Kilrogg Deadeye, Bleeding Hollow clan, Farahlon, ogre, warlock
+            -- zones = { "" },
+            text = [=[
+                Thousands of years later, the Orcish Horde marched across Draenor. Kilrogg Deadeye led his Bleeding Hollow clan on a campaign into the lush, isolated island of Farahlon, the last bastion of the Primals. After crossing the ocean with the help of ogre shipwrights, orc warlocks leeched life from the Primals and used the stolen power to set the forests ablaze while Kilrogg and his army slaughtered every botani and genesaur they could find.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: alternate Draenor, Gorgrond, Iyu, Iron Horde, orc, draenei
+            -- zones = { "" },
+            text = [=[
+                On the alternate Draenor, the botani are found primarily in Gorgrond, mainly as servants of the genesaur Iyu. Since the Iron Horde and the Breakers began working together, the botani have become even more aggressive – orcs and draenei both have been disappearing of late into dense botani enclaves. The botani of the Blademoon Bloom in alternate Shadowmoon Valley, once revered by the draenei, began attacking wandering travelers and dragging their bodies back into the bloom to fertilize a growing genesaur. Luckily, the alternate Rangari were able to kill the genesaur with the aid of an adventurer before it managed to grow to maturity.
+
+                They claimed the abandoned ogre fortress at the Overlook Ruins as a new incubator.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Azeroth, Eitrigg, Durotar, Northern Barrens, Tyranny of the Light
+            -- zones = { "" },
+            text = [=[
+                After the alternate Mag'har of the alternate Draenor were transported to the main universe Azeroth, some botani were caught in Eitrigg's teleportation spell and could be seen running from Durotar toward the Northern Barrens.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Dalaran, Mage Slayer Phytethil, Isle of Dorn, Violet Warden, champions, The Mage Slayer
+            -- zones = { "" },
+            text = [=[
+                Following the destruction of Dalaran, the imprisoned Mage Slayer Phytethil escaped to the Isle of Dorn. At the command of the Violet Warden, champions killed the Mage Slayer. However, upon its death, a nascent spore flew off into the wind.
+            ]=],
+        },
+    },
+})
+-- === END: botani ===
+
+-- === ENTRY: bomb ===
+-- generated: 9a891b73446a
+NS.RegisterSpecies("bomb", {
+    kind = "species",
+    title = "Bomb",
+    subtitle = "Species",
+    source = "Bomb",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bomb" },
+    facts = {},
+    summary = [=[
+        A bomb is a type of explosive only Engineers can use or craft that produces a Ground Targeted Area of Effect. Like Grenades and Mortars, bombs typically have a secondary effect (stun, silence) as well as damage. They cannot be used while moving. When bombs are used, a green targetting symbol appears on the ground that can be moved around. The targeting symbol becomes a red 'no' symbol when moved out of range. After acquiring a valid target, click to throw the bomb. The table below summarizes the variety of bombs available to Engineers; skill required and effects. The secondary effect is noted as unreliable above a certain level (the level limit, below).
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Notable bombs",
+            text = [=[
+                - Amber Bomb
+                - Azerite Bombs
+                - Bomb (Silverpine Forest)
+                - Krackleboom Bomb
+                - Living Bomb (Battle of Dazar'alor)
+                - Moxie's Bombs
+                - Scourge Bomb
+                - The Bomb
+            ]=],
+        },
+        {
+            title = "Acid bomb",
+            text = [=[
+                An acid bomb is a glass sphere filled with caustic acid that splashes over a wide area upon impact. Notoriously fragile, the shock of launch sometimes causes the aced bomb to shatter and splash over the crew attempting to fire it.
+            ]=],
+        },
+        {
+            title = "Beehive bomb",
+            text = [=[
+                A beehive bomb is a cubic, wooden framework surrounding a thin shell of waxed clay filled with gunpowder and iron caltrops. A timed fuse lit just before the bomb is launched at its target ignites the beehive bomb, causing an explosion that hurls the sharp clatrop "bees" at targets in all directions.
+            ]=],
+        },
+        {
+            title = "Boomshell",
+            text = [=[
+                Tinkers oftenf fret when they discover much gunpowder is loaded into a boomshell. Boomshells are so large that they often have wheels and handles attached to their shells to allow them to be asily maneuvered into place. The detonation of the gunpowder on impact not only does massive damage to whatever it strikes, but deafens any creature within its splash.
+            ]=],
+        },
+        {
+            title = "Gas bomb",
+            text = [=[
+                A gas bomb is created by loading a clay container with powdered lime, rotten eggs, and a sickening brew of other ingredients that explode in a foul-smelling cloud upon impact. like acid bombs, the shell of gas bombs are known to shatter while being launched, sending siege weapon crews fleeing from their own weapon.
+            ]=],
+        },
+        {
+            title = "Sunstone",
+            text = [=[
+                Sunstones were created to cheaply incapacitate as many opponents as possible. The thick clay shell of a sunstone usually survives impact, only burst seconds later when its times fuse ignites a charge of gunpowder and a large amount of phosphorus that burns so brightly that all within its splash radius are blinded.
+            ]=],
+        },
+    },
+})
+-- === END: bomb ===

@@ -4,12 +4,13 @@
 local _, NS = ...
 
 -- === ENTRY: faerie_dragon ===
--- generated: 1f7d8a04e241
+-- generated: 21bdfdf6c42f
 NS.RegisterSpecies("faerie_dragon", {
     kind = "species",
     title = "Faerie dragon",
     subtitle = "Species",
     source = "Faerie dragon",
+    aliases = { "fey_dragon" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "faerie dragon" },
     facts = {
@@ -2075,13 +2076,13 @@ NS.RegisterSpecies("fungus", {
 -- === END: fungus ===
 
 -- === ENTRY: furies ===
--- generated: 4ed68e8bd351
+-- generated: 70e62ed82d8a
 NS.RegisterSpecies("furies", {
     kind = "species",
     title = "Furies",
     subtitle = "Species",
     source = "Furies",
-    aliases = { "elemental_fury" },
+    aliases = { "elemental_fury", "fire_fury", "earth_fury", "ice_fury", "water_fury", "air_fury" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "furies" },
     creatureTypes = { "Elemental" },
@@ -3916,3 +3917,78 @@ NS.RegisterSpecies("fish", {
     },
 })
 -- === END: fish ===
+
+-- === ENTRY: fel_wolf ===
+-- generated: 48aefcd78ab8
+NS.RegisterSpecies("fel_wolf", {
+    kind = "species",
+    title = "Fel wolf",
+    subtitle = "Species",
+    source = "Fel wolf",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fel wolf" },
+    facts = {},
+    summary = [=[
+        Fel wolves are wolves corrupted by fel magic. They were found on alternate Draenor, and on the Broken Isles during the third invasion of the Burning Legion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Fel wolves are normally not tamable by hunters. The only exception is the Felbound Wolves in Tanaan Jungle, which can be made tamable as part of the Wolf pet family by using a Vial of Fel Cleansing.
+            ]=],
+        },
+    },
+})
+-- === END: fel_wolf ===
+
+-- === ENTRY: firehawk ===
+-- generated: d48463a581fe
+NS.RegisterSpecies("firehawk", {
+    kind = "species",
+    title = "Firehawk",
+    subtitle = "Species",
+    source = "Firehawk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "firehawk" },
+    facts = {},
+    summary = [=[
+        Firehawks (or firebirds) are large fiery birds native to alternate Draenor. They are capable of summoning phoenixes. Similar-looking birds can also be found in the Dragon Isles in Azeroth; however, they are dread ravens imbued with fire magic by the djaradin and don't appear to have a connection to the firebirds of Draenor.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Firebirds are tameable by hunters as part of the Bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: firehawk ===
+
+-- === ENTRY: fel_spider ===
+-- generated: d329c0f9bc08
+NS.RegisterSpecies("fel_spider", {
+    kind = "species",
+    title = "Fel spider",
+    subtitle = "Species",
+    source = "Fel spider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fel spider" },
+    facts = {},
+    summary = [=[Fel spiders are spiders corrupted by fel magic found in Azeroth and Alternate Draenor.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The venom of the deathweb spiders living in Deathweb Hollow in Talador twists the very form of their victims. The alternate Shadow Council became privy to this information and dispatched its warlocks to their lair to infuse the spiders with fel energy so that their venom now turned creatures into demonic minions. The draenei Tressia became one of their victims, being transformed into a man'ari eredar before being struck down by her former comrade.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Fel spiders are tameable by hunters as part of the Spider pet family.]=],
+        },
+    },
+})
+-- === END: fel_spider ===

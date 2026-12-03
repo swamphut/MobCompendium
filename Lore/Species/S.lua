@@ -4772,3 +4772,157 @@ NS.RegisterSpecies("sandstorm_elemental", {
     },
 })
 -- === END: sandstorm_elemental ===
+
+-- === ENTRY: saberon ===
+-- generated: 4a368b7882c0
+NS.RegisterSpecies("saberon", {
+    kind = "species",
+    title = "Saberon",
+    subtitle = "Species",
+    source = "Saberon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "saberon" },
+    facts = {
+        { "Leader", "Tribal chieftains" },
+        { "Organization", "Tribes, Clans, and Prides" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        The vicious saberon are a cat-like humanoid race native to Draenor. They are almost universally hostile and territorial to all factions on the planet.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Blackfang",
+            leader = "The Blackfang",
+            location = "Tanaan Jungle",
+            zones = { "Tanaan Jungle" },
+        },
+        {
+            name = "Bloodmane",
+            leader = "Ralshiara",
+            location = "Spires of Arak",
+            zones = { "Spires of Arak" },
+        },
+        {
+            name = "Daggerjaw",
+            leader = "Vicegnaw",
+            location = "Talador",
+            zones = { "Talador" },
+        },
+        {
+            name = "Panthran",
+            leader = "Panthora",
+            location = "Ashran",
+            zones = { "Ashran" },
+            requireName = true,
+        },
+        {
+            name = "Sabermaw",
+            leader = "Soulfang",
+            location = "alternate Nagrand",
+            zones = { "alternate Nagrand" },
+            requireName = true,
+        },
+        {
+            name = "Sharpclaw",
+            leader = "Unknown",
+            location = "Ashran",
+            zones = { "Ashran" },
+            requireName = true,
+        },
+        {
+            name = "Snarlpaw",
+            leader = "Boneseer Cold-Eye",
+            location = "alternate Nagrand",
+            zones = { "alternate Nagrand" },
+            requireName = true,
+        },
+        {
+            name = "Steamscar",
+            leader = "Ashripper",
+            location = "Gorgrond",
+            zones = { "Gorgrond" },
+            requireName = true,
+        },
+        {
+            name = "Tailthrasher",
+            leader = "Skull Thrash",
+            location = "Gorgrond",
+            zones = { "Gorgrond" },
+            requireName = true,
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance and culture",
+            text = [=[
+                Their ranks include hunters and warriors, as well as witchdoctors and "shadowshapers", both wielders of magic. The saberon have highly developed rituals and customs. At least among the Bloodmane, those that are too weak are apparently forced out of their tribe and left to die.
+
+                Melee types usually wear minimal clothing, often a simple loincloth, and may fight barehanded or with dual-wielded knife-like weapons. In contrast, the magical types are lavishly decorated with complex garments, ornamentation, and feathers, and wield large and lengthy jawbones as weapons. These saberon are adorned with necklaces, belts, shoulders, bracers, and headdresses, and wear wrap-like garments covering their lower bodies.
+
+                The difference between the appearance of the two groups is likely due to the higher position or rank of the magic-wielding types within saberon culture but may also relate to religious or ritual purposes.
+
+                They cook and eat other humanoids such as orcs.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Beasts of the Savage Lands",
+            -- Mentioned: Draenor, jungles of Tanaan, Nagrand, WoW Blog/Beasts of the Savage Lands#Nagrand
+            -- zones = { "" },
+            text = [=[
+                Few creatures embody the savagery of Draenor as much as the saberon, vaguely feline beasts who have adapted to nearly all of this world's diverse environments. From the icy caverns of Frostfire to the steamy jungles of Tanaan to the maze-like rocky outcroppings of Nagrand, there's not a niche that the ferocious saberon haven't conquered. Saberon outwardly appear more advanced than beasts; they have a social structure and can shape simple tools into weapons. Adventurers should be especially wary of saberon hunting parties, whose coordinated attacks, sharp rending claws, and ability to shadowstep behind prey make them deadly indeed.
+            ]=],
+        },
+        {
+            title = "Terokk and the Pridelord",
+            -- Mentioned: Dark Portal, Spires of Arak, Outcasts, Karash, Rukhmar, Terokk
+            -- zones = { "" },
+            text = [=[
+                600 years before the opening of the Dark Portal, the saberon tribes of the Spires of Arak delighted in preying upon the flightless Outcasts of arakkoan society. However, the Bloodmane tribe and its mighty young leader, Karash, grew bored with hunting the birdmen that were confined to the ground and instead made it a sport to bring down the arakkoa who could still fly. Karash trained his followers in the use of nets, ropes, and harpoons and commanded his hunters to bring him ten thousand arakkoa feathers. The Bloodmane initially targeted scouts to hone their abilities without alerting the other arakkoa, but once he was confident in his tribe's abilities, Karash declared war upon the high arakkoa. Bloodmane fighters began ambushing and slaughtering large groups of the winged creatures and laid siege to the spires themselves.
+
+                The arakkoa were thrown into disarray, for they had believed themselves to be immune to threats from "lower" creatures, and the Anhari priests struggled to find an explanation for why their beloved goddess Rukhmar had seemingly forsaken them. Terokk, Talon King of the high arakkoa, decided to take drastic action, launching raids on Bloodmane encampments by himself. He single-handedly turned the tide of the war, inspiring other arakkoa fighters to follow him against suicidal odds. After months of whittling away the Bloodmane, Terokk cornered Pridelord Karash and effortlessly slew him, ending the source of the saberon's tactical brilliance and winning the war. Satisfied that his message was clear, the Talon King left the Bloodmane to pick up the pieces of their broken tribe.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: Draenor, Vul'gor, Highmaul clan, Snarlpaw tribe, Snarlpaw Ledge, Murgok
+            -- zones = { "" },
+            text = [=[
+                The saberon are encountered in nearly every zone of Draenor and are almost all universally hostile. Unlike many of the other races of Draenor, the saberon are unaffiliated with anyone but themselves; warring on just about every faction that can be found. They are not unintelligent, as some can be found as mercenaries and are capable of speech, such as Vul'gor; who serves the Highmaul clan. Long ago, the Snarlpaw tribe wiped out an orcish village at the site of their home in Snarlpaw Ledge. The ghostly orc, Murgok, requests heroes avenge his people. The Steamscar tribe are known thieves. They stole the bloom of the genesaur, Dionor the Carnivorous, after he was felled slaying several magnaron. His bloom is retrieved by a hero and returned to the ancient, Birchus, who later visits this hero's garrison as a merchant.
+
+                The saberon, Leorajh, was exiled from his people, the Bloodmane tribe, for being too weak; ultimately joining with the garrison of the hero that rescued him. The saberon hunter known as Goldmane the Skinner, while non-communicative, was also capable of understanding diplomacy as they too joined the garrison of the hero that rescued them. Prowler Sasha joined forces with the orc Kasah'drakor to rebel against their masters in the Stonemaul clan. He is non-verbal, but rewards the players for giving him ogre teeth for his trophies. Afterwards, he can be found at the hero's outpost, for Horde or Alliance, if they chose the sparring arena for Beastwatch or Highpass. He can be summoned through the arena's ability alongside the other gladiators from it, aiding the hero in combat across Gorgrond.
+
+                The Blackfang tribe of saberon were the target of the Saberstalkers. According to Z'tenga the Walker, they are the strongest tribe he has seen on Draenor. These saberon inhabited the massive area of Fang'rila, and were willing to accept challenges to the death at their arena.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Azeroth, Eitrigg, Durotar, Northern Barrens, Tyranny of the Light
+            -- zones = { "" },
+            text = [=[
+                After the alternate Mag'har of the alternate Draenor were transported to the world of Azeroth, some of the saberon were caught in Eitrigg's teleportation spell and ran off from Durotar towards the Northern Barrens.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: Ruthless Brigand, Ember Court
+            -- zones = { "" },
+            text = [=[Ruthless Brigands can crash the Ember Court parties and must be defeated.]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: domanaar, Voidscar Arena
+            -- zones = { "" },
+            text = [=[
+                Saberon are among some of the races captured by the domanaar to fight for their amusement in Voidscar Arena.
+            ]=],
+        },
+    },
+})
+-- === END: saberon ===

@@ -415,12 +415,13 @@ NS.RegisterSpecies("annihilan", {
 -- === END: annihilan ===
 
 -- === ENTRY: arakkoa ===
--- generated: ec0c2a2d4ff8
+-- generated: 5636efa420cd
 NS.RegisterSpecies("arakkoa", {
     kind = "species",
     title = "Arakkoa",
     subtitle = "Species",
     source = "Arakkoa",
+    aliases = { "high_arakkoa" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "arakkoa" },
     facts = {
@@ -1914,3 +1915,164 @@ NS.RegisterSpecies("ankoan", {
     },
 })
 -- === END: ankoan ===
+
+-- === ENTRY: axebeak ===
+-- generated: 2c897fe9d58a
+NS.RegisterSpecies("axebeak", {
+    kind = "species",
+    title = "Axebeak",
+    subtitle = "Species",
+    source = "Axebeak",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "axebeak" },
+    facts = {},
+    summary = [=[
+        Axebeaks (previously known as toucans) are birds native to alternate Draenor and Azeroth. They can mainly be found in Tanaan Jungle, the jungle areas of Gorgrond, some parts of the Waking Shores, and Zuldazar. They appear to be omnivorous, as Bloodthirsty Axebeaks can be seen eating off of the corpses of dead Bleeding Hollow Savages in Tanaan, and some appear to eat fruit from a basket in the Ruby Life Pools.
+
+        The edges of their beaks are particularly sharp. The colorful plumage from the junglebeaks is highly sought after by collectors. It is rumored that wearing these feathers will bring you good luck. The ancient tribes of Draenor were known to harvest the bloodbeaks' sharp beaks for crude tools and weapons.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Axebeaks are tameable by hunters as part of the Bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: axebeak ===
+
+-- === ENTRY: apexis_guardian ===
+-- generated: ea136ed580ad
+NS.RegisterSpecies("apexis_guardian", {
+    kind = "species",
+    title = "Apexis guardian",
+    subtitle = "Species",
+    source = "Apexis guardian",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "apexis guardian" },
+    facts = {
+        { "Faction", "Apexis, Adherents of Rukhmar, Order of the Awakened, alternate Sethekk, Burning Legion" },
+    },
+    summary = [=[
+        Apexis guardians are mechanical constructs created by the arakkoa, powered by solar energy. They are mainly found in Skyreach and Apexis ruins in Spires of Arak, although a number of fel-corrupted golems are also found in Tanaan and alternate Hellfire Citadel.
+
+        They are based on excavated Apexis constructs. The Apexis arakkoa had always been arrogant, and they had become even more so after their victory against the Primals. They deemed those who walked the surface to be unclean and used their constructs to mine and gather other resources from the ground. 1,200 years later, the golems were reactivated from within the Apexis Excavation near Skyreach. The Ancient Nest Guardians were originally built as automated caretakers for young Arakkoa, but with the conflict escalating between the Adherents of Rukhmar and the Outcasts, many have been repurposed as instruments of war. At least Araknath was inspired by the draenei Vigilants.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Inactive Sentry",
+        },
+        {
+            name = "Corrupted Sentry",
+        },
+        {
+            name = "Fel-Charged Obfuscator",
+        },
+        {
+            name = "Shadowfel Warden",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Outland equivalent",
+            text = [=[
+                The Apexis Guardians of Outland bear the same name as these guardians. Clearly, both are connected to the Apexis civilization, and most likely its crystals. It's possible these constructs are intended to represent the same creatures portrayed as giants in the earlier expansion. Or, the destruction of Draenor could have transformed or reconstituted these guardians into the later form found in Outland. Finally, they may simply be unrelated, with both coincidentally performing a guardian role in proximity to Apexis artifacts.
+            ]=],
+        },
+    },
+})
+-- === END: apexis_guardian ===
+
+-- === ENTRY: avatar ===
+-- generated: 95d0440803e0
+NS.RegisterSpecies("avatar", {
+    kind = "species",
+    title = "Avatar",
+    subtitle = "Species",
+    source = "Avatar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "avatar" },
+    facts = {},
+    summary = [=[
+        The term avatar refers to many different things in both game mechanics and Warcraft lore. In this latter, it especially refers to a physical, less powerful incarnation of a very powerful deity or deity-like being. Examples of such avatars are those of Sargeras (in the battle against Aegwynn) and Aggramar (as seen by players in World of Warcraft: Legion).
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Avatar spells and abilities",
+            text = [=[
+                - The warrior ability Avatar (warrior ability), a tier 9 class talent.
+
+                - In Warcraft III, Avatar was the name of an ability for the Mountain King hero that temporarily turned him to stone.
+                Activate Avatar to temporarily give the Mountain King 5 bonus armor, 500 bonus hit points, 20 bonus damage and spell immunity.
+
+                By focusing the energies of the dwarves’ “newly discovered enchanted heritage”, the mountain kings can grow in size and strength – and take on the physical characteristics of carved stone. In this form, they are impervious to magical attacks and have greatly increased durability.
+
+                - In World of Warcraft, Vanndar Stormpike and Magni Bronzebeard have this ability, but it is less powerful.
+
+                Increases the Physical damage dealt by the caster by 50% and enhances their armor by 50% for 15 sec.
+
+                - In Heroes of the Storm, Avatar is Muradin's Heroic Ability that gives him bonus Health upon activation for a short duration. In the past, the ability also used to make Muradin's Basic Attacks mini-stun the target.
+
+                - In the Warcraft RPG, Avatar is a spell used by powerful sorcerers, wizards, mages, and priests of any race, as well as a dwarven mountain king ability.
+
+                Upon casting this spell, a mage or priest becomes a fighting avatar of his ideals. The caster screams a war cry as he grows in size and strength. His flesh hardens. His skin, clothing and all his possessions become a dimly luminous silver-gray. His mindset changes so that he relishes combat. He loses his spellcasting ability, including his ability to use spell activation or spell completion magic items, just as if the spells were no longer on his class list. He gains enhancement bonuses to Strength, Stamina, and Agility. His armor increases, and so does his spell resistance. He becomes proficient with all simple and martial weapons. He doubles in height and increase in weight.
+
+                To summarize, a mage gains combat ability and loses spellcasting ability, and a priest becomes a mean, grey-sheened fighting machine. A mountain king is able to use avatar as a "spell-like ability".
+                Note: The mountain king's avatar ability is separate from the mountain king's stoneflesh ability. The latter ability is learned later.
+            ]=],
+        },
+        {
+            title = "Other avatars",
+            text = [=[
+                - Akil'zon
+                - Avatar of Aggramar
+                - Avatar of Aggramar
+                - Avatar of Aviana
+                - Avatar of Bethekk
+                - Avatar of Freya
+                - Avatar of Golganneth
+                - Avatar of Hakkar
+                - Avatar of Jade
+                - Avatar of Sargeras
+                  - Fallen Avatar
+                - Avatar of Sathal
+                - Avatar of Sethraliss
+                - Avatar of Socrethar
+                - Avatar of Soggoth
+                - Avatar of Terokk
+                - Avatar of the Martyred
+                - Avatars of Vengeance
+                  - Avatars of Vengeance
+                - Deathtalon
+                - Halazzi
+                - Ice Avatars
+                - Jan'alai
+                - Nalorakk
+                - Vengeance
+                - Woodfist
+                - The Prophet of the Flame takes on the forms of several avatars:
+                  - Avatar of Baleroc
+                  - Avatar of Ragnaros
+                  - Avatar of Rhyolith
+                  - Avatar of Shannox
+                  - Avatar of Staghelm
+
+                - Avatar of the Ancients
+                - Bone crushers - "the living avatars of Nath"
+                - Dwarven avatar - prestige class from Alliance & Horde Compendium.
+                - Pandaren transcendent - spiritual avatars of the pandaren race.
+            ]=],
+        },
+        {
+            title = "Other definitions",
+            text = [=[
+                In the context of a MMORPG, avatar has come to mean an iconic representation of a user, especially with chat or forum interfaces. In World of Warcraft, it is the visual representation of your character.
+            ]=],
+        },
+    },
+})
+-- === END: avatar ===

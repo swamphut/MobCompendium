@@ -3214,3 +3214,83 @@ NS.RegisterSpecies("deathcharger", {
     },
 })
 -- === END: deathcharger ===
+
+-- === ENTRY: dread_raven ===
+-- generated: ad487db37bd3
+NS.RegisterSpecies("dread_raven", {
+    kind = "species",
+    title = "Dread raven",
+    subtitle = "Species",
+    source = "Dread raven",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dread raven" },
+    facts = {},
+    summary = [=[
+        Dread ravens are a species of giant raven-like birds found in Draenor and Azeroth. The ones in Draenor are the children of the "Raven God", Anzu, and have close ties to the arakkoa.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "On Draenor",
+            text = [=[
+                The dread ravens are the children of the Raven God Anzu, as the kaliri are to Rukhmar and the wind serpents were to Sethe. Long ago, after a battle with Sethe, Anzu was cursed never to fly again. He disappeared into the shadows, later to become the patron god of many flightless arakkoa outcasts. His children, the dangerous and shadowy dread ravens, still populate the Spires of Arak to this day. Fiercely strong and surprisingly intelligent, dread ravens are dangerous when their territory is breached, particularly if their hatchlings are jeopardized. They are a grave threat on land and even more terrifying when they strike from above. Adventurers should be wary of their powerful headbutt or deafening screech. Stronger dread ravens use their wings as weapons, buffeting explorers with winds that threaten to blow them off the spires' high cliffs. Ka'alu is the current leader of the dread ravens; Anzu left her to watch over them when he retreated into a world of darkness.
+
+                The dread ravens seem to have mostly gone extinct when Draenor became Outland, likely because they were native to the Spires of Arak, which were destroyed. Yikkan Izu, who was transported to Azeroth to serve as a Brawler's Guild gladiator, is one of the few remaining specimens.
+
+                Bathed in the blood of demons, corrupted dread ravens are significantly more aggressive and will often kill one another if kept in confinement.
+            ]=],
+        },
+        {
+            title = "On Azeroth",
+            text = [=[
+                On Azeroth, dread ravens have been seen on the Dragon Isles as well as various islands in the Great Sea. The dread ravens found in the Dragon Isles are sometimes captured by the djaradin and imbued with fire magic to be used as mounts and pets. Huginn and Muninn, Odyn's raven pets also appear to be dread ravens.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Dread ravens are tamable by hunters as part of the bird of prey pet family. The flightless, corrupted model is unique to only one tamable NPC: Blaithe, as Anzu cannot be tamed.
+            ]=],
+        },
+    },
+})
+-- === END: dread_raven ===
+
+-- === ENTRY: demonhunter ===
+-- generated: 4168d870140d
+NS.RegisterSpecies("demonhunter", {
+    kind = "species",
+    title = "Demonhunter",
+    subtitle = "Species",
+    source = "Demonhunter",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "demonhunter" },
+    creatureTypes = { "Demon" },
+    facts = {},
+    summary = [=[
+        The demonhunter model is used by several NPCs in World of Warcraft. The name "demonhunter" is taken from the game files as no other name is known, though the model was crafted to represent the Demon Hunter's metamorphosis ability from Warcraft III. This can be most clearly seen on the model itself; as the face is that of a night elf with a blindfold.
+
+        This model was ultimately used in for this exact purpose by several named Illidari demon hunters; though prior to this it was most famously also used as the model for The Cleaner and Atiesh.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "NPCs using the model",
+            text = [=[
+                - Atiesh
+                - Shadow of Leotheras
+                - The Cleaner
+                - Xalus Nihilus
+
+                After transformation
+                - Alandien
+                - Leotheras the Blind
+                - Netharel
+                - Theras
+                - Telarius Voidstrider
+                - Unholy Archon (originally Onslaught Raven Archons)
+            ]=],
+        },
+    },
+})
+-- === END: demonhunter ===

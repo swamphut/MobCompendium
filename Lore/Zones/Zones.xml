@@ -1,6 +1,25 @@
 <Ui xmlns="http://www.blizzard.com/wow/ui/">
     <!-- Auto-maintained by tools/fetch-zone.mjs and tools/fetch-wiki.mjs -->
     <Script file="Critters.lua"/>
+    <Script file="Draenor\Ashran.lua"/>
+    <Script file="Draenor\Auchindoun.lua"/>
+    <Script file="Draenor\BlackrockFoundry.lua"/>
+    <Script file="Draenor\BloodmaulSlagMines.lua"/>
+    <Script file="Draenor\Everbloom.lua"/>
+    <Script file="Draenor\FrostfireRidge.lua"/>
+    <Script file="Draenor\Gorgrond.lua"/>
+    <Script file="Draenor\GrimrailDepot.lua"/>
+    <Script file="Draenor\HellfireCitadel.lua"/>
+    <Script file="Draenor\Highmaul.lua"/>
+    <Script file="Draenor\IronDocks.lua"/>
+    <Script file="Draenor\NagrandAlternateUniverse.lua"/>
+    <Script file="Draenor\ShadowmoonBurialGrounds.lua"/>
+    <Script file="Draenor\ShadowmoonValleyAlternateUniverse.lua"/>
+    <Script file="Draenor\Skyreach.lua"/>
+    <Script file="Draenor\SpiresOfArak.lua"/>
+    <Script file="Draenor\Stormshield.lua"/>
+    <Script file="Draenor\Talador.lua"/>
+    <Script file="Draenor\TanaanJungle.lua"/>
     <Script file="EasternKingdoms\AbyssalDepths.lua"/>
     <Script file="EasternKingdoms\AlteracValley.lua"/>
     <Script file="EasternKingdoms\ArathiHighlands.lua"/>

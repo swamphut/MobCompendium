@@ -1717,3 +1717,24 @@ NS.RegisterSpecies("ogron", {
     },
 })
 -- === END: ogron ===
+
+-- === ENTRY: overfiend ===
+-- generated: 4effc2905b90
+NS.RegisterSpecies("overfiend", {
+    kind = "species",
+    title = "Overfiend",
+    subtitle = "Species",
+    source = "Overfiend",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "overfiend" },
+    facts = {
+        { "Faction", "Burning Legion" },
+    },
+    summary = [=[
+        Overfiends are demons in service of the Burning Legion. The majority of them are infused with fel, but some are also made with shadowflames. They made their first appearance in alternate Draenor, and were present among the demonic forces unleashed on Azeroth during the third invasion of the Burning Legion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: overfiend ===

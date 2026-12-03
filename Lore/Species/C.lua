@@ -2305,3 +2305,34 @@ NS.RegisterSpecies("category_plants", {
     },
 })
 -- === END: category_plants ===
+
+-- === ENTRY: carrion_worm ===
+-- generated: e364883b5016
+NS.RegisterSpecies("carrion_worm", {
+    kind = "species",
+    title = "Carrion worm",
+    subtitle = "Species",
+    source = "Carrion worm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "carrion worm" },
+    facts = {},
+    summary = [=[
+        Carrion worms are a type of enormous worms found under alternate Shadowmoon Valley, where they apparently feed on the dead in the wake of the alternate Shadowmoon clan's dark rituals.
+
+        One has also been found under Ashran.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Carrion Worm",
+        },
+        {
+            name = "Carrion Worm",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: carrion_worm ===

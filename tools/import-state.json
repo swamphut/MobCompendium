@@ -1820,8 +1820,169 @@
       "mobsAdded": 11,
       "mobsExisting": 0,
       "speciesAdded": 0
+    },
+    "Ashran mobs": {
+      "completedAt": "2026-12-03T07:05:48.658Z",
+      "targetFile": "Ashran.lua",
+      "mobsAdded": 78,
+      "mobsExisting": 0,
+      "speciesAdded": 7
+    },
+    "Frostfire Ridge mobs": {
+      "completedAt": "2026-12-03T07:06:03.251Z",
+      "targetFile": "FrostfireRidge.lua",
+      "mobsAdded": 352,
+      "mobsExisting": 3,
+      "speciesAdded": 3
+    },
+    "Gorgrond mobs": {
+      "completedAt": "2026-12-03T07:06:16.423Z",
+      "targetFile": "Gorgrond.lua",
+      "mobsAdded": 325,
+      "mobsExisting": 15,
+      "speciesAdded": 4
+    },
+    "Nagrand (alternate universe) mobs": {
+      "completedAt": "2026-12-03T07:06:29.565Z",
+      "targetFile": "NagrandAlternateUniverse.lua",
+      "mobsAdded": 313,
+      "mobsExisting": 14,
+      "speciesAdded": 1
+    },
+    "Shadowmoon Valley (alternate universe) mobs": {
+      "completedAt": "2026-12-03T07:06:42.011Z",
+      "targetFile": "ShadowmoonValleyAlternateUniverse.lua",
+      "mobsAdded": 298,
+      "mobsExisting": 17,
+      "speciesAdded": 2
+    },
+    "Spires of Arak mobs": {
+      "completedAt": "2026-12-03T07:06:54.051Z",
+      "targetFile": "SpiresOfArak.lua",
+      "mobsAdded": 277,
+      "mobsExisting": 19,
+      "speciesAdded": 4
+    },
+    "Stormshield mobs": {
+      "completedAt": "2026-12-03T07:06:54.985Z",
+      "targetFile": "Stormshield.lua",
+      "mobsAdded": 1,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Talador mobs": {
+      "completedAt": "2026-12-03T07:07:07.397Z",
+      "targetFile": "Talador.lua",
+      "mobsAdded": 296,
+      "mobsExisting": 21,
+      "speciesAdded": 2
+    },
+    "Tanaan Jungle mobs": {
+      "completedAt": "2026-12-03T07:07:18.888Z",
+      "targetFile": "TanaanJungle.lua",
+      "mobsAdded": 273,
+      "mobsExisting": 15,
+      "speciesAdded": 3
+    },
+    "Warspear mobs": {
+      "completedAt": "2026-12-03T07:07:19.748Z",
+      "targetFile": "Warspear.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Assault on the Dark Portal mobs": {
+      "completedAt": "2026-12-03T07:07:21.506Z",
+      "targetFile": "TanaanJungle.lua",
+      "mobsAdded": 28,
+      "mobsExisting": 6,
+      "speciesAdded": 0
+    },
+    "Frostwall mobs": {
+      "completedAt": "2026-12-03T07:07:26.196Z",
+      "targetFile": "FrostfireRidge.lua",
+      "mobsAdded": 69,
+      "mobsExisting": 50,
+      "speciesAdded": 0
+    },
+    "Lunarfall mobs": {
+      "completedAt": "2026-12-03T07:07:30.558Z",
+      "targetFile": "ShadowmoonValleyAlternateUniverse.lua",
+      "mobsAdded": 9,
+      "mobsExisting": 98,
+      "speciesAdded": 0
+    },
+    "Auchindoun mobs": {
+      "completedAt": "2026-12-03T07:07:32.471Z",
+      "targetFile": "Auchindoun.lua",
+      "mobsAdded": 35,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Blackrock Foundry mobs": {
+      "completedAt": "2026-12-03T07:07:36.521Z",
+      "targetFile": "BlackrockFoundry.lua",
+      "mobsAdded": 78,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Bloodmaul Slag Mines mobs": {
+      "completedAt": "2026-12-03T07:07:38.124Z",
+      "targetFile": "BloodmaulSlagMines.lua",
+      "mobsAdded": 27,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Everbloom mobs": {
+      "completedAt": "2026-12-03T07:07:39.822Z",
+      "targetFile": "Everbloom.lua",
+      "mobsAdded": 30,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Grimrail Depot mobs": {
+      "completedAt": "2026-12-03T07:07:41.494Z",
+      "targetFile": "GrimrailDepot.lua",
+      "mobsAdded": 21,
+      "mobsExisting": 4,
+      "speciesAdded": 0
+    },
+    "Hellfire Citadel mobs": {
+      "completedAt": "2026-12-03T07:07:47.646Z",
+      "targetFile": "HellfireCitadel.lua",
+      "mobsAdded": 136,
+      "mobsExisting": 4,
+      "speciesAdded": 0
+    },
+    "Highmaul mobs": {
+      "completedAt": "2026-12-03T07:07:50.963Z",
+      "targetFile": "Highmaul.lua",
+      "mobsAdded": 75,
+      "mobsExisting": 4,
+      "speciesAdded": 0
+    },
+    "Iron Docks mobs": {
+      "completedAt": "2026-12-03T07:07:52.590Z",
+      "targetFile": "IronDocks.lua",
+      "mobsAdded": 27,
+      "mobsExisting": 6,
+      "speciesAdded": 0
+    },
+    "Shadowmoon Burial Grounds mobs": {
+      "completedAt": "2026-12-03T07:07:53.632Z",
+      "targetFile": "ShadowmoonBurialGrounds.lua",
+      "mobsAdded": 20,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Skyreach mobs": {
+      "completedAt": "2026-12-03T07:07:55.325Z",
+      "targetFile": "Skyreach.lua",
+      "mobsAdded": 32,
+      "mobsExisting": 2,
+      "speciesAdded": 0
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-03T06:59:37.789Z"
+  "updatedAt": "2026-12-03T07:07:55.325Z"
 }

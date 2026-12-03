@@ -29,12 +29,13 @@ NS.RegisterSpecies("rabbit", {
 -- === END: rabbit ===
 
 -- === ENTRY: raptor ===
--- generated: 1027bbcffb70
+-- generated: fe25b97375ea
 NS.RegisterSpecies("raptor", {
     kind = "species",
     title = "Raptor",
     subtitle = "Species",
     source = "Raptor",
+    aliases = { "raptors" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "raptor" },
     facts = {},
@@ -131,12 +132,13 @@ NS.RegisterSpecies("rat", {
 -- === END: rat ===
 
 -- === ENTRY: ravager ===
--- generated: 966942b5f596
+-- generated: f64f01d443ee
 NS.RegisterSpecies("ravager", {
     kind = "species",
     title = "Ravager",
     subtitle = "Species",
     source = "Ravager",
+    aliases = { "ravager_wasp", "dragonfly", "ravager_larva" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "ravager" },
     facts = {},
@@ -984,3 +986,72 @@ NS.RegisterSpecies("roc", {
     },
 })
 -- === END: roc ===
+
+-- === ENTRY: rockworm ===
+-- generated: 186f9f21cd2f
+NS.RegisterSpecies("rockworm", {
+    kind = "species",
+    title = "Rockworm",
+    subtitle = "Species",
+    source = "Rockworm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "rockworm" },
+    facts = {},
+    summary = [=[
+        The rockworms, occasionally called centipedes or sand worms, are a type of segmented worm found on alternate Draenor. They are cunning predators, striking at prey from below the sands. Many beasts of alternate Nagrand have grown wary of the rumbling of the earth.
+
+        They also appear on the Broken Isles on Azeroth.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Adolescent Snow Lurker",
+        },
+        {
+            name = "Deepfrost Lurker",
+        },
+        {
+            name = "Engorged Ice Lurker",
+        },
+        {
+            name = "Grievous Depthworm",
+        },
+        {
+            name = "Ice Lurker",
+        },
+        {
+            name = "Larva Pit Fodder",
+        },
+        {
+            name = "Snow Lurker",
+        },
+        {
+            name = "Spiked Rockworm",
+        },
+        {
+            name = "Tamed Rockworm",
+        },
+        {
+            name = "Wastes Rockworm",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Big Pete
+                  - Lil' Peter
+                  - Pete Jr.
+                  - Petey
+                - Ironbore
+                - Jabberjaw
+                - Slivermaw
+                - The Bone Crawler
+                - Tremor
+            ]=],
+        },
+    },
+})
+-- === END: rockworm ===

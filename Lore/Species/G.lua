@@ -2789,3 +2789,208 @@ NS.RegisterSpecies("gas_cloud", {
     },
 })
 -- === END: gas_cloud ===
+
+-- === ENTRY: goren ===
+-- generated: f93d951d0fd1
+NS.RegisterSpecies("goren", {
+    kind = "species",
+    title = "Goren",
+    subtitle = "Species",
+    source = "Goren",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "goren" },
+    facts = {
+        { "Leader", "Geya'rah" },
+        { "Faction", "Breakers, alternate Mag'har, Horde" },
+    },
+    summary = [=[
+        The goren are a race of strange creatures found on alternate Draenor that appear to bond with certain elements. Goren are related to the Breakers, and they usually eat rocks, ore, and even elementals. They are relentless and voracious, and can even overwhelm those who are not prepared to face them.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                While the gronn and magnaron shape the world through their brute individual strength, the goren are scavenging opportunists who dart unseen between the lumbering feet of their larger cousins. Roughly the size of an Azerothian trogg, goren live in massive colonies that burrow through the earth, gobbling up minerals and leaving twisting caves in their wake. They enjoy devouring crystalline minerals, which are digested and extruded through their skin, giving some goren the benefit of an armored crystalline shell. The bane of both orc and draenei miners, goren sniff out and infest mineral-rich burrows. Adventurers should be wary of the gorens’ ability to shoot crystalline projectiles and swarm around unprepared explorers in rolling packs, as well as their impossibly sharp teeth and acidic spit.
+
+                While the majority of goren are smaller than gnomes, some types grow far larger, towering over even the tauren. Rare individuals have been known to grow to monstrous proportions. This is significantly determined by the dietary success of the individual goren - given sufficient sustenance a goren can grow far beyond the normal size for their species. The largest known goren is Oregorger, whose gluttony has led his frame to swell far beyond the size of any other. It is possible goren simply continue to grow throughout their lives without limit, at least as long as they have enough food to satisfy their ravenous appetites. It should be noted that goren (not unlike sprites and virmen) have no love for raw turnips, and are not interested in eating them.
+
+                The goren of Ashran seem at home in the searing heat of Ashran's Molten Quarry, where they apparently subsist upon the iron ore found in the quarry and nearby Ogre Mine. Goren reproduce by laying eggs, hatching small swarms of younglings at a time as seen in Molten Quarry.
+
+                The goren inherit the powers of whatever they eat. This specifically includes elementals, but may also work for other types of beings or substances. The minerals they eat are metabolized into crystalline structures grown as scales from their arms and back. The matrix of the scales is flawless, as if produced from a forge on Argus, only natural. The rocky plates the scales form have magical properties. These crystals are used by some as weapons. The acid left behind can be deadly, though, even to the wielder. The putrid-smelling gasses that the goren contain in their gut is extremely corrosive to almost anything, but can't digest valuable gems. This may help them with digestion and is likely a factor related to their acidic spit.
+
+                While it appears that goren prefer minerals, they can and will eat flesh, including that of sapient beings.
+
+                Goren are strongly attracted to elemental magic. They may even be able to smell the magic upon shamans.
+
+                Although showing little signs of humanoid intelligence, some have been seen using tools like pickaxes.
+            ]=],
+        },
+        {
+            title = "Named colonies",
+            text = [=[
+                - Acidtooth goren
+                - Boneyard goren
+                - Crystalmaw goren
+                - Dryback goren
+                - Frostwall goren
+                - Lunarfall goren
+            ]=],
+        },
+        {
+            title = "Other",
+            text = [=[- Goren Eggs can be found in Ashran's Molten Quarry and looted by players.]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: war in Draenor, Frostfire Ridge, Gorgrond, Ashran, Talador, Frostwall
+            -- zones = { "" },
+            text = [=[
+                During the war in Draenor, goren were encountered mostly in Frostfire Ridge and Gorgrond, with small colonies being present on Ashran and Talador. Sometimes, they participated in attacks on the Frostwall and Lunarfall garrisons.
+
+                In Gorgrond, a group of goren settled in a valuable quarry. The goren and the quarry were targeted by the Alliance and Horde.
+
+                Another group in Talador living in a cavern beneath an inhabited section caused to be unstable due to their appetite. To protect those above the cavern, Alliance and Horde soldiers were sent to deal with the goren.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Eitrigg, Durotar, Azeroth, Orgrimmar, Tyranny of the Light, defense
+            -- zones = { "" },
+            text = [=[
+                Some goren were caught in Eitrigg's teleportation spell, so they materialized in Durotar on Azeroth along with the alternate Mag'har. They quickly burrowed their way somewhere south of Orgrimmar.
+
+                Some of them participated in the defense of Zuldazar from the Alliance.
+            ]=],
+        },
+    },
+})
+-- === END: goren ===
+
+-- === ENTRY: gronnling ===
+-- generated: 5dc03058600c
+NS.RegisterSpecies("gronnling", {
+    kind = "species",
+    title = "Gronnling",
+    subtitle = "Species",
+    source = "Gronnling",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gronnling" },
+    facts = {
+        { "Faction", "Breakers, alternate Mag'har, Horde, alternate Gorian Empire (Iron Horde), Black dragonflight" },
+    },
+    summary = [=[
+        Gronnlings are adolescent gronn. Once "befriended", a gronnling will happily carry its rider to their death. Gronnling scales are more like stones than true scales, as the brutes themselves seem to be part stone. Alchemists have been known to show an interest in digging up gronnling bones for research purposes.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: gronnling ===
+
+-- === ENTRY: garn ===
+-- generated: ee34daf9c4a6
+NS.RegisterSpecies("garn", {
+    kind = "species",
+    title = "Garn",
+    subtitle = "Species",
+    source = "Garn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "garn" },
+    facts = {},
+    summary = [=[
+        Garn are a species of giant black wolves native to Frostfire Ridge on Draenor and its alternate Draenor.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The larger cousin of frostwolves, garn are twice the mass of an Azerothian bear and are identified by their massive jaws and jet-black fur. Garn are among the most vicious and cunning predators on Draenor. They always hunt in packs. They can tear an orc or human apart in moments, and are rightly feared by other beasts and by orcs, even those of the Frostwolf clan. While mainly known for their ferocity, they are also famous for their sumptuous pelts. They are usually only found in Frostfire Ridge, but one lone specimen took up dwelling in alternate Nagrand.
+
+                Garn were undomesticated and known as unruly and wild beasts as of the war in Draenor, but as of the war between the Lightbound and the Mag'har, the alternate Mag'har had managed to start utilizing them as mounts; the latter brought Tenacious Garnriders with them from the alternate Draenor to Azeroth during the Fourth War.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Garn are tameable by hunters as part of the Wolf pet family.]=],
+        },
+    },
+})
+-- === END: garn ===
+
+-- === ENTRY: genesaur ===
+-- generated: 9e1a26c9d329
+NS.RegisterSpecies("genesaur", {
+    kind = "species",
+    title = "Genesaur",
+    subtitle = "Species",
+    source = "Genesaur",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "genesaur" },
+    facts = {
+        { "Leader", "Yalnu (presumed)" },
+        { "Faction", "Primals" },
+    },
+    summary = [=[
+        The genesaur are a race of colossal and immensely powerful plant-like demigods native to Draenor. They are the dominant race of the collective of plant creatures known as the Primals, and are worshipped as deities by their lesser relatives. While not the most powerful genesaur encountered, Iyu is the most directly antagonistic and the one who most directly commands the botani.
+
+        The genesaur were hunted to extinction by the Old Horde in the main universe, but they are still present in the Draenor of an alternate timeline.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description and culture",
+            text = [=[
+                The genesaur are lumbering, four-legged giants and demigods who date back to the Age of Colossals, when giants shaped the terrain of Draenor amidst constant warfare. Khadgar describes the genesaur as the closest one can get to the primordial creatures who shaped all life on Draenor. A mane of thick fronds covers the genesaur's skin, and despite their enormous size, they are incredibly swift and agile. They are considered to be among Draenor's most vicious creatures.
+
+                Much of this mighty race has died out, and it is relatively rare to see a genesaur in the wild. The botani have retained the ability to communicate with these bastions of life, and genesaur are revered as gods in their culture. Draenei have not yet determined if genesaur are immortal or not; genesaur emerging from botani-tended pools often retain the memories and will of their long-dead forebears. Adventurers fortunate enough to catch a glimpse of these rare beings are cautioned to give genesaur a wide berth. They are deceptively quick given their size and destroying them will take a small army of well-equipped heroes.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Early history",
+            -- Mentioned: Grond, Sporemound, Zang, Naanu, Botaan, colossal
+            -- zones = { "" },
+            text = [=[
+                As the stone giant Grond battled the Sporemounds, pieces of the battling leviathans fell to the earth and gave rise to new types of creatures. The plant matter that tumbled from the three Sporemounds Zang, Naanu and Botaan contained a small portion of their life essence and gave rise to many unique beings, the strongest of which were the mighty genesaur. Meanwhile, the boulders that toppled from Grond grave rise to the colossals and elementals. After Grond's death at the hands of Botaan, the stone giant's creator Aggramar empowered the colossals to continue the fight against the minions of the Evergrowth, who had begun to reclaim the lands that Grond had destroyed. The colossals were determined to bring balance to Draenor, but it was an enormous task, for the Evergrowth had enveloped much of the world and Botaan now eclipsed Grond in size, stalking through the jungles alongside hundreds of genesaur. The Sporemound would have to be drawn away from the Evergrowth if the colossals had any chance of succeeding, and so they drew its ire by hacking way at the forests at the Evergrowth's edge. Botaan rallied the genesaur and stormed toward the colossals, who retreated into barren ravines and hills that would give them the advantage. Botaan followed them as it saw the colossals as only pale imitations of Grond, and when it left the borders of the Evergrowth the colossals attacked with their full might. The ensuing war shook Draenor for thousands of years, with control of the world constantly moving back and forth between the two forces.
+
+                The colossals finally decided to sacrifice themselves to kill Botaan in a massive explosion. The spores from Botaan's corpse settled in the wilds, giving sentience to existing forms of plants and causing many new beings to take shape. The botani were the most prolific new race and worshipped the genesaur as gods, seeing them as echoes of the great Sporemounds, faint memories of which lingered in their minds. The botani, genesaur and other plant-creatures were known collectively as the Primals, and their devotion to protecting the forestlands inevitably caused them to clash with the Breakers, the descendants of Grond. For many long ages, the two factions engaged in sporadic battles with one another, neither side ever managing to destroy the other.
+            ]=],
+        },
+        {
+            title = "The birth of Taala",
+            -- Mentioned: Dark Portal, treant, Gnarlgar, Talador, Taala, Apexis
+            -- zones = { "" },
+            text = [=[
+                2,000 years before the opening of the Dark Portal, a treant named Gnarlgar learned of the ancient history of the Evergrowth and the Sporemounds from the genesaur. The treant became the caretaker of the botani of Talador, teaching them unique ways to harness nature magic. The botani crafted pools of potent nature energies, which they used to transfer the spirits of fallen genesaur into new bodies. When Gnarlgar began creating a new Sporemound named Taala and commanded the Primals to march to war against the Apexis arakkoa, new genesaur were awakened from the botani birthing pools. The genesaur marched on the Apexis spire along with the other Primals, but much like their kin, thousands of them were incinerated by the Breath of Rukhmar.
+            ]=],
+        },
+        {
+            title = "Rise of the Horde",
+            -- Mentioned: Orcish Horde, Kilrogg Deadeye, Bleeding Hollow clan, Farahlon, ogre, warlock
+            -- zones = { "" },
+            text = [=[
+                Thousands of years later, the Orcish Horde marched across Draenor. Kilrogg Deadeye led his Bleeding Hollow clan on a campaign into the lush, isolated island of Farahlon, the last bastion of the Primals. After crossing the ocean with the help of ogre shipwrights, orc warlocks leeched life from the Primals and used the stolen power to set the forests ablaze while Kilrogg and his army slaughtered every botani and genesaur they could find.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: Blademoon Bloom, alternate Draenor, Gorgrond, Iyu, adventurer, Moira's Bastion
+            -- zones = { "" },
+            text = [=[
+                On the alternate Draenor, the genesaur are still prevalent in the wilds of Gorgrond. The genesaur Iyu and its many botani followers were a major and recurring obstacle faced by adventurers and their allies during the campaign in Gorgrond. The giant was finally defeated at Moira's Bastion, which it was drawn to by the Will of the Genesaur, a botani artifact retrieved by the Dark Iron dwarves. Shortly after Iyu's defeat, the adventurer and their allies used the Will against the forces of Commander Gar, who destroyed the device with an artillery attack before he himself was killed.
+
+                In alternate Shadowmoon Valley, the botani of the Blademoon Bloom began attacking wandering travelers and dragging their bodies back into the bloom to fertilize a growing genesaur — the first reported case a of genesaur being born on Draenor in over three hundred years. Luckily, the alternate Rangari were able to kill the genesaur with the aid of an adventurer before it managed to grow to maturity.
+
+                The Kirin Tor attempted to construct an outpost known as the Violet Bluff near the Blackrock Foundry with a portal linking back to Stormwind City, but as they unwittingly built it in the midst of the sacred Everbloom the outpost was quickly overrun and infested by Primals. Yalnu, mightiest of the genesaur, was drawn to the strange energies emanating from the portal and sensed a new world where his kind could flourish and spread unchecked. While Yalnu did manage to cross the portal into Azeroth, it was quickly slain by the Kirin Tor and a group of adventurers before it managed to spread the overgrowth further.
+            ]=],
+        },
+    },
+})
+-- === END: genesaur ===
