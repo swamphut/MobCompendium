@@ -366,13 +366,13 @@ NS.RegisterSpecies("tigon", {
 -- === END: tigon ===
 
 -- === ENTRY: titanic_watcher ===
--- generated: e46a9698f4b4
+-- generated: ae04820b5e1e
 NS.RegisterSpecies("titanic_watcher", {
     kind = "species",
     title = "Titanic watcher",
     subtitle = "Species",
     source = "Titanic watcher",
-    aliases = { "titan_watcher" },
+    aliases = { "titan_watcher", "titan_construct" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "titanic watcher" },
     facts = {
@@ -3833,3 +3833,28 @@ NS.RegisterSpecies("tree_of_life", {
     },
 })
 -- === END: tree_of_life ===
+
+-- === ENTRY: troll_spectre ===
+-- generated: 4ba5744c2596
+NS.RegisterSpecies("troll_spectre", {
+    kind = "species",
+    title = "Troll spectre",
+    subtitle = "Undead (Incorporeal)",
+    source = "Troll spectre",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "troll spectre" },
+    creatureTypes = { "Undead" },
+    facts = {
+        { "Type", "Undead (Incorporeal)" },
+        { "Faction", "Independent, G'huun" },
+    },
+    summary = [=[
+        Troll spectres are undead trolls introduced in Battle for Azeroth. They are found along with skeletal trolls.
+
+        They are ghostly troll spirits wearing physical armor plating. The spectres at Nazwatha wore titanic plating.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: troll_spectre ===

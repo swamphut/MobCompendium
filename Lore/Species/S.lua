@@ -1428,13 +1428,13 @@ NS.RegisterSpecies("skunk", {
 -- === END: skunk ===
 
 -- === ENTRY: snake ===
--- generated: b7864fca04ed
+-- generated: defc6ad5c67f
 NS.RegisterSpecies("snake", {
     kind = "species",
     title = "Snake",
     subtitle = "Species",
     source = "Snake",
-    aliases = { "serpent", "viper" },
+    aliases = { "serpent", "viper", "cobra" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "snake" },
     creatureTypes = { "Critter" },
@@ -5338,3 +5338,126 @@ NS.RegisterSpecies("siren", {
     },
 })
 -- === END: siren ===
+
+-- === ENTRY: sethrak ===
+-- generated: 112a376bb24d
+NS.RegisterSpecies("sethrak", {
+    kind = "species",
+    title = "Sethrak",
+    subtitle = "Medium Humanoid",
+    source = "Sethrak",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sethrak" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Medium Humanoid" },
+        { "Leader", "Vorrik" },
+        { "Environment", "Deserts" },
+        { "Faction", "Faithless, Devoted, Zandalari Empire" },
+    },
+    summary = [=[
+        The sethrak are a race of snake-like people living in Vol'dun on Zandalar. They are split into two factions - the loa-worshipping Devoted, and the war-faring Faithless. The Faithless Empire has existed in Vol'dun for millennia, but remained mostly underground until recent times. Wherever the sethrak go, sand begins to spread as they magically change the environment into what they are comfortable with.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                The Devoted sethrak worship the loa Sethraliss and wield lightning magic. There is an ancient sethrak belief that loa can be reborn.
+
+                Sethrak are a very long-lived race. Vorrik and Korthek were alive 16,000 years ago to witness Sethraliss' demise. Emeni, a sethrak princess in life, may be even older, as it is said she lived in a 'time of peace', and at a point in history when the title of 'princess' was still applicable to sethrak culture - suggesting she lived in the time before the Empire's rise at a minimum, and prior even to the Aqir war at maximum. While Emeni is dead, it is revealed in the quest Ember Court: Maldraxxus Army that her childhood rival still lives in the present day.
+
+                The sethrak skycallers, gifted with the power to command the storm, use their magic to summon great spires that turn the earth into sand. Lightning strikes that hit sethrak spires are used to send messages across large distances in a manner similar to smoke signals. The spires are also used to transport sethrak, who emerge from underground via them.
+
+                Korthek's empire has slave markets comprised mostly of vulpera, but keep tortollan slaves as well. They even sell children.
+
+                Sethrak weapons are crafted from glass and other materials that can only be found in Vol'dun.
+
+                Sethrak keep krolusks as mounts, packbeasts, and warsteeds.
+
+                Some sethrak practiced the ways of blood inscription since before the Faithless and Devoted split.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: loa, Sethraliss, Unlikely Allies, Zandalari troll, Blowgun of the Sethra, war
+            -- zones = { "" },
+            text = [=[
+                The sethrak once lived united as one, just as their loa Sethraliss would have wanted. Thousands of years ago, they and Zandalari trolls lived in harmony in Vol'dun and worshiped Sethraliss together.
+
+                During the war between the trolls and the aqir roughly 16,000 years ago, the C'Thraxxi warbringer Mythrax the Unraveler descended upon Vol'dun. He slaughtered trolls and sethrak alike. Sethraliss sacrificed herself to save them, but though she struck Mythrax down, Mythrax was still able to destroy the disc at the heart of Atul'Aman. After witnessing the destruction firsthand, the sethrak knew that something had to be done to prevent anyone from raising Mythrax again. The great sage Sulthis - known for being immensely powerful - therefore became the first Keeper with Vorrik and Korthek soon chosen to join him. The three worked together to seal Mythrax within the great pyramid using three keystones. Only with all three keys, one held by each Keeper, could the great beast ever be released again.
+
+                Despite the defeat and imprisonment of Mythrax, with Sethraliss' death the jungles of Vol'dun transformed into a vast desert, causing most of the trolls to abandon the region. The sethrak, however, remained, and continued to survive and thrive in Vol'dun. They considered the dunes the holiest of holy grounds. The sethrak appear to have inhabited the abandoned troll city of Zul'Ahjin during this time, as the three Keepers are immortalized as equals there.
+
+                As the sands continued to spread, Korthek grew power-hungry and sought to free Mythrax, intending to use it as a weapon to conquer all of Zuldazar. He gathered like-minded sethrak, who became known as the Faithless, and declared himself emperor. The sethrak who follow Vorrik and still worship Sethraliss, known as the Devoted, have been fighting the Faithless ever since.
+
+                There is a sethrak incursion into the neighboring Nazmir, looking for shadow magic to power their Skycaller Gem. They have also destroyed the village of Dol'watha in Zuldazar.
+
+                As the sethrak civil war unfolded, champions of both the Alliance and the Horde aided the Devoted against the Faithless, with each faction rescuing Vorrik at different points in the conflict. Though Vorrik has long held out hope of being able to convince Korthek peacefully to abandon his heresy, he resolved that all of Zandalar remains at risk as long as Korthek and his allies hold even one key to Mythrax's prison. Thus Vorrik and the Horde champion traveled north to sneak into Korthek's fortress and confront the "emperor" together. With the help of the vulpera, Vorrik and his ally wreak havoc on the Faithless' fortress, and confront Emperor Korthek. However, during the fight, the emperor reveals that Jakra'zet already has Korthek's keystone and has likely retrieved Sulthis and Vorrik's stones, which were left unguarded at the Sanctuary of the Devoted. Eventually, Korthek is defeated and tells Vorrik that he never forced any of the sethrak to follow him and that their people are conquerors. Vorrik replies that "Our people are dead, because of you", then kills the emperor.
+
+                While Sethraliss' avatar would eventually join the Devoted at their temple, the Faithless would strike against Zuldazar, as Zul and his forces sought to destroy the Great Seal.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: Temple of Sethraliss, Emeni, Ember Court: Maldraxxus Army
+            -- zones = { "" },
+            text = [=[
+                The Faithless within the Temple of Sethraliss came under attack by Emeni, where after killing one hundred sethrak, she believed that a whole new generation would fear her name.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Temple of Sethraliss, Devoted, ADP, Faithless, Temple of Akunda, Akunda
+            -- zones = { "" },
+            text = [=[
+                At an unknown point in time, the Temple of Sethraliss was regained by the Devoted, who have been slowly fostering relations with the vulpera.
+
+                By the year 42 ADP, while the sethrak civil war was said to have been over for years, an undercurrent of mourning and exhaustion persisted, and the reputation of the Faithless still hanged over the sethrak. Meanwhile, members of both the Devoted and Faithless made their way to the Temple of Akunda to worship Akunda, while Thalyssra saw two sethrak in the service of Kimbul.
+
+                The vulpera were thinking of taking over the Scorched Sands Outpost as a trading post to share with the Devoted, though there was some wariness to be healed along with the old wounds.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Kasthrik, Orgrimmar, Dragon Isles, Dragonscale Expedition, Isle of Dorn, Fungal Folly
+            -- zones = { "" },
+            text = [=[
+                After the sethrak civil war settled, Kasthrik boarded a ship to Orgrimmar, and from there wandered the Dragon Isles. In time, she encountered and joined the Dragonscale Expedition, and ventured to the Isle of Dorn, where she explored the Fungal Folly delve. She plans on returning to Vol'dun, in order to share stories of everything she's seen with her people.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: domanaar, Voidstorm
+            -- zones = { "" },
+            text = [=[Sethrak were amongst the races that were abducted by the domanaar and taken to the Voidstorm.]=],
+        },
+    },
+})
+-- === END: sethrak ===
+
+-- === ENTRY: sabertusk ===
+-- generated: b52d83a0fc0d
+NS.RegisterSpecies("sabertusk", {
+    kind = "species",
+    title = "Sabertusk",
+    subtitle = "Species",
+    source = "Sabertusk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sabertusk" },
+    facts = {},
+    summary = [=[
+        Sabertusks are tusked catlike dinosaurs native to Zandalar. Zandalari druids favor shapeshifting into these creatures when it comes to attacking their enemies.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Sabertusks are tameable by hunters as part of the lizard pet family.]=],
+        },
+    },
+})
+-- === END: sabertusk ===

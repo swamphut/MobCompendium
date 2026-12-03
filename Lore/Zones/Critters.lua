@@ -2862,3 +2862,249 @@ NS.RegisterNamedMob(130227, {
     },
 })
 -- === END: 130227 ===
+
+-- === ENTRY: 130445 ===
+-- generated: bf32284c5f96
+NS.RegisterNamedMob(130445, {
+    name = "Jungle Gulper",
+    subtitle = "Frog",
+    aliasIDs = { 136348 },
+    species = "frog",
+    source = "Jungle Gulper",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Jungle Gulpers are frogs located in Zuldazar, Dazar'alor, and Nazmir.]=],
+    sections = {
+    },
+})
+-- === END: 130445 ===
+
+-- === ENTRY: 132447 ===
+-- generated: 3fcb5c2659b8
+NS.RegisterNamedMob(132447, {
+    name = "Root Frog",
+    subtitle = "Frog",
+    species = "frog",
+    source = "Root Frog",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Root Frogs are frogs located in Dazar'alor and Zuldazar.]=],
+    sections = {
+    },
+})
+-- === END: 132447 ===
+
+-- === ENTRY: mosquito ===
+-- generated: cdd230717294
+NS.RegisterNamedMob("mosquito", {
+    name = "Mosquito",
+    subtitle = "Firefly",
+    species = "firefly",
+    source = "Mosquito",
+    facts = {
+        { "Race", "Firefly" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Mosquitos are fireflies located in Zuldazar, Dazar'alor, and the Battle of Dazar'alor.]=],
+    sections = {
+        {
+            title = "Objective of",
+            text = [=[- Productive Pests]=],
+        },
+    },
+})
+-- === END: mosquito ===
+
+-- === ENTRY: 130448 ===
+-- generated: 3e03051ae456
+NS.RegisterNamedMob(130448, {
+    name = "Shadric Crawler",
+    subtitle = "Spider",
+    species = "spider",
+    source = "Shadric Crawler",
+    facts = {
+        { "Race", "Spider" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Shadric Crawlers are spider located in Dazar'alor and in the areas of Zuldazar.]=],
+    sections = {
+    },
+})
+-- === END: 130448 ===
+
+-- === ENTRY: 130441 ===
+-- generated: d61dfacdad3b
+NS.RegisterNamedMob(130441, {
+    name = "Temple Beetle",
+    subtitle = "Beetle",
+    species = "beetle",
+    source = "Temple Beetle",
+    facts = {
+        { "Race", "Beetle" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Temple Beetles are beetles located throughout Dazar'alor and in Tal'gurub and Xibala in Zuldazar.]=],
+    sections = {
+    },
+})
+-- === END: 130441 ===
+
+-- === ENTRY: 139630 ===
+-- generated: a0b920d39514
+NS.RegisterNamedMob(139630, {
+    name = "Blight Recluse",
+    subtitle = "Bone spider",
+    species = "bone_spider",
+    source = "Blight Recluse",
+    facts = {
+        { "Race", "Bone spider" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Blight Recluse are bone spiders located at Zul'Nazman in Nazmir as well as in the Underrot and Uldir.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 139630 ===
+
+-- === ENTRY: 130763 ===
+-- generated: d46094e76378
+NS.RegisterNamedMob(130763, {
+    name = "Hermetic Seaslug",
+    subtitle = "Snail",
+    species = "snail",
+    source = "Hermetic Seaslug",
+    facts = {
+        { "Race", "Snail" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Hermetic Seaslugs are snails located in Nazmir and Zuldazar.]=],
+    sections = {
+    },
+})
+-- === END: 130763 ===
+
+-- === ENTRY: 131631 ===
+-- generated: f57b5642a2f6
+NS.RegisterNamedMob(131631, {
+    name = "Sandbill Piper",
+    subtitle = "Sandpiper",
+    species = "sandpiper",
+    source = "Sandbill Piper (critter)",
+    facts = {
+        { "Race", "Sandpiper" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Sandbill Pipers are sandpipers located along the coasts of Nazmir, Zuldazar, and Vol'dun.]=],
+    sections = {
+    },
+})
+-- === END: 131631 ===
+
+-- === ENTRY: 137416 ===
+-- generated: 4e13cde4f522
+NS.RegisterNamedMob(137416, {
+    name = "Canyon Racer",
+    subtitle = "Snake",
+    species = "snake",
+    source = "Canyon Racer",
+    facts = {
+        { "Race", "Snake" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Canyon Racers are snakes located throughout Vol'dun and in the Temple of Sethraliss.]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 260792,
+            name = "Dust Cloud",
+            text = [=[The dust cloud obscures vision into and out of it.]=],
+        },
+    },
+    sections = {
+    },
+})
+-- === END: 137416 ===
+
+-- === ENTRY: 137413 ===
+-- generated: 480e5e584a08
+NS.RegisterNamedMob(137413, {
+    name = "Dust Crawler",
+    subtitle = "Bone spider",
+    species = "bone_spider",
+    source = "Dust Crawler (critter)",
+    facts = {
+        { "Race", "Bone spider" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Dust Crawlers are bone spider critters located in the Temple of Sethraliss and Vol'dun.]=],
+    sections = {
+    },
+})
+-- === END: 137413 ===
+
+-- === ENTRY: 137402 ===
+-- generated: 40b2886735a9
+NS.RegisterNamedMob(137402, {
+    name = "Pygmy Crab",
+    subtitle = "Crab",
+    species = "crab",
+    source = "Pygmy Crab",
+    facts = {
+        { "Race", "Crab" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Pygmy Crabs are crabs located in Zuldazar and Vol'dun.]=],
+    sections = {
+    },
+})
+-- === END: 137402 ===
+
+-- === ENTRY: 137422 ===
+-- generated: f470d0a16e42
+NS.RegisterNamedMob(137422, {
+    name = "Rocktail Scorpid",
+    subtitle = "Scorpid",
+    species = "scorpid",
+    source = "Rocktail Scorpid",
+    facts = {
+        { "Race", "Scorpid" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Rocktail Scorpids are scorpids located in the Temple of Sethraliss and at Bouldered Bluffs in Vol'dun.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 137422 ===
+
+-- === ENTRY: 137412 ===
+-- generated: 820cad4fce8c
+NS.RegisterNamedMob(137412, {
+    name = "Thornback Lizard",
+    subtitle = "Lizard",
+    species = "lizard",
+    source = "Thornback Lizard",
+    facts = {
+        { "Race", "Lizard" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Thornback Lizards are lizards located in the Temple of Sethraliss and at Bouldered Bluffs in Vol'dun.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 137412 ===

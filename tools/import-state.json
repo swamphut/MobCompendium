@@ -2373,8 +2373,78 @@
       "mobsAdded": 52,
       "mobsExisting": 4,
       "speciesAdded": 0
+    },
+    "Dazar'alor mobs": {
+      "completedAt": "2026-12-03T10:46:01.253Z",
+      "targetFile": "Dazaralor.lua",
+      "mobsAdded": 77,
+      "mobsExisting": 6,
+      "speciesAdded": 3
+    },
+    "Nazmir mobs": {
+      "completedAt": "2026-12-03T10:46:20.233Z",
+      "targetFile": "Nazmir.lua",
+      "mobsAdded": 446,
+      "mobsExisting": 24,
+      "speciesAdded": 3
+    },
+    "Vol'dun mobs": {
+      "completedAt": "2026-12-03T10:46:41.397Z",
+      "targetFile": "Voldun.lua",
+      "mobsAdded": 466,
+      "mobsExisting": 43,
+      "speciesAdded": 2
+    },
+    "Zuldazar mobs": {
+      "completedAt": "2026-12-03T10:46:56.505Z",
+      "targetFile": "Zuldazar.lua",
+      "mobsAdded": 335,
+      "mobsExisting": 58,
+      "speciesAdded": 8
+    },
+    "Atal'Dazar mobs": {
+      "completedAt": "2026-12-03T10:46:58.154Z",
+      "targetFile": "AtalDazar.lua",
+      "mobsAdded": 23,
+      "mobsExisting": 11,
+      "speciesAdded": 0
+    },
+    "Battle of Dazar'alor mobs": {
+      "completedAt": "2026-12-03T10:47:02.365Z",
+      "targetFile": "BattleOfDazaralor.lua",
+      "mobsAdded": 88,
+      "mobsExisting": 6,
+      "speciesAdded": 1
+    },
+    "Kings' Rest mobs": {
+      "completedAt": "2026-12-03T10:47:04.813Z",
+      "targetFile": "KingsRest.lua",
+      "mobsAdded": 42,
+      "mobsExisting": 7,
+      "speciesAdded": 0
+    },
+    "Temple of Sethraliss mobs": {
+      "completedAt": "2026-12-03T10:47:07.293Z",
+      "targetFile": "TempleOfSethraliss.lua",
+      "mobsAdded": 34,
+      "mobsExisting": 10,
+      "speciesAdded": 0
+    },
+    "Uldir mobs": {
+      "completedAt": "2026-12-03T10:47:10.664Z",
+      "targetFile": "Uldir.lua",
+      "mobsAdded": 67,
+      "mobsExisting": 3,
+      "speciesAdded": 1
+    },
+    "Underrot mobs": {
+      "completedAt": "2026-12-03T10:47:12.317Z",
+      "targetFile": "Underrot.lua",
+      "mobsAdded": 26,
+      "mobsExisting": 6,
+      "speciesAdded": 0
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-03T10:36:52.091Z"
+  "updatedAt": "2026-12-03T10:47:12.317Z"
 }

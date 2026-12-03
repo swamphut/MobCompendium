@@ -2216,3 +2216,51 @@ NS.RegisterSpecies("azerite_war_machine", {
     },
 })
 -- === END: azerite_war_machine ===
+
+-- === ENTRY: alpaca ===
+-- generated: ae636379c9d4
+NS.RegisterSpecies("alpaca", {
+    kind = "species",
+    title = "Alpaca",
+    subtitle = "Species",
+    source = "Alpaca",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "alpaca" },
+    facts = {},
+    summary = [=[
+        Alpacas are beasts found in Vol'dun on Zandalar. They are commonly domesticated by the vulpera and Zandalari troll exiles in the region. At least some vulpera use them to pull caravan wagons through the desert. The Zandalari exiles at the Scorched Sands Outpost rely on many things provided by the alpacas for survival, including their meat, fat, hides (used to keep warm during cold desert nights), and milk (which can also be made into butter or ricotta cheese). The animals' kind nature makes them perfect companions for intrepid adventurers.
+
+        Some alpacas have made their way to Tiragarde Sound in Kul Tiras as domesticated companions of humans and grummles.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Alpacas are tameable by hunters as part of the camel pet family.]=],
+        },
+    },
+})
+-- === END: alpaca ===
+
+-- === ENTRY: ankylodon ===
+-- generated: f5aff4e5db16
+NS.RegisterSpecies("ankylodon", {
+    kind = "species",
+    title = "Ankylodon",
+    subtitle = "Species",
+    source = "Ankylodon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ankylodon" },
+    facts = {},
+    summary = [=[
+        Ankylodons are spiky quadrupedal dinosaurs that vaguely resemble turtles and are native to Zandalar. Zandalari druids favor shapeshifting into these creatures when it comes to defending themselves and their allies.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Ankylodons are tameable by hunters as part of the Scalehide family.]=],
+        },
+    },
+})
+-- === END: ankylodon ===

@@ -3014,3 +3014,24 @@ NS.RegisterSpecies("gloomhound", {
     },
 })
 -- === END: gloomhound ===
+
+-- === ENTRY: goblin_drone ===
+-- generated: e66cf65439b8
+NS.RegisterSpecies("goblin_drone", {
+    kind = "species",
+    title = "Goblin drone",
+    subtitle = "Species",
+    source = "Goblin drone",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "goblin drone" },
+    facts = {},
+    summary = [=[
+        Goblin drones (or mechanical flyers) are goblin-made machinery. They can come equipped with either a claw or a gun and run on batteries. When in combat, they focus a barrage of bullets at their target, fire arcs of electricity, or envelop themselves in charged energy, and are capable of performing a strafing run toward their enemies. They can also scan and have a communications array.
+
+        During the events of the Undermine revolution, the Darkfuse Enforcement and their Venture Company allies powered them by Black Blood and used them for laborer work, as couriers, or attack units in the Undermine, Zuldazar, and the Ringing Deeps. Big M.O.M.M.A. in Operation: Floodgate commanded an army of drones and summoned them as backup. When they were defeated, M.O.M.M.A. attempted to jumpstart their depleted battery.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: goblin_drone ===

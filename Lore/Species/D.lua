@@ -3893,3 +3893,28 @@ NS.RegisterSpecies("donkey", {
     },
 })
 -- === END: donkey ===
+
+-- === ENTRY: death_elemental ===
+-- generated: ab146a4bf4f7
+NS.RegisterSpecies("death_elemental", {
+    kind = "species",
+    title = "Death elemental",
+    subtitle = "Species",
+    source = "Death elemental",
+    aliases = { "ghost_elemental" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "death elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Death elementals are a type of elementals made of Death energies. Soul energy trapped within the Maw for untold ages coalesce into malevolent manifestations that wander the dark reaches of the Jailer's realm. They grow in size and strength from consuming anima, with Consumption being able to pull animals directly into it and feed off their anima at an alarming rate.
+
+        The Deathwalkers in Maldraxxus are formed from necromantic energies left from the battles in the Iron Trench that have coalesced into chaotic entities. They can typically be bent to the service of the House of Rituals, but will dissipate over time. The Withering Presence was manifestation of dark magic poisoning and tearing apart Baine Bloodhoof' soul.
+
+        After the death of Zovaal, some deathwalkers recognized the role that mortal heroes have played to save the Shadowlands and were willing to serve as mounts.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: death_elemental ===

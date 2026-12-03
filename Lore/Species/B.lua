@@ -2483,3 +2483,298 @@ NS.RegisterSpecies("barricade", {
     },
 })
 -- === END: barricade ===
+
+-- === ENTRY: blood_troll ===
+-- generated: 40f57c78818f
+NS.RegisterSpecies("blood_troll", {
+    kind = "species",
+    title = "Blood troll",
+    subtitle = "Humanoid",
+    source = "Blood troll",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "blood troll" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Humanoid" },
+        { "Leader", "Unknown" },
+        { "Environment", "Swamplands" },
+        { "Organization", "Tribal" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Blood trolls are a troll subgroup who inhabit the swamps of Nazmir on Zandalar and worship the blood god G'huun. They use forbidden blood magic, which corrupts the creatures around them and turns them into blood beasts. The blood trolls originate from Zandalari trolls who long ago clung to the use of blood magic.
+
+        The blood trolls of Nazmir are the monsters that haunt every Zandalari child's nightmares, and for good reason. In the Zandalari capital of Zuldazar, stories are passed down from generation to generation cautioning children to behave, lest Nazmir's twisted practitioners of blood magic come to snatch them from their beds, and those who dare brave the swamp have a habit of disappearing, never to return. The blood trolls can therefore be regarded as the "boogeymen" of Zandalari children.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Amaki tribe",
+            leader = "Warmother Nagla",
+            location = "Zal'amak, Nazmir",
+            zones = { "Zal'amak", "Nazmir" },
+            requireName = true,
+        },
+        {
+            name = "Natha'vor tribe",
+            leader = "Poz'ga the Butcher Queen",
+            location = "Natha'vor, Nazmir",
+            zones = { "Natha'vor", "Nazmir" },
+            requireName = true,
+        },
+        {
+            name = "Nazmani tribe",
+            leader = "Grand Ma'da Ateena",
+            location = "Zul'Nazman, Nazmir",
+            zones = { "Zul'Nazman", "Nazmir" },
+            requireName = true,
+        },
+        {
+            name = "Bloodhunter",
+            leader = "Warmother Boatema",
+            location = "Zal'amak, Nazmir",
+            zones = { "Zal'amak", "Nazmir" },
+            requireName = true,
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                The blood trolls' culture is very harsh, and the most primitive troll culture there is because their god G'huun has no need for technology. Their society is also matriarchal; males follow the orders from females without question lest they get chained up and punished or outright sacrificed. Male blood trolls use the word "ma'da" (Zandali for "mother") as a term of respect for the females of their society. Males are usually just said to be "drudges".
+
+                Blood trolls are cannibals, the whispers of their god telling them that eating flesh makes them stronger. Females of the Natha'vor tribe cannibalize particularly on the males within the tribe, and call their three most powerful witch doctors "corpse mongers".
+
+                The Amaki tribe keep their men as slaves while bloodsingers drain male "volunteers" for blood to use to turn Krag'wa's tadpoles into crawgs.
+
+                Blood trolls fuel their voodoo with profane blood rituals, harnessing undead monstrosities to do their bidding. Many who enter the swamps do not leave, instead, they become a sacrifice to G'huun. Their mastery of blood magic trumps that of other trolls.
+
+                Blood troll poisons are made to paralyze, not kill because they want prisoners alive.
+
+                Female dire trolls appear to be highly regarded within blood troll society and are often referred to as "Warmothers"; some, like Warmother Nagla and Warmother Boatema are the leaders of a tribe.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Council of Tribes, Hakkar the Soulflayer, The Golden Serpent#Adventure Guide, Kings' Rest#Hall of the Honored Dead, plague of corrupted blood, Urn of Passage
+            -- zones = { "" },
+            text = [=[
+                During the final era of the Council of Tribes, millennia ago, a foolish troll summoned Hakkar the Soulflayer to the island of Zandalar, which released a plague of corrupted blood killing thousands of trolls. It was deemed that the bodies, too polluted for proper burial, would instead be burned and kept in special urns. As time progressed, this method became commonplace among the Zandalari in disposing of their dead. After the great plague, there were still those who clung to the magics of the blood god. They tested their magics and perfected them. One such relic was a totem, which when concentrated upon, would drain not just the life from their enemies, but also their blood, infusing the caster with it and altering them in unusual ways. This was the dawn of who the Zandalari call "the blood trolls".
+
+                At some point, the blood trolls started worshiping G'huun. Because G'huun has no need for technology, the blood trolls regressed into a more primitive state compared to other troll races. Centuries ago, The worship of G'huun also appeared among the Zandalari still living in Nazmir and worshipping Bwonsamdi, these heretics then decided to corrupt, kill and defile the old worshippers of the loa, then joining the blood trolls.
+
+                The blood trolls fashioned their home within Nazmir, with Zul'Nazman serving as their capital. In the wake of the Cataclysm, earthquakes and tidal upheaval rocked the Zandalari trolls, causing widespread devastation on Zandalar. Following these natural disasters, the blood trolls began assaulting the Blood Gate within Zuldazar.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, ADP, Grand Ma'da Ateena, loa, Princess Talanji, expedition
+            -- zones = { "" },
+            text = [=[
+                By the time of the Fourth War in 33 ADP, the blood trolls were led by Grand Ma'da Ateena, who under G'huun's orders directed the blood trolls to strike against the loa within the region.
+
+                By the time Princess Talanji of the Zandalari launched an expedition to deal with the blood trolls, Torga would be slain, Krag'wa under assault, and Hir'eek corrupted into serving G'huun. After discovering that the blood trolls sought to unleash Taloc on Zuldazar, Talanji and Rokhan sought to enlist the aid of the loa to aid them in the battle against the blood trolls. As they sought the aid of Bwonsamdi, Horde adventurers would encounter his worshiper Hanzabu who brought them to the Necropolis to meet with him. After tasking the adventurer with cleansing his temple of the spirits who had abandoned Bwonsamdi for G'huun, Bwonsamdi agreed to pledge his powers to the fight against the blood trolls in exchange for one million souls. The ritual to finalize their contract was interrupted by the blood trolls and their matriarch, who were successfully fought off. For being attacked in his own temple, Bwonsamdi declared that the blood trolls would be mighty sorry.
+
+                While seeking the aid of Hir'eek, Horde adventurers would discover his grim fate and with the aid of Jo'chunga and his poison end the corrupted loa. The death of their loa enraged the blood trolls causing Grand Ma'da Ateena to declare that after Zuldazar fell, the Horde would be next. After discovering Torga's death, the Horde would strike back against the blood trolls and later witness the reincarnation of Torga. Seeking the aid of the final loa within Nazmir, the expedition discovered the blood troll assault on Krag'wa. The blood trolls drained his children of their blood and planned to sacrifice Krag'wa himself. They slew every last one of his worshipers in Nazmir. From all of this, Krag'wa was greatly weakened and had to be made strong again. After restoring his power by eating a feast and releasing the power sealed in his totems, Krag'wa unleashed his fury on the blood trolls.
+
+                With the aid of the loa and Horde reinforcements, Talanji's expedition launched an assault on the blood troll capital that saw to the death of Grand Ma'da Ateena and Taloc being blasted into Uldir itself. Some time after the death of their matriarch, an army of blood trolls launched an attack on the Blood Gate. Though the blood troll army would fall to the combined might of the Zandalari and the Horde, King Rastakhan was aware that the blood trolls could surge forth once again.
+
+                Blood trolls under the command of Ma'da Renkala joined with Zul in attacking Zuldazar with the goal of breaking the final seal keeping G'huun imprisoned. Though both Zul and Renkala would be slain, the final seal would be broken by Mythrax the Unraveler. With G'huun now free from his imprisonment, a number of blood trolls came to reside within Uldir. Following the rebirth of Zul, the blood trolls would follow his commands in the battle against enemies of their dark god. Unwilling to let G'huun free himself, a group of adventurers stormed Uldir, battling against the blood trolls, Zul, and even G'huun himself, ultimately killing the blood god.
+
+                During the Faction Assault on Nazmir, High Warlord Cromush was confident that the Alliance could never take Nazmir and would likely get themselves killed by blood trolls, suggesting that their numbers were still large enough to pose a threat.
+
+                Seeking to sever the bonds between the Zandalari and the Horde, the Alliance sought to strike at Dazar'alor itself. However, the Alliance sought to trick the Zandalari and the Horde that they were going to attack from Nazmir. To this end, the Alliance wrested control of Zalamar away from the blood trolls in order to establish their forces within the village.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Nazmir, Exploring Azeroth: Islands and Isles
+            -- zones = { "" },
+            text = [=[
+                By the Year 42 ADP, the blood trolls had been cleared from Nazmir, and their current whereabouts are unknown.
+            ]=],
+        },
+    },
+})
+-- === END: blood_troll ===
+
+-- === ENTRY: brutosaur ===
+-- generated: 7e95aa77b744
+NS.RegisterSpecies("brutosaur", {
+    kind = "species",
+    title = "Brutosaur",
+    subtitle = "Dinosaur",
+    source = "Brutosaur",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "brutosaur" },
+    facts = {
+        { "Type", "Dinosaur" },
+        { "Environment", "Jungles, swamps" },
+        { "Faction", "Independent, Zandalari Empire" },
+    },
+    summary = [=[
+        Brutosaurs are enormous, long-necked dinosaurs native to Zandalar. They are used by the Zandalari Empire as both weapons of war and mobile trading posts. Trained to haul goods throughout Zuldazar, brutosaurs offer a slow but steady ride around the city's terraces. Brutosaurs are rare within Vol'dun.
+
+        They are also used for their milk, which can be drunk after eating spicy foods to neutralize the heat. To brutosaurs, seed pods partially digested by diemetradons are a delicacy. The pods only become edible to a brutosaur once in the belly of a diemetradon. Brutosaurs have a sweet tooth; how they attained that trait has been lost to time and legend. The brutosaur species of Nazmir have a great fondness for primitive watermelons which are inedible to most other creatures. Some brutosaurs are carnivorous, some even like their meat cooked.
+
+        White brutosaurs were on the brink of extinction, with Gentle Ben'jin and Irritable Maka'fon having been the last two remaining. However the two eventually had children, Lil' Ben'fon and Little Ben'maka.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Brutosaur",
+        },
+        {
+            name = "Juvenile Brutosaur",
+        },
+        {
+            name = "Juvenile Stonehide",
+        },
+        {
+            name = "Lost Brutosaur",
+        },
+        {
+            name = "Plains Brutosaur",
+        },
+        {
+            name = "Riverstrider Brutosaur",
+        },
+        {
+            name = "Stonehide Brutosaur",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: brutosaur ===
+
+-- === ENTRY: bombshell_crab ===
+-- generated: 5f49f76421b6
+NS.RegisterSpecies("bombshell_crab", {
+    kind = "species",
+    title = "Bombshell crab",
+    subtitle = "Species",
+    source = "Bombshell crab",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bombshell crab" },
+    facts = {},
+    summary = [=[
+        Bombshell crabs are a type of hermit crab that use bombs as their shells. They are found primarily in the Blackwater Marina in the Undermine. The natural habitat of these crabs is so polluted and devoid of shells that they've been forced to take shelter in discarded goblin munitions. Venture Company workers might use these creatures for some impromptu demolition.
+
+        One must be careful to remove all the powder, or they will lose a hand while cooking it. They may also explode on death.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Bombshell crabs are tameable by hunters as part of the Crab pet family.]=],
+        },
+    },
+})
+-- === END: bombshell_crab ===
+
+-- === ENTRY: blingtron ===
+-- generated: 662f999bbcaa
+NS.RegisterSpecies("blingtron", {
+    kind = "species",
+    title = "Blingtron",
+    subtitle = "Species",
+    source = "Blingtron",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "blingtron" },
+    facts = {},
+    summary = [=[
+        Blingtron is the name of a series of robo-unit constructs resembling gem-encrusted mechagnomes. Plated in gold and chrome with a variety of impressive inlaid jewels, these mechanical constructs are known for their endless generosity and gift-giving.
+
+        The Blingtron line didn't really pick up until the 4000 series hit the vendor shelves. Few remember the Blingtron 3000, but it was an engineering marvel in its own right. When a new series of Blingtron units are released, the older series is considered obsolete and sent to their deaths in bloody gladiatorial arenas. They may be created with planned obsolescence.
+
+        A Blingtron's generosity circuits don't mature until they have been built to maximum specification. As such, one should not expect any free handouts from them until maturation. Blingtrons are built with several sockets that carry gems. While the Alliance and Horde's forces were occupied with the sabotage of the Dark Portal on alternate Draenor, one Blingtron managed to build a secret vault of riches, guarded by alarm-o-bots and crowd pummelers. Touching a Blingtron's power supply may be enough to kill small critters, such as moles.
+
+        Most engineering-crafted Blingtron units offer a daily quest that rewards a gift package—a Blingtron 4000 Gift Package, Blingtron 5000 Gift Package, Blingtron 6000 Gift Package, or Blingtron 7000 Gift Package.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Origin",
+            text = [=[
+                Though Blingtrons seem to be fairly common, it seems no one really knows where the design for it came from, as explained by Didi the Wrench. One rumor does pop up more than others, though: Area 52. Didi and an engineer adventurer traveled to Area 52 and asked Rocket-Chief Fuselage what he knew about the Blingtron unit's inventor. After traveling to several different locations and asking several other people what they knew, the adventurer was directed to Nixx Sprocketspring in Gadgetzan.
+
+                Nixx revealed that the inventor of the Blingtron was "some no-good, dirty, little gnome who don't know nuttin about engineering" and that he had a granddaughter, Winkey, down on Southbreak Shore. Winkey revealed the name of her grandfather, Gnopetto Bizzfuse, whose one and only invention was the Blingtron unit. Everyone wanted to learn his secrets of how he created Blingtron's internal circuitry, but he refused to share it. He eventually died after the sea rose and devoured his shop off the coast of Tanaris.
+
+                The adventurer borrowed Winkey's diving helm, dived into the sea, and managed to find Gnopetto's old workshop, a journal and the old, still intact circuit design for Blingtron. Using the circuit design, Didi was able to finish the Blingtron module for Reaves.
+            ]=],
+        },
+        {
+            title = "Series",
+            text = [=[
+                2000
+
+                Blingtron 2000 appear far smaller and weaker than most other Blingtrons and appear to have been consigned to death in the Brawler's Guild along with the Blingtron 3000. Blingtron 2000's greatest achievement consisted of tiny bits of chocolate coated with a thick layer of gold.
+
+                3000
+
+                Blingtron 3000, described as "Last Year's Model", was rendered obsolete with the introduction of the Blingtron 4000, and was therefore consigned to the Brawler's Guild. Card Trader Ami commented that the Blingtron line didn't really pick up until the 4000 series hit the vendor shelves and that few remember the Blingtron 3000, but it was a real engineering marvel in its own right.
+
+                4000
+
+                Blingtron 4000 is described as a robot of infinite wealth who likes to be called "Bling". He appears to be very friendly, wishing adventurers a nice day, and readily offers gifts to them. According to his calibrations, the gifts should invoke feelings of enjoyment and gratitude. When talked to, Blingtron 4000 asks adventurers, if they are "ready to appear visually attractive to your species", after which he changes their appearance with a short-term buff. His despawning line of "Goodbye nearby living beings! My unique presence is requested in another dimension." may be considered to be pure frivolity, or possibly a serious statement of their destination upon teleporting away.
+
+                5000
+
+                Blingtron 5000, though broadly similar to the Blingtron 4000, is notably damaged, lacking teeth and featuring numerous broken and missing components. The 4000's cheery greeting of "What is up, my primary sibling?" was replaced with a somewhat disturbing "There's a party in your heart, and all the bladed weapons are invited. Have a pleasant day."
+
+                Likewise, the 4000's "Party Mechanical" buff with the description "Dashing. Daring. Exciting. Blingtron is all of these things, and he can't wait to hit the next party scene. Get your quality time with him now, because he'll be out of here soon!" was replaced with a more threatening "Killing Time" with the description "This Blingtron unit has been called away from something important... and looks a little angry. You had better talk to him while you can."
+
+                This is further seen in their behavior with the adventurers they interact with. While the 4000 units are very polite and friendly, saying "I am pleased to offer this gift to you, . According to my calibrations, it will invoke feelings of enjoyment and gratitude. Have a nice day.", the 5000 instead directly threatens them with "You will accept this gift, and you will like it. To do otherwise will automatically engage my organic incineration weapons. Thank you."
+
+                Additionally, 5000 units will immediately attack any nearby 4000 or 5000 units, engaging in a violent fight to the death in which there can be only one winner. Destroying another Blingtron will cause the victor to gain a stack of the "Gold Star" buff, causing them to grow in size and strength.
+
+                6000
+
+                Blingtron 6000 is the result of summoning Reaves after attaching Reaves Module: Bling Mode. It uses a noticeably more neutral tone than the 4000 and 5000 units, simply stating "While I am programmed for gift distribution, my observations indicate that you are programmed for gift reception. Shall we engage in a mutually-favorable transaction?" when talked to by adventurers. 6000 units do not engage with 4000 units, but will instantly kill a 5000 unit in a single hit if attacked. When "partying" with a 6000 unit, the adventurer is teleported to a random location in Azeroth or alternate Draenor.
+
+                MK2
+
+                Blingtron MK2 is fought during the Battle of Dazar'alor.
+
+                7000
+
+                Blingtron 7000 seems to be the latest model of Blingtron, and is constructed using schematics found in Mechagon. It contains many accessories that make it appear "high tech", including an antenna on the left side of its head and a red left optic sensor. More fragile than the previous two versions, it can be easily defeated in combat by a 6000 or 5000 unit. Like the 6000 unit, it can transform a user to "party mode", but cannot teleport a user. The gifts it dispenses can include Champion Equipment, including a Makeshift Azerite Detector.
+            ]=],
+        },
+        {
+            title = "The War",
+            text = [=[
+                The worrisome darker turn in the Blingtron series that began with the 5000 units becomes far darker with the discovery of the Decoded Messages, occasionally found in the 5000's gift packages. These messages describe an ongoing secret war, in which the Blingtrons are engaged in a vast struggle against a formidable enemy which has infected the Blingtrons with a virus, later identified as a "clockwork assembly system hack". Despite the Blingtrons' efforts, organic awareness of the War is growing quickly.
+            ]=],
+        },
+    },
+})
+-- === END: blingtron ===
+
+-- === ENTRY: blood_abomination ===
+-- generated: 109b4d214409
+NS.RegisterSpecies("blood_abomination", {
+    kind = "species",
+    title = "Blood abomination",
+    subtitle = "Species",
+    source = "Blood abomination",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "blood abomination" },
+    creatureTypes = { "Aberration" },
+    facts = {},
+    summary = [=[
+        Blood abominations are a type of creature introduced in Battle for Azeroth. They could be encountered in Uldir, and are made of underrot, G'huun's corruption in Nazmir. As the Old God's rot in its purest form, their only purpose was to infect all life.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: blood_abomination ===

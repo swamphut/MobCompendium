@@ -1062,3 +1062,25 @@ NS.RegisterSpecies("krolusk", {
     },
 })
 -- === END: krolusk ===
+
+-- === ENTRY: kajamite_elemental ===
+-- generated: 75b8546a4a59
+NS.RegisterSpecies("kajamite_elemental", {
+    kind = "species",
+    title = "Kaja'mite elemental",
+    subtitle = "Species",
+    source = "Kaja'mite elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "kaja'mite elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Kaja'mite elementals (also known as kaja'mentals) are a type of elementals found at the Kaja'Coast in Zuldazar. They are a conglomerate of earth elementals and kaja'mite crystals. In combat, they use their crystalline hands to fist and slice their enemies. The Massive Kaja'mental's worldsoul memory reveals that the goblins first encountered them upon discovering kaja'mite centuries ago.
+
+        When the goblin cartels began their operations, the kaja'mentals grew hostile and attacked the workers. The adventurers were eventually tasked to put them down and recover the raw materials.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: kajamite_elemental ===

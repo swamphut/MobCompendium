@@ -506,3 +506,29 @@ NS.RegisterSpecies("undead_beast", {
     },
 })
 -- === END: undead_beast ===
+
+-- === ENTRY: undead_devilsaur ===
+-- generated: a8d3f77c613d
+NS.RegisterSpecies("undead_devilsaur", {
+    kind = "species",
+    title = "Undead devilsaur",
+    subtitle = "Species",
+    source = "Undead devilsaur",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "undead devilsaur" },
+    creatureTypes = { "Undead" },
+    facts = {},
+    summary = [=[
+        Undead devilsaurs are devilsaurs reanimated through necromancy. The blood trolls of Nazmir used these creatures to wage war on the Zandalari Empire during the Fourth War.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Undead devilsaurs are tameable by Beast mastery hunters as part of the Devilsaur exotic pet family after acquiring Simple Tome of Bone-Binding. Undead beast mastery hunters have that skill by default.
+            ]=],
+        },
+    },
+})
+-- === END: undead_devilsaur ===

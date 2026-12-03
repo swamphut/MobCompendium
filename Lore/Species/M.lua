@@ -3627,3 +3627,22 @@ NS.RegisterSpecies("microbot", {
     },
 })
 -- === END: microbot ===
+
+-- === ENTRY: mawfiend ===
+-- generated: 76e2622d4585
+NS.RegisterSpecies("mawfiend", {
+    kind = "species",
+    title = "Mawfiend",
+    subtitle = "Species",
+    source = "Mawfiend",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mawfiend" },
+    facts = {},
+    summary = [=[
+        Mawfiends are abominations associated with the Old God G'huun. Located in the region of Nazmir on Zandalar, they are somewhat made by the blood trolls, who take care of feeding them.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mawfiend ===

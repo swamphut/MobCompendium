@@ -314,4 +314,14 @@
     <Script file="Pandaria\ValleyOfTheFourWinds.lua"/>
     <Script file="Pandaria\VeiledStair.lua"/>
     <Script file="Pandaria\WanderingIsle.lua"/>
+    <Script file="Zandalar\AtalDazar.lua"/>
+    <Script file="Zandalar\BattleOfDazaralor.lua"/>
+    <Script file="Zandalar\Dazaralor.lua"/>
+    <Script file="Zandalar\KingsRest.lua"/>
+    <Script file="Zandalar\Nazmir.lua"/>
+    <Script file="Zandalar\TempleOfSethraliss.lua"/>
+    <Script file="Zandalar\Uldir.lua"/>
+    <Script file="Zandalar\Underrot.lua"/>
+    <Script file="Zandalar\Voldun.lua"/>
+    <Script file="Zandalar\Zuldazar.lua"/>
 </Ui>

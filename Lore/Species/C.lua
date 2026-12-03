@@ -2510,3 +2510,81 @@ NS.RegisterSpecies("chromatic_dragonflight", {
     },
 })
 -- === END: chromatic_dragonflight ===
+
+-- === ENTRY: crawg ===
+-- generated: 35fc5d9599b7
+NS.RegisterSpecies("crawg", {
+    kind = "species",
+    title = "Crawg",
+    subtitle = "Species",
+    source = "Crawg",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crawg" },
+    facts = {},
+    summary = [=[
+        Crawgs are beasts found in Nazmir on Zandalar. They are mostly found accompanying blood trolls. The blood trolls create crawgs by corrupting the tadpoles of Krag'wa, the frog loa, with their blood magic. Despite the corruption, he still cares about their safety even if he cannot remove the corruption.
+
+        The horns of a crawg grow at a tremendous rate starting almost immediately after they are born, and is among the hardest of natural materials found on a living species.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[- Crawgs are tameable as blood beasts once in possession of the Blood-Soaked Tome of Dark Whispers.]=],
+        },
+    },
+})
+-- === END: crawg ===
+
+-- === ENTRY: clockwerk_goblin ===
+-- generated: 8a49a28b1195
+NS.RegisterSpecies("clockwerk_goblin", {
+    kind = "species",
+    title = "Clockwerk goblin",
+    subtitle = "Species",
+    source = "Clockwerk goblin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "clockwerk goblin" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Clockwerk goblins (also referred to as sappers and bots) are a type of bipedal clockwork robots resembling goblins. They act as technicians, mechanics, scrappers, haulers, or guards, and are capable of defusing bombs. They come in purple, blue, green, red, yellow, and black variants. The black version is fueled by the Black Blood and is typically seen employed by the Venture Company and Jastor Gallywix's Darkfuse Enforcement. When in combat, they can slam their spanners, unleash a cogstorm, excite a magnetic field, channel lightning, and launch a mine, or even dismantle part of their enemy's armor and add it to their own. Others may overclock and calibrate their system to increase their attack speed, or short-circuit machines. They are also able to repair themselves or can initiate their self-destruct sequence.
+
+        They can be found in the Undermine and in some other areas of goblin operations, such as the Ringing Deeps, Zuldazar, and inside delves in Khaz Algar and were encountered during the events of the Undermine revolution. At the Writhing Fields, the Black Blood dig sites, goblin workers were getting poisoned, so Benny Gooserocket had engineer Trixxie Boltcrank of the Bilgewater Cartel come up with a solution to this problem. This involved the use of multipurpose bots in place of the goblin workers, with Trixxie being busy with breakdowns, fuel consumption, and maintenance of the bots and taking into consideration the low-but-not-zero chance that the bots might rebel against them. According to Trixxie, they were not affected by Black Blood exposure and could dig and haul with precision and efficiency. After she fixed them, they were deployed in the dig sites.
+
+        In Sidestreet Sluice, the Darkfuse kidnapped goblin mechanics and forced them to crank out as many Mr. DELVER robots as possible, with the goal to automate exploring.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In Warcraft III",
+            text = [=[
+                In Warcraft III: The Frozen Throne, the Tinker's ability Pocket Factory creates Clockwerk Goblins that explode after a few seconds.
+            ]=],
+        },
+    },
+})
+-- === END: clockwerk_goblin ===
+
+-- === ENTRY: cave_crab ===
+-- generated: 5e34a6e74cb8
+NS.RegisterSpecies("cave_crab", {
+    kind = "species",
+    title = "Cave crab",
+    subtitle = "Species",
+    source = "Cave crab",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cave crab" },
+    facts = {},
+    summary = [=[
+        Cave crabs are a type of hermit crab that reside in the Undermine and Kaja'Coast in Zuldazar. Buried amid sand and sediment, these crabs blend right into their environment. Paleshell cave crabs are said to be the tastiest variety, which may explain why they are the hardest to find.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Cave crabs are tameable by hunters as part of the Crab pet family.]=],
+        },
+    },
+})
+-- === END: cave_crab ===
