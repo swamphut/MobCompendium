@@ -2458,3 +2458,96 @@ NS.RegisterSpecies("aurelid", {
     },
 })
 -- === END: aurelid ===
+
+-- === ENTRY: argali ===
+-- generated: 553b9324068d
+NS.RegisterSpecies("argali", {
+    kind = "species",
+    title = "Argali",
+    subtitle = "Species",
+    source = "Argali",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "argali" },
+    facts = {},
+    summary = [=[
+        Argali are a type of sheep found on the Dragon Isles. They have draconic horns, and so are just mildly reminiscent of being dragon-like, as in the Dragon Isles creatures have draconic elements to them because of the magic of the space causing evolutions. Their main predators are hornstriders and rockfangs. Argali Cheese is sold by food vendors in the Ohn'ahran Plains.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Argali are tameable by hunters as part of the Gruffhorn pet family.]=],
+        },
+    },
+})
+-- === END: argali ===
+
+-- === ENTRY: arcane_revenant ===
+-- generated: 907cbda40077
+NS.RegisterSpecies("arcane_revenant", {
+    kind = "species",
+    title = "Arcane revenant",
+    subtitle = "Species",
+    source = "Arcane revenant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "arcane revenant" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Arcane revenants are arcane elemental revenants found on the Dragon Isles. They are mostly used as guardians by the blue dragonflight to protect their settlements across the Azure Span. When Neltharion had the dracthyr placed in stasis, Malygos animated the revenants to patrol the Forbidden Reach and War Creche, as well as to prevent any escape attempts. After millenia of isolation, however, many of them have gone out of control and are brimming with unstable arcane energy. The Forgotten Creation's statements reveal that they can have a name, a purpose, a personality, and even suffer from amnesia.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: arcane_revenant ===
+
+-- === ENTRY: armoredon ===
+-- generated: 541f55a7f11d
+NS.RegisterSpecies("armoredon", {
+    kind = "species",
+    title = "Armoredon",
+    subtitle = "Species",
+    source = "Armoredon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "armoredon" },
+    facts = {},
+    summary = [=[
+        Armoredons are large carnivorous reptilian beasts with draconic highlights that dwell primarily in the Ohn'ahran Plains and the Azure Span on the Dragon Isles. Armoredons are highly aggressive and prey mainly on bruffalon and vorquin. Their horns are used for building supplies by the tuskarr. The Maruuk Centaur consider unusually large armoredons such as Karkidan to be beasts blessed by the gods of the wild and honorable targets for hunters.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Armoredons are tameable by hunters as part of the scalehide pet family.]=],
+        },
+    },
+})
+-- === END: armoredon ===
+
+-- === ENTRY: amber ===
+-- generated: c722bbd0852d
+NS.RegisterSpecies("amber", {
+    kind = "species",
+    title = "Amber",
+    subtitle = "Species",
+    source = "Amber",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "amber" },
+    facts = {},
+    summary = [=[
+        Amber is the result of tree sap becoming hardened and/or fossilized. Insects or small organisms can become trapped and preserved in amber.
+
+        In Pandaria, the sap of the kypari trees in the Dread Wastes and Townlong Steppes contains magical properties. It can be hardened and shaped into objects, used as building materials, eaten as food, and contains other uses through a kind of amber magic mastered by the mantid. The first Klaxxi Paragon, Korven the Prime, found a way to use the amber's preservative properties to preserve mantid of significant power as Paragons to fight when the Mantid Empire was in a time of greatest need. Kaz'tik the Manipulator would later master the process and preserve both himself and his pet kunchong Kovok. Much of the Empire's amber and Kypari trees were corrupted or destroyed by the Sha of Fear.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Jewelcrafting",
+            text = [=[
+                There is no player-obtainable raw gem named amber, so there are no craftable designs for them. However, there are a number of cut amber gems available from vendors.
+            ]=],
+        },
+    },
+})
+-- === END: amber ===

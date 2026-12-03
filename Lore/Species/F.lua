@@ -4398,3 +4398,212 @@ NS.RegisterSpecies("flayedwing", {
     },
 })
 -- === END: flayedwing ===
+
+-- === ENTRY: folya ===
+-- generated: e8b62d1f6621
+NS.RegisterSpecies("folya", {
+    kind = "species",
+    title = "Fol'ya",
+    subtitle = "Species",
+    source = "Fol'ya",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fol'ya" },
+    facts = {},
+    summary = [=[
+        Fol'ya are beasts found in the Emerald Dream. They are similar to red pandas, but have antlers and foliage growing on their antlers, back and head.
+
+        Nyla Bushtail is a fol'ya engineer who crafts beautiful dream catchers.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Crimson Fol'ya",
+        },
+        {
+            name = "Dreaming Fol'ya",
+        },
+        {
+            name = "Fens Fol'ya",
+        },
+        {
+            name = "Fol'ya Pup",
+        },
+        {
+            name = "Foraging Fol'ya",
+        },
+        {
+            name = "Frightened Fol'ya",
+        },
+        {
+            name = "Spring Fol'ya",
+        },
+        {
+            name = "Thicket Fol'ya",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: folya ===
+
+-- === ENTRY: forbidden_reach ===
+-- generated: 23df057e70bd
+NS.RegisterSpecies("forbidden_reach", {
+    kind = "species",
+    title = "Forbidden Reach",
+    subtitle = "Species",
+    source = "Forbidden Reach",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "forbidden reach" },
+    facts = {
+        { "Affiliation", "Obsidian Warders, Dark Talons, Ebon Scales, Healing Wings, Morqut Tuskarr" },
+    },
+    summary = [=[
+        The Forbidden Reach (originally the Reach) is an island located off the coast of the Dragon Isles. It was fashioned by Neltharion the Earth-Warder to serve as a training ground for his ultimate soldiers, the dracthyr. But in the aftermath of a terrible battle, the island has lain dormant and abandoned for ages until the return of an ancient enemy causes the dracthyr to stir.
+
+        The dracthyr starting experience takes place in a special version of this zone at level 10 (originally 58).
+
+        Until patch 10.0.7 when the zone was re-opened, when a player visited the Forbidden Reach outside of the evoker starting experience by flying from the mainland Dragon Isles, they were struck by lightning until they died.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                The Forbidden Reach was once fashioned by Neltharion the Earth-Warder himself to be the secret training grounds of the black dragonflight and of its would-be ultimate soldiers. The Reach has since descended into a broken and deserted landscape, lost to the ravages of time. Those few dragons who remember the island know that it is taboo to visit, as it is a place where something dreadful fell. Those who have braved the shores found little of consequence in this cauldron-like caldera apart from a shattered landscape and nature-claimed ruins half buried by magma. Deep beneath the surface, vast underground chambers contain legions of dracthyr, resting in magical stasis for thousands of years.
+
+                Malygos once assigned three blue dragons (Andesigos, Lapisagos and Venagosa) and loyal drakonid troops, known as the Spellsworn, to ensure the dracthyr stayed locked underground forever.
+            ]=],
+        },
+        {
+            title = "Quests",
+            text = [=[
+                Quests in the Forbidden Reach play out as part of the dracthyr starting experience for evokers, leading them to explore much of the island as well as kick off the story of the Dragonflight campaign. Dracthyr of other classes also start here, but depart for the main cities after just a few minutes.
+
+                Later, players return in patch 10.0.7 for the Forbidden Reach storyline.
+            ]=],
+        },
+        {
+            title = "Wild creatures",
+            text = [=[
+                - Argali
+                - Beetle
+                - Crab
+                - Scythid
+                - Slyvern
+                - Ottuk
+                - Threshadon
+                - Thunder lizard
+            ]=],
+        },
+        {
+            title = "Zskera Vaults",
+            text = [=[
+                The Zskera Vaults drives most exploration and treasure finding in the Forbidden Reach. Use a Zskera Vault Key or 28 from Forbidden Hoards, rare elites, and small treasures to open all the vault doors in the active vault. Vaults are randomized per-player and per-week, but are not timed. Many, many mounts, pets, cosmetics, and quest-starting items can be found inside.
+            ]=],
+        },
+        {
+            title = "Onyx Annulet and Primordial Stones",
+            text = [=[
+                The Onyx Annulet is a mechanically similar to the Pocket-Sized Computation Device from Mechagon Island. It is a ring with 3 sockets that can be fitted with three of 25 Primordial Stones with unique trinket-style effects.
+            ]=],
+        },
+        {
+            title = "Primal Infused armor",
+            text = [=[
+                Account-bound loot tokens drop somewhat frequently across the reach, which can be turned into item level 385 Primal Infused armor. This serves as both catch-up gear, and part of an eight-piece set.
+                20em
+
+                Additionally, Primalist Weapon, Primalist Necklace, Primalist Cloak, Primalist Ring, and Primalist Trinket tokens can also drop. Once turned into equippable armor, it can be upgraded at any item upgrader (like Researcher Baneflare at Morqut Village) with an Untapped Forbidden Knowledge to reach item level 395.
+            ]=],
+        },
+        {
+            title = "Rare spawns",
+            text = [=[
+                Rare-elites
+                - Wyrmslayer Angvardi
+                - Mad-Eye Carrey, First Mate Ovdah, Navigator Bi-Yun
+                - Duzalgor
+                - Warden Entrix
+                - Gahz'raxes
+                - Galakhad
+                - Grugoth the Hullcrusher
+                - Ishyra
+                - Bonesifter Marwak
+                - Ookbeard
+                - Pyrachniss
+                - Reisa the Drowned
+                - Lady Shaz'ra
+                - Veltrax
+                - Volcanakk
+                - Vraken the Hunter
+                Rares
+                - Kangalo (Herbalists)
+                - Loot Specialist (varies)
+            ]=],
+        },
+        {
+            title = "Events and chests",
+            text = [=[
+                - Froststone Vault Primal Storm
+                - Storm-Bound Chest / Trial of Storms
+                - Forbidden Hoard (multiple locations)
+            ]=],
+        },
+        {
+            title = "Flags, glyphs, and races",
+            text = [=[
+                - Dragonscale Expedition Flags
+                  - Caldera of the Menders Expedition Flag
+                  - The Lost Atheneum Expedition Flag
+                - Dragon Glyphs (Forbidden Reach Glyph Hunter)
+                  - Winglord's Perch Glyph
+                  - Talon's Watch Glyph
+                  - Froststone Peak Glyph
+                  - Dragonskull Island Glyph
+                  - Stormsunder Mountain Glyph
+                  - The Frosted Spine Glyph
+                  - Talonlords' Perch Glyph
+                  - Caldera of the Menders Glyph
+                - Dragonriding races (Forbidden Reach Racing Completionist)
+                  - Aerie Chasm Cruise, west of Stormsunder Crater
+                  - Caldera Coaster, Skyward Watch
+                  - Forbidden Reach Rush, Old Weyrn Grounds
+                  - Morqut Ascent, Morqut Islet
+                  - Southern Reach Route, northeast of Broken Seaboard
+                  - Stormsunder Crater Circuit, Stormsunder Crater
+            ]=],
+        },
+        {
+            title = "Achievements",
+            text = [=[
+                - Exploration
+                  - You Know How to Reach Me (meta)
+                  - Adventurer of the Forbidden Reach
+                  - Champion of the Forbidden Reach
+                  - Explore the Forbidden Reach
+                  - Forbidden Spoils
+                  - Librarian of the Reach
+                  - Scavenger of the Forbidden Reach
+                  - Hoarder of the Forbidden Reach
+                  - Under the Weather
+                  - While We Were Sleeping
+                  - X Marks the Spot (achievement)
+                  - Scroll Hunter
+                - Zskera Vaults
+                  - Door To Door
+                  - Door Buster
+                  - Every Door, Everywhere, All At Once
+                - Dragonriding
+                  - Forbidden Reach Glyph Hunter
+                  - Forbidden Reach: Gold
+                  - Forbidden Reach Advanced: Gold
+                  - Forbidden Reach Reverse: Gold
+                  - Forbidden Reach Racing Completionist
+            ]=],
+        },
+    },
+})
+-- === END: forbidden_reach ===

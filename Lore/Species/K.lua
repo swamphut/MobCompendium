@@ -1230,3 +1230,26 @@ NS.RegisterSpecies("kareshi_automaton", {
     },
 })
 -- === END: kareshi_automaton ===
+
+-- === ENTRY: kakapo ===
+-- generated: cf69352a8399
+NS.RegisterSpecies("kakapo", {
+    kind = "species",
+    title = "Kakapo",
+    subtitle = "Species",
+    source = "Kakapo",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "kakapo" },
+    facts = {},
+    summary = [=[
+        Kakapo are flightless parrots with long lifespans. They hop along the ground and shake fruits from trees. They have been found on the Dragon Isles and on the Isle of Dorn.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[- Poro is a rare drop from Island Expeditions and Dread Chain Salvage.]=],
+        },
+    },
+})
+-- === END: kakapo ===

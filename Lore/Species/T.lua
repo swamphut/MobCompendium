@@ -3996,3 +3996,178 @@ NS.RegisterSpecies("tarachnid", {
     },
 })
 -- === END: tarachnid ===
+
+-- === ENTRY: timbertooth ===
+-- generated: 0a644e849fb0
+NS.RegisterSpecies("timbertooth", {
+    kind = "species",
+    title = "Timbertooth",
+    subtitle = "Species",
+    source = "Timbertooth",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "timbertooth" },
+    facts = {},
+    summary = [=[Timbertooths are a type of beaver found on the Dragon Isles.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Timbertooths are tameable by hunters as part of the Rodent pet family.]=],
+        },
+    },
+})
+-- === END: timbertooth ===
+
+-- === ENTRY: tarasek ===
+-- generated: ec3ab0c9db55
+NS.RegisterSpecies("tarasek", {
+    kind = "species",
+    title = "Tarasek",
+    subtitle = "Species",
+    source = "Tarasek",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tarasek" },
+    facts = {
+        { "Leader", "Various pack leaders" },
+        { "Faction", "Primalists, Independent, Formerly:, Sundered Flame, Neltharion, Dragonflights" },
+    },
+    summary = [=[
+        Tarasek are dragonkin native to the Dragon Isles. They are highly adaptive, peerless hunters able to channel elemental energies. Their physiology depends on what force, if any, they were infused with. Like many creatures of the Dragon Isles, the tarasek bear limited draconic traits yet are believed to have evolved independently of the primal dragons. Originally, the tarasek lived a rustic and wild existence that lacked the defined social structures of their respective dragon allies.
+
+        Neltharion considered them little more than fodder and targets for the training of the dracthyr, but they are cunning hunters, unpredictable and wild, and deadly when encountered in packs. During the war against the Primalists, many joined either the Primalists or the Sundered Flame, infusing themselves with the elements and becoming even more dangerous.
+
+        Over twenty thousand years ago, the original drakonid were transformed from tarasek, uplifted by the Dragon Aspects in the same manner that the titans uplifted proto-dragons into dragons.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Embertooth",
+            leader = "Bluescale",
+            location = "Passage of Time, Thaldraszus",
+            zones = { "Passage of Time", "Thaldraszus" },
+            requireName = true,
+        },
+        {
+            name = "Brimstone",
+            leader = "General Zskorro",
+            location = "Brimstone Garrison, Zaralek Cavern",
+            zones = { "Brimstone Garrison", "Zaralek Cavern" },
+        },
+        {
+            name = "Shadeslash",
+            leader = "Shadeslash Trakken",
+            location = "Waking Shores",
+            zones = { "Waking Shores" },
+        },
+        {
+            name = "Rimetalon",
+            leader = "Tikarr Frostclaw",
+            location = "Primalist Future, Thaldraszus",
+            zones = { "Primalist Future", "Thaldraszus" },
+            requireName = true,
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "War of the Scaleborn",
+            text = [=[
+                Over 20,000 years ago, Fyrakk was the first proto-dragon to speak up against the titans and dragonflights, and the first to imbue himself with elemental magics and become a Primal Incarnate. He was also the one who rallied an army of proto-dragons and tarasek, forming what would become the Primalists. Many tarasek were driven to the cause of Iridikron as he spread false rumors and propaganda that the Dragon Aspects were abducting legions of tarasek to transform into subservient drakonids.
+
+                When the black dragon Ikronia fled the Dragon Isles to ask help from her brother, Iridikron, he tasked her with burning down mortal villages so that mortals would come to fear ordered dragons and flock to the Primalists to fight them. The two slaughtered tarasek for fifty summers. Eventually, during an attack on a tarasek village on the Forbidden Reach, Ikronia was spotted and captured by black dragon patrols. Thousands of tarasek died during the war.
+
+                Despite this, some tarasek still sided with the Aspects against the Primalists. All tarasek that sided with the Aspects were eventually turned into drakonid. To serve the Aspects, they must be accelerated through Order magic to evolve into the various drakonid forces.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            text = [=[
+                When the Primalists invaded the Stormsunder Crater at the Forbidden Reach, they began to recruit the vicious tarasek to their cause. As the dracthyr headed out to rescue their allies, Scalecommander Azurathel directed his forces in thinning the numbers of tarasek in the area. Tarasek fought alongside other Primalist forces throughout the war, most notably in the Forbidden Reach, Vakthros Summit, and Vault of the Incarnates. Others joined the Sundered Flame, where they often served as workers and scavengers. One independent group, the Embertooth, would begin robbing supplies from both the Dragonscale Expedition and Valdrakken Accord, though they were driven back by Waywatcher Alvi and adventurers.
+
+                In the Primalist Future, a potential future where the Primal Incarnates have won the war against the Dragon Aspects, some tarasek could be seen among the Primalists' forces.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            text = [=[
+                Tarasek were among the races abducted by the Domanaar to fight in Voidscar Arena for their entertainment.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                They tend to hoard things like trinkets and trophies by the dozens.
+
+                In Thaldraszus, tarasek use a poisonous sap on their spears which they harvest from venomsprouts.
+            ]=],
+        },
+    },
+})
+-- === END: tarasek ===
+
+-- === ENTRY: trap ===
+-- generated: 1de397ed8eb3
+NS.RegisterSpecies("trap", {
+    kind = "species",
+    title = "Trap",
+    subtitle = "Species",
+    source = "Trap",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "trap" },
+    facts = {},
+    summary = [=[
+        A trap is a grounded object, often concealed, that produces an effect as an enemy comes within its range. The ability to set traps is a defining feature of the hunter class. Traps can also sometimes be found in the game environment, usually in instances. Rogues can locate traps with Detect Traps and disarm them with Disarm Trap.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Hunter traps",
+            text = [=[
+                Hunters can set the following traps:
+                - Freezing Trap - A trap that freezes the first enemy that approaches, preventing all action for a limited time. Any damage caused will break the ice.
+                - Explosive Trap - A trap that explodes when an enemy approaches, causing Fire damage and additional fire damage over 20 sec to all within 10 yards.
+
+                - Immolation Trap - A trap that will burn the first enemy to approach for fire damage over 15 sec.
+
+                - Ice Trap - A trap that creates an ice slick around itself for 30 sec when the first enemy approaches it. All enemies within 10 yards will be slowed by 60% while in the area of effect.
+                - Snake Trap - A trap that releases several venomous snakes to attack the first enemy to approach.
+            ]=],
+        },
+        {
+            title = "Environment traps",
+            text = [=[
+                - Supply Crate - Found throughout Stratholme. Some crates are traps that poison players and spawn Plagued Rats, Plagued Insects, or Plagued Maggots when opened.
+                - Suppression Device - Found in the room leading up to Broodlord Lashlayer in Blackwing Lair. This trap give off a Suppression Aura that reduces movement speed by 80%, time between attacks by 400%, and casting time by 80%.
+                - Proximity Bomb - Thrown by Shadowmoon Technicians in The Blood Furnace. If not disarmed, it will explode causing AoE damage.
+                - Land Mine - Found in Sparksocket Minefield in Storm Peaks. Rogues can disarm these to make Just Around the Corner a bit easier.
+                - Spirit Alarm - Four are found in Icecrown Citadel in the rooms before Lord Marrowgar. When tripped, a Deathbound Ward is released from the wall.
+                - Inconspicuous Lever - A sort of "reverse trap" found in Icecrown Citadel. When pulled, it safely disables the deadly fog guarding the area beyond Deathbringer's Rise.
+                - Geist Alarm - Two are found in Icecrown Citadel in the Plagueworks hallway containing Stinky and Precious. When tripped, a pack of Vengeful Fleshreapers ambush the group.
+            ]=],
+        },
+    },
+})
+-- === END: trap ===
+
+-- === ENTRY: time_elemental ===
+-- generated: 56cbd61c2108
+NS.RegisterSpecies("time_elemental", {
+    kind = "species",
+    title = "Time elemental",
+    subtitle = "Species",
+    source = "Time elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "time elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Time elementals are a type of elemental that embodies time.
+
+        When the infinite dragonflight attacked the Temporal Conflux to corrupt the Bronze Oathstone, they forced the energies of time to aggression, and many time elementals began to attack the temple. After the stasis bubble around the temple was destroyed, all the time energy released manifested a Colossal Causality that attacked the adventurers and the Timewalkers.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: time_elemental ===

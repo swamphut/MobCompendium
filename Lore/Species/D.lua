@@ -1168,13 +1168,13 @@ NS.RegisterSpecies("dragonspawn", {
 -- === END: dragonspawn ===
 
 -- === ENTRY: drakonid ===
--- generated: 0791e094d0ef
+-- generated: 556e8af02f99
 NS.RegisterSpecies("drakonid", {
     kind = "species",
     title = "Drakonid",
     subtitle = "Species",
     source = "Drakonid",
-    aliases = { "black_drakonid", "twilight_drakonid", "blue_drakonid", "infinite_drakonid", "red_drakonid" },
+    aliases = { "black_drakonid", "twilight_drakonid", "blue_drakonid", "infinite_drakonid", "red_drakonid", "bronze_drakonid", "green_drakonid" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "drakonid" },
     facts = {
@@ -4021,3 +4021,431 @@ NS.RegisterSpecies("dredbat", {
     },
 })
 -- === END: dredbat ===
+
+-- === ENTRY: dreamsaber ===
+-- generated: 5aaff0e68cf3
+NS.RegisterSpecies("dreamsaber", {
+    kind = "species",
+    title = "Dreamsaber",
+    subtitle = "Species",
+    source = "Dreamsaber",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dreamsaber" },
+    facts = {},
+    summary = [=[
+        Dreamsabers are saber cats found in the Emerald Dream and Amirdrassil. These saber cats have runic wood growing around their legs, rear, and mane. The glowing wood resembles armor found on mounts. They are known to toy with their prey before consuming it. Some sabers are known to be ferocious but lazy. However, after soaking in the daylight, their body flames are brighter. Winter night dreamsabers are nocturnal creatures and can hibernate for days on end.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Dreamsabers are tameable by hunters part of the Cat pet family.]=],
+        },
+    },
+})
+-- === END: dreamsaber ===
+
+-- === ENTRY: dreamstag ===
+-- generated: 287de63a6f63
+NS.RegisterSpecies("dreamstag", {
+    kind = "species",
+    title = "Dreamstag",
+    subtitle = "Species",
+    source = "Dreamstag",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dreamstag" },
+    facts = {},
+    summary = [=[
+        Dreamstags, also called gladeharts, are a type of deer found in the Emerald Dream. These deer have runic stones hovering above their antlers and foliage growing from their bodies, with it mainly concentrated around their back, head, and mane. Young dreamstags' pelts glow with the colors of the Dream, and others glow with moonlight. Some dreamstags are known to rise from the ashes of fallen leaves. Dreamstag fawns are known to eat cheese.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Dreamstags are tameable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: dreamstag ===
+
+-- === ENTRY: djaradin ===
+-- generated: e6a1c520b9ed
+NS.RegisterSpecies("djaradin", {
+    kind = "species",
+    title = "Djaradin",
+    subtitle = "Elemental half-giant",
+    source = "Djaradin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "djaradin" },
+    creatureTypes = { "Elemental", "Giant" },
+    facts = {
+        { "Type", "Elemental half-giant" },
+        { "Leader", "Qalashi:, Warlord Sargha, Zaqali:, Djaradin Elders, Warlord Kagni" },
+        { "Faction", "Qalashi tribe, Zaqali tribe, Primalists, Independent" },
+    },
+    summary = [=[
+        The djaradin are a race of elemental half-giants native to the Waking Shores of the Dragon Isles. They are ancient rivals to the dragons, powerful beings with mastery over earth and fire, dedicated wholly to hunting them to extinction. During the course of the War of the Scaleborn, the djaradin notably allied with the Primalists so they could end the reign of the Dragon Aspects. The djaradin went into slumber following the Great Sundering and have since reawakened with the return of the isles, resuming their age-old conflict against the dragonflights.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Qalashi tribe",
+            text = [=[
+                The Qalashi are a djaradin tribe located in the Waking Shores, formerly led by Warlord Sargha, and are the fiercest of dragon hunters. According to tales, in ancient times, a legendary Qalashi warlord conquered the weaker djaradin tribes and united their strongest members under the Qalashi banner. Settlements: Scalecracker Keep, Dragonbane Keep, Flayscale Camp
+            ]=],
+        },
+        {
+            name = "Zaqali tribe",
+            text = [=[
+                The Zaqali are a djaradin tribe located in Zaralek Cavern. Led by the Zaqali Elders, and presumably Warlord Kagni before the elders' awakening, they are far more magically talented than the Qalashi and are also renowned smiths. Settlements: Zaqali Caldera, Igira's Watch, Elders' Gift, Slagfell Hold
+            ]=],
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Djaradin are half-giants who are said to have originated from earth giants. In ancient times, the djaradin elders enacted an unknown ritual that imbued their race with the essence of fire, allowing them to wield fire magic alongside the earth magic they already possessed. This ritual also seemingly made them immune, or at least heavily resistant, to heat, as djaradin have proven multiple times. For example, there are instances of djaradin being submerged in lava for several days without harm, while others have described the fires of molten rock attacks from a molten giant as "tickling". Their skin is covered in markings that dance with living flames. These markings are a testament to a djaradin's accomplishments and power, and thus lower-ranking djaradin, such as Qalashi Trainees, for example, do not possess them. Some Zaqali djaradin, such as Shrinekeeper Qanosh, have been seen with flame markings that glow a purple hue, possibly due to their use of shadowflame.
+
+                Djaradin have extremely long lifespans, with some having been around since before the War of the Scaleborn. It is unknown if they can die of natural causes, and older djaradin show little sign of aging. Other than graying hair and wrinkles, elder djaradin are as powerful or even more powerful than those younger than them. Djaradin are strong enough to grapple dragons and pull them from flight. There seems to be no difference between a djaradin man and woman when it comes to their physical strength. Their skin color is described as being an "inky deep-blue". Djaradin hair comes in a variety of colors including black, red, auburn, brown, and white.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Djaradin society is built on strength. The strongest serve as examples for others to fight all the harder. They are generally a hostile race, apparently to the point of even drinking the blood of their enemies, but not all djaradin are interested in attacking everyone they see; some might just watch people go around, deeming them too weak to be worthy prey. There is even a case of a djaradin joining a fighting tournament simply because they enjoy the sport of fighting.
+
+                Djaradin have been shown to respect individuals who prove their strength and determination, even outside their race. Long ago, when the djaradin tribes had not yet united under the Qalashi banner, legends tell of an outsider ship landing on the shores of the Dragon Isles. A warband of half-giants, led by their king, carved their way through the land. The disorganized djaradin tribes initially fell to the half-giants, but eventually, the half-giants were defeated. In the end, their king stood alone on the battlefield against armies from all the djaradin tribes. For eight days and nights, he fought relentlessly, refusing to fall. This earned him a place among the djaradin, and he joined the Qalashi tribe as a dragonhunter, slaying countless dragons over the years. Ultimately, he fell in battle with a powerful dragon a hundred times his size, arriving as an outsider but dying as a djaradin.
+
+                Another similar tale speaks of Hraxian, a powerful black dragon who took part in the final stand between the draconic army led by Neltharion and the djaradin elders. In a bid to buy time for Neltharion's plan, when it seemed like the dragons were not going to last, Hraxian roared a challenge of single combat to the djaradin—a challenge they readily accepted. The djaradin have a need to prove themselves the strongest—a weakness Hraxian exploited. One by one, the djaradin faced Hraxian, and one by one, they fell. Each battle drained Hraxian's blood and his life until there was none left. Hraxian died on his feet, with his eyes open, staring them down. As the djaradin waited for the next challenge roar that never came, Neltharion banished the Elders, and the djaradin fled. However, a few djaradin advanced. They collected the weapons of the fallen and planted them in the ground around Hraxian. Then they left, leaving his body untouched. It is the only time the djaradin were seen behaving in such a way toward a dragon.
+
+                The djaradin aren't known for being diplomatic, but they have occasionally shown a willingness to ally with other factions in order to defeat a common enemy. For example, they allied with the Primalists and the Druids of the Flame recently against the Aspects and the dragonflights. There has also been at least one known case in their history where they entered into a trading agreement with another race, as seen during the War of the Ancients when an Iskaara tuskarr ventured to the djaradin of Zaralek and initiated a trade agreement. Fish from the seas were exchanged for powerful dragonslaying implements. The fish were very well received by the djaradin. When the Iskaara trader stopped returning with more fish, a series of riots broke out, and many structures were destroyed as a result. It seems the popularity of lava pool fishing rose during this time, as many djaradin decided to slake their desire for fish themselves.
+
+                Cave paintings left behind by the ancient djaradin can be found inside various caves in the Waking Shores, where they describe part of their history and way of life. They make sculptures out of igneous rocks. The djaradin use stone tablets to record information such as complaints, recipes, personal journals, boastings, prayers, etc., using an ancient script. The djaradin tell many tales and legends about their history.
+
+                Djaradin eat a lot of dragon meat, usually roasted over a pit of lava and served with some roasted vegetables. Some djaradin dishes include: Charred Hornswog Steaks, Qalashi Goulash, Riverbeast meat soup, and Zaqali Hotpot.
+
+                The djaradin use dragon parts for a myriad of purposes. Dragon bones, skin, teeth, fangs, or skulls can be seen in almost every item the djaradin craft. Warhorns made with dragon horns, large dragonbone dice carried by many djaradin, and bone needles capable of piercing corehound hides without breaking or melting, are just a few of the numerous dragon-part objects that can be observed around a djaradin settlement. Besides dragons, they also use lava and its byproducts for various purposes, from simple items like pumice hand chalk to their obsidian tools and even their buildings, which are also made out of obsidian. Furthermore, they practice lava blowing. Once the djaradin discovered oil, there was nothing they wouldn't use it for. Fires, weapons, and recreation were all impacted by this discovery. The djaradin gather Inferno Pod seeds when they are just flowering and use them to get their forges to near-molten temperatures. They also make woven lavareed baskets that are heat resistant and similar in design to a tuskarr woven crab trap.
+            ]=],
+        },
+        {
+            title = "Clothing and equipment",
+            text = [=[
+                Djaradin wear clothes made of stitched dragon skin and dragon wings. Their armor is made out of carved obsidian and engraved with djaradin markings. Some of their armor is encrusted with igneous rocks. They use dragon bones, skulls, and teeth, often-times from young dragons, as ornaments. They also use rocks with minor decorations in them as adornments. Dragon skulls are also used to make celebratory trophy masks. Some djaradin carry what seem to be giant dragon-shaped obsidian pillars on their backs, while djaradin spellcasters have been observed carrying massive lava-filled cauldrons or lava totems.
+
+                Djaradin weapons are made out of obsidian. Smiths pull the weapons out of lava pools, which then harden as they cool. The weapons are then carved but retain some of the shape they had when they were pulled. Some djaradin weapons are equipped with burning cores that not even a great water elemental could extinguish. Blades are often engraved with runes where one can read phrases such as "from the heart of the volcano to the heart of a dragon." Some weapons have handles that are enchanted to ward off heat. As with everything when it comes to djaradin creations, bones or other materials scavenged from dragons are utilized in the making of these weapons, usually as handles or decoration. Many djaradin carry shanks made out of dragon teeth.
+            ]=],
+        },
+        {
+            title = "Hunting and warfare",
+            text = [=[
+                Dragon hunting is at the heart of djaradin culture. They believe that what one fights is what they become. If a djaradin hunts weak prey, they become weak, and so they are dedicated to seeking out strong opponents, finding this strength in dragons. They usually hunt in groups, though djaradin have also been known to stalk dragons by themselves. Djaradin who are physically unfit to join dragon-hunting parties instead spend their time in camp as laborers. The djaradin employ colossal spears and bolts in their age-old pursuit of dragons, wielding weaponry that has seen minimal evolution despite their enduring prominence. The spears the dragon hunters use have serrations along the edges of the blade, which twist backward into cruel barbs. Once it pierces dragon flesh, it cannot be removed.
+
+                Even in small numbers, djaradin prove to be formidable opponents when allowed to engage in battle on their own terms. It is far better to bring the fight to them, leaving as little time to react as possible. The djaradin employ war parties to raid enemy settlements, which generally include a magmammoth. The djaradin have no regard for the bodies of their enemies. They break the bones of the dead and take their personal keepsakes as souvenirs. They also have no care for nature and are willing to destroy it if it will hurt their foes.
+            ]=],
+        },
+        {
+            title = "Beasts",
+            text = [=[
+                The djaradin have enslaved many elemental beasts, which are used for various purposes:
+                - Magmammoths - Fire mammoths that live near lava, commonly used as ground mounts, beasts of war, and beasts of burden.
+                - Molten phoenixes - Phoenixes found in the Dragon Isles, used as hunting pets.
+                - Blazing Dreadsqualls - Dread ravens transformed by Qalashi Flamemasters and used by the Qalashi as flying mounts.
+                - Lava worms - Qalashi djaradin have been observed summoning lava worms in battle.
+                - Core hounds - One-headed core hounds found in Zaralek Cavern are used by the Zaqali as hunting beasts.
+                - Shalewings - Flying elemental beasts found in Zaralek, used by the Zaqali for similar purposes to molten phoenixes.
+                - Rock cobras - Elemental cobras, used by the Zaqali in Slagfell Hold.
+                - Magma serpents - Zaqali djaradin have been seen summoning magma serpents during combat.
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                The djaradin are masters of earth and fire elemental magic. Their stonebinders could have broken the very foundations of the Obsidian Citadel if they hadn't been stopped by Wrathion's allies. Their mastery over fire magic is so advanced that they can even light ice on fire. The Qalashi were able to burrow an entire army underground and into Neltharus. They are also known to bind fire elementals through the use of enchanted rings. The Grand Flame was able to bind a large lava elemental to her will using rocks from a molten giant and hoped, with practice, to bind the molten giant itself eventually. Earth elementals have also been seen bound by the djaradin. Aside from earth and fire, the Zaqali tribe is also known to practice shadowflame magic.
+
+                The djaradin use rune magic. Their casters use dragonbone totems that are carved with such magic runes. The Zaqali use flame totems that brim with molten lava, glowing through cracks in the carved stone. They also use flamesight totems, which are powered by Flamesight Runes, allowing their scouts to use Far Sight. Qalashi casters are also known to use roughly hewn lava rocks, smoldering with latent fire, to concentrate the power of their spells.
+            ]=],
+        },
+        {
+            title = "Faith",
+            text = [=[
+                The djaradin revere their legendary elders to the point of calling to them to "take them" when they die. Igira, in particular, is held in high esteem, with many djaradin calling for her specifically to "see them." Votive stones with carved faces, used as offerings to some unknown djaradin deity, have been found by archaeologists. The Zaqali djaradin honor the strength of the earth and the ferocity of fire. The Zaqali Caldera is a place of violence, yet they revere it. They are ritualistic dragonkillers, and their accoutrements are meant for ceremony as much as for warfare. Thus, some Zaqali carry obsidian prayer beads and volcanic herb sachets with them. They are also known to cremate their dead and carry their ashes in urns. When these urns are disturbed or damaged, the soul of the deceased has been known to appear.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Ancient times",
+            -- Mentioned: earth giants, Waking Shores, Tarjin the Blind#Quotes, Dragon Aspects, dragonflight, primal dragons
+            -- zones = { "" },
+            text = [=[
+                Djaradin legends say that their people were once the first earth giants to walk the surface of Azeroth. Shaping earth and mountains, they formed the Waking Shores with their fists. Before the creation of the Dragon Aspects and the formation of the five great dragonflights, the ancient djaradin, who had yet to be imbued with fire magic, hunted primal dragons and left many cave paintings around the Waking Shores. When the flights started building their new kingdom in the Dragon Isles, they tried approaching the djaradin, only to be met with deadly force. When the terrain of the Waking Shores was reshaped by the black dragonflight, the djaradin, who inhabited many of the magma-filled caves in that land, started taking particular delight in hunting black dragons down.
+
+                Legends further speak of how four ancient djaradin elders enacted an unknown ritual, the process of which remains a mystery, but when they emerged from burrowing deep within the earth, they wielded powers of fire and magma. They shared this blessing with the rest of their kind, creating the djaradin as they are known today.
+
+                During the early battles between the djaradin and the dragonflights, legends say that the four djaradin elders' mastery over earth and fire initially caught the dragons off guard, leading to many casualties. However, Neltharion emerged from the Obsidian Citadel with his armies to stop their advance. Despite being outnumbered, the elders outmatched the dragons. Battling with honor, the elders eventually fell to Neltharion's dishonorable tactics and trickery, according to the legend. Nonetheless, they secured a permanent foothold for the djaradin on the surface, which remains to this day. Some believed the elders did not die that day but retreated deep into the earth to slumber and regain their strength. However, it seems like it was Neltharion, when he banished the elders, that forced them to fall into this slumber.
+
+                Djaradin tell that in ancient times their tribes were disorganized, with rival warlords fighting for dominance. However, a Qalashi tribe warlord redirected her tribe's focus from internal battles to hunting powerful dragons. While other tribes weakened by preying on the weak, the Qalashi grew stronger. Eventually, the Qalashi warlord easily conquered the weaker tribes, uniting their strongest members under her leadership. Forged in battle, the Qalashi launched a legendary rampage against the dragons, achieving the greatest slaughter of dragons, for a single day, in djaradin history. However, despite all her accomplishments, the Qalashi warlord never matched the raw power of the four elders. Over time, the warlord lost ground to the dragons, forcing her people back into their mountain footholds.
+
+                Some time after the construction of Aberrus, the Shadowed Crucible, Neltharion's secret laboratory in Zaralek Cavern, the black dragonflight managed to capture Rashok, one of the djaradin elders. At first the black dragon Aspect only meant to remove the djaradin threat from the field. But Neltharion would later use the elder as a source of living flame with which he would experiment in his laboratory. The Zaqali tribe believe that he was abducted while he slumbered in his shrine.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Waking Shores, War of the Scaleborn, Forbidden Reach, Scalecracker Peaks, Obsidian Citadel, Alexstrasza
+            -- zones = { "" },
+            text = [=[
+                During the War of the Scaleborn, capitalizing on the dragons' war in the Forbidden Reach, the djaradin tribes pushed east into the Waking Shores, seeking to capture Scalecracker Peaks. The Qalashi, in particular, killed black and red dragons with reckless abandon, stole ballistae from the front lines, and actively tried to compromise the Obsidian Citadel's walls. The dragon queen, Alexstrasza, commanded a force of elder drakes to deal with the djaradin incursion.
+
+                A djaradin tale set around this time claims that, after her defeat at Scalecracker Keep, the legendary Qalashi warlord who united the tribes sought the elders' strength deep within the earth. During her journey, she encountered Iridikron, the Incarnate of Earth. Iridikron offered the desperate warlord an alliance so they could end the reign of the Dragon Aspects. The warlord agreed, stating that she would do anything to defeat the Aspects, and so the alliance between the Primalists and djaradin, named the Magma Pact, was formed. While some djaradin objected, most agreed that it was necessary for them to survive.
+
+                In truth, it was Igira the Cruel, one of the djaradin elders, mysteriously awake, that led an allied force into the Scalecracker Peaks, taking advantage of Alexstrasza's and Neltharion's absence in the Waking Shores. After fifteen moons, she suffered a crushing defeat at the talons of the red and black dragonflights, who then chased the djaradin from their ancestral lands. Iridikron would later meet with Igira, who had much influence among the djaradin tribes, and offer her an alliance against the Aspects, to which Igira begrudgingly agreed.
+
+                The djaradin helped the Primalists capture dragons, which were sent to Harrowsdeep, Iridikron's lair, in order to stop the black dragonflight from simply utilizing their mastery over earth magic to crush the place. They then took part in the last battle of the war when the Aspects invaded Harrowsdeep, battling against the mighty dragon leaders and their troops. Igira even faced the dragon queen herself in single combat for a while before being forced to retreat. In the end, the Primalists and the djaradin lost the battle, with Neltharion's capture of Iridikron signaling the end of the war.
+
+                Eventually the Zaqali tribe of djaradin arrived in Zaralek Cavern, where they discovered the djaradin elders: Igira, Vakan, and Gholna slumbering, while Rashok was missing and imprisoned inside Aberrus. Igira presumably having joined, or rejoined, the other two elders after her defeat in the Scaleborn War. The Zaqali were, however, unable to rouse the elders, and would settle around the Zaqali Caldera, praying for them to awaken one day.
+            ]=],
+        },
+        {
+            title = "Battle of Traitor's Rest",
+            -- Mentioned: Azerothian Archives, Azure Span, Zaralek Cavern, Battle of Traitor's Rest, tuskarr, centaur
+            -- zones = { "" },
+            text = [=[
+                Archeological findings by the Azerothian Archives in the Azure Span and Zaralek Cavern tell that the djaradin took part in the Battle of Traitor's Rest between Neltharion's troops and all the cultures of the Dragon Isles during this period. According to these findings, the tuskarr, who were anticipating an attack by Neltharion, reached out to the djaradin after diplomatic talks with the centaur fell through. The djaradin in Zaralek traded powerful dragonslaying implements for fish from the sea with the tuskarr. During the battle, Gharrin, a djaradin of an unknown clan, led the djaradin troops that had allied with the tuskarr and the other races, and he offered to "bait" Doomshadow, the two-headed monster that Neltharion sent to harangue them. However, as Doomshadow made its attack, it was revealed that Gharrin was a turncoat and in league with Neltharion. He and his men fought against the tuskarr and their allies, though in the end, they lost the battle. Gharrin was killed during the battle by Umtila, the tuskarr leader.
+
+                When the Great Sundering happened, the primal elements that once shaped the landscape of the Dragon Isles went dormant, and the dragons themselves departed in order to take care of the newly fractured world, closing off the isles to the outside in the process. This event caused the djaradin to also go into a deep slumber underground that would last for millennia.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Obsidian Citadel, Neltharus, keep, Obsidian Outcasts, dragonkin, Ribbit#Gossip
+            -- zones = { "" },
+            text = [=[
+                When the Dragon Isles were reopened, the djaradin woke up from their slumber as well. They quickly set their aim on capturing the Obsidian Citadel and chose Neltharus as the point of entry for their attack. They were surprised when they found it deserted and quickly laid claim to its secrets for themselves, as well as claiming the rest of the citadel above. The djaradin also claimed a nearby keep which had become the home of the Obsidian Outcasts after the dragons left the isles, forcing the group of black dragonkin to flee.
+
+                Around the same time, the Dragonscale Expedition arrived in the isles, a force of djaradin from Scalecracker Keep attacked and destroyed Dragonheart Outpost. This alerted the Red dragonflight and their allies, who then mounted a swift counterattack on Scalecracker Keep, slaying many djaradin in the process, including the leader of the attack, Meatgrinder Sotok.
+
+                Soon, the djaradin in the Obsidian Citadel came under assault by Wrathion, who sought to reclaim the legacy of the Black dragonflight, and his Blacktalon forces. The djaradin defending the outer perimeter were cut down by the Blacktalons, but they still held the upper hand. With their greater numbers, breaching the walls of the citadel was going to be an almost impossible task for Wrathion's forces. That is, until Sabellian and his Obsidian Brood joined the fray and turned the tide against the djaradin. With the main force distracted by Sabellian's followers, Wrathion and his allies secured the high towers, ensuring the djaradin's defeat. Thus, the djaradin lost control of the upper courtyard of the citadel to the black dragons, though they would remain in the vaults below, fighting for control of the citadel with the two black dragon factions. Later, the djaradin in the nearby Dragonbane Keep were besieged by the Obsidian Outcasts and their allies, seeking to retake their home.
+
+                Inside Neltharus, the djaradin were invaded by a group of adventurers who were tasked with recovering any information about the history of the Black dragonflight they could find before the djaradin plundered it all. There, the adventurers slew many djaradin, including Chargath, Bane of Scales, a veteran dragon hunter planning the next offensive against the dragons, and Forgemaster Gorek, one of the djaradin's most distinguished craftsmen, who was harnessing the igneous power of the massive forge in the black dragon barracks to construct deadly weaponry. They also defeated the leader of the Qalashi djaradin herself, Warlord Sargha, who had been in search of anything that would increase the power of her clan and help take down their draconic enemies.
+
+                A group of Qalashi djaradin was present in the Vault of the Incarnates having allied with the Primalists, led by Raszageth, the Incarnate of Storms, who were seeking to free the other imprisoned Incarnates inside. While the djaradin were distrustful of the Primalists, calling them "dragon worshippers," they required their aid in their mission of finding the slumbering djaradin elders.
+
+                Djaradin aggression in the Waking Shores wasn't limited only to the dragons; the tuskarr village of Uktulut Backwater also came under attack by them. First by a group of djaradin led by Flameshaper Lorak and then later by Zhurtan the Riverboiler.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Gholna, Fyrakk, Vyranoth, Zaralek Cavern, shadowflame, Zaqali Caldera
+            -- zones = { "" },
+            text = [=[
+                When Fyrakk, who had previously been freed from the Vault of the Incarnates alongside Iridikron and Vyranoth, broke into the Zaralek Cavern seeking to absorb the shadowflame found in the Zaqali Caldera, the Primalists reached out to the Zaqali tribe, rekindling their ancient alliance, and helped them to awaken the Elders from their slumber. By the time Ebyssian, Sabellian, and their allies made it to the Caldera, the Primalists had already managed to awaken two of the four Elders, Vakan and Gholna, while Elder Igira was still slumbering and Elder Rashok was nowhere to be found. While the dragons tried to stop the awakening of the last elder, once Fyrakk finished absorbing the shadowflame in the caldera, he emerged from his wellspring and awakened Elder Igira.
+
+                Soon after, Igira sent her finest crafters above ground under the aegis of Fyrakk's Primalists. In Suffusion Camps in the Azure Span and Ohn'ahran Plains, the djaradin and Primalists gathered raw materials and infused them with elemental power and shadowflame, while causing chaos and destruction to the land and people living nearby. The camps would come under assault by the dragons and their allies, though the purpose of the materials created in these camps would remain a mystery to them for a while. Meanwhile, the Zaqali djaradin in Zaralek had to deal with attacks by adventurers sent to their territory for various quests. In one such incursion, the Elders Vakan and Gholna were vanquished by a small gathered army of adventurers.
+
+                When a group of researchers from the Dragonscale Expedition in the Ruins of Drekazera decided to investigate some nearby Zaqali ruins, the djaradin attacked them for trespassing. The researchers theorized that the ruins were where the Zaqali had used dark rituals to tame the fiery beasts of Zaralek.
+
+                When Aberrus was raided by the Sundered Flame, the Zaqali took the opportunity to launch an assault of their own, seeking to free Elder Rashok from his imprisonment. This warband, led by Warlord Kagni, was, however, defeated by allies of the dragons who had come there to stop the Sundered Flame. Soon after, due to the recent chaos, Rashok managed to free himself but was also defeated by the same champions that stopped Warlord Kagni and his warband.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Druids of the Flame, world tree, Amirdrassil, :Fyr'alath the Dreamrender, Emerald Dream, Call of the Dream
+            -- zones = { "" },
+            text = [=[
+                Seeking to envelop the nascent world tree, Amirdrassil, in flames that would spread around Azeroth when it finally bloomed, Fyrakk's Primalists recruited the Druids of the Flame to their cause and, alongside the Zaqali djaradin led by Igira, formed the Coalition of Flames. The materials gathered from the Suffusion camps by the djaradin and the Primalists turned out to be for the creation of Fyr'alath the Dreamrender. Igira herself forged the axe, and when it was done, Fyrakk used it to tear a gash into reality, creating an entrance to the Emerald Dream, where Amirdrassil currently resided. From there, they launched their invasion, with the Zaqali taking part in the initial onslaught against the Dream Wardens in the Fields of Reverie. The battle ended when more djaradin reinforcements were summoned, led by Igira herself, forcing the guardians of the Dream to retreat. The djaradin then set up Slagfell Hold across the chasm from the Eye of Ysera, the Green dragonflight's seat of power in the Emerald Dream.
+
+                Later, Igira's new general, Galok Wingslicer, led the siege on the Eye of Ysera, seeking to take control of it in order to pervert the nature and stunt the growth of Amirdrassil, which was being nourished by the Eye's power. During this siege, the djaradin summoned a fiery orb of shadowflame, the magic of which threatened to overwhelm the Eye, though the green dragons were able to create a magic barrier to temporarily defend against it. Scouting then revealed that the djaradin force waiting to attack from Slagfell Hold had two more leaders, the Anvil and Moltenbinder, and that Igira had supplied the troops with suffused weapons. Not having the resources to attack the djaradin base, the dragons instead prepared a trap in their own territory for Galok and his forces, and dispelled the magic shield holding them off in order to lure them in. The djaradin fell for the trap and attacked the Eye, leading to many casualties among Galok's army, including the Anvil and Moltenbinder. Weakened from the battle, Galok tried to escape but was chased down and finished off by Merithra, ending the siege.
+
+                Eventually, Fyrakk broke through the barrier protecting the Wellspring Temple, seeking to use it to connect the Emerald Dream to the Firelands. Igira and the Zaqali followed him into the temple, though while the Primalists and the Druids of the Flame delved deeper, the djaradin stayed in the Wellspring Atrium, becoming the first line of defense against the Dreamwardens and their allies who came to stop the Shadowflame Incarnate and his followers. The djaradin tormented the ancients in the atrium, burning them alive. Not long after, the Dreamwardens started their attack, clashing with the Zaqali. When most of the djaradin troops were defeated, Igira unleashed Gnarlroot upon them, a powerful ancient who had been twisted by the Elder's shadowflame magic. Gnarlroot was vanquished by the raiding army, however, and so Igira's time had finally come. Despite a fierce battle, Igira eventually succumbed to the champions' onslaught, thus came the end of the last Elder. Fyrakk and the rest of the Coalition of Flame would meet their demise as well, ending the conflict.
+            ]=],
+        },
+    },
+})
+-- === END: djaradin ===
+
+-- === ENTRY: dracthyr ===
+-- generated: 8eadf073f517
+NS.RegisterSpecies("dracthyr", {
+    kind = "species",
+    title = "Dracthyr",
+    subtitle = "Species",
+    source = "Dracthyr",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dracthyr" },
+    facts = {
+        { "Leader", "Azurathel, Cindrethresh, Viridia, Emberthal" },
+        { "Faction", "Kingdom of dragons,, Obsidian Warders (Alliance),, Dark Talons (Horde),, Ebon Scales, Healing Wings, Formerly:, Sundered Flame, Adamant Vigil" },
+    },
+    summary = [=[
+        The dracthyr are an ancient race of humanoid dragonkin. They have the ability to wield the draconic magic of all five primary dragonflights as evokers, and, like true dragons, shapeshift between a draconic form and a humanoid visage. They were created in Aberrus by the Dragon Aspect Neltharion, who combined the essence of dragons with the adaptability of the mortal races to create a race of ideal soldiers. The Black Aspect fashioned the Forbidden Reach off the coast of the Dragon Isles to serve as the dracthyr soldiers' training ground, but after a terrible battle against the Primalists, he put the dracthyr into a slumber that lasted millennia. The Primalists' return caused the dracthyr to stir, and they now seek to forge their own path in Azeroth, some of them even deciding to join the Alliance and the Horde.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                The dracthyr see Neltharion as both their general and their father.
+
+                Dracthyr keep signets on their horns which function like military dog tags. The dracthyr's name is inscribed on the signet so that any dead bodies can be identified and remembered.
+
+                "Talon" is a junior rank in the dracthyr army.
+
+                If a dracthyr dishonors their creche, the rules dictate that they must fall honorably in battle.
+
+                Being created only to fight and kill, they may have initial trouble with other things such as crafting and the arts. As a race created to be soldiers, they weren't taught the concept of vacations or weekends and need it explained to them. However, recreation isn't entirely alien to them, since they know about the sport Lish Llrath.
+
+                According to Falastrasz, the dracthyr may be young, but what they lack in experience they make up for with a boundless thirst for knowledge.
+            ]=],
+        },
+        {
+            title = "Weyrns",
+            text = [=[
+                The dracthyr army is divided into fighter groups called weyrns, with each dracthyr assigned to a weyrn that best matches their skills. Members of a weyrn are as close as clutch-mates; it is a bond that shall never be broken, forged of duty and honor in service to dragonkind. Each weyrn is led by a Scalecommander, a dracthyr chosen and groomed for the position by the Earth-Warder himself. They are natural-born leaders, capable of inspiring those around them to become better. They are the chosen generals of the Dracthyr and use their empower spells to send battle commands and summon troops.
+
+                - Obsidian Warders: This weyrn is charged with defending the allies of the black dragonflight and protecting its strongholds. Whether it is deployed to reinforce draconic legions or guard the skies alongside dragons, this weyrn is the embodiment of the Earth-Warder's aegis. Currently under the authority of the Scalecommander Azurathel, the Warders trained to be the bulwark that enemy forces will break upon. After Raszageth's attack, this weyrn joined the Alliance.
+                - Dark Talons: Where the enemies of the Earth-Warder tread, the Dark Talons shall harrow their skies, crush their will, and topple their leaders, denying the blacks' enemies solace in walls and borders. For every talon in their ranks, they strike down ten of their foes from behind. This weyrn, currently under the authority of the Scalecommander Cindrethresh, trained to be the elite force that shall be feared by all enemies of the black dragonflight. After Raszageth's attack, this weyrn joined the Horde.
+                - Healing Wings: This weyrn shall be the face and symbol for hope among all those who would call the Aspects their allies, this weyrn are charged with mastering the arts of Preservation and healing. Wield the powers of time and the Emerald Dream to return those who are wounded to their full might. Where there are injured, the Healing Wings will be there to tend them. Led by Scalecommander Viridia, the Healing Wings shall embody the resilience and fortitude of the Earth-Warder. After Raszageth's attack, this weyrn traveled to the Dragon Isles.
+                - Ebon Scales (or the Sundered Flame): This weyrn is charged with bringing destruction to the enemies of the black dragonflight, to rain down fire and unleash spell craft upon those who would stand against the Earth-Warder. Under the authority of Scalecommander Sarkareth, the Ebon Scales train to be the end of any foe no matter the size or number. After Raszageth's attack, this weyrn defected from the dracthyr army, renamed themselves the Sundered Flame, and began a rebellion against the dragons. However, following Sarkareth's death in Aberrus, Emberthal and Winglord Dezran embraced the lost, surviving members of the Sundered Flame and they re-took their original name, the Ebon Scales.
+                - Adamant Vigil: A weyrn led by Scalecommander Emberthal that functions as the eyes and ears of the black dragonflight. Where the black's enemies tread, the Adamant Vigil finds them. Where the black's armies fly, it is their guidance that directs their talons. They learn the weaknesses of their foes and amplify the strength of their allies. Only the most bold, most cunning, and most gifted commanders join the ranks of the Adamant Vigil, and it has unprecedented authority to act on its own initiatives. The Adamant Vigil were ultimately destroyed as they awakened from their slumber, with their Scalecommander being the only survivor. After Raszageth's attack, she chose to remain on the Forbidden Reach in the hopes of finding more survivors and answers to their past.
+            ]=],
+        },
+        {
+            title = "Evokers",
+            text = [=[
+                Every dracthyr is an expert soldier. Whatever weyrn they belong to, they use their talents to defend dragonkind in service to the Earth-Warder. Yet even among such illustrious ranks, there are a select few who transcend the skills of their kin, who are able to master the specialties of all weyrns and shift between roles at will. These are the evokers, the best of the best, finest of the finest.
+
+                These elite forces possess the rare potential to focus their essences into an instrument of preservation, a weapon of devastation or a vessel of augmentation. The journey to such mastery is long, and few dracthyr can see this path through. But those who learn to harness their full potential shall be honored with the title of evoker.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Novel Lore",
+            -- Mentioned: Neltharion, Dragon Aspect, black dragonflight, War of the Scaleborn, Primalists, Alexstrasza
+            -- zones = { "" },
+            text = [=[
+                The dracthyr were created by Neltharion, the Earth-Warder, Dragon Aspect of the black dragonflight. During the build-up to the War of the Scaleborn, Neltharion was concerned by the growing tension between the Dragon Aspects and Primalists, and though Alexstrasza hoped to improve relations through pacts with the Primal Incarnates, he believed war was on the horizon. Of great concern was that the dragonflights were outnumbered 3-to-1 by the Primalists, and it would take centuries for their whelps to grow to full strength. Meanwhile, their armies of drakonid and dragonspawn were both inflexible and flightless, thus incapable of fighting their proto-dragon foes. But in his observation of Apex Canopy, Neltharion saw potential in the mortal races that had begun to emerge across the world, and imagined a race of soldiers designed to kill dragons, one Iridikron could not predict or adapt to.
+
+                He commanded his flight to bring mortals to his laboratory in Zaralek Cavern, where he performed endless experiments to understand their anatomy and augment them with draconic essences. These experiments continued for years, with most trials producing nothing but heaps of flesh or mindless abominations, while pregnancies ended in stillbirth and clutches failed to quicken. Countless experiments were conducted before anything even resembling a dracthyr could be created, primarily done so by experimenting on and augmenting drakonids; often to horrific results. Yet Neltharion continued, convinced that the fate of both dragonkind and Azeroth rested on his success. This work was performed in secret, with only his most loyal flightleaders aware of his deeds.
+
+                During this period, he grew worried about the potential for the dracthyr to become disloyal, as they were designed to be dragon-slayers and many of the surviving experiments were exceedingly dangerous. But in the titan vault of Nal ks'kol, he found an artifact designed to empower those that followed order. With the aid of the titan-forged, he modified it to allow him to control the dracthyr, unifying them under his will. With this in hand, he eagerly returned to his experiments, convinced they would soon succeed.
+
+                One unremarkable afternoon, the first successful dracthyr were removed from their incubation tanks. After sufficient testing under Zskarn, it was clear that he had his soldiers. While other dragonkin were sturdy and loyal, they lacked the cleverness and adaptability needed to fight the war that Neltharion felt was sure to come. They would embody the might of all five dragonflights, instilled with the potential of the mortal races that had begun to spread across the world. They were to be the ultimate soldiers. Neltharion fashioned the Forbidden Reach as a secret training ground for the dracthyr, and warned others from visiting with the claim that he was testing aerial weaponry. With Oathbinder, they were not only perfectly loyal, but fought with unnatural synchronization and unity.
+
+                Their first and last battle under Neltharion would be the Battle of Stormsunder Crater, where the Primal Incarnate Raszageth launched a surprise attack against the Reach. Despite their training being incomplete, the dracthyr quickly proved themselves to be a powerful and merciless force, killing thousands of tarasek and numerous proto-dragons. Each of the weyrns took a different role in the battle: the Healing Wings and Ebon Scales were spread through the battlefield to provide defensive and offensive support to the other dracthyr, the Obsidian Warders fought on the ground and maintained the western front, and the Dark Talons struck proto-dragons from the sky by tearing at the wings and tails.
+
+                The only Primalist that could threaten them was Raszageth, who killed hundreds of dracthyr with her storm. But Oathbinder's control caused them to fight without hesitation or fear, so under Neltharion's command they charged into danger, using their agility and aerial maneuverability to wound her. At one point, the scalecommanders were even able to force her to the ground by hobbling her wings, and while she was stunned, Emberthal attempted to finish her off. But during the battle, Ikronia, an ordered dragon who worked as a double agent for the Primalists, noticed how Neltharion used Oathbinder and its effects on the dracthyr. Before her death at Raszageth's hands, she managed to warn the Incarnate about it, and now Raszageth had an opportunity to strike. Ignoring Emberthal, she sent a bolt of lightning towards Oathbinder, destroying it and the dracthyr's unity in one strike.
+
+                With their bond snuffed out, the dracthyr became confused and disorganized. The scattered Adamant Vigil attempted to rally and fight Raszageth, only to be destroyed with ease. Neltharion, consumed with fury and despair, resorted to the power of the Void and imprisoned Raszageth in the Froststone Vault. While the dracthyr had outpreformed his high expectations and Raszageth was sealed away, Neltharion could no longer directly control them without the relic and so deemed them a risk. He could not allow the dracthyr to walk free, both because of the risk of turning against the Aspects and because they had witnessed his use of the void, but he couldn't bear to destroy them and throw away their immense potential. With the last of the Oathbinder's power, he ordered the dracthyr to return to their creches.
+
+                The next day, he contacted his best friend Malygos and told him a short version of yesterday's battle, explaining what the dracthyr were and why they needed to be contained. While Malygos was reluctant to control and imprison people who had done no wrong, he trusted Neltharion to understand the risk and act wisely. They agreed that the dracthyr would be kept in stasis until control could be reasserted. Starting with the War Creche and without goodbye or warning, they put each of the weyrns into magical stasis, where they would be watched over by his blue dragonflight Spellsworn. Later, the black dragon Adamanthia made several attempts to reestablish control over the dracthyr, awakening some from their stasis and experimenting with different methods, including the Hammer of Khaz'goroth, but none worked. While Adamanthia tried to persuade Neltharion that the dracthyr didn't need to be controlled and could simply work for him of their own free will, Neltharion eventually ordered her to stop trying and had the dracthyr creches -- and Adamanthia herself -- sealed away.
+
+                At some point, a group of dracthyr led by Scalecommander Abereth took part in the Battle of Traitor's Rest between Neltharion's troops and an army comprised of many of the cultures of the Dragon Isles. Abereth was the only dracthyr that survived the battle, and his remains would be found millennia later within the caverns of Dragonskull Island.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Scalecommander Azurathel#Quotes, Primalists, Raszageth, Lessons From Our Past, Scalecommander Emberthal, Scalecommander Sarkareth
+            -- zones = { "" },
+            text = [=[
+                The dracthyr remained in their creches, abandoned and forgotten, for nearly 20,000 years. They awakened from their long slumber only when the Primalists returned to break Raszageth free, as an ancient, magical surge rippled through the Forbidden Reach; the dracthyr awoke, but from their long stasis their memories became a blur.
+
+                After Raszageth was freed from her prison, she unleashed a powerful storm, which forced the dracthyr to evacuate the Forbidden Reach, the only home they ever knew. During the weyrn gathering before the evacuation, Scalecommander Emberthal decided she would stay behind to search for survivors and answers. Scalecommander Sarkareth of the Ebon Scales renounced dragonkind and decided that his weyrn would be called the Sundered Flame from then on, declaring that they would claim the destiny that was theirs by right before flying away. Scalecommander Viridia of the Healing Wings decided that her weyrn would stay in the Dragon Isles. The dracthyr of the Obsidian Warders, led by Scalecommander Azurathel, journeyed with Wrathion to Stormwind, where they sought refuge with the Alliance and to warn them of the incoming threat. Meanwhile, the dracthyr of the Dark Talons, led by Scalecommander Cindrethresh, journeyed with Ebyssian to Orgrimmar, where they did the same thing with the Horde. While there, these dracthyr learned about visage forms from Ebyssian and Wrathion and were able to adopt mortal visages in order to better commune with other races.
+
+                Many dracthyr embraced new walks of life. Dracthyr Freshscales and Eager Freshscales traveled to Algeth'ar Academy to learn more about the powers of the dragonflights and pledge to serve one of them, with each of the five dragonflights sending recruiters. Others found employment under the Black Market Auction House. Some even joined the Timewalkers.
+
+                After Raszageth's death in the Vault of the Incarnates, the storm around the Forbidden Reach abated which allowed the dracthyr to return to the island and establish a base camp in Morqut Village alongside allies from the denizens of the Dragon Isles. There they sought to uncover the secrets that Neltharion had left behind and to fend off a variety of other forces who had encroached on the island, the main threat however being Sarkareth and the Sundered Flame who, claiming ownership of the Reach, attacked the other dracthyr.
+
+                During their pursuit of Scalecommander Sarkareth on the Forbidden Reach, Emberthral and Ebyssian, alongside an adventurer, came across the imprisoned black dragon Adamanthia in the High Creche. As they observed her state of imprisonment, they realized that she was not only alive, but that her petrification was caused when Neltharion siphoned the black dragon's essence from the dracthyr.
+
+                Shortly after that, they were able to track and confront Sarkareth in Dragonskull Island who claimed he would find Neltharion's hidden secrets and claim his legacy, while Emberthal swore to not allow him to lead the dracthyr to ruin.
+
+                When the way to Zaralek Cavern was opened by the rest of the Primal Incarnates , who had been freed from their prisons by Razasageth right before her demise, the Sundered Flame seized Nal ks'kol. Emberthal and Ebyssian arrived in Loamm in order to pursue the Sundered Flame and discover their purpose in the caves. In Nal ks'kol, they uncovered that Sarkareth had found and partially repaired the Oathbinder desiring to forcefully unite the dracthyr under his control, just as Neltharion once did. This led to a confrontation in which Emberthal was able to destroy the artifact. Defeated and hearing the whispers of Neltharion, Sarkareth fled to Aberrus, the Shadowed Crucible. A few of the Sundered Flame would join Emberthal after this event having become disillusioned with Sarkareth.
+
+                Eventually, Sarkareth was pursued into Aberrus, where he threw away the lives of the Sundered Flame to claim the "legacy" Neltharion had owed them, which led to him succumbing to the Void within the laboratory's deepest level. Defeated, he dropped a fragment of the Oathbinder. With this fragment, Nozdormu and the dracthyr champion who had claimed it were able to forge Nasz'uro, the Unbound Legacy and free the dracthyr from the Oathbinder so they could never be controlled again.
+
+                When Emberthal and Ebyssian succeeded in freeing Adamanthia from her stasis prison, the essence of the black dragonflight was returned to the dracthyr, and many evokers regained forgotten abilities related to augmenting allies in combat.
+
+                During Emberthal's efforts to locate and repatriate independent bands of dracthyr, a secluded group of Sundered Flame was discovered in the Azure Span. This led to the reformation of the Ebon Scales after Winglord Dezran convinced the group to abandon Sarkareth's path which had led the weyrn to ruin and instead forge a new path forward under the command of Emberthal.
+
+                Following the defeat of Fyrakk in Amirdrassil, the Dream's Hope, during a conversation with Emberthal, Azurathel, and Cindrethresh revealed that the Obsidian Wardens and the Dark Talons had officially joined the Alliance and Horde, respectively.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Scalecommander Emberthal, Forbidden Reach, Azeroth, Ebon Scales, Obsidian Warders, Dark Talons
+            -- zones = { "" },
+            text = [=[
+                In Year 42 ADP, Scalecommander Emberthal returned to the Forbidden Reach, where she awakened more dracthyr who remained asleep in the creches. She told them of the events that had unfolded during their slumber and encouraged them to venture into Azeroth and choose their own paths. No longer weapons created for destruction, many joined the Ebon Scales in reclaiming their home, while others joined the Obsidian Warders or the Dark Talons, respectively affiliated with the Alliance and the Horde.
+            ]=],
+        },
+    },
+})
+-- === END: dracthyr ===
+
+-- === ENTRY: dreamtalon ===
+-- generated: fc8f5984ca38
+NS.RegisterSpecies("dreamtalon", {
+    kind = "species",
+    title = "Dreamtalon",
+    subtitle = "Species",
+    source = "Dreamtalon",
+    aliases = { "sabretooth_raptor" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dreamtalon" },
+    facts = {},
+    summary = [=[
+        Dreamtalons are bipedal mammals found in the Emerald Dream. These animals share a body structure akin to raptors and have talons, but their head and body fur resemble that of a feline. Springtide dreamtalons are known for their energy and enthusiasm. Their young require extensive sleeping, with the pale young resting near bushes and trees.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Dreamtalons are tameable by hunters as part of the Raptor pet family.]=],
+        },
+    },
+})
+-- === END: dreamtalon ===
+
+-- === ENTRY: deepflayer ===
+-- generated: 72d6f14b7daf
+NS.RegisterSpecies("deepflayer", {
+    kind = "species",
+    title = "Deepflayer",
+    subtitle = "Species",
+    source = "Deepflayer",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "deepflayer" },
+    facts = {},
+    summary = [=[
+        Deepflayers are bat-like beasts found in underground regions like Zaralek Cavern and the Ringing Deeps. Deepflayers come in both winged and wingless variants. Their bodies are covered in rocky protrusions. They are vicious and stubborn and will often attack nearby settlements. Niffen will occasionally consume deepflayer meat and some of them use deepflayer claws as weapons. They are very confrontational, and they prey upon deepstriders and krolusks.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: deepflayer ===
+
+-- === ENTRY: deepstrider ===
+-- generated: b3050bcb6e70
+NS.RegisterSpecies("deepstrider", {
+    kind = "species",
+    title = "Deepstrider",
+    subtitle = "Species",
+    source = "Deepstrider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "deepstrider" },
+    facts = {},
+    summary = [=[
+        Deepstriders are tall, slender, vaguely deer-like beasts with extremely elongated legs that live in Zaralek Cavern below the Dragon Isles and the Ringing Deeps in Khaz Algar. They possess elongated, reptilian heads with mouths filled with sharp teeth, sensitive scotopic eyes, horns of varying length and shape, and patches of fur or rocky protrusions on their bodies. They generally live in herds and are not hostile unless attacked. In combat, they use their long legs to try and stomp their foes or let out horrifying screeches to scare them off. Their hooves can punch clean through a goblin shredder. Some deepstriders with glowing eyes and molten glows on their legs and tails live in volcanic areas and are able to walk on lava, and can throw fire or lava at attackers. Niffen leatherworkers sometimes use deepstrider hides to make drums.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: deepstrider ===

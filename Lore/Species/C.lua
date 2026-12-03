@@ -399,12 +399,13 @@ NS.RegisterSpecies("cow", {
 -- === END: cow ===
 
 -- === ENTRY: crab ===
--- generated: 5417cf16b1f1
+-- generated: c46c4a23e3e5
 NS.RegisterSpecies("crab", {
     kind = "species",
     title = "Crab",
     subtitle = "Species",
     source = "Crab",
+    aliases = { "magmaclaw" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "crab" },
     facts = {},
@@ -2868,3 +2869,64 @@ NS.RegisterSpecies("cogwalker", {
     },
 })
 -- === END: cogwalker ===
+
+-- === ENTRY: crystalspine ===
+-- generated: a926d3ecdb53
+NS.RegisterSpecies("crystalspine", {
+    kind = "species",
+    title = "Crystalspine",
+    subtitle = "Species",
+    source = "Crystalspine",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crystalspine" },
+    facts = {},
+    summary = [=[
+        Crystalspines are rodents that primarily inhabit the Ohn'ahran Plains and the Azure Span. The blood of a crimsonspine flows through its back crystals, which causes its unique coloration. Their crystals are sought by hunters for use as weapons.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Crystalspines are tameable by hunters as part of the Rodent pet family.]=],
+        },
+    },
+})
+-- === END: crystalspine ===
+
+-- === ENTRY: claws_of_ursoc ===
+-- generated: 89915a839766
+NS.RegisterSpecies("claws_of_ursoc", {
+    kind = "species",
+    title = "Claws of Ursoc",
+    subtitle = "Species",
+    source = "Claws of Ursoc",
+    aliases = { "werebear" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "claws of ursoc" },
+    facts = {},
+    summary = [=[
+        The Claws of Ursoc, Claws of Ursoc (main hand) (main hand) and Claws of Ursoc (off-hand) (off-hand), are the artifacts used by Guardian Druids in World of Warcraft: Legion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Source",
+            text = [=[The Claws of Ursoc are obtained from When Dreams Become Nightmares.]=],
+        },
+        {
+            title = "Description",
+            text = [=[
+                Forged from titansteel by the titanic watcher Keeper Freya, these claws were her gift to the great bear Ursoc, one of the Wild Gods. He wielded the claws in countless battles until his death during the War of the Ancients. Although his body faded away, the claws remained, and legends say a fragment of his spirit lingered within them. After wrestling the claws away from Ursoc's furbolg followers, a band of druids took the claws to the Emerald Dream, sought out Ursoc's spirit, and returned the claws to him for safekeeping.
+            ]=],
+        },
+        {
+            title = "Base",
+            text = [=[Hidden trait: Blood Claws]=],
+        },
+        {
+            title = "Classic",
+            text = [=[Achievement: Fighting with Style: Classic]=],
+        },
+    },
+})
+-- === END: claws_of_ursoc ===

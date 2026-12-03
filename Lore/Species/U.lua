@@ -532,3 +532,50 @@ NS.RegisterSpecies("undead_devilsaur", {
     },
 })
 -- === END: undead_devilsaur ===
+
+-- === ENTRY: umbraclaw ===
+-- generated: b50961ad4422
+NS.RegisterSpecies("umbraclaw", {
+    kind = "species",
+    title = "Umbraclaw",
+    subtitle = "Species",
+    source = "Umbraclaw",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "umbraclaw" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Umbraclaws are large omnivorous mammals resembling a cross between an eagle-owl and a bear. They are found in the Emerald Dream in small groups or alone. They are tameable as feathermanes.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Umbraclaws are tamable by hunters as part of the Feathermane family.]=],
+        },
+    },
+})
+-- === END: umbraclaw ===
+
+-- === ENTRY: underlight_moth ===
+-- generated: 545421b3af6b
+NS.RegisterSpecies("underlight_moth", {
+    kind = "species",
+    title = "Underlight moth",
+    subtitle = "Species",
+    source = "Underlight moth",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "underlight moth" },
+    facts = {},
+    summary = [=[
+        Underlight moths are a type of moth found in underground areas such as Zaralek Cavern, the Ringing Deeps, Hallowfall, Azj-Kahet, and Harandar. They are known to eat the glow spores of the cavern, which can cause problems for the niffen who harvest the spores. Ebonwing Moths are attracted to candlelight.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Underlight moths are tameable by hunters as part of the Moth pet family.]=],
+        },
+    },
+})
+-- === END: underlight_moth ===

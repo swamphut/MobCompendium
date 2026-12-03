@@ -2172,3 +2172,73 @@ NS.RegisterSpecies("helicid", {
     },
 })
 -- === END: helicid ===
+
+-- === ENTRY: hornstrider ===
+-- generated: e17235d3a9f9
+NS.RegisterSpecies("hornstrider", {
+    kind = "species",
+    title = "Hornstrider",
+    subtitle = "Species",
+    source = "Hornstrider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "hornstrider" },
+    facts = {},
+    summary = [=[
+        Hornstriders are horned, bipedal, tallstrider-like birds native to the Dragon Isles, mainly in the Waking Shores and Ohn'ahran Plains.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Known for their prowess and ferocity, hornstriders make excellent hunts and even more excellent materials for weapons. They possess bone-breaking beaks and fast legs for getting away from danger and can eat anything in the Isles. They are omnivorous and mainly eat bugs and roots but also eat fish and small prey if available. They travel in flocks, grazing on plains or plateaus and moving on when they're out of food. When nesting, they stay in a single location until the chicks are old enough to travel.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Hornstriders are tamable by hunters as part of the Tallstrider pet family.]=],
+        },
+    },
+})
+-- === END: hornstrider ===
+
+-- === ENTRY: hornswog ===
+-- generated: 2c485c339069
+NS.RegisterSpecies("hornswog", {
+    kind = "species",
+    title = "Hornswog",
+    subtitle = "Species",
+    source = "Hornswog",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "hornswog" },
+    facts = {},
+    summary = [=[
+        Hornswogs are frog-like dragonkin native to the Dragon Isles. They are found in water, caves, or areas with volcanic activity.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Hornswog Hollow in the Waking Shores is a nesting ground for hornswog which the Primalists were reshaping with lava, the local black hornswogs didn't seem to mind, however, carefreely bathing in the steaming magma. The Hornswog Grounds in the Forbidden Reach is another such place where the hornswog were hoarding items left behind by the Black dragonflight. A particular fearsome hornswog, the Gulping Goliath, could be found in the Halls of Infusion. Sire to countless generations of hornswogs, the Goliath and his brood thrived upon the unprocessed waters of the wellspring. Driven by an insatiable hunger, he would eagerly devour any creature that strayed too close to his lair. Adventurers can trade copper, silver, and gold Coins of the Isles with The Great Swog in the Roaring Dragonsprings in exchange for sacs of swog treasure.
+
+                Hornswog are big hoarders and have a fascination for gems, jewels, and all things shiny. One might even find very rare jewels in some hornswog's droppings. Their hides have a touch of the arcane about them. One can loot magma cores from certain types of hornswog, which are used as a fuel source for centaur forges.
+
+                They are also bullies who tend to jump around and eat creatures smaller than them, like flies, beetles, or young salamanthers. That doesn't mean they only eat small prey; occasionally adult hornswogs have been observed swallowing something as big as a dolphin.
+
+                In combat, hornswogs fight by leaping on their enemies and crushing them with their weight. They will also strike their enemies with their tongue, coating them in sticky saliva, which reduces their mobility.
+
+                Young hornswogs are called swoglets. They often leave their spawning groups as soon as they can move around on land. They are known to eat bugs almost as large as they are, and the color of the bug they eat might even affect their skin coloration. Swoglets are hypoallergenic, which makes them great pets for people who suffer from allergies. The reverberating sound of an adult hornswog's belch can be heard for leagues. Less far-reaching, but far more musical, is the dainty sound of a swoglet belching.
+
+                Hornswogs sometimes have mates of the same sex, as in the case of Beef and Wellington. They can be stressed if away from their mates.
+
+                Charred Hornswog Steaks are a favorite djaradin dish, while dragonkin in Valdrakken and other dragon towns and outposts prefer Seasoned Hornswog Steak instead. Hornswog meat is also an ingredient in dishes such as Breakfast of Draconic Champions and Gral's Reverence.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Hornswogs are tameable by hunters as part of the Lesser Dragonkin pet family.]=],
+        },
+    },
+})
+-- === END: hornswog ===

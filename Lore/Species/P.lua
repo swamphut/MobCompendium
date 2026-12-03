@@ -1774,3 +1774,62 @@ NS.RegisterSpecies("purrkin", {
     },
 })
 -- === END: purrkin ===
+
+-- === ENTRY: pineshrew ===
+-- generated: 5a7a1f87b4ce
+NS.RegisterSpecies("pineshrew", {
+    kind = "species",
+    title = "Pineshrew",
+    subtitle = "Species",
+    source = "Pineshrew",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "pineshrew" },
+    facts = {},
+    summary = [=[
+        Pineshrews are shrews found in the Emerald Dream. Some of them scavenge among the roots of great trees for any leavings they can find, and others burrow beneath plants and nibble at their roots.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Barrow Pineshrew",
+        },
+        {
+            name = "Chai",
+        },
+        {
+            name = "Curious Pineshrew",
+        },
+        {
+            name = "Dream Pineshrew",
+        },
+        {
+            name = "Frightened Pineshrew",
+        },
+        {
+            name = "Misty Pineshrew",
+        },
+        {
+            name = "Petite Pineshrew",
+        },
+        {
+            name = "Pineshrew Seedsnatcher",
+        },
+        {
+            name = "Prickly Pineshrew",
+        },
+        {
+            name = "Prickly Pineshrew Pup",
+        },
+        {
+            name = "Russet Pineshrew",
+        },
+        {
+            name = "Underwood Pineshrew",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: pineshrew ===

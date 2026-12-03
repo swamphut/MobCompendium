@@ -3241,3 +3241,723 @@ NS.RegisterNamedMob(234086, {
     },
 })
 -- === END: 234086 ===
+
+-- === ENTRY: 210761 ===
+-- generated: b4db0f865d72
+NS.RegisterNamedMob(210761, {
+    name = "Fount Flutterer",
+    subtitle = "Butterfly",
+    species = "butterfly",
+    source = "Fount Flutterer",
+    facts = {
+        { "Race", "Butterfly" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Fount Flutterers are butterflies located in Emerald Dream and Amirdrassil.]=],
+    sections = {
+    },
+})
+-- === END: 210761 ===
+
+-- === ENTRY: 192269 ===
+-- generated: 66f56b20d291
+NS.RegisterNamedMob(192269, {
+    name = "Crimsonspine",
+    subtitle = "Crystalspine",
+    aliasIDs = { 192268 },
+    species = "crystalspine",
+    source = "Crimsonspine",
+    facts = {
+        { "Race", "Crystalspine" },
+        { "Creature Type", "Critter" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[
+        Crimsonspines are crystalspines found in two specific locations:
+        - In burrows under a large log in the Upper Frostlands of the Azure Span.
+        - Near the fork in the road south of the Tyrhold Reservoir in Thaldraszus.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                The blood of a crimsonspine flows through the clear crystal structures that make up its body, which causes its unique coloration.
+            ]=],
+        },
+    },
+})
+-- === END: 192269 ===
+
+-- === ENTRY: 192249 ===
+-- generated: 83c3719cc979
+NS.RegisterNamedMob(192249, {
+    name = "Grizzlefur Cub",
+    subtitle = "Bear",
+    aliasIDs = { 199452, 194720 },
+    species = "bear",
+    source = "Grizzlefur Cub",
+    facts = {
+        { "Race", "Bear" },
+        { "Creature Type", "Critter" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[Grizzlefur Cubs are a type of bear critter found in Thaldraszus and the Azure Span.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                These small bears will not normally attack people, but they have been known to steal the occasional picnic basket.
+            ]=],
+        },
+    },
+})
+-- === END: 192249 ===
+
+-- === ENTRY: 192058 ===
+-- generated: 9bd2eb742dd9
+NS.RegisterNamedMob(192058, {
+    name = "Igneoid",
+    subtitle = "Earth elemental",
+    aliasIDs = { 189121 },
+    species = "earth_elemental",
+    source = "Igneoid",
+    facts = {
+        { "Race", "Earth elemental" },
+        { "Creature Type", "Critter" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[Igneoids are earth elementals found in the Waking Shores, the Azure Span, and Thaldraszus.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                An Igneoid is formed when magma makes it to Azeroth's surface and is infused with dark elemental magic. The resulting creature is tiny, fierce, and very cute.
+            ]=],
+        },
+    },
+})
+-- === END: 192058 ===
+
+-- === ENTRY: 192104 ===
+-- generated: 3eed11c9099d
+NS.RegisterNamedMob(192104, {
+    name = "Magma Slug",
+    subtitle = "Magma slug",
+    aliasIDs = { 189094 },
+    species = "magma_slug",
+    source = "Magma Slug",
+    facts = {
+        { "Race", "Magma slug" },
+        { "Creature Type", "Critter" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[
+        Magma Slugs are magma slugs found in primarily in the Waking Shores. Some can also be found on Lev'al Rock Isle off the coast of the Azure Span.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Somehow this creature manages to be hot, rocky, and slimy all at the same time.]=],
+        },
+    },
+})
+-- === END: 192104 ===
+
+-- === ENTRY: 182646 ===
+-- generated: e0a8de494e31
+NS.RegisterNamedMob(182646, {
+    name = "Seagull",
+    subtitle = "Seagull",
+    aliasIDs = { 220899, 221010 },
+    species = "seagull",
+    source = "Seagull (critter)",
+    facts = {
+        { "Race", "Seagull" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Seagulls are seagulls located in the Gorloc Shore in the Azure Span and in the Glimmering Shore and Sunken Shield on the Isle of Dorn.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 182646 ===
+
+-- === ENTRY: 192050 ===
+-- generated: 3bc3d509585a
+NS.RegisterNamedMob(192050, {
+    name = "Snowlemental",
+    subtitle = "Ice elemental",
+    aliasIDs = { 189107 },
+    species = "ice_elemental",
+    source = "Snowlemental",
+    facts = {
+        { "Race", "Ice elemental" },
+        { "Creature Type", "Elemental" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[Snowlementals are a type of ice elemental critter found in the Waking Shores and Azure Span.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                When you feel a chill run down your spine, don't be afraid. It's probably just your pet snowlemental.
+            ]=],
+        },
+    },
+})
+-- === END: 192050 ===
+
+-- === ENTRY: 192049 ===
+-- generated: 9259a318dbcc
+NS.RegisterNamedMob(192049, {
+    name = "Swoglet",
+    subtitle = "Hornswog",
+    aliasIDs = { 189104 },
+    species = "hornswog",
+    source = "Swoglet",
+    facts = {
+        { "Race", "Hornswog" },
+        { "Creature Type", "Critter / Battle Pet" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Swoglets are hornswog critters located in the Waking Shores, the Ohn'ahran Plains, the Azure Span, and Thaldraszus.
+    ]=],
+    sections = {
+        {
+            title = "Pet journal",
+            text = [=[
+                The reverberating sound of an adult hornswog's belch can be heard for leagues. Less far-reaching, but far more musical, is the dainty sound of a swoglet belching.
+            ]=],
+        },
+        {
+            title = "Achievements",
+            text = [=[- Dragon Isles Safari]=],
+        },
+    },
+})
+-- === END: 192049 ===
+
+-- === ENTRY: 192044 ===
+-- generated: 3f6cc56c62cd
+NS.RegisterNamedMob(192044, {
+    name = "Tiny Timbertooth",
+    subtitle = "Timbertooth",
+    aliasIDs = { 189658 },
+    species = "timbertooth",
+    source = "Tiny Timbertooth",
+    facts = {
+        { "Race", "Timbertooth" },
+        { "Creature Type", "Critter" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[
+        Tiny Timbertooths are timbertooths found in southeastern Ohn'ahran Plains and in various areas of the Azure Span.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[As good as gold and better. These little guys are quite frail but exceedingly brave. - Bob Bigheart]=],
+        },
+    },
+})
+-- === END: 192044 ===
+
+-- === ENTRY: 192028 ===
+-- generated: a8f3a0cefadf
+NS.RegisterNamedMob(192028, {
+    name = "Trunkalumpf",
+    subtitle = "Mammoth",
+    aliasIDs = { 189110 },
+    species = "mammoth",
+    source = "Trunkalumpf",
+    facts = {
+        { "Race", "Mammoth" },
+        { "Creature Type", "Critter" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[Trunkalumpfs are baby mammoths found in the Ohn'ahran Plains and Azure Span.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                While their tiny tusks may not help much in a fight, the trunkalumpfs make up for it in sheer weight.
+            ]=],
+        },
+    },
+})
+-- === END: 192028 ===
+
+-- === ENTRY: 192069 ===
+-- generated: 1b0332534c61
+NS.RegisterNamedMob(192069, {
+    name = "Vorquin Runt",
+    subtitle = "Vorquin",
+    aliasIDs = { 191323 },
+    species = "vorquin",
+    source = "Vorquin Runt",
+    facts = {
+        { "Race", "Vorquin" },
+        { "Creature Type", "Critter" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[Vorquin Runts are baby vorquin found in the Waking Shores, the Azure Span, and Thaldraszus.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[It will probably grow bigger. Probably.]=],
+        },
+    },
+})
+-- === END: 192069 ===
+
+-- === ENTRY: 192107 ===
+-- generated: 4dbbd3fe898b
+NS.RegisterNamedMob(192107, {
+    name = "Woodbiter Piculet",
+    subtitle = "Woodpecker",
+    aliasIDs = { 189157 },
+    species = "woodpecker",
+    source = "Woodbiter Piculet",
+    facts = {
+        { "Race", "Woodpecker" },
+        { "Creature Type", "Flying" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[Woodbiter Piculets are woodpeckers found in the Ohn'ahran Plains and the Azure Span.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                These birds use their sharp beaks and dragon-like talons to forage for prey on tree trunks and branches. They communicate with each other by drumming on the trees with their beaks, which makes a sound that can be heard over great distances.
+            ]=],
+        },
+    },
+})
+-- === END: 192107 ===
+
+-- === ENTRY: 190437 ===
+-- generated: c002d6533dff
+NS.RegisterNamedMob(190437, {
+    name = "Dreamtail Nymph",
+    subtitle = "Butterfly",
+    aliasIDs = { 210275 },
+    species = "butterfly",
+    source = "Dreamtail Nymph",
+    facts = {
+        { "Race", "Butterfly" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Dreamtail Nymphs are butterflies flying around the Ancient Bough in the Ohn'ahran Plains and the Ancient Bough and the eastern shores in the Emerald Dream.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 190437 ===
+
+-- === ENTRY: gladefawn ===
+-- generated: df0eecc46a1f
+NS.RegisterNamedMob("gladefawn", {
+    name = "Gladefawn",
+    subtitle = "Dreamstag",
+    species = "dreamstag",
+    source = "Gladefawn",
+    facts = {
+        { "Race", "Dreamstag" },
+        { "Creature Type", "Beast / Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Gladefawn are dreamstag fawn found in the Ancient Bough and the Eye of Ysera in the Emerald Dream.]=],
+    sections = {
+    },
+})
+-- === END: gladefawn ===
+
+-- === ENTRY: sea_slug_critter ===
+-- generated: f6969487e15d
+NS.RegisterNamedMob("sea_slug_critter", {
+    name = "Sea Slug",
+    subtitle = "Sea slug",
+    species = "sea_slug",
+    source = "Sea Slug (critter)",
+    facts = {
+        { "Race", "Sea slug" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Sea Slugs are critters located in the Emerald Dream and the Isle of Dorn.]=],
+    sections = {
+    },
+})
+-- === END: sea_slug_critter ===
+
+-- === ENTRY: 198663 ===
+-- generated: e72330db3ebf
+NS.RegisterNamedMob(198663, {
+    name = "Baby Sea Turtle",
+    subtitle = "Sea turtle",
+    aliasIDs = { 192143 },
+    species = "sea_turtle",
+    source = "Baby Sea Turtle",
+    facts = {
+        { "Race", "Sea turtle" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Baby Sea Turtles are sea turtles located off the coast of the Forbidden Reach and the Waking Shores.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 198663 ===
+
+-- === ENTRY: 189488 ===
+-- generated: 2821aabbd94e
+NS.RegisterNamedMob(189488, {
+    name = "Mudlopper",
+    subtitle = "Frog",
+    aliasIDs = { 192382 },
+    species = "frog",
+    source = "Mudlopper",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Mudloppers are frogs located near lakes and rivers in the Forbidden Reach and the Ohn'ahran Plains.]=],
+    sections = {
+    },
+})
+-- === END: 189488 ===
+
+-- === ENTRY: tiny_drop ===
+-- generated: 9dcd3ee28f4f
+NS.RegisterNamedMob("tiny_drop", {
+    name = "Tiny Drop",
+    subtitle = "Water elemental",
+    species = "water_elemental",
+    source = "Tiny Drop",
+    facts = {
+        { "Race", "Water elemental" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Tiny Drops are water elementals located at Darksand Hollow in the Forbidden Reach and in the Waking Shores.
+    ]=],
+    sections = {
+    },
+})
+-- === END: tiny_drop ===
+
+-- === ENTRY: 182788 ===
+-- generated: c2cc8a46f279
+NS.RegisterNamedMob(182788, {
+    name = "Lava Pincer",
+    subtitle = "Lava spider",
+    aliasIDs = { 189361, 192138 },
+    species = "lava_spider",
+    source = "Lava Pincer",
+    facts = {
+        { "Race", "Lava spider" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Lava Pincers are lava spiders located at the Flayscale Camp and other lava areas of the Waking Shores, at the Burning Cauldron in Neltharus, and in the Vault of the Incarnates.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 182788 ===
+
+-- === ENTRY: baby_salamanther ===
+-- generated: 058d153a5734
+NS.RegisterNamedMob("baby_salamanther", {
+    name = "Baby Salamanther",
+    subtitle = "Salamanther",
+    species = "salamanther",
+    source = "Baby Salamanther",
+    facts = {
+        { "Race", "Salamanther" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Baby Salamanthers are salamanthers located in the Waking Shores, the Ohn'ahran Plains, and Thaldraszus.
+    ]=],
+    sections = {
+    },
+})
+-- === END: baby_salamanther ===
+
+-- === ENTRY: duckling ===
+-- generated: d7c6b9f81761
+NS.RegisterNamedMob("duckling", {
+    name = "Duckling",
+    subtitle = "Duck",
+    species = "duck",
+    source = "Duckling",
+    facts = {
+        { "Race", "Duck" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Ducklings are ducks located in the Waking Shores, Ohn'ahran Plains, Thaldraszus, and Valdrakken.]=],
+    sections = {
+    },
+})
+-- === END: duckling ===
+
+-- === ENTRY: 192065 ===
+-- generated: 1884283b0e73
+NS.RegisterNamedMob(192065, {
+    name = "Grassland Stomper",
+    subtitle = "Thunder lizard",
+    aliasIDs = { 189153 },
+    species = "thunder_lizard",
+    source = "Grassland Stomper",
+    facts = {
+        { "Race", "Thunder lizard" },
+        { "Creature Type", "Critter" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[
+        Grassland Stompers are baby thunder lizards found at Thunderspine Ridge in the Ohn'ahran Plains and at Steelcliff Passage in Thaldraszus.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Each of this creature's steps shakes the ground. When enough of them run together it sounds like a raging thunderstorm.
+            ]=],
+        },
+    },
+})
+-- === END: 192065 ===
+
+-- === ENTRY: 192095 ===
+-- generated: 1292a420c8f0
+NS.RegisterNamedMob(192095, {
+    name = "Ironbeak Duck",
+    subtitle = "Duck",
+    aliasIDs = { 189131 },
+    species = "duck",
+    source = "Ironbeak Duck",
+    facts = {
+        { "Race", "Duck" },
+        { "Creature Type", "Critter" },
+        { "Status", "Capturable" },
+    },
+    summary = [=[Ironbeak Ducks are ducks found in the Waking Shores and Ohn'ahran Plains.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Though many creatures of the Dragon Isles are mysterious, the ducks are perhaps the most so. Where did they come from? Where are they going? What are they planning? We may never know.
+            ]=],
+        },
+    },
+})
+-- === END: 192095 ===
+
+-- === ENTRY: 192014 ===
+-- generated: c212bb47715e
+NS.RegisterNamedMob(192014, {
+    name = "Plucky Duckling",
+    subtitle = "Duck",
+    aliasIDs = { 189144 },
+    species = "duck",
+    source = "Plucky Duckling",
+    facts = {
+        { "Race", "Duck" },
+        { "Creature Type", "Critter / Aquatic" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Plucky Ducklings are ducklings located in the Waking Shores, the Ohn'ahran Plains, and Valdrakken. They appear to spawn in the same locations where Wild Ducklings are found.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                This is the terror that flaps o'er the dragon isles. This is the winged nightmare that pecks at your emerald dreams. What? No its not Deathwing, its a duck!
+            ]=],
+        },
+    },
+})
+-- === END: 192014 ===
+
+-- === ENTRY: 192098 ===
+-- generated: 740225216e13
+NS.RegisterNamedMob(192098, {
+    name = "Storm-Touched Bluefeather",
+    subtitle = "Woodpecker",
+    aliasIDs = { 192259 },
+    species = "woodpecker",
+    source = "Storm-Touched Bluefeather",
+    facts = {
+        { "Race", "Woodpecker" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Storm-Touched Bluefeathers are woodpeckers located at Tyrhold in Thaldraszus and in the Primalist Future.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Peck. Peck. Zap!]=],
+        },
+    },
+})
+-- === END: 192098 ===
+
+-- === ENTRY: 192013 ===
+-- generated: 3f1f43368bbd
+NS.RegisterNamedMob(192013, {
+    name = "Wild Duckling",
+    subtitle = "Duck",
+    aliasIDs = { 189136 },
+    species = "duck",
+    source = "Wild Duckling",
+    facts = {
+        { "Race", "Duck" },
+        { "Creature Type", "Critter / Battle Pet" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Wild Ducklings are duck critters found in the Waking Shores and Valdrakken.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Quack.]=],
+        },
+    },
+})
+-- === END: 192013 ===
+
+-- === ENTRY: 188663 ===
+-- generated: 3428f3976ebe
+NS.RegisterNamedMob(188663, {
+    name = "Flittering Flutterwing",
+    subtitle = "Skitterfly",
+    species = "skitterfly",
+    source = "Flittering Flutterwing",
+    facts = {
+        { "Race", "Skitterfly" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Flittering Flutterwings are skitterflies found at the Apex Canopy on the Waking Shores, and in Aberrus, the Shadowed Crucible.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 188663 ===
+
+-- === ENTRY: 192135 ===
+-- generated: 777f56862994
+NS.RegisterNamedMob(192135, {
+    name = "Phoenix Hatchling",
+    subtitle = "Molten phoenix",
+    aliasIDs = { 202720 },
+    species = "molten_phoenix",
+    source = "Phoenix Hatchling (critter)",
+    facts = {
+        { "Race", "Molten phoenix" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Phoenix Hatchlings are molten phoenixes found at Scalecracker Keep on the Waking Shores and Zaqali Caldera in Zaralek Cavern.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 192135 ===
+
+-- === ENTRY: 191798 ===
+-- generated: d00805945390
+NS.RegisterNamedMob(191798, {
+    name = "Stray Gust",
+    subtitle = "Air elemental",
+    aliasIDs = { 182793 },
+    species = "air_elemental",
+    source = "Stray Gust",
+    facts = {
+        { "Race", "Air elemental" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Stray Gusts are air elementals located in various areas of the Waking Shores and inside the Vault of the Incarnates.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 191798 ===
+
+-- === ENTRY: 206008 ===
+-- generated: 7d81e88cbb34
+NS.RegisterNamedMob(206008, {
+    name = "Shimmering Crystalspine (Aberrus, the Shadowed Crucible)",
+    subtitle = "Crystalspine",
+    species = "crystalspine",
+    source = "Shimmering Crystalspine (Aberrus, the Shadowed Crucible)",
+    facts = {
+        { "Race", "Crystalspine" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Shimmering Crystalspines are crystalspines located in Aberrus, the Shadowed Crucible.]=],
+    sections = {
+    },
+})
+-- === END: 206008 ===
+
+-- === ENTRY: 214008 ===
+-- generated: af9bed117c81
+NS.RegisterNamedMob(214008, {
+    name = "Water Strider (Amirdrassil, the Dream's Hope)",
+    subtitle = "Water strider",
+    species = "water_strider",
+    source = "Water Strider (Amirdrassil, the Dream's Hope)",
+    facts = {
+        { "Race", "Water strider" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Water Striders are water striders located in Amirdrassil, the Dream's Hope.]=],
+    sections = {
+    },
+})
+-- === END: 214008 ===
+
+-- === ENTRY: 186481 ===
+-- generated: 96a1b8cfaa29
+NS.RegisterNamedMob(186481, {
+    name = "Frosty Spiderling",
+    subtitle = "Ice spider",
+    aliasIDs = { 200027 },
+    species = "ice_spider",
+    source = "Frosty Spiderling",
+    facts = {
+        { "Race", "Ice spider" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Frosty Spiderlings are ice spiders located in Shiverweb Vale in the Azure Span and the Vault of the Incarnates.
+    ]=],
+    sections = {
+        {
+            title = "Objective of",
+            text = [=[- To All the Squirrels Hidden Til Now]=],
+        },
+    },
+})
+-- === END: 186481 ===

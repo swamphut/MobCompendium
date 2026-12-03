@@ -1392,12 +1392,13 @@ NS.RegisterSpecies("blood_golem", {
 -- === END: blood_golem ===
 
 -- === ENTRY: ballista ===
--- generated: 61b56d8b6716
+-- generated: 7dc8b0cfbb35
 NS.RegisterSpecies("ballista", {
     kind = "species",
     title = "Ballista",
     subtitle = "Species",
     source = "Ballista",
+    aliases = { "dragonkiller_ballista" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "ballista" },
     facts = {},
@@ -3123,3 +3124,84 @@ NS.RegisterSpecies("bufonid", {
     },
 })
 -- === END: bufonid ===
+
+-- === ENTRY: bruffalon ===
+-- generated: cb9bc4f37f01
+NS.RegisterSpecies("bruffalon", {
+    kind = "species",
+    title = "Bruffalon",
+    subtitle = "Species",
+    source = "Bruffalon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bruffalon" },
+    facts = {},
+    summary = [=[
+        Bruffalon are large moose-like ungulates that inhabit the Ohn'ahran Plains and the Azure Span. Males have antlers and horns of varying lengths, while females are antlerless and have short horns. Their main predators are armoredon. Along with rockfangs, they have been recently overpopulating the Dragon Isles.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Bruffalon are tameable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: bruffalon ===
+
+-- === ENTRY: bristlebruin ===
+-- generated: 32b67e7620d1
+NS.RegisterSpecies("bristlebruin", {
+    kind = "species",
+    title = "Bristlebruin",
+    subtitle = "Species",
+    source = "Bristlebruin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bristlebruin" },
+    facts = {},
+    summary = [=[
+        Bristlebruins are a type of bear found in the Emerald Dream. They resemble normal bears but have foliage sprouting from their bodies with a petal and flowery mane.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Bristlebruins are tameable by hunters as part of the Bear pet family.]=],
+        },
+    },
+})
+-- === END: bristlebruin ===
+
+-- === ENTRY: bakar ===
+-- generated: 4bb2ba50659b
+NS.RegisterSpecies("bakar", {
+    kind = "species",
+    title = "Bakar",
+    subtitle = "Species",
+    source = "Bakar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bakar" },
+    facts = {},
+    summary = [=[
+        Bakar (pronounced 'buh-KAR') are a breed of large dogs native to the Dragon Isles, mainly the Azure Span and the Ohn'ahran Plains.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Bakar are domesticated as companions by several of the centaur clans. They hold a special place in Clan Shikaar, serving as the Shikaar's fellow hunters, guards, and most cherished friends. The Shikaar give their bakar collars, which can be adorned with the dogs' puppy teeth and bone ornaments from their first hunt. Clan Nokhud trains and keeps black bakar for use as war dogs. Clan Aylaag trains their bakar for herding livestock and guarding them along their many road trips. On some occasions, bakar are trained to be service dogs for those who are deaf and mute, as therapy dogs for orphaned centaur children, or even for search and rescue.
+
+                It is said that there are few bonds stronger than that of a Maruuk centaur and their bakar. It is a cause for celebration when one's bakar loses their baby teeth. The occasion has been commemorated for thousands of years by using the baby teeth to make jewelry, the modern craftsmanship of which has become more intricate. All manner of bangles or circlets are made from these teeth. They are even used to make musical instruments; it is said that the teeth have a lovely percussive quality when bunched together. Leather shoes, lined with fleece, are made for bakar to protect their bare paws from the cold. Bakar love to chew bones, and sometimes they chew on centaurs' bows. They also eat crystalspines.
+
+                The Imbu tuskarr tribe has white bakar as pets, with one of them serving as The Blubberwall's mount. In Iskaara, Elder Poa tells a story of a bakar who protected a young Imbu tuskarr from a slyvern and a crystalspine. During the battle, the crystalspine shot its spines into the bakar's back; but, despite the terrible pain, the bakar emerged victorious. The grateful tuskarr vowed to nurse the bakar back to health, although the spines could never be removed. From then on, the bakar were the most beloved companions of the tuskarr of Imbu.
+
+                Igraine, the black drakonid blacksmith in Algeth'era Court, keeps a black and golden female bakar named Penny as a pet.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Bakar are tameable by hunters as part of the Hound pet family.]=],
+        },
+    },
+})
+-- === END: bakar ===

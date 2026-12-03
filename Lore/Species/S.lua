@@ -1873,12 +1873,13 @@ NS.RegisterSpecies("sprite", {
 -- === END: sprite ===
 
 -- === ENTRY: squirrel ===
--- generated: 49fe3941d85b
+-- generated: bd4c2c4de295
 NS.RegisterSpecies("squirrel", {
     kind = "species",
     title = "Squirrel",
     subtitle = "Species",
     source = "Squirrel",
+    aliases = { "flying_squirrel" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "squirrel" },
     creatureTypes = { "Critter" },
@@ -5882,3 +5883,223 @@ NS.RegisterSpecies("skrat", {
     },
 })
 -- === END: skrat ===
+
+-- === ENTRY: slyvern ===
+-- generated: 3f2a831ee1ee
+NS.RegisterSpecies("slyvern", {
+    kind = "species",
+    title = "Slyvern",
+    subtitle = "Species",
+    source = "Slyvern",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "slyvern" },
+    facts = {},
+    summary = [=[
+        Slyverns, also called fox wyverns or vuldren, are flying beasts resembling large, winged foxes native to the Dragon Isles and Zephras Isle.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                In Retail, slyverns are tamable by hunters as part of the feathermane family.
+
+                In Forever, vuldren inhabiting Zephras Isle are tamable by hunters as part of the fox family.
+            ]=],
+        },
+    },
+})
+-- === END: slyvern ===
+
+-- === ENTRY: skitterfly ===
+-- generated: cf15a8cfaaff
+NS.RegisterSpecies("skitterfly", {
+    kind = "species",
+    title = "Skitterfly",
+    subtitle = "Species",
+    source = "Skitterfly",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skitterfly" },
+    facts = {},
+    summary = [=[Skitterflies are a type of large dragonfly added with the expansion.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Notable NPCs",
+            text = [=[- Enyobon]=],
+        },
+        {
+            title = "Companion pets",
+            text = [=[
+                - Black Skitterbug can be chosen as a reward in The Basecamp 'Pets' from reaching Renown 11 with the Dragonscale Expedition, or sold for .
+                - Blue Dasher can be caught from pet battles in Thaldraszus.
+                - Shyfly can be caught from pet battles in the Waking Shores.
+                - Yellabon can be caught from pet battles in Zaralek Cavern.
+            ]=],
+        },
+    },
+})
+-- === END: skitterfly ===
+
+-- === ENTRY: somnowl ===
+-- generated: d5b04b19a266
+NS.RegisterSpecies("somnowl", {
+    kind = "species",
+    title = "Somnowl",
+    subtitle = "Species",
+    source = "Somnowl",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "somnowl" },
+    facts = {},
+    summary = [=[
+        Somnowls are a type of owls native to the Emerald Dream. They are notable for their ears, brows of varying shapes, tails of varying lengths, and two shapes of antlers; stag prong and crescent. Druids can shapeshift into the flight form of a somnowl, while the Druids of the Flame use the altered form of a fire somnowl.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                They prefer to nest in high or secluded places. In the Eye of Ysera, the night elf Kiya Featherpaw takes care of the local somnowls, preparing care packages for them.
+
+                During the war against the Primalists, the guardians of the Dream granted Albon the Watcher the ability to converse with mortals, but also the power to detect the cinderpollen-infected beasts, as the ingestion of cinderpollen would have slowly killed many creatures of the Dream's forest. With the help of the adventurers, the beasts were defeated, and the forest was made safer.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Somnowls are tameable as part of the Bird of prey pet family. Notably, the fire somnowl Nah'qi by hunters, but only after the Cinder of Companionship has been obtained and used on the same account.
+            ]=],
+        },
+    },
+})
+-- === END: somnowl ===
+
+-- === ENTRY: shadowflame_elemental ===
+-- generated: 27cef542c6e8
+NS.RegisterSpecies("shadowflame_elemental", {
+    kind = "species",
+    title = "Shadowflame elemental",
+    subtitle = "Species",
+    source = "Shadowflame elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shadowflame elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Shadowflame elementals are a type of elemental conglomerate composed of shadowflames. Most of these beings were created through the corruption of fire elementals.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Cataclysm",
+            -- Mentioned: Grim Batol, Drahga Shadowburner, Invoked Shadowflame Spirit, adventurer
+            -- zones = { "" },
+            text = [=[
+                Shadowflame elementals were first encountered in Grim Batol, where Drahga Shadowburner summoned Invoked Shadowflame Spirits to fight the adventurers.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: war against the Primalists, ADP, Fyrakk, Zaqali Caldera, Erupting Shadowflame, Sabellian
+            -- zones = { "" },
+            text = [=[
+                During the war against the Primalists in 40 ADP, while Fyrakk empowered himself with the shadowflames of Zaqali Caldera, he summoned the Erupting Shadowflame to repel Sabellian and Ebyssian. When the Slagfall Scorchers and Shadowflame Emberlings threatened to spread their taint throughout Zaralek Cavern, Field Commander Ignax ordered their destruction. The adventurers later encountered other shadowflame elementals within Aberrus, where the Eternal Blaze and the Essence of Shadow were combined into the Shadowflame Amalgamation, a powerful being surging with the unchecked might of shadowflame.
+
+                As part of the Fyrakk Assaults across Ohn'ahran Plains and Azure Span, numerous shadowflame elementals took part in the rampage, fighting against the champions and their local allies.
+
+                When the Primalists invaded the Emerald Dream, the fire elementals Calderamor and Ignarion were empowered by Fyrakk's shadowflames, in order to defend the flame wards of Wildfire Canyon.
+            ]=],
+        },
+    },
+})
+-- === END: shadowflame_elemental ===
+
+-- === ENTRY: shalewing ===
+-- generated: 780b10a3c97e
+NS.RegisterSpecies("shalewing", {
+    kind = "species",
+    title = "Shalewing",
+    subtitle = "Species",
+    source = "Shalewing",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shalewing" },
+    facts = {},
+    summary = [=[
+        Shalewings are a type of elemental ray found underground in the Dragon Isles, Khaz Algar and Undermine.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Despite being made mostly of rock, these creatures can fly. Some attribute this to the strength of their wings, but most agree it's probably just magic. Flaming shalewings are born from the magma; their carapace is molten blobs cooled to form volcanic rock. Shalewings defecate guanite which is purported to have incredible potential as a reagent for crafting explosives.
+
+                In Zaralek Cavern they are trained by both the Niffen of Loamm and the Zaqali tribe of djaradin. The niffen generally use them as mounts, though some are trained as beasts of burden or to find the deepest of morsels. The djaradin use them as hunting beasts.
+
+                In Undermine, some shalewings are considered pests and are known for their cantankerous attitudes and affinity for nesting in the smokestacks of buildings, much to the locals' dismay.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Shalewings are tameable by hunters as part of the Ray pet family.]=],
+        },
+    },
+})
+-- === END: shalewing ===
+
+-- === ENTRY: scythid ===
+-- generated: ecaed35a2c49
+NS.RegisterSpecies("scythid", {
+    kind = "species",
+    title = "Scythid",
+    subtitle = "Species",
+    source = "Scythid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "scythid" },
+    facts = {},
+    summary = [=[
+        Scythid are voracious insectoid beasts that inhabit the wilds of the Dragon Isles. They are often territorial and aggressive. Their pincers make for good needles.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: scythid ===
+
+-- === ENTRY: swallow ===
+-- generated: d56cf0891a13
+NS.RegisterSpecies("swallow", {
+    kind = "species",
+    title = "Swallow",
+    subtitle = "Species",
+    source = "Swallow",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "swallow" },
+    facts = {},
+    summary = [=[
+        Swallows are a type of bird found in Zaralek Cavern. Swallow nests are traded by the niffen to the drogbar in Zaralek.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Chillchirper Swallow",
+        },
+        {
+            name = "Frightened Swallow",
+        },
+        {
+            name = "Rescued Swallow",
+        },
+        {
+            name = "Wildfire Swallow",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: swallow ===

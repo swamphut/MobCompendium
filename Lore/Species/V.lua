@@ -2035,3 +2035,59 @@ NS.RegisterSpecies("vampire", {
     },
 })
 -- === END: vampire ===
+
+-- === ENTRY: vorquin ===
+-- generated: f2113a8fd590
+NS.RegisterSpecies("vorquin", {
+    kind = "species",
+    title = "Vorquin",
+    subtitle = "Species",
+    source = "Vorquin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "vorquin" },
+    facts = {},
+    summary = [=[
+        Vorquin are quadrupedal dragonkin native to the Dragon Isles. They serve as the racial mounts of the dracthyr and are respected for their resilience in battle, even against dragonfire. The more powerful armored vorquin are trained using ancient dracthyr methods and embody the pinnacle of tactical mounted ground warfare.
+
+        Vorquin apparently feign death. Norukk learned to do so by studying the vorquin of the Azure Span.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Berylmane is a rare drop from chests in the Zskera Vaults.
+                - Pale Baby Vorquin can be captured in pet battles at Camp Antonidas in the Azure Span, but need to first be revealed using the Magical Creature Manual.
+                - Princess Vorquistrasza (pet) is rewarded from A Cavalier Pet.
+                - Time-Lost Vorquin Foal can be purchased from Brendormi in the Primalist Future for .
+                - Vorquin Runts can be captured in pet battles in the Waking Shores, the Azure Span, and Thaldraszus.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Vorquin are tamable as part of the Stag pet family but require Lesser Dragonkin Taming, even though they aren't part of the Lesser Dragonkin hunter pet family.
+            ]=],
+        },
+    },
+})
+-- === END: vorquin ===
+
+-- === ENTRY: velocidrake ===
+-- generated: f117c23680b1
+NS.RegisterSpecies("velocidrake", {
+    kind = "species",
+    title = "Velocidrake",
+    subtitle = "Species",
+    source = "Velocidrake",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "velocidrake" },
+    facts = {},
+    summary = [=[
+        Velocidrakes are a type of dragonkin found on the Dragon Isles. They are bipedal, built similar to pterrordax or birds, and possess long talons which give them an edge on the Ohn'ahran Plains.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: velocidrake ===

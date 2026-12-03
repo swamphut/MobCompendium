@@ -3234,3 +3234,22 @@ NS.RegisterSpecies("geomental", {
     },
 })
 -- === END: geomental ===
+
+-- === ENTRY: galeorn ===
+-- generated: 0f51ed169d78
+NS.RegisterSpecies("galeorn", {
+    kind = "species",
+    title = "Galeorn",
+    subtitle = "Species",
+    source = "Galeorn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "galeorn" },
+    facts = {},
+    summary = [=[
+        Galeorns are crow-like air elementals said to be born amidst the skies of the Storm Peaks. Few have mastered the means to tame these fierce elemental creatures. But where many Sturmvyn vrykul failed or fell to their thunderous nature, one succeeded: Cyrce. When greatly angered, they are capable of unleashing destructive storms.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: galeorn ===

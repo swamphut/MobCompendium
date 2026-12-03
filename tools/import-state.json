@@ -2618,8 +2618,155 @@
       "mobsAdded": 195,
       "mobsExisting": 19,
       "speciesAdded": 0
+    },
+    "Amirdrassil mobs": {
+      "completedAt": "2026-12-03T11:26:11.661Z",
+      "targetFile": "Amirdrassil.lua",
+      "mobsAdded": 74,
+      "mobsExisting": 1,
+      "speciesAdded": 16
+    },
+    "Azure Span mobs": {
+      "completedAt": "2026-12-03T11:26:29.191Z",
+      "targetFile": "AzureSpan.lua",
+      "mobsAdded": 444,
+      "mobsExisting": 10,
+      "speciesAdded": 16
+    },
+    "Emerald Dream mobs": {
+      "completedAt": "2026-12-03T11:26:39.092Z",
+      "targetFile": "EmeraldDream.lua",
+      "mobsAdded": 242,
+      "mobsExisting": 6,
+      "speciesAdded": 6
+    },
+    "Forbidden Reach mobs": {
+      "completedAt": "2026-12-03T11:26:50.891Z",
+      "targetFile": "ForbiddenReach.lua",
+      "mobsAdded": 282,
+      "mobsExisting": 20,
+      "speciesAdded": 4
+    },
+    "Neltharus mobs": {
+      "completedAt": "2026-12-03T11:26:52.750Z",
+      "targetFile": "Neltharus.lua",
+      "mobsAdded": 27,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Ohn'ahran Plains mobs": {
+      "completedAt": "2026-12-03T11:27:18.541Z",
+      "targetFile": "OhnahranPlains.lua",
+      "mobsAdded": 537,
+      "mobsExisting": 106,
+      "speciesAdded": 1
+    },
+    "Thaldraszus mobs": {
+      "completedAt": "2026-12-03T11:27:39.174Z",
+      "targetFile": "Thaldraszus.lua",
+      "mobsAdded": 444,
+      "mobsExisting": 84,
+      "speciesAdded": 6
+    },
+    "Valdrakken mobs": {
+      "completedAt": "2026-12-03T11:27:40.107Z",
+      "targetFile": "Valdrakken.lua",
+      "mobsAdded": 10,
+      "mobsExisting": 5,
+      "speciesAdded": 0
+    },
+    "Waking Shores mobs": {
+      "completedAt": "2026-12-03T11:28:04.713Z",
+      "targetFile": "WakingShores.lua",
+      "mobsAdded": 505,
+      "mobsExisting": 122,
+      "speciesAdded": 2
+    },
+    "Zaralek Cavern mobs": {
+      "completedAt": "2026-12-03T11:28:15.878Z",
+      "targetFile": "ZaralekCavern.lua",
+      "mobsAdded": 260,
+      "mobsExisting": 14,
+      "speciesAdded": 7
+    },
+    "Primalist Future mobs": {
+      "completedAt": "2026-12-03T11:28:17.708Z",
+      "targetFile": "Thaldraszus.lua",
+      "mobsAdded": 34,
+      "mobsExisting": 6,
+      "speciesAdded": 0
+    },
+    "Aberrus, the Shadowed Crucible mobs": {
+      "completedAt": "2026-12-03T11:28:20.893Z",
+      "targetFile": "AberrusTheShadowedCrucible.lua",
+      "mobsAdded": 64,
+      "mobsExisting": 8,
+      "speciesAdded": 0
+    },
+    "Algeth'ar Academy mobs": {
+      "completedAt": "2026-12-03T11:28:22.447Z",
+      "targetFile": "AlgetharAcademy.lua",
+      "mobsAdded": 20,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Amirdrassil, the Dream's Hope mobs": {
+      "completedAt": "2026-12-03T11:28:24.159Z",
+      "targetFile": "AmirdrassilTheDreamsHope.lua",
+      "mobsAdded": 30,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Azure Vault mobs": {
+      "completedAt": "2026-12-03T11:28:25.735Z",
+      "targetFile": "AzureVault.lua",
+      "mobsAdded": 23,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Brackenhide Hollow mobs": {
+      "completedAt": "2026-12-03T11:28:27.344Z",
+      "targetFile": "BrackenhideHollow.lua",
+      "mobsAdded": 21,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Dawn of the Infinite mobs": {
+      "completedAt": "2026-12-03T11:28:30.583Z",
+      "targetFile": "DawnOfTheInfinite.lua",
+      "mobsAdded": 72,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Halls of Infusion mobs": {
+      "completedAt": "2026-12-03T11:28:32.200Z",
+      "targetFile": "HallsOfInfusion.lua",
+      "mobsAdded": 25,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Nokhud Offensive mobs": {
+      "completedAt": "2026-12-03T11:28:34.585Z",
+      "targetFile": "NokhudOffensive.lua",
+      "mobsAdded": 44,
+      "mobsExisting": 8,
+      "speciesAdded": 0
+    },
+    "Ruby Life Pools mobs": {
+      "completedAt": "2026-12-03T11:28:36.239Z",
+      "targetFile": "RubyLifePools.lua",
+      "mobsAdded": 24,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Vault of the Incarnates mobs": {
+      "completedAt": "2026-12-03T11:28:39.963Z",
+      "targetFile": "VaultOfTheIncarnates.lua",
+      "mobsAdded": 82,
+      "mobsExisting": 5,
+      "speciesAdded": 0
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-03T11:16:19.335Z"
+  "updatedAt": "2026-12-03T11:28:39.963Z"
 }

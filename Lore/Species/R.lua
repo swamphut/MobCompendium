@@ -1398,3 +1398,179 @@ NS.RegisterSpecies("revendreth_jailer", {
     },
 })
 -- === END: revendreth_jailer ===
+
+-- === ENTRY: rock_snail ===
+-- generated: 372fd30546e8
+NS.RegisterSpecies("rock_snail", {
+    kind = "species",
+    title = "Rock snail",
+    subtitle = "Species",
+    source = "Rock snail",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "rock snail" },
+    facts = {},
+    summary = [=[
+        Rock snails are snails with rocky or crystalline shells, found mainly in Zaralek Cavern in the Dragon Isles, as well as the Isle of Dorn and Azj-Kahet in Khaz Algar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Rock snails use their shells to protect themselves from physical attacks. Crystalline varieties can also shield themselves against magic or reflect spells. Their slippery mucus can harm and disarm their enemies, while sticky mucus can slow them down. Some rock snails are infused with elemental energies.
+
+                The drogbar train rock snails and organize races in Glimmerogg. They feed their snails a special diet of crystals to keep their shells hard and gleaming, and coat them in fresh slime to improve their speed. Racers can be encouraged to move faster by placing treats in their path.
+
+                The niffen use rock snails for riding and hauling carts, as seen with the Snail Rider and Mammoth Rock Snail at Loamm. They also make incense from snail slime to mark their trade routes and find their way home. Crystals growing from the snails' shells can be crushed and mixed with slime to make a paste for polishing gems. When fed mushrooms, rock snails produce fragrant ambergrease.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Rock snails are tameable by hunters as part of the carapid exotic pet family.]=],
+        },
+    },
+})
+-- === END: rock_snail ===
+
+-- === ENTRY: rockfang ===
+-- generated: b9d9686aa7f8
+NS.RegisterSpecies("rockfang", {
+    kind = "species",
+    title = "Rockfang",
+    subtitle = "Species",
+    source = "Rockfang",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "rockfang" },
+    facts = {},
+    summary = [=[
+        Rockfangs (also called sabertooths) are a type of sabercat native to the Dragon Isles, mainly the Ohn'ahran Plains and Thaldraszus.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Rockfangs are tameable by hunters as part of the Cat pet family.]=],
+        },
+    },
+})
+-- === END: rockfang ===
+
+-- === ENTRY: runebear ===
+-- generated: d97c0e350f8e
+NS.RegisterSpecies("runebear", {
+    kind = "species",
+    title = "Runebear",
+    subtitle = "Species",
+    source = "Runebear",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "runebear" },
+    facts = {},
+    summary = [=[Runebears are a type of hulking wooden bipedal bear found in the Emerald Dream.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: runebear ===
+
+-- === ENTRY: rock_cobra ===
+-- generated: 45211b72e981
+NS.RegisterSpecies("rock_cobra", {
+    kind = "species",
+    title = "Rock cobra",
+    subtitle = "Species",
+    source = "Rock cobra",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "rock cobra" },
+    facts = {},
+    summary = [=[
+        Rock cobras are a type of elemental snakes found in Zaralek Cavern and the Isle of Dorn. Some cobras make nests in cabinets, shoes, and other inconvenient spaces. When the cobra population requires culling, the Loamm Niffen use stink bombs to frighten the adults and destroy their eggs in the process.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Rock cobras are tameable by hunters as part of the Serpent pet family.]=],
+        },
+    },
+})
+-- === END: rock_cobra ===
+
+-- === ENTRY: rocket ===
+-- generated: d90b10fee65a
+NS.RegisterSpecies("rocket", {
+    kind = "species",
+    title = "Rocket",
+    subtitle = "Mechanical",
+    source = "Rocket",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "rocket" },
+    creatureTypes = { "Mechanical" },
+    facts = {
+        { "Type", "Mechanical" },
+        { "Leader", "Owners" },
+        { "Environment", "Anywhere" },
+        { "Faction", "Independent, Horde" },
+    },
+    summary = [=[
+        Rockets serve as means of transportation or weapons. They are commonly used by goblins. The largest rockets currently known are the X-52 Nether-Rocket in Area 52 in Netherstorm, Mogul Razdunk's rocket in the MOTHERLODE!!, and Krazzel Crashfuse's rocket in 100 or Bust!. Small rockets are also used during celebrations.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Items",
+            text = [=[
+                - Firework
+                  - Love Rocket
+            ]=],
+        },
+        {
+            title = "As a flying mount",
+            text = [=[
+                - Depleted-Kyparium Rocket
+                - Geosynchronous World Spinner
+                - Innovation Investigator
+                - Lunar Launcher
+                - Ochre Delivery Rocket
+                - Steamwheedle Supplier
+                - The Topskimmer Special
+                - Thunderdrum Misfire
+                - X-45 Heartbreaker
+                - X-51 Nether-Rocket
+                - X-51 Nether-Rocket X-TREME
+                - X-53 Touring Rocket
+            ]=],
+        },
+        {
+            title = "In Warcraft III",
+            text = [=[
+                Siege Engine has a Barrage (Passive) ability that fires powerful Dwarven rockets at nearby enemy air units.
+
+                The neutral Tinker hero has a Cluster Rockets ability.
+            ]=],
+        },
+    },
+})
+-- === END: rocket ===
+
+-- === ENTRY: rock_mouse ===
+-- generated: 0f3c71906fa8
+NS.RegisterSpecies("rock_mouse", {
+    kind = "species",
+    title = "Rock mouse",
+    subtitle = "Species",
+    source = "Rock mouse",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "rock mouse" },
+    facts = {},
+    summary = [=[
+        Rock mice are a type of mouse found in Zaralek Cavern. The mice's noses are strong enough to sniff out glow spores used in harvesting for the niffen and track the fastest racing snails for the drogbar. The glowing ears of some mice are speculated to be the result of eating magical cheeses.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Rock mice are tameable by hunters as part of the Rodent pet family.]=],
+        },
+    },
+})
+-- === END: rock_mouse ===

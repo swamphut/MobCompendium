@@ -3970,3 +3970,211 @@ NS.RegisterSpecies("mawhorse", {
     },
 })
 -- === END: mawhorse ===
+
+-- === ENTRY: molten_phoenix ===
+-- generated: 62d84a00d6f9
+NS.RegisterSpecies("molten_phoenix", {
+    kind = "species",
+    title = "Molten phoenix",
+    subtitle = "Species",
+    source = "Molten phoenix",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "molten phoenix" },
+    facts = {},
+    summary = [=[
+        Molten phoenixes (or lava phoenixes) are phoenixes found on the Dragon Isles. Some are wild and others are tamed by the djaradin. They leave behind an 'unusual' ash substance with explosive potential when they die, and shed a feather from which they will be reborn.
+
+        Phoenix stones are unbreakable rocks which are said to contain their essence.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Molten phoenixes are tameable by hunters as part of the bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: molten_phoenix ===
+
+-- === ENTRY: mantacorn ===
+-- generated: b06b588a4cdc
+NS.RegisterSpecies("mantacorn", {
+    kind = "species",
+    title = "Mantacorn",
+    subtitle = "Species",
+    source = "Mantacorn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mantacorn" },
+    facts = {},
+    summary = [=[Mantacorn are a type of ray found on the Dragon Isles.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mantacorn ===
+
+-- === ENTRY: magma_slug ===
+-- generated: 76175063a5b0
+NS.RegisterSpecies("magma_slug", {
+    kind = "species",
+    title = "Magma slug",
+    subtitle = "Species",
+    source = "Magma slug",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "magma slug" },
+    facts = {},
+    summary = [=[
+        Magma slugs or lava slugs are a slug-like fire elementals found in volcanic areas. They are mainly located in the Waking Shores in the Dragon Isles and the Ringing Deeps in Khaz Algar. They are similar to magma snails and are made entirely of elemental lava.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[- Magma Slugs can be captured in the Waking Shores and Azure Span.]=],
+        },
+    },
+})
+-- === END: magma_slug ===
+
+-- === ENTRY: magmammoth ===
+-- generated: 0b884e087b27
+NS.RegisterSpecies("magmammoth", {
+    kind = "species",
+    title = "Magmammoth",
+    subtitle = "Species",
+    source = "Magmammoth",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "magmammoth" },
+    facts = {},
+    summary = [=[
+        Magmammoths are lava mammoths found in the Dragon Isles. Unlike their woolly cousins, these creatures are infused with fire and tend to inhabit the hot and volcanic regions of the Isles. They are also found in the underground Zaralek Cavern. The djaradin make use of the magmammoths as pets, beasts of burden, and battle mounts.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Magmammoths are tameable as part of the Mammoth pet family.]=],
+        },
+    },
+})
+-- === END: magmammoth ===
+
+-- === ENTRY: magma_snail ===
+-- generated: f5a46ca424a7
+NS.RegisterSpecies("magma_snail", {
+    kind = "species",
+    title = "Magma snail",
+    subtitle = "Species",
+    source = "Magma snail",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "magma snail" },
+    facts = {},
+    summary = [=[
+        Magma snails or lava snails are snail-like fire elementals made entirely of elemental lava. They inhabit volcanic areas of the Dragon Isles and Khaz Algar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Magma snails are found in the Waking Shores, Zaralek Cavern, Dornogal, and the Ringing Deeps. In combat, they throw lava volleys at their enemies, while their molten slime can slow their opponents and burn them. Lava snails have been seen fighting water snails on the west coast of the Waking Shores near Dragonbane Keep.
+
+                The Brightrock kobolds in the Ringing Deeps tame magma snails and magma slugs for use as mounts and pets. The Worldbreakers use some snails as portable footstools.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Magma snails are tameable by hunters as part of the Carapid exotic pet family.]=],
+        },
+    },
+})
+-- === END: magma_snail ===
+
+-- === ENTRY: murhulk ===
+-- generated: caa627b4611c
+NS.RegisterSpecies("murhulk", {
+    kind = "species",
+    title = "Murhulk",
+    subtitle = "Species",
+    source = "Murhulk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "murhulk" },
+    facts = {
+        { "Environment", "Underwater" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Murhulks are a species of murloc found in Azmerloth. They are an oversized version of regular murlocs. During the war against the Primalists, several of them were thrown through time rifts into Thaldraszus on the Dragon Isles in Azeroth.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: murhulk ===
+
+-- === ENTRY: marmoni ===
+-- generated: 26dc5b52877a
+NS.RegisterSpecies("marmoni", {
+    kind = "species",
+    title = "Marmoni",
+    subtitle = "Species",
+    source = "Marmoni",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "marmoni" },
+    facts = {},
+    summary = [=[
+        Marmoni, or marmosets, are a type of monkey found primarily in the Waking Shores on the Dragon Isles. They are known for throwing bananas at other creatures for fun, or to fend off attackers should they find themselves in trouble.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Curious Marmoni",
+        },
+        {
+            name = "Distressed Marmoni",
+        },
+        {
+            name = "Fruit-Throwing Marmoni",
+        },
+        {
+            name = "Lively Marmoni",
+        },
+        {
+            name = "Mischievous Marmoni",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Doc Nanners
+                - Lil' Poshy
+                - Mosey
+                - Mr. Biscuits
+                - Stibbins
+            ]=],
+        },
+    },
+})
+-- === END: marmoni ===
+
+-- === ENTRY: magma_serpent ===
+-- generated: c0d911718c94
+NS.RegisterSpecies("magma_serpent", {
+    kind = "species",
+    title = "Magma serpent",
+    subtitle = "Species",
+    source = "Magma serpent",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "magma serpent" },
+    facts = {},
+    summary = [=[
+        Magma serpents are serpent-like elemental beasts found underground in Zaralek Cavern and Ringing Deeps. Some of them have a fiery, glowing skin and inhabit lava pools. In combat, they fight by belching pebbles and throwing acid spit, while the fiery ones hurl various lava attacks at their enemies.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: magma_serpent ===

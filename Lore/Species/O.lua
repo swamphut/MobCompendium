@@ -1817,3 +1817,71 @@ NS.RegisterSpecies("owlcat", {
     },
 })
 -- === END: owlcat ===
+
+-- === ENTRY: ohuna ===
+-- generated: 391c96bf7252
+NS.RegisterSpecies("ohuna", {
+    kind = "species",
+    title = "Ohuna",
+    subtitle = "Species",
+    source = "Ohuna",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ohuna" },
+    facts = {},
+    summary = [=[
+        The ohuna (sometimes called wind eagles) are a race of eagles native to the Dragon Isles. They are mainly found in the Ohn'ahran Plains, but also in Thaldraszus and the Forbidden Reach.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                All ohuna are descended from Ohn'ahra, the Wild God of the Wind. The Maruuk centaur consider ohuna to be sacred, and it is forbidden to harm them. The birds' shed feathers contain small bits of wind magic and are used as reagents in many centaur rituals. The Maruuk use ohuna as messenger birds. Clan Shikaar uses them as hunting companions, but their relationship is transient and built on mutual respect, as the eagles do not answer to the centaur, but to the sky. Each spring, an ohuna chooses a new hunter to accompany, and each winter they return to their kin. The Shikaar consider it an honor to hunt alongside them.
+
+                Some ohuna are blessed by Ohn'ahra and are known as Children of Ohn'ahra. When a mystic of Clan Ohn'ir dies, if they are considered worthy, a Child of Ohn'ahra soars down from the sky and brings their spirit to Windsong Rise, where they may become one with the wind and sky. Children of Ohn'ahra are normally a rare sight, but they can appear in large flocks if many mystics are killed at the same time.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Ohuna are tameable by hunters as part of the Bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: ohuna ===
+
+-- === ENTRY: octopus ===
+-- generated: 3776d99ad47a
+NS.RegisterSpecies("octopus", {
+    kind = "species",
+    title = "Octopus",
+    subtitle = "Species",
+    source = "Octopus",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "octopus" },
+    facts = {},
+    summary = [=[
+        Octopi are ocean-dwelling cephalopods. The ink from octopi is used for writing. Octopus meat takes some getting used to, but some night elves like to eat the whole thing while it's still alive. It's impossible to catch octopi with a fishing line.
+
+        Mimic octopi aren't as rare as one might think because they use camouflage to hide amongst rocks and plants. Even in death, mimic octopi continue changing color to blend in with their environment.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Baby Octopus",
+        },
+        {
+            name = "Mimic Octopus",
+        },
+        {
+            name = "Reef Octopus",
+        },
+        {
+            name = "Reef Octopus",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: octopus ===

@@ -1048,3 +1048,53 @@ NS.RegisterSpecies("infested", {
     },
 })
 -- === END: infested ===
+
+-- === ENTRY: ice_bear ===
+-- generated: 9e705bdbe48b
+NS.RegisterSpecies("ice_bear", {
+    kind = "species",
+    title = "Ice bear",
+    subtitle = "Species",
+    source = "Ice bear",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ice bear" },
+    facts = {},
+    summary = [=[
+        Ice bears are a type of polar bear found in the Azure Span on the Dragon Isles that have elemental ice powers.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Ice bears are tameable by hunters as part of the bear pet family.]=],
+        },
+    },
+})
+-- === END: ice_bear ===
+
+-- === ENTRY: ice_spider ===
+-- generated: a073c44f6739
+NS.RegisterSpecies("ice_spider", {
+    kind = "species",
+    title = "Ice spider",
+    subtitle = "Species",
+    source = "Ice spider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ice spider" },
+    facts = {},
+    summary = [=[
+        Ice spiders are a type of elemental ice-infused spiders that live in frosty areas of the Dragon Isles and the ice covered world of Val.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[- Shiverweb Egg is a reward from Kill the Queen.]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Ice spiders are tameable by hunters as part of the Spider pet family.]=],
+        },
+    },
+})
+-- === END: ice_spider ===

@@ -2030,3 +2030,69 @@ NS.RegisterSpecies("wilderling", {
     },
 })
 -- === END: wilderling ===
+
+-- === ENTRY: woodpecker ===
+-- generated: 913a153bd8cd
+NS.RegisterSpecies("woodpecker", {
+    kind = "species",
+    title = "Woodpecker",
+    subtitle = "Species",
+    source = "Woodpecker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "woodpecker" },
+    facts = {},
+    summary = [=[
+        Woodpeckers are a type of bird found in the Dragon Isles. They use their sharp beaks and talons to forage for prey on tree trunks and branches. They communicate with each other by drumming on the trees with their beaks, which makes a sound that can be heard over great distances. Mother blackfeathers are known for being especially aggressive when defending their nests.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Frosty Woodpecker",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: woodpecker ===
+
+-- === ENTRY: water_snail ===
+-- generated: 149b76e111a6
+NS.RegisterSpecies("water_snail", {
+    kind = "species",
+    title = "Water snail",
+    subtitle = "Species",
+    source = "Water snail",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "water snail" },
+    facts = {},
+    summary = [=[
+        Water snails are snail-like water elementals found along the coasts of the Dragon Isles and Khaz Algar. They are most commonly sighted in the Waking Shores and Azure Span, and on the Isle of Dorn. They attack by throwing water and mucus at their enemies. Water snails were seen fighting lava snails on the west coast near the Dragonbane Keep.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Water snails are tameable by hunters as part of the Carapid exotic pet family.]=],
+        },
+    },
+})
+-- === END: water_snail ===
+
+-- === ENTRY: wylderdrake ===
+-- generated: 4fc4f5f1624f
+NS.RegisterSpecies("wylderdrake", {
+    kind = "species",
+    title = "Wylderdrake",
+    subtitle = "Species",
+    source = "Wylderdrake",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wylderdrake" },
+    facts = {},
+    summary = [=[Wylderdrakes are a type of quadrupedal drakes found on the Dragon Isles.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: wylderdrake ===
