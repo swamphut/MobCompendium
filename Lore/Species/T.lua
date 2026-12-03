@@ -3638,3 +3638,198 @@ NS.RegisterSpecies("titan", {
     },
 })
 -- === END: titan ===
+
+-- === ENTRY: thornborn ===
+-- generated: 824a9e3b4cfd
+NS.RegisterSpecies("thornborn", {
+    kind = "species",
+    title = "Thornborn",
+    subtitle = "Species",
+    source = "Thornborn",
+    aliases = { "bramblebear", "thornclaw" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "thornborn" },
+    facts = {},
+    summary = [=[Thornborn are part-plant magical animals found in Drustvar.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Thornclaws are thornborm wolves",
+        },
+        {
+            name = "Thornbucks are thornborn deer",
+        },
+        {
+            name = "ThistlehawksName",
+            location = "barbershop menu.",
+            zones = { "barbershop" },
+            text = [=[are thornborn hawks.]=],
+        },
+        {
+            name = "There are also thornborn walruses whose name is unknown",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The deep and profound magic of Drustvar has come to inhabit some of the animals of the region that appear part-plant. They are powerful manifestations of nature to be respected. Drust and Kul Tiran druids shapeshift into these creatures. Kul Tiras exports "bramblebear butter sauce".
+
+                During the Drust incursion in 33 ADP, several bramblebacks and thornclaws were corrupted by the Heartsbane Coven in the Crimson Forest.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                There are three thornborn tameable by hunters: Astera, a bramblebear in the Bear pet family; Liliuna, a thornclaw in the Cat pet family; and Argyr, a thornbuck in the Stag pet family.
+
+                To tame them, hunters must first obtain a Thorn-Laden Heart in the Emerald Dream. This item is looted from bristlebruins for Astera, dreamsabers for Liliuna, or dreamstags for Argyr.
+
+                Bring the heart to Athainne in Drustvar to receive Moontouched Thorns, then present these thorns to Ulfar in his den to obtain a Thornspeaker Ritual Knife.
+
+                Finally, return to the Emerald Dream to track down and slay your chosen target: a Displaced Bristlebruin along the banks of the Springrain River (for Astera), Liliuna in Sprigling Gloam, or Argyr southwest of the Central Encampment. Using the ritual knife on their corpse will resurrect the creature, allowing it to be tamed.
+            ]=],
+        },
+    },
+})
+-- === END: thornborn ===
+
+-- === ENTRY: tortollan ===
+-- generated: fb1fc632f7b1
+NS.RegisterSpecies("tortollan", {
+    kind = "species",
+    title = "Tortollan",
+    subtitle = "Medium humanoid",
+    source = "Tortollan",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tortollan" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Medium humanoid" },
+        { "Faction", "Tortollan Seekers, Tortaka tribe, Zandalari Empire, Irontide Raiders, Blackwater Cartel, Independent" },
+    },
+    summary = [=[
+        Tortollans are a race of turtle-like humanoids primarily found in Zandalar, though they also have outposts or estabilishments in Kul Tiras, Nazjatar, the Dragon Isles, and Zul'Aman. Their arrival in Zul'Aman is a recent development.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                A tortollan begins his or her life in great danger, as they must hurry from the beach to the safety of the sea just like turtle hatchlings. Tortollans can live for thousands of years, with a 2,372-year-old apparently still being considered young. There does not appear to be any physical difference between male and female tortollans, though their voices are distinctly masculine or feminine.
+
+                Tortollans are an amphibious people, and it appears that they can breathe underwater (though it is possible this is actually achieved through their scroll magic). In either case, traveling and surviving underwater as they do, they consider themselves to be "one with the sea."
+
+                Many of the older tortollans are senile and/or nearsighted. They have good memories, but they're certainly not infallible. A trader could buy an item and forget about it, carrying it around at the bottom of a pack for centuries.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                The ancient tortollans are constantly in pursuit of knowledge and the acquisition of rare artifacts, and they're always in need of brave souls to help them acquire what they seek. Aiding them can be risky, but ultimately it will be worth one's while to have these erudite people on one's side. Tortollans make extensive use of magic scrolls in their spellcasting, with their flight masters being scrolls of flight.
+
+                Tortollans seem to be very integrated with the Zandalari culture, living in Zuldazar right alongside Zandalari trolls. The Zandalari allow the tortollans free passage into their lands because of the useful information they provide the trolls. One tortollan, Jol the Ancient, is even the one of King Rastakhan's most trusted healers. However, tortollans tend to stay neutral in most matters.
+
+                Always in search of a good story, the tortollans make a regular pilgrimage to visit the turtle loa Torga despite the omnipresent danger the blood trolls pose in Nazmir. Tortollans revere Torga and love to listen to his stories. The tortollans have spent hundreds of years gathering stories.
+
+                The Tortaka tribe in Vol'dun have become followers of Kimbul, a tiger loa.
+
+                They love to drink the venom from eels, which gives them a burst of energy. They refer to this as "eel juice", but are aware that it is likely not safe for non-tortollans. The Centennial Blossom, a rare flower that blooms only once every hundred years, is highly prized by the long-lived races of Zuldazar, like tortollans.
+
+                Tortollans grow up hearing the stories of Loh, a young tortollan who traveled the world. These stories help to challenge a young tortollan's mind as they try to figure out how Loh would make his way through any given adventure.
+
+                The ankoans learned long ago to never underestimate tortollans, especially how their warriors use unconventional tactics when fighting their common enemy, the naga, and are always eager to learn what the tortollans have come up with.
+
+                During the Wanderer's Festival, some Tortollan Seekers visit the Turtle Beach in the Krasarang Wilds.
+            ]=],
+        },
+        {
+            title = "Locations",
+            text = [=[
+                The Tortollan Seekers have a number of outposts scattered around Zandalar. In Zuldazar there is Little Tortolla, Seekers' Expedition, Seekers' Outpost, and Scaletrader Post. While in Nazmir, they can be found in Gloom Hollow and Torga's Rest. They also have one outpost in Kul Tiras: Seekers' Vista in Stormsong Valley. In Vol'dun, one can also find the Tortaka tribe, who used to live in Darkwood Shoal but have since moved to the Tortaka Refuge. A small group of tortollan can be found in the Exile's Reach. Some tortollan merchants have set up shop in Undermine. Tortollans also ventured to the Isle of Dorn at some point in the ancient past.
+
+                Furthermore, various tortollans run underwater taverns scattered all around the world. The Dive Bar, Gral's Grotto, and Sand Bar in Zuldazar. Torga's Tavern in Nazmir. Heyman's Hideaway in Vol'dun. Whale's Belly in Tiragarde Sound. Drunk Tank in Drustvar. Anchors Down in Stormsong Valley. Maedin's Challenge in Nazjatar. Bubble Bath in the Waking Shores. And Drifter's Dive in the Azure Span.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: King Tezlekhan, Zandalari, Rastakhan, Tortollan Seeker#Quotes, sea turtle, Ai'twen
+            -- zones = { "" },
+            text = [=[
+                The tortollan race has roamed Azeroth's depths for millennia. In the time of King Tezlekhan, great-grandfather to the Zandalari king Rastakhan, the Zandalari tried to get the tortollans to leave Zandalar. But because tortollans live for a long time, they had political dirt on the royal family and were able to convince Tezlekhan to let them stay.
+
+                The sea turtle Ai'twen once saved many tortollans from the "great purge of the Inky Grotto."
+            ]=],
+        },
+    },
+})
+-- === END: tortollan ===
+
+-- === ENTRY: tree_of_life ===
+-- generated: e8c984556d2c
+NS.RegisterSpecies("tree_of_life", {
+    kind = "species",
+    title = "Tree of life",
+    subtitle = "Species",
+    source = "Tree of life",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tree of life" },
+    facts = {},
+    summary = [=[
+        Trees of life are saplings of the World Tree Nordrassil. These ancients suffered heavy losses during the Third War and returned to the forests to spread their seeds and replenish their numbers undisturbed. Druids can also shapeshift into one with Incarnation: Tree of Life.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Tree of Life (Amirdrassil)",
+        },
+        {
+            name = "Tree of Life (Dreamgrove)",
+        },
+        {
+            name = "Tree of Life (Thaldraszus)",
+        },
+        {
+            name = "Tree of Life (War of the Thorns)",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Third War",
+            -- Mentioned: World Tree, Nordrassil, night elves, ancient, immortal, Warcraft III: Reign of Chaos
+            -- zones = { "" },
+            text = [=[
+                The Tree of Life is a mighty enchanted sapling of the World Tree, Nordrassil, from which the night elves draw their life energies. This mysterious ancient is the key to the night elves' immortality and harmonious coexistence with nature. Nordrassil's energy, channeled through the tree of life, allows the night elves to benefit from its powers regardless of the vast distances that might separate them.
+
+                A Tree of Life can grow into a Tree of Ages.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Tree of Life, Dreamgrove, Trees of Life, War of the Thorns, Horde, Darkshore
+            -- zones = { "" },
+            text = [=[
+                A Tree of Life can be found in the Dreamgrove. Other Trees of Life fought during the War of the Thorns, aiding the night elves against the Horde in Darkshore.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Battle for Darkshore, Tree of Ages, Tree of Eternity
+            -- zones = { "" },
+            text = [=[
+                A Tree of Life fights for the night elves during the Battle for Darkshore. It upgrades into a Tree of Ages and after that into a Tree of Eternity.
+            ]=],
+        },
+    },
+})
+-- === END: tree_of_life ===

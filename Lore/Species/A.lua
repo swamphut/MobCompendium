@@ -2156,3 +2156,63 @@ NS.RegisterSpecies("ammunition", {
     },
 })
 -- === END: ammunition ===
+
+-- === ENTRY: artillery_battery ===
+-- generated: 48b5e4439d09
+NS.RegisterSpecies("artillery_battery", {
+    kind = "species",
+    title = "Artillery battery",
+    subtitle = "Species",
+    source = "Artillery battery",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "artillery battery" },
+    facts = {},
+    summary = [=[
+        Artillery batteries are siege weapons of the Lightforged draenei of the Army of the Light used on Argus and Azeroth. They are also used by the Lightbound on the alternate Draenor.
+
+        Artillery wrecks can be often found on Argus, such as in the Shattered Fields and Nath'raxas Hold.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: artillery_battery ===
+
+-- === ENTRY: aerial_unit ===
+-- generated: 1505145c11ed
+NS.RegisterSpecies("aerial_unit", {
+    kind = "species",
+    title = "Aerial unit",
+    subtitle = "Species",
+    source = "Aerial unit",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "aerial unit" },
+    facts = {},
+    summary = [=[
+        Aerial units are vertical take-off and landing (VTOL) flying machines that were created by the mechagnomes of Mechagon Island. They are used both by the Arcforged loyalists and the Rustbolt Resistance and can be both autonomous or piloted by someone.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: aerial_unit ===
+
+-- === ENTRY: azerite_war_machine ===
+-- generated: 67baafcaf2d7
+NS.RegisterSpecies("azerite_war_machine", {
+    kind = "species",
+    title = "Azerite war machine",
+    subtitle = "Species",
+    source = "Azerite war machine",
+    aliases = { "war_machine" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "azerite war machine" },
+    facts = {},
+    summary = [=[
+        Azerite war machines, or just war machines, are massive tanks developed by the Alliance and the Horde that are fuelled by Azerite, the crystallized lifeblood of Azeroth itself. The first war machine was used by the Horde during the Battle for Lordaeron. While mobile, they can also go into siege mode and use greater firepower.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: azerite_war_machine ===

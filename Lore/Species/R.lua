@@ -1055,3 +1055,233 @@ NS.RegisterSpecies("rockworm", {
     },
 })
 -- === END: rockworm ===
+
+-- === ENTRY: robot ===
+-- generated: 3d0012cfe79b
+NS.RegisterSpecies("robot", {
+    kind = "species",
+    title = "Robot",
+    subtitle = "Species",
+    source = "Robot",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "robot" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[Robots are machines that resemble living creatures in being capable of moving independently.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Alarm-o-bot",
+        },
+        {
+            name = "Apexis guardian",
+        },
+        {
+            name = "Cogwalker",
+        },
+        {
+            name = "Blingtron",
+        },
+        {
+            name = "Bombling",
+        },
+        {
+            name = "Centurion",
+        },
+        {
+            name = "Clockwork",
+        },
+        {
+            name = "Clockwork giant",
+        },
+        {
+            name = "Clockwork robot",
+        },
+        {
+            name = "Mechagnome",
+        },
+        {
+            name = "Cook-o-tron",
+        },
+        {
+            name = "Crowd pummeler",
+        },
+        {
+            name = "Dibbler",
+        },
+        {
+            name = "Extractor",
+        },
+        {
+            name = "Fel reaver",
+        },
+        {
+            name = "Felsteel Annihilator",
+        },
+        {
+            name = "Reaves",
+        },
+        {
+            name = "Gnomebot",
+        },
+        {
+            name = "Harvest golem",
+        },
+        {
+            name = "Haulbot",
+        },
+        {
+            name = "Mechanized animals of a large variety",
+        },
+        {
+            name = "Mechanical crawling hand",
+        },
+        {
+            name = "Mechanical dragon",
+        },
+        {
+            name = "Mechanical Pandaren Dragonling",
+        },
+        {
+            name = "Mechanical Greench",
+        },
+        {
+            name = "Mechanical Yeti",
+        },
+        {
+            name = "Microbot",
+        },
+        {
+            name = "Omega Buster",
+        },
+        {
+            name = "Pounder robot",
+        },
+        {
+            name = "Arcane titan",
+        },
+        {
+            name = "Helpful Workshop Bot",
+        },
+        {
+            name = "P.O.S.T. Master",
+        },
+        {
+            name = "Rascal-Bot",
+        },
+        {
+            name = "Vaultbot",
+        },
+        {
+            name = "Shredder",
+        },
+        {
+            name = "Spraybot",
+        },
+        {
+            name = "Spider tank",
+        },
+        {
+            name = "Steam armor",
+        },
+        {
+            name = "Vigilant",
+        },
+        {
+            name = "V-07-TR-0N",
+        },
+        {
+            name = "Arcane golem",
+        },
+        {
+            name = "Blood golem",
+        },
+        {
+            name = "Nightborne construct",
+        },
+        {
+            name = "Sweeper versions",
+        },
+        {
+            name = "Warframe",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In Warcraft III",
+            text = [=[
+                Goblin Shredders are goblin piloted robotic suits, capable of harvesting large amounts of lumber.
+
+                Clockwerk Goblins that last for a short amount of time are automatically produced from the goblin Tinker's Pocket Factory ability.
+
+                Transforming the Tinker into a Robo-Goblin, a powerful armored form is the ultimate ability of the Tinker.
+            ]=],
+        },
+    },
+})
+-- === END: robot ===
+
+-- === ENTRY: ranishu ===
+-- generated: fb6615b43db5
+NS.RegisterSpecies("ranishu", {
+    kind = "species",
+    title = "Ranishu",
+    subtitle = "Small humanoid",
+    source = "Ranishu",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ranishu" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Small humanoid" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Ranishu are small humanoid bug creatures found in Vol'dun. They travel by rolling up into balls and devour anything in sight with no regard for taste or texture. Rozzy describes them as ravenous whirlwinds of devouring destruction. When they get going, they consume anything in their path without even stopping. When sated, they discharge electricity from their antennae and then nap.
+
+        Gulch beetles are their preferred foodsource, but in practice they'll eat anything. Ranishu have multiple stomachs, and their stomach acid makes potent poison. Their antennae are great conductors for magic. When they have access to a large amount of food, ranishu can rapidly reproduce and escalate into a deadly swarm. The last time this happened, four entire vulpera caravans were devoured.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Burrowing Nibbler",
+            text = [=[Mechagon Island]=],
+        },
+        {
+            name = "Captive Ranishu",
+        },
+        {
+            name = "Frenzied Ranishu",
+        },
+        {
+            name = "Ranishu Devourer",
+        },
+        {
+            name = "Ranishu Gorger",
+        },
+        {
+            name = "Ranishu Grub",
+        },
+        {
+            name = "Ranishu Nibbler",
+        },
+        {
+            name = "Ranishu Ravager",
+        },
+        {
+            name = "Ranishu Scorcher",
+        },
+        {
+            name = "Ranishu Servant",
+        },
+        {
+            name = "Ranishu Swarmer",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ranishu ===

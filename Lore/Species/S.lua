@@ -1131,13 +1131,13 @@ NS.RegisterSpecies("skeletal_warrior", {
 -- === END: skeletal_warrior ===
 
 -- === ENTRY: skeleton ===
--- generated: 34cd6f505587
+-- generated: cda705631c04
 NS.RegisterSpecies("skeleton", {
     kind = "species",
     title = "Skeleton",
     subtitle = "Species",
     source = "Skeleton",
-    aliases = { "skeletons", "skeletal_giant", "skeletal_vrykul" },
+    aliases = { "skeletons", "skeletal_giant", "skeletal_vrykul", "skeletal_gnome" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "skeleton" },
     facts = {
@@ -5258,3 +5258,83 @@ NS.RegisterSpecies("spire_of_woe", {
     },
 })
 -- === END: spire_of_woe ===
+
+-- === ENTRY: saurolisk ===
+-- generated: 95c0988cc999
+NS.RegisterSpecies("saurolisk", {
+    kind = "species",
+    title = "Saurolisk",
+    subtitle = "Species",
+    source = "Saurolisk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "saurolisk" },
+    facts = {},
+    summary = [=[
+        Saurolisks are reptilian creatures found on Zandalar and Kul Tiras. They are venomous and eat marrowflies, which are also venomous. Ingestion of saurolisk venom makes one ill immediately and causes one to empty the contents of one's stomach. Troggs on Kul Tiras use saurolisks as mounts.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Saurolisks are tameable by hunters as part of the lizard pet family.]=],
+        },
+    },
+})
+-- === END: saurolisk ===
+
+-- === ENTRY: siren ===
+-- generated: e9eae301c117
+NS.RegisterSpecies("siren", {
+    kind = "species",
+    title = "Siren",
+    subtitle = "Humanoid",
+    source = "Siren",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "siren" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Humanoid" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Sirens are dangerous creatures native to the coasts of Kul Tiras, mainly Tiragarde Sound. They have the upper bodies of female humanoids, with wings in place of arms and snake- or fish-like lower bodies, and possess magical voices with which they can enslave other beings and lure ships into shipwrecks. They are considered a plague on the seas and a danger to all seafarers.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Alluring Siren",
+            text = [=[Fogcliff Strand]=],
+        },
+        {
+            name = "Isolated Siren",
+            text = [=[Wanderer's Cove]=],
+        },
+        {
+            name = "Tempting Siren",
+            text = [=[Stormwall Blockade encounter, Battle of Dazar'alor]=],
+        },
+        {
+            name = "Wailing Siren",
+            text = [=[Wailing Tideway]=],
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Sirens are mainly found in coves in Tiragarde Sound (Fogcliff Strand, the Wailing Tideway, and the Wanderer's Cove) in camps made of debris from the wrecks they cause. A few live near the Shrine of the Storm in Stormsong Valley, and one is found on Mechagon. They are not found on Zandalar, but Zandalari sailors know of them and refer to them as bwon'tulak, meaning "death singers" in Zandali.
+
+                Sirens use their enchanting song voices to lure passing ships into shipwrecks so that they can eat or enslave their crews. Hearing a siren's song causes the victim (regardless of gender) to fall madly in love with the creature and become her thrall. The thrall will fight on the siren's behalf out of a desire to protect her, impress her, or out of a jealous belief that enemies are rival suitors trying to steal her. The enchantment can be broken by killing the controlling siren, by silencing the song completely for the victim, or by offering the thrall something they find even more alluring (like grog). Even after the siren is killed, the charm may linger on the victim for a while; Flynn Fairwind described this as feeling like "a good hangover and a bad breakup put together". Since the enchantment is caused by hearing the sound of the creatures' voices, deaf people are unaffected. Earplugs also work as a defense. Sirens can also use their voices in combat by releasing damaging screams and sonic missiles on enemies, and some have power over water magic.
+
+                Siren elders are called "sisters". They are bigger, smarter, and stronger than younger sirens, and their voices carry far out to sea and bring in all the big "catches". According to Wayne the Ancestral, the Enchanting Siren in Stormsong Valley was once a maiden fond of song who fell into the sea alongside a "leering idol" and was transformed into the sirens' queen and slave.
+
+                The tidesage Brother Joseph can summon sirens to aid him.
+
+                A few sirens have found a more peaceful use for their voices by becoming singers in dive bars.
+            ]=],
+        },
+    },
+})
+-- === END: siren ===

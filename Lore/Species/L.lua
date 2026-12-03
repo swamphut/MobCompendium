@@ -1041,3 +1041,31 @@ NS.RegisterSpecies("legion_ship", {
     },
 })
 -- === END: legion_ship ===
+
+-- === ENTRY: living_honey ===
+-- generated: 6d0620a1ea9b
+NS.RegisterSpecies("living_honey", {
+    kind = "species",
+    title = "Living honey",
+    subtitle = "Species",
+    source = "Living honey",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "living honey" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Living honey (or honey elementals) are honey elementals located in Stormsong Valley and the Isle of Dorn. They use honey abilities to trap and attack their foes.
+
+        Within Stormsong Valley, where live some of the biggest and best pollinators on Azeroth, the Mildenhall Meadery was overrun by honey elementals. It was eventually revealed that the owner, Raimond Mildenhall, had experimented on his bees. Altought the productivity increased exponentially, the experiments rapidly spiraled out of control into a chain reaction of catastrophic failures, as the honey itself came to life and began to exhibit signs of aggression against the local farmers. Raimond Mildenhall later continued his work and had to be saved once more from the living honey by the adventurers.
+
+        On the Isle of Dorn, the Algari earthen received help from adventurers in harvesting fire honey from the Cinderwold, where they found living honey running amok. As the product of an industrial accident within Cinderbrew Meadery, I'pa is the full-bodied embodiment of the fiery punch of cinderbrew mead.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Shaman spell",
+            text = [=[- Tome of Hex: Living Honey drops from the Honey Smasher in Stormsong Valley.]=],
+        },
+    },
+})
+-- === END: living_honey ===

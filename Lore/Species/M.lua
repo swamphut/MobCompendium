@@ -2062,12 +2062,13 @@ NS.RegisterSpecies("moarg_brute", {
 -- === END: moarg_brute ===
 
 -- === ENTRY: mechanocat ===
--- generated: da4b7b3f3f74
+-- generated: 16bca06aad58
 NS.RegisterSpecies("mechanocat", {
     kind = "species",
     title = "Mechanocat",
     subtitle = "Species",
     source = "Mechanocat",
+    aliases = { "mechanical_cat" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "mechanocat" },
     creatureTypes = { "Mechanical" },
@@ -3555,3 +3556,74 @@ NS.RegisterSpecies("marsuul", {
     },
 })
 -- === END: marsuul ===
+
+-- === ENTRY: matron ===
+-- generated: c2ba30adaf7f
+NS.RegisterSpecies("matron", {
+    kind = "species",
+    title = "Matron",
+    subtitle = "Species",
+    source = "Matron",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "matron" },
+    facts = {
+        { "Leader", "Unknown" },
+        { "Faction", "Drust, Heartsbane Coven" },
+    },
+    summary = [=[
+        The witch matrons, also called nightscreamers, are witches and the leaders of the Heartsbane Coven and part of the Drust forces later invading Ardenweald. When a witch grows powerful enough, they slit their own throats to ascend into this form. Lady Waycrest, also known as the Mother, was the leader of the witch coven in Drustvar. Gorak Zhar, a Drust matron, led the Drust invasion into Ardenweald.
+
+        Hags will often use magic to keep their foes at bay. They rarely need more protection than their thralls and wicker beasts carrying weapons.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: matron ===
+
+-- === ENTRY: mechanical_frog ===
+-- generated: 2de11802e945
+NS.RegisterSpecies("mechanical_frog", {
+    kind = "species",
+    title = "Mechanical frog",
+    subtitle = "Species",
+    source = "Mechanical frog",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechanical frog" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Mechanical frogs are frog-like robots created by engineers or real frogs that were turned into robots. Many of the frogs on Mechagon Island were mechanized as a result of King Mechagon's experiments. Mechanical frogs can hop over seven million times before their gears begin to wear out. They have evolved to eat various mechanical insects, somehow. Certain mechanical frogs can be used for spying purposes. Some mechanical frogs can also be found in Undermine. Talented engineers have crafted an exact replica of a Wood Frog, at only ten times the cost of buying the real thing.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mechanical_frog ===
+
+-- === ENTRY: microbot ===
+-- generated: 9afd1d045566
+NS.RegisterSpecies("microbot", {
+    kind = "species",
+    title = "Microbot",
+    subtitle = "Species",
+    source = "Microbot",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "microbot" },
+    facts = {},
+    summary = [=[
+        Microbots are miniature robots found on Mechagon Island. They can have a two eyes, have a tesla coil, be alarm-o-bots or spraybots with the difference being their upper part, or the "head".
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As companion pets",
+            text = [=[
+                - Malfunctioning Microbot can be caught from pet battles in Mechagon Island.
+                - Microbot XD is crafted from Junkyard Tinkering.
+                - Microbot 8D is a rare drop from HK-8 Aerial Oppression Unit in Operation: Mechagon.
+            ]=],
+        },
+    },
+})
+-- === END: microbot ===

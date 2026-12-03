@@ -2458,3 +2458,407 @@ NS.RegisterNamedMob(127608, {
     },
 })
 -- === END: 127608 ===
+
+-- === ENTRY: 141033 ===
+-- generated: 482c8fa472cc
+NS.RegisterNamedMob(141033, {
+    name = "Disgusting Rat",
+    subtitle = "Rat",
+    aliasIDs = { 143133 },
+    species = "rat",
+    source = "Disgusting Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+        { "Status", "Alive" },
+    },
+    summary = [=[Disgusting Rats are rats located in the Ashvane Company Yards in Boralus.]=],
+    sections = {
+    },
+})
+-- === END: 141033 ===
+
+-- === ENTRY: 137427 ===
+-- generated: f0de122d2251
+NS.RegisterNamedMob(137427, {
+    name = "Stickyfoot Frog",
+    subtitle = "Frog",
+    species = "frog",
+    source = "Stickyfoot Frog",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Stickyfoot Frogs can be found in Tortaka Refuge in Vol'dun. One is present on the second floor of Ruff Waters in Boralus.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 137427 ===
+
+-- === ENTRY: honey_bee ===
+-- generated: 4ed8f3e25f16
+NS.RegisterNamedMob("honey_bee", {
+    name = "Honey Bee",
+    subtitle = "Bee",
+    species = "bee",
+    source = "Honey Bee",
+    facts = {
+        { "Race", "Bee" },
+        { "Creature Type", "Critter / Flying" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Honey Bees are bees located along the roads in the Tidebreak Foothills and Rosaline's Apiary in Stormsong Valley.
+
+        Other briefly appear after using Declan's Potion of Plant Shape during Learn From the Best (Alliance).
+
+        They also appear in K'aresh.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                It is rumored that these honey bees can detect the pollen of a newly blossomed plant in northern Stormsong Valley when they are all the way down in Drustvar.
+            ]=],
+        },
+    },
+})
+-- === END: honey_bee ===
+
+-- === ENTRY: 128876 ===
+-- generated: a9f9ef858524
+NS.RegisterNamedMob(128876, {
+    name = "Icy Fragment",
+    subtitle = "Geode",
+    aliasIDs = { 137948 },
+    species = "geode",
+    source = "Icy Fragment",
+    facts = {
+        { "Race", "Geode" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Icy Fragments are geodes located in Gol Koval in Drustvar. They also appear during Island Expeditions.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 128876 ===
+
+-- === ENTRY: 127801 ===
+-- generated: d518c9dfd794
+NS.RegisterNamedMob(127801, {
+    name = "Mountain Squirrel",
+    subtitle = "Squirrel",
+    aliasIDs = { 137956 },
+    species = "squirrel",
+    source = "Mountain Squirrel",
+    facts = {
+        { "Race", "Squirrel" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Mountain Squirrels are squirrels found in Drustvar and the Skittering Hollow.]=],
+    sections = {
+    },
+})
+-- === END: 127801 ===
+
+-- === ENTRY: 126805 ===
+-- generated: 3d453b0822d6
+NS.RegisterNamedMob(126805, {
+    name = "Skittish Squirrel",
+    subtitle = "Squirrel",
+    aliasIDs = { 137951 },
+    species = "squirrel",
+    source = "Skittish Squirrel",
+    facts = {
+        { "Race", "Squirrel" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Skittish Squirrels are squirrels located around Barrowknoll Cemetery in Drustvar. They are also found during Island Expeditions.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 126805 ===
+
+-- === ENTRY: 129908 ===
+-- generated: ff94d6825527
+NS.RegisterNamedMob(129908, {
+    name = "Woodlands Recluse",
+    subtitle = "Bone spider",
+    aliasIDs = { 137955 },
+    species = "bone_spider",
+    source = "Woodlands Recluse",
+    facts = {
+        { "Race", "Bone spider" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Woodlands Recluses are bone spiders located in Drustvar. They also appear during Island Expeditions.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 129908 ===
+
+-- === ENTRY: 154776 ===
+-- generated: dac6de5539a9
+NS.RegisterNamedMob(154776, {
+    name = "Fleeting Frog",
+    subtitle = "Frog",
+    aliasIDs = { 154775 },
+    species = "frog",
+    source = "Fleeting Frog",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Fleeting Frogs are frogs located on Mechagon Island and in Operation: Mechagon.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                The frogs of Mechagon had two choices when faced with mechanization: hide or breed. This species chose the latter.
+            ]=],
+        },
+    },
+})
+-- === END: 154776 ===
+
+-- === ENTRY: 142515 ===
+-- generated: 4b279320ffba
+NS.RegisterNamedMob(142515, {
+    name = "Seaspray Gull",
+    subtitle = "Seagull",
+    species = "seagull",
+    source = "Seaspray Gull",
+    facts = {
+        { "Race", "Seagull" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Seaspray Gulls are seagulls found in Mechagon and Stormsong Valley.]=],
+    sections = {
+    },
+})
+-- === END: 142515 ===
+
+-- === ENTRY: 154778 ===
+-- generated: a771bc8d939c
+NS.RegisterNamedMob(154778, {
+    name = "Yellow Junkhopper",
+    subtitle = "Frog",
+    aliasIDs = { 154777 },
+    species = "frog",
+    source = "Yellow Junkhopper",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Yellow Junkhoppers are frogs located on Mechagon Island and in Operation: Mechagon.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                The frogs of Mechagon had two choices when faced with mechanization: hide or breed. This species chose the former.
+            ]=],
+        },
+    },
+})
+-- === END: 154778 ===
+
+-- === ENTRY: 126578 ===
+-- generated: de1f1658221e
+NS.RegisterNamedMob(126578, {
+    name = "Deepcrawler",
+    subtitle = "Spider",
+    species = "spider",
+    source = "Deepcrawler",
+    facts = {
+        { "Race", "Spider" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Deepcrawlers are spiders located at Fernwood Ridge in Tiragarde Sound and the Saltstone Mine in Stormsong Valley.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 126578 ===
+
+-- === ENTRY: 138280 ===
+-- generated: db6b778edde1
+NS.RegisterNamedMob(138280, {
+    name = "Sandyback Crawler",
+    subtitle = "Crab",
+    aliasIDs = { 143036 },
+    species = "crab",
+    source = "Sandyback Crawler",
+    facts = {
+        { "Race", "Crab" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Sandyback Crawlers are crabs located in Tiragarde Sound.]=],
+    sections = {
+        {
+            title = "Pet journal",
+            text = [=[
+                The sandyback crawlers get their name from having a slightly sticky outer shell that sand sticks to as they walk around.
+            ]=],
+        },
+    },
+})
+-- === END: 138280 ===
+
+-- === ENTRY: 129523 ===
+-- generated: d9a0549b9a5f
+NS.RegisterNamedMob(129523, {
+    name = "Coastal Bounder",
+    subtitle = "Frog",
+    aliasIDs = { 143057 },
+    species = "frog",
+    source = "Coastal Bounder",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Coastal Bounders are frogs found in Nazmir and Tiragarde Sound.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                A quite annoying species. No matter how high you build your walls, these creatures still manage to hop over.
+            ]=],
+        },
+    },
+})
+-- === END: 129523 ===
+
+-- === ENTRY: 126497 ===
+-- generated: 8627937c3f8a
+NS.RegisterNamedMob(126497, {
+    name = "Shiprat",
+    subtitle = "Rat",
+    species = "rat",
+    source = "Shiprat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Shiprats are rats located in Tiragarde Sound and Freehold.]=],
+    sections = {
+    },
+})
+-- === END: 126497 ===
+
+-- === ENTRY: 126496 ===
+-- generated: 2cc4fef89575
+NS.RegisterNamedMob(126496, {
+    name = "Wandering Mouser",
+    subtitle = "House cat",
+    aliasIDs = { 130689 },
+    species = "house_cat",
+    source = "Wandering Mouser",
+    facts = {
+        { "Race", "House cat" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Wandering Mousers are house cats located in Hatherford in Tiragarde Sound and in Freehold. Some are being chased by Wild Dogs.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 126496 ===
+
+-- === ENTRY: 130469 ===
+-- generated: 5690d2b4406e
+NS.RegisterNamedMob(130469, {
+    name = "Sticky Oozeling",
+    subtitle = "Ooze",
+    aliasIDs = { 143051 },
+    species = "ooze",
+    source = "Sticky Oozeling",
+    facts = {
+        { "Race", "Ooze" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Sticky Oozelings are oozelings found at Shoaljai Tar Pits in Nazmir and in the Crucible of Storms.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[It's a repulsive creature. No one should want this.]=],
+        },
+    },
+})
+-- === END: 130469 ===
+
+-- === ENTRY: 130225 ===
+-- generated: 889c5dad61f8
+NS.RegisterNamedMob(130225, {
+    name = "Mire Whelk",
+    subtitle = "Snail",
+    aliasIDs = { 136599 },
+    species = "snail",
+    source = "Mire Whelk",
+    facts = {
+        { "Race", "Snail" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Mire Whelks are snails located in Nazmir and found during Island Expeditions.]=],
+    sections = {
+    },
+})
+-- === END: 130225 ===
+
+-- === ENTRY: 124429 ===
+-- generated: f9b7b8a85a81
+NS.RegisterNamedMob(124429, {
+    name = "Scavenging Rat",
+    subtitle = "Rat",
+    aliasIDs = { 137947 },
+    species = "rat",
+    source = "Scavenging Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Scavenging Rats are rats located in Fallhaven in Drustvar. They are also found during Island Expeditions.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 124429 ===
+
+-- === ENTRY: 130227 ===
+-- generated: a76feb1b1fc0
+NS.RegisterNamedMob(130227, {
+    name = "Rotfeeder",
+    subtitle = "Raven",
+    aliasIDs = { 142144 },
+    species = "raven",
+    source = "Rotfeeder",
+    facts = {
+        { "Race", "Raven" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Rotfeeders are ravens located in Koramar and Zul'Nazman in Nazmir and the Siege of Boralus.]=],
+    sections = {
+    },
+})
+-- === END: 130227 ===

@@ -1933,3 +1933,67 @@ NS.RegisterSpecies("wolfhawk", {
     },
 })
 -- === END: wolfhawk ===
+
+-- === ENTRY: witch ===
+-- generated: c033423b2831
+NS.RegisterSpecies("witch", {
+    kind = "species",
+    title = "Witch",
+    subtitle = "Species",
+    source = "Witch",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "witch" },
+    facts = {
+        { "Leader", "Lady Waycrest" },
+        { "Faction", "Heartsbane Coven" },
+    },
+    summary = [=[
+        The witches of the Heartsbane Coven are humans from Drustvar who have been empowered by the Drust. The death magic they wield has contorted their bodies. When a witch grows powerful enough, they slit their own throats and ascend into matrons.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Witchcraft has long been in the superstitions of the people of Drustvar, but it is only recently that some of those superstitions have become reality. In Drustvar folklore, there are several beliefs about witches. The townsfolk have several ways to identify a woman as a witch. Some believe that a witch's stomach is full of dark spirits and that they thus can never get sick and puke. Others believe that witches are immune to fire, that they never cry, or that bloodflies don't bite witches because their blood is vile. Some say that a witch always floats, they never sink in water, even when tied to heavy objects.
+
+                During the Fourth War in 33 ADP, a wave of witchcraft fell over Drustvar after Lady Meredith Waycrest, wife of Lord Arthur Waycrest, called out to any power that could save her ill and dying husband. When the ancient Drust king Gorak Tul answered, he promised that death would never part the couple, for a price. Having both been turned into undead beings, Lady Waycrest formed the Heartsbane Coven of witches and became their "Mother". After adapting to their newfound powers, the witches started to kidnap the local populace and take them to Waycrest Manor, until the entirety of Corlain was under their control.
+
+                Lucille Waycrest and emissaries of the Alliance eventually re-founded the Order of Embers to combat the threat of the coven. Through their efforts, they discovered in an ancient tome that witches were vulnerable to silver and alchemical fire. After a long campaign, both Lord and Lady Waycrest were killed by the Order of Embers' Inquisitors.
+
+                By the time of the war against the Jailer in 35 ADP, some remained active in Drustvar and were still present at Gol Inath, protecting the Flame of Oblivion under the orders of Gorak Zhar, which contained a portion of Gorak Tul's power. In Year 40 ADP, Marshal Joan Cleardawn visited the T&W Trading Post in Stormwind City to buy new weaponry, as the Drustvar garrison were still fighting against the witches and were in need of anything useful against them. In Year 42 ADP, however, Taelia Fordragon mentioned that there were no otherworldly witches in Kul Tiras anymore, revealing that the Heartsbane's threat had finally been vanquished.
+            ]=],
+        },
+        {
+            title = "Powers and abilities",
+            text = [=[
+                Witches possess a wide range of abilities that make them dangerous, such as the ability to disguise themselves as normal humans. They can also control or corrupt living beings, both local wildlife and even humans. They can also corrupt harvest resources such as grain. Those enslaved by their magic are recognizable by the blueish glow from their eyes. While it can be possible to release them, usually by breaking the fetish that keeps them under their spell, sometimes they can be too far gone, in which case the only solution is death.
+
+                Witches can use the spirits of the deceased to power wicker creatures, or create effigies that can turn humans into pigs or freeze subjects into place. Witches are also able to summon spiders en masse.
+            ]=],
+        },
+    },
+})
+-- === END: witch ===
+
+-- === ENTRY: wicker_construct ===
+-- generated: 08f8302af66b
+NS.RegisterSpecies("wicker_construct", {
+    kind = "species",
+    title = "Wicker construct",
+    subtitle = "Species",
+    source = "Wicker construct",
+    aliases = { "wicker_man", "wicker_beast", "wicker_behemoth", "wicker_brute", "wicker_golem" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wicker construct" },
+    facts = {
+        { "Faction", "Heartsbane Coven, Independent" },
+    },
+    summary = [=[
+        The wicker constructs are created by the Heartsbane Coven from dead objects such as wood, flesh, fur and bones, and animated by ancient Drust death magic. They are powered by the souls of human victims or by the spirits of ancient Drust which are thus given physical forms. The witches of the coven control the wicker creatures with charms. The strongest charms are in the hearts of the wicker creatures, pulsing like heartbeats, and are used to anchor their spirits. Some of the souls are still aware that they are inside the golems. It is hard to tell where the bone parts of a wicker creature end and where the wood parts begin.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: wicker_construct ===

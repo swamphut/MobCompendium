@@ -240,3 +240,142 @@ NS.RegisterSpecies("zhevra", {
     },
 })
 -- === END: zhevra ===
+
+-- === ENTRY: zeppelin ===
+-- generated: 12e1ad84c048
+NS.RegisterSpecies("zeppelin", {
+    kind = "species",
+    title = "Zeppelin",
+    subtitle = "Species",
+    source = "Zeppelin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "zeppelin" },
+    facts = {},
+    summary = [=[
+        Zeppelins are flying contraptions created by the goblins, which consists of a gondola of varying size suspended beneath one or more bags of lightweight gas that serve to keep the craft aloft. In keeping with the goblin fixation upon profit, these large crafts tend to be packed with cargo or paying passengers.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Zeppelin routes",
+            text = [=[
+                In World of Warcraft, you won't see free-flying zeppelins without a specific course. They now follow established routes with a zeppelin tower at each end point. Some cargo zeppelins can be seen crashed in places.
+
+                Kalimdor ↔ Eastern Kingdoms
+                - The Iron Eagle: Orgrimmar, Durotar ↔ Grom'gol Base Camp, Stranglethorn Vale
+                - The Thundercaller: Orgrimmar, Durotar ↔ Undercity, Tirisfal Glades (removed in patch 8.0.1)
+
+                Kalimdor
+                - The Zephyr: Orgrimmar, Durotar ↔ Thunder Bluff, Mulgore (added in patch 3.2.0)
+
+                Eastern Kingdoms
+                - The Purple Princess: Undercity, Tirisfal Glades ↔ Grom'gol Base Camp, Stranglethorn Vale (removed in patch 8.0.1)
+                - Dragonmaw Port, Twilight Highlands ↔ Krazzworks, Twilight Highlands
+
+                Kalimdor ↔ Northrend
+                - The Mighty Wind: Orgrimmar, Durotar ↔ Warsong Hold, Borean Tundra
+
+                Eastern Kingdoms ↔ Northrend
+                - The Cloudkisser: Undercity, Tirisfal Glades ↔ Vengeance Landing, Howling Fjord (removed in patch 8.0.1)
+
+                Kalimdor ↔ Dragon Isles
+                - Defiant Dragonscale: Dranosh'ar Blockade, Durotar &#8596; Wild Coast, Waking Shores
+            ]=],
+        },
+        {
+            title = "Eastern Kingdoms",
+            text = [=[
+                - One crashed in a tree in Stranglethorn Vale.
+                - One crashed on the mountains just west of Dun Modr.
+                - Hellscream warfleet
+                  - Spear of Durotar
+                  - Garrosh's Airship
+                  - Heart of Orgrimmar
+                  - The Indomitable
+                  - The Impervious
+                  - The Skyshredder
+            ]=],
+        },
+        {
+            title = "Kalimdor",
+            text = [=[
+                - Beezil's Wreck in Dustwallow Marsh.
+                - Marvon Rivetseeker's southeast of Thistleshrub Valley, Tanaris.
+                - One at Unearthed Grounds.
+            ]=],
+        },
+        {
+            title = "Outland",
+            text = [=[
+                - Area 52 Death Machines, zippelin guards of Area 52 in the Netherstorm.
+                - "Screaming" Screed Luckheed's Zeppelin Crash in the Hellfire Peninsula.
+            ]=],
+        },
+        {
+            title = "Northrend",
+            text = [=[
+                - The Lady Lug, which has been captured by the Alliance at Westguard Keep in the Howling Fjord and is now used to bombard pirate positions.
+                - Grom'arsh Crash-Site in the Storm Peaks is a camp built around the remains of a crashed zeppelin, likely also called Grom'arsh.
+                - At least two that crashed near Warsong Hold in Borean Tundra. One into an iceberg, and one spread out on the mainland.
+                - An unknown zeppelin brings Varok Saurfang to Icecrown Citadel to collect his son's body after he is defeated by the Alliance.
+                - A number of destroyed zeppelins near the destroyed Wyrmrest Temple at the beginning of the End Time instance.
+            ]=],
+        },
+        {
+            title = "Pandaria",
+            text = [=[- A crashed zeppelin on the Isle of Giants.]=],
+        },
+        {
+            title = "Draenor (alternate)",
+            text = [=[- The Mother Lode, which was destroyed in the Spires of Arak.]=],
+        },
+        {
+            title = "Broken Isles",
+            text = [=[- Rax Sixtrigger and Snaggle Sixtrigger own a zeppelin in Stormheim.]=],
+        },
+        {
+            title = "Mentioned only",
+            text = [=[- The Uberzeppelin, personal ship of Trade Prince Gallywix.]=],
+        },
+        {
+            title = "Warcraft Adventures: Lord of the Clans",
+            text = [=[
+                In the canceled Warcraft Adventures, a zeppelin built and piloted by Gazlowe helped Thrall travel around the Eastern Kingdoms. The zeppelin had several components, including a samophlange, and flew during over ten missions during the Second War.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Second War",
+            -- Mentioned: goblin, Horde, Warcraft II: Tides of Darkness, Air Units of the Horde, Steamwheedle Cartel, Trade Secrets of a Trade Prince
+            -- zones = { "" },
+            text = [=[
+                Zeppelins were ingenious inventions that allowed small teams of goblins to soar above the countryside and spy on enemy positions. The zeppelins were cumbersome, awkward and maintained no armament. Their airborne capabilities, extensive line of sight, and ability to spot underwater units, however, made them an integral part of the Horde's spy network.
+
+                These goblins were members of the Steamwheedle Cartel. During the Second War zeppelins crews were only a single pilot, but sometimes they also consisted of a pilot and an engine tender.
+            ]=],
+        },
+        {
+            title = "Third War",
+            -- Mentioned: Horde, Second War, laboratories, Azeroth, Third War, Scourge
+            -- zones = { "" },
+            text = [=[
+                After the defeat of the Horde during the Second War, the goblins realized their mistake and left the Horde. They are now a neutral force, making money off every side. Zeppelins could be hired at special laboratories found all over Azeroth.
+
+                In the late days of the Third War, the Scourge started employing special Sky Barges to transport its troops.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: Third War, Horde, Great Sea, guard, gunship, cannon
+            -- zones = { "" },
+            text = [=[
+                Following the Third War, goblin zeppelins were employed once again by the Horde for the passage of the Great Sea between the continents. Modern zeppelins have usually eight member crews including a sky-captain, a chief officer, a navigator, three crewmen, and two guards. The goblins also worked on creating the Horde gunships, employing a similar technology as the zeppelins.
+
+                Goblin zeppelins allow the transport of soldiers, but heavy weaponry, such as cannons, are forbidden to maintain neutrality. Playful adventurers can also buy Darkmoon Zeppelins and Paper Zeppelins.
+            ]=],
+        },
+    },
+})
+-- === END: zeppelin ===

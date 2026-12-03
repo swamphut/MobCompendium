@@ -2396,3 +2396,90 @@ NS.RegisterSpecies("bilescourge", {
     },
 })
 -- === END: bilescourge ===
+
+-- === ENTRY: bee ===
+-- generated: 903c7a45cec1
+NS.RegisterSpecies("bee", {
+    kind = "species",
+    title = "Bee",
+    subtitle = "Species",
+    source = "Bee",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bee" },
+    facts = {},
+    summary = [=[
+        Bees are insects notably found in Stormsong Valley on Kul Tiras, and on Zandalar, where they are harvested for their honey. Azerothian bees were chosen by Ve'nari to help pollinate her eco-domes in her mission to restore K'aresh. The Honeyback Hive is a bee hive in Stormsong Valley. Cinderbees are bee-like fire elementals.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Bees are tameable by hunters as part of the Wasp pet family.]=],
+        },
+    },
+})
+-- === END: bee ===
+
+-- === ENTRY: beastman ===
+-- generated: cc7d560e9ca8
+NS.RegisterSpecies("beastman", {
+    kind = "species",
+    title = "Beastman",
+    subtitle = "Aberration, Medium humanoid",
+    source = "Beastman",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "beastman" },
+    creatureTypes = { "Humanoid", "Aberration" },
+    facts = {
+        { "Type", "Aberration, Medium humanoid" },
+        { "Faction", "Heartsbane Coven" },
+    },
+    summary = [=[
+        Beastmen are grotesque beings found in Drustvar that resemble beast (mostly pig) hybrids. They appear to be stitched together out of corpses of humans and local animals, such as Raal the Gluttonous, who used to be a human before being transformed by the Heartsbane Coven's dark magic. Matrons rarely need more protection than their beastmen thralls and wicker beasts carrying weapons.
+
+        During the Drust incursion in 33 ADP, the Heartsbane witches created beastmen as ground forces, sending them to assault the various human settlements across Drustvar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: beastman ===
+
+-- === ENTRY: barricade ===
+-- generated: 7ad49dd50cd9
+NS.RegisterSpecies("barricade", {
+    kind = "species",
+    title = "Barricade",
+    subtitle = "Species",
+    source = "Barricade",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "barricade" },
+    facts = {},
+    summary = [=[
+        Barricades are erected barriers, mostly constructed by wooden spikes and planks. Zandalari trolls use stone fence-like barricades.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "List",
+            text = [=[
+                - Barricade (Nazmir)
+                - Barricade (Stormsong Valley)
+                - Barricade (Drustvar)
+                - Makeshift Barricade
+                - Zandalari Barricade
+                - Purified Bulwark
+                - Gao-Ran Barricade
+                - Alliance Barricade
+                - Crude Barricade
+                - Wooden Barricade
+                - Strong Vine Barricade
+                - Ogre Barricade
+                - Barricade (Warcraft III)
+                - Barricade (Elemental Unrest)
+                - Barricade Construction Kit
+            ]=],
+        },
+    },
+})
+-- === END: barricade ===

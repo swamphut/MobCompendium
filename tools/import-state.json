@@ -2261,8 +2261,120 @@
       "mobsAdded": 29,
       "mobsExisting": 11,
       "speciesAdded": 0
+    },
+    "Boralus mobs": {
+      "completedAt": "2026-12-03T10:34:38.763Z",
+      "targetFile": "Boralus.lua",
+      "mobsAdded": 59,
+      "mobsExisting": 5,
+      "speciesAdded": 1
+    },
+    "Drustvar mobs": {
+      "completedAt": "2026-12-03T10:34:53.375Z",
+      "targetFile": "Drustvar.lua",
+      "mobsAdded": 353,
+      "mobsExisting": 8,
+      "speciesAdded": 12
+    },
+    "Mechagon City mobs": {
+      "completedAt": "2026-12-03T10:34:54.298Z",
+      "targetFile": "MechagonCity.lua",
+      "mobsAdded": 4,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Mechagon Island mobs": {
+      "completedAt": "2026-12-03T10:35:02.294Z",
+      "targetFile": "MechagonIsland.lua",
+      "mobsAdded": 196,
+      "mobsExisting": 0,
+      "speciesAdded": 7
+    },
+    "Stormsong Valley mobs": {
+      "completedAt": "2026-12-03T10:35:18.927Z",
+      "targetFile": "StormsongValley.lua",
+      "mobsAdded": 392,
+      "mobsExisting": 34,
+      "speciesAdded": 3
+    },
+    "Tiragarde Sound mobs": {
+      "completedAt": "2026-12-03T10:35:34.811Z",
+      "targetFile": "TiragardeSound.lua",
+      "mobsAdded": 349,
+      "mobsExisting": 51,
+      "speciesAdded": 3
+    },
+    "Thros, the Blighted Lands mobs": {
+      "completedAt": "2026-12-03T10:35:35.708Z",
+      "targetFile": "Drustvar.lua",
+      "mobsAdded": 3,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Crucible of Storms mobs": {
+      "completedAt": "2026-12-03T10:35:36.668Z",
+      "targetFile": "CrucibleOfStorms.lua",
+      "mobsAdded": 16,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Freehold mobs": {
+      "completedAt": "2026-12-03T10:35:39.251Z",
+      "targetFile": "Freehold.lua",
+      "mobsAdded": 44,
+      "mobsExisting": 3,
+      "speciesAdded": 3
+    },
+    "Island Expedition mobs": {
+      "completedAt": "2026-12-03T10:36:37.515Z",
+      "targetFile": "IslandExpedition.lua",
+      "mobsAdded": 1417,
+      "mobsExisting": 19,
+      "speciesAdded": 2
+    },
+    "Motherlode mobs": {
+      "completedAt": "2026-12-03T10:36:39.900Z",
+      "targetFile": "Motherlode.lua",
+      "mobsAdded": 44,
+      "mobsExisting": 6,
+      "speciesAdded": 0
+    },
+    "Operation: Mechagon mobs": {
+      "completedAt": "2026-12-03T10:36:43.155Z",
+      "targetFile": "OperationMechagon.lua",
+      "mobsAdded": 54,
+      "mobsExisting": 19,
+      "speciesAdded": 1
+    },
+    "Shrine of the Storm mobs": {
+      "completedAt": "2026-12-03T10:36:44.980Z",
+      "targetFile": "ShrineOfTheStorm.lua",
+      "mobsAdded": 31,
+      "mobsExisting": 7,
+      "speciesAdded": 0
+    },
+    "Siege of Boralus mobs": {
+      "completedAt": "2026-12-03T10:36:47.369Z",
+      "targetFile": "SiegeOfBoralus.lua",
+      "mobsAdded": 48,
+      "mobsExisting": 7,
+      "speciesAdded": 0
+    },
+    "Tol Dagor mobs": {
+      "completedAt": "2026-12-03T10:36:49.676Z",
+      "targetFile": "TolDagor.lua",
+      "mobsAdded": 37,
+      "mobsExisting": 9,
+      "speciesAdded": 0
+    },
+    "Waycrest Manor mobs": {
+      "completedAt": "2026-12-03T10:36:52.091Z",
+      "targetFile": "WaycrestManor.lua",
+      "mobsAdded": 52,
+      "mobsExisting": 4,
+      "speciesAdded": 0
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-03T07:25:19.035Z"
+  "updatedAt": "2026-12-03T10:36:52.091Z"
 }

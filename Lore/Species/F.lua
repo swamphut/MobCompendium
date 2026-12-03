@@ -4097,3 +4097,180 @@ NS.RegisterSpecies("faldorei", {
     },
 })
 -- === END: faldorei ===
+
+-- === ENTRY: fungarian ===
+-- generated: 95dc3a5e8b97
+NS.RegisterSpecies("fungarian", {
+    kind = "species",
+    title = "Fungarian",
+    subtitle = "Species",
+    source = "Fungarian",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fungarian" },
+    facts = {
+        { "Leader", "See below" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        The fungarians are a race of mushroom people native to Harandar, but also found in Kul Tiras, Zandalar, and Khaz Algar. They live in caves underground, in forests, and under big trees. They are usually a hostile race, infesting the local flora and fauna of the area they inhabit, causing mushrooms to grow everywhere. Though some fungarians can be quite friendly and have even set up shops in big cities such as Dazar'alor and the City of Threads where they sell mushrooms and other herbalism supplies. In Khaz Algar, they are often seen coexisting with lashrooms.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Bloodbough",
+            leader = "Lichenlord Ripp",
+            location = "Ashenwood Grove, Drustvar",
+            zones = { "Ashenwood Grove", "Drustvar" },
+        },
+        {
+            name = "Shimeji",
+            leader = "Unknown",
+            location = "Unknown",
+            zones = { "Unknown" },
+        },
+        {
+            name = "Deadrot",
+            leader = "Skullcap",
+            location = "Xal'vor, Nazmir",
+            zones = { "Xal'vor", "Nazmir" },
+        },
+        {
+            name = "Boskroot",
+            leader = "Spinshroom",
+            location = "Boskroot Basin & Fungal Folly, Isle of Dorn",
+            zones = { "Boskroot Basin", "Fungal Folly", "Isle of Dorn" },
+            requireName = true,
+        },
+        {
+            name = "Orecreg",
+            leader = "Rustul Titancap",
+            location = "Orecreg, Isle of Dorn",
+            zones = { "Orecreg", "Isle of Dorn" },
+            requireName = true,
+        },
+        {
+            name = "Mirehat",
+            leader = "Darkcap Tain",
+            location = "Stagnant Mire, Hallowfall",
+            zones = { "Stagnant Mire", "Hallowfall" },
+            requireName = true,
+        },
+        {
+            name = "Hollow",
+            leader = "Unknown",
+            location = "Growling Hollow & Mycomancer Cavern, Hallowfall",
+            zones = { "Growling Hollow", "Mycomancer Cavern", "Hallowfall" },
+            requireName = true,
+        },
+        {
+            name = "Rotglow",
+            leader = "Unknown",
+            location = "Deepwalker Pass, Azj-Kahet",
+            zones = { "Deepwalker Pass", "Azj-Kahet" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Fungarians reproduce asexually through the spreading of spores. They eat mushrooms. They can mind-control animals afflicted with their spores, turning them to their service. Their flesh has long been used by Unbound earthen healers for its restorative powers. They have shown the ability to breathe and speak underwater. They can also burrow themselves underground in order to ambush enemies.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Ashenwood Grove, Fourth War, Bloodbough, Drustvar, Thornspeaker, Morwin Gladeheart
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War, the Bloodbough fungarians in Ashenwood Grove in Drustvar infested the forest while its Thornspeaker guardians, Morwin Gladeheart and Amalie Oakseeker, left Drustvar briefly. They also invaded the nearby Teller Farm. When the thornspeakers returned, Amalie decided that she could deal with the grove infestation alone and got captured by Lichenlord Ripp, who was later slain by adventurers sent by Morwin to save Amalie.
+
+                Meanwhile in Xal'vor in Nazmir, the Deadrot fungarians had overrun the abandoned troll settlement, and fungi could be seen growing all around the area.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Boskroot Basin, war in Khaz Algar, Boskroot, Isle of Dorn, Woldkeeper Freydrin, Woldtender Igris
+            -- zones = { "" },
+            text = [=[
+                During the war in Khaz Algar, the Boskroot fungarians infested Boskroot Basin on the Isle of Dorn following Woldkeeper Freydrin's shutdown, spreading their mycotic corruption throughout the woods and even afflicting the animals there. Woldtender Igris, who came to Boskroot Basin to check up on Freydrin, discovered the fungarians there and, with the help of adventurers, managed to cleanse much of the mycotic corruption in the woods in order to stop them from spreading any further in the Isle of Dorn. According to Igris, as the land healed, the fungarians too would eventually move on.
+
+                In the nearby Fungal Folly, once an earthen quarry, the site was overtaken by the fungarians. Adventurers, accompanied by Brann Bronzebeard, had a few notable encounters with the fungarians there. On one occasion, the fungarians captured a group of earthen, led by Stoneguard Benston, who were scouting for resources. Benston then asked Brann and adventurers for help to deal with the fungarians and rescue his subordinates. On another occasion, they helped Lethnal, a Kirin Tor mage, to halt the decay that the fungarians were gathering—a threat that could have endangered nearby earthen settlements. Additionally, the fungarians engaged with members of the Algari Expedition when they organized a competition within Fungal Folly.
+
+                Also on the Isle of Dorn were the Orecreg fungarians who were being researched by Yeonin and other earthen before they started spreading beyond the initial study site, forcing the researchers to evacuate. Some time after this, Modhina ventured into the quarry cave; she wanted to find rare ore for Hreka to help her craftsmanship. She, however, fell prey to the fungarians. Many of them were slain by adventurers sent to the quarry to collect their flesh, which has healing properties for the earthen, and ore to repair the Coreway.
+
+                In Hallowfall, the Mirehat fungarians had made the Stagnant Mire their home, threatening the nearby Arathi with parasitic fungal attacks. Great Kyron tasked adventurers with slaying Darkcap Tain, their leader, and collecting the spores to prevent a new fungal army, giving the Arathi a respite from their ongoing threat. Maera Ashyld, meanwhile, had adventurers collect various mementos that ended up in the hands of the Mirehat fungarians.
+
+                Elsewhere in the region, in the Growling Hollow, there were the Hollow fungarians. The nearby Arathi were afraid of them and avoided them. Great Kyron asked adventurers to slay some of the more powerful fungarians, the Hollow Gigantobellas, using the Periapt of Pure Flame. This group could also be found in the nearby Mycomancer Cavern. Adventurers, and Brann Bronzebeard, were sent to the caverns after reports of fungarians raiding spice crates bound for Lorel's Crossing, and have had a few different encounters with them since. On one occasion, Aliya Hillhelm's pigs had gone missing in the caverns and had to be recovered from the fungarians. On another occasion, Aliya asked Brann and adventurers to help recover a mushroom from Bogpiper, which ended in a mushroom spore-induced confrontation with the fungarians. Additionally, Chef Dinaire held a scavenger hunt in the cave, which ended with Brann and the adventurers saving the contestants from the fungarians.
+
+                In Azj-Kahet, Agaricus Festerbloom was mind-controlling the beasts of Pillar-nest Vosh and using them to prey on the people from the nearby Faerin's Advance camp before adventurers stopped him. While the relatively peaceful Rotglow fungarians had carved a space for themselves in Deepwalker Pass.
+            ]=],
+        },
+    },
+})
+-- === END: fungarian ===
+
+-- === ENTRY: ferret ===
+-- generated: db4dfdf360b6
+NS.RegisterSpecies("ferret", {
+    kind = "species",
+    title = "Ferret",
+    subtitle = "Species",
+    source = "Ferret",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ferret" },
+    facts = {},
+    summary = [=[
+        Ferrets, also called polecats, ermines, or stoats, are small mammals found in Kul Tiras, Vol'dun, the Isle of Dorn, and Zul'Aman. The vulpera of Vol'dun keep tame ferrets as pets. Stoat fur is very soft and popular among Kul Tiran nobles. The stoat hunt is considered one of the greatest hunting sports among the nobles of Boralus, one that requires determination, patience, and skill. Since stoats are agile, sneaky, and almost impossible to catch out in the forest, the recommended hunting method is to frighten them out of their burrows and kill them when they emerge. Forest trolls breed ferrets to hunt snakes; their low profile and long bodies make them perfect for chasing snakes into their own holes.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Banded Snakebiter",
+            text = [=[Isle of Dorn]=],
+        },
+        {
+            name = "Basin Ferret",
+            text = [=[Isle of Dorn]=],
+        },
+        {
+            name = "Faintstep Stoat",
+            text = [=[Tiragarde Sound]=],
+        },
+        {
+            name = "Forest Ferret",
+            text = [=[Isle of Dorn]=],
+        },
+        {
+            name = "Masked Ferret",
+            text = [=[Isle of Dorn]=],
+        },
+        {
+            name = "Mischievous Ferret",
+            text = [=[Stormsong Valley]=],
+        },
+        {
+            name = "Nimble Ferret",
+            text = [=[Isle of Dorn]=],
+        },
+        {
+            name = "Sable Polecat",
+            text = [=[Vol'dun]=],
+        },
+        {
+            name = "Salt-Ear Ferret — Isle of Dorn",
+        },
+        {
+            name = "Velvetfur Ferret",
+            text = [=[Isle of Dorn]=],
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ferret ===

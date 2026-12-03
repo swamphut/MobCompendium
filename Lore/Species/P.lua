@@ -589,13 +589,13 @@ NS.RegisterSpecies("parrot", {
 -- === END: parrot ===
 
 -- === ENTRY: pandaren_spirit ===
--- generated: 7aff8c3f212c
+-- generated: b5d1a12e11a7
 NS.RegisterSpecies("pandaren_spirit", {
     kind = "species",
     title = "Pandaren spirit",
     subtitle = "Species",
     source = "Pandaren spirit",
-    aliases = { "fire_spirit", "water_spirit", "air_spirit" },
+    aliases = { "fire_spirit", "water_spirit", "air_spirit", "earth_spirit" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "pandaren spirit" },
     creatureTypes = { "Elemental" },

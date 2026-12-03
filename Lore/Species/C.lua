@@ -2378,3 +2378,135 @@ NS.RegisterSpecies("charhound", {
     },
 })
 -- === END: charhound ===
+
+-- === ENTRY: critter ===
+-- generated: 6c4a47be9d22
+NS.RegisterSpecies("critter", {
+    kind = "species",
+    title = "Critter",
+    subtitle = "Species",
+    source = "Critter",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "critter" },
+    creatureTypes = { "Critter" },
+    facts = {},
+    summary = [=[
+        Critters (also called ambient creatures) are mobile non-player entities, typically small or non-predatory animals or vermin, intended primarily for ambiance.
+
+        While critters are a kind of mobile object, in World of Warcraft, "mobs" differ from critters in that critters are primarily for ambiance, provide no direct experience and little or no loot, and are trivial to kill. There are subtle mechanical differences, such as critters cannot be targeted by use of the tab key.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                - Critters have hit points.
+                  - Abilities and effects that cause no damage will not kill a critter.
+                  - Many critters have just one hit point and always die when hit by a damaging attack.
+                  - Some critters have a few hit points and will survive a weak attack.
+                - Size is a poor indication of relative robustness.
+                  - Many larger critters, such as deer and sheep, have one hit point.
+                  - Squirrels, which are among the smaller critters, have eight hit points.
+                - Critters are (mostly) harmless and low level.
+                  - Most will run in fear if they survive the first attack or are aggroed in some other way.
+                  - Some critters, such as the rats in Deadmines and the Deeprun Tram, the Biletoads in Wailing Caverns, or Frogs (no, really!) will strike back at an attacker when aggroed. They do minimal damage.
+                  - Players can use attacks or abilities that do not immediately deal damage to test critter reactions.
+                - Unlike mobs, critters do not yield experience nor loot (with the exception of Giant Marsh Frog and Dig Rat).
+                - Originally, critters such as sheep, rabbits, gazelles, and deer could be skinned. An undocumented change in patch 3.2.0 removed the ability to skin them.
+                - Predatory animal mobs like cats and wolves will often chase and kill prey critters.
+                  - Critters can also be killed by certain companions, such as Sleepy Willy and the Creepy Crate.
+                - Critters can be affected by various non-damaging effects, such as Polymorph, taunts, fear effects, and others.
+                  - Glyph of Crittermorph increases Polymorph's duration to 24 hours when used on critters, and allows it to affect multiple critters simultaneously.
+                  - Amusingly, sheep can be polymorphed into sheep. The visual effect looks like dust billowing from the sheep.
+                  - Even when taunted, most critters will run away rather than attacking.
+                - Many critter models are available as companion pets. They might be captured via pet battles, purchased, or obtained by some other means.
+                - Many critters have a generic version and, in newer content, versions with more specific names. For example, Squirrel versus Grizzly Squirrel.
+                - Some critters represent a type of creature that is also represented by mobs. For example, spiders.
+                - Some critters are quest objectives or achievement objectives.
+                  - Whenever a critter is the object of a quest or achievement, the name must match exactly.
+            ]=],
+        },
+        {
+            title = "In previous games",
+            text = [=[
+                - In Warcraft II and Warcraft III, if the player clicked on a critter in rapid succession a sufficient number of times, the critter would detonate in a large, bloody explosion.
+                - Critters varied depending on the current map tileset.
+            ]=],
+        },
+        {
+            title = "Achievements",
+            text = [=[
+                Interacting with critters is the objective of the following achievements:
+
+                #Pest Control
+            ]=],
+        },
+    },
+})
+-- === END: critter ===
+
+-- === ENTRY: chromatic_dragonflight ===
+-- generated: bbed1bd01de8
+NS.RegisterSpecies("chromatic_dragonflight", {
+    kind = "faction",
+    title = "Chromatic dragonflight",
+    subtitle = "Faction",
+    source = "Chromatic dragonflight",
+    aliases = { "chromatic_drake" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "chromatic dragonflight" },
+    facts = {
+        { "Leader", "Unknown" },
+        { "Affiliation", "Old Gods' forces" },
+    },
+    summary = [=[
+        The chromatic dragonflight of Blackrock Spire was created by Nefarian's magical experiments, using the blood of dragons from the other dragonflights. Nefarian was obsessed with following in his father's footsteps by achieving what Deathwing could not, and has been experimenting with the blood of all of the various dragonflights to create a chromatic dragonflight. These experiments were largely considered failures; many whelps died before hatching, and those that survived were unstable, short-lived, volatile, and/or deformed. Those that reached adulthood were artificially aged by Nefarian's twisted magics.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Deathwing, Nefarian, lair, Blackrock Mountain, dragon whelp, Ragnaros
+            -- zones = { "" },
+            text = [=[
+                The history of the chromatic dragonflight began ages ago with Deathwing, though no specimens were produced until recently, when Deathwing's son, Nefarian, achieved success with his magical experiments in his lair at the top of Blackrock Mountain. Nefarian captured whelps from the other four flights, and magically combined their traits to form the first chromatic dragon whelps, with the intent to bolster his forces against Ragnaros the Firelord for control over the mountain. His experiments were horrific, brutal, and eventually effective.
+            ]=],
+        },
+        {
+            title = "World of Warcraft",
+            -- Mentioned: one, adventurer, Horde, red dragon, Vaelastrasz, Desharin
+            -- zones = { "" },
+            text = [=[
+                For years, the spawn of this new chromatic dragonflight—consisting of blood from all five flights—had died before hatching. Eventually, a few began to survive. Then a few more. Nefarian believed he was on the verge of ensuring their survival, and he eagerly set his minions to preparing a clutch that would hatch an entire generation of this flight. The potential within them was greater than anything he could have hoped for, but for the moment, they were still vulnerable. Only a few had reached maturity and could defend themselves. While at least one proved hardy enough to survive being magically aged to adulthood, adventurers of the Horde soon breached his inner sanctum with the aid of the red dragon Vaelastrasz, killed Nefarian, and destroyed the chromatic dragonflight.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, ADP, Twilight's Hammer, drakeadon, Chromatic Prototype, Blackwing Descent
+            -- zones = { "" },
+            text = [=[
+                During the Cataclysm in 28 ADP, after being reanimated by the Twilight's Hammer, Nefarian returned to his own experiments and forged a new generation of chromatic dragons. A few chromatic drakeadons and Chromatic Prototypes could be found within Blackwing Descent. After their triumph against Ultraxion in Dragon Soul, adventurers came into possession of Experiment 12-B.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Dragon Aspect, Twilight Father, Twilight's Hammer, Chamber of Aspects, Wyrmrest Temple, Korialstrasz
+            -- zones = { "" },
+            text = [=[
+                The chromatic dragonflight played a key part in Deathwing's plot to destroy the other Dragon Aspects. Under the direction of the mysterious Twilight Father, Twilight's Hammer cultists infiltrated the Chamber of Aspects and replaced all of the eggs at Wyrmrest Temple with chromatic eggs; these eggs were destroyed when Korialstrasz discovered the cultists and sacrificed himself to ensure their destruction. In addition, a massive chromatic dragon named Chromatus was created. Chromatus had five heads, one representing each of the dragonflight, and was animated by the Twilight Father using the energies of the Eye of Eternity and the blood of Malygos's son, Arygos. Chromatus was eventually defeated by the combined might of all the Dragon Aspects with the assistance of Thrall, but his body proved indestructible by any known means and was locked in an arcane prison by Kalecgos and the blue dragonflight.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Chromitus, black dragonflight, Island Expedition, Azerite
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War in 33 ADP, a single chromatic drake, Chromitus, was seen aiding the unexpectedly renewed black dragonflight during the Island Expeditions in gathering Azerite.
+            ]=],
+        },
+    },
+})
+-- === END: chromatic_dragonflight ===

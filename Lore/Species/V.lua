@@ -1588,3 +1588,135 @@ NS.RegisterSpecies("vilefiend", {
     },
 })
 -- === END: vilefiend ===
+
+-- === ENTRY: vulpera ===
+-- generated: ac05ac362773
+NS.RegisterSpecies("vulpera", {
+    kind = "species",
+    title = "Vulpera",
+    subtitle = "Small humanoid",
+    source = "Vulpera",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "vulpera" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Small humanoid" },
+        { "Leader", "Kiro" },
+        { "Environment", "Deserts" },
+        { "Faction", "Voldunai, Horde, Bilge Rats, Independent" },
+    },
+    summary = [=[
+        The vulpera ( ) are a race of nomadic fox people that inhabit the deserts of Vol'dun on Zandalar. Intelligent and resourceful, they travel across the dunes in caravans and survive by scavenging and trading. Though long hunted and enslaved by the sethrak of the Faithless empire, the vulpera found the strength to fight back after being aided by Horde adventurers in Vol'dun and have now pledged their loyalty to the Horde. Some vulpera can also be found across the sea, most notably as members of the Bilge Rats pirate crew in Kul Tiras.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                The vulpera are a keen and intelligent race of nomadic scavengers. They are capable of turning what they find into opportunities to thrive and are skilled at solving problems, no matter their size. Despite their small stature, vulpera are fierce and cunning in battle, bringing down any enemy foolish enough to underestimate them. While they have permanent settlements in burrows, their caravans mostly travel from hideaway to hideaway, scavenging for supplies, trading them where they can, and spreading information they pick up along the way. Their scavenging often takes the form of looting artifacts and treasure from ancient ruins and selling them to the highest bidder. Dwelling in Vol'dun, the vulpera can't afford to waste resources. Over time, they have learned to take anything that looks even remotely useful and be creative using what they have, and they have learned to recognize value wherever it hides in the desert. When warned that gold from the Port of Zem'lan was cursed, Norah replied that "A little curse never kept the vulpera from a worthy treasure". According to Keerin, vulpera generally stay away from Azerite due to its volatility. However, at least some of the fox people only see Azerite fragments as "neat power rocks" and don't mind pocketing them.
+
+                Vulpera show a knack for alchemy, using potions and elixirs for a variety of effects. Vol'dunshine is a type of vulpera-made desert hooch brewed during desert travel and stored in dried gourds.
+
+                Vulpera use hyenas as mounts, alpacas as draft animals that pull their caravans through the desert, buzzards as flight master mounts, and ferrets as common pets.
+
+                Vulpera commonly use idioms that refer to the desert, such as "Hot sands" (an exclamation) or "Thank the sands". Other sayings include "Home is where the wagon is", "One broken wheel stops the caravan", and "having a yip of a time". One vulpera gesture of thanks apparently consists of licking the other person on the cheek.
+
+                Vulpera caravans are composed of both families and also individuals with no family, acting as a sort of chosen family. Some vulpera are referred to as "Elders" and vulpera reach adulthood upon a certain age. Each caravan has a Wailing Bone, which is a bone of a dead vulpera inscribed with a poem in an ancient script. This bone leads the caravan to the final resting place of a vulpera who has died, allowing the spirit of the bone to help the dead cross the veil.
+            ]=],
+        },
+        {
+            title = "Inspiration",
+            text = [=[
+                - Their name is derived from vulpes, the Latin word for fox. Their appearance seems to mainly be based on the fennec fox, a species of small, large-eared fox native to the Sahara desert.
+                - Vulpera have some themes of the Romani people, Desi, and Imazighen peoples.
+                  - The names Nisha and Meerah are both Sanskrit, possibly a reference to Meera.
+                  - The depiction of traveling around in a caravan as merchants is a stereotype of the Romani.
+                  - While they use alpacas, native to South America, their use of a camelidae to travel across the desert in combination with their heritage armor resemble the Tuareg people of the Sahel.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Vulpera creation screen description, Vulpera for a Day, Faithless, sethrak, Inconvenient Spirits, Meerah#Gossip
+            -- zones = { "" },
+            text = [=[
+                The vulpera have lived in Vol'dun as free traders and merchants for countless generations. For much of that time, they have been oppressed by the Faithless sethrak, who have enslaved countless vulpera over the years and forced them to work and fight for them. The vulpera are mostly a passive people and as such never found the ability to stop the sethrak. At least one caravan tried to fight back, but they met only with defeat.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Vol'dun, Fourth War, ADP, Nisha, Kiro, Fangcaller Sraka
+            -- zones = { "" },
+            text = [=[
+                Near the start of the Fourth War in 33 ADP, the vulpera Nisha formed a plan to take the fight to the sethrak. She warned her caravan leader Kiro that the sethrak would eventually attack and that the vulpera needed to make a preemptive strike against the snakemen, but Kiro insisted that the vulpera keep their heads down and continue to quietly do business. Not long after, a force of Faithless led by Fangcaller Sraka attacked the caravan at what is now the Abandoned Burrows.
+
+                Shortly after, a Horde adventurer and a group of Zandalari trolls led by Bladeguard Kaja flew to Vol'dun to search for Kaja's missing superior Warguard Rakera and acquire her evidence that General Jakra'zet was a traitor to the Zandalari Empire. The group was shot out of the sky by the Faithless' ruler Emperor Korthek, but the vulpera came to their aid: Kaja was found by Meerah and brought to the Vulpera Hideaway while Nisha rescued the adventurer from Faithless captivity in the Abandoned Burrows and brought them to the hideaway as well. After healing Kaja, Kiro agreed to provide the outsiders safe passage through the desert in exchange for the adventurer helping the vulpera with some tasks. Kiro subsequently sent Meerah to retrieve some supplies from the Port of Zem'lan in the south in order to begin putting Nisha's plan into action, with Kaja and the adventurer accompanying Meerah to search for Rakera along the way.
+
+                Kaja and the adventurer eventually found Rakera and—after crossing paths with Kiro and Nisha in Zul'Ahjin—joined forces with Vorrik and his Devoted, a faction of sethrak opposed to the Faithless. Meanwhile, the vulpera traveled north, took over Vorrik's Sanctum, and began taking the fight to the Faithless, with Kiro and Nisha liberating vulpera slaves while Meerah organized caravans to carry them to safety. Shortly after, Vorrik and the Horde adventurer embarked on a mission to kill Emperor Korthek and stumbled across the vulpera at the sanctum. Vorrik was initially surprised but concluded that his loa would approve of helping innocents in need and that the vulpera would be useful allies that could help distract the Faithless. The adventurer subsequently joined Nisha in killing Faithless around the Crater of Conquerors and arming vulpera slaves to help them rise up against their oppressors. While the freed vulpera marched through the trenches, sowing chaos, Vorrik and the hero rode on the back of Rakjan the Unbroken to rain destruction down on the Faithless before landing in Skycallers' Spire and joining up with Nisha's forces. They soon forced Korthek to emerge from his underground temple, and together, Nisha, Vorrik, and the hero killed the emperor. Afterward, Kiro stated that the adventurer had proven themselves a true ally and would always be welcome in the caravan.
+
+                At Camp Lastwind, a vulpera caravan led by Norah planned to become the first to successfully steal treasure from the undead pirates in the Port of Zem'lan. Adventurers were sent into the port to look for a missing vulpera scout but instead ended up helping First Mate Jamboya commit mutiny against the port's tyrannical ruler, Pirate-King Zem'lan. With their arms full of stolen booty, Jamboya and his fellow mutineers then accompanied the adventurer back to Camp Lastwind, where they convinced Norah to let them join the caravan in exchange for helping them ransack the rest of the port's treasure. Similarly, at the Court of Zak'rajan, adventurers helped a scavenging crew consisting of Kenzou, Omi, and Tacha defeat Zak'rajan the Undying and plunder his treasure trove of powerful artifacts. In the southern parts of Vol'dun, the Ashvane Trading Company enslaved a number of vulpera and forced them to mine Azerite in the Redrock Mines. The vulpera Keerin tasked adventurers with liberating him and his fellow captives.
+
+                The vulpera's knowledge about mountain routes let the Zandalari Vol'dun expedition get back to Dazar'alor before most sethrak invaders.
+            ]=],
+        },
+        {
+            title = "Tides of Vengeance",
+            -- Mentioned: their war, Alliance, assault on Vol'dun, 7th Legion, Stop the Shipments, King Rastakhan
+            -- zones = { "" },
+            text = [=[
+                The Horde later hired vulpera caravans to help transport supplies for their war with the Alliance. During the Alliance's assault on Vol'dun, the 7th Legion began incinerating the caravans in the hope of stopping the shipments and dissuading the fox people from doing any more jobs for the Horde. Incensed by these attacks, Nisha asked Horde adventurers to defend her people and fight back against the Alliance invaders.
+
+                After the Alliance killed the Zandalari ruler King Rastakhan during the Battle of Dazar'alor, Kiro attended the king's funeral and stated that the vulpera would do what they could to help the Zandalari.
+            ]=],
+        },
+        {
+            title = "Joining the Horde",
+            -- Mentioned: Horde, Orgrimmar, Baine Bloodhoof, Twilight Highlands, Zuldazar, Suramar
+            -- zones = { "" },
+            text = [=[
+                With the Horde having shown them that there is more to life than mere survival, the vulpera eventually decided to join the faction in order to explore the world beyond Vol'dun. Kiro, Meerah, and Nisha traveled to Orgrimmar to speak with Baine Bloodhoof, but he was forced to decline giving them membership as troubles in the Twilight Highlands, Zuldazar, and Suramar had stretched the Horde's resources thin and he could not agree to add new members to their ranks while their current allies were struggling. The vulpera decided to offer their help in order to prove their worth to the Horde: Kiro traveled to the Highlands to quell a peon revolt near Crushblow, Nisha headed to Zuldazar to fend off an invasion by the Nazeshi naga, and Meerah journeyed to Suramar to get the nightborne's arcwine production back on track. With the help of the adventurer, the vulpera were able to solve the Horde's problems, impressing Baine's allies. When the three vulpera returned to Orgrimmar, Baine realized that he had been wrong to dismiss them so quickly and offered them a place in the Horde, which they gladly accepted. Thus, the vulpera became allies of the Horde, giving them a home beyond the dunes.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: Lich King, Bolvar Fordragon, Four Horsemen, Horde, Alliance, Azeroth
+            -- zones = { "" },
+            text = [=[
+                Under the Lich King Bolvar Fordragon's command, the Four Horsemen acquired fallen champions of both the Horde and Alliance through the battlefields and graveyards of Azeroth, including the vulpera. Thus, the Knights of the Ebon Blade welcomed a new generation of death knights in preparation for times ahead. They were later sent by Highlord Darion Mograine to Orgrimmar, in order to join the Horde once more and help protect the world.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Dragonscale Expedition, Tacha, Expeditionary Coordination, Zikkori, Drainage Solutions, Primalists
+            -- zones = { "" },
+            text = [=[
+                In Year 40 ADP, the Voldunai vulpera were recruited into the Dragonscale Expedition, with Tacha and her group promising to lead the way, while Zikkori became the expedition's Head Geologist. Other vulpera were seen in the ranks of the Primalists across the Dragon Isles and the Emerald Dream.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Devoted, Temple of Sethraliss, ADP, Abandoned Burrows, Vulpera Hideaway, Scorched Sands Outpost
+            -- zones = { "" },
+            text = [=[
+                At an unknown point in time, after the Devoted regained control of the Temple of Sethraliss, they slowly began fostering relations with the vulpera.
+
+                By the year 42 ADP, the vulpera had regained control of the Abandoned Burrows, with new constructions in place, and the old Vulpera Hideaway was said to be as nearly as lively as the Burrows. The vulpera were also considering taking over the Scorched Sands Outpost as a trading post to share with the Devoted, though there was some wariness to be healed along with the old wounds.
+
+                While the vulpera are too practical to leave something alone out of superstition, Atul'Aman being the center of too much death and destruction, caused the vulpera to view it as a grave marker. However, vulpera on the cusp of adulthood like daring one another to venture into the ruins as a rite of passage.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: nerubian, Dalaran, Siegehold, Azj-Kahet, Dalaran's Most Distressed, Faerin's Advance
+            -- zones = { "" },
+            text = [=[
+                In Tear 42 ADP, Meerah was amongst those captured in the nerubian attack on Dalaran and brought to the Siegehold in Azj-Kahet. In time, she was liberated from imprisonment, and led to the safety of Faerin's Advance.
+
+                Ten days after the destruction of Dalaran, Kiro was amongst the Horde leaders who answered Jaina and Thrall's joint meeting in Boralus, where they helped organize the strike force that they could take to Khaz Algar.
+            ]=],
+        },
+    },
+})
+-- === END: vulpera ===

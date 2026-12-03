@@ -492,3 +492,34 @@ NS.RegisterSpecies("quilboar", {
     },
 })
 -- === END: quilboar ===
+
+-- === ENTRY: quilboar_brute ===
+-- generated: 117427add196
+NS.RegisterSpecies("quilboar_brute", {
+    kind = "species",
+    title = "Quilboar brute",
+    subtitle = "Species",
+    source = "Quilboar brute",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "quilboar brute" },
+    facts = {
+        { "Leader", "Various" },
+        { "Organization", "Tribes" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Quilboar brutes are large, powerful male quilboar. This change happens after a special ritual, which is known by the Briarback, Bristlemane and Razormane tribes.
+
+        Bramblefist the Maddened was an ettin that had undergone the same ritual that the Briarback quilboar brutes did, making him even angrier.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                Brutes are closer in size to the tauren model, with whom it shares an animation skeleton. Brutes have spines running along their wrists and vine-like bristles extending from their back. Brutes have long straight tails in contrast to the short curled tail seen in other quilboar.
+            ]=],
+        },
+    },
+})
+-- === END: quilboar_brute ===

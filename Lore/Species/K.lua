@@ -976,3 +976,89 @@ NS.RegisterSpecies("kthir", {
     },
 })
 -- === END: kthir ===
+
+-- === ENTRY: kapara ===
+-- generated: 37488c4b7059
+NS.RegisterSpecies("kapara", {
+    kind = "species",
+    title = "Kapara",
+    subtitle = "Species",
+    source = "Kapara",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "kapara" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Kapara, also called capybaras, snooters, snoofers, and possibly snorfs, are a race of stocky rodents with small horns found in several parts of Azeroth, including Zul'Aman, Mechagon Island, and Felwood. They have a very good sense of smell and can easily find grass and seeds buried under snow or scrap. Some burrow under wet foliage to rest.
+
+        In Zul'Aman, kapara are servants of Filo, the Loa of Children, and they may accompany and protect lone forest troll children who go on pilgrimages to seek out the loa. Many kapara enjoy gathering at the Shrine of Filo to relax in its hot springs. Filo may react violently to those who harm wild kapara. Despite their generally placid behavior, kapara seem to have a reputation for nervousness among the Amani.
+
+        On Mechagon, some snooters have adapted dark fur to hide under the island's junkheaps. They are sometimes kept as pets by the mechagnomes. The type known as the Golden Snorf is extremely rare, to the point that even King Mechagon could not bring himself to mechanize it and instead kept one as a companion.
+
+        Fel-corrupted snooters have glowing, rocky protrusions on their bodies and massively enlarged horns. Their dark, fel-infused fur camouflages them in the forest of Felwood. Some fel snooters remain friendly like their normal counterparts and accept pets from people, while others become aggressive and are disliked by other snooters. Fel snooters can magically immolate piles of leaves, scrap, or snow in their search for food.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Lonely Snooter",
+        },
+        {
+            name = "Kapara",
+        },
+        {
+            name = "Kapara Pup",
+        },
+        {
+            name = "Acolyte Kapara",
+        },
+        {
+            name = "Shrine Kapara",
+        },
+        {
+            name = "Pilgrim Kapara",
+        },
+        {
+            name = "Sunbath Snoofer",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Midnight kapara are tameable by hunters as part of the Rodent family. There are no tameable kapara that use the Battle for Azeroth model.
+            ]=],
+        },
+    },
+})
+-- === END: kapara ===
+
+-- === ENTRY: krolusk ===
+-- generated: c0bce2f5d179
+NS.RegisterSpecies("krolusk", {
+    kind = "species",
+    title = "Krolusk",
+    subtitle = "Species",
+    source = "Krolusk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "krolusk" },
+    facts = {},
+    summary = [=[
+        Krolusks are large insects found in Kul Tiras, Zandalar, Zaralek Cavern, the Ringing Deeps, and Siren Isle. They have also been introduced to K'aresh as an invasive species.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The sethrak of the Faithless empire rely on their krolusks for everything: mounts, battle companions, beasts of burden, and sometimes food to fuel the empire. The jagged barbs of the saltspine krolusks have a slow-acting but powerful venom. Krolusks tend to attack from beneath. In the Ringing Deeps, deepflayers prey upon them. On the Siren Isle, Tidal Krolings favor its sandy, humid beaches, Rusty Krolings have adapted to its deforested areas, and Cave Krolings prefer its underground cave network. Some krolusk mounts are described as surprisingly docile in captivity.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Krolusks are tameable by hunters as part of the Carapid exotic pet family.]=],
+        },
+    },
+})
+-- === END: krolusk ===
