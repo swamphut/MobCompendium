@@ -2336,3 +2336,26 @@ NS.RegisterSpecies("carrion_worm", {
     },
 })
 -- === END: carrion_worm ===
+
+-- === ENTRY: crystal_scorpid ===
+-- generated: d98eeac4fe6c
+NS.RegisterSpecies("crystal_scorpid", {
+    kind = "species",
+    title = "Crystal scorpid",
+    subtitle = "Species",
+    source = "Crystal scorpid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crystal scorpid" },
+    facts = {},
+    summary = [=[
+        Crystal scorpids, also known as klaxids, are armored crystalline scorpids found on the worlds of Azeroth, the Voidstorm, and Val. In Azeroth, most of these creatures have made their home in one of the vaults below the Nighthold.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Crystal scorpids are tameable by hunters as part of the Scorpid pet family.]=],
+        },
+    },
+})
+-- === END: crystal_scorpid ===

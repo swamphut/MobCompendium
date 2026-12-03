@@ -1925,12 +1925,13 @@ NS.RegisterSpecies("gemstone_colossus", {
 -- === END: gemstone_colossus ===
 
 -- === ENTRY: gilgoblin ===
--- generated: a4c23a768dde
+-- generated: 9101ffd6ab1a
 NS.RegisterSpecies("gilgoblin", {
     kind = "species",
     title = "Gilgoblin",
     subtitle = "Small amphibious humanoid",
     source = "Gilgoblin",
+    aliases = { "gilblin" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "gilgoblin" },
     creatureTypes = { "Humanoid" },

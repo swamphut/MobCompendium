@@ -3294,3 +3294,289 @@ NS.RegisterSpecies("demonhunter", {
     },
 })
 -- === END: demonhunter ===
+
+-- === ENTRY: drogbar ===
+-- generated: c994de6b4c2e
+NS.RegisterSpecies("drogbar", {
+    kind = "species",
+    title = "Drogbar",
+    subtitle = "Medium Humanoid",
+    source = "Drogbar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "drogbar" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Medium Humanoid" },
+        { "Leader", "Navarrogg (Broken Isles), Brogg the Beast (Dragon Isles)" },
+        { "Faction", "Independent, Highmountain Tribe, Twilight's Hammer, Formerly:, Necrodark, Black dragonflight" },
+    },
+    summary = [=[
+        The drogbar ( ) are a shamanistic humanoid species that dwell underground, mainly found in the infinite caverns deep within Highmountain on the Broken Isles and in Zaralek Cavern on the Dragon Isles. Their brutish appearance can hide their cleverness. Having once been the slaves of Deathwing himself, the drogbar have long lived in relative peace with the Highmountain tauren, but shortly after the Burning Legion's return the drogbar leader, Dargrul, stole the ancient Hammer of Khaz'goroth, initiating a war between the two races.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Bitestone",
+            leader = "Dargrul",
+            location = "Bitestone Enclave, Highmountain",
+            zones = { "Bitestone Enclave", "Highmountain" },
+            requireName = true,
+        },
+        {
+            name = "Brick's Bruls",
+            leader = "Brick",
+            location = "Deep Roads, Highmountain",
+            zones = { "Deep Roads", "Highmountain" },
+            requireName = true,
+        },
+        {
+            name = "Deeprock",
+            leader = "Tamer Korgrul",
+            location = "Rockcrawler Chasm, Highmountain",
+            zones = { "Rockcrawler Chasm", "Highmountain" },
+            requireName = true,
+        },
+        {
+            name = "Frostcrag tribe",
+            leader = "Mountain King",
+            location = "Highmountain Summit, Highmountain",
+            zones = { "Highmountain Summit", "Highmountain" },
+            requireName = true,
+        },
+        {
+            name = "Glimmerogg",
+            leader = "Brogg the Beast",
+            location = "Glimmerogg, Zaralek Cavern",
+            zones = { "Glimmerogg", "Zaralek Cavern" },
+        },
+        {
+            name = "Greystone tribe",
+            leader = "Blargrul the Siegebrul",
+            location = "Greystone Enclave, Highmountain",
+            zones = { "Greystone Enclave", "Highmountain" },
+            requireName = true,
+        },
+        {
+            name = "Mightstone tribe",
+            leader = "Siegebrul Olgrul",
+            location = "Highmountain & Stormheim",
+            zones = { "Highmountain", "Stormheim" },
+            requireName = true,
+        },
+        {
+            name = "Necrodark",
+            leader = "Necrogg the Darkspeaker",
+            location = "Snowblind Mesa & Highmountain Summit, Highmountain",
+            zones = { "Snowblind Mesa", "Highmountain Summit", "Highmountain" },
+            requireName = true,
+        },
+        {
+            name = "Slatecrusher",
+            leader = "Drog Almighty",
+            location = "Suramar",
+            zones = { "Suramar" },
+        },
+        {
+            name = "Stonedark clan",
+            leader = "Navarrogg",
+            location = "Stonedark Grotto, Highmountain",
+            zones = { "Stonedark Grotto", "Highmountain" },
+            requireName = true,
+        },
+        {
+            name = "Understone tribe",
+            leader = "Dargrul",
+            location = "Neltharion's Lair, Highmountain",
+            zones = { "Neltharion's Lair", "Highmountain" },
+            requireName = true,
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Xal'atath describes the drogbar as failed titan experiments. The drogbar were once slaves to the black Dragon Aspect himself, Neltharion the Earth-Warder, and they were the ones who placed the goblin-forged adamantium plates on the Aspect when his body began to fall apart. Neltharion also had the drogbar experiment with ways to merge the elements into a binding ore. He believed it would be the ultimate tool in his rise to power. There were at least fifty attempts. One revolt occurred before the arrival of Huln Highmountain but was swiftly ended by Neltharion. The revolt's leader, The Grey One, was petrified into a statue as a constant reminder of who the drogbar truly serve. When Huln finally arrived and used the Hammer of Khaz'goroth to banish Neltharion from the region, the drogbar were freed.
+
+                The Rivermane tribe were the ones to first establish a fragile peace pact between the tauren and the drogbar as a means to survive in relative peace. As part of this agreement, they mutually benefit from one another's resources through trade at designated areas outside drogbar caves. The drogbar provide spell components from inedible plants, rare minerals, gems, potent alchemy and other rarities as a trade offering to the tauren, and in return, the tauren bring the drogbar grain, fish, leather goods, and lumber. They make a mutual exchange at these ritual sites, then go back to their respective homelands. It's a symbiotic relationship — they don't like each other, but they need each other.
+
+                The drogbar at one point warred against the followers of the vrykul warlord Volund.
+
+                However, soon after the Burning Legion's arrival, a drogbar leader named Dargrul the Underking destroyed the unity of the two races and stole the Hammer of Khaz'goroth, a powerful artifact protected by the Highmountain tauren. Using the terrible power of the Hammer, the Underking intends to take control of Highmountain. Not all drogbar work for Dargrul, however. The Stonedark clan led by Navarrogg, in gratitude to an adventurer who saved them from the Bloodtotem tauren, joined the Highmountain Tribe instead.
+
+                There is also at least one group of neutral drogbar that had a settlement in what is now known as the Feltotem Caverns, but after the Bloodtotem became the Feltotem, these drogbar were pushed out by concerted demon and Feltotem attacks. Their current location is unknown.
+
+                Drogbar that are part of the Twilight's Hammer can be found in Highmountain's Deep Roads. Another Old God-affiliated group of drogbar is the Necrodark.
+
+                The Drogbar from Zaralek trade with the nerubians of Azj-Kahet far to the southwest in Khaz Algar.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Drogbar are not violent by nature, despite their size.
+
+                Living in caves, the drogbar make the most of what they have. At least one particular species of mushroom is known to be gathered and prepared for consumption. Rock is used for furniture; tables are an obvious application, while "resting stones" are chairs, and long, rectangular slabs are "sleeping stones". Stones that make different sounds when struck can used for drums, such as "tink rocks", "bop rocks" and "clomp rocks". The drogbar have always been masters at jewelcrafting. In particular, tribal shaman would wear heavy, three-stoned necklaces. These necklaces were passed down from master to student.
+
+                With their powers over the earth, the drogbar know how to carve stone into containers such as cups and shallow bowls, to ones with lids. With a channel carved around the outside for a leather strap, lidded containers can be small ones with a plug of wood, to large, stout ones with a matching stone lid fitted into the top. Entire waterwheels made of stone are used as a power source for simple engineering, fed by subterranean waterways that flow into the caves. Stone conduits suspended from sturdy wooden supports embedded in the walls also partially redirect subterranean water for the peoples' convenient use. Many of these items are most likely crafted by drogbar Stoneshapers, who are also known to calcify the dead bodies of important drogbar to be commemorated as statues.
+
+                While most drogbar appreciate the rough edges of a raw gemstone, others prefer a smoother, rounder jewel. Rather than using standard gemcutting tools, they use a hand-cranked stone device, which tumbles the gems over the course of several weeks. These are typically operated by servants, slaves, or disobedient youngsters.
+
+                For some, snail racing (including a racing circuit) is a popular pastime. Snails are also used as a culinary ingredient at least by the Stonedark (whether they are the same species as the ones used for racing is unknown).
+
+                There are rumors that the ancient drogbar collected powder from the residue of dragon's breath.
+
+                The Basilisk Bazaar is an event held by the drogbar where they trade, fight and skin their lizard pets.
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                The drogbar have a mastery of the earth and creatures that dwell within it. Jale Rivermane believes that they began learning strong magic after the theft of the Hammer of Khaz'goroth.
+            ]=],
+        },
+        {
+            title = "Worms",
+            text = [=[
+                The drogbar have a close kinship with Highmountain's giant worms. They use caves such as the Rockcrawler Chasm to train and breed fledgling rockcrawlers that in time grow in size and strength, morphing into monstrous siege worms that the drogbar ride into battle. The drogbar feed their fledgling worms eagle eggs so they'll grow strong enough to serve as mounts.
+
+                An enormous worm called Naraxas, mother of monsters, has been worshipped by the drogbar since the age of Neltharion. Constant sacrifices are made to the creature so she can nurture the generations of horror the drogbar use against their enemies. During the battle of Snowblind Mesa, the drogbar used spawn of Naraxas to burrow their way to the surface and deploy their troops.
+
+                The great worm Jorhuttam is worshipped by the Frostcrag tribe of drogbar.
+            ]=],
+        },
+        {
+            title = "Language",
+            text = [=[
+                Not much is known about the drogbar language. One of the more common terms is "brul", apparently an honorific.
+
+                The drogbar language shares one term with Draconic.
+            ]=],
+        },
+    },
+})
+-- === END: drogbar ===
+
+-- === ENTRY: demigod ===
+-- generated: ca3f101c22e9
+NS.RegisterSpecies("demigod", {
+    kind = "species",
+    title = "Demigod",
+    subtitle = "Species",
+    source = "Demigod",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "demigod" },
+    facts = {},
+    summary = [=[
+        Demigods (or demi-gods) are creatures eternal in nature yet capable of ultimate sacrifice. Part god and part other, the demigods of Azeroth wield great power and have occasionally played pivotal roles in the planet's history. Unlike gods, most demigods have never been the objects of worship. Few demigods have temples built in their honor. Priesthoods based on the worship of a demigod are extremely rare. Nevertheless, demigods have been revered in the past, and some of them continue to be respected today.
+
+        They are immortal, but they are neither omniscient nor omnipotent. Otherwise, among other things, they would have known immediately of the Burning Legion's first invasion, and they would have been able to thwart it with ease.
+
+        Sadly there is no question as to whether or not a demigod can be slain. Several demigods were killed during the War of the Ancients, overwhelmed by demons. In a far more recent tragedy, Cenarius was killed during the Third War by mortals under the influence of demon blood: a group of orcs led by Grom Hellscream.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Ancient Guardians",
+            text = [=[
+                The Ancient Guardians like Cenarius and Aviana are demigods of Azeroth. The August Celestials are Ancients who remained in Pandaria after the Great Sundering.
+            ]=],
+        },
+        {
+            title = "Other",
+            text = [=[
+                - Archimonde - A lord of the Burning Legion. Sargeras had transformed the eredar into monsters and demigods.
+                - Azshara - Empress of Nazjatar and ruler of the Naga.
+                - Gahz'rilla - worshipped as a deity by the Sandfury trolls in Tanaris.
+                - Genesaur - Enormous demigods who date back to the Age of Colossals. They are worshipped by the lesser Primals.
+                - Ka'alu - A demigod left in charge of the dread ravens when her consort Anzu vanished into the shadows.
+                - Kil'jaeden - A lord of the Burning Legion. Sargeras had transformed the eredar into monsters and demigods.
+                - Lich King - The Jailer of The Damned and Master of the Scourge.
+                - Nhal'athoth - A void revenant whose presence haunts the dark corners of Eredath.
+                - Ordos - A yaungol who sacrificed himself to the flame, following the promises of the Fire Lords, in order to become a demigod.
+                - Ragnaros - revered by his fiery minions and the dark iron dwarves as a demigod, and lord of the Firelands.
+            ]=],
+        },
+    },
+})
+-- === END: demigod ===
+
+-- === ENTRY: drums ===
+-- generated: 379ef579d53d
+NS.RegisterSpecies("drums", {
+    kind = "species",
+    title = "Drums",
+    subtitle = "Species",
+    source = "Drums",
+    aliases = { "drum" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "drums" },
+    facts = {},
+    summary = [=[
+        Drums are a type leatherworker-crafted charged consumable item. When played, the drums create a short range area of effect spell around the drummer. Depending on the type of drum used, this can either affect party members or enemies. Most often they can be used as a Bloodlust effect.
+
+        A full list of drums can be found here.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: drums ===
+
+-- === ENTRY: doom_lord ===
+-- generated: ef284277a1f5
+NS.RegisterSpecies("doom_lord", {
+    kind = "species",
+    title = "Doom lord",
+    subtitle = "Species",
+    source = "Doom lord",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "doom lord" },
+    creatureTypes = { "Demon" },
+    facts = {},
+    summary = [=[
+        The only known doom lord, Krosus, is one of the largest and mightiest creatures in the armies of the Legion. He is an amalgamation of fel species.
+
+        Since Krosus is an amalgamation, "doom lord" might not be the race's name and seems to be more of a title, as the following demons show:
+        - Doom Lord Azgoth
+        - Doom Lord Kazzak
+        - Doom Lord Asrogol
+        - Doom Lord Kaz'eth
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: doom_lord ===
+
+-- === ENTRY: devourer_of_souls ===
+-- generated: 4e346cbdce4a
+NS.RegisterSpecies("devourer_of_souls", {
+    kind = "species",
+    title = "Devourer of souls",
+    subtitle = "Species",
+    source = "Devourer of souls",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "devourer of souls" },
+    facts = {},
+    summary = [=[
+        Devourers of souls are floating three-headed beings. The name "devourer" is taken from the sound files as no other name is known.
+
+        In Outland, the Reliquary of Souls is an encounter at the Shrine of Lost Souls, a wing of the Black Temple.
+
+        Within Icecrown Citadel, the Devourer of Souls was the chief operator of the Lich King's soul grinders, preventing souls from escaping its master's dark machines. It hunted and consumed the stray spirits, and slowly broke them down within its terrible form. The consumed souls were driven mad with anguish and suffering, but the Devourer's hunger was never sated.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As companions",
+            text = [=[
+                - Fragment of Anger
+                - Fragment of Desire
+                - Fragment of Suffering
+            ]=],
+        },
+    },
+})
+-- === END: devourer_of_souls ===

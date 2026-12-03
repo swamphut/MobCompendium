@@ -2076,13 +2076,13 @@ NS.RegisterSpecies("fungus", {
 -- === END: fungus ===
 
 -- === ENTRY: furies ===
--- generated: 70e62ed82d8a
+-- generated: c38789cbd959
 NS.RegisterSpecies("furies", {
     kind = "species",
     title = "Furies",
     subtitle = "Species",
     source = "Furies",
-    aliases = { "elemental_fury", "fire_fury", "earth_fury", "ice_fury", "water_fury", "air_fury" },
+    aliases = { "elemental_fury", "fire_fury", "earth_fury", "ice_fury", "water_fury", "air_fury", "crystal_fury" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "furies" },
     creatureTypes = { "Elemental" },
@@ -3846,12 +3846,13 @@ NS.RegisterSpecies("flying_machine", {
 -- === END: flying_machine ===
 
 -- === ENTRY: fish ===
--- generated: 5ef5e3b6d953
+-- generated: 60adc3370136
 NS.RegisterSpecies("fish", {
     kind = "species",
     title = "Fish",
     subtitle = "Species",
     source = "Fish",
+    aliases = { "school_of_fish" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "fish" },
     facts = {},
@@ -3992,3 +3993,107 @@ NS.RegisterSpecies("fel_spider", {
     },
 })
 -- === END: fel_spider ===
+
+-- === ENTRY: falcosaur ===
+-- generated: 579b6310ea78
+NS.RegisterSpecies("falcosaur", {
+    kind = "species",
+    title = "Falcosaur",
+    subtitle = "Species",
+    source = "Falcosaur",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "falcosaur" },
+    facts = {},
+    summary = [=[
+        Falcosaurs are an invasive and predatory dinosaur species that have recently arrived on the coastlines of the Broken Isles and are breeding out of control.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                There are, in total, four different species of falcosaurs found on the Broken Isles. Where they came from originally is unknown; however, Sira Moonwarden points out that they've come from offshore, suggesting another island, or perhaps several. Whether there are more species of falcosaurs from where they came is also unknown.
+
+                The bloodgazer falcosaurs in Azsuna have dark red stripes and red scales with black feathers. While the colors they sport make them look fierce and intimidating, the bloodgazer falcosaurs are predisposed to eating fruit and berries.
+
+                The direbeak falcosaurs found in Stormheim have green stripes, teal & blue scales, and orange feathers. They are the heartiest of the bunch. Their sense of smell, however, is not as good as that of other falcosaur species, which has led them to prefer pungent meals (of which dairy products are an example) and are often found feasting on carrion that has been in the sun for days. Their shimmering hides have adapted to confuse and disorient prey.
+
+                The sharptalon falcosaurs found in Val'sharah have dark green stripes and green scales with purple feathers. They have a diet that subsists mainly on small nuts and berries; their claws are used mostly for defense. Their viridian hide allows them to blend into magical forests and non-magical forests alike.
+
+                The snowfeather falcosaurs found in Highmountain have dark blue stripes and gray-to-white scales with white feathers. They are the most predatory of all known falcosaur species while being particularly fond of large prey. Their hide and feathers allow them to hide in fog and fog banks.
+
+                The primal need to hunt occurs in falcosaurs at a young age. And while falcosaurs are predatory, they are actually omnivores and eat fruits as well as berries in large quantities. Said berries are actually what give the Bloodgazer falcosaurs their distinctive, blood-red eye color.
+
+                If a falcosaur has been away from their origin of birth for too long, they may become depressed and lethargic and will possibly cease to eat and drink. They also have no issue with consuming dairy products such as cheese.
+
+                Falcosaurs are immune to the corruption and infusion of fel.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Falcosaurs are tameable by hunters as part of the Raptor pet family.]=],
+        },
+    },
+})
+-- === END: falcosaur ===
+
+-- === ENTRY: fel_spreader ===
+-- generated: 90729d6869a7
+NS.RegisterSpecies("fel_spreader", {
+    kind = "species",
+    title = "Fel spreader",
+    subtitle = "Species",
+    source = "Fel spreader",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fel spreader" },
+    facts = {},
+    summary = [=[
+        Fel spreaders (or fel corrupters) are a type of flying construct summoned by the Burning Legion to scorch the ground with fel energy, corrupting everything they touch.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Known usages",
+            text = [=[
+                - Tentative usage by Dread Infiltrators during the Legion Invasions.
+                - Illidari assault on Mardum, the Shattered Abyss.
+                - Legion assault on Tian Monastery.
+                - By the satyrs on Bloodmyst Isle.
+            ]=],
+        },
+    },
+})
+-- === END: fel_spreader ===
+
+-- === ENTRY: faldorei ===
+-- generated: 7be703597b28
+NS.RegisterSpecies("faldorei", {
+    kind = "species",
+    title = "Fal'dorei",
+    subtitle = "Medium humanoid",
+    source = "Fal'dorei",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fal'dorei" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Medium humanoid" },
+        { "Leader", "Orathiss (Queen), Na'zak the Fiend (Alpha)" },
+        { "Faction", "Independent, Burning Legion" },
+    },
+    summary = [=[
+        The fal'dorei are a race of former elves found in Suramar. Many years ago, exiles from Suramar City came to Falanaar. Valewalker Farodin took pity on them and gifted them with an arcan'dor tree. For a time it sustained them and they were safe, but it did not last forever. The arcan'dor became unstable and died, and in a flash of wild magic the elves were twisted into spider-like creatures, becoming the fal'dorei. Now they live in the tunnels beneath Falanaar and were after the arcan'dor seed protected by Farodin. The fal'dorei intended to use its power to return to the surface.
+
+        Fel-corrupted fal'dorei can be found in the Cathedral of Eternal Night, in the service of an aranasi, Nal'asha.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Crystalline Broodlings can be captured in Suramar.
+                - Leyline Broodling can drop from chests in Withered Army Training (quest).
+            ]=],
+        },
+    },
+})
+-- === END: faldorei ===

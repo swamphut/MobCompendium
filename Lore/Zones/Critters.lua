@@ -2343,3 +2343,81 @@ NS.RegisterNamedMob(79793, {
     },
 })
 -- === END: 79793 ===
+
+-- === ENTRY: 97730 ===
+-- generated: c95812f7c688
+NS.RegisterNamedMob(97730, {
+    name = "Black-Footed Fox Kit",
+    subtitle = "Fox",
+    aliasIDs = { 97741 },
+    species = "fox",
+    source = "Black-Footed Fox Kit",
+    facts = {
+        { "Race", "Fox" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Black-Footed Fox Kits are foxes found in Highmountain and Stormheim.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Often it is red-footed after it catches its prey.]=],
+        },
+    },
+})
+-- === END: 97730 ===
+
+-- === ENTRY: 94655 ===
+-- generated: 899596de5834
+NS.RegisterNamedMob(94655, {
+    name = "Soul Leech",
+    subtitle = "Larva",
+    species = "larva",
+    source = "Soul Leech (critter)",
+    facts = {
+        { "Race", "Larva" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Soul Leeches are larvae found throughout Mardum and the Vault of the Wardens.]=],
+    sections = {
+    },
+})
+-- === END: 94655 ===
+
+-- === ENTRY: 108187 ===
+-- generated: dea26ef7294d
+NS.RegisterNamedMob(108187, {
+    name = "Tomb Bat",
+    subtitle = "Bat",
+    species = "bat",
+    source = "Tomb Bat",
+    facts = {
+        { "Race", "Bat" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Tomb Bats are small bats flying around Dreyrgrot in Stormheim, both inside the tomb and just outside the entrance. One is also located in the Bazaar of Watchful Eyes in the Temple of Sethraliss, where it appears hovering in a spot for a short time and then flies in a pattern around the bazaar.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 108187 ===
+
+-- === ENTRY: 93097 ===
+-- generated: a9130682fcb6
+NS.RegisterNamedMob(93097, {
+    name = "Thicket Hare",
+    subtitle = "Named Creature",
+    aliasIDs = { 129137 },
+    source = "Thicket Hare",
+    facts = {
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Thicket Hares are rabbits found at the Bronzeleaf Thicket in Stormheim, and at various locations in Drustvar.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 93097 ===

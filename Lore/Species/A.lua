@@ -350,13 +350,13 @@ NS.RegisterSpecies("animated_object", {
 -- === END: animated_object ===
 
 -- === ENTRY: annihilan ===
--- generated: 113454538953
+-- generated: ac71763501c2
 NS.RegisterSpecies("annihilan", {
     kind = "species",
     title = "Annihilan",
     subtitle = "Species",
     source = "Annihilan",
-    aliases = { "pit_lord" },
+    aliases = { "pit_lord", "skeletal_pit_lord" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "annihilan" },
     facts = {

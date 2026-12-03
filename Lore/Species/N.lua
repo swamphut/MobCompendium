@@ -342,12 +342,13 @@ NS.RegisterSpecies("naga_lord", {
 -- === END: naga_lord ===
 
 -- === ENTRY: nathrezim ===
--- generated: 0b6c5b75f2a0
+-- generated: a90861763fce
 NS.RegisterSpecies("nathrezim", {
     kind = "species",
     title = "Nathrezim",
     subtitle = "Species",
     source = "Nathrezim",
+    aliases = { "dreadlord" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "nathrezim" },
     facts = {
@@ -1524,12 +1525,13 @@ NS.RegisterSpecies("night_elf", {
 -- === END: night_elf ===
 
 -- === ENTRY: nraqi ===
--- generated: f079fc078c21
+-- generated: 5a391e18016d
 NS.RegisterSpecies("nraqi", {
     kind = "species",
     title = "N'raqi",
     subtitle = "Species",
     source = "N'raqi",
+    aliases = { "faceless_one" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "n'raqi" },
     facts = {
@@ -2641,3 +2643,145 @@ NS.RegisterSpecies("nightborne", {
     },
 })
 -- === END: nightborne ===
+
+-- === ENTRY: nightborne_construct ===
+-- generated: 48c9024d1536
+NS.RegisterSpecies("nightborne_construct", {
+    kind = "species",
+    title = "Nightborne construct",
+    subtitle = "Species",
+    source = "Nightborne construct",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nightborne construct" },
+    facts = {
+        { "Leader", "Thalyssra (Suramar City)" },
+        { "Faction", "Kingdom of Suramar (Horde), Formerly:, Burning Legion" },
+    },
+    summary = [=[
+        Nightborne constructs are mechanical constructs built up by the nightborne and resembling a centauroid with the lower torso of a saber cat. The Arm of the Magistrix is the most powerful construct ever attempted by the nightborne. It raged out of control and decimated an entire district before it was disabled and stored away somewhere.
+
+        Damaged arcane golems can be seen at the Ley-Ruins of Zarkhenar, the Ruins of Nar'thalas, and Falanaar, hinting that the development of the nightborne constructs happened under the shield of Suramar City. A room full of broken ones, including Trilliax, can be found under the Nighthold.
+
+        Automated Sweepers, Pilfered Sweepers, and Scrubbers are smaller versions used for cleaning floors, though larger ones can use brooms.
+
+        They are good for scavenging high-end parts from.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: nightborne_construct ===
+
+-- === ENTRY: nightfallen ===
+-- generated: 8b3c0292901a
+NS.RegisterSpecies("nightfallen", {
+    kind = "species",
+    title = "Nightfallen",
+    subtitle = "Species",
+    source = "Nightfallen",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nightfallen" },
+    facts = {
+        { "Leader", "Thalyssra" },
+        { "Faction", "Dusk Lily rebels (Kingdom of Suramar), Independent" },
+    },
+    summary = [=[
+        The nightfallen were outcast nightborne elves that have been cut off from the nourishment of the Nightwell due to being exiled from Suramar City and had begun to wither into a state of withdrawal.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Ten thousand years ago, following the War of the Ancients, the residents of Suramar began to feed on the Nightwell itself, consuming arcane magic in the form of arcwine. While it sustained them, it also mutated them over time into nightborne and cursed them with a far more debilitating magic addiction.
+
+                Without this magical sustenance, they began regressing into a weakened state known as "nightfallen", as is expected of anyone starving. However, instead of dying of starvation after the standard period of time passed, the nightfallen would then enter a fully mindless state, and become creatures completely driven by instinct and their individual self lost — a fate called withered, that is considered worse than death.
+
+                The descent into withered is not immediate and can take up to 50 days. When hungering, nightfallen stand with a hunched posture, clutching at themselves, uncontrollably trembling from withdrawal. They also have a habit of scratching their jawline. Nightfallen are mostly in full control of their faculties and find feeding on others for magical sustenance deplorable. Withered nightfallen however are attracted to magical sources and will attempt to draw mana from anything, this includes magical shields, ley lines, items of power, and other living beings, such as the blue dragonflight's whelplings.
+
+                Nightfallen that have not entered the withered stage can fully recover back to nightborne if they regain access to arcwine; nightfallen who have eaten an arcan'dor fruit have their dependency on the Nightwell cured, and also eventually recover into healthy nightborne. However, once they cross the withered threshold, there is no known return to sanity. The nightborne are as yet unable to revert withered to what they once were.
+
+                While appearing similar at first glance, withered is a very different state to that of Wretched for blood elves. The main difference is that becoming withered is due to a failure to feed on the Nightwell's energies, it is due to withdrawal, while blood elves become wretched due to a reckless abuse of arcane magic. Furthermore, withered are mindless, feral creatures, while wretched still have full control of their mental abilities.
+
+                By the time of Year 42 ADP, every nightborne had been granted the chance to taste the fruit of the arcan'dor. According to Thalyssra, the undertaking required much work, relentless diplomacy, and a few well-placed threats, but no longer does any nightborne (and thus nightfallen as a whole) starve for arcane magic. Upon the rebellion's triumph, policy towards the withered remaining in the thickets of Suramar was to help them towards recovery or grant them a gentle death.
+            ]=],
+        },
+    },
+})
+-- === END: nightfallen ===
+
+-- === ENTRY: nightmare_dragon ===
+-- generated: 3fb832935f07
+NS.RegisterSpecies("nightmare_dragon", {
+    kind = "species",
+    title = "Nightmare dragon",
+    subtitle = "Species",
+    source = "Nightmare dragon",
+    aliases = { "nightmare_whelp", "nightmare_drake" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nightmare dragon" },
+    facts = {},
+    summary = [=[
+        Nightmare dragons are members of the green dragonflight corrupted by the Emerald Nightmare. As the servants of the Nightmare Lord Xavius, they formed the Nightmare dragonflight, and once threatened to plunge both Azeroth and the Emerald Dream into darkness for the cause of the Old Gods.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "World of Warcraft",
+            text = [=[
+                In Year 25 ADP, several members of the green dragonflight fell to the Emerald Nightmare; these corrupted green dragons later emerged from the Emerald Dream across Azeroth. Driven mad, they murdered innocents by the hundreds, indiscriminately targeting whatever living creatures were nearby. The Cenarion Circle's druids were mournful but resolute, very few could be saved and were killed, as there was no other way to stop their rampages. Among there were four of Ysera's lieutenants, who became known as the Dragons of Nightmare, consisting of Emeriss, Lethon, Taerar, and Ysondre. They threatened the balance of nature, appearing periodically on the mortal plane via the Dream portals at the Great Trees in Ashenvale, Duskwood, Feralas, and the Hinterlands.
+
+                According to Archmage Khadgar, it is believed that what triggered their early downfall was likely their long slumber within the Dream, a condition that prevented them from sensing the writhing tendrils of corruption that had threaded itself amid the realm's abundant life energy. Regardless of the cause, the result was a force of dragons with a singular goal: the extinction of all life on Azeroth. Two of them, Lethon and Emeriss, were eventually put down by mortal heroes, but their twisted spirits persisted within the corrupted part of the Dream.
+
+                At some point, Eranikus, former consort to Ysera, was sent to guard the Temple of Atal'Hakkar in the Swamp of Sorrows and prevent Hakkar the Soulflayer's emergence. However, he and his retinue were eventually corrupted by the Nightmare, and he became a shade, pulled between the realms of the Dream and the physical plane. Eranikus was eventually confronted at Lake Elune'ara, where the adventurers had to to protect the people of Nighthaven, until the arrival of Tyrande Whisperwind. With a half-dozen Priestesses of the Moon, she channeled the powers of Elune in a prayer to redeem the cursed dragon. Ceasing to fight, Eranikus changed into his night elf visage — apologizing for all the harm he had wrought — and left to attempt to begin to make amends for his actions. He eventually returned to Malfurion Stormrage, Cenarius, and Ysera to continue the battle raging within the Dream.
+
+                In sod, many corrupted members of the green dragonflight were repelled by the Emerald Wardens and the heroes during the Nightmare Incursions.
+            ]=],
+        },
+        {
+            title = "Stormrage",
+            text = [=[
+                During the War Against the Nightmare in 27 ADP, both Lethon and Emeriss were among the strongest of the Nightmare's servants, sent by their master to thwart the efforts of the Dreamform army and their allies. After Ysera was captured and imprisoned within Eye of Ysera, Malfurion Stormrage and Eranikus attempted to free her, but both nightmare dragons ambushed them and attempted to corrupt Eranikus. By the end of the conflict, Emeriss was disintegrated by Tyrande Whisperwind when she tried to purify him with Elune's moonlight, while Lethon was destroyed when Eranikus shifted them both into the unstable boundary between the Dream and Azeroth.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            text = [=[
+                By the time of the Cataclysm in 28 ADP, Ysondre had managed to free herself of the Nightmare's hold, but at the cost of her connection to the Dream. When she learned of Taerar's continued attempts to spread the Nightmare's rot, she asked for help from adventurers to kill him and seal the Dream Bough's portal in Feralas, thus breaking its connection to the Dream.
+            ]=],
+        },
+        {
+            title = "Legion",
+            text = [=[
+                During the third invasion of the Burning Legion in 32 ADP, the World Tree Shaladrassil in Val'sharah got corrupted by the Nightmare, engulfing its guardians Nythendra and Dresaron, as well as other green dragons, such as Rothos and Shar'thos. At some point, Ysondre was also drawn back into the Nightmare and nightmares of her former comrades had joined her, completely consuming the Emerald Dreamway in shadows. Even the great matron of the green dragonflight, Ysera, was corrupted by Xavius and the power of the Tears of Elune.
+
+                At the Temple of Elune, the corrupted aspect was ultimately put to rest, and with her last breath she stated that the nightmare felt so real. Upon her death, Elune reached down and cleansed Ysera's spirit was seen lifted by tendrils of moonlight and disappeared in a dragon-shaped constellation, leaving the outline of her body in new plant growth.
+
+                When the heroes assaulted the Emerald Nightmare, the nightmare dragonflight were among the forces sent to stop them. After Xavius was defeated in the Rift of Aln, the spirits of
+                Ysondre and her comrades were finally freed, and could be seen in the restored Dreamway . Though the dragons' suffering continued for many years, each was eventually redeemed and their souls returned to the purified Dream.
+            ]=],
+        },
+    },
+})
+-- === END: nightmare_dragon ===
+
+-- === ENTRY: nightmare_spider ===
+-- generated: ea9437925b4a
+NS.RegisterSpecies("nightmare_spider", {
+    kind = "species",
+    title = "Nightmare spider",
+    subtitle = "Species",
+    source = "Nightmare spider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nightmare spider" },
+    facts = {},
+    summary = [=[Nightmare spiders are a type of spider that originate from the Emerald Nightmare.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Nightmare spiders are tameable by hunters as part of the Spider pet family.]=],
+        },
+    },
+})
+-- === END: nightmare_spider ===

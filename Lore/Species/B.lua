@@ -60,12 +60,13 @@ NS.RegisterSpecies("banshee", {
 -- === END: banshee ===
 
 -- === ENTRY: basilisk ===
--- generated: e17af1662cc1
+-- generated: a4815491cb4c
 NS.RegisterSpecies("basilisk", {
     kind = "species",
     title = "Basilisk",
     subtitle = "Species",
     source = "Basilisk",
+    aliases = { "basilisk_humanoid" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "basilisk" },
     facts = {},

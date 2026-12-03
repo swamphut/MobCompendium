@@ -1981,8 +1981,239 @@
       "mobsAdded": 32,
       "mobsExisting": 2,
       "speciesAdded": 0
+    },
+    "Azsuna mobs": {
+      "completedAt": "2026-12-03T07:15:14.311Z",
+      "targetFile": "Azsuna.lua",
+      "mobsAdded": 520,
+      "mobsExisting": 23,
+      "speciesAdded": 8
+    },
+    "Broken Shore mobs": {
+      "completedAt": "2026-12-03T07:15:27.980Z",
+      "targetFile": "BrokenShore.lua",
+      "mobsAdded": 311,
+      "mobsExisting": 44,
+      "speciesAdded": 3
+    },
+    "Dreadscar Rift mobs": {
+      "completedAt": "2026-12-03T07:15:28.994Z",
+      "targetFile": "DreadscarRift.lua",
+      "mobsAdded": 16,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Emerald Dreamway mobs": {
+      "completedAt": "2026-12-03T07:15:30.626Z",
+      "targetFile": "EmeraldDreamway.lua",
+      "mobsAdded": 26,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Eye of Azshara mobs": {
+      "completedAt": "2026-12-03T07:15:33.853Z",
+      "targetFile": "EyeOfAzshara.lua",
+      "mobsAdded": 59,
+      "mobsExisting": 4,
+      "speciesAdded": 1
+    },
+    "Great Sea mobs": {
+      "completedAt": "2026-12-03T07:15:35.697Z",
+      "targetFile": "GreatSea.lua",
+      "mobsAdded": 22,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Highmountain mobs": {
+      "completedAt": "2026-12-03T07:15:54.613Z",
+      "targetFile": "Highmountain.lua",
+      "mobsAdded": 435,
+      "mobsExisting": 56,
+      "speciesAdded": 3
+    },
+    "Mardum mobs": {
+      "completedAt": "2026-12-03T07:15:57.043Z",
+      "targetFile": "Mardum.lua",
+      "mobsAdded": 55,
+      "mobsExisting": 5,
+      "speciesAdded": 0
+    },
+    "Netherlight Temple mobs": {
+      "completedAt": "2026-12-03T07:15:57.989Z",
+      "targetFile": "NetherlightTemple.lua",
+      "mobsAdded": 7,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Niskara mobs": {
+      "completedAt": "2026-12-03T07:16:00.431Z",
+      "targetFile": "Niskara.lua",
+      "mobsAdded": 46,
+      "mobsExisting": 5,
+      "speciesAdded": 0
+    },
+    "Shadowgore Citadel mobs": {
+      "completedAt": "2026-12-03T07:16:01.409Z",
+      "targetFile": "ShadowgoreCitadel.lua",
+      "mobsAdded": 5,
+      "mobsExisting": 4,
+      "speciesAdded": 0
+    },
+    "Stormheim mobs": {
+      "completedAt": "2026-12-03T07:16:19.291Z",
+      "targetFile": "Stormheim.lua",
+      "mobsAdded": 388,
+      "mobsExisting": 75,
+      "speciesAdded": 1
+    },
+    "Suramar mobs": {
+      "completedAt": "2026-12-03T07:16:43.929Z",
+      "targetFile": "Suramar.lua",
+      "mobsAdded": 601,
+      "mobsExisting": 37,
+      "speciesAdded": 0
+    },
+    "Telogrus Rift mobs": {
+      "completedAt": "2026-12-03T07:16:45.245Z",
+      "targetFile": "TelogrusRift.lua",
+      "mobsAdded": 18,
+      "mobsExisting": 1,
+      "speciesAdded": 1
+    },
+    "Twisting Nether mobs": {
+      "completedAt": "2026-12-03T07:16:46.290Z",
+      "targetFile": "TwistingNether.lua",
+      "mobsAdded": 4,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Val'sharah mobs": {
+      "completedAt": "2026-12-03T07:17:00.588Z",
+      "targetFile": "Valsharah.lua",
+      "mobsAdded": 305,
+      "mobsExisting": 66,
+      "speciesAdded": 3
+    },
+    "Dreamgrove mobs": {
+      "completedAt": "2026-12-03T07:17:01.488Z",
+      "targetFile": "Valsharah.lua",
+      "mobsAdded": 3,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Fel Hammer mobs": {
+      "completedAt": "2026-12-03T07:17:03.118Z",
+      "targetFile": "Mardum.lua",
+      "mobsAdded": 21,
+      "mobsExisting": 10,
+      "speciesAdded": 0
+    },
+    "Helheim mobs": {
+      "completedAt": "2026-12-03T07:17:04.397Z",
+      "targetFile": "Stormheim.lua",
+      "mobsAdded": 17,
+      "mobsExisting": 2,
+      "speciesAdded": 1
+    },
+    "Arcway mobs": {
+      "completedAt": "2026-12-03T07:17:06.778Z",
+      "targetFile": "Arcway.lua",
+      "mobsAdded": 44,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Assault on Violet Hold mobs": {
+      "completedAt": "2026-12-03T07:17:09.169Z",
+      "targetFile": "AssaultOnVioletHold.lua",
+      "mobsAdded": 42,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Black Rook Hold mobs": {
+      "completedAt": "2026-12-03T07:17:11.733Z",
+      "targetFile": "BlackRookHold.lua",
+      "mobsAdded": 48,
+      "mobsExisting": 6,
+      "speciesAdded": 1
+    },
+    "Cathedral of Eternal Night mobs": {
+      "completedAt": "2026-12-03T07:17:14.009Z",
+      "targetFile": "CathedralOfEternalNight.lua",
+      "mobsAdded": 39,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Court of Stars mobs": {
+      "completedAt": "2026-12-03T07:17:15.668Z",
+      "targetFile": "CourtOfStars.lua",
+      "mobsAdded": 25,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Darkheart Thicket mobs": {
+      "completedAt": "2026-12-03T07:17:17.518Z",
+      "targetFile": "DarkheartThicket.lua",
+      "mobsAdded": 31,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Emerald Nightmare mobs": {
+      "completedAt": "2026-12-03T07:17:21.016Z",
+      "targetFile": "EmeraldNightmare.lua",
+      "mobsAdded": 74,
+      "mobsExisting": 1,
+      "speciesAdded": 2
+    },
+    "Halls of Valor mobs": {
+      "completedAt": "2026-12-03T07:17:22.730Z",
+      "targetFile": "HallsOfValor.lua",
+      "mobsAdded": 35,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Maw of Souls mobs": {
+      "completedAt": "2026-12-03T07:17:24.774Z",
+      "targetFile": "MawOfSouls.lua",
+      "mobsAdded": 28,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Neltharion's Lair mobs": {
+      "completedAt": "2026-12-03T07:17:27.345Z",
+      "targetFile": "NeltharionsLair.lua",
+      "mobsAdded": 48,
+      "mobsExisting": 1,
+      "speciesAdded": 1
+    },
+    "Nighthold mobs": {
+      "completedAt": "2026-12-03T07:17:32.243Z",
+      "targetFile": "Nighthold.lua",
+      "mobsAdded": 90,
+      "mobsExisting": 18,
+      "speciesAdded": 2
+    },
+    "Tomb of Sargeras mobs": {
+      "completedAt": "2026-12-03T07:17:36.416Z",
+      "targetFile": "TombOfSargeras.lua",
+      "mobsAdded": 92,
+      "mobsExisting": 2,
+      "speciesAdded": 1
+    },
+    "Trial of Valor mobs": {
+      "completedAt": "2026-12-03T07:17:38.107Z",
+      "targetFile": "TrialOfValor.lua",
+      "mobsAdded": 22,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Vault of the Wardens mobs": {
+      "completedAt": "2026-12-03T07:17:41.386Z",
+      "targetFile": "VaultOfTheWardens.lua",
+      "mobsAdded": 61,
+      "mobsExisting": 3,
+      "speciesAdded": 1
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-03T07:07:55.325Z"
+  "updatedAt": "2026-12-03T07:17:41.386Z"
 }

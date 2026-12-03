@@ -426,3 +426,83 @@ NS.RegisterSpecies("uncategorized_creature", {
     },
 })
 -- === END: uncategorized_creature ===
+
+-- === ENTRY: undead_beast ===
+-- generated: 891c9d107a49
+NS.RegisterSpecies("undead_beast", {
+    kind = "species",
+    title = "Undead beast",
+    subtitle = "Species",
+    source = "Undead beast",
+    aliases = { "skeletal_bird_of_prey" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "undead beast" },
+    creatureTypes = { "Beast", "Undead" },
+    facts = {},
+    summary = [=[Undead beasts are animals reanimated through necromancy.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Scourged Mammoth",
+        },
+        {
+            name = "Skeletal bird of prey",
+        },
+        {
+            name = "Undead devilsaur",
+        },
+        {
+            name = "Skeletal gryphon",
+        },
+        {
+            name = "Skeletal horse",
+        },
+        {
+            name = "Plague-dog",
+        },
+        {
+            name = "Skeletal hound",
+        },
+        {
+            name = "Skeletal fel wolf",
+        },
+        {
+            name = "Hell hound",
+        },
+        {
+            name = "Skeletal monkey",
+        },
+        {
+            name = "Skeletal raptor",
+        },
+        {
+            name = "Skeletal wind serpent",
+        },
+        {
+            name = "Slime cat",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As mounts",
+            text = [=[- Fossilized Raptor is a rare Archaeology Fossil artifact.]=],
+        },
+        {
+            title = "As companion pets",
+            text = [=[
+                - Fossilized Hatchling can be found as a rare Archaeology Fossil artifact.
+                - Bone Serpent has a chance to drop from Traveler's Pet Supplies.
+                - Barnaby and Captain Nibs are drops from Island expeditions.
+            ]=],
+        },
+        {
+            title = "As hunter pets",
+            text = [=[
+                A variety of undead beasts are tameable by hunters using the Simple Tome of Bone-Binding. Undead hunters have that ability by default.
+            ]=],
+        },
+    },
+})
+-- === END: undead_beast ===

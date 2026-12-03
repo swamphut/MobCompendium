@@ -1738,3 +1738,82 @@ NS.RegisterSpecies("overfiend", {
     },
 })
 -- === END: overfiend ===
+
+-- === ENTRY: owlcat ===
+-- generated: 4239af37c3a8
+NS.RegisterSpecies("owlcat", {
+    kind = "species",
+    title = "Owlcat",
+    subtitle = "Species",
+    source = "Owlcat",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "owlcat" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Owlcats are large felines native to the Broken Isles who are similar to the wildkin in that in addition to their cat-like features, they also have the beak and feathers of a bird and the antlers of a stag. Their main predators are ettins.
+
+        Yowlon is the king of the Feathermane owlcats, while Ela'lothen is an elusive owlcat Wild God.
+
+        It is apparently possible to tame owlcats into becoming pets and mounts. The tailor Lyndras had one that he used as both "a lifetime ago". As they've learned to coexist with the ley energies of the Broken Isles, their intestines can be turned into catgut to use as thread for Shal'dorei Silk.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Feathered Prowler",
+        },
+        {
+            name = "Feathermane Hunter",
+        },
+        {
+            name = "Feathermane Kitten",
+        },
+        {
+            name = "Llothien Prowler",
+        },
+        {
+            name = "Lost Feathermane Kitten",
+        },
+        {
+            name = "Moonfeather Prowler",
+        },
+        {
+            name = "Veil Prowler",
+        },
+        {
+            name = "Corrupted Prowler",
+        },
+        {
+            name = "Curious Owlkitten",
+        },
+        {
+            name = "Defiant Feathermane Kitten",
+        },
+        {
+            name = "Enthralled Feathermane Kitten",
+        },
+        {
+            name = "Lost Owlkitten",
+        },
+        {
+            name = "Very Lost Feathermane Kitten",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Owlcats are tamable by hunters as part of the Feathermane family, added in patch 7.2.0. In order to tame Feathermanes, hunters must purchase the Tome of the Hybrid Beast from Pan the Kind Hand at Trueshot Lodge at a cost of . All owlcats except for Yowlon, Slyon and Ela'lothen can be tamed.
+            ]=],
+        },
+        {
+            title = "As a druid appearance",
+            text = [=[
+                The Feather of the Moonspirit appearance for the Fangs of Ashamane artifact weapon gives the Druid the shapeshifted form of an Owlcat.
+            ]=],
+        },
+    },
+})
+-- === END: owlcat ===

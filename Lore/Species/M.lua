@@ -3412,3 +3412,100 @@ NS.RegisterSpecies("mechanical_axebeak", {
     },
 })
 -- === END: mechanical_axebeak ===
+
+-- === ENTRY: manasaber ===
+-- generated: 48fe66f1999f
+NS.RegisterSpecies("manasaber", {
+    kind = "species",
+    title = "Manasaber",
+    subtitle = "Species",
+    source = "Manasaber",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "manasaber" },
+    facts = {},
+    summary = [=[
+        Manasabers (also written mana sabers) are a type of saber cat found on the Broken Isles (mainly in Suramar) that have been altered by the natural ley line and mana fields of Suramar. Juveniles are referred to as manakittens. They are purple and covered with runes. They are usually the favored mounts and animal companions of the nightborne. Mana sabers can absorb energy from ley line spots by running through them. They are born capable of sniffing out concentrations of arcane energy.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Ash
+                - Astrix
+                - Bella
+                - D'Bynn
+                - Mew
+                - Mrs. Fluffymuffins
+                - Myonix
+                - Pashya
+                - Shadow
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Most manasabers qualify as spirit beasts. Nightborne hunters start with a manasaber that counts as a cat. It is the only way to have a manasaber pet in the Marksmanship and Survival specializations since spirit beasts are only tamable by Beast Mastery.
+            ]=],
+        },
+    },
+})
+-- === END: manasaber ===
+
+-- === ENTRY: moose ===
+-- generated: 40f9234d02f6
+NS.RegisterSpecies("moose", {
+    kind = "species",
+    title = "Moose",
+    subtitle = "Species",
+    source = "Moose",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "moose" },
+    facts = {},
+    summary = [=[
+        Moose, also known as elderhorns, are large, antlered herbivores found in Highmountain on the Broken Isles and Stormsong Valley in Kul Tiras.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characterisitics",
+            text = [=[
+                Though moose may look like gentle giants, only a fool would underestimate their strength.
+
+                The Great Northern Elderhorn is one of the heartiest of the species that inhabit the slopes of Highmountain, and can survive for months in freezing blizzards.
+
+                The magical Grove Wardens are guardians of peaceful, primordial groves within the Emerald Dream. However, they were also some of the first to fall to the corrupting influence of the Emerald Nightmare.
+
+                Moose are said to be cousins of the Highmountain tauren, who frequently use them as ground mounts or cook their meat as food. At one point, moosebone was the most common material for fishhooks: solid enough to carve a barb into, but pliable enough not to break off in the mouth of a large salmon. Many tauren fishermen carved elaborate designs into their "lucky hooks". The favored mount of Highmountain hunters, the Highmountain elderhorn can easily leap across the rushing rivers of Pinerock Basin even when saddled with a full-sized tauren, and the tauren train the sure-footed Highmountain thunderhoof moose to safely traverse the paths and peaks of Highmountain.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Moose are tameable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: moose ===
+
+-- === ENTRY: musken ===
+-- generated: 5924737a880f
+NS.RegisterSpecies("musken", {
+    kind = "species",
+    title = "Musken",
+    subtitle = "Species",
+    source = "Musken",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "musken" },
+    facts = {},
+    summary = [=[
+        Musken (or runehorns) are large, yak-like bovines found primarily in Stormheim on the Broken Isles and the Ohn'ahran Plains on the Dragon Isles. They have three pairs of horns and braids similar to those of male vrykul. Their fur is incredibly thick and broom-like. They mostly use their horns for defense; however, some use their tough hooves.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Musken are tamable by hunters as part of the Oxen pet family.]=],
+        },
+    },
+})
+-- === END: musken ===

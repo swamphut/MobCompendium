@@ -474,3 +474,27 @@ NS.RegisterSpecies("juggernaut_mechanical", {
     },
 })
 -- === END: juggernaut_mechanical ===
+
+-- === ENTRY: jellyfish ===
+-- generated: a452d4c8ca41
+NS.RegisterSpecies("jellyfish", {
+    kind = "species",
+    title = "Jellyfish",
+    subtitle = "Small aquatic animal",
+    source = "Jellyfish",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "jellyfish" },
+    facts = {
+        { "Type", "Small aquatic animal" },
+        { "Environment", "Aquatic" },
+    },
+    summary = [=[
+        Jellyfish are aquatic and transparent beasts that acts as a decorative NPC, they have a luminescent cap and potentially-poisonous tentacles. Most of them are located in deep sea caverns such as Dive Bar and Heyman's Hideaway.
+
+        The jellyfish had been released in the Legion expansion pack as mounts and as mobs, and as companion pets in Battle for Azeroth. They are smaller and friendlier than helsquid.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: jellyfish ===

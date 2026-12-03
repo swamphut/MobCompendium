@@ -445,13 +445,13 @@ NS.RegisterSpecies("voidwraith", {
 -- === END: voidwraith ===
 
 -- === ENTRY: vulture ===
--- generated: 27485b27176c
+-- generated: 8bc252d9598d
 NS.RegisterSpecies("vulture", {
     kind = "species",
     title = "Vulture",
     subtitle = "Species",
     source = "Vulture",
-    aliases = { "buzzard" },
+    aliases = { "buzzard", "swoop" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "vulture" },
     facts = {},
@@ -1485,3 +1485,44 @@ NS.RegisterSpecies("void_wolf", {
     },
 })
 -- === END: void_wolf ===
+
+-- === ENTRY: voidscarred ===
+-- generated: c70be9ea0c3e
+NS.RegisterSpecies("voidscarred", {
+    kind = "species",
+    title = "Voidscarred",
+    subtitle = "Species",
+    source = "Voidscarred",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "voidscarred" },
+    facts = {
+        { "Leader", "Arkhaan" },
+        { "Faction", "Void-Touched, Argussian Reach, Shadowguard, Independent" },
+    },
+    summary = [=[
+        The voidscarred (or void-touched and shadow-touched) are void-corrupted Broken located in Eredath on Argus.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Legion",
+            -- Mentioned: Argunite, Ruins of Oronaar, Guiding Whispers, Nabiru, Beneath Oronaar, More Void Inoculation
+            -- zones = { "" },
+            text = [=[
+                They hoarded Argunite in the Ruins of Oronaar for some dark purpose.
+
+                Nabiru has found a way to purge the shadow from the void-addled, and while their minds were cleared, their bodies still remained deformed.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Azeroth, Shadowguard, ethereal, Xal'atath
+            -- zones = { "" },
+            text = [=[In Year 40 ADP, some were brought to Azeroth with the Shadowguard ethereals working for Xal'atath.]=],
+        },
+    },
+})
+-- === END: voidscarred ===

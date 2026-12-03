@@ -1971,3 +1971,164 @@ NS.RegisterSpecies("harpoon_gun", {
     },
 })
 -- === END: harpoon_gun ===
+
+-- === ENTRY: highmountain_tauren ===
+-- generated: 94660a333c39
+NS.RegisterSpecies("highmountain_tauren", {
+    kind = "species",
+    title = "Highmountain tauren",
+    subtitle = "Species",
+    source = "Highmountain tauren",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "highmountain tauren" },
+    facts = {
+        { "Leader", "Mayla Highmountain, - Jale Rivermane, - Lasan Skyhorn" },
+        { "Faction", "Highmountain Tribe, Horde, Seers, Feltotem tribe, Burning Legion" },
+    },
+    summary = [=[
+        The Highmountain tauren are an offshoot of tauren found in the region of Highmountain on the Broken Isles. Divided into four tribes (Highmountain, Rivermane, Skyhorn and Bloodtotem), they are the direct descendants of the tauren led by Huln Highmountain who assisted the Kaldorei Resistance during the War of the Ancients. During the war, Huln received a blessing from Cenarius, so that his people would forever have the demigod's favor, granting them the Horns of Eche'ro: moose-like antlers.
+
+        During the third invasion of the Burning Legion, the drogbar, who had previously lived in peace with the Highmountain, rose up and stole the sacred Hammer of Khaz'goroth, shattering the unity of the four tribes. The tauren found aid from adventurers from outside Highmountain, who defeated the drogbar and recovered the Hammer. Not long afterward, the Highmountain tauren joined their kin from Kalimdor as members of the Horde.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Highmountain",
+            text = [=[
+                The namesake, dominant tribe of the Highmountain tauren, to which the others have traditionally sworn allegiance. Currently led by High Chieftain Mayla Highmountain. Based out of Thunder Totem, the capital of all of Highmountain
+            ]=],
+        },
+        {
+            name = "Bloodtotem",
+            text = [=[
+                The most cruel, violent and reclusive of the tribes. They represent the element of earth, and their totem animal is a fierce creature with an upturned snout and a wide grin. Led by Torok Bloodtotem. Over the course of the Highmountain storyline, the Bloodtotem reveal that they have allied themselves with the Burning Legion and rename themselves the "Feltotem". Initially based out of Torok's Bluff, but later relocate to Feltotem on the western coast
+            ]=],
+        },
+        {
+            name = "Ironhorn",
+            location = "The Ironhorn Enclave",
+            zones = { "Ironhorn Enclave" },
+        },
+        {
+            name = "Rivermane",
+            text = [=[
+                A peaceful and diplomatic tribe mainly focused on agriculture, fishing and shamanistic water magic. They represent the element of water, and their totem animal is a bear. Commonly looked down upon by the other tauren, but nonetheless provide the fish and crops that feed the entire mountain. Led by Jale Rivermane. Initially based out of Riverbend, but are forced to relocate to Thunder Totem after Riverbend is destroyed by the drogbar
+            ]=],
+        },
+        {
+            name = "Skyhorn",
+            text = [=[
+                A proud tribe of hunters and pathfinders that have formed a close bond with the giant eagles of Highmountain. They represent the element of air, and their totem animal is an eagle. Led by Lasan Skyhorn and based out of Skyhorn
+            ]=],
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance and culture",
+            text = [=[
+                The Highmountain tauren appear largely similar to their Kalimdor cousins, with the main difference being their prominent antler-like Horns of Eche'ro, rather than the more bovine-looking horns seen on yaungol, tauren and taunka. Both males and females have these antlers, though the ones seen on females are much smaller. The Highmountain tauren inscribe and decorate their antlers to show their particular tribe affiliation or even their rank within that tribe.
+
+                Much like the Kalimdor tauren, the Highmountain tauren worship the Earth Mother and her two eyes, An'she (the sun) and Mu'sha (the White Lady). It is, however, unclear if they acknowledge the Sky Father.
+
+                Not all Highmountain tauren are hunters, but those that are typically commemorate their first kill with a ceremonial drum, stretched with the hide of their quarry. Most trailhead drums are made with rabbithide or foxhide. Hunters typically carry them for the rest of their lives. Highmountain War-Drums are used in Thunder Totem.
+
+                It is customary for a widow, child, or grandchild to keep a pyrestone from the funeral pyre of an especially loved one. These stones are carried in a pocket and rubbed for courage, comfort, or in remembrance of a lost companionship. The Highmountain tauren warn their children to never follow a drogbar into a cave.
+
+                For centuries, the Highmountain tauren have fought the basilisks in the Highmountain mesas. The basilisks have adapted to the tauren as thoroughly as the tauren have adapted to the beasts.
+            ]=],
+        },
+        {
+            title = "Mounts and companions",
+            text = [=[
+                The Highmountain tauren frequently use the large and powerful moose of Highmountain as mounts or cook their meat as food. Highmountain elderhorns are the favored mount of Highmountain hunters, able to leap across the rushing rivers of Pinerock Basin even when saddled with a full-sized tauren. The tauren train the sure-footed Highmountain thunderhoof moose to safely traverse the paths and peaks of Highmountain. At one point, moosebone was the most common material for fishhooks: solid enough to carve a barb into, but pliable enough not to break off in the mouth of a large salmon. Many tauren fishermen carved elaborate designs into their "lucky hooks". The Highmountain tribes cherish the hide of a rare and elusive creature, the Majestic Elderhorn, for their most important ceremonies.
+
+                The enormous Great Eagles of Highmountain are revered by the Skyhorn tribe, who use them as mounts in much the same way as the Frostborn dwarves of the Storm Peaks.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "War of the Ancients",
+            -- Mentioned: Highmountain, Rivermane, Skyhorn, Bloodtotem, Huln, Burning Legion
+            -- zones = { "" },
+            text = [=[
+                The peaks and valleys of Highmountain have been home to four ancient tauren tribes for millennia: Rivermane, Skyhorn, Bloodtotem, and Highmountain. For generations, the tribes fought each other upon the mountain. Countless lives and even entire tribes were lost in the bloodshed, until one day, Huln of the Highmountain tribe found his people slaughtered by an unfamiliar foe. Though battling with grief, he managed to convince the warring tribes to unite under his own banner to face this new threat: the Burning Legion.
+
+                Joining with the Kaldorei Resistance alongside the furbolgs and earthen, Huln and his tauren played a crucial role in several battles during the War of the Ancients. For his bravery and his rescue of the moose Eche'ro, Huln and his people received a blessing from the Wild God Cenarius, so that they would always have the demigod's favor: the Horns of Eche'ro. After the war, Huln returned home. With the aid of a powerful artifact known as the Hammer of Khaz'goroth, he banished the black dragon Deathwing from the region and liberated the dragon's drogbar slaves. In Huln's honor, the four tribes renamed their homeland "Highmountain".
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Burning Legion, Dargrul, High Chieftain Ulan, Blizzard Entertainment, Mayla Highmountain, adventurer
+            -- zones = { "" },
+            text = [=[
+                For centuries, the Highmountain tauren tribes protected the Hammer of Khaz'goroth and lived in peace alongside the drogbar. However, soon after the Burning Legion's arrival on the isles, a drogbar leader by the name of Dargrul rose up and shattered their unity by stealing the hammer and killing High Chieftain Ulan, intending to use the artifact's immense power to take control of the region. In response, Mayla Highmountain, daughter of Ulan and his heir, enlisted the aid of adventurers in order to stop Dargrul and reunite the scattered tribes. Despite their efforts, the Bloodtotem tribe betrayed their brethren by joining the Burning Legion. In their place, the drogbar Navarrogg and his Stonedark clan joined the Highmountain's cause instead.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Baine Bloodhoof, Argus Campaign, Mayla Highmountain, Thunder Bluff, Kalimdor, Horde
+            -- zones = { "" },
+            text = [=[
+                After corresponding with Chieftain Baine Bloodhoof in the aftermath of the Argus Campaign, Mayla Highmountain accepted an invitation to attend a feast in Thunder Bluff. This was the first time that the Highmountain tauren had visited Kalimdor. Yet when Baine and the Horde champion greeted their Highmountain tauren guests, Spiritwalker Ebonhorn was tormented by the Old Gods' forces of Uul'gyneth attempting to corrupt him, and he and Mayla were forced to retreat back to Thunder Totem while Baine and the Horde champion defended Thunder Bluff from Uul'gyneth's invasion force. Apparently, the wards Ebonhorn had been maintaining in Highmountain weakened just enough to let the Darkness seep through.
+
+                Later on, Baine and the Horde champion traveled to Thunder Totem to offer their aid to mend Ebonhorn, who has been fighting unconsciously to keep a darkness from consuming him. Mayla sent the Horde champion to Spiritwalker Graysky, who has the Horde champion undergo Spiritwalker rituals to walk in the memories of Igrul the Scalebane, Oenia Skyhorn, and Huln Highmountain in order to restore the wards that kept the dark corrupting forces at bay. After restoring the wards, Ebonhorn regained consciousness and revealed Uul'gyneth sought to return and conquer Highmountain. Baine, Mayla, the Horde champion, and Ebonhorn left to join Lasan Skyhorn, Aviash, and Jale Rivermane at Highmountain Summit to thwart the Necrodark's ritual to incarnate Uul'gyneth and restore the final ward. They failed however, and Uul'gyneth was summoned into the physical realm, leaving the Horde champion little choice but to vanquish Uul'gyneth the Darkness. After the battle, Mayla expressed her gratitude for rescuing her people from the Old Gods. Impressed by the strength and courage of the Horde, Mayla and Baine traveled to Orgrimmar to pledge the Highmountain tauren to the Horde.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, High Chieftain, Mayla Highmountain, Warchief, Sylvanas Windrunner, A Display of Power
+            -- zones = { "" },
+            text = [=[
+                The Highmountain tauren aided their Horde allies during the Fourth War. However as the war unfolded, High Chieftain Mayla Highmountain grew increasingly distressed by the actions taken by Warchief Sylvanas Windrunner and questioned if her people should have ever left Highmountain.
+
+                As the Horde divided itself between Varok Saurfang and Sylvanas Windrunner, Mayla and the Highmountain sided with Saurfang. The Highmountain joined the tauren and pandaren in defending Thunder Bluff in case of a counterattack by Sylvanas and her forces. In time, they received word that Saurfang had challenged Sylvanas to mak'gora, which ended with his death and Sylvanas abandoning the Horde.
+
+                At some point after its creation, Mayla joined the Horde Council. While remaining within Highmountain, Mayla sent a dignitary or ambassador to represent the interests of her people to Orgrimmar.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: Lich King, Bolvar Fordragon, Four Horsemen, Horde, Alliance, Azeroth
+            -- zones = { "" },
+            text = [=[
+                Under the Lich King Bolvar Fordragon's command, the Four Horsemen acquired fallen champions of both the Horde and Alliance through the battlefields and graveyards of Azeroth, including the Highmountain tauren. Thus the Knights of the Ebon Blade welcomed a new generation of death knights in preparation for times ahead. They were later sent by Highlord Darion Mograine to Orgrimmar, in order to join the Horde once more and help protect the world.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Thrall, Khaz Algar, Xal'atath, The Fleet Arrives, Tauren Plainswalker, Arathi
+            -- zones = { "" },
+            text = [=[
+                The Highmountain tauren were amongst the Horde forces that Thrall brought to Khaz Algar for the fight against Xal'atath. Tauren Plainswalkers were amongst the forces that arrived to aid the Arathi when the nerubians of Azj-Kahet launched an all-out assault on Hallowfall.
+            ]=],
+        },
+    },
+})
+-- === END: highmountain_tauren ===
+
+-- === ENTRY: helhound ===
+-- generated: a7d74f8101ab
+NS.RegisterSpecies("helhound", {
+    kind = "species",
+    title = "Helhound",
+    subtitle = "Species",
+    source = "Helhound",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "helhound" },
+    facts = {},
+    summary = [=[
+        Helhounds are gigantic, three-headed dog-like creatures found in the Shadowlands realms of Maldraxxus and Revendreth, as well as Helya's domain of Helheim. Maldraxxus' House of the Chosen use helhounds as war companions.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Helhounds are tameable by hunters as part of the Hound pet family.]=],
+        },
+    },
+})
+-- === END: helhound ===

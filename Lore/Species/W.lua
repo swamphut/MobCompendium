@@ -1226,13 +1226,13 @@ NS.RegisterSpecies("water_revenant", {
 -- === END: water_revenant ===
 
 -- === ENTRY: wildkin ===
--- generated: 9b606b099aa8
+-- generated: 001494b641e7
 NS.RegisterSpecies("wildkin", {
     kind = "species",
     title = "Wildkin",
     subtitle = "Species",
     source = "Wildkin",
-    aliases = { "owlkin", "owlbeast" },
+    aliases = { "owlkin", "owlbeast", "moonkin" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "wildkin" },
     creatureTypes = { "Beast" },
@@ -1878,3 +1878,58 @@ NS.RegisterSpecies("wolvar", {
     },
 })
 -- === END: wolvar ===
+
+-- === ENTRY: withered ===
+-- generated: 181a9e93efd2
+NS.RegisterSpecies("withered", {
+    kind = "species",
+    title = "Withered",
+    subtitle = "Species",
+    source = "Withered",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "withered" },
+    facts = {
+        { "Leader", "Thalyssra" },
+        { "Faction", "Independent, The Nightfallen" },
+    },
+    summary = [=[
+        The withered (or Withered) are nightfallen who could not find sources of arcane to feed their starvation and fell into a mindless, feral withered state. Withered are considered beyond redemption and there is no cure yet to their state. They are not only consumed by a burning thirst for the Nightwell but are tormented by their former memories, truly a fate worse than death. One of the final symptoms just before turning is that the nightfallen will lose their eyesight. It is surprising that the withered don't try to eat their own clothing when it contains innate power.
+
+        Some withered in Azsuna capture blue dragonflight's whelplings, knock them unconscious, and drink their mana.
+
+        Though they are physically similar to the wretched blood elves, they are fundamentally different. The transformation into wretched is due to over-indulgence and reckless abuse of arcane magic, whereas withered are a result of withdrawal from the energies of the Nightwell.
+
+        During the Nightfallen rebellion, withered that joined Thalyssra were trained and made fel-resistant. Upon the rebellion's triumph, policy towards the withered remaining in the thickets of Suramar was to help them towards recovery or grant them a gentle death.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: withered ===
+
+-- === ENTRY: wolfhawk ===
+-- generated: 6625049d180f
+NS.RegisterSpecies("wolfhawk", {
+    kind = "species",
+    title = "Wolfhawk",
+    subtitle = "Species",
+    source = "Wolfhawk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wolfhawk" },
+    facts = {},
+    summary = [=[
+        Wolfhawks are large, carnivorous flying mammals which, as the name implies, resembles a wolf-hawk hybrid. They come in three known colors: brown-green, grey-red, and cinnamon-blue. The spirit of a great wolfhawk named Haukenulfnir, who stalked the wilds when the world was new, dwells in the Fields of the Eternal Hunt in the Halls of Valor.
+
+        Three named wolfhawks (Kveldulfnir, Mavarnir, and Varoudnir) live in caves in the southern cost of the Eye of Azshara.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Wolfhawks are tamable by hunters as part of the Feathermane family. In order to tame Feathermanes, hunters must purchase the Tome of the Hybrid Beast from Pan the Kind Hand at Trueshot Lodge at a cost of .
+            ]=],
+        },
+    },
+})
+-- === END: wolfhawk ===

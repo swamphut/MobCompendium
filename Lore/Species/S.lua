@@ -1131,13 +1131,13 @@ NS.RegisterSpecies("skeletal_warrior", {
 -- === END: skeletal_warrior ===
 
 -- === ENTRY: skeleton ===
--- generated: 8e9ee0702630
+-- generated: 34cd6f505587
 NS.RegisterSpecies("skeleton", {
     kind = "species",
     title = "Skeleton",
     subtitle = "Species",
     source = "Skeleton",
-    aliases = { "skeletons", "skeletal_giant" },
+    aliases = { "skeletons", "skeletal_giant", "skeletal_vrykul" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "skeleton" },
     facts = {
@@ -4926,3 +4926,312 @@ NS.RegisterSpecies("saberon", {
     },
 })
 -- === END: saberon ===
+
+-- === ENTRY: sandpiper ===
+-- generated: 69affc4a4cac
+NS.RegisterSpecies("sandpiper", {
+    kind = "species",
+    title = "Sandpiper",
+    subtitle = "Species",
+    source = "Sandpiper",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sandpiper" },
+    facts = {},
+    summary = [=[
+        Sandpipers are small birds found on the beaches of the Broken Shore. The Enchanted Stone Whistle summons a statue of one.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Items",
+            text = [=[- Candied Sandpiper Eggs]=],
+        },
+    },
+})
+-- === END: sandpiper ===
+
+-- === ENTRY: storm_dragon ===
+-- generated: 1b62df70ac9f
+NS.RegisterSpecies("storm_dragon", {
+    kind = "species",
+    title = "Storm dragon",
+    subtitle = "Species",
+    source = "Storm dragon",
+    aliases = { "storm_drake" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "storm dragon" },
+    facts = {},
+    summary = [=[
+        The storm dragons or storm drakes are dragons possessing the power of the storms. They made their lairs in the mountain peaks of both Stormheim and Suramar on the Broken Isles, and also inhabit the island of Jorundall. After they traveled to the Dragon Isles, the Thorignir storm dragons came to be represented by Vyranoth, the new Dragon Aspect of Storms.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Adult Squallhunter",
+        },
+        {
+            name = "Alpha Squallhunter",
+        },
+        {
+            name = "Juvenile Squallhunter",
+        },
+        {
+            name = "Rampaging Squallhunter",
+        },
+        {
+            name = "Squallhunter Drawing",
+        },
+        {
+            name = "Squallhunter Whelpling",
+        },
+        {
+            name = "Tormented Skysunder",
+        },
+        {
+            name = "Adolescent Stormwing",
+        },
+        {
+            name = "Juvenile Stormwing",
+        },
+        {
+            name = "Ravenous Stormwing Whelp",
+        },
+        {
+            name = "Stormwing Drake",
+        },
+        {
+            name = "Stormwing Hatchling",
+        },
+        {
+            name = "Stormwing Whelp",
+        },
+        {
+            name = "Tamed Stormwing Drake",
+        },
+        {
+            name = "Storm Drake",
+        },
+        {
+            name = "Adolescent Storm Drake",
+        },
+        {
+            name = "Storm Drake Hunter",
+        },
+        {
+            name = "Young Storm Drake",
+        },
+        {
+            name = "Storm Drake Whelp",
+        },
+        {
+            name = "Fel Stormdrake",
+        },
+        {
+            name = "Juvenile Thorignir",
+        },
+        {
+            name = "Thunderscale Adolescent",
+        },
+        {
+            name = "Thunderscale Drake",
+        },
+        {
+            name = "Thunderscale Whelpling",
+        },
+        {
+            name = "Eonar Drake",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Life cycle, appearance, nomenclature",
+            text = [=[
+                Storm dragons, as with all other dragons, go through various life stages before they are fully grown. These stages are divided into whelps, drakes and dragons. Whelps are the children of their kind, while drakes are adolescents and young adults. The oldest of their kind become dragons, though they appear to still grow in some capacity, as far older dragons are usually larger than their younger kindred. Traditional dragons look largely the same, akin to an immense lizard with four legs and wings sprouting along their spine. In their youthful stages, whelps seem to exclusively travel by way of flight, with older dragons flying or walking depending on their whims.
+
+                Unlike the dragonflight dragons, storm dragons do not have a defined scale color, being found in red, white, purple, and green scale colorations (though the green is almost exclusively fel-tainted). They are instead marked by their distinct appearance, strong presenting jaws, and an outline of storm magic that highlights along their neck and chin. Many storm dragons are also adorned with vrykul designs painted (or potentially tattooed) along their scales, especially those in service to Odyn.
+
+                Unlike other dragons, there do not appear to be any form of lesser dragonkin inspired by their kind. Many of their names are often vrykul in nature.
+            ]=],
+        },
+        {
+            title = "Description",
+            text = [=[
+                Storm dragons were upraised by Odyn himself, an action deemed notably hypocritical by other dragons, given his dismissal of their role in the world. Unlike other dragonflights, they were created explicitly to serve Odyn's whims, though they were ultimately liberated by Vyranoth, while others rebelled against the All-Father themselves.
+
+                The storm dragons are associated with thunder and lightning. They are as intelligent as the other, more well-known dragons encountered so far. Most, if not all, storm dragons appear to be capable of speech. They normally live in colonies. Their whelplings hunger for the flesh of animals, but the young ones cannot stomach it raw. Cooking the meat with lightning allows the whelps to consume it.
+
+                There are several identified broods of storm dragons within Stormheim:
+                - The Thorignir under Thrymjaris, allied with Odyn and protecting Stormheim.
+                - The brood of Nithogg that continues to terrorize the area around Nastrondir after the awakening of the Dragon Isles.
+                - The Skysunders which were once storm drakes of great honor, charged with the protection of Shield's Rest. Now they have fallen into the madness of Helya's dark magics.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Thorim's Peak, Tyr, proto-dragon, Dragon Aspect, Galakrond, titan-forged
+            -- zones = { "" },
+            text = [=[
+                When the titan keeper Tyr proposed uplifting proto-dragons into Dragon Aspects as protectors of the world for their great bravery against Galakrond, Prime Designate Odyn challenged this idea. Though he acknowledged the proto-dragons' heroism, he did not agree that Azeroth's fate should be placed on their shoulders. He was of the belief that only the titan-forged could be trusted to protect the world. The other keepers disagreed, and the Aspects were empowered despite Odyn's objections.
+
+                For the good of Azeroth, and believing that the Aspects would fail in their charge to safeguard the world, Odyn decided to create an elite army to protect the world should the need arise. He always admired the mighty vrykul for their courage and their strength and secured one of Ulduar's wings as the base for this new army, the Valarjar. Raising it into the sky with the help of Helya, he named this place the Halls of Valor.
+
+                At some point, it seems that Odyn saw fit to uplift some dragons to serve in his army. These storm dragons, "born of the gods", are known as the Thorignir. Imbued with the power of the storms and led by Thrymjaris, they swore fealty to the titan keeper. They are of great importance, as protectors of Stormheim, presiding over the Trial of Will to determine the worth of those who seek the Aegis of Aggramar, and helping to prevent the unworthy from entering the Halls of Valor.
+
+                Shortly after their creation, however, one of the storm dragons named Nithogg left the Thorignir, believing that one day he would be more powerful than even the keepers, and refused to be their subject. Instead, he took up roost in the mountain Nastrondir, where he raised his brood and terrorized the nearby lands whenever the mood struck him.
+
+                At some point under their mutual service to Odyn, the Drekirjar entered into a new era when Hakkap One-leg first learned to tame the nearby Thorignir. The relationship between the two races was mutually consenting, and they would form a pact with each other that lasted many years. The result was the formation of the Drekirjar Galeborn, the fiercest airborne combatants on the Broken Isles. Hakkap himself would fall in battle during a major thunderstorm over the skies of Stormheim. Buried within the Tomb of the Old Kings, his legacy would live on in all Drekirjar dragon-riders.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Hrydshal, Stormheim, third invasion of the Burning Legion, vrykul, Burning Legion, Azeroth
+            -- zones = { "" },
+            text = [=[
+                During its third invasion of the Burning Legion in 32 ADP, the vrykul of Stormheim were deeply affected by the arrival of the Burning Legion on Azeroth. Led by their new leader, God-King Skovald, the vrykul allied with the demons, the Drekirjar being no exception. Many of the Tideskorn accepted the fel gift and became Felskorn.
+
+                The new allegiance of the Drekirjar did not bode well for their relationship with the storm dragons. The vrykul broke their ancient pact with the Thorignir and chose instead to begin enslaving the dragons. They would launch an all-out assault on Thorim's Peak and the Stormwing Rookery along with their demon allies, with the goal of corrupting the storm drake young for the Burning Legion and seizing the dragons' power. The Thorignir put up a fierce defense of their home, delaying but not stopping the total conquest of the mountain.
+
+                On the verge of defeat, the Thorignir would ultimately find allies in the form of outsiders in the Alliance and Horde who sought the Aegis of Aggramar. These champions infiltrated the Drekirjar base in Hrydshal and caused great damage to the town's defenses. They also proceeded to the summit of Thorim's Peak, where they aided the Thorignir in fighting Skovald and the Drekirjar.
+
+                As the battle continued, the storm dragons and their allies were able to free the Thorignir broodmother Thrymjaris before she fell to corruption. Following this, numerous other drakes who were captured by the Drekirjar were also freed just in time. The Thorignir then prepared themselves at the mountain's peak for a devastating assault on the Drekirjar's city.
+
+                Vethir and his allies spearheaded the attack; together, they descended on Hrydshal and bathed the town in lightning, which saw hundreds of Drekirjar fall. Despite the significant setback, the vrykul would continue to try and enslave more dragons, and the Thoriginir would respond by launching more attacks on Hrydshal.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Odyn, Skyhold, Vyranoth, Dragon Isles, ADP, Stormshroud Peak
+            -- zones = { "" },
+            text = [=[
+                In Year 40 ADP, upon the awakening of the Dragon Isles, some storm dragons heard its call and set off for the isles, settling in Stormshroud Peak in Thaldraszus. The Brood of Nithogg was also described as still active, led by Nithogg himself.
+
+                To aid in the defense of Amirdrassil, the Primal Incarnate Vyranoth, alongside Wrathion and an adventurer, set out for Stormheim to recruit the Thorignir. Meeting with Thrymjaris, she informed the trio that they had heard the call of the isles, but could not answer, being honor-bound by their oath to Odyn. She described the storm dragons who broke ties and left for the isles as "less honorable", while she and the Thorignir chose to honor their pledge and follow the All-Father's judgment.
+
+                Vyranoth, a fierce dragon advocate, saw Odyn as an interloper and was enraged by the dragons' subservience to him. The trio headed to the Halls of Valor, where they fought the Valarjar, but as they battled, Vyranoth convinced many storm dragons to stand aside on the way to Odyn, and Eyir herself as well. Confronting Odyn, she lambasted and then froze the keeper in place, giving her time to convince the Thorignir to look past their 'oath' to Odyn and join the Valdrakken Accord on the Dragon Isles. They ultimately united with the nether dragons and a number of proto-dragons under the leadership of Vyranoth after she became the Aspect of Storms.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: ADP, Hrydshal, Drekirjar, Vyranoth, Dragon Isles, Exploring Azeroth: Islands and Isles
+            -- zones = { "" },
+            text = [=[
+                In Year 42 ADP, the storm dragons in the vrykul city of Hrydshal were still being ridden by the Drekirjar, though in a much more respectful manner. Rather than kidnapping and tormenting the drakes to submission, the vrykul have become friendlier towards the dragons. The vrykul stated this change came about after Vyranoth delivered an "ice-rimmed arse-kicking" to Odyn, causing many to leave with her. As such, the vrykul have taken a more even-handed approach to avoid the remaining dragons choosing to follow their kindred off to the Dragon Isles.
+            ]=],
+        },
+    },
+})
+-- === END: storm_dragon ===
+
+-- === ENTRY: storm_crow ===
+-- generated: e18b85fe8093
+NS.RegisterSpecies("storm_crow", {
+    kind = "species",
+    title = "Storm crow",
+    subtitle = "Species",
+    source = "Storm crow",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "storm crow" },
+    facts = {},
+    summary = [=[
+        Storm crows (or stormcrows) are a species of crows found on Azeroth. They are the favored flight form for the Druids of the Talon. Furthermore, these druids sometimes summon storm crows during combat.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                The classic storm crow model is used by some hawks, crows, and ravens that are part of the Bird of prey Pet family.
+            ]=],
+        },
+    },
+})
+-- === END: storm_crow ===
+
+-- === ENTRY: sea_lion ===
+-- generated: 152d83ac963b
+NS.RegisterSpecies("sea_lion", {
+    kind = "species",
+    title = "Sea lion",
+    subtitle = "Species",
+    source = "Sea lion",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sea lion" },
+    facts = {},
+    summary = [=[
+        A sea lion is a saber-toothed aquatic mammal. Druids who have gained the Travel Form spell and use it in water can transform into this shape. The Druids of the Fin are a group of druids who specialize in sea lion form. Coastal Defenders are druids that transformed into this form during the War of the Thorns.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Water Wolf",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: sea_lion ===
+
+-- === ENTRY: swarm ===
+-- generated: 005cad7d6f9f
+NS.RegisterSpecies("swarm", {
+    kind = "species",
+    title = "Swarm",
+    subtitle = "Species",
+    source = "Swarm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "swarm" },
+    facts = {},
+    summary = [=[
+        Swarms are dense masses of fine, diminutive, or tiny creatures (usually vermin) that would not be particularly dangerous in small groups, but can be terrible foes when gathered in sufficient numbers. Many different creatures can mass as swarms; bat swarms, rat swarms, centipede swarms, locust swarms, spiderling swarms, and spider swarms for example. A swarm of tiny creatures consists of about three hundred non-flying creatures or one thousand flying creatures. A swarm of diminutive creatures consists of roughly fifteen hundred non-flying creatures or five thousand flying creatures. A swarm of fine creatures consists of perhaps ten thousand creatures flying or not. Swarms of non-flying creatures include many more creatures than could normally fit in a ten foot square area, because creatures in a swarm are packed tightly together and generally crawl over each other and their prey when moving or attacking.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In Warcraft III",
+            text = [=[The Dreadlord spell Carrion Swarm created a swarm of bats.]=],
+        },
+        {
+            title = "In World of Warcraft",
+            text = [=[
+                The spell Carrion Swarm deals Shadow damage.
+
+                Carrion Swarm is a common NPC ability.
+
+                The mantid group into swarms named after the Kypari trees.
+            ]=],
+        },
+    },
+})
+-- === END: swarm ===
+
+-- === ENTRY: spirit_of_vengeance ===
+-- generated: 5a2e9be8644c
+NS.RegisterSpecies("spirit_of_vengeance", {
+    kind = "species",
+    title = "Spirit of Vengeance",
+    subtitle = "Species",
+    source = "Spirit of Vengeance",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "spirit of vengeance" },
+    facts = {},
+    summary = [=[
+        Spirits of Vengeance are created by the Avatar of Vengeance when it casts "Spirit of Vengeance".
+
+        In Warcraft III, they are invulnerable and disappear after 50 seconds or when the Avatar of Vengeance is destroyed.
+
+        During the Burning Legion's third invasion, spirits of vengeance appeared on the bridge leading to the traitor Cordana Felsong in the Vault of the Wardens.
+
+        During the Fourth War, the spirits of Vengeance summoned during the Battle for Darkshore took the appearance of the burned Darnassus civilians instead of looking like dark wardens.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: spirit_of_vengeance ===

@@ -3515,3 +3515,75 @@ NS.RegisterSpecies("tidestallion", {
     },
 })
 -- === END: tidestallion ===
+
+-- === ENTRY: titan_orb ===
+-- generated: 9794a393ef95
+NS.RegisterSpecies("titan_orb", {
+    kind = "species",
+    title = "Titan orb",
+    subtitle = "Species",
+    source = "Titan orb",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "titan orb" },
+    facts = {},
+    summary = [=[
+        Titan orbs are spheres of titan origin that are often found in titan-forged facilities. They have many uses, being able to serve among other things as sentries, defensive countermeasures, monitoring devices, databanks, etc.
+
+        There are several titan-touched gathering nodes on the Dragon Isles with an orb flying over them.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Databank",
+            text = [=[Storm Peaks]=],
+        },
+        {
+            name = "Databank",
+            text = [=[Mechagon Island]=],
+        },
+        {
+            name = "Defensive Countermeasure",
+        },
+        {
+            name = "Displacement Device",
+        },
+        {
+            name = "Eye of the Watchers",
+        },
+        {
+            name = "Lore Keeper Projection Unit",
+        },
+        {
+            name = "Mobile Databank",
+        },
+        {
+            name = "Titan Sentry",
+            text = [=[Sholazar Basin]=],
+        },
+        {
+            name = "Ulduar Monitor",
+        },
+        {
+            name = "Defense Node",
+            text = [=[Hall of Communion]=],
+        },
+        {
+            name = "Titan Defense Orb",
+            text = [=[Stormheim]=],
+        },
+        {
+            name = "Un'Goro Examinant",
+        },
+        {
+            name = "Titan Defender",
+        },
+        {
+            name = "Reorigination Module",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: titan_orb ===
