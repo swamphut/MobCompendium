@@ -5,6 +5,9 @@
 ## Version: 3.1
 ## SavedVariables: MobCompendiumDB
 ## IconTexture: Interface\AddOns\MobCompendium\icon.tga
+## AddonCompartmentFunc: MobCompendium_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: MobCompendium_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: MobCompendium_OnAddonCompartmentLeave
 
 Constants.lua
 Settings.lua

@@ -75,26 +75,55 @@ button:SetScript("OnDragStop", function(self)
     self:SetScript("OnUpdate", nil)
 end)
 
-button:SetScript("OnClick", function(_, buttonPressed)
-    if buttonPressed == "LeftButton" then
-        NS.ToggleUI()
-    elseif buttonPressed == "RightButton" then
+local function HandleMinimapOrCompartmentClick(buttonPressed)
+    if buttonPressed == "RightButton" then
         if Settings and Settings.OpenToCategory and NS.SettingsCategory then
             Settings.OpenToCategory(NS.SettingsCategory:GetID())
         end
+    else
+        if NS.ToggleUI then
+            NS.ToggleUI()
+        end
     end
-end)
+end
 
-button:SetScript("OnEnter", function(self)
-    GameTooltip:SetOwner(self, "ANCHOR_LEFT")
+local function ShowMinimapOrCompartmentTooltip(anchor)
+    if not GameTooltip or not anchor then
+        return
+    end
+    GameTooltip:SetOwner(anchor, "ANCHOR_LEFT")
     GameTooltip:AddLine("Mob Compendium")
     GameTooltip:AddLine("Left Click: Toggle Window", 1, 1, 1)
     GameTooltip:AddLine("Right Click: Open Settings", 1, 1, 1)
     GameTooltip:Show()
+end
+
+button:SetScript("OnClick", function(_, buttonPressed)
+    HandleMinimapOrCompartmentClick(buttonPressed)
+end)
+
+button:SetScript("OnEnter", function(self)
+    ShowMinimapOrCompartmentTooltip(self)
 end)
 button:SetScript("OnLeave", function()
     GameTooltip:Hide()
 end)
+
+-- Global callbacks referenced by MobCompendium.toc so the addon appears in Retail's
+-- minimap Addon Compartment dropdown (with the same Left/Right click & tooltip behavior).
+function MobCompendium_OnAddonCompartmentClick(_, buttonName)
+    HandleMinimapOrCompartmentClick(buttonName)
+end
+
+function MobCompendium_OnAddonCompartmentEnter(_, menuButtonFrame)
+    ShowMinimapOrCompartmentTooltip(menuButtonFrame)
+end
+
+function MobCompendium_OnAddonCompartmentLeave()
+    if GameTooltip then
+        GameTooltip:Hide()
+    end
+end
 
 -- Wait for PLAYER_LOGIN because SavedVariables (and NS.InitSettings in Core.lua's ADDON_LOADED)
 -- are not populated yet when UI files first execute at load time.

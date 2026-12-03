@@ -172,7 +172,7 @@ NS.RegisterSlashCommand({
     id = "MobCompendiumTarget",
     command = "/mobctarget",
     usage = "/mobctarget",
-    description = "Open the Compendium directly to your currently targeted creature's Field Lore (also /mobc target; bindable in Keybindings -> AddOns).",
+    description = "Open the Compendium directly to your currently targeted creature's Field Lore (also /mobc target; bindable in Keybindings -> Mob Compendium).",
     category = "General",
     order = 12,
     handler = function()
