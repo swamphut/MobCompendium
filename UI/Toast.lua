@@ -90,7 +90,10 @@ local isHovered = false
 -- Settings Helpers
 -- =========================================================================
 
-local function AreToastsEnabled()
+local function AreToastsEnabled(kind)
+    if NS.IsToastKindEnabled then
+        return NS.IsToastKindEnabled(kind)
+    end
     if MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.showToasts == false then
         return false
     end
@@ -368,7 +371,7 @@ function Toast.Enqueue(payload)
     if type(payload) ~= "table" then
         return
     end
-    if not payload.force and not AreToastsEnabled() then
+    if not payload.force and not AreToastsEnabled(payload.kind) then
         return
     end
     if payload.dedupeKey and queuedKeys[payload.dedupeKey] then

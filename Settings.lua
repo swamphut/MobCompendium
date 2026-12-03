@@ -7,6 +7,16 @@ local defaultSettings = {
     printNew = true,
     printUpdate = true,
     showToasts = true,
+    toastCategories = {
+        creature = true,
+        ability = true,
+        section = true,
+        subgroup = true,
+        history = true,
+        fieldInsight = true,
+        accolade = true,
+        legendaryAccolade = true,
+    },
     toastSound = true,
     soundChannel = NS.DEFAULT_SOUND_CHANNEL or "SFX",
     clearDiscoveriesOnClose = false,
@@ -29,8 +39,28 @@ local defaultSettings = {
 }
 
 local settingCheckboxes = {}
+local toastCategoryCheckboxes = {}
 local minimapCheckbox = nil
 local soundChannelDropdown = nil
+
+local function UpdateToastCategoryEnabledState()
+    local masterEnabled = not (MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.showToasts == false)
+    for _, cb in pairs(toastCategoryCheckboxes) do
+        if cb then
+            if cb.SetEnabled then
+                cb:SetEnabled(masterEnabled)
+            end
+            local label = cb.text or cb.Text
+            if label and label.SetTextColor then
+                if masterEnabled then
+                    label:SetTextColor(1, 1, 1)
+                else
+                    label:SetTextColor(0.5, 0.5, 0.5)
+                end
+            end
+        end
+    end
+end
 
 local function SyncSettingsWidgets()
     if not MobCompendiumDB or not MobCompendiumDB.settings then
@@ -41,6 +71,13 @@ local function SyncSettingsWidgets()
             cb:SetChecked(MobCompendiumDB.settings[key] == true)
         end
     end
+    local toastCats = MobCompendiumDB.settings.toastCategories
+    for key, cb in pairs(toastCategoryCheckboxes) do
+        if cb and cb.SetChecked then
+            cb:SetChecked(not (type(toastCats) == "table" and toastCats[key] == false))
+        end
+    end
+    UpdateToastCategoryEnabledState()
     if minimapCheckbox and minimapCheckbox.SetChecked then
         local hide = MobCompendiumDB.settings.minimap and MobCompendiumDB.settings.minimap.hide == true
         minimapCheckbox:SetChecked(not hide)
@@ -62,6 +99,16 @@ function NS.InitSettings()
         end
 
         -- Backfill nested sub-tables separately because the top-level merge skips existing sub-tables.
+        if not MobCompendiumDB.settings.toastCategories then
+            MobCompendiumDB.settings.toastCategories = CopyTable(defaultSettings.toastCategories)
+        else
+            for k, v in pairs(defaultSettings.toastCategories) do
+                if MobCompendiumDB.settings.toastCategories[k] == nil then
+                    MobCompendiumDB.settings.toastCategories[k] = v
+                end
+            end
+        end
+
         if not MobCompendiumDB.settings.minimap then
             MobCompendiumDB.settings.minimap = CopyTable(defaultSettings.minimap)
         else
@@ -126,37 +173,88 @@ function NS.InitSettings()
         return cb
     end
 
-    local cbLock = CreateSettingCheckbox(panel, "Lock Main Window", desc, -20, MobCompendiumDB.settings.lockWindow, function(checked)
+    local cbLock = CreateSettingCheckbox(panel, "Lock Main Window", desc, -16, MobCompendiumDB.settings.lockWindow, function(checked)
         MobCompendiumDB.settings.lockWindow = checked
     end)
     settingCheckboxes.lockWindow = cbLock
 
-    local cbPrintNew = CreateSettingCheckbox(panel, "Chat Message: New Discovery", cbLock, -10, MobCompendiumDB.settings.printNew, function(checked)
+    local cbPrintNew = CreateSettingCheckbox(panel, "Chat Message: New Discovery", cbLock, -8, MobCompendiumDB.settings.printNew, function(checked)
         MobCompendiumDB.settings.printNew = checked
     end)
     settingCheckboxes.printNew = cbPrintNew
 
-    local cbPrintUpdate = CreateSettingCheckbox(panel, "Chat Message: Kill Update", cbPrintNew, -10, MobCompendiumDB.settings.printUpdate, function(checked)
+    local cbPrintUpdate = CreateSettingCheckbox(panel, "Chat Message: Kill Update", cbPrintNew, -8, MobCompendiumDB.settings.printUpdate, function(checked)
         MobCompendiumDB.settings.printUpdate = checked
     end)
     settingCheckboxes.printUpdate = cbPrintUpdate
 
-    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Toasts", cbPrintUpdate, -10, MobCompendiumDB.settings.showToasts, function(checked)
+    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Toasts", cbPrintUpdate, -8, MobCompendiumDB.settings.showToasts, function(checked)
         MobCompendiumDB.settings.showToasts = checked
+        UpdateToastCategoryEnabledState()
         if not checked and NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
             NS.UI.Toast.Clear()
         end
     end)
     settingCheckboxes.showToasts = cbShowToasts
 
-    local cbToastSound = CreateSettingCheckbox(panel, "Play Toast Sound", cbShowToasts, -10, MobCompendiumDB.settings.toastSound, function(checked)
+    -- Compact 2-column sub-grid letting players toggle each toast category independently.
+    local categories = NS.TOAST_CATEGORIES or {}
+    local colWidth = 195
+    local rowHeight = 24
+    local numRows = math.max(1, math.ceil(#categories / 2))
+
+    local toastCategoriesGroup = CreateFrame("Frame", nil, panel)
+    toastCategoriesGroup:SetSize(colWidth * 2, numRows * rowHeight)
+    toastCategoriesGroup:SetPoint("TOPLEFT", cbShowToasts, "BOTTOMLEFT", 24, -4)
+
+    for idx, cat in ipairs(categories) do
+        local row = math.floor((idx - 1) / 2)
+        local col = (idx - 1) % 2
+
+        local cb = CreateFrame("CheckButton", nil, toastCategoriesGroup, "UICheckButtonTemplate")
+        cb:SetSize(22, 22)
+        cb:SetPoint("TOPLEFT", toastCategoriesGroup, "TOPLEFT", col * colWidth, -(row * rowHeight))
+
+        local text = cb.text or cb.Text
+        if not text then
+            text = cb:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
+            text:SetPoint("LEFT", cb, "RIGHT", 4, 0)
+            cb.Text = text
+        end
+        text:SetText(cat.label)
+        text:SetFontObject("GameFontHighlightSmall")
+
+        local initial = not (MobCompendiumDB.settings.toastCategories and MobCompendiumDB.settings.toastCategories[cat.key] == false)
+        cb:SetChecked(initial)
+        cb:SetScript("OnClick", function(self)
+            MobCompendiumDB.settings.toastCategories = MobCompendiumDB.settings.toastCategories or CopyTable(defaultSettings.toastCategories)
+            MobCompendiumDB.settings.toastCategories[cat.key] = self:GetChecked()
+        end)
+        if cat.tooltip then
+            cb:SetScript("OnEnter", function(self)
+                GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                GameTooltip:SetText(cat.label, 1, 0.82, 0)
+                GameTooltip:AddLine(cat.tooltip, 0.85, 0.85, 0.85, true)
+                GameTooltip:Show()
+            end)
+            cb:SetScript("OnLeave", function()
+                GameTooltip:Hide()
+            end)
+        end
+        toastCategoryCheckboxes[cat.key] = cb
+    end
+    UpdateToastCategoryEnabledState()
+
+    local cbToastSound = CreateSettingCheckbox(panel, "Play Toast Sound", toastCategoriesGroup, -8, MobCompendiumDB.settings.toastSound, function(checked)
         MobCompendiumDB.settings.toastSound = checked
     end)
+    cbToastSound:ClearAllPoints()
+    cbToastSound:SetPoint("TOPLEFT", toastCategoriesGroup, "BOTTOMLEFT", -24, -8)
     settingCheckboxes.toastSound = cbToastSound
 
     local soundChannelRow = CreateFrame("Frame", nil, panel)
     soundChannelRow:SetSize(400, 26)
-    soundChannelRow:SetPoint("TOPLEFT", cbToastSound, "BOTTOMLEFT", 0, -10)
+    soundChannelRow:SetPoint("TOPLEFT", cbToastSound, "BOTTOMLEFT", 0, -8)
 
     local soundChannelLabel = soundChannelRow:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
     soundChannelLabel:SetPoint("LEFT", soundChannelRow, "LEFT", 4, 0)
@@ -223,7 +321,7 @@ function NS.InitSettings()
         panel,
         "Clear New Discovery Markers on Close",
         soundChannelRow,
-        -10,
+        -8,
         MobCompendiumDB.settings.clearDiscoveriesOnClose,
         function(checked)
             MobCompendiumDB.settings.clearDiscoveriesOnClose = checked
@@ -248,12 +346,12 @@ function NS.InitSettings()
     end)
     settingCheckboxes.clearDiscoveriesOnClose = cbClearOnClose
 
-    local cbTooltipStatus = CreateSettingCheckbox(panel, "Show Compendium Status in Unit Tooltips", cbClearOnClose, -10, MobCompendiumDB.settings.showTooltipStatus, function(checked)
+    local cbTooltipStatus = CreateSettingCheckbox(panel, "Show Compendium Status in Unit Tooltips", cbClearOnClose, -8, MobCompendiumDB.settings.showTooltipStatus, function(checked)
         MobCompendiumDB.settings.showTooltipStatus = checked
     end)
     settingCheckboxes.showTooltipStatus = cbTooltipStatus
 
-    minimapCheckbox = CreateSettingCheckbox(panel, "Show Minimap Button", cbTooltipStatus, -10, not MobCompendiumDB.settings.minimap.hide, function(checked)
+    minimapCheckbox = CreateSettingCheckbox(panel, "Show Minimap Button", cbTooltipStatus, -8, not MobCompendiumDB.settings.minimap.hide, function(checked)
         MobCompendiumDB.settings.minimap.hide = not checked
         if NS.UpdateMinimapButton then
             NS.UpdateMinimapButton()

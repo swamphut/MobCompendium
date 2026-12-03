@@ -103,6 +103,75 @@ function NS.GetEncounterKeys(encounter)
     return pKey, zKey
 end
 
+-- Per-category toast configuration shared by Settings.lua and UI/Toast.lua.
+-- All categories are enabled by default; maps internal toast `kind` values to setting keys.
+NS.TOAST_CATEGORIES = {
+    {
+        key = "creature",
+        label = "New Creatures",
+        tooltip = "Show a toast when you discover a creature for the first time.",
+    },
+    {
+        key = "ability",
+        label = "Abilities",
+        tooltip = "Show a toast when you observe a creature's spell or unlock a Field Lore ability.",
+    },
+    {
+        key = "section",
+        label = "Field Notes",
+        tooltip = "Show a toast when you unlock creature notes or species Field Guide entries.",
+    },
+    {
+        key = "subgroup",
+        label = "Groups & Tribes",
+        tooltip = "Show a toast when you discover a new species brood, tribe, clan, or variant.",
+    },
+    {
+        key = "history",
+        label = "History",
+        tooltip = "Show a toast when you unlock a species History chapter.",
+    },
+    {
+        key = "fieldInsight",
+        label = "Field Insights",
+        tooltip = "Show a toast when you earn a zone Field Insight charge.",
+    },
+    {
+        key = "accolade",
+        label = "Accolades",
+        tooltip = "Show a toast when you earn a Field Accolade.",
+    },
+    {
+        key = "legendaryAccolade",
+        label = "Legendary Accolades",
+        tooltip = "Show a toast when you earn one of the 10 Legendary Accolades.",
+    },
+}
+
+NS.TOAST_KIND_TO_CATEGORY = {
+    creature = "creature",
+    ability = "ability",
+    loreAbility = "ability",
+    section = "section",
+    subgroup = "subgroup",
+    history = "history",
+    fieldInsight = "fieldInsight",
+    accolade = "accolade",
+    legendaryAccolade = "legendaryAccolade",
+}
+
+function NS.IsToastKindEnabled(kind)
+    local settings = MobCompendiumDB and MobCompendiumDB.settings
+    if settings and settings.showToasts == false then
+        return false
+    end
+    local catKey = (kind and NS.TOAST_KIND_TO_CATEGORY[kind]) or kind
+    if catKey and settings and type(settings.toastCategories) == "table" and settings.toastCategories[catKey] == false then
+        return false
+    end
+    return true
+end
+
 -- Shared sound channel configuration and playback wrappers so every addon sound
 -- (toasts, UI interactions, book foley, and creature voices) obeys the user's chosen channel.
 NS.SOUND_CHANNELS = {

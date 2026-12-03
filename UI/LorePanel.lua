@@ -729,7 +729,14 @@ function LorePanel.Render(resetScroll)
     end
 
     local function PlayInsightSpendFeedback(toastPayload)
-        local toastsEnabled = not (MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.showToasts == false)
+        local toastsEnabled = false
+        if toastPayload then
+            if NS.IsToastKindEnabled then
+                toastsEnabled = NS.IsToastKindEnabled(toastPayload.kind)
+            else
+                toastsEnabled = not (MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.showToasts == false)
+            end
+        end
         if toastPayload and toastsEnabled and NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
             NS.UI.Toast.Enqueue(toastPayload)
         else
