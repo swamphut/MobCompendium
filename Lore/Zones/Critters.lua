@@ -1942,3 +1942,160 @@ NS.RegisterNamedMob("mr_bigglesworth", {
     },
 })
 -- === END: mr_bigglesworth ===
+
+-- === ENTRY: 144409 ===
+-- generated: 9fafa5de9c88
+NS.RegisterNamedMob(144409, {
+    name = "Junkpile Roach",
+    subtitle = "Roach",
+    species = "roach",
+    source = "Junkpile Roach",
+    facts = {
+        { "Race", "Roach" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Junkpile Roaches are roaches located in Crapopolis in the MOTHERLODE!! and during the Heritage of Kezan.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 144409 ===
+
+-- === ENTRY: 49857 ===
+-- generated: 9a1be2dac6a0
+NS.RegisterNamedMob(49857, {
+    name = "Emerald Shale Hatchling",
+    subtitle = "Shale spider",
+    aliasIDs = { 62915 },
+    species = "shale_spider",
+    source = "Emerald Shale Hatchling",
+    facts = {
+        { "Race", "Shale spider" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Emerald Shale Hatchlings are shale spiders located in Deepholm and the Stonecore.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Adventurers have reported rare sightings of a monstrous sized emerald shale spider, which the denizens of Deepholm have come to call the Jadefang.
+            ]=],
+        },
+    },
+})
+-- === END: 49857 ===
+
+-- === ENTRY: 133846 ===
+-- generated: b6877df7ea0e
+NS.RegisterNamedMob(133846, {
+    name = "Aquafly",
+    subtitle = "Firefly",
+    aliasIDs = { 154530 },
+    species = "firefly",
+    source = "Aquafly",
+    facts = {
+        { "Race", "Firefly" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Aquaflies are fireflies located in Zuldazar and Nazjatar.]=],
+    sections = {
+    },
+})
+-- === END: 133846 ===
+
+-- === ENTRY: 161836 ===
+-- generated: e1df2bf499ce
+NS.RegisterNamedMob(161836, {
+    name = "Coagulated Monstrosity",
+    subtitle = "Fleshbeast",
+    species = "fleshbeast",
+    source = "Coagulated Monstrosity",
+    facts = {
+        { "Race", "Fleshbeast" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Coagulated Monstrosities are fleshbeasts located in the Maw of Gor'ma in Ny'alotha, the Waking City.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 161836 ===
+
+-- === ENTRY: 161837 ===
+-- generated: 7a3d93b85539
+NS.RegisterNamedMob(161837, {
+    name = "Chittering Waspling",
+    subtitle = "Aqir drone",
+    aliasIDs = { 161842 },
+    species = "aqir_drone",
+    source = "Chittering Waspling",
+    facts = {
+        { "Race", "Aqir drone" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Chittering Wasplings are aqir drones wasps located in the Hive in Ny'alotha, the Waking City.]=],
+    sections = {
+    },
+})
+-- === END: 161837 ===
+
+-- === ENTRY: 161833 ===
+-- generated: 6ec90eeea9a2
+NS.RegisterNamedMob(161833, {
+    name = "Engorged Maggot (Ny'alotha, the Waking City)",
+    subtitle = "Larva",
+    species = "larva",
+    source = "Engorged Maggot (Ny'alotha, the Waking City)",
+    facts = {
+        { "Race", "Larva" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Engorged Maggots are larvae located in Ny'alotha, the Maw of Gor'ma, and Hive in Ny'alotha, the Waking City.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 161833 ===
+
+-- === ENTRY: 161835 ===
+-- generated: 5a75ce55ad1c
+NS.RegisterNamedMob(161835, {
+    name = "Gibbering Ooze",
+    subtitle = "Ooze",
+    species = "ooze",
+    source = "Gibbering Ooze",
+    facts = {
+        { "Race", "Ooze" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Gibbering Oozes are oozelings located in the Maw of Gor'ma in Ny'alotha, the Waking City.]=],
+    sections = {
+    },
+})
+-- === END: 161835 ===
+
+-- === ENTRY: 161834 ===
+-- generated: 1d871f86ca38
+NS.RegisterNamedMob(161834, {
+    name = "Onyx Scarab",
+    subtitle = "Beetle",
+    species = "beetle",
+    source = "Onyx Scarab",
+    facts = {
+        { "Race", "Beetle" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Onyx Scarabs are beetles located in the Annex of Prophecy and Obsidian Overlook in Ny'alotha, the Waking City.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 161834 ===

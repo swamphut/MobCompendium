@@ -3468,3 +3468,50 @@ NS.RegisterSpecies("tickbird", {
     },
 })
 -- === END: tickbird ===
+
+-- === ENTRY: tidal_guardian ===
+-- generated: c5dbd2e5e70f
+NS.RegisterSpecies("tidal_guardian", {
+    kind = "species",
+    title = "Tidal guardian",
+    subtitle = "Species",
+    source = "Tidal guardian",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tidal guardian" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Tidal guardians are huge, aquatic, electrical worms that can spit lightning and are mainly found in Nazjatar. They have lived among the naga as guardians of their caves for as long as both Artisan Itanu (of the Waveblade Ankoan) and Finder Palta (of the Unshackled) can remember, and neither of them have ever seen a tidal guardian in the wild, leading Palta to think that the guardians and the naga have always been intertwined. The ankoan use tidal guardian mandibles to create spearheads and electrified traps, while the Unshackled mix their ground mandibles into drinks. During the ascension of the Lich King, Illidan's Naga used stationary pools with tidal guardians as defensive structures.
+
+        Similar-looking siltworms are found on the Isle of Dorn and in the Ringing Deeps in Khaz Algar. They share the tidal guardians' lightning powers and aquatic habitat, but it is unclear if the two are related. The boggorms found in Zul'Aman are another similar race of worms, but they lack electrical abilities.
+
+        In Warcraft III: The Frozen Throne and Warcraft III: Reforged, tidal guardians are depicted as reptilian snake-like creatures, whereas in World of Warcraft, they are depicted as worms similar in appearance to legless centipedes.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Tidal guardians are tamable by hunters as part of the worm family.]=],
+        },
+    },
+})
+-- === END: tidal_guardian ===
+
+-- === ENTRY: tidestallion ===
+-- generated: d3be72b09045
+NS.RegisterSpecies("tidestallion", {
+    kind = "species",
+    title = "Tidestallion",
+    subtitle = "Species",
+    source = "Tidestallion",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tidestallion" },
+    facts = {},
+    summary = [=[
+        Tidestallions are a type of seahorses found in Nazjatar. Compared to common seahorses, they more closely resemble an actual horse from the waist up, with horse-like heads and forelegs instead of fins. Schools of tidestallions take down prey by viciously slamming their muscular chests into them. Some tidestallions have blood-red scales allowing them to hide in coral formations. Silver tidestallions are drawn to the glint of pirate treasure.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: tidestallion ===

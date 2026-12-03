@@ -959,3 +959,28 @@ NS.RegisterSpecies("runeblade", {
     },
 })
 -- === END: runeblade ===
+
+-- === ENTRY: roc ===
+-- generated: f7cf02ea95d7
+NS.RegisterSpecies("roc", {
+    kind = "species",
+    title = "Roc",
+    subtitle = "Species",
+    source = "Roc",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "roc" },
+    facts = {},
+    summary = [=[
+        Rocs are a type of giant bird, somewhat similar in appearance to dread ravens, that have been created through harpy magic. The rocs in the Broken Isles were made from transforming the giant eagles of the Skyhorn tribe. Similar rocs can also be found among the harpies on Exile's Reach and the Dragon Isles.
+
+        The term is also used to refer to certain kinds of eagles (like the Goretalon Rocs in Sholazar Basin) and vultures (like the Fire Rocs in Tanaris). Sun rocs are birds from Kalimdor associated with An'she. Birds from other planets and planes with "roc" in the name include the windrocs of Outland / alternate Draenor, the k'arrocs of K'aresh, and the deathrocs of Maldraxxus.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Rocs are tameable by hunters as part of the birds of prey pet family.]=],
+        },
+    },
+})
+-- === END: roc ===

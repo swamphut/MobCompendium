@@ -1759,3 +1759,158 @@ NS.RegisterSpecies("aranasi", {
     },
 })
 -- === END: aranasi ===
+
+-- === ENTRY: algan ===
+-- generated: 0f753e9f0b71
+NS.RegisterSpecies("algan", {
+    kind = "species",
+    title = "Algan",
+    subtitle = "Species",
+    source = "Algan",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "algan" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Algan are a type of elemental conglomerate covered in algae and kelp. They seem to be made of rock, like earth elementals, but to live in the oceans like water elementals.
+
+        Their abilities revolve around the use of algae, coral, and water. The Tidesages and Bloodwake vrykul are able to summon them to fight at their side.
+
+        Standing next to a brinestone algan remind of the smell of the sea mixed with rotting kelp. These elementals reproduce through budding.
+
+        Stones from an algan body enhance the growth of many plants. The Waveblade Ankoan and Unshackled use them for planting and maintaining herbs.
+
+        They appear in Nazjatar, Dragon Isles, Isle of Dorn, and Siren Isle.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Animated Reefs",
+        },
+        {
+            name = "Brined Monstrosities",
+        },
+        {
+            name = "Brinestone Elementals",
+        },
+        {
+            name = "Briney Kelpcores",
+        },
+        {
+            name = "Burgeoning Seaborne Colossi",
+        },
+        {
+            name = "Disturbed Algan",
+        },
+        {
+            name = "Frenzied Tidecores",
+        },
+        {
+            name = "Inert Tidecores",
+        },
+        {
+            name = "Lost Algan",
+        },
+        {
+            name = "Riled Kelpcoils",
+        },
+        {
+            name = "Seaborne Colossi",
+        },
+        {
+            name = "Seaborne Elementals",
+        },
+        {
+            name = "Seething Seakelps",
+        },
+        {
+            name = "Wayward Algan",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: algan ===
+
+-- === ENTRY: arcanamental ===
+-- generated: 9ab10356742c
+NS.RegisterSpecies("arcanamental", {
+    kind = "species",
+    title = "Arcanamental",
+    subtitle = "Species",
+    source = "Arcanamental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "arcanamental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Arcanamentals are naga handmaidens who sacrifice themselves to become instruments of Queen Azshara's will, becoming huge, powerful elementals of storm and magic powered by the soul of the devoted vassal.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: arcanamental ===
+
+-- === ENTRY: ankoan ===
+-- generated: 37be37046a65
+NS.RegisterSpecies("ankoan", {
+    kind = "species",
+    title = "Ankoan",
+    subtitle = "Species",
+    source = "Ankoan",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ankoan" },
+    facts = {
+        { "Leader", "Blademaster Okani" },
+        { "Faction", "Independent, Waveblade Ankoan, Alliance, Neptulon" },
+    },
+    summary = [=[
+        The ankoan (sometimes pluralized as ankoans) are an ancient species of deep sea warriors that traverse the deepest and most dangerous parts of the ocean. Over the generations, they have been nearly hunted to extinction by the naga. So few of them remain that they know they can never rebuild their tribe's population, and those who remain have dedicated their lives to slaying naga.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Clans",
+    subgroups = {
+        {
+            name = "Waveblade clan",
+        },
+        {
+            name = "Akana's clan",
+        },
+        {
+            name = "Kobyss",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Early history",
+            text = [=[
+                The ankoan are an offshoot of the jinyu who left Pandaria a long time ago. Now their clans hunt in the depths of the ocean. They have been nearly hunted to extinction by the naga. The Waveblade clan has been fighting back against the naga for generations. However, they have recently taken the fight directly to the naga's doorstep in Nazjatar after their former leader was slain by Queen Azshara, and the Waveblade swore an oath to avenge them. The Waveblade clan was the only ankoan clan to take the fight directly to Azshara in Nazjatar.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            text = [=[
+                When Alliance forces arrived in Nazjatar, they befriended the Waveblade while the Horde allied with the Unshackled. The Unshackled leader Neri Sharpfin views the ankoan as impressive fighters but a bit standoffish. Since arriving in Nazjatar, the ankoan have taken up residence in Mezzamere.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            text = [=[
+                The kobyss of Khaz Algar were once an ankoan tribe, the only members of their race who could match the viciousness of their naga nemeses, whom they fought for generations. It's not known when the kobyss diverged from other ankoan, but they were still actively fighting the Zanj'ir at the time that the naga subjugated the ankoan tribes.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                The ankoan are a nomadic race of fierce hunters. They have a natural affinity for the sea, so training local wildlife like waverays was a natural strategy in their battles against the naga. Ankoan believe the spirits of their ancestors continue to watch over them after death. To honor their dead, the ankoan place wooden burial shrines over their graves. However, the names of those who have died a dishonorable or cowardly death are purposefully forgotten. The ankoan worship Neptulon.
+
+                Long ago, ankoan children would fill empty spider crab shells with sand and then hang them on the corals as decoration. Large swarms of deep sea frenzies are apparently one of the most horrific dangers in the deep sea that ankoan and naga alike fear, their numbers blotting out all light and devouring all unhidden flesh.
+            ]=],
+        },
+    },
+})
+-- === END: ankoan ===

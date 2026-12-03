@@ -3656,3 +3656,263 @@ NS.RegisterSpecies("flesh_titan", {
     },
 })
 -- === END: flesh_titan ===
+
+-- === ENTRY: flying_machine ===
+-- generated: 7da80fe6e385
+NS.RegisterSpecies("flying_machine", {
+    kind = "species",
+    title = "Flying machine",
+    subtitle = "Species",
+    source = "Flying machine",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "flying machine" },
+    facts = {},
+    summary = [=[
+        Flying machines are by definition mechanical devices capable of flight, such as the gyrocopters and bombers built by the gnomes and dwarves for the Alliance, which employ wing surfaces and movement to produce lift, either using a fixed wing, or a spinning rotor. The goblins are also able to build similar machines, including the zeppelins, hot air balloons, and gunships.
+
+        The backbone of the Alliance air force is comprised predominantly of gnomish flying machines due to their maneuverability and speed.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Xiggs Fuselighter's Flyingmachine",
+            text = [=[Azshara]=],
+        },
+        {
+            name = "Doctor Weavil's Flying Machine",
+            text = [=[Dustwallow Marsh]=],
+        },
+        {
+            name = "Toshley Flying Machine",
+            text = [=[Blade's Edge Mountains]=],
+        },
+        {
+            name = "Fezzix's Flying Machine",
+            text = [=[Borean Tundra]=],
+        },
+        {
+            name = "Steel Gate Flying Machine",
+            text = [=[Howling Fjord]=],
+        },
+        {
+            name = "Wintergrasp Fighter Plane",
+            text = [=[Wintergrasp (removed since beta)]=],
+        },
+        {
+            name = "Zivlix's Destruction Machine",
+            text = [=[Dragonblight]=],
+        },
+        {
+            name = "Alliance Flying Machine",
+            text = [=[Tirisfal Glades]=],
+        },
+        {
+            name = "Vic's Flying Machine",
+            text = [=[Sholazar Basin]=],
+        },
+        {
+            name = "Weathered Flying Machine",
+            text = [=[Storm Peaks]=],
+        },
+        {
+            name = "Brann's Flying Machine",
+            text = [=[Storm Peaks]=],
+        },
+        {
+            name = "Mechanostriker 54-A - Ulduar",
+        },
+        {
+            name = "Thunderflash",
+            text = [=[Dun Morogh]=],
+        },
+        {
+            name = "Gnomeregan Flying Machine",
+            text = [=[Dun Morogh]=],
+        },
+        {
+            name = "Mathel's Flying Machine",
+            text = [=[Dun Morogh]=],
+        },
+        {
+            name = "Rixa's Flying Machine",
+            text = [=[Dun Morogh]=],
+        },
+        {
+            name = "Covert Ops Flying Machine",
+            text = [=[Dun Morogh]=],
+        },
+        {
+            name = "Gnomish Flying Machine",
+            text = [=[Stonetalon Mountains]=],
+        },
+        {
+            name = "Brotherhood Flying Machine",
+            text = [=[Searing Gorge]=],
+        },
+        {
+            name = "Pocket Flying Machine",
+            text = [=[Ashran]=],
+        },
+        {
+            name = "Broken Flying Machine",
+            text = [=[Spires of Arak]=],
+        },
+        {
+            name = "Repaired Flying Machine",
+            text = [=[Spires of Arak]=],
+        },
+        {
+            name = "Flying Machine",
+            text = [=[Seething Shore]=],
+        },
+        {
+            name = "Aerial units",
+            text = [=[Mechagon Island]=],
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "First War",
+            text = [=[
+                The first flying machines built by the gnomes were the whirligig and the sky-engine. As the First War started, Supreme Commander Anduin Lothar did regret his army didn't have flying units to scout out the Black Morass swamp.
+            ]=],
+        },
+        {
+            title = "Second War",
+            text = [=[
+                The gnomes of Khaz Modan had long offset their lack of physical strength with ingenuity and daring. As members of the Alliance, they continued to display their talents by inventing and piloting the unbelievable flying machine. Although having no armaments, these awkward contraptions could be used to survey vast areas of terrain, and detecting the otherwise hidden movements of underwater units, making them invaluable for discovering the movements of the Horde.
+            ]=],
+        },
+        {
+            title = "Third War",
+            text = [=[
+                The ingenious dwarven engineers, taking a nod from their inventive gnomish cousins, created and constructed their own gyrocopters. During the events of The Frozen Throne, dwarves replaced their gyrocopters with upgraded flying machines.
+
+                In Warcraft III: Reforged, the gnomes once again take up their role from Warcraft II by being the pilots of the flying machines, rather than dwarves.
+            ]=],
+        },
+        {
+            title = "Alliance",
+            text = [=[
+                After the Third War, the dwarves continued to develop their flying machines, giving some of them a grappling hook and a variety of weapons, and many can be seen launching from the Hall of Arms in Ironforge. Gnomes are also particularly smitten with flying machines and are partly responsible for the creation of the Alliance gunships, while the engineers developed bomber aircrafts with fixed wings.
+
+                In the following years, the Alliance air force saw the creation of aerial military units such as the Ironforge 127th Paratroopers and the Gnomish Elite Aerial Rangers.
+            ]=],
+        },
+        {
+            title = "Horde",
+            text = [=[
+                The goblins also created their own flying contraptions, although they opted to use lighter-than-air designs, with their machines employing bags filled with gas to make them buoyant in the air.
+
+                The goblin zeppelin consists of a gondola of varying size suspended beneath one or more bags of lightweight gas that serve to keep the craft aloft. In keeping with the goblin fixation upon profit, these large craft tend to be packed with cargo or paying passengers. Neutral goblins allow the transport of soldiers, but heavy weaponry, such as cannons, are forbidden to maintain neutrality.
+
+                The goblins also worked on creating the Horde gunships, employing a similar technology as the zeppelins.
+            ]=],
+        },
+        {
+            title = "Others",
+            text = [=[
+                The dimensional ships are vessels created by the naaru that can travel between worlds and dimensions, traversing the Twisting Nether just as normal ships traverse the air and sea, and warp time itself. Naaru are their own ships' powerhouses. Traveling across the cosmos requires incredible amounts of energy, however, draining the naaru immensely.
+
+                The legion ships are spaceships created by the Burning Legion that can teleport and travel between the Nether and the Great Dark Beyond. Each ship requires multiple power cores, which are standard hyper-injection fel matter anti-matter devices, charged with the energy of fel geysers. They are used to transport and deploy troops, as well as acting like gateways for the Legion to summon their armies.
+
+                During the Fourth War, a new type of flying machines called the aerial unit created by the mechagnomes, was discovered on Mechagon Island.
+            ]=],
+        },
+        {
+            title = "Flight paths",
+            text = [=[
+                In addition, several flight masters provide some kind of aircraft instead of the usual gryphon or wyvern:
+                - Fizzcrank Airstrip, Borean Tundra: Gnomish bomber
+                - Nesingwary Base Camp, Sholazar Basin: The Spirit of Gnomeregan (unpainted flying machine)
+                - River's Heart, Sholazar Basin: Unpainted flying machine
+                - Lakeside Landing, Sholazar Basin: Unpainted flying machine
+                - Transit from Dalaran to Sholazar Basin: Archmage Pentarus' turbo-charged flying machine
+                - Transit from Dalaran to either the Skybreaker or Orgrim's Hammer: Turbo-charged flying machine
+                - Transit from Valgarde to Explorers' League Outpost, Howling Fjord: Dwarven flying machine
+                - Southern Rocketway Terminus, Azshara: Unpainted flying machine
+                - Northern Rocketway Terminus, Azshara: Unpainted flying machine
+                - Schnottz's Landing, Uldum: Unpainted flying machine
+                - Oasis of Vir'sar, Uldum: Unpainted flying machine
+                - Krazzworks, Twilight Highlands: Unpainted flying machine
+                - Pinchwhistle Gearworks, Spires of Arak: Unpainted flying machine
+            ]=],
+        },
+    },
+})
+-- === END: flying_machine ===
+
+-- === ENTRY: fish ===
+-- generated: 5ef5e3b6d953
+NS.RegisterSpecies("fish", {
+    kind = "species",
+    title = "Fish",
+    subtitle = "Species",
+    source = "Fish",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fish" },
+    facts = {},
+    summary = [=[
+        This page details fish, one of the six main types of food in WoW. Fish is the edible flesh of a fish or other aquatic animals, not necessarily fish in a biological sense. Most of these are represented as a single fish inventory item that stacks in twenties, as does most other food. Some aquatic or semi-aquatic animals, such as crocolisks drop meat, representing their flesh, not fish. Also, aquatic means dwells in water, but in WoW, some fish can be fished from other liquid environments, lava in particular.
+
+        Not all fish are edible. Some fish are not of the item type fish (food), but may be a quest item, a non-edible alchemic ingredient, or other. Some fish with the food item type are only edible in certain cases (for example, as pet food). This article is about food item fish, and will briefly mention non-food fish only in the interests of disambiguation.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Raw fish, cooked fish, and fish food buffs",
+            text = [=[
+                Many fish can be eaten raw (restore hit points when eaten). If you have the cooking secondary skill, you can cook many fish to increase their food value (restore more hit points when eaten). Certain fish grant various temporary buffs when cooked and eaten.
+
+                Cooking fish is an excellent way to raise your cooking skill.
+            ]=],
+        },
+        {
+            title = "Pet food",
+            text = [=[
+                Hunters can feed fish to some pets, such as cats. Note that pets can eat fish that are not otherwise edible (such as trophy fish and Felblood Snapper), and the item level of the fish is significant in how the pet reacts to the offer of the fish.
+            ]=],
+        },
+        {
+            title = "Sources",
+            text = [=[
+                - All players can learn the secondary skill Fishing, which allows fish to be caught in most volumes of water within the world. See Fishing_items#Fish for a list of both food and non-food fish that can be caught while fishing, and their uses.
+
+                - Players can loot fish from dead mobs, especially aquatic or semi-aquatic mobs. Murlocs often drop fish.
+
+                - Players can purchase fish from fish vendors. See the table below for types of fish available from fish vendors.
+
+                - Fish (food fish) can be traded, so the auction house is always a good source. (Non-food fish such as quest fish often bind on pickup, and those that do cannot be traded.)
+
+                - Quests can award fish upon completion. Bloodbelly Fish is awarded by Fish in a Bucket. This is the only way to obtain this particular fish.
+            ]=],
+        },
+        {
+            title = "Fish mobs",
+            text = [=[
+                World of Warcraft: Cataclysm introduced several new fish mobs. Prior to this expansion, there was only Frenzies and Sharks. Besides new creatures, several new models of sharks were added as well. Variants of some of these mobs have also appeared in later expansions.
+
+                - Carp
+                  - Goldfish
+                - Eel
+                - Frenzy
+                - Frillfish
+                - Grouper
+                - Nae'dra
+                - Puffer fish
+                - Ray
+                - Seahorse
+                - Shark
+                  - Great white shark
+                  - Hammerhead
+                  - Remora
+                  - Sawfish shark
+                  - Thresher
+                  - Whale shark
+            ]=],
+        },
+    },
+})
+-- === END: fish ===

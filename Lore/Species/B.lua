@@ -2160,3 +2160,27 @@ NS.RegisterSpecies("bloodpetal", {
     },
 })
 -- === END: bloodpetal ===
+
+-- === ENTRY: blood_elemental ===
+-- generated: ec55bc6fb477
+NS.RegisterSpecies("blood_elemental", {
+    kind = "species",
+    title = "Blood elemental",
+    subtitle = "Species",
+    source = "Blood elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "blood elemental" },
+    creatureTypes = { "Aberration", "Elemental" },
+    facts = {},
+    summary = [=[
+        Blood elementals are a type of elemental made of blood introduced in Battle for Azeroth. They can be encountered in Uldir, Ny'alotha, the Waking City and Maldraxxus.
+
+        As the plague of corrupted blood killed countless trolls in one of the most terrifying periods in Zandalar's history, the constructs within Uldir studied the disease in search of a cure but found that only isolation and extermination was effective. Unfortunately, as the facility's safeguards cracked apart, the plague was accidentally combined with a sample of the Old God G'huun's blood, creating a new entity that hungered for fresh victims: the blood elemental Vectis.
+
+        Blood-Queen Lana'thel's mastery of the sanguine arts allowed her to conjure the Crimson Cascade, a fearsome servant to bear her into battle.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: blood_elemental ===

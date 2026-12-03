@@ -1715,13 +1715,113 @@
       "mobsAdded": 30,
       "mobsExisting": 1,
       "speciesAdded": 0
-    }
-  },
-  "errors": {
+    },
     "Black Empire mobs": {
-      "failedAt": "2026-12-03T06:58:22.845Z",
-      "error": "fetch failed"
+      "completedAt": "2026-12-03T06:58:55.460Z",
+      "targetFile": "BlackEmpire.lua",
+      "mobsAdded": 11,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Crapopolis mobs": {
+      "completedAt": "2026-12-03T06:58:56.363Z",
+      "targetFile": "Crapopolis.lua",
+      "mobsAdded": 3,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Darkmoon Island mobs": {
+      "completedAt": "2026-12-03T06:58:57.338Z",
+      "targetFile": "DarkmoonIsland.lua",
+      "mobsAdded": 11,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Deepholm mobs": {
+      "completedAt": "2026-12-03T06:59:03.667Z",
+      "targetFile": "Deepholm.lua",
+      "mobsAdded": 139,
+      "mobsExisting": 7,
+      "speciesAdded": 0
+    },
+    "Exile's Reach mobs": {
+      "completedAt": "2026-12-03T06:59:06.362Z",
+      "targetFile": "ExilesReach.lua",
+      "mobsAdded": 56,
+      "mobsExisting": 1,
+      "speciesAdded": 1
+    },
+    "Kezan mobs": {
+      "completedAt": "2026-12-03T06:59:07.368Z",
+      "targetFile": "Kezan.lua",
+      "mobsAdded": 11,
+      "mobsExisting": 4,
+      "speciesAdded": 0
+    },
+    "Lost Isles mobs": {
+      "completedAt": "2026-12-03T06:59:10.693Z",
+      "targetFile": "LostIsles.lua",
+      "mobsAdded": 61,
+      "mobsExisting": 4,
+      "speciesAdded": 1
+    },
+    "Maelstrom mobs": {
+      "completedAt": "2026-12-03T06:59:11.667Z",
+      "targetFile": "Maelstrom.lua",
+      "mobsAdded": 10,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Nazjatar mobs": {
+      "completedAt": "2026-12-03T06:59:25.202Z",
+      "targetFile": "Nazjatar.lua",
+      "mobsAdded": 333,
+      "mobsExisting": 2,
+      "speciesAdded": 10
+    },
+    "Heart of Azeroth mobs": {
+      "completedAt": "2026-12-03T06:59:26.070Z",
+      "targetFile": "Maelstrom.lua",
+      "mobsAdded": 1,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Darkmaul Citadel mobs": {
+      "completedAt": "2026-12-03T06:59:27.264Z",
+      "targetFile": "DarkmaulCitadel.lua",
+      "mobsAdded": 8,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Eternal Palace mobs": {
+      "completedAt": "2026-12-03T06:59:30.634Z",
+      "targetFile": "EternalPalace.lua",
+      "mobsAdded": 69,
+      "mobsExisting": 2,
+      "speciesAdded": 1
+    },
+    "Ny'alotha, the Waking City mobs": {
+      "completedAt": "2026-12-03T06:59:35.764Z",
+      "targetFile": "NyalothaTheWakingCity.lua",
+      "mobsAdded": 96,
+      "mobsExisting": 7,
+      "speciesAdded": 1
+    },
+    "Stonecore mobs": {
+      "completedAt": "2026-12-03T06:59:36.794Z",
+      "targetFile": "Stonecore.lua",
+      "mobsAdded": 15,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Uncharted Island mobs": {
+      "completedAt": "2026-12-03T06:59:37.789Z",
+      "targetFile": "UnchartedIsland.lua",
+      "mobsAdded": 11,
+      "mobsExisting": 0,
+      "speciesAdded": 0
     }
   },
-  "updatedAt": "2026-12-03T06:58:22.852Z"
+  "errors": {},
+  "updatedAt": "2026-12-03T06:59:37.789Z"
 }

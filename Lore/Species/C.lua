@@ -2235,3 +2235,73 @@ NS.RegisterSpecies("constellar", {
     },
 })
 -- === END: constellar ===
+
+-- === ENTRY: chitterspine ===
+-- generated: cd3838a064d9
+NS.RegisterSpecies("chitterspine", {
+    kind = "species",
+    title = "Chitterspine",
+    subtitle = "Species",
+    source = "Chitterspine",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "chitterspine" },
+    facts = {},
+    summary = [=[
+        Chitterspines (or spine crabs) are a type of crab found in Nazjatar, on the Dragon Isles, including Zaralek Cavern, and on Siren Isle during storms.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The chitterspines in Nazjatar tend to inhabit dark caverns, hiding in the shadows. They lurk in deep trenches, waiting to spear large fish, and make a chittering noise when devouring prey. They also make a distinctive clicking noise when they see prey in the open, as with the Chitterspine Skitterling, and the "hissing" of the Hissing Chitterspine is the rapid clicking of its smaller claws. Some, such as Chitterspine Lurkers and Chitterspine Ambushers, can stealth. Their shells grow brittle after molting, and Ankoan children once filled them with sand to hang on the coral as decorations. Their population may increase on occasion, but luckily snapdragons have developed a taste for their roe, and the Unshackled use the crabs' spines for projectiles. Chitterspine meat can be used to feed hydras.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Chitterspines are tameable by hunters as part of the Crab pet family.]=],
+        },
+    },
+})
+-- === END: chitterspine ===
+
+-- === ENTRY: coral_ancient ===
+-- generated: 2870fada22a5
+NS.RegisterSpecies("coral_ancient", {
+    kind = "species",
+    title = "Coral ancient",
+    subtitle = "Species",
+    source = "Coral ancient",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "coral ancient" },
+    facts = {},
+    summary = [=[Coral ancients (or reefwalkers) are ancients found in Nazjatar and Azj-Kahet.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Lake ancient",
+            text = [=[
+                Deep underground, on the edge of Azj-Kahet, Goehi and a colony of Ruptured Lake Ancients can be found. They do not mind that the great roots have drained their lake, but unnatural Feasting Mites are eating them. These ancients are made of wood.
+            ]=],
+        },
+    },
+})
+-- === END: coral_ancient ===
+
+-- === ENTRY: category_plants ===
+-- generated: 86ea9728552e
+NS.RegisterSpecies("category_plants", {
+    kind = "species",
+    title = "Category:Plants",
+    subtitle = "Species",
+    source = "Category:Plants",
+    aliases = { "plant" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "category:plants" },
+    facts = {},
+    summary = [=[Category concerning plants.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: category_plants ===

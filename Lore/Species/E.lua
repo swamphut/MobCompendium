@@ -1760,12 +1760,13 @@ NS.RegisterSpecies("eyeball_jellyfish", {
 -- === END: eyeball_jellyfish ===
 
 -- === ENTRY: elemental_dragon ===
--- generated: 73d449da313c
+-- generated: 013e29a7652f
 NS.RegisterSpecies("elemental_dragon", {
     kind = "species",
     title = "Elemental dragon",
     subtitle = "Species",
     source = "Elemental dragon",
+    aliases = { "stone_dragon", "stone_drake" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "elemental dragon" },
     creatureTypes = { "Elemental" },

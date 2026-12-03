@@ -4669,3 +4669,106 @@ NS.RegisterSpecies("stone_watcher", {
     },
 })
 -- === END: stone_watcher ===
+
+-- === ENTRY: shadow_serpent ===
+-- generated: e0b0ea5c9424
+NS.RegisterSpecies("shadow_serpent", {
+    kind = "species",
+    title = "Shadow serpent",
+    subtitle = "Species",
+    source = "Shadow serpent",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shadow serpent" },
+    facts = {},
+    summary = [=[
+        Shadow serpents are monstrous serpents riddled with corruption that serve as mounts for N'Zoth's high-ranking lieutenants in the Great Sea. They have been around since the Black Empire. The shadows that trail off of their scales are otherworldly. They can feed on peoples' thoughts.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Shadow serpents are tamable by hunters as part of the serpent family.]=],
+        },
+    },
+})
+-- === END: shadow_serpent ===
+
+-- === ENTRY: sandstorm_elemental ===
+-- generated: 9fe40eb087b0
+NS.RegisterSpecies("sandstorm_elemental", {
+    kind = "species",
+    title = "Sandstorm elemental",
+    subtitle = "Species",
+    source = "Sandstorm elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sandstorm elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Sandstorm elementals (also known as dust elementals in Ardenweald) are a type of elemental conglomerate embodying both sand and lightning. They are found in both Azeroth and the Shadowlands. The charged silts from these elementals are packed with healing properties and primordial energy. They can be summoned by shaman to act as their followers.
+
+        In Vol'dun, they are twisted elementals created through the corruption of the Temple of Sethraliss, which warped the loa Sethraliss' command of lightning. The most powerful of them is Galvazzt.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Aspiring Sand Castles",
+        },
+        {
+            name = "Bound Elementals",
+        },
+        {
+            name = "Damp Sandcoursers",
+        },
+        {
+            name = "Desiccated Dusters",
+        },
+        {
+            name = "Dust Devils",
+        },
+        {
+            name = "Fractured Causalities",
+        },
+        {
+            name = "Inert Sandshoals",
+        },
+        {
+            name = "Raging Dunecores",
+        },
+        {
+            name = "Riled Sandtwisters",
+        },
+        {
+            name = "Scornful Sandshoals",
+        },
+        {
+            name = "Scouring Dustlets",
+        },
+        {
+            name = "Siroccans",
+        },
+        {
+            name = "Sirocites",
+        },
+        {
+            name = "Static Anomalies",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - D'rude
+                - Dustbrawl
+                - Galvazzt
+                - Gritstorm
+                - Herald of Salgos
+                - Sandscour
+                - Sirokar
+            ]=],
+        },
+    },
+})
+-- === END: sandstorm_elemental ===
