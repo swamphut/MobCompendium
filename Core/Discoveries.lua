@@ -120,6 +120,13 @@ function Core.NotifyNewSpell(npcID, spellID)
     local mobName = (entry and entry.name) or (meta and meta.name) or "Unknown Creature"
     local matchedLoreAbility = NS.LoreEngine and NS.LoreEngine.FindMatchingNamedAbility(npcID, spellID)
 
+    if NS.ChatDebug then
+        NS.ChatDebug(
+            matchedLoreAbility and "Ability Unlocked" or "Ability",
+            string.format("%s (%s, ID %d)", spellName, mobName, spellID)
+        )
+    end
+
     NS.UI.Toast.Enqueue({
         kind = matchedLoreAbility and "loreAbility" or "ability",
         title = spellName,
@@ -205,6 +212,9 @@ function Core.DispatchKillDiscoveries(ctx)
                 end
             end
             NS.MarkUnreadDiscovery(npcID, "Ability: " .. (abToast.title or "Unknown"))
+            if NS.ChatDebug then
+                NS.ChatDebug("Ability Unlocked", string.format("%s (%s)", abToast.title or "Unknown", entry.name or ""))
+            end
             if NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
                 NS.UI.Toast.Enqueue(abToast)
             end
@@ -221,6 +231,9 @@ function Core.DispatchKillDiscoveries(ctx)
         )
         for _, secToast in ipairs(newNamedSections) do
             NS.MarkUnreadDiscovery(npcID, "Field Notes: " .. (secToast.title or "Notes"))
+            if NS.ChatDebug then
+                NS.ChatDebug("Field Notes", string.format("%s (%s)", secToast.title or "Notes", entry.name or ""))
+            end
             if NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
                 NS.UI.Toast.Enqueue(secToast)
             end
@@ -233,14 +246,21 @@ function Core.DispatchKillDiscoveries(ctx)
             unlock.npcID = npcID
             local spTitle = ctx.matchedSpecies.title or "Species"
             local unreadLabel
+            local debugTag
             if unlock.kind == "subgroup" then
                 unreadLabel = string.format("%s (%s)", unlock.title or "Sub-group", spTitle)
+                debugTag = "Group"
             elseif unlock.kind == "history" then
                 unreadLabel = string.format("History: %s (%s)", unlock.title or "Archive", spTitle)
+                debugTag = "History"
             else
                 unreadLabel = string.format("%s: %s", spTitle, unlock.title or "Field Notes")
+                debugTag = "Field Notes"
             end
             NS.MarkUnreadDiscovery(npcID, unreadLabel)
+            if NS.ChatDebug then
+                NS.ChatDebug(debugTag, unreadLabel)
+            end
             if NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
                 NS.UI.Toast.Enqueue(unlock)
             end
@@ -253,16 +273,21 @@ function Core.DispatchKillDiscoveries(ctx)
             ctx.rank,
             ctx.creatureType
         )
-        if insightRes and insightRes.earned and NS.UI and NS.UI.Toast then
-            NS.UI.Toast.Enqueue({
-                kind = "fieldInsight",
-                header = "FIELD INSIGHT EARNED",
-                title = string.format("%s (%d/%d)", insightRes.displayName, insightRes.charges, insightRes.maxCharges),
-                subtitle = "Shift+Click a locked creature ability to uncover it",
-                npcID = npcID,
-                rightTab = "lore",
-                dedupeKey = "insight:" .. tostring(insightRes.zoneKey) .. ":" .. tostring(insightRes.charges),
-            })
+        if insightRes and insightRes.earned then
+            if NS.ChatDebug then
+                NS.ChatDebug("Field Insight", string.format("%s (%d/%d)", insightRes.displayName, insightRes.charges, insightRes.maxCharges))
+            end
+            if NS.UI and NS.UI.Toast then
+                NS.UI.Toast.Enqueue({
+                    kind = "fieldInsight",
+                    header = "FIELD INSIGHT EARNED",
+                    title = string.format("%s (%d/%d)", insightRes.displayName, insightRes.charges, insightRes.maxCharges),
+                    subtitle = "Shift+Click a locked creature ability to uncover it",
+                    npcID = npcID,
+                    rightTab = "lore",
+                    dedupeKey = "insight:" .. tostring(insightRes.zoneKey) .. ":" .. tostring(insightRes.charges),
+                })
+            end
         end
     end
 

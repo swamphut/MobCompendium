@@ -4,8 +4,6 @@ local _, NS = ...
 -- backfill cleanly without wiping existing user preferences.
 local defaultSettings = {
     lockWindow = false,
-    printNew = true,
-    printUpdate = true,
     showToasts = true,
     toastCategories = {
         creature = true,
@@ -21,6 +19,7 @@ local defaultSettings = {
     soundChannel = NS.DEFAULT_SOUND_CHANNEL or "SFX",
     clearDiscoveriesOnClose = false,
     showTooltipStatus = true,
+    chatDebug = false,
     minimap = {
         hide = false,
         angle = 45
@@ -82,9 +81,58 @@ local function SyncSettingsWidgets()
         local hide = MobCompendiumDB.settings.minimap and MobCompendiumDB.settings.minimap.hide == true
         minimapCheckbox:SetChecked(not hide)
     end
-    if soundChannelDropdown and soundChannelDropdown.GenerateMenu then
-        soundChannelDropdown:GenerateMenu()
+    if soundChannelDropdown then
+        if soundChannelDropdown.Update then
+            soundChannelDropdown:Update()
+        elseif soundChannelDropdown.GenerateMenu then
+            soundChannelDropdown:GenerateMenu()
+        end
     end
+end
+
+function NS.ResetSettingsToDefaults()
+    if not MobCompendiumDB then
+        return
+    end
+    MobCompendiumDB.settings = CopyTable(defaultSettings)
+    SyncSettingsWidgets()
+    if NS.UpdateMinimapButton then
+        NS.UpdateMinimapButton()
+    end
+    if NS.UI and NS.UI.FilterBar and NS.UI.FilterBar.Reset then
+        NS.UI.FilterBar.Reset()
+    end
+    if NS.UpdateUI then
+        NS.UpdateUI(true)
+    end
+end
+
+local DATA_RESET_POPUP_KEY = "MOBCOMPENDIUM_CONFIRM_DATA_RESET"
+
+local function EnsureDataResetDialog()
+    if not StaticPopupDialogs or StaticPopupDialogs[DATA_RESET_POPUP_KEY] then
+        return
+    end
+    StaticPopupDialogs[DATA_RESET_POPUP_KEY] = {
+        text = "|cffff4444WARNING: Reset ALL Mob Compendium Data?|r\n\n"
+            .. "This will erase every discovered creature, kill count, loot drop, observed ability, Field Insight, and earned Accolade.\n\n"
+            .. "Both your Mob Compendium and Accolades will restart completely empty.\n\n"
+            .. "|cffff3333This deletion is permanent and cannot be undone.|r",
+        button1 = "Delete All Data",
+        button2 = CANCEL,
+        OnAccept = function()
+            if NS.Core and NS.Core.ResetDatabase then
+                NS.Core.ResetDatabase(true)
+                print("|cff00ffffMobCompendium:|r All compendium and accolade data has been permanently reset.")
+            end
+        end,
+        timeout = 0,
+        whileDead = true,
+        hideOnEscape = true,
+        showAlert = true,
+        enterClicksFirstButton = false,
+        preferredIndex = 3,
+    }
 end
 
 function NS.InitSettings()
@@ -178,17 +226,7 @@ function NS.InitSettings()
     end)
     settingCheckboxes.lockWindow = cbLock
 
-    local cbPrintNew = CreateSettingCheckbox(panel, "Chat Message: New Discovery", cbLock, -8, MobCompendiumDB.settings.printNew, function(checked)
-        MobCompendiumDB.settings.printNew = checked
-    end)
-    settingCheckboxes.printNew = cbPrintNew
-
-    local cbPrintUpdate = CreateSettingCheckbox(panel, "Chat Message: Kill Update", cbPrintNew, -8, MobCompendiumDB.settings.printUpdate, function(checked)
-        MobCompendiumDB.settings.printUpdate = checked
-    end)
-    settingCheckboxes.printUpdate = cbPrintUpdate
-
-    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Notifications", cbPrintUpdate, -8, MobCompendiumDB.settings.showToasts, function(checked)
+    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Notifications", cbLock, -8, MobCompendiumDB.settings.showToasts, function(checked)
         MobCompendiumDB.settings.showToasts = checked
         UpdateToastCategoryEnabledState()
         if not checked and NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
@@ -356,6 +394,75 @@ function NS.InitSettings()
         if NS.UpdateMinimapButton then
             NS.UpdateMinimapButton()
         end
+    end)
+
+    local cbChatDebug = CreateSettingCheckbox(panel, "Chat Debug", minimapCheckbox, -8, MobCompendiumDB.settings.chatDebug, function(checked)
+        MobCompendiumDB.settings.chatDebug = checked
+    end)
+    cbChatDebug:SetScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+        GameTooltip:SetText("Chat Debug", 1, 0.82, 0)
+        GameTooltip:AddLine(
+            "Prints compendium updates in chat, including new creature discoveries, kill counts, newly recorded drops, observed or unlocked abilities, lore and history unlocks, Field Insights, and earned Accolades.",
+            0.85, 0.85, 0.85, true
+        )
+        GameTooltip:Show()
+    end)
+    cbChatDebug:SetScript("OnLeave", function()
+        GameTooltip:Hide()
+    end)
+    settingCheckboxes.chatDebug = cbChatDebug
+
+    local actionsDivider = panel:CreateTexture(nil, "ARTWORK")
+    actionsDivider:SetColorTexture(0.55, 0.50, 0.42, 0.35)
+    actionsDivider:SetSize(420, 1)
+    actionsDivider:SetPoint("TOPLEFT", cbChatDebug, "BOTTOMLEFT", 0, -14)
+
+    local defaultBtn = CreateFrame("Button", nil, panel, "UIPanelButtonTemplate")
+    defaultBtn:SetSize(110, 24)
+    defaultBtn:SetPoint("TOPLEFT", actionsDivider, "BOTTOMLEFT", 0, -12)
+    defaultBtn:SetText("Default")
+    defaultBtn:SetScript("OnClick", function()
+        local clickID = (SOUNDKIT and SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON) or 856
+        NS.PlaySound(clickID)
+        NS.ResetSettingsToDefaults()
+    end)
+    defaultBtn:SetScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+        GameTooltip:SetText("Reset Settings to Default", 1, 0.82, 0)
+        GameTooltip:AddLine(
+            "Restores all Mob Compendium settings on this page back to their default options. Your discovered creatures, lore, and accolades are not affected.",
+            0.85, 0.85, 0.85, true
+        )
+        GameTooltip:Show()
+    end)
+    defaultBtn:SetScript("OnLeave", function()
+        GameTooltip:Hide()
+    end)
+
+    local dataResetBtn = CreateFrame("Button", nil, panel, "UIPanelButtonTemplate")
+    dataResetBtn:SetSize(110, 24)
+    dataResetBtn:SetPoint("LEFT", defaultBtn, "RIGHT", 14, 0)
+    dataResetBtn:SetText("|cffff5555Data Reset|r")
+    dataResetBtn:SetScript("OnClick", function()
+        local clickID = (SOUNDKIT and SOUNDKIT.IG_MAINMENU_OPEN) or 850
+        NS.PlaySound(clickID)
+        EnsureDataResetDialog()
+        if StaticPopup_Show then
+            StaticPopup_Show(DATA_RESET_POPUP_KEY)
+        end
+    end)
+    dataResetBtn:SetScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+        GameTooltip:SetText("Data Reset", 1, 0.35, 0.35)
+        GameTooltip:AddLine(
+            "Permanently deletes ALL Mob Compendium and Accolades data so you start completely empty. Opens a confirmation warning first.",
+            0.85, 0.85, 0.85, true
+        )
+        GameTooltip:Show()
+    end)
+    dataResetBtn:SetScript("OnLeave", function()
+        GameTooltip:Hide()
     end)
 
     -- Retain the registered category handle so right-clicking the minimap button can jump straight here.

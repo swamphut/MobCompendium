@@ -172,6 +172,23 @@ function NS.IsToastKindEnabled(kind)
     return true
 end
 
+function NS.IsChatDebugEnabled()
+    return MobCompendiumDB ~= nil
+        and MobCompendiumDB.settings ~= nil
+        and MobCompendiumDB.settings.chatDebug == true
+end
+
+function NS.ChatDebug(tag, message)
+    if not NS.IsChatDebugEnabled() then
+        return
+    end
+    if type(tag) == "string" and tag ~= "" then
+        print("|cff00ffffMobCompendium|r |cff888888[" .. tag .. "]|r " .. tostring(message or ""))
+    else
+        print("|cff00ffffMobCompendium:|r " .. tostring(message or ""))
+    end
+end
+
 -- Shared sound channel configuration and playback wrappers so every addon sound
 -- (toasts, UI interactions, book foley, and creature voices) obeys the user's chosen channel.
 NS.SOUND_CHANNELS = {

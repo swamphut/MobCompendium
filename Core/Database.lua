@@ -50,8 +50,14 @@ function Core.SyncStudiedAbilities()
     end
 end
 
-function Core.ResetDatabase()
+function Core.ResetDatabase(preserveSettings)
+    local savedSettings = (preserveSettings and MobCompendiumDB and type(MobCompendiumDB.settings) == "table")
+        and CopyTable(MobCompendiumDB.settings)
+        or nil
     MobCompendiumDB = { dbVersion = NS.DB_VERSION }
+    if savedSettings then
+        MobCompendiumDB.settings = savedSettings
+    end
     if Core.ResetAliases then
         Core.ResetAliases()
     end
@@ -140,9 +146,6 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
         }
         Core.IndexEntryName(npcID, finalName)
         newMob = true
-        if MobCompendiumDB.settings and MobCompendiumDB.settings.printNew then
-            print("|cff00ffffMobCompendium:|r Discovered " .. finalName .. " (" .. (finalType or "Unknown") .. ")!")
-        end
     end
 
     local entry = MobCompendiumDB[npcID]
@@ -204,12 +207,16 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
         encounter.type = finalType
     end
 
-    if not newMob and MobCompendiumDB.settings and MobCompendiumDB.settings.printUpdate then
+    if NS.IsChatDebugEnabled and NS.IsChatDebugEnabled() then
         local printZone = location.zoneName
         if location.shortDiff ~= "" then
             printZone = printZone .. " (" .. location.shortDiff .. ")"
         end
-        print("|cffaaaaaaMobCompendium:|r Recorded " .. entry.name .. " (Total Kills in " .. printZone .. ": " .. encounter.kills .. ")")
+        if newMob then
+            NS.ChatDebug("Discovery", string.format("%s (%s, ID %d) in %s", entry.name or finalName, encounter.type or finalType or "Unknown", npcID, printZone))
+        else
+            NS.ChatDebug("Kill", string.format("%s — Total Kills in %s: %d", entry.name or finalName, printZone, encounter.kills))
+        end
     end
 
     if sourceGUID and Core.MarkGUIDKilled then
@@ -311,7 +318,12 @@ function Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbac
     end
 
     targetEncounter.drops = targetEncounter.drops or {}
+    local isNewDrop = not targetEncounter.drops[itemID]
     targetEncounter.drops[itemID] = true
+    if isNewDrop and NS.IsChatDebugEnabled and NS.IsChatDebugEnabled() then
+        local itemName = (NS.GetItemInfo and NS.GetItemInfo(itemID)) or ("Item #" .. tostring(itemID))
+        NS.ChatDebug("Loot", string.format("%s dropped %s (ID %d)", entry.name or ("NPC " .. tostring(canonicalID)), itemName, itemID))
+    end
     if NS.IsSafe(lootQuality) and type(lootQuality) == "number" then
         MobCompendiumDB.itemQualities = MobCompendiumDB.itemQualities or {}
         MobCompendiumDB.itemQualities[itemID] = lootQuality

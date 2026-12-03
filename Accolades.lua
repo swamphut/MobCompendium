@@ -2119,16 +2119,21 @@ local function RunEvaluateNow(opts)
             }
             table.insert(newlyUnlocked, def)
 
-            if not silent and NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
-                NS.UI.Toast.Enqueue({
-                    kind = def.legendary and "legendaryAccolade" or "accolade",
-                    header = def.legendary and "LEGENDARY ACCOLADE" or "ACCOLADE EARNED",
-                    title = def.title,
-                    subtitle = detail and def.detailLabel and (def.detailLabel .. ": " .. detail) or def.condition,
-                    icon = def.icon,
-                    accoladeID = def.id,
-                    dedupeKey = "accolade:" .. tostring(def.id),
-                })
+            if not silent then
+                if NS.ChatDebug then
+                    NS.ChatDebug(def.legendary and "Legendary Accolade" or "Accolade", def.title or def.id)
+                end
+                if NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
+                    NS.UI.Toast.Enqueue({
+                        kind = def.legendary and "legendaryAccolade" or "accolade",
+                        header = def.legendary and "LEGENDARY ACCOLADE" or "ACCOLADE EARNED",
+                        title = def.title,
+                        subtitle = detail and def.detailLabel and (def.detailLabel .. ": " .. detail) or def.condition,
+                        icon = def.icon,
+                        accoladeID = def.id,
+                        dedupeKey = "accolade:" .. tostring(def.id),
+                    })
+                end
             end
         end
     end
