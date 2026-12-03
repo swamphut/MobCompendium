@@ -407,6 +407,12 @@ function NS.CreateUI()
                 NS.ClearAllUnreadDiscoveries()
             end
         end
+        -- Always reopen on the main Compendium view rather than remembering Accolades.
+        if NS.UI.activeView ~= NS.VIEW_COMPENDIUM then
+            NS.UI.activeView = NS.VIEW_COMPENDIUM
+            UpdateBottomTabVisuals()
+            UpdateTabVisuals()
+        end
     end)
 
     -- Registering with UISpecialFrames allows the Escape key to dismiss the window natively.

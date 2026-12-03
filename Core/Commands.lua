@@ -103,6 +103,18 @@ function NS.OpenTargetedMob()
         return false
     end
 
+    -- Pressing the shortcut again while that creature is already displayed closes the window.
+    if NS.IsMainWindowShown and NS.IsMainWindowShown()
+        and NS.UI and NS.UI.activeView == NS.VIEW_COMPENDIUM
+        and NS.UI.List and NS.UI.List.GetSelectedNpcID then
+        if NS.UI.List.GetSelectedNpcID() == dbNpcID then
+            if NS.ToggleUI then
+                NS.ToggleUI()
+            end
+            return true
+        end
+    end
+
     if NS.OpenToMob then
         NS.OpenToMob(dbNpcID, "lore", location)
         return true
