@@ -1605,3 +1605,22 @@ NS.RegisterSpecies("ramolith", {
     },
 })
 -- === END: ramolith ===
+
+-- === ENTRY: razorquill ===
+-- generated: 30fc710e6d31
+NS.RegisterSpecies("razorquill", {
+    kind = "species",
+    title = "Razorquill",
+    subtitle = "Species",
+    source = "Razorquill",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "razorquill" },
+    facts = {},
+    summary = [=[
+        Razorquills are a type of large, quadrupedal bats with quills and long tails. They were among the fiercest predators in the primordial fauna of Mount Hyjal. The ancient haranir druids adopted their appearance for their flight form, allowing the haranir to rival and eventually tame the animals. Aside from shapeshifted haranir, the only actual razorquills that have been seen are in visions of the ancient past, so it is unknown if they still exist anywhere on Azeroth or in Harandar or if they are extinct. Orweyna says regarding quill-bears that only a few descendants of the "original mountain beasts" remain and live with the Hara'ti in Harandar, but it's unclear whether she's referring solely to quill-bears or to other species as well.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: razorquill ===

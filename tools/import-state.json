@@ -2912,8 +2912,169 @@
       "mobsAdded": 23,
       "mobsExisting": 1,
       "speciesAdded": 0
+    },
+    "Altar of Fangs mobs": {
+      "completedAt": "2026-12-03T11:41:59.945Z",
+      "targetFile": "AltarOfFangs.lua",
+      "mobsAdded": 15,
+      "mobsExisting": 0,
+      "speciesAdded": 2
+    },
+    "Blinding Vale mobs": {
+      "completedAt": "2026-12-03T11:42:01.169Z",
+      "targetFile": "BlindingVale.lua",
+      "mobsAdded": 17,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Coiled Isle mobs": {
+      "completedAt": "2026-12-03T11:42:03.010Z",
+      "targetFile": "CoiledIsle.lua",
+      "mobsAdded": 2,
+      "mobsExisting": 36,
+      "speciesAdded": 0
+    },
+    "Den of Nalorakk mobs": {
+      "completedAt": "2026-12-03T11:42:04.946Z",
+      "targetFile": "DenOfNalorakk.lua",
+      "mobsAdded": 21,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Dreamrift mobs": {
+      "completedAt": "2026-12-03T11:42:05.850Z",
+      "targetFile": "Dreamrift.lua",
+      "mobsAdded": 4,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Harandar mobs": {
+      "completedAt": "2026-12-03T11:42:08.444Z",
+      "targetFile": "Harandar.lua",
+      "mobsAdded": 20,
+      "mobsExisting": 37,
+      "speciesAdded": 4
+    },
+    "Naigtal mobs": {
+      "completedAt": "2026-12-03T11:42:09.357Z",
+      "targetFile": "Naigtal.lua",
+      "mobsAdded": 3,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Val mobs": {
+      "completedAt": "2026-12-03T11:42:10.263Z",
+      "targetFile": "Val.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Vaults of Atal'Utek mobs": {
+      "completedAt": "2026-12-03T11:42:11.141Z",
+      "targetFile": "VaultsOfAtalUtek.lua",
+      "mobsAdded": 1,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Voidstorm mobs": {
+      "completedAt": "2026-12-03T11:42:13.670Z",
+      "targetFile": "Voidstorm.lua",
+      "mobsAdded": 17,
+      "mobsExisting": 37,
+      "speciesAdded": 2
+    },
+    "Zul'Aman mobs": {
+      "completedAt": "2026-12-03T11:42:18.210Z",
+      "targetFile": "ZulAman.lua",
+      "mobsAdded": 53,
+      "mobsExisting": 58,
+      "speciesAdded": 2
+    },
+    "Maisara Caverns mobs": {
+      "completedAt": "2026-12-03T11:42:19.855Z",
+      "targetFile": "MaisaraCaverns.lua",
+      "mobsAdded": 27,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "March on Quel'Danas mobs": {
+      "completedAt": "2026-12-03T11:42:20.783Z",
+      "targetFile": "MarchOnQuelDanas.lua",
+      "mobsAdded": 4,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Murder Row mobs": {
+      "completedAt": "2026-12-03T11:42:22.351Z",
+      "targetFile": "MurderRow.lua",
+      "mobsAdded": 24,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Nexus-Point Xenas mobs": {
+      "completedAt": "2026-12-03T11:42:23.958Z",
+      "targetFile": "NexusPointXenas.lua",
+      "mobsAdded": 22,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Sporefall mobs": {
+      "completedAt": "2026-12-03T11:42:24.841Z",
+      "targetFile": "Sporefall.lua",
+      "mobsAdded": 1,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Tidebound Grotto mobs": {
+      "completedAt": "2026-12-03T11:42:25.729Z",
+      "targetFile": "TideboundGrotto.lua",
+      "mobsAdded": 2,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Unbinding of Kith'ix mobs": {
+      "completedAt": "2026-12-03T11:42:26.609Z",
+      "targetFile": "UnbindingOfKithix.lua",
+      "mobsAdded": 1,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Venomous Abyss mobs": {
+      "completedAt": "2026-12-03T11:42:27.984Z",
+      "targetFile": "VenomousAbyss.lua",
+      "mobsAdded": 7,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Voidscar Arena mobs": {
+      "completedAt": "2026-12-03T11:42:29.814Z",
+      "targetFile": "VoidscarArena.lua",
+      "mobsAdded": 30,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Voidspire mobs": {
+      "completedAt": "2026-12-03T11:42:32.259Z",
+      "targetFile": "Voidspire.lua",
+      "mobsAdded": 37,
+      "mobsExisting": 5,
+      "speciesAdded": 0
+    },
+    "Windrunner Spire mobs": {
+      "completedAt": "2026-12-03T11:42:33.884Z",
+      "targetFile": "WindrunnerSpire.lua",
+      "mobsAdded": 27,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Zul'Aman (instance) mobs": {
+      "completedAt": "2026-12-03T11:42:36.473Z",
+      "targetFile": "ZulAmanInstance.lua",
+      "mobsAdded": 46,
+      "mobsExisting": 4,
+      "speciesAdded": 0
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-03T11:32:30.408Z"
+  "updatedAt": "2026-12-03T11:42:36.473Z"
 }

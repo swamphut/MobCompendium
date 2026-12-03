@@ -1226,12 +1226,13 @@ NS.RegisterSpecies("beaver", {
 -- === END: beaver ===
 
 -- === ENTRY: bloodworm ===
--- generated: ecd6a8aca3bc
+-- generated: b8c6516fe6d0
 NS.RegisterSpecies("bloodworm", {
     kind = "species",
     title = "Bloodworm",
     subtitle = "Species",
     source = "Bloodworm",
+    aliases = { "leech_worm" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "bloodworm" },
     facts = {},

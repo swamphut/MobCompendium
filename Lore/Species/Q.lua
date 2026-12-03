@@ -523,3 +523,22 @@ NS.RegisterSpecies("quilboar_brute", {
     },
 })
 -- === END: quilboar_brute ===
+
+-- === ENTRY: quill_bear ===
+-- generated: 7f85da369ecb
+NS.RegisterSpecies("quill_bear", {
+    kind = "species",
+    title = "Quill-bear",
+    subtitle = "Species",
+    source = "Quill-bear",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "quill-bear" },
+    facts = {},
+    summary = [=[
+        Quill-bears, or pangquills, are large beasts that somewhat resemble bears or pangolins—with similar heavy, knucklewalking builds, long tails, and long claws—but with bat-like head features and bodies covered in fur and quills rather than scales. They were among the fiercest predators in the primordial fauna of Mount Hyjal. The ancient haranir druids adopted their appearance for their bear form, allowing the haranir to rival and eventually tame the animals. Very few descendants of the original Hyjal quill-bears still exist. The few that do, such as Nahuut, live in Harandar alongside the Hara'ti, who honor the beasts.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: quill_bear ===

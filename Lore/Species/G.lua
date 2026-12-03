@@ -3284,3 +3284,32 @@ NS.RegisterSpecies("glowmite", {
     },
 })
 -- === END: glowmite ===
+
+-- === ENTRY: grimlynx ===
+-- generated: 425cca522ee3
+NS.RegisterSpecies("grimlynx", {
+    kind = "species",
+    title = "Grimlynx",
+    subtitle = "Species",
+    source = "Grimlynx",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "grimlynx" },
+    facts = {},
+    summary = [=[
+        Grimlynxes are a type of large fanged cat native to Harandar. They serve as racial mounts to the haranir.
+
+        Grimlynxes will eat beetles, which makes them good for pest control.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Grimlynxes are tameable as part of the whiptail pet family. This is an exotic family only usable by Beast Mastery hunters.
+
+                Since most grimlynxes are "friendly", there is currently only one who can be tamed: Rhazul, a rare mob located at the Den.
+            ]=],
+        },
+    },
+})
+-- === END: grimlynx ===

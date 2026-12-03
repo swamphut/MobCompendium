@@ -4227,3 +4227,26 @@ NS.RegisterSpecies("mechasaur", {
     },
 })
 -- === END: mechasaur ===
+
+-- === ENTRY: mukleech ===
+-- generated: 645e10d06240
+NS.RegisterSpecies("mukleech", {
+    kind = "species",
+    title = "Mukleech",
+    subtitle = "Species",
+    source = "Mukleech",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mukleech" },
+    facts = {},
+    summary = [=[
+        Muckleeches are a species of bloodthirsty insects native to the Leech Bog and other coastal areas of Zul'Aman. Their meat is favored by the beasts of the Amani tribe. They can often be seen feasting on animal corpses across the Leech Bog.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Mukleeches can be tamed as worms.]=],
+        },
+    },
+})
+-- === END: mukleech ===

@@ -1833,3 +1833,26 @@ NS.RegisterSpecies("pineshrew", {
     },
 })
 -- === END: pineshrew ===
+
+-- === ENTRY: potatoad ===
+-- generated: e9c7eae8b5f8
+NS.RegisterSpecies("potatoad", {
+    kind = "species",
+    title = "Potatoad",
+    subtitle = "Species",
+    source = "Potatoad",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "potatoad" },
+    facts = {},
+    summary = [=[Potatoads are toad-like florafaun found in Harandar.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Potatoads are tameable by hunters as part of the hopper family after acquiring Trials of the Florafaun Hunter.
+            ]=],
+        },
+    },
+})
+-- === END: potatoad ===

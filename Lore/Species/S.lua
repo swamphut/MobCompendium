@@ -6286,3 +6286,99 @@ NS.RegisterSpecies("stormrook", {
     },
 })
 -- === END: stormrook ===
+
+-- === ENTRY: skyfiend ===
+-- generated: 0903021d4160
+NS.RegisterSpecies("skyfiend", {
+    kind = "species",
+    title = "Skyfiend",
+    subtitle = "Species",
+    source = "Skyfiend",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skyfiend" },
+    facts = {},
+    summary = [=[Skyfiends are two-headed flying serpents found on the Coiled Isle in Zul'Aman.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Skyfiends belong to the Children of Ula'tek, serpents in the service of Malacrass and Ula'tek. During the War of Light and Shadow, the Children used skyfiends to transport abducted Witherbark villagers and defenders through the air. Some skyfiends spit venom from their heads, while Twinfang Harrowers can paralyze targets with numbing venom and breathe noxious gas.
+
+                The most vicious elder skyfiends lurk within the Venomous Abyss, surfacing to stalk prey along the shores of Atal'Utek before returning to their lairs.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Skyfiends are part of the Chimaera exotic pet family.]=],
+        },
+    },
+})
+-- === END: skyfiend ===
+
+-- === ENTRY: sporeglider ===
+-- generated: d62d1d51b856
+NS.RegisterSpecies("sporeglider", {
+    kind = "species",
+    title = "Sporeglider",
+    subtitle = "Species",
+    source = "Sporeglider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sporeglider" },
+    facts = {},
+    summary = [=[
+        Sporegliders are a type of large sporebat-like creature with six wings found in Harandar and Naigtal. Though they are sometimes also referred to as sporebats, they are distinct creatures from the ones found in Draenor and later Outland. They are used as mounts by the haranir. The Cerulean Sporeglider likes to gently nuzzle its riders. The Ruddy Sporeglider derived its striking hue from the fungus growing around Teldrassil's roots.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Sporegliders are tameable by hunters as part of the Sporebat pet family.]=],
+        },
+    },
+})
+-- === END: sporeglider ===
+
+-- === ENTRY: shredclaw ===
+-- generated: 1f37cf8e2f01
+NS.RegisterSpecies("shredclaw", {
+    kind = "species",
+    title = "Shredclaw",
+    subtitle = "Species",
+    source = "Shredclaw",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shredclaw" },
+    facts = {},
+    summary = [=[
+        Shredclaws are predatory beasts found throughout the Voidstorm. They are often seen hunting in packs and are known for their voracious appetites. Some shredclaws have embraced the power of the Void, constantly seeking greater strength and new prey to devour.
+
+        Despite their aggressive nature, shredclaws can be tamed and used as mounts. They were among the first creatures tamed in the Voidstorm, though their owners quickly learned not to leave them alone with other pets.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: shredclaw ===
+
+-- === ENTRY: skyfang ===
+-- generated: 41be342cd15e
+NS.RegisterSpecies("skyfang", {
+    kind = "species",
+    title = "Skyfang",
+    subtitle = "Species",
+    source = "Skyfang",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skyfang" },
+    facts = {},
+    summary = [=[
+        Skyfangs are venomous wind serpents native to the Coiled Isle and created by Ula'tek. These creatures are distinguished from normal wind serpents by their extra head plumage, secondary wings lower on their bodies, and a venomous stinger at the tip of their tails.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Skyfangs are tameable by hunters as part of the Wind Serpent pet family.]=],
+        },
+    },
+})
+-- === END: skyfang ===

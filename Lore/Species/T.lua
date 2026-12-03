@@ -650,12 +650,13 @@ NS.RegisterSpecies("training_dummy", {
 -- === END: training_dummy ===
 
 -- === ENTRY: treant ===
--- generated: 355c5a9e0f67
+-- generated: 5bfa6f89f5c4
 NS.RegisterSpecies("treant", {
     kind = "species",
     title = "Treant",
     subtitle = "Species",
     source = "Treant",
+    aliases = { "ent" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "treant" },
     facts = {
@@ -4171,3 +4172,24 @@ NS.RegisterSpecies("time_elemental", {
     },
 })
 -- === END: time_elemental ===
+
+-- === ENTRY: trigore ===
+-- generated: 3f2c75fc9e37
+NS.RegisterSpecies("trigore", {
+    kind = "species",
+    title = "Trigore",
+    subtitle = "Species",
+    source = "Trigore",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "trigore" },
+    facts = {},
+    summary = [=[Trigores are hydra-like beasts found in the Voidstorm.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Trigores are tameable by hunters as part of the Hydra pet family.]=],
+        },
+    },
+})
+-- === END: trigore ===

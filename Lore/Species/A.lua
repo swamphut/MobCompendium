@@ -2613,3 +2613,24 @@ NS.RegisterSpecies("arathi", {
     },
 })
 -- === END: arathi ===
+
+-- === ENTRY: amazard ===
+-- generated: 3db2936605f9
+NS.RegisterSpecies("amazard", {
+    kind = "species",
+    title = "Amazard",
+    subtitle = "Species",
+    source = "Amazard",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "amazard" },
+    facts = {},
+    summary = [=[Amazards are a species of large, spike-covered reptiles found in the coastal areas of Zul'Aman.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Amazards are tameable by hunters as part of the Lizard pet family.]=],
+        },
+    },
+})
+-- === END: amazard ===
