@@ -2109,3 +2109,129 @@ NS.RegisterSpecies("carrion_bird", {
     },
 })
 -- === END: carrion_bird ===
+
+-- === ENTRY: caribou ===
+-- generated: 098b0ca4808e
+NS.RegisterSpecies("caribou", {
+    kind = "species",
+    title = "Caribou",
+    subtitle = "Species",
+    source = "Caribou",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "caribou" },
+    facts = {},
+    summary = [=[
+        Caribou are large deer exclusively found in the Borean Tundra in Northrend. The taunka use steam-cured caribou leather to make watertight containers. The tuskarr hunt caribou for their meat. During the war against the Lich King, the caribou population was threatened with overhunting by trappers from the Nesingwary Safari led by Karen "I Don't Caribou" the Culler.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Caribou are tameable by hunters as part of the Stag pet family. Only two caribou are tameable: Marsh Caribou and Oil-soaked Caribou.
+            ]=],
+        },
+    },
+})
+-- === END: caribou ===
+
+-- === ENTRY: crystal_satyr ===
+-- generated: f037e8036c59
+NS.RegisterSpecies("crystal_satyr", {
+    kind = "species",
+    title = "Crystal satyr",
+    subtitle = "Species",
+    source = "Crystal satyr",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crystal satyr" },
+    creatureTypes = { "Humanoid" },
+    facts = {},
+    summary = [=[
+        Crystal satyrs are creatures found in Crystalsong Forest. They look similar to satyrs, but are not related to the satyr curse. Instead, they are the last living remnants of the Highborne city of Shandaral. When the Highborne accidentally crystallized the forest, 6,000 years BDP, many of them were transformed into twisted, maddened creatures that still roam the forest and attack anything they see.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Unbound Corrupter",
+        },
+        {
+            name = "Unbound Seer",
+        },
+        {
+            name = "Unbound Trickster",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: crystal_satyr ===
+
+-- === ENTRY: crystal_dryad ===
+-- generated: 9578d7961624
+NS.RegisterSpecies("crystal_dryad", {
+    kind = "species",
+    title = "Crystal dryad",
+    subtitle = "Species",
+    source = "Crystal dryad",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crystal dryad" },
+    facts = {},
+    summary = [=[
+        The crystal dryads are a race of crystal-like dryads or frost nymphs in Crystalsong Forest, the Nexus, Suramar, and Bonich.
+
+        The crystal dryads of Northrend were created when the Highborne of Shandaral stole and attempted to use magic from the blue dragonflight to disastrous results. The spell crystalized almost all life within Crystalsong Forest, then known as Moonsong Forest, leaving the survivors as half-crystalized creatures. Some of these dryads appear to be affiliated with the remnants of the Highborne, who were transformed into the crystal satyrs, under the Unbound. Some crystal dryads can be found lurking in the Singing Grove of the Nexus, where they watch over the arcane plant life.
+
+        The shardmaidens of the Shattered Locus are dryads who were twisted by the magic of the failed arcan'dor.
+
+        It is not explained why there are crystal dryads on Bonich, although it can be noted that they are not as aggressive as those on Azeroth.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                Crystal dryads are an offshoot race of dryads and as such, appear incredibly similar to their natural cousins, as a result of their magical exposure, their skin darkly-blue, their lower half body dark and their legs a shining bright violet color, their hair is spiky and purple and their eyes glow blue. Those in the Nexus and on Bonich have more white features.
+            ]=],
+        },
+    },
+})
+-- === END: crystal_dryad ===
+
+-- === ENTRY: clockwork_giant ===
+-- generated: 2817a6b5076f
+NS.RegisterSpecies("clockwork_giant", {
+    kind = "species",
+    title = "Clockwork giant",
+    subtitle = "Species",
+    source = "Clockwork giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "clockwork giant" },
+    creatureTypes = { "Giant", "Mechanical" },
+    facts = {},
+    summary = [=[Clockwork giants are gigantic mechanical clockworks.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: clockwork_giant ===
+
+-- === ENTRY: constellar ===
+-- generated: 3362c421ad14
+NS.RegisterSpecies("constellar", {
+    kind = "species",
+    title = "Constellar",
+    subtitle = "Species",
+    source = "Constellar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "constellar" },
+    facts = {},
+    summary = [=[
+        The constellar are a race of mysterious celestial beings who resemble large humanoid-shaped constellations. During the early ages of the universe, when the titan Pantheon brought order to countless planets throughout the Great Dark Beyond, their leader Aman'Thul called upon the constellar to observe the many worlds ordered by the Pantheon. The constellar stayed vigilant for any signs of instability, and, when necessary, initiated re-origination, a fail-safe procedure to scour a planet of life and reset its evolutionary process.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: constellar ===

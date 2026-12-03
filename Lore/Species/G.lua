@@ -135,12 +135,13 @@ NS.RegisterSpecies("ghoul", {
 -- === END: ghoul ===
 
 -- === ENTRY: gnome ===
--- generated: a0422d24fb37
+-- generated: ae809b79b505
 NS.RegisterSpecies("gnome", {
     kind = "species",
     title = "Gnome",
     subtitle = "Species",
     source = "Gnome",
+    aliases = { "undead_gnome" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "gnome" },
     facts = {
@@ -2727,3 +2728,64 @@ NS.RegisterSpecies("gorloc", {
     },
 })
 -- === END: gorloc ===
+
+-- === ENTRY: gas_cloud ===
+-- generated: a39571ebe274
+NS.RegisterSpecies("gas_cloud", {
+    kind = "species",
+    title = "Gas cloud",
+    subtitle = "Species",
+    source = "Gas cloud",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gas cloud" },
+    facts = {},
+    summary = [=[
+        A gas cloud is a small pocket of floating gas that forms in certain regions; its type of gas depends on its current location. They can be seen by anyone, and anyone with a Zapthrottle Mote Extractor in their bags can track them on the minimap, but only engineers using the Zapthrottle Mote Extractor can acquire the gas within. Unlike other resource nodes, gas clouds are mobile. Sometimes a cloud will be in an inaccessible location, in which case players need to wait for it to move into range before harvesting it.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Arcane Vortex",
+            location = "Netherstorm for Mote of Mana",
+            zones = { "Netherstorm", "Mote of Mana" },
+        },
+        {
+            name = "Felmist",
+            location = "Shadowmoon Valley for Mote of Shadow",
+            zones = { "Shadowmoon Valley", "Mote of Shadow" },
+        },
+        {
+            name = "Swamp Gas",
+            location = "Zangarmarsh and The Steamvault for Mote of Water",
+            zones = { "Zangarmarsh", "Steamvault", "Mote of Water" },
+        },
+        {
+            name = "Windy Clouds",
+            location = "Nagrand for Mote of Air",
+            zones = { "Nagrand", "Mote of Air" },
+        },
+        {
+            name = "Arctic Cloud",
+            location = "Howling Fjord, Dragonblight, Storm Peaks, and Icecrown produce Crystallized Air and Crystallized Water",
+            zones = { "Howling Fjord", "Dragonblight", "Storm Peaks", "Icecrown", "Crystallized Air", "Crystallized Water" },
+            requireName = true,
+        },
+        {
+            name = "Cinder Cloud",
+            location = "The Savage Thicket in Sholazar Basin, Cauldron of Flames in Wintergrasp, and Obsidian Dragonshrine in Dragonblight produce Crystallized Fire",
+            zones = { "Savage Thicket", "Sholazar Basin", "Cauldron of Flames", "Wintergrasp", "Obsidian Dragonshrine", "Dragonblight", "Crystallized Fire" },
+            requireName = true,
+        },
+        {
+            name = "Steam Cloud",
+            location = "Sholazar Basin and around the Geyser Fields and Scalding Pools in Borean Tundra produce Crystallized Fire and Crystallized Water",
+            zones = { "Sholazar Basin", "Geyser Fields", "Scalding Pools", "Borean Tundra", "Crystallized Fire", "Crystallized Water" },
+            requireName = true,
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: gas_cloud ===

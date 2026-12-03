@@ -1425,3 +1425,31 @@ NS.RegisterSpecies("voidstalker", {
     },
 })
 -- === END: voidstalker ===
+
+-- === ENTRY: vargul ===
+-- generated: ec4eed880221
+NS.RegisterSpecies("vargul", {
+    kind = "species",
+    title = "Vargul",
+    subtitle = "Species",
+    source = "Vargul",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "vargul" },
+    creatureTypes = { "Undead" },
+    facts = {
+        { "Faction", "Scourge, Independent" },
+    },
+    summary = [=[
+        The vargul are a type of undead vrykul. They have been raised into a lesser form of undeath because they were not found worthy by the Lich King. They are the losers of the challenge to "ascend" at Jotunheim, while the winners became one of the Ymirjar, the elite warrior caste created by King Ymiron in service of the Lich King. They are changed by Val'kyr after their failure.
+
+        Unlike other undead, they appear to retain some level of intelligence, and consequently many resent their fate. Thus, the major difference between vargul and lesser undead minions is that vargul still possess enough of their minds to despise being used for labor. Never will a vargul be pleased to be working aside skeletons or ghouls.
+
+        Except for the undead vrykul, the blighthounds and plaguetalons count among their ranks.
+
+        The Fleshrot vargul are encountered during the Island Expeditions.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: vargul ===

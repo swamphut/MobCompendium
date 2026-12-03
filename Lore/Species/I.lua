@@ -623,3 +623,401 @@ NS.RegisterSpecies("ice_giant", {
     },
 })
 -- === END: ice_giant ===
+
+-- === ENTRY: ice_revenant ===
+-- generated: 93b6222d786c
+NS.RegisterSpecies("ice_revenant", {
+    kind = "species",
+    title = "Ice revenant",
+    subtitle = "Species",
+    source = "Ice revenant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ice revenant" },
+    facts = {
+        { "Leader", "Neptulon (supposed)" },
+        { "Faction", "Neptulon's forces (supposed), Primalists, Independent, Formerly:, Old Gods' forces" },
+    },
+    summary = [=[Ice revenants are elemental revenants based around the element of ice.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Brittle Revenant",
+        },
+        {
+            name = "Disturbed Glacial Revenant",
+        },
+        {
+            name = "Eternal Watcher",
+        },
+        {
+            name = "Frozen Revenant",
+        },
+        {
+            name = "Frost Warder",
+        },
+        {
+            name = "Ice Revenant",
+        },
+        {
+            name = "Icebound Revenant",
+        },
+        {
+            name = "Icetouched Earthrager",
+        },
+        {
+            name = "Summoned Revenant",
+        },
+        {
+            name = "Winter Revenant",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ice_revenant ===
+
+-- === ENTRY: iron_dwarf ===
+-- generated: a1a2afab41fb
+NS.RegisterSpecies("iron_dwarf", {
+    kind = "species",
+    title = "Iron dwarf",
+    subtitle = "Species",
+    source = "Iron dwarf",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "iron dwarf" },
+    facts = {
+        { "Leader", "The Keepers" },
+        { "Faction", "Ulduar (Keepers), Titan-forged (Pantheon of Order), Formerly:, Iron army (Old Gods' forces)" },
+    },
+    summary = [=[
+        Iron dwarves, sometimes referred to simply as irons, are a type of titan-forged dwarf found in Northrend made of iron and etched with runes of power, with lightning pulsing beneath their thick, metallic skin. They can craft golems and cities made of metal. They are also capable of bending the stone giants to their will by the use of runes, similar to the ones that are etched into their own skin, and used these Runed Giants to wage war on the earthen and the giants of earth and stone.
+
+        After being corrupted by the Old God Yogg-Saron, who took control of the titan facility of Ulduar, Keeper Loken churned out entire armies of iron dwarves through the Forge of Wills. Following Loken's death and Yogg-Saron's defeat, they have then re-entered the service of the Keepers as evidenced in Ulduar during the Burning Legion's third invasion. The Ulduar Keepers then allied with Odyn and his Valarjar to combat the demons.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Stormforged",
+        },
+        {
+            name = "Dark Rune",
+        },
+        {
+            name = "Iron Rune",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                Their iron skins are etched with runes—and they use those runes to practice some powerful magic, including making rune golems.
+            ]=],
+        },
+        {
+            title = "Territories",
+            text = [=[
+                - Baelgun's Excavation Site, Howling Fjord
+                - Giants' Run, Howling Fjord
+                - Dun Argol, Grizzly Hills
+                - Thor Modan, Grizzly Hills
+                - Halls of Lightning wing of Ulduar, Storm Peaks
+                - Halls of Stone wing of Ulduar, Storm Peaks
+                - Narvir's Cradle, Storm Peaks
+                - Nidavelir, Storm Peaks
+                - Ivald's Ruin, Howling Fjord
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origin",
+            -- Mentioned: Forge of Wills, Keeper, Loken, Exploring Azeroth: Northrend, Thor Modan, stone giant
+            -- zones = { "" },
+            text = [=[
+                The iron dwarves are a people created by the mad Keeper Loken; he wanted an army to do his bidding and ask no questions.
+
+                Thousands of years ago, their capital, Thor Modan, was destroyed by the stone giants. The events surrounding the war are unknown, but the stone giants continue to bombard the city to this day to prevent its rebuilding; thus necessitating the iron dwarves to move to Dun Argol.
+
+                They took part in a great war against the earthen where Val'anyr, Hammer of Ancient Kings was shattered.
+
+                For thousands of years the imprisoned Old God Yogg-Saron was unable to do more than keeping the Keepers quiet and complacent inside Ulduar. His grasp on them was tenuous, and convincing them to directly help the Old God had proven fruitless in the past. It was not until Cho'gall of the Old God-worshiping Twilight's Hammer clan infiltrated Ulduar and weakened Yogg-Saron's chains that the entity's influence on the Keepers increased, becoming strong as iron. Yogg-Saron commanded Loken to create a new army from the Forge of Wills. In Loken's hands, the forge churned out legions of iron dwarves and vrykul who sought only bloodshed and war.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: war against the Lich King, Howling Fjord, Alliance, Horde, Explorers' League, Ivald's Ruin
+            -- zones = { "" },
+            text = [=[
+                At the time of the war against the Lich King, the iron dwarves in Howling Fjord picked fights with both the Alliance and the Horde. They attacked the Explorers' League at Ivald's Ruin and took control of Baelgun's Excavation Site, killing a lot of explorers who got stuck in the middle of the battle. During the infiltration of the Explorers' League, they received orders of Loken: They had to bury the fissures now in order to make silent and blind the earth.
+
+                The Grizzly Hills rune-smiths subjugated the stone behemoths and set them on the path of Ulduar to free their Father. In addition, the dwarves craftsmen constructed the war golem to stop the stone giants. However, the dwarves of Dun Argol, led by Iron Thane Furyhammer, started a war with the Horde. They won the first fight against them thanks to their iron golems. However, they have been defeated when their creations turned against them. Moreover, Thor Modan was besieged by the stone giants. Taking advantage of the siege, the Horde stole and killed many iron dwarves in the capital. Later, they fell under the attack of stone giants and earthen with the death of many iron dwarves and their leader, Iron Thane Argrum.
+
+                In the Storm Peaks, the iron dwarves took the Forge of Wills, Loken created an even larger army from scratch, and expelled the earthen from Ulduar. A party of them was looking for Norgannon's Core. They started by tracking Brann Bronzebeard into the frostborn territories, declaring war with them. Later, they assaulted the Frigid Tomb and the Foot Steppes but were stopped by the frostborn. Finally, they killed the keeper, Creteus, but didn't obtain Norgannon's Core. Another party, led by Valduran the Stormborn, was at war with the Dolomite Giants in Snowdrift Plains. In addition, they used three forges to construct an Iron Colossus. A coalition of adventurers and earthen defeated them and killed Valduran. Overseer Narvir stole The Heart of the Storm and gave life to the Iron Colossus. However, their creation has been defeated thank to jormungars' acid.
+
+                The iron dwarves were part of Ulduar's "primary defensive emplacements". Moreover, they occupied the Antechambers of Ulduar in order to defend the Iron Council. So, they defended Ulduar during the siege and helped Razorscale to fight the adventurers. Many of them have been defeated during the invasion of Ulduar and their delegate inside the Iron Council, Stormcaller Brundir, has been defeated.
+
+                Despite the defeat of both Loken and Yogg-Saron, there were still many iron troops throughout Northrend. Consequently, both Thorim and Mimiron were looking for a way to "fix" them.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Burning Legion, third invasion, Azeroth, Keeper, iron vrykul, earthen
+            -- zones = { "" },
+            text = [=[
+                By the time of the Burning Legion's third invasion of Azeroth, the iron dwarves have been integrated into Ulduar's defensive systems, serving the Keepers alongside the iron vrykul, the earthen, the frost giants and the mechagnomes. When Odyn attempted to unify the titan-forged, they were defending Ulduar against the demons. After the end of the siege, Dvalen Ironrune joined the Valarjar alongside the Battlelord.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Bronzebeard, Yogg-Saron, World of Warcraft: Exploring Azeroth: Northrend, Halls of Stone, Mina Stormsmith, Sjonnir The Ironshaper
+            -- zones = { "" },
+            text = [=[
+                During their travels through Northrend, the brothers Bronzebeard made note of the status of the iron dwarves. Thor Modan is still a ruin, the war with the stone giants and their earthen servants having continued on; even though the iron dwarves themselves have since joined with the titanic keepers and work with other factions of earthen. The defenses of Ulduar are noted to be still operational, watching over the defeated Yogg-Saron. The facility is still under repair from the previous Legion attack.
+
+                The iron dwarves maintain some presence at the Halls of Stone, with one being questioned by the Bronzebeard brothers as to the journey of their ancestor, Mina Stormsmith. The nameless iron dwarf claimed to have been present when Mina Stormsmith arrived 500 years ago; recanting the tale to them of how Sjonnir The Ironshaper attempted to have her destroyed. She came here to ask them to have her deceased brother "remade", but they refused and tried to kill her, as she was of flesh and therefore weak in their eyes. She fought wave after wave of iron dwarves until her axe shattered, but a spirit arrived in a wave of blinding light to save her from death. She then took up her broken weapon and fought her way out of Ulduar.
+
+                The iron dwarves remain steadfast as well within the Halls of Lightning, where a female iron dwarf has been appointed as the new overseer of the Iron Crucible with Volkhan's demise. She was noted by Brann Bronzebeard to be far more informative and talkative than the hostile fire giant had been.
+            ]=],
+        },
+    },
+})
+-- === END: iron_dwarf ===
+
+-- === ENTRY: iron_golem ===
+-- generated: 46d9b2356df1
+NS.RegisterSpecies("iron_golem", {
+    kind = "species",
+    title = "Iron golem",
+    subtitle = "Species",
+    source = "Iron golem",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "iron golem" },
+    facts = {},
+    summary = [=[
+        Iron golems are runic golems made of iron that were built by the iron dwarves as a part of the Iron army. They can be found throughout Northrend, such as in the Howling Fjord and Ulduar. They speak in Titan. Despite the defeat of both Loken and Yogg-Saron, there are still many iron troops throughout Northrend. Keepers Thorim and Mimiron are looking for a way to "fix" them.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Iron Rune Golems",
+        },
+        {
+            name = "Iron Rune Sentinels",
+        },
+        {
+            name = "Unrelenting Constructs",
+        },
+        {
+            name = "Perch Guardians",
+        },
+        {
+            name = "Brittle Golems",
+        },
+        {
+            name = "Charged War Golems",
+        },
+        {
+            name = "Depleted War Golems",
+        },
+        {
+            name = "Iron Golem Custodians",
+        },
+        {
+            name = "Lightning Constructs",
+        },
+        {
+            name = "Overlook Sentries",
+        },
+        {
+            name = "Raging Constructs",
+        },
+        {
+            name = "Runeforged Servants",
+        },
+        {
+            name = "Sholazar Guardians",
+        },
+        {
+            name = "Stormforged Constructs",
+        },
+        {
+            name = "Stormforged Decimators",
+        },
+        {
+            name = "Stormforged Eradicators",
+        },
+        {
+            name = "Stormforged Reavers",
+        },
+        {
+            name = "Stormforged War Golems",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - The Anvil
+                - Duronn the Runewrought
+                - Rustblood
+            ]=],
+        },
+    },
+})
+-- === END: iron_golem ===
+
+-- === ENTRY: iron_giant ===
+-- generated: 8b0f802a8f09
+NS.RegisterSpecies("iron_giant", {
+    kind = "species",
+    title = "Iron giant",
+    subtitle = "Species",
+    source = "Iron giant",
+    aliases = { "rune_giant" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "iron giant" },
+    creatureTypes = { "Giant" },
+    facts = {
+        { "Leader", "Unknown" },
+        { "Faction", "Pantheon of Order, Iron army (Old Gods' forces)" },
+    },
+    summary = [=[
+        Iron giants are a type of giant in Northrend. In ancient times, they were led by the keepers to make war on the Old Gods and free Azeroth from their will.
+
+        In the Iron army, they were allied with the iron dwarves and iron vrykul in the service of Loken, their creator. As such, they were at war with the frost giants, earthen, and frostborn. Stone giants, such as Archavon the Stone Watcher, are another form of giant and were often found enthralled by Loken.
+
+        Despite the defeat of both Loken and Yogg-Saron, there are still many iron troops throughout Northrend. Thorim and Mimiron are looking for a way to "fix" them.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ancient Rune Giant",
+        },
+        {
+            name = "Dark Rune Giant",
+        },
+        {
+            name = "Dead Iron Giant",
+        },
+        {
+            name = "Iron Behemoth",
+        },
+        {
+            name = "Iron Sentinel",
+        },
+        {
+            name = "Stormforged Giant",
+        },
+        {
+            name = "Stormforged Iron Giant",
+        },
+        {
+            name = "Ulduar Colossus",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: iron_giant ===
+
+-- === ENTRY: iron_vrykul ===
+-- generated: 9b4a5ee2daca
+NS.RegisterSpecies("iron_vrykul", {
+    kind = "species",
+    title = "Iron vrykul",
+    subtitle = "Species",
+    source = "Iron vrykul",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "iron vrykul" },
+    facts = {
+        { "Leader", "The Keepers, Odyn" },
+        { "Faction", "Ulduar (Keepers), Valarjar, Titan-forged (Pantheon of Order), Formerly:, Iron army (Old Gods' forces)" },
+    },
+    summary = [=[
+        Iron vrykul are the original form of the vrykul, before they were afflicted with the Curse of Flesh. They were created by the titan Keepers from the Forge of Wills, in the Halls of Stone wing of Ulduar, alongside many other titan-forged such as the earthen. Keeper Loken, corrupted by the Old God Yogg-Saron who took control of the titan facility of Ulduar, churned out entire armies of iron vrykul through the Forge of Wills. Following Loken's death and Yogg-Saron's defeat, they have then re-entered the service of the Keepers as evidenced in Ulduar during the Burning Legion's third invasion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Ancient history",
+            -- Mentioned: titan, World of Warcraft: The Magazine Volume II Issue I, Azeroth, Old God, keeper, Forge of Wills
+            -- zones = { "" },
+            text = [=[
+                The vrykul were created by the titans during the ordering of Azeroth. After the defeat of the Old Gods on Azeroth, the keepers crafted with the help of the Forge of Wills a second generation of titan-forged, amongst them the iron-skinned vrykul. Their task was to safeguard the Keeper's holding alongside the chiseled tol'vir. The vrykul revered their creators and worshiped them as gods. They were aware to at least some extent of the events which took place in that period, including Tyr's battle with the mighty Galakrond, and incorporated at least some of their exploits during that period into their legends and mythology.
+
+                After the creation of the Dragon Aspects, an army of vrykul was created by Odyn in order to protect Azeroth. Odyn turned the titan-forged Helya in the first of the Val'kyr against her will, to give her the power to bring back the souls of dead vrykul from the shadowlands. Helya went on to create more Val'kyr from female vrykul to help her with her duty. Then Odyn and Helya created the Halls of Valor, and all vrykul received a call: those who proved their bravery by dying in a glorious battle, would live again in his hall in a storm-forged body. The valarjar was created.
+
+                The vrykul considered Stormheim as their ancestral land, probably living there before moving to Northrend. As time went by, vrykul began separating into several small clans, most of them recognizing a central king as their ruler. Though they were warlike creatures, most of the clans avoided direct confrontation. The Winterskorn clan was an exception, believing that in order to reach the Halls of Valor they needed to develop a culture of violence and aggression.
+
+                The Hyldnir frost vrykul became at some point the loyal servants and helpers of keeper Thorim. Along with the frost giant faction known as the Sons of Hodir, they helped Thorim guard and protect Ulduar. However, this ended when Thorim's wife, a Hyldnir vrykul called Sif, was slain by Loken, Thorim's brother. A war between the Hyldnir and the Sons of Hodir started after Thorim brutally attacked the ice giants that were framed for the death of Sif. Thorim exiled himself to Temple of Storms in grief, but the war between the Hyldnir and the Sons of Hodir continued for many millennia to come.
+
+                With Thorim gone and wishing to avoid the Winterskorn's war, the Sturmvyn clan led by Cyrce left the Storm Peaks and settled in the area that would become the Siren Isle.
+            ]=],
+        },
+        {
+            title = "The sealing of the Halls of Valor",
+            -- Mentioned: Odyn, Helheim, Kvaldir, An Unworthy Task, Helarjar, Scavenging the Shallows
+            -- zones = { "" },
+            text = [=[
+                In order to neutralize keeper Odyn, Loken helped Helya be free of Odyn's control. Helya resented Odyn deeply for forcing her to become a Val'kyr against her will. Helya then used her powers to seal off the Halls of Valor and the inhabitants within. Only a few Valarjar were outside of the Halls of Valor when Helya attacked. Though Odyn and his Valarjar could not leave the Halls, Odyn continued bringing the souls of worthy vrykul to increase the ranks of his Valarjar. Helya, meanwhile, went on to create a mist-shrouded home for herself and some Val'kyr that followed her, known as Helheim. This realm would become the final destination for many vrykul spirits after death, as Helya started using her Val'kyr to wrest away the spirits of dead vrykul from the Val'kyr that had remained loyal to Odyn. Though trapped, Odyn and his Val'kyr were still powerful, so most of the spirits Helya ended up taking to Helheim were the ones of those deemed unworthy by Odyn's judgment.
+
+                Over several millennia, Helya claimed as many souls of slain vrykul as she could, and her ranks of Kvaldir--corrupted, undead vrykul--continued to swell. Helya tasked the kvaldir with dragging the souls of the unworthy and dishonorable vrykul to Helheim. After a while, Helya began to go after the souls of not just the heroic vrykul dead but also the living. Any vrykul who seemed poised to learn the truth about the conflict between Helya and Odyn became a target, and she had her Kvaldir slay them with ruthless efficiency. She started to raise her own champions, the Helarjar of Helheim, and she had them search Azeroth for her enemies. Helya sent them to kill vrykul in order to rob their unjudged souls, and either trap them in Helheim or convert them into kvaldir, thus robbing Odyn of his champions. Any spirits that ended up in Helya's care suffered greatly. Helheim was torment for vrykul heroes, who found themselves transformed into Kvaldir even if they had been worthy of entering the Halls of Valor as Valarjar. Many of these vrykul became more dangerous in death than they had been in life. Empowered by Helya and afraid of disappointing her, they zealously obeyed her commands.
+            ]=],
+        },
+        {
+            title = "Recovering Stormheim",
+            -- Mentioned: Halls of Valor, Stormheim, Broken Isles, Highborne, night elves, Magnar Icebreaker
+            -- zones = { "" },
+            text = [=[
+                After the sealing of the Halls of Valor, some vrykul came to believe that their path to a glorious afterlife with Odyn would be cleared if they once again held their ancestral home of Stormheim. Stormheim, on what would later be known as the Broken Isles, was however occupied by Highborne night elves. The vrykul hero and king Magnar Icebreaker led a massive attack on Stormheim, surprising the Highborne with their ferocity. For weeks the elves and vrykul skirmished, with Magnar leading the charge. The vrykul's assault scored immediate victories and gave them enough momentum to push the Highborne out of their city. The elves' last chance to reclaim Stormheim happened at the Battle of Suramar Pass, but in the end the vrykul stood victorious. The Highborne were forced to flee and never made a claim upon Stormheim again. The vrykul had to fight some traitors loyal to Helya and her Helarjar forces, which tried to wrestle Stormheim from the vrykul. Though Magnar and his sons were killed, the vrykul were able to prevent the Helarjar from claiming Stormheim.
+
+                The largest clan to settle in Stormheim was the Tideskorn, while other groups included the Bonespeakers, mystics that tended to the graves of Vrykul heroes. The Stormheim vrykul, being cut off from their Northrend kin, elected a new king to lead them. Magnar and the many different kings that followed were buried either in the Tomb of the Old Kings or in the Field of Fallen Kings. The Val'kyr Eyir created a new group of female vrykul in Stormheim, the Valkyra, who aspire to become Val'kyr and serve under Odyn in the Halls of Valor.
+            ]=],
+        },
+        {
+            title = "The Winterskorn War",
+            -- Mentioned: silver hand, Ulduar, Loken, fire giant, Ignis, Volkhan
+            -- zones = { "" },
+            text = [=[
+                After the titan-forged were exiled from Ulduar by the betrayer Loken, the fire giants Ignis and Volkhan took control of the Winterskorn clan and fortified their metal hides with enchanted armor in a desire to conquer the Storm Peaks. However, the Curse of Flesh began to spread among the vrykul, changing their metal skin into the flesh. In order to bridge this weakness, Ignis and Volkhan constructed an army of molten giants to help the vrykul in the war. The massive army attacked the earthens, starting the Winterskorn War. It was only thanks to the help of Tyr, Archaedas and Ironaya that the earthen drove them back. Tyr, alongside his companion Archaedas, forged a shield named Truthguard and gave it to a vrykul champion named Yrgrim the Truthseeker to help expose Loken's treachery. This allowed them to convert many vrykul to their cause.
+
+                Ignis and Volkhan didn't abandon the war, however; they enslaved the proto-dragons to help the vrykul in the war, and renewed their attack. After losing more and more ground to the Winterskorn army, Tyr decided they needed more help. He was able to convince the Dragon Aspects to help them put an end to the war. Thanks to the combined powers of Ysera and Nozdormu, the Winterskorn vrykul were trapped in a mist and fell into a deep sleep for several millennia. They were locked away in tomb cities across what would later become Northrend. However, the curse of flesh continued to warp the sleeping vrykul and when they woke, thousands of years later, they were nothing more than beings of flesh and blood.
+
+                After the war, Tyr and his companions stole the Discs of Norgannon from Loken, and rounded up titan-forged that would follow them away from Ulduar, in order to analyze the data and plan a way to stop Loken. Among these people were some vrykul that decided to follow Tyr. After the group had traveled a long way south and were in the area currently known as Tirisfal Glades, C'Thraxxi monsters sent by Loken caught up with them. Tyr fought them and sacrificed his life to stop them. His companions and the rest of the group continued their journey further south, but the vrykul were so moved with Tyr's sacrifice that they decided to stay behind and guard his tomb forever. They named the area Tirisfal, which in their language meant "Tyr's Fall". Some of these vrykul formed a secretive group, Tyr's Guard, to protect the tomb forever.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Ulduar, Old God, Yogg-Saron, Keeper, Cho'gall, Twilight's Hammer clan
+            -- zones = { "" },
+            text = [=[
+                For thousands of years, the imprisoned Old God Yogg-Saron was unable to do more than keeping the Keepers quiet and complacent inside Ulduar. His grasp on them was tenuous, and convincing them to directly help the Old God had proven fruitless in the past. It was not until Cho'gall of the Old God-worshiping Twilight's Hammer clan infiltrated Ulduar and weakened Yogg-Saron's chains that the entity's influence on the Keepers increased, becoming strong as iron. Yogg-Saron commanded Loken to create a new army from the Forge of Wills. In Loken's hands, the forge churned out legions of iron dwarves and iron vrykul who sought only bloodshed and war.
+
+                These corrupted iron dwarves, iron giants and iron vrykul formed Loken's army of iron. The creator of these new iron vrykul is the fire giant named Volkhan, who can be seen forging new additions to the iron vrykul army in the Iron Crucible inside the Halls of Lightning. At the time, Sjonnir The Ironshaper was Loken's right-hand iron vrykul in Ulduar; he was in charge of the Forge of Wills, and by all accounts eager to use it to make more iron creations for his master, until he was killed by the adventurers. Iron vrykul were also stored below the Forge of Wills.
+
+                Despite the defeat of both Loken and Yogg-Saron, there were still many iron troops throughout Northrend. Consequently, both Thorim and Mimiron were looking for a way to "fix" them.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Burning Legion, third invasion, Azeroth, Ulduar, Keeper, iron dwarves
+            -- zones = { "" },
+            text = [=[
+                By the time of the Burning Legion's third invasion of Azeroth, the iron vrykul have been integrated into Ulduar's defensive systems, serving the Keepers alongside the iron dwarves, the earthen, the frost giants and the mechagnomes. When Odyn attempted to unify the titan-forged, they were defending Ulduar against the demons.
+            ]=],
+        },
+    },
+})
+-- === END: iron_vrykul ===

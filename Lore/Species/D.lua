@@ -1036,13 +1036,13 @@ NS.RegisterSpecies("dragonhawk", {
 -- === END: dragonhawk ===
 
 -- === ENTRY: dragonspawn ===
--- generated: 431fcd702217
+-- generated: fb2c2c28c7f7
 NS.RegisterSpecies("dragonspawn", {
     kind = "species",
     title = "Dragonspawn",
     subtitle = "Species",
     source = "Dragonspawn",
-    aliases = { "black_dragonspawn", "infinite_dragonspawn", "green_dragonspawn", "twilight_dragonspawn", "blue_dragonspawn" },
+    aliases = { "black_dragonspawn", "infinite_dragonspawn", "green_dragonspawn", "twilight_dragonspawn", "blue_dragonspawn", "red_dragonspawn" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "dragonspawn" },
     facts = {
@@ -1168,13 +1168,13 @@ NS.RegisterSpecies("dragonspawn", {
 -- === END: dragonspawn ===
 
 -- === ENTRY: drakonid ===
--- generated: a5e2592562cd
+-- generated: 0791e094d0ef
 NS.RegisterSpecies("drakonid", {
     kind = "species",
     title = "Drakonid",
     subtitle = "Species",
     source = "Drakonid",
-    aliases = { "black_drakonid", "twilight_drakonid", "blue_drakonid", "infinite_drakonid" },
+    aliases = { "black_drakonid", "twilight_drakonid", "blue_drakonid", "infinite_drakonid", "red_drakonid" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "drakonid" },
     facts = {
@@ -3137,3 +3137,80 @@ NS.RegisterSpecies("djinn", {
     },
 })
 -- === END: djinn ===
+
+-- === ENTRY: death_revenant ===
+-- generated: bc565b85fd6e
+NS.RegisterSpecies("death_revenant", {
+    kind = "species",
+    title = "Death revenant",
+    subtitle = "Species",
+    source = "Death revenant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "death revenant" },
+    creatureTypes = { "Elemental" },
+    facts = {
+        { "Faction", "Scourge, Independent" },
+    },
+    summary = [=[
+        Death revenants are a type of revenant based around the concept of death.
+
+        During the Third War, Tyrande Whisperwind, Malfurion Stormrage, and the Sentinels encountered an elemental spirit who had arisen and corrupted a glade in Winterspring Valley. When they found the death revenant, they had to kill it in order to clean the forest and stop the endless spawn of undead and corrupted treants.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Deathbringer Revenant",
+        },
+        {
+            name = "Shadow Revenant",
+        },
+        {
+            name = "Death Revenant",
+            location = "The Dungeon and Underground tilesets",
+            zones = { "Dungeon", "Underground tilesets" },
+        },
+        {
+            name = "Death Revenant (during The Druids Arise mission)",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: death_revenant ===
+
+-- === ENTRY: deathcharger ===
+-- generated: adc2417709e9
+NS.RegisterSpecies("deathcharger", {
+    kind = "species",
+    title = "Deathcharger",
+    subtitle = "Species",
+    source = "Deathcharger",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "deathcharger" },
+    facts = {},
+    summary = [=[
+        Deathchargers are the risen horse mounts of death knights. Many are classified as undead, although some are classified as demons or beasts.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Acherus Deathcharger",
+        },
+        {
+            name = "Deathcharger Steed",
+        },
+        {
+            name = "Scourge Deathcharger",
+        },
+        {
+            name = "Spectral Horse",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: deathcharger ===

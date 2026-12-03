@@ -1824,13 +1824,13 @@ NS.RegisterSpecies("badger", {
 -- === END: badger ===
 
 -- === ENTRY: blue_dragon ===
--- generated: ecfdfeaeaace
+-- generated: ce1e49327224
 NS.RegisterSpecies("blue_dragon", {
     kind = "species",
     title = "Blue dragon",
     subtitle = "Species",
     source = "Blue dragon",
-    aliases = { "blue_drake", "blue_whelp" },
+    aliases = { "blue_drake", "blue_whelp", "blue_wyrm" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "blue dragon" },
     facts = {},

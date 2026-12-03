@@ -1715,3 +1715,47 @@ NS.RegisterSpecies("avatar_of_vengeance", {
     },
 })
 -- === END: avatar_of_vengeance ===
+
+-- === ENTRY: aranasi ===
+-- generated: ad531fb91ed3
+NS.RegisterSpecies("aranasi", {
+    kind = "species",
+    title = "Aranasi",
+    subtitle = "Species",
+    source = "Aranasi",
+    aliases = { "aranasi_spiderling" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "aranasi" },
+    facts = {
+        { "Leader", "Sargeras" },
+        { "Faction", "Burning Legion" },
+    },
+    summary = [=[
+        The aranasi are a race of arachnid demons. Their origins are not fully understood - scholars who have studied the Burning Legion speculate that they are the remnants of a forgotten race on a world long ago conquered by the armies of Sargeras.
+
+        Some aranasi appear to look like typical spiders, while others have a partially humanoid appearance resembling nerubians or fire spiders, and some have an even more humanoid appearance, standing on two legs with wing-like structures on their backs. At least some aranasi have potent venom sacs that secrete violet toxins.
+
+        Pools of an orange fel-like substance can be found in their lairs, though what this is is unknown. Near the Lost Temple it is "slag" (Cooling Slag Globules come from it), but unrelated to the aranasi.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Broods",
+    subgroups = {
+        {
+            name = "Felcrawler",
+        },
+        {
+            name = "Felsurge",
+        },
+        {
+            name = "Venomhide",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Aranasi broodlings are tameable by hunters as part of the Spider pet family.]=],
+        },
+    },
+})
+-- === END: aranasi ===

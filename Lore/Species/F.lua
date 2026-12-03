@@ -3248,3 +3248,411 @@ NS.RegisterSpecies("frost_wyrm", {
     },
 })
 -- === END: frost_wyrm ===
+
+-- === ENTRY: frost_nymph ===
+-- generated: 9db1b63d4703
+NS.RegisterSpecies("frost_nymph", {
+    kind = "species",
+    title = "Frost nymph",
+    subtitle = "Species",
+    source = "Frost nymph",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "frost nymph" },
+    facts = {
+        { "Leader", "Unknown Queen" },
+        { "Environment", "Cold forests" },
+        { "Faction", "Independent, D.E.H.T.A. (Cenarion Circle), Night elves (Alliance)" },
+    },
+    summary = [=[
+        Frost nymphs are a race that have apparently evolved from dryads, and are found in cold regions, such as Northrend.
+
+        Frost nymphs are a frosty subrace of dryads. They are very playful and frolic around the frozen woods of Northrend and have snowball fights. They also, like dryads, care deeply about their forest homes and nature's splendors and will viciously protect it from any harmful force that arrives into their territories. Frost nymphs are also very friendly to those who help them and their lands and will ask for help from the toughest of travelers. They also retain a strong relation with night elves like their dryad cousins and have the same body shape of a woodland animal and a night elven woman.
+
+        The term nymph is interchangeable with dryad. Nymphs are a wilder variation.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Chill Nymph",
+        },
+        {
+            name = "Frost Nymph",
+        },
+        {
+            name = "Lifewarden Nymph",
+        },
+        {
+            name = "Misguided Nymph",
+        },
+        {
+            name = "Winter's Sister",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: frost_nymph ===
+
+-- === ENTRY: frost_vrykul ===
+-- generated: 3584c03af491
+NS.RegisterSpecies("frost_vrykul", {
+    kind = "species",
+    title = "Frost vrykul",
+    subtitle = "Species",
+    source = "Frost vrykul",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "frost vrykul" },
+    facts = {
+        { "Leader", "Thorim" },
+        { "Faction", "Scourge, Thorim" },
+    },
+    summary = [=[
+        Frost vrykul are a variant of vrykul. They look like vrykul, except their skin is blue and layered with frost. Frost vrykul may be a race, but the Ymirjar frost vrykul may be a frozen form of undead unrelated to the all-female hyldnir vrykul.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Ymirheim Chosen Warrior",
+        },
+        {
+            name = "Ymirjar Skycaller",
+        },
+        {
+            name = "Ymirjar Warlord",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Factions",
+            text = [=[Two major populations of frost vrykul are known to exist:]=],
+        },
+        {
+            title = "Hyldnir",
+            text = [=[
+                The hyldnir are an entirely female population of frost vrykul, located in the Storm Peaks. They inhabit Sifreldar Village, Brunnhildar Village, and Valkyrion.
+
+                Brunnhildar Village is located in the eastern area of the Storm Peaks, and the vrykul there retain their ancestral loyalty to Thorim. They seem to despise males of every race. With females they seem to be more merciful. Captured males are either put to death or enslaved, regardless whether or not they're vrykul.
+
+                Members of this population compete against each other in the Hyldsmeet, the winner of which is entitled to an "audience" with Thorim. It is unknown what happens to those that fail the Hyldsmeet. They are particularly opposed to the frost vrykul of Valkyrion, whom they consider traitors for allying with the Lich King.
+
+                In Valkyrion, located in the western area of the Storm Peaks, the hyldnir there are loyal to the Lich King. They hope to "accept the Lich King's gift" and be transformed into val'kyr. Those who are judged worthy here by the Lich King will become Val'kyr. Also present in the village is a breeding area for Blighted Proto-Drakes.
+            ]=],
+        },
+        {
+            title = "Ymirjar",
+            text = [=[
+                Located in central Icecrown, Ymirheim is populated by both male and female frost vrykul. This population, called the Ymirjar, are undead and allied with the Lich King. These were vrykul who traveled to Jotunheim and fought at Valhalas. The winners of this competition are taken to Ymirheim and become Ymirjar. The losers become vargul.
+
+                Unlike many of the Lich King's minions, the frost vrykul appear to retain their intelligence and free will, serving their master of their own volition in the hopes of gaining the Lich King's favor and being turned into higher order undead. Vargul are a more standard form of undead.
+
+                It is unknown if all, or any, ymirjar were frost vrykul to begin with, or gain that form upon undeath. Non-frost vrykul, such as Halfdan the Ice-Hearted, are "judged" by the Val'kyr, but are not shown to change into anything.
+
+                Though the ymirjar seem to serve the Lich King exclusively, the hyldnir serve Thorim and believe those live in Valkyrion are traitors. It is unknown what the hyldnir think of the ymirjar.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                The frost vrykul believe that wearing a necklace of polar bear claws will grant them otherworldly strength.
+            ]=],
+        },
+    },
+})
+-- === END: frost_vrykul ===
+
+-- === ENTRY: fire_giant ===
+-- generated: 8cdbe7245f38
+NS.RegisterSpecies("fire_giant", {
+    kind = "species",
+    title = "Fire giant",
+    subtitle = "Species",
+    source = "Fire giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fire giant" },
+    creatureTypes = { "Giant" },
+    facts = {
+        { "Leader", "The Keepers" },
+        { "Faction", "Ulduar (Keepers), Titan-forged (Pantheon of Order), Formerly:, Iron army (Old Gods' forces)" },
+    },
+    summary = [=[
+        Fire giants are a type of giant found in Northrend. As the name suggests, they are associated with fire and are recognizable by their smelting pot belt buckles, stovepipe helms, and dragonhide cloaks. Brann Bronzebeard claims that fire giants are creations of the titans.
+
+        Since the corruption by Yogg-Saron, most known fire giants were servants of the Loken, with Ignis and Volkhan both directly created by the mad keeper. The fire giants were under the order of Loken to produce soldiers for the iron army.
+
+        Following the defeat of Yogg-Saron and Loken, the Keepers brought back Ignis by their side to work in Ulduar's forges.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: fire_giant ===
+
+-- === ENTRY: frostborn ===
+-- generated: e7e46c6f707e
+NS.RegisterSpecies("frostborn", {
+    kind = "species",
+    title = "Frostborn",
+    subtitle = "Species",
+    source = "Frostborn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "frostborn" },
+    facts = {
+        { "Leader", "King Velog Icebellow" },
+        { "Faction", "The Frostborn, Alliance Vanguard, Alliance, Independent" },
+    },
+    summary = [=[
+        The Frostborn (also spelled the frostborn, sometimes spelled frostborne and also known as frost dwarves, and Frostborn dwarves) are a race and a faction of dwarves native to the Storm Peaks. They have recently befriended members of the Explorers' League, and although they have differences with their dwarven brethren, they welcome Alliance members within their settlements.
+
+        They were led by Yorg Stormheart, "King of the Frostborn", who ruled over them from the mighty Frosthold in the Storm Peaks. This changed when Yorg recovered his memories, which he had lost some years back, and remembered that he was Muradin Bronzebeard, a dwarf from the Bronzebeard clan of Ironforge. After the war against the Lich King, Muradin decided to return home with his brothers, so he left Velog Icebellow in charge of the leadership of the frostborn in his absence.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                The frostborn are similar to conventional dwarves, with an exception being that their skin is an icy blue. Glorthal Stiffbeard has snow-white skin, a trait shared with the frostborn skins used in Heroes of the Storm; signifying not all of their race is blue-skinned. Upon even closer examination, the frostborn have similar marks on them as those of the earthen. According to Brann Bronzebeard, the Frostborn descend from earthen the same way that the rest of dwarven kind do; possibly having retained these markings rather than having abandoned them as the rest of dwarf kind has.
+
+                While no female frostborn appear alive in game, frozen corpses of them can be found at Thunderfall. They, just as with the male frost dwarves, look similar to normal dwarves. While none are shown in game, the historian of Frosthold is noted as female; so they appear to still be present in frost dwarf society. The lack of female frostborn is likely due to the fact that the Frostborn use several skins previously reserved for the earthen, which female dwarf models do not possess.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                A tradition of the Frostborn is to name the weapon they use after the person they carry it for. They also write on their weapons what is most important to them, telling the world what and who they fight for. This tradition was later passed on to the Bronzebeard Clan by Mina Stormsmith.
+
+                According to Muradin, one of the Frostborn's lessons is "The avalanche will fall as it wills, but you dig yourself out of the snow."
+            ]=],
+        },
+        {
+            title = "Warfare and tactics",
+            text = [=[
+                From the immortalized battlefield of Thunderfall, many aspects of Frostborn battle techniques against their larger foes can be seen.
+
+                The women of the race seem to be specialists in ranged combat, as they can be found leading the ranged battalions of female and male Frostborn, as well as being the sole healers on the battlefield. These ranged battalions consisted of bowmen and riflemen, the riflemen being somewhat scarce but present nonetheless. These groups usually formed by their siege weaponry, ballistae, and seemed to slowly push forward as evidenced by the tactics used by the frontlines to guard those who moved forward (see below).
+
+                While mostly on the front lines, men would be in charge of loading and firing the ballistae, while some were part of the ranged battalions with the women. On the frontlines the men would swarm their enemies, using a variety of melee weapons, as well as utilizing spears to throw at their enemies from afar. Unlike the ranged battalions, spearmen were often men from the frontlines, throwing a secondary weapon to attack their enemy as they moved in. As stated previously, the ranged battalions would slowly move forward, those who did were often shielded by a barricade of men, who utilized large shields to defend against the large clubs of the frost giants, which could easily kill the dwarves without the defenses. The Frostborn utilized their enemies large size by using nearby objects as a way to jump onto their enemies and attack the foe from on top of it.
+
+                Joined with the frontlines were the cavalry of the Frostborn, which were men armed with large polearms riding bears into battle.
+            ]=],
+        },
+        {
+            title = "Weaponry",
+            text = [=[
+                The Frostborn are seen using various melee weapons, from swords to axes to even polearms. From the evidence of the battle of Thunderfall, their ranged weaponry at the time mainly consisted of bows, but riflemen could also be found. The men on the front lines would hurl spears at their enemies while moving in when the opportunity presented itself.
+
+                Frostborn used bears as ground mounts to ride into battle on, as well as ballistae to fire at their enemies. Stormcrest Eagles seem to have replaced the bears as a mount, their ability to fly would prove much more useful in the mountains of the Storm Peaks, while a land mount would have limited use for travel in the area.
+            ]=],
+        },
+        {
+            title = "Mounts",
+            text = [=[
+                As the Wildhammers did with gryphons after moving to the Hinterlands, the frostborn have developed a special bond with a flying creature, the Stormcrest Eagle. These eagles are abnormally larger than any other species of eagles and are very resilient, due to them having to make their home in the harsh Storm Peaks, which is similar to the frostborn's situation. The frostborn ride these great beasts as flying mounts. The frostborn have also been known to breed these eagles, since Stormcrest Hatchlings can be found at Frosthold.
+
+                From the battle of Thunderfall, it seems that the frostborn used bear mounts at one time, likely Icemaw bears, due to their being the only bears native to the region. They were used as the mounts for the frostborn's ground cavalry, and aside from the battle of Thunderfall they have not been seen used again. Likely they have been replaced by the Stormcrest eagles completely due to the Storm Peaks being difficult to manage on foot, while air travel is much easier.
+
+                They also use white worgs called frosthounds for tracking.
+            ]=],
+        },
+        {
+            title = "Named",
+            text = [=[
+                - Yorg Stormheart
+                - Velog Icebellow
+                - Faldorf Bitterchill
+                - Brandig
+                - Fjorlin Frostbrow
+                - Drom Frostgrip
+                - Glorthal Stiffbeard
+            ]=],
+        },
+        {
+            title = "Unnamed",
+            text = [=[
+                - Frostborn Axemasters
+                - Frostborn Iceshapers
+                - Frostborn Scouts
+                - Frostborn Stormriders
+                - Restless Frostborn Ghosts
+                - Restless Frostborn Warriors
+                - Frosthounds
+            ]=],
+        },
+        {
+            title = "Reputation description",
+            text = [=[
+                This mysterious race of frost dwarves makes their home in the Storm Peaks. They've recently befriended members of the Explorers' League and welcome Alliance members within their settlements.
+            ]=],
+        },
+        {
+            title = "Guide",
+            text = [=[
+                Reputation with the Frostborn is gained by completing their non-repeatable quests and their one daily quest. The daily quest Pushed Too Far is given by Fjorlin Frostbrow at Frosthold. Upon completion, the quest awards 250 reputation.
+
+                As of patch 3.3, all Alliance Vanguard factions receive spillover rep from quests and 5-man dungeons. This negates the need for doing solely Frostborn dailies to reach exalted.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Brann Bronzebeard, Uldaman, Storm Peaks, Frosthold, Ulduar, World of Warcraft: The Magazine Volume 2 Issue 1
+            -- zones = { "" },
+            text = [=[
+                The Frostborn are a faction of frost dwarves, having been discovered during . Brann Bronzebeard previously speculated that they migrated from Uldaman to the Storm Peaks with many making Frosthold their home, since there are no records of them in Ulduar. This was later proven incorrect, as according to Velog Icebellow, they descend from the earthen of Northrend.
+
+                Ages ago, after being corrupted by Yogg-Saron, the Keeper Loken killed his brother's wife Sif, and tricked Thorim into believing that King Arngrim and the frost giants were responsible. In a fit of rage, Thorim threw his hammer, Krolmir, at Arngrim, who was in the middle of a battle against a clan of frost dwarves. The explosion of Krolmir striking the ground killed all those nearby and froze the entire tableau for all time, catching the moment the shockwave threw many of the dwarves into the air.
+
+                500 years ago, the Frostborn found Mina Stormsmith half-dead in the snow. The frost dwarves nursed her back to health, and she learned their ways. After she'd spent a full year and a half with them, she told them she finally had the strength to return to Dun Morogh and face her family. She told them the chronicle of her brother's life, so they would know him too. Then, the Frostborn gave her a gift: a mace, forged from the broken pieces of the axe she'd had with her and that she had broken in Ulduar fighting iron dwarves. She followed their tradition and named the mace after the person she carried it for: Mithrios Stormsmith, her lost brother. Mithrios then stayed in the Bronzebeard clan for years to come until it ended up with Muradin Bronzebeard.
+
+                Following the Third War, a party of Frostborn returned from a trek across the Dragonblight during an extremely harsh blizzard. They followed a trail of blood-soaked snow and found a lone mountain dwarf wandering and who spoke a dialect they could not understand. Not about to let their new-found cousin freeze to death, they took him along with them and continued on. Not long after, an extremely large jormungar burst out of the snow and swallowed one of the Frostborn before they could react. Velog Icebellow's father thought they were all doomed before he heard a furious roar behind him, and turned to see the mountain dwarf growing in size, his skin getting a stone-like texture and his hands sizzling with lightning. He smashed the beast's head with a stormhammer in his powerful state, the jormungar's head barely connected to its body as it collapsed dead. The Frostborn were in wonder and awe, and Velog's father named him Yorg Stormheart, a name reserved for heroes of the Frostborn, as he had no name when they encountered him and he had earned this title. Yorg eventually became King of the Frostborn years later, as he had trained the Frostborn into even greater warriors than they could have boasted during their war with the frost giants. The defeat of the huge jormungar at his hands became an example for all Frostborn as their hardest test of strength for warriors of the Frostborn is to defeat something much larger than them, such as a giant, a dragon, or a jormungar as a testament that their size is not their weakness.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Storm Peaks, war against the Lich King, Explorers' League, iron dwarves, Alliance, Yorg Stormheart
+            -- zones = { "" },
+            text = [=[
+                At the time of the war against the Lich King, the frostborn at Frosthold befriended the Explorers' League — unlike the iron dwarves — and welcomed all Alliance members into their homes. Yorg Stormheart, "King of the Frostborn," agreed to allow his people to join the Alliance against the Lich King. Nevertheless, Yorg was uneasy about lending aid to anything that might cost frostborn lives. This alliance benefits the Explorers' League because it is believed that the frostborn may be able to aid them in their quest to find out more information about their titan heritage.
+
+                It was ultimately revealed that Yorg Stormheart was in fact Muradin Bronzebeard, long thought to have been killed when Arthas Menethil took up the runeblade Frostmourne. Rather, Muradin was merely wounded and had lost his memory, and so was willing to take on the persona of Yorg Stormheart. He was later reunited with his brothers Brann and Magni, and recalled all his lost memories. Muradin then decided to leave the frost dwarves to hunt down Arthas, now the Lich King, and chose Velog Icebellow to replace his as the new King of the Frostborn.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: war against the Jailer, Mithrios, Scourge, Icecrown, earthen, Northrend
+            -- zones = { "" },
+            text = [=[
+                Following the war against the Jailer, Mithrios was found by a Frostborn patrol after a skirmish with the Scourge near Icecrown. The frost dwarves discovered runes on it that linked the weapon to the earthen of Northrend and to the ancestors of Muradin Bronzebeard. As the Frostborn were repairing the weapon, King Velog Icebellow wrote to his old friend to come to visit them and tell the story of the weapon. Muradin, however, had no idea what weapon Velog was referring to, so he called his brothers, Brann and Magni, to come with him.
+
+                When the Bronzebeard dwarves arrived, the Frostborn were glad to see Muradin. After the presentations and a feast, they spent the night drinking and sharing stories. During the night, Muradin told Velog that he had no doubt he left the Frostborn in the right hands, and with the help of the historian of Frosthold, he learned the story of the meeting between Mina Stormsmith and the Frostborn.
+
+                After the Bronzebeard brothers left, Muradin sent a letter to Velog, inviting him, and any Frostborn who would care to make the journey, to Ironforge, hoping to bring their families together and wanting to show them Dun Morogh's interesting places - New Tinkertown, the Thunderbrew Distillery, Ironforge Mountain, and the Deeprun Tram.
+            ]=],
+        },
+    },
+})
+-- === END: frostborn ===
+
+-- === ENTRY: frost_giant ===
+-- generated: d6b415e4bb8e
+NS.RegisterSpecies("frost_giant", {
+    kind = "species",
+    title = "Frost giant",
+    subtitle = "Species",
+    source = "Frost giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "frost giant" },
+    creatureTypes = { "Giant" },
+    facts = {
+        { "Leader", "King Jokkum" },
+        { "Environment", "Cold land" },
+        { "Faction", "Ulduar (Keepers), Titan-forged (Pantheon of Order), Sons of Hodir" },
+    },
+    summary = [=[
+        Frost giants (also referred as ice giants) are a type of giant found in Northrend. They primarily belong to the clan of the Sons of Hodir, named after their creator the Keeper Hodir.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Champion of Hodir",
+        },
+        {
+            name = "Dead Frost Giant",
+        },
+        {
+            name = "Frost Giant Floating Spirit",
+        },
+        {
+            name = "Frost Giant Stormherald",
+        },
+        {
+            name = "Niffelem Forefather",
+        },
+        {
+            name = "Niffelem Frost Giant",
+        },
+        {
+            name = "Servant of Hodir",
+        },
+        {
+            name = "Son of Hodir",
+        },
+        {
+            name = "Rotting Frost Giant",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Arngrim the Insatiable
+                - Calder
+                - Halvdan
+                - King Jokkum
+                - Lillehoff
+                - Njormeld
+                - Lorekeeper Randvir
+                - Snorri
+                - Stormherald Eljrrin
+                - Toravon the Ice Watcher
+                - Torseg the Exiled
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: titan, seed race, giant, Azeroth, watchers, clan
+            -- zones = { "" },
+            text = [=[
+                Long ago the titans created "seed races", including giants, to watch the world of Azeroth together with watchers. The clan of frost giants named the Sons of Hodir struck up a friendship with the Titanic watcher Thorim. However, after being corrupted by Yogg-Saron, the Keeper Loken killed his brother's wife Sif, and tricked Thorim into believing that King Arngrim and the frost giants were responsible. In a fit of rage, Thorim threw his hammer, Krolmir, at Arngrim, who was in the middle of a battle against a clan of frost dwarves. The explosion of Krolmir striking the ground killed all those nearby and froze the entire tableau for all time, which is known today as Thunderfall. While Thorim gave into despair and rested in a stupor for centuries at the Temple of Storms, the Sons of Hodir were deeply stunned at such an unexpected betrayal.
+
+                At some point, the frost giants who guarded the Temple of Winter were killed by Loken's pet fire giants, and Hodir himself was taken captive in Ulduar.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: war against the Lich King, adventurer, Exploring Azeroth: Northrend, Halls of Lightning, Whatever it Takes!
+            -- zones = { "" },
+            text = [=[
+                Centuries later, at the time of the war against the Lich King, Thorim discovered the truth with the aid of adventurers serving the Sons of Hodir. He eventually made peace with them, and they, in turn, have helped him reach out to other frost giants to make amends. After the clash between the brothers ended with Loken capturing Thorim, King Jokkum sent the adventurers to avenge Thorim by venturing into Halls of Lightning, in order to kill Loken.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Burning Legion, third invasion, Azeroth, Keeper, iron dwarves, iron vrykul
+            -- zones = { "" },
+            text = [=[
+                By the time of the Burning Legion's third invasion of Azeroth, frost giants had been integrated into Ulduar's defensive systems, serving the Keepers alongside the iron dwarves, iron vrykul, the earthen, and the mechagnomes. When Odyn attempted to unify the titan-forged, some of them were defending Ulduar against the demons.
+            ]=],
+        },
+    },
+})
+-- === END: frost_giant ===
+
+-- === ENTRY: flesh_titan ===
+-- generated: f00033513805
+NS.RegisterSpecies("flesh_titan", {
+    kind = "species",
+    title = "Flesh titan",
+    subtitle = "Species",
+    source = "Flesh titan",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "flesh titan" },
+    facts = {},
+    summary = [=[
+        Flesh titans are gigantic and powerful Scourge constructs built from multitudes of corpses stitched together. Only two are known: Thaddius in Naxxramas, who was built from the flesh of women and children, and Thrym in Zul'Drak, who was built from storm giant corpses (similar to the lesser and more common flesh giants).
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: flesh_titan ===

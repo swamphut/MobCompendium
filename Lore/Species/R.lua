@@ -841,3 +841,121 @@ NS.RegisterSpecies("reindeer", {
     },
 })
 -- === END: reindeer ===
+
+-- === ENTRY: runeblade ===
+-- generated: f4bbd84569ab
+NS.RegisterSpecies("runeblade", {
+    kind = "species",
+    title = "Runeblade",
+    subtitle = "Species",
+    source = "Runeblade",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "runeblade" },
+    facts = {},
+    summary = [=[
+        Runeblades are weapons inscribed with runes, symbols that hold magical power. They are particularly wielded by death knights, but they are not unique to the Scourge. Notably, demons and high elves are known to forge rune-etched blades as well, such as Felo'melorn, the sword of the Sunstrider dynasty. By the time of the Third War, runeblades were not unheard of, but they were considered extremely rare and terribly powerful weapons.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Maldraxxi runeblades",
+            text = [=[
+                Maldraxxi Necrolords wield runeblades which can be charged with anima from souls, whether willing or forcibly taken, that can then be unleashed in powerful attacks. Souls can be forged into the blades themselves.
+            ]=],
+        },
+        {
+            title = "Mourneblades",
+            text = [=[
+                Mourneblades are incredibly powerful runeblades of Domination magic. Associated with the Maw and the Jailer, they are capable of shattering souls into fragments when wielded with rage. A portion of the victim's soul is absorbed to empower the mourneblade, while the remaining portion continues to the Shadowlands as normal. The Jailer's mourneblades inevitably attempt to consume their own wielders' souls as well.
+
+                Several mourneblades were created by the Primus during his imprisonment by the Jailer; the greatest of these was the dreaded Frostmourne, the weapon of the Lich King. It was capable of consuming souls (and presumably "essences of a similar nature"), of shattering any blade it met with in combat, and even displayed some form of intelligence. As the sword of Arthas Menethil it became the most famous of the runeblades, and probably the most unique.
+
+                In order to Dominate Anduin Wrynn, the Jailer reforged Anduin's sword Shalamayne into Kingsmourne, a mourneblade that was even greater than Frostmourne and infused with Arthas Menethil's soul. Similar to Frostmourne's ability to steal souls, the Dominated Anduin used Kingsmourne to steal the sigils of the Eternal Ones.
+            ]=],
+        },
+        {
+            title = "Death knight runeblades",
+            text = [=[
+                The Scourge death knights of the Third War wielded black, vampiric runeblades bestowed on them by the Lich King. Marduk Blackpool, a death knight of the Scourge who fought during the war, had his runeblade shattered and yet continued to operate, although he may have kept its hilt.
+
+                To modern death knights of Acherus, the runeblade is their single most important and most guarded piece of equipment—an extension of their being through which they command the powers of frost, blood, and the unholy as well as a vessel to store their runic power. A death knight cannot battle without a runeblade. A knight separated from their runeblade is weak and powerless, and a runeblade without a death knight's hand to guide it is only a hollow shell. Death knights use runeforging to emblazon their weapons with words of power in the language of Maldraxxi rune magic originally developed by the Primus, allowing them to transform mundane weapons into runeblades. Forging a runeblade in this way was the first task given by Instructor Razuvious to newly-raised Acherus knights. The most powerful death knights can command their runeblades simply with an extension of their will, animating them into dancing rune weapons that fight alongside them.
+            ]=],
+        },
+        {
+            title = "Other examples",
+            text = [=[
+                The Burning Legion forged various dangerous runed weapons, including Apocalypse (which was forged and refined by various nathrezim) and the Maw of the Damned (which was crafted by Netrezaar to consume Kil'jaeden and co-opted by the Legion to consume entire civilizations over the course of the Burning Crusade). Champions of the Drust wield runeblades empowered by the Emerald Nightmare. Other notable runeblades include Felo'melorn, the fiery high elven runeblade of the Sunstrider dynasty, and the Great Royal Sword, a runeblade of Stormwind wielded by Anduin Lothar.
+            ]=],
+        },
+        {
+            title = "Maldraxxi",
+            text = [=[
+                - Blade of the Primus
+                - Heirmir's Runeblade
+                - Rimebinder's Runeblade
+            ]=],
+        },
+        {
+            title = "Mourneblades",
+            text = [=[
+                - Frostmourne, the mourneblade of the Lich King, now reborn into the Blades of the Fallen Prince
+                - Kingsmourne, the mourneblade of Anduin Wrynn
+            ]=],
+        },
+        {
+            title = "Death knight runeblades",
+            text = [=[
+                - Byfrost, the sword of Koltira Deathweaver
+                - Apocalypse and Maw of the Damned, runed artifacts of the Ebon Blade
+                - Shadowmourne, built to rival Frostmourne by the Ashen Verdict
+                - Runeblade of Baron Rivendare, the sword of Baron Rivendare
+                - Shattered Sword of Marduk, the sword of Marduk Blackpool
+                - Runebladed Sword, created by initiates of Acherus
+                - Runed Soulblade, given to initiates of Acherus
+                - Runed Soulsaber, given to initiates of Acherus
+                - Greatsword of the Ebon Blade, given to champions of Acherus
+                - Greataxe of the Ebon Blade, given to champions of Acherus
+                - Gressil, Dawn of Ruin (presumed, due to its design and drop location)
+                - The Hungering Cold (presumed, due to its design and drop location)
+                - Iblis, Blade of the Fallen Seraph (presumed, due to its design and drop location)
+                - Slayer of the Lifeless (presumed, due to its design and drop location)
+                - Dancing Rune Weapon
+                - Dancing Runeblade
+                - Unholy Swords and Unholy Axes
+                - Runeblade of Demonstrable Power
+                - Frost-Etched Runeblade
+                - Ebon Runeblade
+            ]=],
+        },
+        {
+            title = "Draconic",
+            text = [=[
+                - Maladath, Runed Blade of the Black Flight
+                - Runesword of the Red
+            ]=],
+        },
+        {
+            title = "Drust",
+            text = [=[
+                - Deathwarder's Blood Blade and Deathwarder's Great Blood Blade
+                - Night Hag's Blade and Night Hag's Great Blade
+            ]=],
+        },
+        {
+            title = "Other",
+            text = [=[
+                - Blades of the Anointed
+                - Bloodhoof Runespear
+                - Felo'melorn ("Flamestrike")
+                - Great Royal Sword
+                - Runeaxe of the Breaker
+                - Runescribed Blade
+                - Rune-Etched Nightblade
+                - Eternium Runed Blade
+                - Runic Darkblade
+                - Rune Sword
+            ]=],
+        },
+    },
+})
+-- === END: runeblade ===

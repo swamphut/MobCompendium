@@ -478,12 +478,13 @@ NS.RegisterSpecies("wolf", {
 -- === END: wolf ===
 
 -- === ENTRY: worg ===
--- generated: 827f4d676a98
+-- generated: f0b566bfe7db
 NS.RegisterSpecies("worg", {
     kind = "species",
     title = "Worg",
     subtitle = "Species",
     source = "Worg",
+    aliases = { "saber_worg" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "worg" },
     creatureTypes = { "Beast" },
@@ -1799,3 +1800,81 @@ NS.RegisterSpecies("water", {
     },
 })
 -- === END: water ===
+
+-- === ENTRY: wolvar ===
+-- generated: ac5c252ca488
+NS.RegisterSpecies("wolvar", {
+    kind = "species",
+    title = "Wolvar",
+    subtitle = "Species",
+    source = "Wolvar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wolvar" },
+    facts = {
+        { "Leader", "Various chieftains" },
+        { "Faction", "Independent, Frenzyheart Tribe" },
+    },
+    summary = [=[
+        The wolvar are a primitive race of wolverine-like humanoids who inhabit the frozen continent of Northrend, and their tribes can be found in the Howling Fjord, Dragonblight, Zul'Drak and Sholazar Basin. Despite their smaller stature, the wolvar are some of the most aggressive creatures in Northrend. This often makes their curious nature intimidating. Brann Bronzebeard believes they may be derived from a badger Ancient of some kind, but cannot confirm it due to the Tribunal of Ages entry being corrupted.
+
+        The perhaps most famous wolvar tribe is the Frenzyheart Tribe, who have settled in Sholazar Basin due to being driven from their lands by the undead Scourge. Unlike most other tribes, who tend to be territorial and hostile to outsiders, the Frenzyheart are some of the calmest wolvar in Northrend, and are willing to work with adventurers of the Alliance and Horde in the fight against their mortal enemies, the collection of gorloc tribes known only as the Oracles.
+
+        The wolvar are derogatorily referred to as puppy-men by the gorlocs.
+
+        Wolvar called wolfoids can be summoned by Ambermill Witchaloks in Silverpine Forest.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Bloodpaw",
+            location = "Dragonblight. Led by High Shaman Bloodpaw",
+            zones = { "Dragonblight", "High Shaman Bloodpaw" },
+        },
+        {
+            name = "Frenzyheart",
+            text = [=[
+                Driven from their lands by the Scourge and have instead recently settled in Sholazar Basin. Mortal enemies of the gorloc Oracles. Led by High-Shaman Rakjak
+            ]=],
+        },
+        {
+            name = "Howling",
+            location = "Cauldros Isle in the Howling Fjord. Led by the Howling Wolvar Chieftain",
+            zones = { "Cauldros Isle", "Howling Fjord", "Howling Wolvar Chieftain" },
+        },
+        {
+            name = "Rageclaw",
+            location = "Zul'Drak by the undead Drakuru trolls, and",
+            zones = { "Zul'Drak", "Drakuru trolls" },
+            text = [=[are now found at Light's Breach as refugees. Led by Chief Rageclaw.]=],
+        },
+        {
+            name = "Snowfall",
+            location = "Dragonblight. Led by Loguhn",
+            zones = { "Loguhn" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                The wolvar are generally hostile to other races and are fierce fighters that do not hesitate to defend their territory. Each tribe has its own independent leader and goals, but they are sometimes capable of diplomatic relationships with outsiders. Most wolvar shun arcane magic and instead focus on being warriors, hunters or shaman, and though they may appear primitive at first glance, the tribal leaders of the wolvar are often very powerful in the latter discipline.
+            ]=],
+        },
+        {
+            title = "Customs",
+            text = [=[
+                - The fierce wolvar hunt the ill-tempered rhinos for their horns, which are then carved into talismans and other trinkets.
+                - Wolvar are known to keep domesticated chickens to eat as food.
+            ]=],
+        },
+        {
+            title = "Religion",
+            text = [=[
+                The wolvar appear to worship different creatures for one reason or another, most notably the yeti known as Kartak the Abominable. They also seem to worship shoveltusks, proto-dragons and even robots, as shrines and altars to these creatures can be found in many of their villages.
+            ]=],
+        },
+    },
+})
+-- === END: wolvar ===

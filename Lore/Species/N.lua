@@ -2013,3 +2013,631 @@ NS.RegisterSpecies("nian", {
     },
 })
 -- === END: nian ===
+
+-- === ENTRY: nerubian_flyer ===
+-- generated: 6e817b2ef056
+NS.RegisterSpecies("nerubian_flyer", {
+    kind = "species",
+    title = "Nerubian flyer",
+    subtitle = "Species",
+    source = "Nerubian flyer",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nerubian flyer" },
+    creatureTypes = { "Undead" },
+    facts = {},
+    summary = [=[
+        Nerubian flyers, commonly called swarmites in Azj-Kahet, are a type of nerubians that have membranes between their legs, similar to a bat's wing, allowing them to fly as well as skitter across the ground. They can spit venom, and some can spit fire.
+
+        In Azjol-Nerub, most flyers have been raised as Scourge, but living specimens exist among the Azjol-anak and Voru'kar. At least one Scourged flyer is intelligent and capable of speech.
+
+        In Azj-Kahet, swarmites are non-sapient beasts that live both in the wilds (where they live in pillar-nests alongside threadlings) and among the other, more intelligent Kaheti who domesticate them. Although it's uncommon, swarmites are more than capable of carrying the weight of humanoids who choose to ride them as mounts.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Swarmites from Azj-Kahet are tamable as blood beasts. Flyers from Azjol-Nerub are untamable, being mostly classified as either undead or uncategorized.
+            ]=],
+        },
+    },
+})
+-- === END: nerubian_flyer ===
+
+-- === ENTRY: nerubian ===
+-- generated: 349c2a21f8ca
+NS.RegisterSpecies("nerubian", {
+    kind = "species",
+    title = "Nerubian",
+    subtitle = "Species",
+    source = "Nerubian",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nerubian" },
+    facts = {
+        { "Leader", "Seer Ixit (Northrend), Severed Threads (Khaz Algar), - Widow Arak'nai, - Executor Nizrek" },
+        { "Faction", "Empire of Azjol-Nerub, Kingdom of Azj-Kahet, Scourge" },
+    },
+    summary = [=[
+        Nerubians are an ancient race of highly intelligent humanoid spiders that inhabit the subterranean kingdoms of Azjol-Nerub in Northrend and Azj-Kahet in Khaz Algar. Like the qiraji of Kalimdor and the mantid of Pandaria, they are descendants of the aqir race. Unlike their relatives, the nerubians rejected their former Old God masters.
+
+        The nerubians' dark empire of Azjol-Nerub once stretched like a great web beneath half the breadth of Northrend. During the War of the Spider, the Undead Scourge destroyed Azjol-Nerub and converted many of its inhabitants into undeath (mainly as crypt fiends and crypt lords), leaving only a few pockets of living nerubians who sought to gain vengeance on the Lich King and reclaim their kingdom from both the undead and the minions of the Old God Yogg-Saron.
+
+        On the other side of the world, Azj-Kahet—the last nerubian kingdom—remained in isolation deep within Khaz Algar until recent times, when they and their queen, Ansurek, were conscripted by Xal'atath to serve the Void once more and rise to pose a threat to all of Azeroth.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Nerubians",
+            text = [=[
+                Standard nerubians (known as trueborn) resemble a genetic cross between humans and spiders. They have lower bodies supported by six arachnid limbs, and vaguely humanoid torsos equipped with two arms. They can move with unsettling speed by quickly scurrying across the ground, including across sleek ice that would cause other creatures' feet to slip. They possess venom glands that produce a lethal and incurable toxin. They can project powerful webbing to immobilize creatures or encase them completely them inside cocoons, holding them helpless until the attacking nerubian can lop off their head with snapping mandibles or impale and eviscerate them with their stiletto-sharp legs. The webbing can be dissolved with the nerubians' own stomach acid. Nerubians raised into undeath by the Scourge are called crypt fiends
+            ]=],
+        },
+        {
+            name = "Spiderlings",
+            text = [=[
+                Nerubian young. Referred to as weaverats or webrats, spiderlings are still capable of great feats of intelligence, as many serve Widow Arak'nai as spies within Azj-Kahet
+            ]=],
+        },
+        {
+            name = "Queens",
+            text = [=[
+                A type that serves as both leaders and mothers to their subjects, and are rumored to be able to genetically pass knowledge from mother to daughter
+            ]=],
+        },
+        {
+            name = "Spiderlords — Also known as Lords.[[Treatise",
+            location = "Forms: Lords]] Colossal behemoths that resemble a mixture between beetles and the other, more spidery nerubians. They ruled as the kings of Azjol-Nerub prior to the War of the Spider. Spiderlords raised into undeath by the Scourge",
+            zones = { "Forms: Lords]] Colossal behemoths that resemble a mixture between beetles", "other", "more spidery nerubians. They ruled as the kings of Azjol-Nerub prior to the War of the Spider. Spiderlords raised into undeath by the Scourge" },
+            text = [=[are called crypt lords.]=],
+        },
+        {
+            name = "Hulks",
+            text = [=[
+                Massive abominations created during the processes of ascension. Used as guards for Ansurek and her Sureki
+            ]=],
+        },
+        {
+            name = "Sages",
+            text = [=[
+                Highly intelligent spellcasters who served as advisors and sorcerers to the spiderlords prior to the War of the Spider
+            ]=],
+        },
+        {
+            name = "Ascended",
+            text = [=[
+                A new kind of nerubians, transformed into paragons of their race and deadly soldiers through a dark alchemical process provided by Xal'atath
+            ]=],
+        },
+        {
+            name = "Skyrazors",
+            text = [=[Winged behemoths, created through Queen Ansurek's experiments with Black Blood]=],
+        },
+        {
+            name = "Skitterlings",
+            text = [=[
+                A bipedal form usually used by artisans and craftsmen. The last of the true strands to be created before the intervention of the void
+            ]=],
+        },
+        {
+            name = "Swarmbeasts",
+        },
+        {
+            name = "Threadlings",
+            text = [=[A small, six-legged type that generates silk for the Nerubians]=],
+        },
+        {
+            name = "Flyers",
+            text = [=[
+                A small type that can fly using wing-like membranes between their legs, they may serve as messenger beasts
+            ]=],
+        },
+        {
+            name = "Stagshell",
+            text = [=[also called beetles and battleshells, they serve as living tanks]=],
+        },
+        {
+            name = "Jawcrawler",
+            text = [=[have various subtypes and names; they serve to burrow tunnels]=],
+        },
+        {
+            name = "Nerubian Guardians",
+            text = [=[
+                A group that guarded one of the entrances to Azjol-Nerub and were killed by Arthas Menethil and Anub'arak
+            ]=],
+        },
+        {
+            name = "Severed Threads",
+            text = [=[A conspiracy that seeks to dethrone Queen Ansurek and restore Queen Neferess' ideals in Azj-Kahet]=],
+        },
+        {
+            name = "Sureki",
+            text = [=[
+                A faction loyal to Queen Ansurek that aims to ascend Azj-Kahet and wage war against the Hallowfall Arathi
+            ]=],
+        },
+        {
+            name = "Voru'kar",
+            text = [=[
+                A hostile nerubian brood, led by Vorus'arak, that escaped from Azjol-Nerub during the War of the Spider and can be encountered on Skittering Hollow
+            ]=],
+        },
+        {
+            name = "Ahn'kahar",
+            location = "Ahn'kahet: The Old Kingdom",
+            zones = { "Ahn'kahet: The Old Kingdom" },
+        },
+        {
+            name = "Anub'ar",
+            location = "The Upper Kingdom and",
+            zones = { "Kingdom" },
+            text = [=[who razed Icemist Village in the Dragonblight.]=],
+        },
+        {
+            name = "Hath'ar",
+            text = [=[
+                A group led by Malas the Corrupter who survived the crash of the necropolis Kolramas in Zul'Drak and posed a threat to the Argent Crusade in the area
+            ]=],
+        },
+        {
+            name = "Nerub'ar",
+            text = [=[
+                A faction found attacking Warsong Hold and the Geyser Fields in the Borean Tundra, as well as defending parts of Icecrown Citadel
+            ]=],
+        },
+        {
+            name = "Nerubis",
+            location = "The Ghostlands",
+            zones = { "Ghostlands" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                Nerubians are sometimes classed as arachnoids and other times as insectoids. Their young are called spiderlings, and hatch from eggs incubated within breeding pods or the bodies of captured creatures (the host's body bursts apart in the process). Adult nerubians sometimes carry their young with them into battle.
+
+                Living nerubians are immune to both the plague of undeath and the Lich King's Domination, but their bodies can still be reanimated and controlled through necromancy. Undead nerubians are known to eat other humanoids.
+
+                Evolution is a key part of nerubian society, upheld by series of splicers and sages that have perfected the arts. At some point, the art of creating new 'strands' was lost, with the last successful form to be created being the skitterling. With the arrival of Xal'atath and the beginning of experimentation on the Black Blood, Queen Ansurek was able to revive the practice of creating new forms. These forms are created with heavy influence of the void, leading to the creation of the ascended, skyrazor, and hulk. The creation of these forms were headed by and masterminded by Izo, the Grand Splicer.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Nerubians have previously been characterized as "sinister", "evil", and "wicked", although more recent insights into their culture have called this stereotype into question. They are monstrously fierce in battle. By nature, they are cruel, fiercely intelligent, and deeply xenophobic, their will dedicated to wiping out any who are not like themselves. Normally highly reclusive and suspicious of outsiders, they usually attack other races on sight, unless they see an advantage in working with them. On the other hand, Brann Bronzebeard claims that the few living nerubians he's met have all been "of a good sort".
+
+                Before its fall, Azjol-Nerub was a center of knowledge, art, and learning. The pre-Scourge nerubian culture remains preserved in Azj-Kahet. Only the most powerful nerubian leaders have the capacity for magic, though many Scourged nerubians have become necromancers. Nerubian treasures include items that can seem gruesome or disturbing to other beings, such as a ruby containing tiny imprisoned arthropods struggling to break free or an ornate box containing a living, beating heart. According to Brann Bronzebeard, there is a big difference between living and Scourged nerubian artifacts, with the latter being more unsettling.
+
+                Nerubians mummify their dead with burial wrappings, as demonstrated by the mummified and bandaged crypt fiends and crypt lords.
+
+                Following the War of the Spider, Azj-Kahet nerubians began practicing cremation in order to prevent their dead from being used against them and avoid repeating Azjol-Nerub's mistakes.
+
+                It was once tradition for nerubian brides to devour their first husbands, though this fell out of practice for obvious reasons. Some 'traditionalist' families continue the practice, though it is typically seen as taboo.
+
+                Pheromones are important to nerubian culture, being used to establish relationships between them. The strongest have the highest quality pheromones to show ownership of others. The ascended nerubians lack the ability to make pheromones, creating a divide between them and the larger nerubian society.
+
+                Shadecasters are devices used by the nerubian to project orders and messages from their high-ranking leaders, play recorded messages, and as propaganda tools.
+            ]=],
+        },
+        {
+            title = "Architecture",
+            text = [=[
+                Nerubian architecture is adapted from that of Northrend's tol'vir. It has been suggested that it may also have been inspired by the necrolords of Maldraxxus, one of the realms of the Shadowlands.
+
+                The distinctive nerubian style is elegant, angular, and beautiful, characterized by haunting, vivid colors of blue, purple, green, and gold, some of which fluoresce in low light. They make prominent use of spider motifs and curved stone pillars resembling insect legs, and different rooms and corridors are denoted with intricate geometric shapes. Nerubian towers are called ziggurats. The sacrificial pits of Azjol-Nerub were used long ago to sacrifice enemy forces in exchange for success in battle. Nerubians are crafty engineers: Azjol-Nerub's labyrinthine tunnels are filled with hidden passages, mechanisms, aqueducts, and deadly and sometimes magical traps. The denizens stored most of their treasures in hidden hoarding cells. They kept their empire hidden using special ward devices. Azj-Kahet, meanwhile, is dominated by the City of Threads, a sprawling, decaying city which has been built on the ruins of itself many times over, where the wealthiest citizens and those favored by Queen Ansurek inhabit hanging nests and huge palaces above the swarming masses of the many other districts.
+
+                After the War of the Spider, the Lich King was so impressed by Azjol-Nerub's tenacious and fearless resistance that he adopted the nerubians' architectural style for his own structures, in line with the Scourge's philosophy of taking architecture and technology from assimilated cultures rather than generating a culture of their own. The ziggurats of Azjol-Nerub were repurposed as Scourge energy sources and defensive structures, and the Lich King infused some of them with magic to transform them into airborne necropoli, with the most infamous example being Naxxramas. The celebrated Scourge architect Obrahiim took much of his early inspiration from nerubian architecture.
+            ]=],
+        },
+        {
+            title = "Slavery and pets",
+            text = [=[
+                The nerubians of Azjol-Nerub kept enslaved tol'vir known as obsidian destroyers. The Scourge claimed the nerubian empire's few remaining tol'vir slaves during the War of the Spider and threw them into the front lines of the Third War, but it's possible that more tol'vir still exist deep within Azjol-Nerub.
+
+                According to legend, the nerubians used the giant jormungar worms as creatures of labor and forced them to carve passages through Northrend's subterranean ice to lay the groundwork for Azjol-Nerub's great cities. After the War of the Spider, swarms of the nerubians' jormungar went rogue. Scourged nerubians use giant undead worms called Scourged burrowers to create their tunnels.
+
+                The nerubians of Azjol-Nerub used arachnathid and spider crabs in some of their traps in order to guard against intruders. Undead crypt fiends command normal spiders and can summon swarms of insects, while crypt lords can summon carrion beetles and swarms of locusts.
+
+                The nerubians of Azj-Kahet domesticate insects as beasts of burden and pets.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origin",
+            -- Mentioned: Queen Anub'izek, Black Empire, Old God, Queen Anub'izek (book), Educate Yourself, the war
+            -- zones = { "" },
+            text = [=[
+                Queen Anub'izek was the First Queen of the True Nerub. Born during the Black Empire, she was a unique creature created to lead legions into battle. She defied the Old Gods that had shaped her, leading her armies deep into the earth and declaring herself the first queen of the true nerubians. She acted upon visions in which she saw the fate of her people woven among strands of a flawed tapestry, using these glimpses to guide them to salvation beyond the reach of the Black Empire. Upon a piece of vellum, while serving as a Fatespinner, she declared that they would not bend to the whims of their own shadows and that they would leave to be free.
+
+                During the war between Azj'Aqir and the Empire of Zul, circa 16,000 BDP, a colony of aqir traveled to Kalimdor's northern wastes (modern-day Northrend), where they discovered a small society of titan-forged tol'vir dwelling outside Ulduar. The aqir overthrew the tol'vir, enslaved them and turned them into obsidian destroyers, and adopted their architecture for their own purposes. Shortly after, the Drakkari tribe of ice trolls traveled north to hunt the aqir. The Drakkari were nearly overpowered by the obsidian destroyers, before devising ways to topple and destroy them.
+
+                The Empire of Zul eventually destroyed Azj'Aqir and contained the aqir in separate colonies in the far north and far south of Kalimdor. The ones in the north gathered near the underground prison of the Old God Yogg-Saron. Their proximity to the Old God caused them to gradually evolve into a new race, the nerubians, and their kingdom became known as Azjol-Nerub. The heart of the old nerubian empire is Ahn'kahet, the Old Kingdom, which Kilix the Unraveler calls "Ahn'kahet, from whence we came" and "the city of our ancestors".
+
+                For some length of time, the nerubians were servants of Yogg-Saron. The Archives of Eternity in Uldir can replicate the minions of individual Old Gods; Yogg-Saron's take the form of voidweavers from Azjol-Nerub. By the time of the Third War, the nerubians had come to believe that the faceless ones—another race of Old God servants—were only legends.
+            ]=],
+        },
+        {
+            title = "Early history",
+            -- Mentioned: vrykul, Magnar Icebreaker, Ulduar, titan, :Scale of the Earth-Warder, Saga of the Valarjar: Scale of the Earth-Warder
+            -- zones = { "" },
+            text = [=[
+                The vrykul Magnar Icebreaker earned his surname from his battles against nerubians in Northrend. While hunting nests of the insectoids, Magnar discovered that cracks in glacier walls could be turned into tunnels that allowed him to dig deep into enemy strongholds and launch surprise assaults on them from within. Years later, remnants of the nerubian armies once again began emerging from their caves, seeking to seize Ulduar and the titan machinery within it. Magnar, now a king wielding the Scale of the Earth-Warder, led his people against the insectoids, pushed them back to the entrance of Azjol-Nerub itself, and defeated them so thoroughly that they ceased all aggression for millennia.
+
+                When Northrend split off from Kalimdor during the Great Sundering, the nerubian empire became isolated from the rest of Azeroth but continued to thrive. The nerubians kept to themselves in the darkness of their homeland, being mostly uninterested in the affairs of surface dwellers. Their hidden empire stretched nearly half the breadth of Northrend, at least as far southwest as the Borean Tundra and as far northeast as the Icy Depths in Icecrown. The seat of the kingdom was located beneath the Dragonblight.
+
+                At an unknown point in time, another nerubian kingdom was established in Azj-Kahet at the bottom of Khaz Algar, far to the south of Northrend. Isolated in the deep darkness, these nerubians developed their own culture and to this day represent the race as it originally was—deadly survivors of the mythic wars that have played out time and again over millennia.
+            ]=],
+        },
+        {
+            title = "War of the Spider",
+            -- Mentioned: Anub'arak, Road to Damnation, Lich King, Undead Scourge, plague of undeath, Domination
+            -- zones = { "" },
+            text = [=[
+                Thousands of years later, the Lich King arrived in Northrend and began enslaving its inhabitants to create his army, the Undead Scourge. The nerubians, who were immune to both the plague of undeath and the Lich King's telepathic Domination, fought back and used their vast forces and underground network to launch hit-and-run attacks on his strongholds, igniting the War of the Spider. As the conflict grew in intensity, King Anub'arak sent a number of messages for aid from Azj-Kahet, however, Queen Neferess refused to send her forces to fight the undead. She believed that Anub'arak had been the instigator of this war, noting that the remoteness of Azj-Kahet was enough of a reason for the army of undead to have ignored them, and that a fate worse than death awaited them in Northrend.
+
+                After a years-long war of attrition, the Scourge invaded Azjol-Nerub, slaughtered the nerubians, raised them as undead (mainly as crypt fiends and crypt lords), and forced them to serve the Lich King. The Lich King raised Anub'arak as a crypt lord and forced him to help kill his own people and conquer their strongholds (such as Naxxramas) for the Scourge. For this, the living nerubians began to refer to Anub'arak as the "Traitor King" and blame him for the destruction of their kingdom.
+
+                Many nerubians tried to escape the Scourge's invasion by tunneling underground, but some of them dug too deep and inadvertently exposed tendrils of Yogg-Saron. The Old God sent its faceless ones against the spider-men, who were unable to fight on two fronts and consequently lost both the war and their home.
+
+                As a testament to their resistance, the Lich King adopted the nerubian architectural style as his own and repurposed their ziggurats as flying necropoli. Most nerubians were killed in the War of the Spider, but small groups of survivors managed to flee deep underground or into the wastes of Northrend. Only the exposed Upper Kingdom of Azjol-Nerub fell to the Scourge; most of the empire remained closed off and has stayed that way ever since. It's possible that surviving nerubians have since secured the depths and merely await release. Alternatively, the closed parts may be infested by faceless ones.
+            ]=],
+        },
+        {
+            title = "Third War",
+            -- Mentioned: 1st Legion, Dwarven Expedition, Third War, Dissension, Frostmourne (WC3 Human), Nerubis
+            -- zones = { "" },
+            text = [=[
+                The 1st Legion and Dwarven Expedition encountered outposts of living nerubians during their expedition in Northrend shortly before the Third War.
+
+                The Lich King sent Nerubis crypt fiends to aid Arthas Menethil in the Scourge invasion of Quel'Thalas. They used their webs to pull the high elf dragonhawk riders to the ground and burrowed under the walls of Silvermoon City after the fall of Ban'dinoriel. The Nerubis subsequently stayed in Quel'Thalas to occupy Suncrown Village.
+
+                When the Frozen Throne was threatened by Illidan Stormrage, the Lich King sent Anub'arak and his undead nerubian subjects to escort Arthas Menethil to Icecrown. In order to reach Icecrown before Illidan did, Arthas and Anub'arak took a shortcut through the ruins of Azjol-Nerub. Along the way, they encountered and killed several pockets of living nerubian rebels who were still fighting to liberate their kingdom from the Scourge.
+
+                In the aftermath of the Third War, Scourge crypt fiends continued to haunt several areas in the Plaguelands, notably the Plaguewood, Terrorweb Tunnel, Stratholme, and the Arachnid Quarter of Naxxramas.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Kilix the Unraveler, An Enemy in Arthas, war against the Lich King, Proof of Demise: Anub'arak, Icecrown, Plug the Sinkholes
+            -- zones = { "" },
+            text = [=[
+                During the war against the Lich King, the Scourged nerubians posed a frequent threat to ground forces in Northrend. Whenever soldiers traveled by land, it was with the thought that the spider-men could burrow up from Azjol-Nerub and attack. The nerubians traveled deep underground using a system of tunnels possibly connecting all the way to Icecrown and linked to the surface through sinkholes, allowing them to "spill out from every dark crevice in Northrend".
+
+                Meanwhile, a civil war raged in Azjol-Nerub itself, as the Lich King, through his servant Anub'arak, sought to rule the kingdom while its last living inhabitants, the Azjol-anak, tried to defend themselves from annihilation. In the Upper Kingdom, Anub'arak's Scourged nerubians guarded clutches of tainted eggs that would provide them with young that they could kill and raise. At the same time, Prince Taldaram led a Scourge army into the Old Kingdom, Ahn'kahet, in search of nerubian relics.
+
+                In the Borean Tundra, the Scourged nerubians laid siege to the Valiance Expedition at Valiance Keep until Alliance adventurers collapsed their sinkholes. The Warsong Offensive inadvertently built their base of Warsong Hold atop a well-traversed portion of Azjol-Nerub, allowing the Nerub'ar to overrun the hold's Mightstone Quarry. Horde adventurers fought them back and collapsed their tunnels. Adventurers also worked with the taunka at Taunka'le Village and the gnomes at Fizzcrank Airstrip to halt a Nerub'ar offensive sent to the Geyser Fields from the Temple City of En'kilah.
+
+                In the Dragonblight, the Anub'ar emerged from the Pit of Narjun and razed the taunka capital, Icemist Village. They acted as one of the Warsong Offensive's main obstacles on their way to the Wrathgate. In exchange for assistance against the Scourge, the Azjol-anak (represented by Kilix the Unraveler) provided the Horde with information about the Anub'ar, allowing the Horde to help the taunka retake Icemist from the nerubians. Dranosh Saurfang led his forces into Azjol-Nerub and blocked off the nerubians' tunnels into the Dragonblight, preventing them from reinforcing the Scourge at the subsequent Battle of the Wrathgate.
+
+                In Zul'Drak, the Argent Crusade were harried by the Hath'ar nerubians and their necromancers. In Icecrown, the Argent Crusade attacked Scourgeholme through the Breach, but the Scourge retaliated: large numbers of Scourged nerubians poured out to assault the Argent Vanguard and re-seal the Breach with their webs until the Argents went back on the offensive with the help of adventurers.
+
+                Adventurers also entered Azjol-Nerub to deal a blow to the Scourge and help the living nerubians set about restoring their empire. In the Upper Kingdom, they helped Reclaimer A'zak destroy the Scourge's tainted eggs and killed Anub'arak himself. In Ahn'kahet, they helped Seer Ixit's forces reclaim the area from both the invading Scourge and the faceless one servants of Yogg-Saron. These efforts signaled the beginning of the rebirth of the Empire of Azjol-Nerub. The eggs the Scourge had found were only a fraction of the living nerubians' hidden stores, which would allow them to repopulate their race. The Kirin Tor acquired Anub'arak's crown and set it aside for whenever the nerubians decided to coronate a new king. The Lich King later raised Anub'arak back into undeath to attack the Argent Tournament, but he was killed again by adventurers.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, adventurer, Voru'kar, Skittering Hollow, Prophet Nox'tir, nerubian sage
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War in 33 ADP, Alliance and Horde adventurers encountered the Voru'kar, a brood of hostile, living nerubians who had settled on Skittering Hollow. Upon fighting with Prophet Nox'tir, the nerubian sage claimed that the invaders would never find their hidden eggs. After the heroes killed their leader, Vorus'arak, they brought his carapace back to Kilix the Unraveler in Northrend, who revealed that the colony had escaped from Azjol-Nerub during the War of the Spider, and thanked them for helping to preserve their history.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: :A Song of the Depths, Anduin Wrynn, Thrall, Black Empire, Old God, Xal'atath
+            -- zones = { "" },
+            text = [=[
+                With the Black Empire destroyed and the Old Gods dead, Xal'atath, the Harbinger of the Void, traveled to Khaz Algar and Azj-Kahet, the last kingdom of living nerubians, to conscript its inhabitants into a new army to bring Azeroth to its knees. She entered a bargain with the nerubian princess, Ansurek, offering her people the opportunity to rise from their isolation and become a powerful kingdom once again. In return for their loyalty, Xal'atath provided a way to evolve chosen nerubians into a new kind of powerful soldiers through an alchemical process using Black Blood. After Ansurek betrayed her mother, Queen Neferess, she seized the Kaheti throne and blamed her apparent death on the Arathi to justify a war against them. The Kaheti have begun a continuous assault against the Arathi neighboring Hallowfall, threatening to overrun their borders. However, not all nerubians agree with Ansurek's alliance with Xal'atath, and they have begun to maneuver against her and Xal'atath's plans.
+
+                Neferess' former Royal Weaver, Widow Arak'nai, wished to separate Ansurek from Xal'atath's influence and sought the aid of the overcrawlers, offering safe haven in Azj-Kahet in exchange for their support. Along with other conspirators, namely General Anub'azal and Executor Nizrek, they formed the Severed Threads and worked throughout Azj-Kahet to sabotage Ansurek's efforts to ascend the nerubians, attacking key figures such as Izo, the Grand Splicer and Ki'katal the Harvester.
+
+                Within the Transformatory, Lilian Voss and an adventurer found out that Neferess was still alive, mutated into a Nerubian hulk. Their rescue attempt was interrupted by Y'tekhi, who was brainwashed and turned against their allies by Xal'atath. The Widow was horrified by what happened to her queen, but Lilian convinced her that the queen could still be saved so long as she still lived.
+
+                In time, the nerubian army launched an all-out assault against Hallowfall, while Xal'atath went to the Priory of the Sacred Flame. The nerubians distracted the Horde, Alliance, Earthen, and Arathi armies, but Alleria Windrunner was able to sense Xal'atath's true plot. She, Faerin Lothar, Anduin Wrynn, and an adventurer made their way to Priory, but were barred by Neferess. They realized the Broken Queen was trying to resist the Harbinger's commands and opted to subdue her instead. In the aftermath, Executor Nizrek thanked them for sparing their queen and took her back to the Weaver's Lair so that Widow Arak'nai could treat her.
+
+                With Ansurek growing more unstable, Nizrek believed it was time to act and informed the heroes that the queen had been tightening her grip on Azj-Kahet since the attempt on her life, notably at the Umbral Bazaar. Gut'usul, one of the Executor's contacts, later revealed that the queen's forces have been abducting people and taking them to the Transformatory to be ascended and asked for their aid in stopping them. The Vizier was appalled to learn that Ansurek had been forcefully ascending her subjects and decided it was time to end the queen's life.
+
+                The Severed Threads and their allies ultimately mounted an assault on Nerub-ar Palace, fighting through Ansurek's allies. When they reached the inner sanctum, Nizrek informed them that if they were able to cause enough havoc, the Queen's ego would force her to confront them herself. After Ansurek was killed, the leaders of the Severed Threads arrived to thank the overcrawlers for their aid in ending the queen's madness but noted that their alliance must remain a secret for now.
+
+                In the aftermath of Ansurek's death, her loyalists continued to invade Hallowfall to avenge their queen. The Arathi declared a Flame's Radiance to repel their assaults, while the Severed Threads worked to maintain order within the City of Threads.
+            ]=],
+        },
+    },
+})
+-- === END: nerubian ===
+
+-- === ENTRY: nerubian_spiderlord ===
+-- generated: 6411b42a1628
+NS.RegisterSpecies("nerubian_spiderlord", {
+    kind = "species",
+    title = "Nerubian spiderlord",
+    subtitle = "Species",
+    source = "Nerubian spiderlord",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nerubian spiderlord" },
+    facts = {},
+    summary = [=[
+        Nerubian spiderlords (or Spider Lords) are a type of colossal nerubians. Unlike standard nerubians, who are mostly spider-like in appearance, spiderlords resemble a mixture of beetles and spiders.
+
+        While the mantid and qiraji could operate as mindless swarms, the nerubians rejected this mentality. Spiderlords were alchemically created to regain this tactical gap lost from the days of the aqir, having the ability to command and manage swarms of lesser insects for their kin, as well as being built to crush foes personally. Only the nerubians with the greatest skills in leadership can be transformed into lords. Different specializations of spiderlords have emerged including warshells, sacarab lords, and various types of hulks.
+
+        In Azjol-Nerub, the spiderlords ruled as mighty kings, and were advised by the sages. During the War of the Spider, many spiderlords were raised into undeath as crypt lords of the Scourge. Some, like King Anub'arak and his commander Anub'Rekhan, were raised against their will, but many other spiderlords betrayed their people and willingly sided with the Lich King to become crypt lords in exchange for power and immortality. Vorus'arak is the only known spiderlord from Azjol-Nerub to have not been turned into a crypt lord.
+
+        In Azj-Kahet, whose kingdom is instead ruled by a dynasty of queens, the spiderlords have a mainly military role as high-ranking commanders and royal guards.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: nerubian_spiderlord ===
+
+-- === ENTRY: nerubian_sage ===
+-- generated: 33138ab2de3a
+NS.RegisterSpecies("nerubian_sage", {
+    kind = "species",
+    title = "Nerubian sage",
+    subtitle = "Species",
+    source = "Nerubian sage",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nerubian sage" },
+    facts = {
+        { "Leader", "Seer Ixit (Azjol-Nerub), Queen Ansurek (Azj-Kahet)" },
+        { "Faction", "Azjol-Nerub, Azj-Kahet, Scourge, Voru'kar" },
+    },
+    summary = [=[
+        Nerubian sages, also known as viziers or nerubian priests, are a type of tall and highly intelligent nerubians. In Azjol-Nerub, they served as advisors, sorcerers, and seers to the spiderlords prior to the War of the Spider. In Azj-Kahet, they commonly appear as alchemists and battlefield spellcasters.
+
+        Being derived from the aqir sages, nerubian sages were alchemically re-introduced to serve as spell-casters, wielders of the powers of the Old Gods, and keepers of genetic memory (similar to queens).
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: nerubian_sage ===
+
+-- === ENTRY: nightborne ===
+-- generated: 25cc14256571
+NS.RegisterSpecies("nightborne", {
+    kind = "species",
+    title = "Nightborne",
+    subtitle = "Species",
+    source = "Nightborne",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nightborne" },
+    facts = {
+        { "Leader", "First Arcanist Thalyssra" },
+        { "Faction", "Kingdom of Suramar, Nightfallen, Horde, Kirin Tor, Independent, Formerly:, Felborne (Burning Legion)" },
+    },
+    summary = [=[
+        The nightborne (also spelled the Nightborne), or shal'dorei in their native tongue, are a powerful and mystical race of elves descended from the Highborne of Suramar. Their distinctive physical characteristics are the result of millennia of exposure to and dependence on the Nightwell, an immense font of arcane power created by the Highborne during the War of the Ancients. Over the course of their long isolation, the Nightwell's energies gradually transformed the elves of Suramar from their original night elven form into a distinct elven race.
+
+        Ten thousand years ago, during the War of the Ancients, Grand Magistrix Elisande and her fellow Highborne of Suramar turned against Queen Azshara and the Burning Legion after discovering the demons' plans to open a second portal within the city. After sealing the portal, they used the Eye of Aman'Thul to create the Nightwell and raised an immensely powerful shield that encompassed most of Suramar, preserving it through the Great Sundering but cutting its inhabitants off from the outside world. Believing the world beyond their barrier to have been destroyed, they remained in isolation for the next ten thousand years. During this time, the inhabitants became increasingly dependent upon the Nightwell for sustenance and gradually transformed into the shal'dorei.
+
+        Nightborne civilization is thought to have reached the pinnacle of elven magical prowess and sophistication. Their isolation also allowed Suramar to preserve much of the culture, architecture, and arcane traditions of the ancient Kaldorei Empire largely intact. Far from stagnating, however, the shal'dorei continued to develop their mastery of the arcane throughout their seclusion, maintaining an unbroken tradition of magical advancement for millennia.
+
+        Their ten-thousand-year isolation came to an abrupt end with the third invasion of Azeroth. alternate Gul'dan presented Elisande with an ultimatum: surrender access to the Nightwell and accept the Legion as allies, or face the destruction of Suramar. After using her powers to examine numerous possible futures and becoming convinced that resistance would lead to the extinction of her people, Elisande accepted the Legion's terms and lowered the city's protective barrier. Her decision divided the shal'dorei and plunged Suramar into civil war.
+
+        The resulting Nightfallen rebellion, led by First Arcanist Thalyssra and supported by allies from beyond the Broken Isles, eventually overthrew Elisande's regime and liberated Suramar from the Legion. The rebels also cultivated the arcan'dor, whose fruit freed the nightborne from their dependence on the Nightwell and restored the Nightfallen who consumed it. With their people no longer dependent upon the font that had sustained them for millennia, the Nightwell was ultimately allowed to fade.
+
+        Following the rebellion, Thalyssra became the leader of the nightborne. Emerging into a world from which they had been separated for ten thousand years, the shal'dorei sought new allies and eventually joined the Horde, seeking to reclaim their place in the wider world.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "loyalists",
+            text = [=[
+                Followers of Elisande carrying out her every whim, they were given an abundance of arcwine and were in charge of rationing the supplies to the main populace. The 'shortage' situation was a ruse in order to keep the citizens in line. The Duskwatch formed the bulk of the most loyal and fanatical supporters of the Grand Magistrix, yet even within their ranks sympathizers and undercover rebels could be found, such as Silgryn and Vanthir, Arluin, Cyrille, Lorin, and Sylessa who carried on the fight to save Suramar from the Burning Legion
+            ]=],
+        },
+        {
+            name = "citizens",
+            text = [=[
+                These were the vast majority of nightborne, nobles and non-alikes, who rejected the Legion but were too afraid to speak openly after Thalyssra's failed coup. While the nobles continued to vie for position and standing, too many for comfort turned a blind eye to the suffering of their kin, so as not to be found out of favor with the Grand Magistrix. The non-elites, in contrast, were overworked with quotas and threatened with imprisonment, exile, or worse, kidnapped to feed the demonic soul engines. Where once there was plenty of arcwine for all, hunger gnawed and bit at the people, continuing this strategy to force their compliance through fear of not having arcwine, thus beginning their descent into the withered state. These were the hearts Ly'leth Lunastre, and the resistance sought to stir into open opposition against the Legion by reminding them of their noble night elven heritage
+            ]=],
+        },
+        {
+            name = "resistance",
+            text = [=[
+                Under the command of Thalyssra, these rebels opposed the Grand Magistrix and her demonic allies, fighting before Suramar was destined to an irreversible and irredeemable fate. Through stealth and subterfuge at first, they fought in the hope of building enough support and strength to fully assault the Nighthold palace. Their main headquarters were located in Shal'Aran, an abandoned cave in the ruins of Meredil and a refuge for outcasts
+            ]=],
+        },
+        {
+            name = "Felborne",
+            text = [=[
+                Infused with fel energy to become felsworn loyal to the Legion, Lady Ly'leth Lunastre declared that there was no redeeming these traitors, as she directed the rebellion to hunt them down across the city. They flaunted their newly gained powers lording it over their peers in a bid for more power, but found themselves unwelcome and with few friends even amongst the noble elite. Feared by all, which some find desirable, they were still found among the Legion's ranks even after the rebellion
+            ]=],
+        },
+        {
+            name = "Fal'dorei",
+            text = [=[Nightborne twisted into spider-like creatures by the wild magic of a failed arcan'dor]=],
+        },
+        {
+            name = "Nightfallen",
+            text = [=[Outcast nightborne who began to wither after being cut off from the Nightwell]=],
+        },
+        {
+            name = "Withered",
+            text = [=[Nightfallen who could not find sources of arcane to feed their starvation]=],
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "War of the Ancients",
+            text = [=[
+                Ten thousand years ago, the nightborne were the night elf residents of Suramar who fought against the Burning Legion during the War of the Ancients. They defended their home and closed a second demonic portal with the Eye of Aman'Thul, which would have overtaken and outflanked the Kaldorei Resistance forces.
+
+                During the ensuing Great Sundering, which ended the invasion, the Legion's failed gateway and part of the city were blasted beneath the Great Sea, while most of the city survived under the protection of the Highborne's magical shield. For millenia, the people of Suramar believed that the outside world had been destroyed; it was also nearly impossible for normal nightborne to leave, though some illegally did through skillful navigation or by forced exile. Under the rule of Grand Magistrix Elisande, they evolved into an even deeper night-based state over millennia, sustained by the energies of their arcane font, the Nightwell. It became a vital source of power that they relied on entirely for survival within the impenetrable shield. These night elves would come to call themselves the shal'dorei or nightborne. When the city ran out of food, the nightborne started utilizing the substance of their Nightwell as nourishment and thus were spared death, however, this dependence soon made them addicted to the Nightwell's power.
+            ]=],
+        },
+        {
+            title = "Legion",
+            text = [=[
+                At the onset of the third invasion of the Burning Legion in 32 ADP, the nightborne lowered their shield and surrendered to the Burning Legion under the orders of Elisande, who made an alliance with alternate Gul'dan to protect their kingdom. With loyalists and demons marching through the streets of Suramar City, fear and distrust spread among the shal'dorei, turning family against family. Arcwine was the method by which the nightborne imbibed the Nightwell's energies, and the palace rationed it to control the populace.
+
+                In opposition to the regime, First Arcanist Thalyssra formed the Nightfallen rebels within the ruins of Shal'Aran, with the support of Lady Ly'leth of House Lunastre. With the help of their foreign allies, the Nightfallen quickly gained ground and support against the Grand Magistrix and the Duskwatch. They waged a war of stealth, using hit-and-run tactics while relying on disguises and the shadows. The figure of First Arcanist Thalyssra, in particular, inspired hope and support among the populace, while Elisande's increasing cruelty drove many of her allies away.
+
+                Many years ago, exiles from Suramar City came to Falanaar, where the night elf Valewalker Farodin took pity on them and gifted them with an arcan'dor tree. For a time, it sustained them, and they were safe, but it did not last forever, as the arcan'dor became unstable and died. In a flash of wild magic, the shal'dorei were twisted into spider-like creatures, becoming the fal'dorei. Since that day, they have been living in the depths of the Falanaar Tunnels, seeking after the arcan'dor seed protected by Farodin to one day return to the surface.
+
+                Under the leadership of Prince Ael'Yith, a group of exiled mana-addicted nightfallen were siphoning arcane energies from the ley lines in the Ley-Ruins of Zarkhenar.
+
+                When the Nightfallen rebellion reached its climax, the Nightfallen were able to reverse their withering state using the arcan'dor's fruits, freeing themselves from their magic addiction. With the military support of the kaldorei, sin'dorei, and quel'dorei, the Nightfallen launched their march on the capital to overthrow the regime. Laying siege to the Nighthold, they emerged victorious after Elisande and Gul'dan were slain, breaking the Legion's hold on Suramar.
+
+                After the civil war, work was done to rebuild the capital, while Thalyssra assumed the role of leader of the nightborne. Her first decision was to let the waning Nightwell die, reasoning that its death would mark a new beginning for their people, with the Nightfallen guiding them in rejoining the world. In the aftermath, the Duskwatch was assimilated into the new regime, with Victoire as its new First Blade. Efforts were then made to ensure that every nightborne had the chance to eat the fruit of the arcan'dor.
+
+                When the Horde sought new allies for the Fourth War, Lady Liadrin received the approval of Warchief Sylvanas Windrunner to recruit the nightborne. A key concern for the First Arcanist was ensuring her people could shape their own future while preserving their traditions, something she believed the Alliance would not offer. After a visit to Silvermoon City, Thalyssra concluded that the Horde had allowed the sin'dorei to uphold their ancient traditions, and formally pledged her kingdom's allegiance to the Horde.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            text = [=[
+                During the Fourth War in 33 ADP, the Reliquary's expedition led by Tae'shara Bloodwatcher was a joint blood elf-nightborne effort, which sought to excavate the bones of Xibala, first of the devilsaurs and mother to the great loa Rezan. The Zandalari did not object to the elves' activities, having ceded the area to local wildlife long ago.
+
+                When the Horde divided itself between Varok Saurfang and Sylvanas Windrunner, Thalyssra and the nightborne sided with the rebels during the battle at the Gates of Orgrimmar. In the aftermath, the First Arcanist represented the shal'dorei at the Orgrimmar Embassy, where she joined the Horde Council, a coalition of leaders established to represent their people's interests and lead the Horde.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            text = [=[
+                Under the Lich King Bolvar Fordragon's command, the Four Horsemen acquired fallen champions through the battlefields and graveyards of Azeroth, including the nightborne. The Knights of the Ebon Blade later welcomed a new generation of death knights in preparation for times ahead, which Darion Mograine sent to Orgrimmar to join the Horde once more and help protect the world.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            text = [=[
+                In Year 40 ADP, a number of nightborne joined the Primalists and launched an attack across the Dragon Isles. They were fought off by the natives of the Isles, aided by adventurers of the Alliance and Horde.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            text = [=[
+                During the War in Khaz Algar in 42 ADP, historians and chronomancers from Suramar were part of the Horde's fleet sent to the Isle of Dorn.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            text = [=[
+                During the Siege of the Sunwell, several nightborne mages, spellshields, and their constructs collaborated with the Twilight's Blade and assisted them in their infiltration of the Darkway.
+
+                Following the Vanguard of the Light's defeat at the Voidspire, the First Arcanist mustered the shal'dorei army in Suramar, where she and the heroes uncovered the Twilight's Blade's deception. The nightborne eventually joined the United Elves to reconquer Quel'Danas from the Devouring Host, with Thalyssra offering a fruit from the Arcan'dor to purify the Darkwall into the Dawnwell.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                The nightborne are a group of Highborne transformed into a new race by the power of the Nightwell. Their culture is inherited from the Kaldorei Empire, when they were still the rulers of Ancient Kalimdor, and which they preserved pristinely in seclusion for over ten thousand years. Isolated under their impenetrable shield, their arcane culture continued uninterrupted in relative safety and serenity, while the kaldorei who survived the Great Sundering turned to druidism.
+
+                An ancient kaldorei tradition, the Tal'ashar is an honor duel to death still used by the nightborne, though on very rare occasions. It can be used to settle disputes and prove oneself worthy over an adversary, usually when key positions or appointments are made that the challenger isn't satisfied with. The challenger or defender may appoint a champion to fight on their behalf. The victor also gets to keep the nobility titles of the defeated participant.
+
+                Crime in the nightborne society was punished by exile: cut off from their Nightwell, the exiled would first diminish into the starved nightfallen state. Continuing without nourishment in this state causes further degradation into mindless creatures called the withered. Unlike the nightfallen, the state of withered is irreversible, and death follows not long after.
+
+                While several nightborne seem to vaguely acknowledge Elune, such as Oculeth who recalled how the Temple of Fal'adora once "glowed with prayers to Elune", it is implied that worship of the Moon Goddess gradually receded after Suramar was sealed off from the rest of the world. Without sunlight or moonlight, the shal'dorei turned to the arcane-based Nightwell instead of traditional religion to shape and sustain their culture, with no known priestesses of the Moon remaining within the city after millennia.
+
+                Rarely seen among the nightborne, their hunters are experts at striking from hidden positions. They often leverage the paths of the Arcways themselves to attack, and then disappear before their foe even knew they were there.
+            ]=],
+        },
+        {
+            title = "Language",
+            text = [=[
+                Shalassian is the language of the nightborne. It is an offshoot of Darnassian, the ancient elvish language, similar to Thalassian. Ancient nightborne language is so archaic only the oldest elves might be able to read it. Something originating from Suramar is called "Suramari" or "Suramarian".
+            ]=],
+        },
+        {
+            title = "Structure",
+            text = [=[
+                Like all night elven culture, beauty and perfection are often the end goal, but their vanity has set them apart from their druidic kin. But beneath the pomp and airy rhetoric of the loyalists, the real plight of the city under the Legion's occupation was witnessed by visiting heroes, ushered in under disguise and guided by the Lady Lunastre and her friend Vanthir. They exposed the true suffering of the nightborne and the noble character of these ancient night elven folk. They diligently and tenaciously encouraged the heart of their people in the face of oppression and callous indifference of a not insubstantial number of the nobility often too willing to turn a blind eye. Nightborne society is full of artisans, vintners, highly skilled craftsmen, the military Duskwatch guard, and the elites of society; magic is woven into every aspect and discipline. As it was in the days of the Kaldorei Empire, spell casting is taught from a very early age amongst nightborne children.
+
+                Despite Grand Magistrix Elisande's decision to accept the Legion's ultimatum and some of the cruelty exhibited by the loyalists, some measure of justice was meted out. A nightborne noble was thrown out for punishing her servants too much, and Iadreth was not happy about it.
+            ]=],
+        },
+        {
+            title = "Technology",
+            text = [=[
+                Nightborne constructs are robots constructed by the nightborne as guards and defenders of Suramar. The Arm of the Magistrix is the most powerful construct ever attempted by the nightborne. It raged out of control and decimated an entire district before it was disabled and stored away somewhere.
+
+                Eon Winders are used by the nightborne arcanists to slow the passage of time in their minds, allowing them to manipulate the finest details of their magic.
+            ]=],
+        },
+        {
+            title = "Magic",
+            text = [=[
+                While the usage of some forms of magic is limited to higher-ranked officials, magic is all-encompassing in Suramar and the nightborne culture. Magic constructs are common, some of them for patrol and guard duty while others for cleaning duties. Enchanted magic collars were used in the Suramar Menagerie to keep its exhibition animals tame. Other magic objects such as enchanted books and pens, brooms, and magic-based security modules can be found across Suramar. Some nightborne seem to have great respect for magic, such as Oculeth.
+
+                Besides arcwine, the nightborne also favored mana gems as magical "snacks". Children too young to be fed arcwine below a certain age subsisted on 'mana juice' instead.
+
+                Likely in part due to the Nightwell's connection to Aman'Thul, Elisande's mastery over temporal magic was said to rival that of the bronze dragonflight, and she was capable of placing an entire army of three elven groups into a long-term stasis, as well as stopping time and sending her enemies back into the recent past. Some nightborne guards as well as other elves such as Advisor Vandros, Tempomancer Virinya and Thalyssra herself also appear capable of using time magic (the latter casting a time stop spell to suspend Erasmus Moonblade in midair), notably to reverse damage and heal themselves as well as to increase the haste of their attacks, and it is even used to expedite their manufacturing of arcwine. However, Elisande's level of mastery nevertheless does not appear to be extremely widespread, as Oculeth stated that much of the nightborne's knowledge died with their former leader.
+
+                The Burning Legion's brutal occupation of Suramar left the nightborne disdainful of fel magic. They severed all ties with warlocks, who for personal gain summon demons so like those that hunted and oppressed their people. Demon hunters, though feared by many nightborne, are held in slightly higher regard: while their usage of fel magic is condemned, their commitment to destroying the nightborne's slavers is grudgingly respected.
+            ]=],
+        },
+        {
+            title = "Magic addiction",
+            text = [=[
+                Cut off from the rest of the world after the War of the Ancients, the elves of Suramar began to feed on the Nightwell itself, consuming arcane magic in the form of arcwine. While it sustained them, it also cursed them with a far more debilitating addiction to magic. Failing to sate this addiction led to a nightborne quickly becoming emaciated, a state known as 'nightfallen', with their hunger becoming stronger and stronger, and having clear effects on their behavior such as paranoia and delirium. Nightfallen who have not entered the withered stage can fully recover back to nightborne if they regain access to arcwine.
+
+                If the addiction remained unsated, a nightborne would eventually be transformed into a feral, enraged creature known as a withered. Tormented by crazed and confused memories, no longer possessing higher brain functions, and driven purely by hunger, becoming a withered is considered a fate worse than death and irreversible. It can take up to as much as 50 days for nightfallen to turn into withered. Though they are physically similar to the wretched blood elves, they are fundamentally different. The transformation into wretched is due to over-indulgence and reckless abuse of arcane magic, whereas withered are a result of withdrawal from the energies of the Nightwell.
+
+                By the time of Year 42 ADP, every nightborne had been granted the chance to taste the fruit of the arcan'dor. According to Thalyssra, the undertaking required much work, relentless diplomacy, and a few well-placed threats, but no longer does any nightborne starve for arcane magic. Upon the rebellion's triumph, policy towards the withered remaining in the thickets of Suramar was to help them towards recovery or grant them a gentle death.
+            ]=],
+        },
+        {
+            title = "With the Horde",
+            text = [=[
+                Some of the nightborne, aside from their close kinship with the blood elves, appeared to initially harbor reservations about some of the Horde's races and their cultures. For example, Elisande herself called the Horde "misfits and monsters" when she mocked the blood elves for allying with them. Thalyssra was at first skeptical that they would share common ground with them, and felt the night elves of Kalimdor would be obvious allies before Tyrande rejected her; she later mentioned that Suramar still warned nightborne children of the Zandalari's dark ways, and her people had thought the trolls nothing but "bloodthirsty savages". Some Leyline Navigators mentioned that the orcs' mood lighting was not conducive to studying, seemingly different than what they were familiar with, and Melitier Vahlouran noted Orgrimmar was not as beautiful as Suramar, acknowledged the orcs' "interesting" aesthetic choices, and warned nightborne adventurers to be careful of the spikes and smells. Valtrois also noted she was skeptical of the Forsaken when she first joined the Horde and was particularly perturbed by Sylvanas raising Derek Proudmoore.
+
+                However, after the Fourth War, the nightborne seem to have become far more comfortable with their new allies, with Suramar even sending arcwine to the Horde.
+            ]=],
+        },
+        {
+            title = "With the kaldorei",
+            text = [=[
+                The destructive effect of Grand Magistrix Elisande's allegiance with the Legion continued in the attack on Moon Guard Stronghold, hours after the shield vanished. Although the nightborne loyalists managed to wipe out most of the Moon Guard despite considerable resistance, believing them to wield "inferior magics", the Moon Guard remnants in reality seem to be much more effective against the nightborne invaders than they against them, though their superior numbers nevertheless won the day. Later, Lothrius, Thalrenus, and Syrana Starweaver were invited to Shal'Aran by Thalyssra, who sought to make amends for Elisande's crimes against their ancient neighbors and friends. The three Moon Guard survivors subsequently openly joined the rebellion, journeying to Meredil and observing the arrival of Tyrande and Liadrin's elves. Apparently, the nightborne initially feigned friendship with some of their old acquaintances, at least long enough for books to be lent by the Moon Guard to some of their elite in the Court of Stars. The Moon Guard were familiar with the nightborne's magics, but were never allowed access to the Heart of Zin-Azshari, reserved only for the Queen's favored among the Highborne, but were still able to tap its power with some assistance.
+
+                Nighteyes, a kaldorei druid, was shocked by the nightborne loyalists using magical devices to trap animals and take them back to the zoo. He soon realized that such behavior did not pertain to all the nightborne of Suramar, although most of the nightborne, having been secluded in a major center for millennia, lacked the high standards the night elves hold themselves to the reverence of wildlife and nature. Night elven druidic refugees from neighboring Val'sharah eventually joined the nightborne rebels, some even traveling to their haven in Shal'Aran and assisting their efforts against the Legion in Suramar.
+
+                When the night elves gathered their forces and finally confronted her at the gates of Suramar, Tyrande, one of her former subjects who fled their city millennia ago, was the first to be addressed, with Elisande accusing her people of disgracing their ancient heritage, followed by insulting the quel'dorei of the Silver Covenant for "diluting their heritage", and then the blood elves for allying with "misfits and monsters". This exchange also indicates that Elisande at least is aware of both the night elves and the high elves, as well as their activities and societies to some extent.
+
+                Some night elves, such as Sentinel Moonshade, expressed dismay at how their nightborne brethren have seemingly forgotten how much their race lost in the War of the Ancients, although most of the nightborne seem to remember the conflict itself, with Thalyssra recalling how Azshara betrayed their people to the ruin of the world, and Silgryn remembering how the legendary Kur'talos Ravencrest was a "brilliant tactician". Prince Farondis also acknowledged that the nightborne were once his people's kin, but he that could no longer tolerate their transgressors, such as Leodrath, and asked adventurers to slay the withered at the Ley-Ruins of Zarkhenar, whom he still regarded as his brethren. Vereesa Windrunner further stated that the nightborne were foreign to the other elves, despite their common heritage, noting that they have apparently changed immensely in their long isolation. Valewalker Farodin later expressed his belief that his "long lost brethren" in Suramar belonged under a starry sky like their ancestors, not a conjured one.
+
+                Some of the nightborne also apparently believe that the night elves' traditions are somewhat old-fashioned, with Silgryn remarking that it was difficult to imagine how they were all descended from the same elves, and that none of them were impervious to the passage of time. He also mentions that Suramar has not made bows in centuries when observing the Sentinels practice archery, with Victoire believing that arcane missiles served as a far more potent substitute to such "primitive instruments". However, despite these differences, Valtrois, one of Suramar's elite arcanists, nevertheless pays respects to the night elves buried at Tel'anor, noting that her people owed their unmatched grace and intellect to the "noble heritage" of their kaldorei ancestors, and Thaedris Feathersong also remained there, mourning what his people have become as well as the loss of his long-deceased Sentinel wife, Latara.
+
+                Initially, Tyrande said that the regrets she had for the Highborne "vanished when they went under that shield" ten thousand years ago, as mentioned when she first had to attack the city of Suramar controlled by Magistrix Elisande. When the rebellion started however, she sided with Thalyssra's nightborne. Thalyssra implied that "Elune's wisdom" guided Tyrande away from the nightborne, while the blood elves retained close relations with them. She found the Alliance too walled off and cloistered, and didn't want her people to "endure such stagnation again". She ultimately decided to heir ally with the Horde and give her people "a fresh start".
+
+                When Shandris Feathermoon criticized the Highborne for the Kaldorei Empire's downfall and, jointly, the people of Suramar for walling their city off as Kalimdor burned around them. Thalyssra pointed out that they still courageously rebelled against Azshara.
+            ]=],
+        },
+        {
+            title = "With the sin'dorei",
+            text = [=[
+                During the nightfallen rebellion, the blood elves of Quel'Thalas found some familiarity in the Highborne-based culture of the nightborne, showing great sympathy and a genuine desire to help Suramar. Grand Magister Rommath notably said that the battle for the liberation of Suramar was of enormous importance to the elf-kind future.
+
+                When the united elven ammy marched on Suramar, a few nightborne showed respect towards the blood elves, such as Victoire and Silgryn who commented that they were battle-hardened and disciplined, with some formidable magic that they hoped would be enough to counter the might of the Nightwell. On the other hand, the sin'dorei were eventually confronted by Grand Magistrix Elisande who turned to address Lady Liadrin, expressing her disappointment that of all the elves she thought they would understand her choices, but instead, allied with "misfits and monsters".
+
+                During the Argus Campaign, Silgryn and Lady Liadrin journeyed aboard the Vindicaar to contribute their respective peoples' talents and strengths. Both later noted their people's similar experiences, and Liadrin mentioned that the Horde would provide the necessary allies they required to stand against a world that often turned its back on them, leaving Silgryn with much to ponder.
+
+                By the time of the Fourth War, both kingdoms maintained good diplomatic relations through positive interactions between Thalyssra and Lady Liadrin, establishing an alliance between Suramar and Silvermoon. When Warchief Sylvanas Windrunner summoned the Horde's leaders to seek out new allies, Liadrin suggested the nightborne, leading to their introduction into the Horde.
+            ]=],
+        },
+        {
+            title = "Outside world",
+            text = [=[
+                Isolation did somewhat taint the view of the outside world for most nightborne. As exemplified by their menagerie in Suramar, they now have a naive view of other lands and their inhabitants. Now that they have rejoined the other races of Azeroth, many nightborne started exploring the world again. Those who volunteered for the Zuldazar expedition alongside the Reliquary were surprised to learn that jungles were actually wet, hot, and full of insects.
+            ]=],
+        },
+        {
+            title = "Inspirations",
+            text = [=[
+                - Nightborne use some drow elements of Dungeons and Dragons.
+                  - The nightborne bear a superficial resemblance to the drow of Dungeons And Dragons aesthetically calling to mind the classic "dark elf" fantasy, and using similar story themes to the blood elves, something that is even acknowledged in-universe.
+                  - The fal'dorei are thus a reference to the Driders, being drow that were transformed into spider-like beings.
+                - Some aspects of the Nightfallen rebellion may have been influenced by French culture, as well as several Nightborne names, such as Elisande, Margaux, Arluelle, and Victoire.
+            ]=],
+        },
+    },
+})
+-- === END: nightborne ===

@@ -2064,3 +2064,84 @@ NS.RegisterSpecies("eredar", {
     },
 })
 -- === END: eredar ===
+
+-- === ENTRY: emberwyrm ===
+-- generated: 9ede85960038
+NS.RegisterSpecies("emberwyrm", {
+    kind = "species",
+    title = "Emberwyrm",
+    subtitle = "Species",
+    source = "Emberwyrm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "emberwyrm" },
+    creatureTypes = { "Undead" },
+    facts = {},
+    summary = [=[
+        Emberwyrms are a type of skeleton dragon raised by the Scourge from the corpses of red dragons to serve as powerful minions, as seen in Heated Battle. They appear similar to the magmawyrms, which are raised from the corpses of black dragons.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: emberwyrm ===
+
+-- === ENTRY: earth_revenant ===
+-- generated: efd6516ab48e
+NS.RegisterSpecies("earth_revenant", {
+    kind = "species",
+    title = "Earth revenant",
+    subtitle = "Species",
+    source = "Earth revenant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "earth revenant" },
+    facts = {
+        { "Leader", "Therazane" },
+        { "Faction", "Therazane's forces, Primalists, Independent, Formerly:, Old Gods' forces" },
+    },
+    summary = [=[Earth revenants are elemental revenants based around the element of earth.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Agate Mancrusher",
+        },
+        {
+            name = "Archavon Warder",
+        },
+        {
+            name = "Earth Revenant",
+        },
+        {
+            name = "Earth Revenant",
+        },
+        {
+            name = "Earthbound Revenant",
+        },
+        {
+            name = "Fiend of Earth",
+        },
+        {
+            name = "Immortal Stone Protector",
+        },
+        {
+            name = "Primal Terrasentry",
+        },
+        {
+            name = "Pyrite Stonetender",
+        },
+        {
+            name = "Quartz Stonetender",
+        },
+        {
+            name = "Raging Earthguard",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[- Erathius, King of Dirt]=],
+        },
+    },
+})
+-- === END: earth_revenant ===

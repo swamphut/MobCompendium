@@ -2879,3 +2879,454 @@ NS.RegisterSpecies("moknathal", {
     },
 })
 -- === END: moknathal ===
+
+-- === ENTRY: mechagnome ===
+-- generated: b4b1715c378d
+NS.RegisterSpecies("mechagnome", {
+    kind = "species",
+    title = "Mechagnome",
+    subtitle = "Mechanical, clockwork",
+    source = "Mechagnome",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechagnome" },
+    creatureTypes = { "Mechanical" },
+    facts = {
+        { "Type", "Mechanical, clockwork" },
+        { "Leader", "The Keepers, Mimiron (creator)" },
+        { "Faction", "Ulduar (Keepers), Titan-forged (Pantheon of Order), Independent, Formerly:, Iron army (Old Gods' forces)" },
+    },
+    summary = [=[
+        Mechagnomes (also called mechanognomes, and clockwork mechagnomes) are a race of titan-forged creatures, resembling clockwork machines, who inhabit the Storm Peaks of Northrend. Creations of the titanic watcher Mimiron, they are the ancestors of the gnome race, having been transformed into them after falling victim to the Old Gods' Curse of Flesh.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Mechagnome bodies consist of metallic plates and screws, marked by runic tracks of light. Some of them have mustaches and similar hair-fragments on their heads, also made out of metal. They are all masculine in terms of features, implying female mechagnomes are either non-existent or simply unseen. Being machines, they are likely genderless anyway.
+
+                The sounds they make resemble the voices of normal gnomes, just in a "metallic" fashion. Mechagnomes come in various sizes but are usually the size of a normal gnome. They have three fingers on each hand.
+
+                Mechagnomes are immortal. This does not mean they are invulnerable, just that they can't die from aging. They can, however, malfunction. When they do, they require someone else to repair them. Additionally, mechagnomes can be taken apart without being permanently damaged (as long as they are put back together properly).
+
+                Matching their appearance, mechagnomes act very robot-like; their behavior is marked by a pragmatic, objective, and sometimes commanding way of thinking, and they seem to have a habit of meticulously analyzing their surroundings." While this trait often may seem odd to the mortal races, it often makes it very easy to understand mechagnomes and pick up the information they give. When performing an action or a choice, mechagnomes often utter their reasoning out loud. From what they are saying, the minds of mechagnomes are clearly very similar to a computer program, processing variables and executing commands.
+
+                Apparently, they have a connection to what could be "titan databanks" - they can sometimes be observed "accessing" these databanks in order to retrieve the information they need. This can be done either directly through the Databanks or through nothing at all, as seen when Attendant Tock attempts to contact them when analyzing a piece of strange metal.
+
+                Mechagnomes possess the convenient ability of going into standby-mode. They often do this after completing or being released from a task. Most likely, they will stand in standby-mode until their master gives them a new order, as they have little reason to do anything else. It is unknown how long a mechagnome can remain in this state.
+
+                They have also been seen riding mechanostriders. The only ones doing this reside at the Inventor's Library, but they seem to have quite a bit of them. The model they use seems to be White Mechanostrider Mod B. They adopted these inventions from the gnomes, for their own mysterious purposes. Other mounts used by mechagnomes are flying machines.
+
+                Amazingly, normal (fleshy) gnomes today still possess the robotic heritage of their ancestors. Normal gnomes can be reverted back into being mechagnomes, despite those gnomes having been flesh for generations. This is not done by merely adding a supplementary spell on normal gnomes in order to transform them, but oppositely by injecting them with something that removes the Curse of Flesh. Likewise, gnomes who have been turned into mechagnomes may be reverted back to their original fleshy form by injecting them with something that 'reverses the reversion' of the curse. The player has to revert several newly "mechanized" gnomes back to their former self in the quest Re-Cursive. After being mechagnomes, most of these gnomes were apparently not fond of having been so. Then again, some of the gnomes felt that being mechanized had "perfected" them.
+            ]=],
+        },
+        {
+            title = "Engineering",
+            text = [=[
+                Engineers can craft a number of different mechagnomes to perform various services for a limited time.
+                - Scrapbot Construction Kit
+                - Jeeves
+                - Walter
+            ]=],
+        },
+        {
+            title = "Blingtrons",
+            text = [=[
+                Blingtrons are a series of diamond-encrusted mechagnome-like robots invented by Gnopetto Bizzfuse, known for their tendency to give out gifts to nearby adventurers.
+                - Blingtron 4000
+                - Blingtron 5000
+                - Blingtron 6000
+                - Blingtron 7000
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Origin",
+            -- Mentioned: Mimiron, The Mechagnomes, Ulduar, earthen, Keeper, Loken
+            -- zones = { "" },
+            text = [=[
+                The mechagnomes were created by Mimiron (also referred to as "The Grand Architect") within Ulduar, apparently as servants and caretakers much like the earthen. When their creator was struck down by the corrupted Keeper Loken, the mechagnomes scrambled to save his fading soul by transplanting it upon a giant mechagnome body, though they could do nothing to help his deteriorated mental state. Alongside the earthen, a number of mechagnomes left Ulduar and became caretakers of the facility of Uldaman.
+
+                Like the rest of the titan-forged, the mechagnomes were struck with Yogg-Saron's Curse of Flesh, though the ones at Northrend appear to have been unaffected. The mechagnomes of Uldaman, however, suffered the full brunt of the Curse 3,000 years in the past, where they degenerated into fleshy beings which would later become simply known as gnomes. Physically and mentally debilitated, these creatures lost all sense of purpose, abandoning the halls of Uldaman and fleeing into the surrounding caverns and mountain peaks. Only a handful of mechagnomes remained in the facility, still driven by their titan-forged imperative.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: war against the Lich King, Borean Tundra, Fizzcrank Airstrip, Fizzcrank Pumping Station, Geyser Fields, gnome
+            -- zones = { "" },
+            text = [=[
+                At the time of the war against the Lich King, in the Borean Tundra, while a crew of the Fizzcrank Airstrip was siphoning oil off the Fizzcrank Pumping Station in the Geyser Fields, they found a bunch of strange mechanical parts stuck in their pipelines. Since no gnome can turn down a puzzle, they figured out that all those parts belonged together, and they rebuilt them into a robot that looked like a giant gnome. It turned on, called itself Gearmaster Mechazod, and claimed to have been built by the titans. He informed all the gnomes that they were flawed beings, mechagnomes who had been tainted by the Curse of Flesh, and then kidnapped any gnomes he could find in order to convert them into cyborg monstrosities, which took control of the station. Because of his deranged crusade against organic life, both Greatmother Taiga of the Horde and Fizzcrank Fullthrottle of the Alliance have placed a bounty on his head. Fizzcrank lost several people to being turned into angry little robots before Mechazod got stopped by adventurers.
+
+                As Keeper Loken fell completely to the whim of Yogg-Saron, the mechagnomes of the Storm Peaks became his servants and allies of the iron dwarves, and were predominantly found around the Inventor's Library. Within Ulduar, a number of mechagnomes guarded the outer defenses of the facility, protecting the path to the Flame Leviathan.
+
+                With the death of Loken, the cleansing of Mimiron's mind, and the defeat of Yogg-Saron, the mechagnomes were freed from the influence of the Old Gods and once again serve as loyal servants of the titanic watchers. However, despite the defeat of both Loken and Yogg-Saron, there were still many iron troops throughout Northrend. Consequently, both Thorim and Mimiron were looking for a way to "fix" them.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: Burning Legion, third invasion, Azeroth, Keeper, iron vrykul, frost giant
+            -- zones = { "" },
+            text = [=[
+                By the time of the Burning Legion's third invasion of Azeroth, the mechagnomes have been once more integrated into Ulduar's defensive systems, serving the Keepers alongside the iron vrykul, the frost giants, the earthen and the iron dwarves. When Odyn attempted to unify the titan-forged, they were defending Ulduar against the demons.
+            ]=],
+        },
+    },
+})
+-- === END: mechagnome ===
+
+-- === ENTRY: magic ===
+-- generated: 32a443c7da1c
+NS.RegisterSpecies("magic", {
+    kind = "species",
+    title = "Magic",
+    subtitle = "Species",
+    source = "Magic",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "magic" },
+    facts = {},
+    summary = [=[
+        The universe is a realm filled with potent magics (also spelled magiks and magicks, or even called wizardry and sorcery) and mighty beings. Since the dawn of time, these forces have influenced the cosmos, setting the stars in motion and the destiny of countless worlds and mortal civilizations. Magic is universal and was described as an ambient field of energy that pervades the world. Of all the arts, magic is one of the most contradictory, guided by laws all its own, laws quite changeable at the worst of times.
+
+        Few forces are as potent as magic, which can even bring about the destruction of entire worlds. Magical energies are most apparent beneath the earth as well as in special locations - centers of elemental forces, otherworldly powers, and mystical energies. The nature and uses of the forms of magic are vigorously debated on Azeroth, but the magnitude of what magic can accomplish cannot be doubted. With sufficient magic and desire, nothing is impossible. Given its history as a destructive force, practitioners of magic are often held in awe and suspicion. With such great power comes great responsibility, and magi will generally only teach their art to those who are willing to take up the burdens that magic entails.
+
+        Magic addiction is an affliction suffered by various races, mostly the elven races, which causes an intense dependence on magic energies and requires its consumption on a regular basis.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "The cosmic forces",
+            text = [=[
+                The First Ones conceived and put in place the six governing cosmic forces of reality, as well as the pantheons that embody them and the realms that they inhabit. According to one interpretation, the First Ones and the cosmic forces themselves are to some extent synonymous. The Eternal Ones believe that the universe originated from six First Ones: Light, Shadow, Order, Disorder, Life, and Death. Some also believe in a seventh one of unclear nature.
+
+                The broker Al'firim reached a similar conclusion based on his interpretations of the First Ones' writings, that the cosmos began with six forces (or possibly a different number) existing in opposition to each other until they came together (or were brought together) and gave form to a design. The six forces were now in balance, and others arose from their intersections—a simple structure growing infinitely more complex. He also believes that the reason the forces are locked in constant and jealous conflict is that the First Ones gave each of their "children" only a portion of their gifts, making the forces' very nature one of limitation and denial.
+            ]=],
+        },
+        {
+            title = "Light and Shadow",
+            text = [=[
+                Light and Shadow are the most fundamental forces in existence. Although contradictory by their very nature, they are bound together on a cosmic scale. One cannot exist without the other. Pure Light and Shadow dwell in a realm outside the borders of reality, but shades of their presence are found in the physical universe. Since they cannot exist in their pure state within the physical universe, both forces manifests as holy and shadow magic.
+            ]=],
+        },
+        {
+            title = "Life and Death",
+            text = [=[
+                The forces of Life and Death hold sway over every living thing in the physical universe. The energies of Life, known commonly as nature magic, promote growth and renewal in all things. Death, in the form of necromantic magic, acts as a counterbalance to Life. It is an unavoidable force that breeds despair in mortal hearts and pushes everything toward a state of entropic decay and eventual oblivion.
+            ]=],
+        },
+        {
+            title = "Order and Disorder",
+            text = [=[
+                The forces of Order and Disorder (also called Chaos) govern the cosmic systems of the physical universe. Order is most commonly perceived in reality as arcane magic. This type of energy is innately volatile, and wielding it requires intense precision and concentration. Conversely, Disorder is manifested as highly destructive fel magic. This brutal and extremely addictive energy is fueled by drawing life from living beings.
+            ]=],
+        },
+        {
+            title = "The Elements",
+            text = [=[
+                The elements of fire, air, earth, and water serve as the basic building blocks of all matter in the physical universe. Shamanic cultures have long sought to live in harmony with, or assert dominion over, the elements. To do so, they called upon the primordial forces of Spirit and Decay. Those who seek to bring balance to the elements rely on Spirit (sometimes referred to as the fifth element by shaman, or chi by pandaren). This life-giving force interconnects and binds all things in existence as one. Decay is the tool of shaman seeking to subjugate and weaponize the elements themselves.
+
+                Elements can influence a variety of emotionally positive and negative states.
+                - Fire influences passion and fury
+                - Air influences cunning and madness
+                - Earth influences stability and stubbornness
+                - Water influences tranquility and indecisiveness
+                - Spirit influences bravery and naiveté
+                - Decay influences efficiency and ruthlessness
+            ]=],
+        },
+        {
+            title = "Principles",
+            text = [=[
+                Wild magic refers to volatile and unstable magical energies characterized by their unpredictable and uncontrolled effects. Any form of magic can reach such a condition, including arcane, elemental, nature, or shadow magic. Wild magic is widely regarded as dangerous to study or wield due to its erratic nature, which often results in unintended consequences and violent magical reactions. Alchemists are capable of condensing wild magic into a tangible form.
+
+                Magic is a raw, primal force to be shaped by those strong enough to do it, and mojo is the Zandalari's extension of this power.
+
+                Every spellcaster wields the forces of magic differently, and if one is sensitive enough, one can tell the differences from one magic user to another. A sensitive is a mortal born with the natural capacity to "sniff out" magic, being able to detect demons, wizards and possessed people on their own, without having to resort to rituals or otherwise supernatural enhancements. Demon hunters can also use their Spectral sight to see the "ebb and flow of energies" and the "auras of living things".
+
+                The magical law of sympathy between a subject and the object becomes stronger with a more constant and thoughtful use. As auras vary with individuals, the vibration makes it possible to connect to the individual by affecting the item, and vice versa. Even before Warp-Scryer Kryv deciphered the Burning Legion Missive, he had been able to sense the hatred and urgency woven into the scroll. Among its practical uses, sympathy may allow a lock of hair to be used in a love charm, or a coin to be tracked back to its original owner. Similarly, an expert can read handwritten letters or books without having to actually read them.
+            ]=],
+        },
+        {
+            title = "Resources",
+            text = [=[
+                All spells cost a certain amount of mana, a substance and a magical power resource which casters draw upon when they use magic, which is just a measure of a fundamental power—if mana were water, then for instance arcane would be steam pressure. The existence and mixture of various forces and energies form powerful vortices of mana. When they run out of mana, spellcasters can no longer use magic and are left exhausted. As magic draws its energy from the physical forces of the caster, the only way to regenerate the body is by consuming food, especially protein. They may also drink mana potions prepared by alchemists. The more a living being's mana is consumed or drained, the more they are weakened, and if abused, it can cause fainting or death. In older times, when magic was less understood and spells required vast amounts of mana to cast, gems were used to store mana for use in complex spells.
+
+                Ley lines exist all over Azeroth and are sources of natural arcane magic. They are often harnessed for magical purposes, from the creation of moonwells to the portal spells created by mages.
+
+                In the Shadowlands, anima is the source that is drawn upon by its denizens when using death magic, and is comparable to the mana used in the Great Dark Beyond.
+            ]=],
+        },
+        {
+            title = "Spellcasting",
+            text = [=[
+                The practical applications of magic can generally be grouped into three broad categories: offensive, defensive, and healing (or restorative) magic.
+
+                There are many different schools of magic, tapping into various cosmic energies and using different methods to sometimes reach similar goals. Most magic spells, however, require specific components and physical requirements the caster must meet in order to use them. These requirements may be verbal, requiring specific words of power; somatic, requiring specific gestures or motions; or material, requiring magical reagents (such as the soul shards). Some clothes might even be more adapted than others for the casting of certain spells. As such, these spells might have different cast times and can even be interrupted by circumstances. Spellbooks are mostly used to record spells, curses, cantrips, incantations, enchantments, and rituals, as well as their effects and required reagents. Medivh personally had Karazhan fitted with a fully equipped pantry of spell components, including a larder of aromatic and thaumaturgic herbs, and a lapidarium of crushed semi-precious stones.
+
+                Failing to follow a spell's components, such as changing a hand motion or not using a required incense, would most of the times result in failure, with the energies of the spell dissipating harmlessly. Occasionally, the energies may go wild and out of control, but usually the only result of a failed spell is a frustrated spellcaster. Changing the incantation or altering the motions isn't also enough to refit a spell for a new activity. Changing an existing spell requires a deep and precise understanding of how it works, and this activity is more dangerous than simply following a list of components, as a failed spell being very close to the final intended spell would lead to the magics trying to close the gap, to make something happen, though then resulting in unintended results or spectacular and dangerous failure.
+
+                Staffs and wands are primarily used by spellcasters as conduits for magical energy and spellcasting. Incantations can be stored within a scroll, and if the words are read aloud, its magic will be unleashed. Some are very specific and have been dumbed down for even the most simple of minds to use. Gifted crafters can also focus magical energies into potent weapons. These weapons often enhance the abilities of the wielder, whether by honing their spellcraft or by enhancing their martial abilities. Wielded by heroes and villains alike, many of these weapons have stories as varied, complex, and fascinating as those that claim their power.
+            ]=],
+        },
+        {
+            title = "Disciplines",
+            text = [=[
+                Beyond the fundamental cosmic forces and their derivatives, numerous disciplines, studies, and practices have emerged to explore, harness, and manipulate magic itself.
+
+                - Anti-magic &mdash; A type of abilities and magical effects able to dampen, disrupt, resist, or nullify all forms of magic.
+                - Demonology &mdash; The study of demons undertaken by warlocks in order to summon them and harness their powers.
+                - Dragon magic &mdash; Encompasses all forms of magic practiced by the dragonkin and their respective dragonflights.
+                - Druidism &mdash; A nature-centered spiritual tradition focused on preserving balance between all living things and the world.
+                - Necromancy &mdash; The art of "animating unliving flesh" and controlling the dead by using any cosmic force.
+                - Psychic &mdash; A form of mental magic centered around the manipulation of thought, including abilities such as telepathy.
+                - Psychometry &mdash; A magical ability revealing an item's history by touch. It is fairly draining on the psyche.
+                - Rune magic &mdash; The process of imbuing runes, sigils, and symbols with magical enhancements and spells.
+                - Shamanism &mdash; A deeply spiritual connection involving both the natural world and the elemental spirits.
+                - Technomancy &mdash; The study of the transfer and transmutation of energy, as well as access to pocket dimensions.
+            ]=],
+        },
+    },
+})
+-- === END: magic ===
+
+-- === ENTRY: magmawyrm ===
+-- generated: bcf0b27ed622
+NS.RegisterSpecies("magmawyrm", {
+    kind = "species",
+    title = "Magmawyrm",
+    subtitle = "Species",
+    source = "Magmawyrm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "magmawyrm" },
+    creatureTypes = { "Undead" },
+    facts = {},
+    summary = [=[
+        Magmawyrms are a type of skeleton dragon raised from the corpses of black dragons by the Scourge to serve as powerful minions, as seen in The Best of Intentions and Neltharion's Flame (quest). They appear similar to the emberwyrms, former red wyrms.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: magmawyrm ===
+
+-- === ENTRY: murghoul ===
+-- generated: 40f7e31eded0
+NS.RegisterSpecies("murghoul", {
+    kind = "species",
+    title = "Mur'ghoul",
+    subtitle = "Species",
+    source = "Mur'ghoul",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mur'ghoul" },
+    facts = {},
+    summary = [=[
+        Mur'ghoul are undead murlocs. The only known group of mur'ghoul are found at the Howling Fjord's western Chillmere Coast and are the result of Chillmere murlocs being transformed into "the walking dead" by the Scourge necrolords.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Mur'ghoul Corrupter",
+        },
+        {
+            name = "Mur'ghoul Flesheater",
+        },
+        {
+            name = "Unstable Mur'ghoul",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: murghoul ===
+
+-- === ENTRY: maldraxxi ===
+-- generated: d1d32932b490
+NS.RegisterSpecies("maldraxxi", {
+    kind = "species",
+    title = "Maldraxxi",
+    subtitle = "Species",
+    source = "Maldraxxi",
+    aliases = { "maldraxxi_skeleton", "abomination_leftover" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "maldraxxi" },
+    facts = {
+        { "Leader", "The Primus" },
+        { "Faction", "Necrolord Covenant; Mawsworn" },
+    },
+    summary = [=[
+        Maldraxxi (or Necrolords) are the various types of undead that inhabit the eponymous realm of the Shadowlands known as Maldraxxus and make up the forces of the Necrolord Covenant and its loyal Undying Army.
+
+        In Maldraxxus, the birthplace of necromantic magic among the necrolords, strength is rewarded and weakness cast aside. The souls of the ambitious and contentious are forged into an immortal army charged with the defense of the Shadowlands, with masters of the powers of death turning legions of ambitious souls into relentless immortal armies, and necrotic soldiers being forged by an eternity of war or are made from the bodies taken as spoils of war.
+
+        Maldraxxus is a place all about flesh shaping and resources given to soldiers to become the best army they can. Someone arriving in Maldraxxus is given a very basic kind of form that they can inhabit and then based on their victories or their losses they get upgrades or downgrades to that body, the little scrawny leftover abominations are an example for those that just didn't work out, whereas someone like Draka and Vashj who was successful working their way up the ladders very quickly they are in the position where they could start making some choices and are given some latitude in order to decide their form and start shaping their flesh their way, if someone doesn't prove themself then those choices dissipate pretty quickly.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Organization",
+            text = [=[
+                Do not assume the strength of which I speak is based on physical might alone. The talents of the Margraves who govern the Houses of Maldraxxus are a testament to that.
+
+                The Houses of Maldraxxus are the five divisions of the Undying Army. A soul is selected for a House by its Margrave in the midst of combat upon arrival, with the Primus serving as the tie-breaker. Each House has a specific approach to training and development corresponding to the nature and role of their forces.
+
+                However, many aspects of Maldraxxus by necessity require collaboration, such as all necropoli requiring a lich to fly, a construct to serve as the mechanic, and an aranakk to navigate, or how both fleshcrafting of the constructs and soul manipulation of the liches is needed in the creation of abomination, or how the slimes of the plagues would create the poisons of the eyes.
+
+                All Necrolords receive a portion of the Primus' power in order to carry out their duty of defending the Shadowlands from external forces. The defectors among the Maldraxxi following Kel'Thuzad and Vyraz serve the Jailer.
+
+                - Note: Manipulator Zalisar has reformed the House of Eyes under his leadership, but is not described or named "Margrave" and is killed in the same quest he is introduced.
+                - Note: Plague Deviser Marileth was the soulbind and confidant of the late Margrave Stradama and considered himself responsible for the House of Plagues before his madness. Likewise, the other survivors seem to take direction from him. The game does not refer to him as Baron explicitly, however.
+                - Note: Foul-Tongue Cyrlix is the "Master of Mixing" and directing the other survivors in their continued experimentation, and thus may be the other Baron.
+
+                Former Margraves
+                - Stradama - Margrave of the House of Plagues, killed by adventurers
+                - Gharmal - Defector Margrave of the House of Constructs, killed by the combined efforts of the Kyrian and Maldraxxi forces
+                - Akarek - Margrave of the House of Eyes, killed by the House of Rituals under Kel'Thuzad
+                - Krexus - Margrave of the House of the Chosen, killed by Vyraz
+                - Vyraz - Defector Margrave of the House of the Chosen, killed by Draka
+            ]=],
+        },
+        {
+            title = "Forms",
+            text = [=[
+                As stated, the Maldraxxi take various forms and shapes to fit and suit their roles. From the imposing gladiators to the stealthy aranakk, some are also able to choose largely unique shapes.
+            ]=],
+        },
+        {
+            title = "Skeletons",
+            text = [=[
+                In Maldraxxus, skeletons, also called animates, have a fleshy, sinewy appearance and appear to be the most common form of undead, seen in all five houses. They serve a multitude of roles amongst the Maldraxxi; from serving as mages, warriors, craftsmen, and fodder. They are shown to be capable of being summoned by some of the greater Maldraxxi necromancers in great numbers, though they should not be underestimated. Quite a few skeletons serve in high positions, such as Bonesmith Heirmir, who was apprenticed by the Primus himself.
+            ]=],
+        },
+        {
+            title = "Necromancers",
+            text = [=[
+                A form typically adopted by spellcasters and researchers; the necromancers of Maldraxxus draw reminiscent claim to the Liches and mortal necromancers of Azeroth. Adorned in flowing robes with magnificent crystals and dark hoods, these undead typically fall into the employ of the House of Rituals as eponymous necromancers, the House of Constructs as those who piece together the various abominations that give the house its name and, before its destruction, the House of Plagues as researchers such as Plague Deviser Marileth.
+
+                Despite this, necromancers could be found in the employ of the Chosen and Eyes, though in lesser numbers. Some of these necromancers also seem to take on the path of the warrior, fighting with blades or riding atop massive beasts. Necromancers experiment on the souls of the ambitious and contentious, reforming only the greatest into undead soldiers who protect the Shadowlands.
+            ]=],
+        },
+        {
+            title = "Gladiators",
+            text = [=[
+                The most powerful warriors and champions become gladiators within the ranks of the House of the Chosen. These peerless battlefield tacticians tirelessly train with a variety of rune-forged weapons and are unmatched in martial combat. They are much more stocky than their ossein skeleton companions; garbed in anything from simple small clothes to full sets of imposing boneplate armor. They are, as stated, almost exclusively in service to the House of the Chosen; seen as the hallmark warriors of the house. Peerless battlefield tacticians, gladiators are unmatched in martial combat and train with a variety of rune-forged weapons.
+
+                The gladiators make their appearance predominantly in the Necrolord Covenant as part of the forces of Baroness Draka and Baron Mograine, though they also make up the treasonous host of Vyraz, who usurped the House of the Chosen from Krexus after slaying him.
+            ]=],
+        },
+        {
+            title = "Scientists",
+            text = [=[
+                A form very reminiscent of the Forsaken of Azeroth, the scientists of Maldraxxus are a semi-common form of undead that specialize in scientific pursuits. These mad surgeons typically give their employ to the House of Constructs and the now-fallen House of Plagues. They are typically accompanied either by vicious abominations and beasts of flesh, or plague-formed monstrosities as a result. Most carry backpacks with containers of plague upon their back, as well as numerous vials and potions from their unstable concoctions. Most unsettlingly, their heads are typically wrenched open; containing domes of what seem to be plague fluid or their exposed brains.
+            ]=],
+        },
+        {
+            title = "Liches",
+            text = [=[
+                In Maldraxxus, liches are scheming skeletal sorcerers who use anima to fuel their potent magic and practice their craft primarily in the House of Rituals. Margrave Sin'dane had been manipulated by her new Baron, Kel'Thuzad, who in turn was in service to the Jailer, causing a civil war within Maldraxxus and helping an invasion of Bastion and Revendreth.
+
+                Liches are virtually identical to their Azerothian counterparts, including possessing a phylactery that allows them to reincarnate as long as it is not destroyed. They have been found working for houses outside of the House of Rituals, such as the House of Plagues and the House of the Chosen.
+            ]=],
+        },
+        {
+            title = "Abominations",
+            text = [=[
+                In Maldraxxus, the corpses of the slain are brought to the House of Constructs, where the finest pieces of flesh and bone are skillfully assembled into a new form. These reanimated monstrosities are given a new purpose in a body that is greater than the sum of its once separate parts. Constructs have formed the backbone of Maldraxxi armies in more wars than anyone can count. A well-constructed body can turn any soul into a potent frontline weapon. These abominations are far more advanced than those of the Scourge, being fully sealed, sometimes possessing extra mouths, and, most notably, being capable of far greater intelligence. Indeed the leader of the House of Constructs is an abomination, Margrave Gharmal, with intelligence fully suited to match its station.
+
+                Unlike Azerothian abominations, Maldraxxi abominations come in all shapes and sizes, with some resembling Plague eruptors, while others resemble Ghouls. Some of these abominations have been found working for houses outside of the House of Constructs, such as Ansid the Mechanic, who works as a member of the House of Eyes.
+            ]=],
+        },
+        {
+            title = "Aranakk",
+            text = [=[
+                The aranakk are a spider-like race belonging primarily to the House of Eyes in Maldraxxus. They once served as the house's master assassins and scouts, but with their necropolis lying in ruins, they now find themselves bannerless nomads. However, they still retain their sense of purpose and are willing to share their secrets for a price. A venthyr historian speculated that the aranakk were created long ago specifically for their purpose to be spies for Maldraxxus.
+
+                Some Aranakk have been found outside of the House of Eyes, with a number of them working for the House of Constructs. Under Thread Mistress Leeda, they appear to be providing the silk used for stitchwork that the house uses.
+            ]=],
+        },
+        {
+            title = "Boneguards",
+            text = [=[
+                Boneguards are a type of powerful, skeletal Maldraxxi construct. Summoning one of these beings requires a large amount of anima. Successfully summoning one and defeating it is the test of the House of Rituals for the ritualist's mantle.
+
+                Boneguards appear most dangerously as an ascended form of another soul, as seen with Mortanis who transforms himself from a necromancer into a boneguard; and with Thanikos, who is forcibly changed from a kyrian into a boneguard as Thanikos Spinerender. In the latter case, Thanikos was capable of being controlled by another Maldraxxi. Some are considered elder spirits of Maldraxxus itself, like Carcaeus.
+
+                Boneguards appear to be the precursors to the similar-looking bone wraiths of Azeroth.
+            ]=],
+        },
+        {
+            title = "Soul-rotted fleshes",
+            text = [=[
+                Soul-rotted fleshes in Maldraxxus are amalgamations of countless fallen warriors, these monolithic guardians make the earth beneath them tremble with every step they take during their patrols. Should outsiders be foolish enough to invade Maldraxxus, they will find themselves cowering in fear before these behemoths.
+
+                Champion Bloodrot is a soul-rotted flesh champion that takes part in the Theater of Pain with other contestants.
+
+                The fact that soul-rotted fleshes are amalgamations of many fallen warriors makes them similar to abominations.
+            ]=],
+        },
+        {
+            title = "Unique",
+            text = [=[
+                Not all Maldraxxi share a template. Some have managed to craft for themselves unique bodies. Some notable characters Draka, Alexandros Mograine and Vashj took forms that resemble what they looked like in life. Vashj was given the opportunity to return to a night elf form, but opted instead for a take on her naga appearance, preferring the way people treated her when she was a naga over a handmaiden. The margraves, Krexus, Sin'dane, Gharmal and Akarek all have unique variants of the most iconic form their own house uses.
+
+                Mordretha, the Endless Empress has a skeletal naga form.
+
+                In the explosion that destroyed the House of Plagues Margrave Stradama was transformed into a monstrous new form, while others in the explosion have become mindless slime giants.
+
+                Scrapper Minoire a lich melts into a form of an ooze.
+
+                Neena a former worgen requested a construct form in a shape of a dog, something that her Margrave didn't want to give her.
+
+                Beckoned Wraiths and War Wraiths in Bastion also appear to be types of Maldraxxi.
+
+                Micromancer from Maldraxxus has the appearance of a gnome skeleton with a necromancer headgear and staff.
+            ]=],
+        },
+        {
+            title = "Other creatures",
+            text = [=[
+                Creatures that can be formed from fallen Maldraxxi:
+                - Crawling hand
+                - Crawling spine
+                - Darkhound, a stitched version is crafted by the House of Constructs.
+                - Deathroc, are stitched monstrosities from the discarded viscera, bone, and organs that were not required to construct soldiers for the House of Constructs.
+                - Slime giant, are mindless beings of animated slime created after the explosion that destroyed the House of Plagues.
+            ]=],
+        },
+        {
+            title = "Inspirations",
+            text = [=[
+                - Some elements of the Maldraxxi take from certain music genres, popular references, and some cultural derivatives such as from Rome and Norse cultures.
+                  - The plural termination of -i is from and is common to various semitic languages referred to as a broken plural. In the context of Maldraxxus being Latin-based and meaning "Evil Dragon", Maldraxxi could be interpreted as "Children of the Evil Dragon" or "Of the Evil Dragon".
+                  - Aside from the general heavy metal references in the aesthetics in the zone, some specific metal and rock references for the Maldraxxi include Tapani Nightwish (referring to Marko Tapani Hietala of Nightwish), Osbourne Black (from Ozzy Osbourne from Black Sabbath), Summoner Gerard (from Gerard Way), and more.
+                  - Some other Maldraxxi instead refer to popular culture references, such as the Stitchmasters construct Sabrina (likely in this case from Chilling Adventures of Sabrina, a darker take on the Archie Comics character) and Caleesy (from Game of Thrones character Khaleesi).
+                  - There are various other references to Roman gladiator motifs, such as the title Secutor, the cassis crista helmet of the murmillo for the gladiators, the one-armed manica, the sacred oath of the Necrolord Covenant resembling the how gladiators were also bound by a sacred oath, and how eventually a soldier of Maldraxxus could choose to retire.
+                  - Maldraxxi rune magic on their weapons is comparable to the real-life use of runes for runic magic and bind runes engraved upon structures and weapons whether for ease of writing or for a magical end.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Lich King, Scourge, Azeroth, Eternal One, Primus, The Path to Glory
+            -- zones = { "" },
+            text = [=[
+                Maldraxxus is the birthplace of necromantic magic and home to the forces that were called upon by the Lich King and the Scourge on Azeroth. The Maldraxxi were unified under an Eternal One known as the Primus. The most tactical and long-thinking of the Eternal Ones, he was a master strategist who was nearly unbeatable on the field of battle and was notorious for always thinking far ahead of everyone else. The Primus embodied the five traits of the ideal Maldraxxi soldier, traits he also instilled into the five houses: ambition, might, insight, guile, and the relentless pursuit of victory. In addition to his military might, he was also known as a legendary weaponsmith. The one rule the Primus impressed upon the houses was that the rivalry that existed between his five houses must never overshadow their duty to defend the realms of Death at any cost.
+
+                The Maldraxxi are split into five houses, the House of the Chosen, the House of Constructs, the House of Eyes, the House of Rituals and the House of Plagues; each with their own specialties. These houses pledged unending loyalty to the Primus, but began to waver from his vision as protectors of the Shadowlands after his disappearance. This led to the destruction of the House of Eyes and Plagues by the House of Rituals and Constructs. In the absence of the Primus, the leaders of the three remaining houses now ruthlessly fight one another to claim the Seat of the Primus and the position of commanding the armies of Maldraxxus. Before he disappeared, the Primus left behind cryptic messages and prophecies concerning the coming of one who would embody the might of Maldraxxus and save the realm from itself.
+
+                The House of Rituals and House of Constructs were the first to expose their betrayal by invading Bastion, to the horror of Margrave Krexus. Margrave Krexus was betrayed by Vyraz, who had also aligned with these traitors and claimed the title of Margrave for himself, and it is revealed both that Margrave Akarek and the House of Eyes as well as Margrave Stradama and the House of Plagues fell because of the House of Rituals. It is revealed the civil war had been orchestrated by Kel'Thuzad as Baron of Rituals, working with Denathrius to help the Jailer, who betrays Margrave Sin'dane and claims power.
+
+                Prince Renathal and his forces later helped the Necrolords defeat Kel'Thuzad, as well as take back the Medallion of Dominion he had been promised by Denathrius and given by the Tithelord with which he could've subjugated all venthyr and altered the fabric of the Shadowlands itself.
+
+                The remaining Maldraxxi loyal to the purpose of Maldraxxus and the leadership of the Primus took base in the Seat of the Primus; Margrave Sin'dane has allied herself with them after Kel'Thuzad's attempted betrayal. Margrave Vyraz retains control of the House of the Chosen territory, with many members of the House of Rituals remaining loyal to Kel'Thuzad.
+
+                The Maldraxxi defectors later joined with the Mawsworn forces of the Jailer within Desmotaeron, with only the liches allowed to enter Helgarde Keep and all other Maldraxxi forbidden from entering. Those who questioned Vyraz were sent to the Body Banks for asking too many questions. Vyraz promised the defectors chaos and destruction, and has been spending a lot of time with Helya. As the Primus's sigil was brought to the Runecarver in Torghast, he regained his memory and form, and was revealed to be the Primus. In a surprise assault on Desmotaeron Draka killed Vyraz inside of Helgarde Keep.
+            ]=],
+        },
+    },
+})
+-- === END: maldraxxi ===

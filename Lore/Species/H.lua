@@ -1952,3 +1952,22 @@ NS.RegisterSpecies("horusath", {
     },
 })
 -- === END: horusath ===
+
+-- === ENTRY: harpoon_gun ===
+-- generated: ae60a1baf890
+NS.RegisterSpecies("harpoon_gun", {
+    kind = "species",
+    title = "Harpoon gun",
+    subtitle = "Species",
+    source = "Harpoon gun",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "harpoon gun" },
+    facts = {},
+    summary = [=[
+        Harpoon guns are devices that fire harpoons. These guns seem to be the main long range weapon chosen by the vrykul.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: harpoon_gun ===

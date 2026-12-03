@@ -860,3 +860,137 @@ NS.RegisterSpecies("lion_seal", {
     },
 })
 -- === END: lion_seal ===
+
+-- === ENTRY: lightspawn ===
+-- generated: b760a0fe4e63
+NS.RegisterSpecies("lightspawn", {
+    kind = "species",
+    title = "Lightspawn",
+    subtitle = "Species",
+    source = "Lightspawn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lightspawn" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Lightspawn are elemental creatures born of the Light. Encountered only recently, they appear to be the Light's counterpart to voidwalkers, and can always be found amongst the battlefields of the Light.
+
+        A handful of others can be found in the Netherlight Temple, order hall of the Conclave, but also in Revendreth at the site of the Light's assault upon the realm: the Ember Ward.
+
+        At least one was seen to have acted on its own to attempt to stop a necromantic ritual on Exile's Reach but was captured instead. After a new adventurer freed it, it left Azeroth.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Holy Lightspawn",
+        },
+        {
+            name = "Lightbound Scorcher",
+        },
+        {
+            name = "Lightspawn",
+        },
+        {
+            name = "Lightspawn",
+        },
+        {
+            name = "Lightwrought",
+        },
+        {
+            name = "Untethered Lightspawn",
+        },
+        {
+            name = "Weak Lightspawn",
+        },
+        {
+            name = "Wrath Ember",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: lightspawn ===
+
+-- === ENTRY: loa ===
+-- generated: 5aaf648a6f5f
+NS.RegisterSpecies("loa", {
+    kind = "species",
+    title = "Loa",
+    subtitle = "Species",
+    source = "Loa",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "loa" },
+    facts = {},
+    summary = [=[
+        Loa is a Zandali term used by trolls to describe beings they revere or worship, including the Wild Gods, entities such as the Old God G'huun, and even spirits like wisps.
+
+        Countless loa exist—many weak, but some extraordinarily powerful. Most are formless, while others appear in animal or creature shapes. It is even believed that powerful, enlightened Zandalari can ascend to loa status after death. Many loa dwell in the Garden of the Loa in Zuldazar or throughout major temples across Zandalar, Zul'Aman and Zul'Drak.
+
+        It is also use for beings worshiped by other races. Troll druids visiting Moonglade have been heard calling the resident wisps loa, and they likewise refer to Goldrinn, Aviana, and the other returned Ancient Guardians as such. During his travels across Kalimdor, Zekhan of the Darkspear tribe used the word loa to describe Elune, fire elementals that sought worship, and the tauren deities known as the Earth Mother and Sky Father. While loa are generaly considered to be troll gods, sethraks, tortollans, and a single tribe of furbolgs, worship them as well.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Most loa are Wild Gods, vast manifestations of life and nature from the Emerald Dream that take the form of gargantuan animals and are immortal, with their souls passing to Ardenweald after the death of their bodies to be resurrected. They are sometimes called Animal gods, Primal Gods, or spirit gods.
+
+                The Zandalari Empire maintains an even closer relationship with its loa, for these gods dwell among the Zandalari in their jungles and cities, allowing the trolls to speak and bargain with them face to face. Because of this intimacy, the loa are also known as Ancient Zandalari Guardians, Ancients of Zandalar, Zandalari Ancients, or simply Zandalari gods.
+
+                Troll priests typically devote themselves to a single loa, and usually are chosen to study the ways of a priest from a young age if they have a connection with the loa, while troll druids draw on the power of several at once—something the loa dislike, as they prefer exclusive worship. Shadow hunters likewise commune with multiple loa, who can even channel themselves through the hunters during ceremonies involving rush'kah masks. These hunters wear special garb woven while communing with their patron spirits. Witch doctors and other followers of the loa are also known to use rush'kah masks. Troll priests devoted to the loa are known by many titles, including loa speaker, loa-singer, loa priest, or voodoo priest. While those chosen by the loa to wield their full power are called Hash'ey.
+
+                Both the Amani and Zandalari empires have a ritual, in which their ruler has to pass the trials of the strongest loa's of their empire, so that they can prove worthy of leadership.
+
+                The loa can bestow wondrous blessings or inflict terrible punishments. Troll legends tell of those gifted with extraordinary regenerative powers, amplifying their natural regeneration. The tale of Vula'jin the Void recounts how he regrew nearly his entire body after standing in a pool of shadowflame. But the loa can also curse: troll children hear warnings of figures such as Gri'lek, who could not heal even minor wounds, to teach respect for these powerful spirits. Some trolls believe the loa Lukou, patron of regeneration, granted the entire race their regenerative ability. King Rastakhan, for example, ruled for over two centuries thanks to the longevity granted by Rezan, the loa of kings.
+
+                Zandalari and other troll individuals often venerate a family loa, while cities may honor civic deities, and the greatest loa receive worship from the nation as a whole. It is believed that powerful, enlightened Zandalari can themselves ascend to loa status after death, as in the case of Zanza the Restless. Each troll tribe calls upon its own set of loa. Some jungle trolls of the Darkspear tribe dismiss bird spirits as weak and capricious, leaving such worship to the Amani.
+
+                A loa's power grows with the number of worshipers, offerings, idols, and sacrifices it receives. This might even speed up the proccess of resurrection of the loa, who are immortal and can be killed only if their soul was taken out of a Wildseed or if they are forgotten. Carrying a loa's symbol strengthens them, and Bwonsamdi in particular gains might from every soul under his care.
+
+                While worshipers of the loa can use idols, totems, Rush'kahs, and other trinkets to improve their connection to the loa, with distance this connection weakens. On top of that, trolls keep shrines and altars that contain the power of the loa they are dedicated to, and are used to give tribute to the loa and commune with them.
+
+                Loa priests and Loa Speakers can channel their faith to imbue weapons and bestial companions with extraordinary power. Items and creatures empowered in this way are known as "Loa-Infused". Such relics are often passed down through generations, each adding greater potency.
+
+                Even after death, a loa's favor can endure. Krag'wa allowed the spirit of his witch doctor, Zentimo, to live on among his children.
+
+                Most loa seem to have little love for the undead, with some even considering them an abomination and respecting those who fight the undead.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Hakkar, Zul'Gurub, tribe, religion, Emerald Dream, Lorewalking: The Loa of Kings
+            -- zones = { "" },
+            text = [=[
+                Early troll tribes, though varying wildly in customs and traditions, all shared a common religion: the worship and reverence for the Wild Gods, creatures that come from the Emerald Dream, usually in the shapes of Azeroth's wild creatures. The mountain range of Zandalar in southern Kalimdor was home to many loa, and was thus treated as being sacred.
+
+                After the Amani, Gurubashi, and Drakkari left Zandalar, other trolls came to view the Zandalar tribe as an overarching priest caste for all trolls.
+
+                When the Amani tribe settled in Zul'Aman, the loa that lived in the area before the trolls became known to them. The old loa that they worshiped from their time in Zandalar mostly ignored their Amani worshipers, with the only exception being Oe who followed the Amani from Zandalar. However, Kindo'jan became the first hash'ey by receiving the blessings of all the loa of Zul'Aman. After that, he created the order of Loa Speakers and formalized the worshipful rituals the Amani use still. While forest troll families had begun to settle near the temples of the loa they worshiped the most.
+
+                When Hakkar the Soulflayer was resurrected, he enthralled five high priests of the trolls' primal gods. Unable to oppose his will, the priests channeled the power of their gods into Hakkar, which empowered the Soulflayer and weakened all the other loa of the Gurubashi, rendering them incapable of even answering the call of their worshipers.
+
+                Hex Lord Malacrass has bound the four strongest loa of Zul'Aman to the greatest champions of the Amani Empire in an attempt to create an abhorrent false hash'ey. His followers tried to do the same with the lesser loa of Zul'Aman, but they failed. All of this led to the loa abandoning the Amani Empire and refusing to answer their prayers for many years.
+
+                When the Scourge began their invasion of Zul'Drak, the Drakkari tribe tried to force their strongest loa to give them more power, first subduing them and then sacrificing them. The wild deities were then considered a source of untapped power, their potent blood providing the means to repel the Lich King's minions, who have overtaken parts of the troll nation. According to Witch Doctor Khufu: “The power they gained from killing the natural gods of the land is transitory. What was gained in the short run will be lost to them for all eternity.” The stresses on the land from the Scourge and the death of many gods in Zul'Drak caused the wall between worlds to weaken, and water elementals to emerge at Drak'Sotra Fields.
+
+                When Zalazane betrayed the Darkspear tribe, he used his dark magic to trap the loa of the Echo Isles in the Emerald Dream, cutting them off from their worshipers. This led to one of those loa, Gonk, bringing Zen'tabra and other trolls that were trapped on the islands to the Emerald Dream and teaching them how to commune with all spirits of nature and not just one at a time.
+
+                After Vol'jin was mortally wounded during the battle at the Broken Shore, he thought that the loa spirits spoke to him, claiming that death would come soon. They also whispered the name Sylvanas Windrunner. Vol'jin, thus, named her Warchief of the Horde with his last breath. However, during the Fourth War, the spirit of Vol'jin was summoned by Talanji, Master Gadrin, and Spiritwalker Ebonhorn, and Vol'jin revealed that it was not the loa spirits who told him to name Sylvanas Warchief but something far more powerful. He could not tell who the voices belonged to, the memory being denied by some shadows. It was eventually revealed that the culprit behind getting Vol'jin to name Sylvanas Warchief was Mueh'zala.
+
+                During the Fourth War, when the Horde arrived to Zandalar in order to recruit the help of the Zandalari Empire in their war against the Alliance, Zul and his followers tried to sacrifice the loa and absorb their powers in the same way the Drakkari did, however they managed to kill only Rezan, whose power was used to revive the dead in Dazar'alor, and Shadra whose power was absorbed by her own high priest Yazma. Something similar happend with Akunda and Sethraliss as well, whose followers turned against them and tried to corrupt them. While the all the other loa on Zandalar were attacked by either naga or blood trolls, who killed both their followers and children.
+
+                During the drought in Ardenweald, Mueh'zala stole the wildseeds of Dambala and Hakkar and drained the wildseeds of other gods to speed up their revival. Dambala agreed to lead Mueh'zala's forces against Ardenweald, while Hakkar refused and struck a deal with Bwonsamdi to get some of his mojo, which the blood god wished to use so he could become a loa of death. Mueh'zala himself attacked the Other Side to claim all the troll souls that Bwonsamdi protected from being damned to the Maw. He, however, failed and was imprisoned by Bwonsamdi. Besides that, because the machine of death was broken, the souls of several loa were sent to the Maw, and while most of them were saved, Rezan died and, as his last act, gave his power to Vol'jin, who was later placed into a wildseed.
+
+                When Bwonsamdi noticed that some of the Darkspear began to worship Mueh'zala. To fix this, Rokhan decided to call upon the old loa of his tribe, Lukou and Kevo ya Siti, both of whom remained in Stranglethorn Vale. In order to do that they summoned Jani, who transported the trolls to Zul'Gurub. There, they found Kevo ya Siti, and later Lukou, however the ritual was disturbed by Tzadah, who summoned Mueh'zala. However, her plans were thwarted, and the old loa, together with Jani, decided to stay with the Darkspear.
+
+                During the War of Light and Shadow, the Amani Empire was on the verge of collapse after the Twilight's Blade invaded Zul'Aman. In an effort to turn the tide of war, chieftain Zul'jarra underwent the trials to become Hash'ey and reunite the Amani with their loa. With Lady Liadrin and an outsider serving as her hash'ura, Zul'jarra regained the loa's favor by proving her conviction to Akil'zon, saving Halazzi's Witherbarks, resurrecting Jan'alai, and facing off against Nalorakk himself. Impressed by her resolve, the loa officially blessed her as their hash'ey and reestablished contact with Amani, helping drive out the Twilight's Blade.
+            ]=],
+        },
+    },
+})
+-- === END: loa ===

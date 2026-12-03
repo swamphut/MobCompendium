@@ -4,13 +4,13 @@
 local _, NS = ...
 
 -- === ENTRY: sabercat ===
--- generated: ae1392e076c0
+-- generated: a6128c70c7ed
 NS.RegisterSpecies("sabercat", {
     kind = "species",
     title = "Sabercat",
     subtitle = "Species",
     source = "Sabercat",
-    aliases = { "saber_cat" },
+    aliases = { "saber_cat", "dreadsaber" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "sabercat" },
     facts = {},
@@ -1131,12 +1131,13 @@ NS.RegisterSpecies("skeletal_warrior", {
 -- === END: skeletal_warrior ===
 
 -- === ENTRY: skeleton ===
--- generated: 3ff095973cae
+-- generated: 8e9ee0702630
 NS.RegisterSpecies("skeleton", {
     kind = "species",
     title = "Skeleton",
     subtitle = "Species",
     source = "Skeleton",
+    aliases = { "skeletons", "skeletal_giant" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "skeleton" },
     facts = {
@@ -1427,13 +1428,13 @@ NS.RegisterSpecies("skunk", {
 -- === END: skunk ===
 
 -- === ENTRY: snake ===
--- generated: bd287df4978a
+-- generated: b7864fca04ed
 NS.RegisterSpecies("snake", {
     kind = "species",
     title = "Snake",
     subtitle = "Species",
     source = "Snake",
-    aliases = { "serpent" },
+    aliases = { "serpent", "viper" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "snake" },
     creatureTypes = { "Critter" },
@@ -4284,3 +4285,387 @@ NS.RegisterSpecies("stone_trogg", {
     },
 })
 -- === END: stone_trogg ===
+
+-- === ENTRY: snobold ===
+-- generated: 80062549afd9
+NS.RegisterSpecies("snobold", {
+    kind = "species",
+    title = "Snobold",
+    subtitle = "Species",
+    source = "Snobold",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "snobold" },
+    facts = {
+        { "Leader", "See below" },
+        { "Environment", "Caverns, mines, quarries" },
+        { "Faction", "Independent, Magnataur herds" },
+    },
+    summary = [=[
+        Snobolds are arctic kobolds found in Northrend. They are usually found acting as servants for the magnataur, whom they follow for safety and mutual benefit during hunts.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Gammoth",
+            leader = "Gammothra the Tormentor",
+            location = "Bloodspore Plains, Borean Tundra",
+            zones = { "Bloodspore Plains", "Borean Tundra" },
+            requireName = true,
+        },
+        {
+            name = "Magmoth",
+            leader = "Magmothregar",
+            location = "Magmoth, Borean Tundra",
+            zones = { "Magmoth", "Borean Tundra" },
+            requireName = true,
+        },
+        {
+            name = "Gjalerhorn",
+            leader = "Unknown",
+            location = "Gjalerhorn, Howling Fjord",
+            zones = { "Gjalerhorn", "Howling Fjord" },
+        },
+        {
+            name = "Grom'thar",
+            leader = "Grom'thar the Thunderbringer",
+            location = "Dragon Wastes, Dragonblight",
+            zones = { "Dragon Wastes", "Dragonblight" },
+        },
+        {
+            name = "Garm",
+            leader = "Tormar Frostgut",
+            location = "Snowblind Hills, Storm Peaks",
+            zones = { "Snowblind Hills", "Storm Peaks" },
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Magmoth, Borean Tundra, Farseer Grimwalker, Kaganishu, a fetish, shamanism
+            -- zones = { "" },
+            text = [=[
+                The snobolds of Magmoth in Borean Tundra killed Farseer Grimwalker's small force of grunts, after which he was dragged down into Magmoth by their shaman, Kaganishu, and ritually sacrificed. He created a fetish from Grimwalker's body, which anchors him to Magmoth, and uses it to learn all he knows of shamanism. Kaganishu also captured the gnome Bonker Togglevolt, who came to Magmoth to parlay with the snobolds, but Kaganishu decided instead that he'd be fed to their leader, Magmothregar. The snobolds were also stealing supplies from Fizzcrank Airstrip
+
+                Also in the Boren Tundra, the Gammoth snobolds were guarding the plants of the Bloodspore Plains, the powder of which could be used to weaken their magnataur masters.
+
+                In the Howling Fjord a group of snobolds seemingly independent of a magnataur master could be found in a mine in Gjalerhorn.
+
+                The snobolds that served the magnataur in the Dragonblight had been trashing the Dragon's Fall and 7th Legion Front camps while the soldiers were busy dealing with frost wyrm attacks.
+
+                In the Storm Peaks, the snobold servants of the Garm herd were being sent to attack the recently founded goblin town of K3, but most of them were meeting their doom at Garm's Bane. When the goblins moved into the Crystalweb Cavern, they noticed there were some snobolds when they arrived, though their mining operation seemed to have met some unfortunate happenings. The survivors were found carrying Impure Saronite Ore on them.
+            ]=],
+        },
+    },
+})
+-- === END: snobold ===
+
+-- === ENTRY: skitterling ===
+-- generated: 1bd3d5c20e67
+NS.RegisterSpecies("skitterling", {
+    kind = "species",
+    title = "Skitterling",
+    subtitle = "Species",
+    source = "Skitterling",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skitterling" },
+    facts = {},
+    summary = [=[
+        Skitterlings are a bipedal form of nerubian. They were the last successful nerubian form to be adopted before the ability to create new strands was severed. This form received significant backlash from the rest of the nerubian kind due to their bipedal form, though through perseverance and exuberant attitudes they were able to win over respect and acceptance from the rest of the kingdom. They are noted to be intelligent, crafty, and dexterous, making them a sought after form for the artisans and social members of Azj-Kahet.
+
+        Skitterlings appear to be unique to Azj-Kahet and have never been seen within Azjol-Nerub.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: skitterling ===
+
+-- === ENTRY: stagshell ===
+-- generated: 81f771b3e929
+NS.RegisterSpecies("stagshell", {
+    kind = "species",
+    title = "Stagshell",
+    subtitle = "Species",
+    source = "Stagshell",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stagshell" },
+    facts = {},
+    summary = [=[
+        Stagshells are beetle swarmbeasts used by the nerubians. They come in a variety of colors, horns, graspers, and mandibles. Nerubian spiderlords in particular are known to summon stagshells during combat to swarm their enemies. They're also incredibly versatile; they can haul carts of supplies, they're more armored than a tank, and they have an incredible sense of smell. They're some of the only creatures that can sniff out Kaheti truffles, which the nerubians use as explosives. Even so, stagshells are some of the friendliest swarmbeasts. In Azj-Kahet, nerubians raise stagshells in swarmeries such as Rak-Ush.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Stagshells are tameable by hunters as part of the Beetle pet family.]=],
+        },
+    },
+})
+-- === END: stagshell ===
+
+-- === ENTRY: shoveltusk ===
+-- generated: 3e32dabd8da7
+NS.RegisterSpecies("shoveltusk", {
+    kind = "species",
+    title = "Shoveltusk",
+    subtitle = "Species",
+    source = "Shoveltusk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shoveltusk" },
+    facts = {},
+    summary = [=[
+        Shoveltusk, also called shovelhorn, are big moose-like mammals that can be found in the Howling Fjord and the Grizzly Hills in Northrend. They are easily recognizable by their large antlers and tusks. They resemble a cross between a boar and a stag.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The powerful and ferocious shoveltusk are easily identified by the massive curved antler that protrudes from their heads and the twin sloping tusks that extend from their jaws. The moose-like beasts use their tusks primarily to dig for food, whereas the antler makes for a fearsome ramming weapon in contests to establish dominance over other males. The shoveltusk are territorial and will protect their feeding grounds with deadly force. Adventurers traveling in Northrend would be wise to avoid these cantankerous and unpredictable beasts.
+
+                Sometimes one can see two stags in a fight, ramming into each other with their horns. It is also not uncommon to see worgs run up to and slaughter them.
+
+                They are seemingly sacred to the wolvar, as shoveltusk shrines can be found in several wolvar villages.
+
+                Steaks made from shoveltusk meat are beloved by magic users, who claim it gives them just a little bit of an edge in casting their spells.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Shoveltusks are tamable by hunters as part of the Oxen pet family.]=],
+        },
+    },
+})
+-- === END: shoveltusk ===
+
+-- === ENTRY: storm_giant ===
+-- generated: 34d1323793d6
+NS.RegisterSpecies("storm_giant", {
+    kind = "species",
+    title = "Storm giant",
+    subtitle = "Species",
+    source = "Storm giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "storm giant" },
+    creatureTypes = { "Giant" },
+    facts = {
+        { "Leader", "Gymer" },
+        { "Faction", "Independent" },
+    },
+    summary = [=[
+        Storm giants are titan-forged giants who were afflicted with the Curse of Flesh. They are found in Northrend and are led by King Gymer. However, the storm giants were recently decimated by the Lich King, who had the Scourge raise them back into undeath, or use their corpses to create mindless flesh giants. They were also used to create the stitched-together aberration known as Thrym.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: storm_giant ===
+
+-- === ENTRY: summon_charger ===
+-- generated: 0eae7408ab77
+NS.RegisterSpecies("summon_charger", {
+    kind = "species",
+    title = "Summon Charger",
+    subtitle = "Species",
+    source = "Summon Charger",
+    aliases = { "charger" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "summon charger" },
+    facts = {},
+    summary = [=[
+        Summon Charger is a paladin-only mount automatically learned by human, dwarf, and Dark Iron dwarf paladins at level 10. After it has been learned, any Alliance paladin in the same warband can use it.
+
+        In Classic, this mount is rewarded by Judgment and Redemption, the final quest in a long quest chain. In Wrath Classic and later Classic versions, it can be learned from paladin trainers at level 40.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Chargers are the spirits of former deathchargers redeemed by paladins through a sacred ritual. A paladin's charger uses a very specific barding, made of the finest materials possible. When the time comes for Alliance paladins to obtain their charger, they are directed to Lord Grayson Shadowbreaker, who guides them through many trials to test if they are worthy.
+            ]=],
+        },
+        {
+            title = "Mount Journal",
+            text = [=[Redeemed by the Light. Devoted to your cause.]=],
+        },
+    },
+})
+-- === END: summon_charger ===
+
+-- === ENTRY: storm_worg ===
+-- generated: 659e13aebb2f
+NS.RegisterSpecies("storm_worg", {
+    kind = "species",
+    title = "Storm worg",
+    subtitle = "Species",
+    source = "Storm worg",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "storm worg" },
+    facts = {},
+    summary = [=[
+        Storm worgs are thunder magic worgs found in the Storm Peaks, the Vale of Eternal Blossoms, and the Isle of Dorn.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Due to their powers, their fur coloration is often shades of blue, gray, and brown. They have electrified teeth, and in combat they use their frozen or electric jaws to bite at their targets or surge electricity through their bodies to hasten their attacks. Some are also capable of exhaling cones of electricity. The wolves lunge and pounce at their enemies with electricity and eject arcing lightning bolts or orbs. Skinners skin them for their stormcharged leather.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                wrath storm worgs found in the Vale of Eternal Blossoms, such as the Thundermaws, Stormhowl, and Cracklefang, are tameable by hunters as part of the Wolf (pet family). Skoll, meanwhile, is a rare dark blue storm worg tameable as part of the Spirit Beast pet family.
+
+                Hati is a legion storm worg tameable after completing the questline starting with Spark of Genius.
+            ]=],
+        },
+    },
+})
+-- === END: storm_worg ===
+
+-- === ENTRY: sword ===
+-- generated: 460522cfc53c
+NS.RegisterSpecies("sword", {
+    kind = "species",
+    title = "Sword",
+    subtitle = "Species",
+    source = "Sword",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sword" },
+    facts = {},
+    summary = [=[
+        Swords come in one-handed and two-handed edged weapon varieties, usually in the form of a long, narrow blade with a short handle or hilt. Some swords have one primary edge, some have broader blades, and even others have longer hilts, but all generally rely on the ability to slash an opponent with only occasional piercing attacks.
+
+        One-handed weapons generate less damage per second and fewer bonuses than their two-handed counterparts of the same level.
+
+        One- and two-handed Swords can be wielded by death knights, paladins, warriors and hunters. One-handed swords can also be wielded by mages, monks, rogues, warlocks and demon hunters.
+
+        Swords can be enhanced by Enchanting, poisons by rogues, and by sharpening stones.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Notable swords",
+            text = [=[
+                - Ashbringer, the legendary blade of Alexandros Mograine and Tirion Fordring
+                - Andonisus, Reaper of Souls sword of the demon Atiesh
+                - Apocalypse an ancient blade crafted by the nathrezim
+                - Oathseeker, sword of Yrgrim the Truthseeker
+                - Trol'kalar, is the legendary sword of the Trollbanes, the royal family of Stromgarde.
+                - Sanketsu, blade of Azuka Bladefury
+                - Blades of the Anointed and Soulsever Blade, blades of Lilian Voss
+                - Frostmourne, the Runeblade wielded by the Lich King. Later shattered and reforged into the Blades of the Fallen Prince, Frostreaper and Icebringer.
+                - Thunderfury, Blessed Blade of the Windseeker, the weapon of Thunderaan.
+                - The Twin Blades of Azzinoth, the legendary weapon set consisting of two swords, wielded by Illidan Stormrage.
+                - Great Royal Sword of Anduin Lothar, that was broken by the Doomhammer.
+                - Ashkandi, Greatsword of the Brotherhood, speculated to be another weapon of Anduin Lothar.
+                - Glorenzelg, High-Blade of the Silver Hand, apparently stolen by Arthas and corrupted.
+                - Quel'Serrar, an ancient Night elven sword.
+                - Quel'Delar, the reforged blade of Quel'Thalas. Obtained via a quest given by the Battered Hilt.
+                - Shalla'tor and Ellemayne, a pair of Night elf swords forged during the War of the Ancients. Accidentally fused together in modern times, creating Shalamayne. Former weapon of Varian Wrynn and now wielded by his son, Anduin Wrynn.
+                - Manslayer of the Qiraji, the two-handed sword dropped off of Rajaxx in Ahn'Qiraj.
+                - The Dreadblades swords of Admiral Eliza Goreblade
+                - Felo'melorn, a legendary elven blade wielded by the kings of Quel'thalas.
+                - Strom'kar, the Warbreaker, the weapon of Thoradin, the first human king.
+                - Sul'thraze the Lasher, a legendary sword of the Farraki tribe, composed of two single-handed blades, Sang'thraze the Deflector and Jang'thraze the Protector, merging into one, that leaves shadow-touched wounds in its foes.
+                - Sword of Sargeras, the sword of the Dark Titan thrust into Silithus at the end of Legion.
+                - Taeshalach broken sword of the titan Aggramar
+                - Remornia, sentient sword of Denathrius
+                - Zin'rokh, Destroyer of Worlds, this great weapon was one of the many treasures of Hakkar the Soulflayer.
+                - Warswords of the Valarjar, swords forged by Odyn and empowered by Helya's rage
+                - Scaleshard forged from a scale of the Earth-Warder, Neltharion
+            ]=],
+        },
+    },
+})
+-- === END: sword ===
+
+-- === ENTRY: skeletal_gryphon ===
+-- generated: 300b5809374d
+NS.RegisterSpecies("skeletal_gryphon", {
+    kind = "species",
+    title = "Skeletal gryphon",
+    subtitle = "Species",
+    source = "Skeletal gryphon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skeletal gryphon" },
+    facts = {},
+    summary = [=[Skeletal gryphons are undead gryphons. Gryphons can also become spectral gryphons in undeath.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Black Knight's Skeletal Gryphon",
+        },
+        {
+            name = "Bone Gryphon",
+        },
+        {
+            name = "Scourge Gryphon",
+        },
+        {
+            name = "Shadow Vault Gryphon",
+        },
+        {
+            name = "Skeletal Assault Gryphon",
+        },
+        {
+            name = "Skeletal Gryphon (Karazhan)",
+        },
+        {
+            name = "Winged Steed of the Ebon Blade",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: skeletal_gryphon ===
+
+-- === ENTRY: stone_watcher ===
+-- generated: 1fb92680d74b
+NS.RegisterSpecies("stone_watcher", {
+    kind = "species",
+    title = "Stone watcher",
+    subtitle = "Large Construct",
+    source = "Stone watcher",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stone watcher" },
+    facts = {
+        { "Type", "Large Construct" },
+        { "Environment", "Any" },
+        { "Organization", "Solitary or gang (2-4)" },
+        { "Faction", "Titan" },
+    },
+    summary = [=[
+        A stone watcher is a type of stone keeper. It resembles a massive humanoid statue and has a nondescript, featureless face, and is emotionless. It raises its arms to strike with stony fists. A stone watcher is 15 feet tall and weighs 6,000 pounds. The stone that makes up the watcher's body is unnatural, and no stone like it exists on Azeroth except in the construction of these constructs and the related stone keepers. This creation is incredibly swift; it relies on time magic to move with a devastating purpose. Much like the enigmatic black iron golems, there is a similarity in the apparent design of these constructs. Most stone watchers lurk over ancient ruins, guarding entrances to long-lost halls and crumbled stone constructions of immense size. The constructs are obviously guardians of some sort, left to watch over long-abandoned sites that once probably held great significance. These creatures sometimes guard ancient roads or remote wilderness areas waiting for intruders to attempt to pass. Stone watchers served as guardians of the titans' property, while stone keepers often served as companions.
+
+        These relics of an ancient race can still prove a deadly and final menace to the unwary. A stone watcher exists in a bubble of time that is slightly out of phase with the normal world. The effect is similar to a haste spell, but the effect cannot be dispelled. The spell makes the stone watcher appear to be moving faster than its normal speed. Finally, a stone watcher is able to make even larger shifts through time, and seemingly move from one place to another almost instantly. Time seems to cease for everyone but the stone watcher when this ability is used. The stone watcher cannot interact with the material world while it is in this special state, shifting through time. After making a large shift, a stone watcher's energy reserves must recharge; and it cannot make another shift for a while. A transmute rock to mud spell strips a stone watcher of its time distortion ability, while transmute mud to rock fully heals the watcher. A stone to flesh spell does not actually change the watcher's structure.
+
+        The secrets of constructing a stone watcher were lost long ago with the titans. Today, those who have located and studied stone watchers attempt to duplicate the stone watcher's superior techniques, but invariably fall short. Anyone wishing to construct a stone watcher only succeeds in creating a stone golem instead.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Notable stone watchers",
+            text = [=[
+                - Archaedas
+                - Archavon the Stone Watcher
+                - Fozruk
+                - Lore Keeper of Norgannon
+                - Stone Watcher of Norgannon
+
+                These creatures seem to have been renamed as just watchers.
+            ]=],
+        },
+    },
+})
+-- === END: stone_watcher ===

@@ -1349,3 +1349,157 @@ NS.RegisterSpecies("pygmy", {
     },
 })
 -- === END: pygmy ===
+
+-- === ENTRY: pounder_robot ===
+-- generated: fb7bacb9134d
+NS.RegisterSpecies("pounder_robot", {
+    kind = "species",
+    title = "Pounder robot",
+    subtitle = "Species",
+    source = "Pounder robot",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "pounder robot" },
+    facts = {},
+    summary = [=[
+        Pounder robots are a type of mechanical gnomish constructs, seemingly the hammer-wielding counterpart to the goblin shredder. The "super rig" may be one.
+
+        Arcane titans have a similar appearance to pounder robots, and given Mechano-Lord Capacitus's voice and the placement of The Grinder, they may be advanced versions.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: pounder_robot ===
+
+-- === ENTRY: penguin ===
+-- generated: c228552888fb
+NS.RegisterSpecies("penguin", {
+    kind = "species",
+    title = "Penguin",
+    subtitle = "Species",
+    source = "Penguin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "penguin" },
+    facts = {},
+    summary = [=[
+        Penguins are black and white flightless birds found in Northrend and Kul Tiras. Some tuskarr breed penguins as farm animals. It seems that a number of wild penguins are led by a large member of the race known as the Penguin King.
+
+        Tundra penguins often gather in large groups on the ice for protection against aquatic threats. Unfortunately this makes them easy prey for humanoid hunters seeking meat, skins and other achievements.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Darkmoon Penguin",
+        },
+        {
+            name = "Endangered Pengling",
+        },
+        {
+            name = "Fjord Penguin",
+        },
+        {
+            name = "Glacier Pengling",
+        },
+        {
+            name = "Glacier Penguin",
+        },
+        {
+            name = "Hungry Penguin",
+        },
+        {
+            name = "Racing Pengling",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: penguin ===
+
+-- === ENTRY: plague_dog ===
+-- generated: d35c32d06215
+NS.RegisterSpecies("plague_dog", {
+    kind = "species",
+    title = "Plague-dog",
+    subtitle = "Species",
+    source = "Plague-dog",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "plague-dog" },
+    facts = {},
+    summary = [=[
+        Plague-dogs (also known as zombie dogs) are a form of abomination that are seemingly fashioned entirely out of animal parts. They are one of the newer creations of the Scourge, and originally only a single one was found stalking the corridors of the dreaded Naxxramas. Others later appeared during the war against the Lich King.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Plague-dogs are tamable by hunters as part of the Hound pet family. They are classified as undead beasts; only undead hunters can tame them by default while hunters of other races must first learn the skill from a Simple Tome of Bone-Binding.
+            ]=],
+        },
+    },
+})
+-- === END: plague_dog ===
+
+-- === ENTRY: plague_spreader ===
+-- generated: 03100c5bf82e
+NS.RegisterSpecies("plague_spreader", {
+    kind = "species",
+    title = "Plague spreader",
+    subtitle = "Species",
+    source = "Plague spreader",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "plague spreader" },
+    facts = {},
+    summary = [=[
+        Plague spreaders, also called plague sprayers, are flying Scourge constructs used to spread the Plague of Undeath. They seem to function like a smaller version of the necropolis building, as seen in areas like Scourgeholme.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: plague_spreader ===
+
+-- === ENTRY: portal ===
+-- generated: 30cb6623ca9d
+NS.RegisterSpecies("portal", {
+    kind = "species",
+    title = "Portal",
+    subtitle = "Species",
+    source = "Portal",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "portal" },
+    facts = {},
+    summary = [=[
+        Did you mean a Portal spell?
+
+        &ndash;OR&ndash;
+
+        Did you mean fixed city portals?
+
+        &ndash;OR&ndash;
+
+        An instance portal?
+
+        &ndash;OR&ndash;
+
+        A dimensional gateway between worlds?
+
+        &ndash;OR&ndash;
+
+        A waygate between two zones of the same world?
+
+        &ndash;OR&ndash;
+
+        The Dark Portal?
+
+        &ndash;OR&ndash;
+
+        Teleportation, lore about portals and teleports?
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: portal ===

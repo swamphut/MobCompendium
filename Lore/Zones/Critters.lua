@@ -1848,3 +1848,97 @@ NS.RegisterNamedMob(49772, {
     },
 })
 -- === END: 49772 ===
+
+-- === ENTRY: 28440 ===
+-- generated: 8c962bd33546
+NS.RegisterNamedMob(28440, {
+    name = "Tundra Penguin",
+    subtitle = "Penguin",
+    aliasIDs = { 62835 },
+    species = "penguin",
+    source = "Tundra Penguin",
+    facts = {
+        { "Race", "Penguin" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Tundra Penguin are critters that can be found on the ice floes off the shore of Borean Tundra and Dragonblight, with a few as far out as the Frozen Sea.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Tundra penguins often gather in large groups on the ice for protection against aquatic threats. Unfortunately this makes them easy prey for humanoid hunters seeking meat, skins and other achievements.
+            ]=],
+        },
+        {
+            title = "Achievements",
+            text = [=[
+                - Using the set emote /love on one is one of the criteria of To All The Squirrels Who Shared My Life.
+            ]=],
+        },
+    },
+})
+-- === END: 28440 ===
+
+-- === ENTRY: 32466 ===
+-- generated: ff5fbc723a7a
+NS.RegisterNamedMob(32466, {
+    name = "Monstrous Underbelly Rat",
+    subtitle = "Rat",
+    species = "rat",
+    source = "Monstrous Underbelly Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Monstrous Underbelly Rat is visible near the entrance to the Cantrips & Crows. The rat is behind the gate to an inaccessible part of the sewers.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 32466 ===
+
+-- === ENTRY: mr_bigglesworth ===
+-- generated: e2cbfc8d5bb2
+NS.RegisterNamedMob("mr_bigglesworth", {
+    name = "Mr. Bigglesworth",
+    subtitle = "House cat",
+    species = "house_cat",
+    source = "Mr. Bigglesworth",
+    facts = {
+        { "Race", "House cat" },
+        { "Creature Type", "Critter / Undead" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Mr. Bigglesworth is the pet house cat of Kel'Thuzad. According to Eligor Dawnbringer, Bigglesworth was the last living creature in Kel'Thuzad's citadel Naxxramas and was said to be the last thread connecting Kel'Thuzad to his mortal life.
+    ]=],
+    sections = {
+        {
+            title = "Naxxramas",
+            text = [=[
+                Mr. Bigglesworth can be found wandering just inside the entrance to the Naxxramas raid as a level 5 house cat. Killing him causes Kel'Thuzad to yell:
+                "Kel'Thuzad"
+
+                He'll periodically attack the maggots and roaches that meander around the room. Contrary to rumors spread by some players, killing him has no effect whatsoever on any aspect of the instance.
+
+                The Lil' K.T. vanity pet will kill this version of Mr. Bigglesworth, despite the irony of the situation.
+
+                In sod, one of the Argent Guards in showed to be allergic to Mr. Bigglesworth.
+            ]=],
+        },
+        {
+            title = "Sanctum of Domination",
+            text = [=[
+                Bigglesworth's soul accompanied his master to the Shadowlands and appears in the Sanctum of Domination as a slime cat. He is involved in the raid achievement Together Forever. To complete this achievement, players must first find and pet him in both of his hiding spots (after being petted each time, he'll run off deeper into the sanctum and despawn):
+                #Among several Ashen Phylacteries in the northeasternmost corner of the Shadowsteel Foundry
+                #Behind a crate in the Torment Chambers
+
+                He'll subsequently spawn in Kel'Thuzad's room, the Throne of the Damned, where the player can use an extra action button (Carrying Mr. Bigglesworth) to place him on their head. In the second stage of Kel'Thuzad's encounter, "The Phylactery Opens", the player carrying Bigglesworth needs to enter the Phylactery and use the extra action button to put him (Deliver Cat) on the ground next to the Remnant of Kel'Thuzad. This will give the Remnant the Thawed Heart buff, increasing his damage done by 500% for the rest of the encounter. Completing the encounter with this buff active rewards the achievement.
+            ]=],
+        },
+    },
+})
+-- === END: mr_bigglesworth ===

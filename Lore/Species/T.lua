@@ -3020,3 +3020,451 @@ NS.RegisterSpecies("tar_beast", {
     },
 })
 -- === END: tar_beast ===
+
+-- === ENTRY: taunka ===
+-- generated: af6b0516e26f
+NS.RegisterSpecies("taunka", {
+    kind = "species",
+    title = "Taunka",
+    subtitle = "Large humanoid",
+    source = "Taunka",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "taunka" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Large humanoid" },
+        { "Leader", "Roanauk Icemist" },
+        { "Environment", "Temperate" },
+        { "Affiliation", "Horde" },
+        { "Faction", "Icemist tribe, Horde Expedition, Horde, Independent" },
+    },
+    summary = [=[
+        The taunka (also known as winter tauren) are an ancient offshoot of the yaungol and relatives to the tauren who have adapted to the harsh environment in Northrend. Unlike their more peaceful tauren relatives, the taunka forcibly bend nature and the elements to their will in order to survive.
+
+        The taunka were long thought to be lost until they were re-discovered by Garrosh Hellscream and his orc forces upon their arrival in Northrend. Due to being forced to migrate from their homes by the encroaching Scourge, the taunka have largely given their allegiance to the Horde, and also because of their kinship with the tauren.
+
+        Although they appear similar to the tauren, they resemble bison more than cattle, and are referred to as bison-men by Apothecary Malthus.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Culture",
+            text = [=[
+                Tenacious and stoic, the taunka are well aware of the rigors of living in the harsh wastes of Northrend. Although they may seem dour or even cold to outsiders, those who come to know them will soon recognize an embattled race of survivors characterized by colossal hearts and unshakable resolve.
+
+                The taunka are a stubborn and tenacious people as they have to be to live in Northrend. According to Muradin Bronzebeard, while he didn't have many dealings with the taunka under the Alliance banner, every taunka he ever met as Yorg Stormheart of the Frostborn had a great heart, and an even greater capacity to drink him under the table.
+            ]=],
+        },
+        {
+            title = "Shamanism",
+            text = [=[
+                Unlike the tauren, the taunka have survived only by forcing the land and the elements to yield to their will. Their relationship with nature has been one of constant struggle and grim perseverance. When asked if taunka were dark shaman, Dave Kosak said that "taunka are taunka". The taunka shaman, Toshe Chaosrender, makes it clear he has no bargains with the elements, taking what he needs from them by power alone.
+            ]=],
+        },
+        {
+            title = "Customs",
+            text = [=[
+                - The taunka use black polar bear pelts in their religious rites, usually at the funerals of those who hunt black polar bears.
+                - They also collect the feathers of noble birds of prey to use in crude fortunetelling ceremonies.
+                - The down of the spotted hippogryph is prized by the taunka and used for everything from fletching to ceremonial clothing.
+                - Taunka are clan-bound to be paired.
+                - The taunka of Camp Winterhoof in the Howling Fjord have been hunting the giant yeti of the local hills for generations. Tradition dictates that in preparation for the hunt, a loud horn which allegedly mimics the mating call of the female yeti is to be crafted from a ram horn before being inscribed with carvings.
+                - The taunka of Taunka'le Village use steam cured caribou leather for making watertight containers.
+                - The taunka bury their dead in burial grounds.
+            ]=],
+        },
+        {
+            title = "Faction description",
+            text = [=[
+                These hardy people are cousins of the Tauren and have become valuable scouts for the armies of the Horde as they march northward.
+            ]=],
+        },
+        {
+            title = "Howling Fjord",
+            text = [=[
+                Steel Gate
+                - The Rivenwood Captives (+250 Taunka)
+
+                Vengeance Landing or New Agamand
+                Breadcrumb to Camp Winterhoof, you may only complete one...
+                - Camp Winterhoof (quest) (+10 Taunka)
+                - Help for Camp Winterhoof (+10 Taunka)
+
+                Camp Winterhoof
+                Chieftain Ashtotem has:
+                - Skorn Must Fall!
+                  - Burn Skorn, Burn! (Horde) (+250 Taunka)
+                  - Gruesome, But Necessary (Horde) (+250 Taunka)
+                  - Towers of Certain Doom (Horde) (+250 Taunka)
+                  - The Conqueror of Skorn! (+350 Taunka)
+                  - Dealing With Gjalerbron (Horde) (+250 Taunka)
+                  - Necro Overlord Mezhen (Horde) (+350 Taunka)
+                  - The Slumbering King (Horde) (+350 Taunka)
+
+                While attacking Skorn, find a drop that begins:
+                - Stop the Ascension! (Horde) (+350 Taunka)
+                  - Of Keys and Cages (Horde) (+250 Taunka)
+                  - The Walking Dead (+250 Taunka)
+                  - Sleeping Giants (Horde) (+250 Taunka)
+
+                While Dealing With Gjalerbron, find a drop that begins:
+                - Gjalerbron Attack Plans (Horde) (+250 Taunka)
+                  - The Frost Wyrm and its Master (Horde) (+350 Taunka)
+
+                Greatmother Ankha has:
+                - Find Sage Mistwalker (+10 Taunka)
+                  - The Artifacts of Steel Gate (+250 Taunka)
+                  - The Cleansing (Horde) (+250 Taunka)
+                  - In Worg's Clothing (Horde)
+                  - Brother Betrayers (Horde)
+                  - Eyes of the Eagle (Horde)
+                  - Alpha Worg (Horde) (+350 Taunka)
+
+                Longrunner Pembe has:
+                - The Book of Runes (Horde) (+250 Taunka)
+                  - Mastering the Runes (Horde) (+250 Taunka)
+                  - The Rune of Command (Horde) (+250 Taunka)
+
+                Sage Edan has:
+                - March of the Giants (Horde) (+250 Taunka)
+                  - The Lodestone (Horde) (+250 Taunka)
+                  - Demolishing Megalith (Horde) (+350 Taunka)
+
+                Wind Tamer Kagan has:
+                - Suppressing the Elements (+250 Taunka)
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: yaungol, First War, Kalimdor, Cenarius, troll, mogu empire
+            -- zones = { "" },
+            text = [=[
+                The taunka are the descendants of a bovine race known as the yaungol. Several millennia before the First War, the yaungol roamed central Kalimdor and lived in peace with the demigod Cenarius, but were eventually driven south due to not wanting to share hunting grounds with the trolls. There, the yaungol were enslaved by the mogu empire and twisted by the mogu flesh-shapers. Though they eventually regained their freedom along with the other slave races during the pandaren revolution, much of their ancient cultural heritage had been lost. Heated arguments led many yaungol to migrate back north. One group, who would later take up the name "tauren", resettled in central Kalimdor and rediscovered their ties to Cenarius, while the more nomadic tribes traveled across the entire continent, only stopping when they reached the frigid lands near the Storm Peaks. There, titan-forged machinery such as the Forge of Wills transformed these northern yaungol into a new subspecies, known as the "taunka". The taunka, tauren, and yaungol retained some contact with one another for many years, but the Great Sundering finally shattered the connections between the tribes.
+
+                4,500 years prior to the First War, shockingly vicious and bloody battles erupted between the normally peaceful taunka and forest nymphs of Northrend. When word reached the night elf druids of the Cenarion Circle, the elves conducted an expedition to find the cause of the brutal conflict. To their immense horror, they discovered that the roots of the World Tree Andrassil had reached so far into the ground that they had come into contact with the prison of the Old God Yogg-Saron. The malevolent being's energies had spread through the tree, slowly driving all lifeforms in the area to madness. As a result, the Cenarion Circle were forced to fell Andrassil, killing it in order to stop its suffering. Forever after, it would be known as "Vordrassil", or "Broken Crown".
+
+                Long ago, the great hero Stormhoof of Camp Tunka'lo, brother of Chieftain Swiftspear, fought against the mighty elemental the North Wind. Braving the biting cold and fierce elementals of Frostblade Peak, Stormhoof climbed the mountain alone. Upon reaching the summit, Stormhoof was greeted by the North Wind itself, an air revenant that had enslaved the taunka. Stormhoof sought the Horn of Elemental Fury, a powerful relic in the possession of the elemental. Knowing the wind would not give up the horn without a fight, the mighty warrior issued his challenge. For five days, Stormhoof struggled against the wind, and as the sixth day dawned, he banished the wind from Frostblade Peak and took possession of the horn. Battered and injured, Stormhoof departed the mountain for his village. However, the North Wind gathered a host of lesser elementals and attacked Stormhoof as he neared home. The weakened warrior could not defend himself against the onslaught, and the North Wind took its revenge. It broke the horn into two pieces, encased them in shiny baubles, and gave them to two powerful gorloc chieftains as tokens of their authority.
+
+                At some point, Icemist Village became the capital of the taunka, with it also being referred to as the greatest of the taunka villages, decorated with the tusks and skulls of mammoths.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Dragonblight, Alliance, Horde, tauren, Trag Highmountain, Buniq
+            -- zones = { "" },
+            text = [=[
+                The resurgence of the Lich King ultimately hit the taunka extremely hard. Soon after the Alliance and Horde arrived in Northrend, the taunka, Akiak, had been out searching for his lost mate when he found the undead tauren Trag Highmountain. Buniq, Akiak's mate, had been lost in either the Borean Tundra or the Dragonblight when she was trying to find a relic to prove herself worthy of Akiak. When Akiak traveled with Trag to the Dragonblight, they found her body next to the remains of the great proto-dragon Galakrond, impaled by the spear of a magnataur. Akiak and Trag returned to Taunka'le Village only to discover that it was under attack by the Anub'ar. Trag threw Akiak across the hole from which the nerubian were pouring out from and then jumped into the sinkhole. Not long thereafter, the attack stopped, and Akiak knew that the taunka could thank Trag for that.
+
+                Not long thereafter, Akiak led a band of taunka on an attempt the drive the Anub'ar away from the taunka lands. During an attack on the nerubian, they once again encountered Trag, who had recently been thrown out of Icecrown. Akiak offered him to stay with the taunka, and Trag gladly accepted the offer. Unfortunately despite this, Taunka'le's woes continued.
+
+                The taunka of Taunka'le had long been under siege by the Scourge of the Temple City of En'kilah and the necropolis Naxxanar by the time the Horde and Alliance launched the war against the Lich King. In this dark hour for the taunka, they made contact with the Horde and established a working relationship with them. The leader of the village, Chieftain Wintergale, followed the advice of his advisors Sage Aeire and Durm Icehide, and sent Horde adventurers to strike at the Scourge commanders of Naxxanar, eventually aiding in slaying the San'layn Prince Valanar. Greatmother Taiga also offered missions to deal with Gearmaster Mechazod and his Mechagnome threat. Wind Tamer Barah enlisted the aid of the Horde in recovering the legendary Horn of Elemental Fury, using it to collapse the nerubian tunnels that surrounded the village and kill their leader, Lord Kryxix. The chieftain would also personally send Talonga to serve as their ambassador to Garrosh Hellscream.
+
+                Despite their best efforts, the war with the Scourge made Taunka'le no longer capable of sustaining the taunka population. Chieftain Wintergale ordered a complete evacuation of the village to the taunka capital of Icemist Village. Unfortunately, Icemist was also attacked and fell under the control of the Scourge. A fissure known as the Pit of Narjun, which led into Azjol-Nerub, opened nearby, allowing the Scourge nerubians to overwhelm the city. The Anub'ar then assaulted and ultimately razed the taunka village of Icemist. During the fall of Icemist, the Anub'ar killed most of the taunka and captured their High Chieftain Roanauk Icemist, then they bound him in magical chains in the middle of Icemist Village. Many of the taunka were forced to remain as refugees within Westwind Refugee Camp, where they looked to the tauren, Emissary Brighthoof, for guidance.
+
+                After the taunka formally joined the Horde, they prepared to strike back against the Anub'ar in order to take back Icemist and free High Chieftain Icemist. While the Horde attacked the Anub'ar by ground and sky to thin their numbers, Banthok Icemist set off to the village determined to rescue his father. After acquiring the key, the pair free the imprisoned High Chieftain, and quickly came under attack by Under-King Anub'et'kan. The trio and the adventurers were ultimately successful and killed Anub'et'kan. In a tremendous display of his shamanistic powers, the High Chieftain resurrected the bulk of the defenders of the village, allowing them to fight once more against their oppressors. The taunka ultimately abandoned Icemist, falling back to Agmar's Hammer, where their High Chieftain took the blood oath of the Horde, bringing the taunka into the Horde fully.
+
+                In the Howling Fjord, Camp Winterhoof came under siege by the re-awakened vrykul. Their chieftain, Chieftain Ashtotem, sent Longrunner Nanik to find help among the Horde against the vrykul. Accepting the help of the adventurers, Ashtotem sent them and the Winterhoof Brave against Skorn to buy the taunka time, while he would prepare his village for evacuation. After Skorn was conquered, he sent them to disrupt Gjalerbron, especially targeting the enemy vrykul as well as the leader of the necrolords there, Necro Overlord Mezhen.
+
+                Meanwhile, in the Grizzly Hills, Camp Oneqwah persisted without fear, unlike many of the other taunka villages. Their chieftain, Tormak the Scarred, worked with Scout Vor'takh to aid the Horde's efforts in the area. He was primarily concerned with defeating the ancient enemy of the taunka, the iron dwarves in Dun Argol. To this end, he used the 'assistance' of the captive dwarf, Prospector Rokar, a member of the Explorer's League whose expedition into the iron dwarf city failed. With aid from the Horde and the prospector, the taunka managed to disrupt the iron dwarves' operations in Dun Argol, and kill Iron Thane Furyhammer.
+
+                While unusual to see taunka in the Storm Peaks, a small village called Camp Tunka'lo was found in the region, which had been safe from the Scourge attacks that destroyed so many other taunka villages, thanks to its remote location. Horde adventurers were able to aid Xarantaur in finding out the true story of Stormhoof and his battle against the North Wind, the latter of whom was perplexed to find that the taunka of the village had no recollection of what was supposed to be their greatest hero. The adventurer and Xarantaur sought out the ancient taunka chieftain, Chieftain Swiftspear, whose spirit still lingered within Frostfloe Deep Brother of Stormhoof, it was revealed that the North Wind had used its powers to somehow disrupt the timeline, obscuring the story of its defeat. Finding the ancient taunka hero's weapons and armor, the adventurer attuned The Lorehammer to Tunka'lo's people and manifested as Stormhoof within the timeline. Defeating the North Wind and blowing the Horn of Elemental Fury as stated in the timeways, the two restored Stormhoof to the legends of his people.
+
+                Taunka hunters ultimately aided the Argent Crusade in obtaining some of their beasts for the Trial of the Crusader at the Argent Tournament Grounds. They obtained the yeti, Icehowl, and the Hungry Jormungars. The taunka Akiak also patrolled the grounds alongside his friend, Trag Highmountain.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Cataclysm, Gaur Icehorn, Azshara, Valormok, Spiketooth, Horde
+            -- zones = { "" },
+            text = [=[
+                By the time of the Cataclysm, the taunka Gaur Icehorn was exiled by his tribe. After being exiled, he canoed down to Azshara and was caught stealing supplies from Valormok. Spiketooth ensured his life by buying him as a slave, and Gaur has since become Spiketooth's best gladiator, who would give 10 silver to any Horde adventurers who managed to beat Gaur.
+
+                The taunka Toshe Chaosrender also joined the Earthen Ring as they delved into the region of Vashj'ir. He was noted for his desire to hunt down the naga, holding no fondness for them. While in Vashj'ir, he mentioned that he commanded the elements, offering nothing in return, as was custom amongst his people. He dismissively made note that many tended to think they were a 'druidic' type of people. Toshe held a great deal of resentment for the Zin'jatar naga, particularly Fathom-Lord Zin'jatar, whom he held responsible for the massacre of many of the Earthen Ring shaman. Cornering the fathom-lord, the two ensured his demise before returning to the rest of the Earthen Ring.
+
+                Toshe later also headed to the Twilight Highlands to aid in battling the Twilight's Hammer.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: Buniq, Kalecgos, Galakrond's Rest, Dawn of the Aspects, Jaina Proudmoore, someone else
+            -- zones = { "" },
+            text = [=[
+                The spirit of the taunka Buniq would later appear before Kalecgos when he traveled to Galakrond's Rest in an attempt to return a cursed artifact he had found. Buniq uncovered a severed hand in the snow that held a small orb, telling Kalec some things should not remain buried before vanishing. When Jaina Proudmoore was called to Galakrond's Rest and found the hole Kalec had dug, Buniq again appeared. She informed Jaina that after Kalec left, someone else appeared to investigate the hole. Jaina theorized that Buniq's "ghost" was actually Tyr in disguise. However, this seems unlikely as Tyr had died long beforehand in the Tirisfal Glades.
+            ]=],
+        },
+        {
+            title = "Warlords of Draenor",
+            -- Mentioned: war in Draenor, Tormak the Scarred, Sage Paluna, Frostwall, stables, Omu Spiritbreeze
+            -- zones = { "" },
+            text = [=[
+                During the war in Draenor, the taunka chieftain Tormak the Scarred and Sage Paluna ended up leaving Northrend to journey Azeroth together. They eventually traveled to Frostwall on alternate Draenor if the stables were built, looking over the building. They later trained the commander of the garrison in being able to ride various mounts captured on Draenor.
+
+                Omu Spiritbreeze could also be found in the Riverside Post in alternate Nagrand, acting as a flight master.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, Buniq, paladin, adventurer, Spark of Tyr, The Silver Hand
+            -- zones = { "" },
+            text = [=[
+                During the third invasion of the Burning Legion, Buniq appeared before a paladin adventurer who sought to recover a Spark of Tyr in order to claim The Silver Hand. She then directed the paladin to Jotun.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Mistscorn, Island Expedition, Kachota the Exiled
+            -- zones = { "" },
+            text = [=[
+                The Mistscorn tribe of taunka can be found during Island Expeditions. Judging by the title of their leader, Kachota the Exiled, they appear to be an exiled tribe. They are hostile to everyone, including the Horde.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: war against the Jailer, Muradin Bronzebeard, Alliance, Chieftain Ashtotem, Horde, tauren
+            -- zones = { "" },
+            text = [=[
+                After the war against the Jailer, Muradin Bronzebeard hoped that taunka and the Alliance could find common ground now, but they were still a wary people. Some, such as Chieftain Ashtotem, didn't seem particularly interested in making friends beyond the Horde, with whom they share kindship through the tauren and because the Horde contacted them first. This also revealed that, despite their previous fears of evacuation, Camp Winterhoof remained intact. It was also revealed that while Camp Oneqwah had greatly expanded from the refugees fleeing from the other camps. Taunka'le Village remained in ruins, as well as Icemist Village, both of which were still lost to the Scourge. The Bronzebeard brothers were unsure why they had not retaken their ancestral homes, though speculated that the land may have been tainted, by magic or bad memories.
+
+                The brothers Bronzebeard also visited Camp Tunka'lo in Storm Peaks, where the sentries were wary of the dwarves when they greeted them from a safe distance, but then recognized they weren't earthen or iron dwarves and were polite after, if still a bit cagey. The dwarves chose not to overstay that small amount of welcome, however.
+            ]=],
+        },
+    },
+})
+-- === END: taunka ===
+
+-- === ENTRY: threadling ===
+-- generated: 7b038b71f02e
+NS.RegisterSpecies("threadling", {
+    kind = "species",
+    title = "Threadling",
+    subtitle = "Species",
+    source = "Threadling",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "threadling" },
+    facts = {},
+    summary = [=[Threadlings are small, six-legged spider-like nerubians.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                They can spin strong webs and have tough burrowing claws, allowing them to easily travel around subterranean areas.
+
+                In Azjol-Nerub, most threadlings have been raised as Scourge. At least some seem to be responsible for digging tunnels or tending to nerubian eggs, while others seem to mainly serve a combat role as assassins or by attacking enemies in large swarms. Thousands of them swarm underneath Northrend to this day. At least some Scourged threadlings are intelligent and capable of speech.
+
+                In Azj-Kahet, threadlings are non-sapient beasts that nest in pillar-nests alongside swarmites. They are commonly left to fend for themselves after hatching.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Threadlings from Azj-Kahet are tamable as spiders. Threadlings from Azjol-Nerub are untamable, being mostly classified as undead.
+            ]=],
+        },
+    },
+})
+-- === END: threadling ===
+
+-- === ENTRY: tuskarr ===
+-- generated: 8bbfa1786858
+NS.RegisterSpecies("tuskarr", {
+    kind = "species",
+    title = "Tuskarr",
+    subtitle = "Humanoid",
+    source = "Tuskarr",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tuskarr" },
+    creatureTypes = { "Humanoid" },
+    facts = {
+        { "Type", "Humanoid" },
+        { "Leader", "See below" },
+        { "Organization", "Clans, Tribes" },
+        { "Faction", "Independent, The Kalu'ak, Iskaara Tuskarr, Anglers" },
+    },
+    summary = [=[
+        The tuskarr (known as kalu'ak in their own language) are a peaceful humanoid walrus-like people indigenous to the cold shores of Northrend and the Dragon Isles. They make their home along the coasts of the two continents, having settlements in the Borean Tundra, Dragonblight, and Howling Fjord in Northrend and the Waking Shores, Azure Span, and Forbidden Reach on the Dragon Isles. Most Northrend tuskarr are members of the Kalu'ak faction, while in the Dragon Isles they are divided into various tribes.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Biology",
+            text = [=[
+                With their squat and sturdy bodies, tuskarr are generally not built to run, but they do not drown easily: they can survive being submerged in water so cold it would kill most other denizens of Azeroth in minutes. Their tusks get longer and yellower with age, but can also turn yellow if not regularly cleaned. Both males and females possess mustaches. When a tuskarr sighs, they let out a long, whistling note through pursed lips.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                The tuskarr are a kind-natured nomadic race that roams the southern coastlines of Northrend, guided by the carved cyclopean statues that mark their seasonal fishing routes. Their society is divided into clans, each consisting of a small number of families. Most kalu'ak carve their tusks with ideograms showing their family and clan affiliation, but some instead engrave symbols for deeds of great distinction. Most tuskarr are mononymous; surnames like "Sharktasted" or "Beastkiller" seem to be applied based on special traits or accomplishments.
+
+                As fisherfolk and traders, the tuskarr have traveled widely and share their information just as freely.
+
+                There are stone elders all around the Borean Tundra, ranging in size from shorter than a dwarf to taller than a house. A lot of those statues are by the coast, and according to Brann Bronzebeard, they mark the tuskarr fishing routes, but his brother Muradin had also seen some on big ones inland too. According to Muradin, the stone elder Pal'ea is the biggest they saw in any tuskarr village of Northrend.
+
+                Kalu'ak wear oilskin and fur clothes and create scabbards and baskets from sealskin. They use whalebone and whale teeth as crafting materials for most of their weapons, as well as for other items like buttons, though some weapons are instead made from volcanic glass. In addition, they light their lamps with whale oil. When making camp during their nomadic journeys, they sleep in tents, whereas permanent settlements have buildings made from the bones of great sea creatures. Larger group dwellings are dug deep into the earth. When a clan travels from one stopping point to another, most of the mothers, adolescents, and children travel across the ice in sleds drawn by draft seals (and consequently need lots of food stocked up in case of delays or accidents), while the heartier fishers travel there in their boats (allowing them to catch their own food on the way). The tuskarr use giant turtle boats as a transportation system among zones in Northrend. They lead the turtles by use of carrots on a fishing line. They also breed penguins as farm animals.
+
+                The walrus-men practice a form of magic that, on its surface, is astonishingly similar to shamanism. Kirin Tor scholars have not yet deciphered the source of the tuskarr's magic. While the tuskarr serve the elements differently than other shamanistic races, the power that they are able to call forth is formidable.
+
+                The tuskarr are very patient people, and according to Muradin Bronzebeard, it may come from their spirits finding home in stone, as stone endures. Though they prefer peace, the tuskarr fiercely defend their settlements when necessary, and they are no strangers to the conflicts erupting across their home continent. They are not a vengeful race, but justice is seemingly highly valued in their society and their laws demand that all tuskarr must seek retribution against those who shed their kin's blood.
+
+                A popular hobby in tuskarr culture is the creation of intricate and decorative kites. Seeing their iconic kites soaring above Northrend's shores is a clear sign that tuskarr are nearby. Kalu'ak children fly kites as a pastime, but settlements can also fly large numbers of kites at once as a way to signal to those far away that something great and wonderful is happening.
+
+                A tuskarr gathering is called Tuskmoot.
+            ]=],
+        },
+        {
+            title = "Hunting",
+            text = [=[
+                Tuskarr society centers around fishing and whaling. This is of such vital importance that a tuskarr's ability to fish affects its social standing within the community. While tuskarr do hunt land animals in lean times, their primary sustenance comes from the sea. They are renowned for their prowess and fearlessness in catching some of the most dangerous creatures in Northrend's frigid waters, including whales and giant squid. Not even the unnamed leviathans that lurk in the ocean depths are beyond the tuskarr's reach. Most tuskarr fishers use rowboats, while children use kayaks. It's generally held among the kalu'ak that teaching about fishing methods can only take place between a parent and their child.
+
+                Each clan has a "catch master" who weighs each fisher's daily catch and records them using multicolored cords they keep on a "counting staff". The tuskarr share food equally, but a catch above the basic requirements earns knots on that fisher's cord. Knots can be traded within the clan for luxuries and tools, or exchanged for coins if they need to trade outside their own small group of families. Knots can also be earned by doing fine embroidery, but this is less respected than fishing.
+
+                The tuskarr are the masters of sailing the waters of the Frozen Sea and fishing them. They hunt whales and fish for schools of deep sea monsterbellies, moonglow cuttlefish, and rockfin groupers. They sail through ice floes that none of our captains would go near without an icebreaker, singing songs to the icebergs as they haul their catch.
+            ]=],
+        },
+        {
+            title = "Faith",
+            text = [=[
+                The tuskarr of Northrend worship a small pantheon of deities or spirits, known to consist of Tayutka, Issliruk (spirit of war), and Oacha'noa (goddess of wisdom). The Iskaara Tuskarr worship Gral, while the Kauriq tribe of the Azure Span worship two local spirits, Kraunot (Spirit of the Mountain Wind), Otu'rorq (Spirit of the Tumultuous River), as well as the Great Spirit Niliuq (Spirit of the Ocean). Tuskarr in all areas are shown to worship Karkut, he who watches over the dead who is said to watch over fallen tuskarr so they do not lose their way. The tuskarr believe that Karkut's spirit is currently walking the earth, gathering the spirits of dead tuskarr. Karkut awaits the spirits of dead tuskarr as they pass on.
+
+                In addition, the tuskarr carve massive stone heads that allow them to communicate with their ancestors. Each head houses the specific spirit of an elder which acts as both home and body, thereafter referred to as stone elders. A tuskarr shaman uses a set of ritual items to perform a ceremony, in which they recite a chant in a strange language to guide an ancestor's spirit to their rightful statue. In the Borean Tundra, the Coldrock Quarry is a tuskarr holy site where they carve their sacred ancestor statues out of the living rock, and where they would perform rituals to honor their deceased elders.
+
+                One of the tuskarr's beliefs is that all souls are one with the magic of the world, and so attempts to control all magic would doom everyone. Mystic Tomkin refers to magic as "Silap Inua", and says that it "is harnessed by all thinking peoples to heal or harm. It is the power of life. It is the power of souls living and dead." He also says that the efforts by the blue dragonflight to cage all magic is the greatest threat to the tuskarr, and indeed, to all life in the world.
+
+                An Iskaara funeral has the deceased put on a boat with several of their belongings and sent out to return to the sea. In celebrating the deceased's life, they will remain with their family forever. On rare occasions the shark spirit Gral may arrive and devour the vessels, which the Iskaara celebrate as the god choosing the deceased.
+            ]=],
+        },
+        {
+            title = "Settlements",
+            text = [=[
+                Northrend
+
+                Dragon Isles
+            ]=],
+        },
+        {
+            title = "In Warcraft III: The Frozen Throne",
+            text = [=[
+                In Warcraft III: The Frozen Throne, the tuskarr appear as neutral hostile creeps on maps with the tileset Icecrown Glacier. They attack hostile units on sight and may drop items.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Wrath of the Lich King Expansion Features/Bestiary, Brann Bronzebeard, Ancient Guardian, World of Warcraft: The Magazine Volume 2 Issue 1, kvaldir, gorloc
+            -- zones = { "" },
+            text = [=[
+                Despite the absence of any records documenting the tuskarr's past, many significant facts have recently come to light. Brann Bronzebeard believes that the tuskarr may be descendants of a walrus Ancient Guardian, though for the moment this is only a theory. The tuskarr are constantly beset by the kvaldir and the gorlocs, but even their enemies marvel at their skill at catching the dangerous creatures of Northrend's waters.
+
+                Long ago, some tuskarr settled on the Dragon Isles. The tuskarr of Northrend passed down legends of their long-lost brethren.
+
+                500 years ago, the dwarf Mina Stormsmith passed through Moa'ki Harbor, and made an impression on the tuskarr with her tales of fighting wolvar and furbolgs, and even a dragon. They told her to seek out the titans in Sholazar Basin, thinking her one of the earthen.
+            ]=],
+        },
+        {
+            title = "Wrath of the Lich King",
+            -- Mentioned: Dragonblight, Alliance, Horde, war against the Lich King, Nexus War, Coldrock Quarry
+            -- zones = { "" },
+            text = [=[
+                Though they have seen their share of difficult times, they found new allies in their ongoing struggle against Northrend's hostile forces when the Alliance and Horde arrived to the continent for the war against the Lich King.
+
+                Before the Nexus War, the blue dragonflight descended on the tuskarr of the Coldrock Quarry and killed every single one in the quarry. They wanted the particular stone the tuskarr used for themselves, crafting surge needles from it, under the supervision of Curator Insivius. In Dragonblight, the arcane energies that poured out from Lake Indu'le, through the nearby ley line used by the blue dragons, destroyed Indu'le Village and killed most of its inhabitants who became ghosts. The tuskarr who weren't killed immediately became deranged, attacking anyone who came near them.
+
+                When the Northsea Freebooters arrived in Howling Fjord, Captain Jonah Sterling ordered them to steal several artifacts from the vrykul burial ground called Shield Hill. The angry spirits of the disturbed graves were left howling for vengeance, and the theft was later discovered by the tuskarr, who were unfortunate enough to have several hunters approach the area due to the strange activity of the restless spirits. At the same time, Jonah Sterling and some members of the Northsea Freebooters went mad from the artifacts they stole, and began to wage war against the tuskarr, raiding many villages (such as Iskaal) in order to sell them as slaves to other lands. None of the tuskarr survived their captivity long enough to be rescued due to the brutality they suffered.
+
+                With the help of adventurers, all the items were retrieved, and the plan of the tuskarr was to simply return the artifacts to their proper resting places in order to appease the ghosts. However, the results of their plan did not play out as expected, as the offering came too late. The theft triggered the reappearance of the kvaldir along the coasts of Northrend. One of those kvaldir clans, the Skadir, brought their longships to shore at the Riplash Ruins in the Borean Tundra. They wiped out the Riplash naga and began sacrificing them to awaken the kraken Leviroth. When they ran out of naga, they began to sacrifice tuskarr.
+
+                The kvaldir later attacked Kaskala, the tuskarr capital in Northrend; their longships came sailing out of the mists and the slaughter began. The survivors fled east to Unu'pe, which became the main tuskarr settlement in the region. Kaskala was home to many of the carved stone statues that house the spirits of long-gone tuskarr elders, and that alone made the invasion of the kvaldir more difficult for them to bear.
+
+                In Icecrown, there was once a tuskarr village on Hrothgar's Landing, but they've all been slain or driven away by the kvaldir led by Drottinn Hrothgar.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            -- Mentioned: Scourge, Darkmoon Island, Elder Daftusk
+            -- zones = { "" },
+            text = [=[
+                Although the Scourge threat was eventually dealt with, the tuskarr were constantly on the move and looking for food. Some of them have been spotted on Darkmoon Island.
+            ]=],
+        },
+        {
+            title = "Mists of Pandaria",
+            -- Mentioned: mists, Pandaria, Deathwing, Cataclysm, Wally, Master Angler Karu
+            -- zones = { "" },
+            text = [=[
+                When the mists of Pandaria parted due to the effects of Deathwing's Cataclysm, and the continent was was revealed to the rest of the world, some tuskarr such as Wally, Master Angler Karu and Trawler Yotimo, decided to head out and find some new fishing grounds in the south.
+            ]=],
+        },
+        {
+            title = "Legion",
+            -- Mentioned: third invasion of the Burning Legion, soul, Kah'chu, Ku'ku, Kuu'ka, Helheim
+            -- zones = { "" },
+            text = [=[
+                At the time of the third invasion of the Burning Legion, the souls of the tuskarr Kah'chu, Ku'ku, and Kuu'ka could be found in Helheim, presumably brought there by the kvaldir attacking their settlements in Northrend.
+            ]=],
+        },
+        {
+            title = "Battle for Azeroth",
+            -- Mentioned: Fourth War, Zandalar, troll, Shakedown, Boralus
+            -- zones = { "" },
+            text = [=[
+                During the Fourth War, after Zandalar opened its port to non-trolls for the first time in centuries, a group of tuskarr traders arrived to sell their wares. More tuskarr merchants could also be found in Boralus.
+            ]=],
+        },
+        {
+            title = "Novel Lore",
+            -- Mentioned: war against the Jailer, Bronzebeard, Moa'ki Harbor, Dragonblight, Kaskala, kvaldir
+            -- zones = { "" },
+            text = [=[
+                Following the war against the Jailer, the brothers Bronzebeard reported that Moa'ki Harbor in Dragonblight became the largest Tuskarr settlement since they lost Kaskala to the kvaldir. They also met some tuskarr who told them that one day they'd take Kaskala back from the kvaldir.
+
+                In Howling Fjord, the tuskarr have been supplying Westguard Keep with all the fresh fish they could want.
+
+                In the Borean Tundra, they reported that the surviving tuskarr of Pal'ea managed to retake their village to the kvaldir, and when they visited it, the tuskarr were still building, making it bigger than before. They also met a crew of tuskarr who explained that they were reclaiming the Coldrock Quarry, a process that'll be a long one, as the spirits of their slain shaman still wander among the rocks and must be laid to rest, while the wreckage of fallen surge needles befouls the ground.
+            ]=],
+        },
+        {
+            title = "Dragonflight",
+            -- Mentioned: Dragon Isles, Iskaara tribe, Azure Span, ley line, Kalecgos, Azure Oathstone
+            -- zones = { "" },
+            text = [=[
+                On the Dragon Isles, the Iskaara tribe of Tuskarr are native denizens of the Azure Span. Possessing intimate knowledge of the ley lines of the land, Kalecgos sought their aid in restoring the Azure Oathstone. Working with Kalecgos, the Tuskarr battled the Brackenhide clan gnolls spreading rot across the Azure Span and damaging the ley lines.
+            ]=],
+        },
+        {
+            title = "Midnight",
+            -- Mentioned: Domanaar, Voidscar Arena
+            -- zones = { "" },
+            text = [=[
+                Tuskarr were among the races abducted by the Domanaar to fight in Voidscar Arena for their entertainment.
+            ]=],
+        },
+    },
+})
+-- === END: tuskarr ===
+
+-- === ENTRY: tickbird ===
+-- generated: 73d0c154c597
+NS.RegisterSpecies("tickbird", {
+    kind = "species",
+    title = "Tickbird",
+    subtitle = "Species",
+    source = "Tickbird",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tickbird" },
+    facts = {},
+    summary = [=[
+        Tickbirds are a type of bird that lives in Sholazar Basin. In the wild, Sholazar Tickbirds are often seen perched on the horns of rhinos. They have either brown or white feathers.
+
+        Tickbird eggs occasionally wind up in Geen the gorloc's stash of Mysterious Eggs. The rare albino tickbird is revered among the Oracles, who see it as a sign of heavy rainstorms, good grub harvests, and hibernating wolvar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: tickbird ===
