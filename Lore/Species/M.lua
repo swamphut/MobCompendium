@@ -1875,13 +1875,13 @@ NS.RegisterSpecies("mountain_lion", {
 -- === END: mountain_lion ===
 
 -- === ENTRY: mechanized_animal ===
--- generated: e56b1a89d06a
+-- generated: 232717b67695
 NS.RegisterSpecies("mechanized_animal", {
     kind = "species",
     title = "Mechanized animal",
     subtitle = "Species",
     source = "Mechanized animal",
-    aliases = { "mechanical_rabbit", "mechanical_gorilla" },
+    aliases = { "mechanical_rabbit", "mechanical_gorilla", "mechanical_raptor" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "mechanized animal" },
     facts = {},

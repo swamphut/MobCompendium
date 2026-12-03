@@ -3073,8 +3073,106 @@
       "mobsAdded": 46,
       "mobsExisting": 4,
       "speciesAdded": 0
+    },
+    "Critters": {
+      "completedAt": "2026-12-03T11:46:55.894Z",
+      "targetFile": "Critters.lua",
+      "mobsAdded": 553,
+      "mobsExisting": 1121,
+      "speciesAdded": 14
+    },
+    "Vale of Eternal Blossoms mobs": {
+      "completedAt": "2026-12-03T11:47:04.905Z",
+      "targetFile": "ValeOfEternalBlossoms.lua",
+      "mobsAdded": 200,
+      "mobsExisting": 33,
+      "speciesAdded": 0
+    },
+    "Wandering Isle mobs": {
+      "completedAt": "2026-12-03T11:47:07.124Z",
+      "targetFile": "WanderingIsle.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 43,
+      "speciesAdded": 0
+    },
+    "Temple of Five Dawns mobs": {
+      "completedAt": "2026-12-03T11:47:08.053Z",
+      "targetFile": "WanderingIsle.lua",
+      "mobsAdded": 2,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Vale of Eternal Twilight mobs": {
+      "completedAt": "2026-12-03T11:47:10.523Z",
+      "targetFile": "ValeOfEternalTwilight.lua",
+      "mobsAdded": 43,
+      "mobsExisting": 4,
+      "speciesAdded": 0
+    },
+    "Assault mobs": {
+      "completedAt": "2026-12-03T11:47:13.503Z",
+      "targetFile": "WorldEvents.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 72,
+      "speciesAdded": 0
+    },
+    "Brawler's Guild gladiators": {
+      "completedAt": "2026-12-03T11:47:20.140Z",
+      "targetFile": "WorldEvents.lua",
+      "mobsAdded": 141,
+      "mobsExisting": 11,
+      "speciesAdded": 4
+    },
+    "Dreamsurge mobs": {
+      "completedAt": "2026-12-03T11:47:21.077Z",
+      "targetFile": "WorldEvents.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 18,
+      "speciesAdded": 0
+    },
+    "Faction Assault mobs": {
+      "completedAt": "2026-12-03T11:47:23.369Z",
+      "targetFile": "WorldEvents.lua",
+      "mobsAdded": 1,
+      "mobsExisting": 45,
+      "speciesAdded": 0
+    },
+    "Fyrakk Assault mobs": {
+      "completedAt": "2026-12-03T11:47:24.948Z",
+      "targetFile": "WorldEvents.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 24,
+      "speciesAdded": 0
+    },
+    "Grand Hunt mobs": {
+      "completedAt": "2026-12-03T11:47:28.441Z",
+      "targetFile": "WorldEvents.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 88,
+      "speciesAdded": 0
+    },
+    "Legion Assault mobs": {
+      "completedAt": "2026-12-03T11:47:36.030Z",
+      "targetFile": "WorldEvents.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 218,
+      "speciesAdded": 0
+    },
+    "Primal Storms mobs": {
+      "completedAt": "2026-12-03T11:47:37.577Z",
+      "targetFile": "WorldEvents.lua",
+      "mobsAdded": 0,
+      "mobsExisting": 28,
+      "speciesAdded": 0
+    },
+    "Time Rift mobs": {
+      "completedAt": "2026-12-03T11:47:42.411Z",
+      "targetFile": "WorldEvents.lua",
+      "mobsAdded": 5,
+      "mobsExisting": 129,
+      "speciesAdded": 0
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-03T11:42:36.473Z"
+  "updatedAt": "2026-12-03T11:47:42.411Z"
 }

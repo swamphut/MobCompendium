@@ -4468,3 +4468,55 @@ NS.RegisterSpecies("deepwalker", {
     },
 })
 -- === END: deepwalker ===
+
+-- === ENTRY: dog ===
+-- generated: 2b7e4055af48
+NS.RegisterSpecies("dog", {
+    kind = "species",
+    title = "Dog",
+    subtitle = "Species",
+    source = "Dog",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dog" },
+    facts = {},
+    summary = [=[Dogs are domesticated canines.]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bakar",
+        },
+        {
+            name = "Corgi",
+        },
+        {
+            name = "Elfhound",
+        },
+        {
+            name = "Mastiff",
+        },
+        {
+            name = "Alterac brewhound",
+        },
+        {
+            name = "Pug",
+        },
+        {
+            name = "Retriever",
+        },
+        {
+            name = "Labrador",
+        },
+        {
+            name = "Mechanical dog",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Mastiffs and bakars are tameable by hunters as part of the Hound pet family.]=],
+        },
+    },
+})
+-- === END: dog ===

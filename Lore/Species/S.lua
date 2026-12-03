@@ -6382,3 +6382,142 @@ NS.RegisterSpecies("skyfang", {
     },
 })
 -- === END: skyfang ===
+
+-- === ENTRY: slime_cat ===
+-- generated: 15a0cd92df87
+NS.RegisterSpecies("slime_cat", {
+    kind = "species",
+    title = "Slime cat",
+    subtitle = "Species",
+    source = "Slime cat",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "slime cat" },
+    creatureTypes = { "Critter" },
+    facts = {},
+    summary = [=[
+        Slime cats are a type of cat critter found in Maldraxxus. Though they're the sort of horrible creature a construct might have as a friend, they are nevertheless adorable. Kel'Thuzad's cat Mr. Bigglesworth became a slime cat after his soul went to the Shadowlands.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: slime_cat ===
+
+-- === ENTRY: snowman ===
+-- generated: e416317c3809
+NS.RegisterSpecies("snowman", {
+    kind = "species",
+    title = "Snowman",
+    subtitle = "Species",
+    source = "Snowman",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "snowman" },
+    facts = {},
+    summary = [=[
+        Snowmen are animated snow sculptures that look like three snowballs of varying size stacked on top of each other. Their "heads" feature bits of coal in the shape of eyes and eyebrows, carrots for noses, top hats, and scarves, while their "torsos" have coal buttons and twigs for arms. At least a few snowmen are living elementals, but most seem to be either static constructs conjured by magic or people wearing disguises rather than living beings in their own right.
+
+        Greatfather Winter has loyal troops of snowmen who accompany him on his journeys across Azeroth. During the Feast of Winter Veil, they can be found wandering around Ironforge and Orgrimmar, bringing the "chill breath of winter" into even the warmest climates. Living snowmen can melt after Winter Veil, but they come back each year. After one of their employees got frozen in the form of a snowman by the Abominable Greench, Smokywood Pastures developed novelty devices to turn people into snowmen. Snowmen are on display in the Giant Snow Globes that they set up in Ironforge and Orgrimmar during Winter Veil.
+
+        Some tuskarr children build inanimate snowmen as a pastime. Normal snow elementals are sometimes likened to snowmen, but unlike them do not appreciate having carrots stuck in their faces.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearances",
+            text = [=[
+                NPCs
+                - Strange Snowman, a Feast of Winter Veil quest giver in the Alterac Mountains, actually a goblin named Sacks who got trapped in snow by the Abominable Greench.
+                - A Snowman appears in Lunarfall and Frostwall when the Festive Outfits decoration is used.
+                - Snowmen are being constructed by Kal'uvin in the Azure Span.
+                - Strange Snowmen were formerly summoned in combat by the Abominable Greench.
+
+                Items and objects
+                - The Chilly Snowman appears as an ice-spreading obstacle in Zskera Vaults.
+                - Snowman Kit, which summons a Tiny Snowman companion, can be contained in the Gaily Wrapped Present during Winter Veil.
+                - The Tiny Snow Buddy companion is one of the 2025 gifts from the Winter Veil Gift.
+                - The Winter Veil Disguise Kit toy turns the user into a stationary snowman. Winter Veil Eggnog also has a small chance to turn the drinker into a snowman.
+                - The Jubilant Snowman Costume toy is one of the 2025 gifts from the Winter Veil Gift. It turns the user into a mobile snowman of various colors who can throw snowballs at other targets.
+                - Puntable Tiny Snowman unlocks Tiny Snowmen for the Box of Puntables toy.
+                - Strange Snowman (Plunderstorm) is a consumable item in Plunderstorm which summons a snowman to create a slippery ice patch in an area.
+            ]=],
+        },
+        {
+            title = "Heroes of the Storm",
+            text = [=[
+                Jaina's "Winter Veil" skin replaces her summoned water elemental with a snowman that attacks by throwing snowballs at enemies.
+
+                A "Frost Elemental" depicting Winter Veil Jaina's snowman is available during Winter Veil.
+            ]=],
+        },
+        {
+            title = "Hearthstone",
+            text = [=[
+                Build a Snowman, a mage spell from the Fractured in Alterac Valley expansion, summons increasingly powerful elemental snowmen with each use: Snowman, Snowbrute, and lastly Snowgre. Rather than carrot noses, they have carrots lodged in their mouths to look like tusks, causing them to resemble an orc, troll, and two-headed ogre respectively.
+
+                Thrall, the shaman hero, has an alternate Snowman Thrall skin which depicts him using elemental magic to create an animated snowman.
+            ]=],
+        },
+    },
+})
+-- === END: snowman ===
+
+-- === ENTRY: spirit_healer ===
+-- generated: 9aa4ee1ea21a
+NS.RegisterSpecies("spirit_healer", {
+    kind = "species",
+    title = "Spirit Healer",
+    subtitle = "Species",
+    source = "Spirit Healer",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "spirit healer" },
+    facts = {},
+    summary = [=[
+        Spirit Healers are angelic beings usually encountered at a graveyard after death. These floating figures of death and rebirth return people to life where their spirit stands. The Spirit Healers are Watchers, kyrian whose role is to eternally evaluate souls within the Veil. They are called to those who die to peer into the soul's inner self and evaluate whether they are ready to be dead. If the Watchers deem the soul ready, they will call forth a kyrian Bearer to come and bring their soul to the Shadowlands. If they aren't ready, the Watchers return them to life.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "In-game",
+            text = [=[
+                Spirit Healers are able to resurrect players at the cost of 50% durability loss to all items (both equipped and in inventory) in Modern versions, and 25% durability in Classic and Forever versions, at the graveyard where they are found. In addition, if a character is resurrected by a Spirit Healer, they will suffer from Resurrection Sickness. This debuff decreases all attributes and damage dealt by 75%, with a duration that varies depending on the character's level:
+                - Characters level 10 and under will NOT gain Resurrection Sickness.
+                - Characters level 11 and up will gain 1 minute of Resurrection Sickness in Modern and 10 minutes in Classic/Forever.
+
+                Players that have the Resurrection Sickness debuff also do not award Honor Points if killed by a player of the opposite faction.
+
+                If a character runs to a Spirit Healer at another graveyard and requests resurrection, she will comply, but the resurrection will return the character to the graveyard where they originally spawned as a ghost.
+
+                In battlegrounds, PvP zones, and hub zones such as Tol Barad Peninsula, Isle of Thunder and Timeless Isle, generic Spirit Healers are replaced with Spirit Guides specific to the Alliance or Horde, who automatically resurrect all nearby players of the appropriate faction on a regular cycle. Players resurrected in this way do not suffer resurrection sickness or take further durability damage, and resurrect with full health and mana, along with any pets or minions.
+
+                Spirit healers are functionally replaced by Val'kyr Battle-maidens in the death knight starting experience, Dark Val'kyr Healers in Helheim, Prime Naaru on Argus, Bwonsamdi on Zandalar, and Spirit Obelisks in the Shadowlands.
+            ]=],
+        },
+        {
+            title = "Named",
+            text = [=[
+                - Alithea
+                - Anara
+                - Koiter
+            ]=],
+        },
+        {
+            title = "Quotes",
+            text = [=[
+                Choosing "Return me to life" will open the following notice window, with the option to either Accept or Cancel.
+
+                If you find your corpse, you can resurrect for no penalty. If I resurrect you all of your items will take up to 50% durability damage (equipped and inventory) and you will be afflicted by 60 seconds of Resurrection Sickness.
+
+                Accepting will create another window, again with the option to Accept or Cancel.
+
+                Remember, if you find your corpse there is no penalty. Are you sure you want to take up to 50% durability damage (equipped and inventory) and incur 60 seconds of Resurrection Sickness?
+
+                Regarding A Dark Place
+
+                During Legion Remix in the Heroic World Tier:
+
+                Classic Hardcore
+            ]=],
+        },
+    },
+})
+-- === END: spirit_healer ===

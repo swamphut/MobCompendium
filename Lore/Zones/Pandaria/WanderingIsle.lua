@@ -1505,3 +1505,73 @@ NS.RegisterNamedMob(64440, {
     },
 })
 -- === END: 64440 ===
+
+-- === ENTRY: 104755 ===
+-- generated: 6251efd67fd8
+NS.RegisterNamedMob(104755, {
+    name = "Lady Keletress",
+    subtitle = "Man'ari eredar · Burning Legion, Tideskorn",
+    aliasIDs = { 111165 },
+    species = "manari_eredar",
+    zone = "Various",
+    source = "Lady Keletress",
+    facts = {
+        { "Race", "Man'ari eredar" },
+        { "Creature Type", "Demon" },
+        { "Affiliation", "Burning Legion, Tideskorn" },
+        { "Location", "Various" },
+        { "Status", "Active" },
+    },
+    summary = [=[
+        Lady Keletress is a commander of the Burning Legion. Keletress was present at the Battle for the Broken Shore. She is cruel and enjoys sowing chaos. Thus, she has made it her personal mission to wipe out the monks of Azeroth, seeing their quest for balance and order as an affront to the Legion. She also has large green wings, which is unusual for an eredar.
+
+        Keletress lead the first invasion against the monks at the Peak of Serenity, ending with its destruction. She then lead the second invasion, this time on Tian Monastery in the Jade Forest with her lieutenant, Skola Greatsword and captured a group of tian monk students which were later rescued at the Gates of Valor in Stormheim. Keletress would later launch one final invasion on the Wandering Isle, the monk's class hall, with her demonic army. With the power of the Storm Brew, the Grandmaster of the Broken Temple finally slew her.
+    ]=],
+    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
+    abilities = {
+        {
+            spellID = 128658,
+            name = "Fel Incinerate",
+            text = [=[Draws fire toward the enemy, inflicting Fire damage.]=],
+        },
+        {
+            spellID = 220627,
+            name = "Fel Nova",
+            text = [=[
+                Causes a burst of Fire damage to all nearby enemies, knocking them back and dealing additional fire damage over time.
+            ]=],
+        },
+        {
+            name = "Gout of Flame",
+            text = [=[Creates several Fel explosions, each dealing fire damage and knocking the target back.]=],
+        },
+    },
+    sections = {
+    },
+})
+-- === END: 104755 ===
+
+-- === ENTRY: 92044 ===
+-- generated: 4204dc98c3ce
+NS.RegisterNamedMob(92044, {
+    name = "Thoraazun",
+    subtitle = "Felstalker · Burning Legion",
+    species = "felstalker",
+    zone = "[[]], Wandering Isle",
+    source = "Thoraazun",
+    facts = {
+        { "Race", "Felstalker" },
+        { "Creature Type", "Demon" },
+        { "Affiliation", "Burning Legion" },
+        { "Location", "[[]], Wandering Isle" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Thoraazun is a felstalker located on the Wandering Isle.]=],
+    sections = {
+        {
+            title = "Objective of",
+            text = [=[- Storm Brew]=],
+        },
+    },
+})
+-- === END: 92044 ===

@@ -1163,3 +1163,43 @@ NS.RegisterSpecies("lashroom", {
     },
 })
 -- === END: lashroom ===
+
+-- === ENTRY: luckydo ===
+-- generated: 556477c2559f
+NS.RegisterSpecies("luckydo", {
+    kind = "species",
+    title = "Luckydo",
+    subtitle = "Species",
+    source = "Luckydo",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "luckydo" },
+    facts = {},
+    summary = [=[
+        A luckydo is "a person, place, or thing of good luck and fortune" highly valued by grummles. Most grummles possess a few luckydos. Because they usually have a scent, grummles can seek out luckydos by sense of smell. Traveling around the hostile mountains made grummles superstitious, and they had a habit of carrying charms, like coins or rabbit feet. They also take on the names of their favorite luckydo.
+
+        It is unknown if luckydos actually possess magical (or other) powers, or are simply superstition.
+
+        Chordy, a grummle soul in Maldraxxus, refers to valuable salvage around the Shadowlands as luckydos.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Known luckydos",
+            text = [=[
+                - Luckydo (Kun-Lai Summit)
+                - Luckydo (Brawler's Guild)
+                - Luckydon't
+                - Bad Luckydo
+                - Great Luckydo
+                - Smelly's Luckydo
+                  - Part of Smelly's Luckydo
+                - Ratwhisker Luckydo
+                - Rabbitsfoot's Luckydo
+                - Luckydo Ring
+                - Luckydo Coin
+                - Stolen Luckydos
+            ]=],
+        },
+    },
+})
+-- === END: luckydo ===

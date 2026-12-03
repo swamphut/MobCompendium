@@ -1856,3 +1856,28 @@ NS.RegisterSpecies("potatoad", {
     },
 })
 -- === END: potatoad ===
+
+-- === ENTRY: panda ===
+-- generated: b403287430cd
+NS.RegisterSpecies("panda", {
+    kind = "species",
+    title = "Panda",
+    subtitle = "Species",
+    source = "Panda",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "panda" },
+    facts = {},
+    summary = [=[
+        Pandas are rare animals. There are two types: the black-and-white, bear-like giant pandas and the raccoon-like red pandas.
+
+        Giant panda cubs are highly sought after by adventurers around Azeroth, despite their narcoleptic nature.
+
+        Red pandas come in various types, like the sunfur pandas who enjoy basking in the sun, the snowy pandas who use their white fur to hide in snowbanks high in Kun-Lai Summit, and their cousins the mountain pandas, who reside in the summit's lower regions.
+
+        Pandaren and meeksi are panda-like races. Pandaren resemble humanoid giant pandas (though some individuals have red fur and/or long tails like red pandas), while meeksi resemble red pandas.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: panda ===

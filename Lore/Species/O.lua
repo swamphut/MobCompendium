@@ -1885,3 +1885,47 @@ NS.RegisterSpecies("octopus", {
     },
 })
 -- === END: octopus ===
+
+-- === ENTRY: object ===
+-- generated: c641f11e2404
+NS.RegisterSpecies("object", {
+    kind = "species",
+    title = "Object",
+    subtitle = "Species",
+    source = "Object",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "object" },
+    facts = {},
+    summary = [=[
+        Objects are parts of the in-game world, represented by graphic models.
+
+        Objects are either permanently fixed in place, permanent spawns (such as specific quest objects) or random spawns (such as chests). Spawning objects may disappear after use or death, although they may respawn in the same place later.
+
+        Types of objects:
+        - Landscape objects - large objects like towers, buildings, or city walls that provide environment, essentially becoming part of the terrain
+        - Fixed device, or fixed object - neither mobile nor spawned. A device can generally be used.
+        - Spawned object - not mobile
+        - Location objects - landscape, fixed, or spawned object (possibly mobile as well) that delineate a location of an effect.
+        - Lootable object - an object that can be looted and spawns an inventory item
+        - Displayable gear - items that appear on the player character graphic model, essentially a modification of the PC object
+        - Active Spells and Enchantments
+
+        Terrain is a feature of vast scope, not generally classed as an object.
+
+        Many objects can be used, selected, or targeted.
+
+        Some objects can be picked up and carried by player characters, becoming inventory items.
+
+        Objects can be more than one type. The types are property descriptors.
+
+        Pointers for using objects:
+        in range to use out of range
+
+        See also:
+        - Objects category
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: object ===

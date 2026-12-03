@@ -2151,3 +2151,35 @@ NS.RegisterSpecies("wax_golem", {
     },
 })
 -- === END: wax_golem ===
+
+-- === ENTRY: wolpertinger ===
+-- generated: 1674c0551784
+NS.RegisterSpecies("wolpertinger", {
+    kind = "species",
+    title = "Wolpertinger",
+    subtitle = "Species",
+    source = "Wolpertinger",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wolpertinger" },
+    creatureTypes = { "Critter" },
+    facts = {},
+    summary = [=[
+        Wolpertingers are small hare-like critters who have the head, body, feet, and tail of a hare with bird wings, antlers, and fangs. They only appear during Brewfest, as they are attracted to the scents of the festival, and can only be seen by drunk characters. Many a drunken Brewfest goer has told the tale of this mysterious creature, but few remember that tale in the morning.
+
+        A drunk hunter can track them using beast tracking.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Wild Wolpertinger",
+        },
+        {
+            name = "Stormy Wolpertinger",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: wolpertinger ===

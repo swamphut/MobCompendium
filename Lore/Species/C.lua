@@ -3089,3 +3089,57 @@ NS.RegisterSpecies("cave_giant", {
     },
 })
 -- === END: cave_giant ===
+
+-- === ENTRY: corgi ===
+-- generated: 6024627bb933
+NS.RegisterSpecies("corgi", {
+    kind = "species",
+    title = "Corgi",
+    subtitle = "Species",
+    source = "Corgi",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "corgi" },
+    facts = {},
+    summary = [=[A corgi is a type of small, fluffy dog with stubby legs and large ears.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: corgi ===
+
+-- === ENTRY: category_trees ===
+-- generated: 83d18ee59a3f
+NS.RegisterSpecies("category_trees", {
+    kind = "species",
+    title = "Category:Trees",
+    subtitle = "Species",
+    source = "Category:Trees",
+    aliases = { "tree" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "category:trees" },
+    facts = {},
+    summary = [=[This is a collection of various significant trees in the history of Azeroth. See also: lumber.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: category_trees ===
+
+-- === ENTRY: civet ===
+-- generated: 030d05315d34
+NS.RegisterSpecies("civet", {
+    kind = "species",
+    title = "Civet",
+    subtitle = "Species",
+    source = "Civet",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "civet" },
+    facts = {},
+    summary = [=[
+        Civets are landbound cousins of the otter and are prized for their heady musk. The civets are known to guard their young ferociously.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: civet ===

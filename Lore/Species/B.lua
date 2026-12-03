@@ -3274,3 +3274,126 @@ NS.RegisterSpecies("beast", {
     },
 })
 -- === END: beast ===
+
+-- === ENTRY: bird ===
+-- generated: aaac446b3698
+NS.RegisterSpecies("bird", {
+    kind = "species",
+    title = "Bird",
+    subtitle = "Species",
+    source = "Bird",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bird" },
+    facts = {},
+    summary = [=[
+        Many species of birds can be found on the worlds of Azeroth, Outland and alternate Draenor. They mostly fall under the categories of carrion birds and birds of prey. Many other kinds of birds exist as pets and critters like turkeys and parrots.
+
+        Among the Explorers' League, there are those who believe that birds are descended from dinosaurs such as an extinct type of raptor that had feathered arms. The feathers suggest some kind of missing link between the two different kinds of animals.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Species",
+            text = [=[
+                - Albatross
+                - Axebeak
+                - Bush chicken
+                - Buzzard
+                - Chicken
+                  - Bush chicken
+                - Condor
+                - Crane
+                - Crow
+                - Dread raven
+                - Duck
+                - Eagle
+                  - Ohuna
+                - Falcon
+                - Firehawk
+                - Hawk
+                - Hawkstrider
+                - Kaliri
+                - Owl
+                  - Lunarwing owl
+                  - Pepe
+                - Pandaren phoenix
+                - Parrot
+                  - Kakapo
+                - Peacock
+                - Penguin
+                - Raven
+                - Roc
+                - Sandpiper
+                - Seagull
+                - Skytalon
+                - Swoop
+                - Tallstrider
+                  - Hornstrider
+                - Teroclaw
+                  - Cloudfeather
+                - Tickbird
+                - Turkey
+                - Vulture
+                - Windroc
+                - Woodpecker
+
+                The following birds have been shown only as collectable mounts or pets:
+
+                - Magic Rooster
+                - Sapphire Skyblazer
+                - Stormwing
+                - Solar Spirehawk/Firewing
+                - Violet Spellwing
+                - Voidstrider
+                - Voidtalon
+
+                The following species have been only mentioned in Warcraft games or novels:
+
+                - Black bird
+                - Bloodhawk
+                - Emu
+                - Flamingo
+                - Quail
+                - Songbird
+            ]=],
+        },
+    },
+})
+-- === END: bird ===
+
+-- === ENTRY: bread ===
+-- generated: b22611d1ffb1
+NS.RegisterSpecies("bread", {
+    kind = "species",
+    title = "Bread",
+    subtitle = "Species",
+    source = "Bread",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bread" },
+    facts = {},
+    summary = [=[Bread is made from baked dough and is one of the six main types of food in WoW.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Uses",
+            text = [=[
+                - Player Characters can eat bread to recover health. At least one bread item, Gingerbread Cookies, provides a Well Fed buff as well.
+                - Hunters can feed bread to some pets.
+                (These are the same uses as other types of food.)
+            ]=],
+        },
+        {
+            title = "Sources",
+            text = [=[
+                - Players can loot bread from dead humanoids and from chests.
+                - Bread can be obtained as quest rewards.
+                - Players can purchase bread from bread vendors.
+                - Bread is unique among foods in that it can be conjured by mages. During play, conjured bread has the same restorative benefits as other food of equal level, but it cannot be sold on the auction house nor to vendors and disappears when you log out for more than fifteen consecutive minutes.
+                - Some bread type foods can be created by cooks.
+                  - Spice Bread is the lowest level recipe that you can buy from your cooking trainer. The ingredients are inexpensive, and many folks use this recipe to initially level up their cooking skill.
+                  - Another example is the Feast of Winter Veil seasonal event recipe for Gingerbread Cookies.
+            ]=],
+        },
+    },
+})
+-- === END: bread ===

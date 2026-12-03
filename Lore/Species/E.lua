@@ -2259,3 +2259,30 @@ NS.RegisterSpecies("eternal_ones", {
     },
 })
 -- === END: eternal_ones ===
+
+-- === ENTRY: elfhound ===
+-- generated: f6f9985ae430
+NS.RegisterSpecies("elfhound", {
+    kind = "species",
+    title = "Elfhound",
+    subtitle = "Species",
+    source = "Elfhound",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "elfhound" },
+    facts = {},
+    summary = [=[
+        Elfhounds are a breed of dogs found in Quel'Thalas. They appear to be common pets and companions of the blood elves and high elves.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Luma is a quest reward from Thief at Bark.
+                - Sunny (companion) was available for purchase from the limited-time Pet Pack for Ukraine bundle.
+                - Willie is looted from Half-Digested Viscera in the Bladeburrows in the Voidstorm.
+            ]=],
+        },
+    },
+})
+-- === END: elfhound ===

@@ -352,6 +352,8 @@
     <Script file="Pandaria\ThroneOfThunder.lua"/>
     <Script file="Pandaria\TimelessIsle.lua"/>
     <Script file="Pandaria\TownlongSteppes.lua"/>
+    <Script file="Pandaria\ValeOfEternalBlossoms.lua"/>
+    <Script file="Pandaria\ValeOfEternalTwilight.lua"/>
     <Script file="Pandaria\ValleyOfTheFourWinds.lua"/>
     <Script file="Pandaria\VeiledStair.lua"/>
     <Script file="Pandaria\WanderingIsle.lua"/>
@@ -401,6 +403,7 @@
     <Script file="Shadowlands\TheaterOfPain.lua"/>
     <Script file="Shadowlands\TorghastTowerOfTheDamned.lua"/>
     <Script file="Shadowlands\ZerethMortis.lua"/>
+    <Script file="WorldEvents.lua"/>
     <Script file="Zandalar\AtalDazar.lua"/>
     <Script file="Zandalar\BattleOfDazaralor.lua"/>
     <Script file="Zandalar\Dazaralor.lua"/>
