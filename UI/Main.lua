@@ -548,8 +548,9 @@ function NS.ToggleUI()
 end
 
 -- Opens the compendium (if closed), selects the requested creature, and optionally focuses
--- a specific third-column tab ("lore" or "lootspells"). Used by clickable discovery toasts.
-function NS.OpenToMob(npcID, rightTabKey)
+-- a specific third-column tab ("lore" or "lootspells") and preferred zone location.
+-- Used by clickable discovery toasts and the targeted-mob shortcut/keybind.
+function NS.OpenToMob(npcID, rightTabKey, preferredLocation)
     if not mainFrame then
         NS.CreateUI()
     elseif not mainFrame:IsShown() then
@@ -565,7 +566,7 @@ function NS.OpenToMob(npcID, rightTabKey)
     end
 
     if npcID and NS.UI.List and NS.UI.List.SelectMob then
-        NS.UI.List.SelectMob(npcID)
+        NS.UI.List.SelectMob(npcID, preferredLocation)
     else
         NS.UpdateUI(true)
     end

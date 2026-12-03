@@ -1,0 +1,8 @@
+<Bindings>
+    <Binding name="MOBCOMPENDIUM_OPEN_TARGET" header="MOBCOMPENDIUM" category="ADDONS">
+        MobCompendium_OpenTarget()
+    </Binding>
+    <Binding name="MOBCOMPENDIUM_TOGGLE" category="ADDONS">
+        MobCompendium_ToggleUI()
+    </Binding>
+</Bindings>

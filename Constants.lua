@@ -3,6 +3,12 @@ local _, NS = ...
 -- Incrementing this triggers migration logic in Core.lua when the SavedVariables schema changes.
 NS.DB_VERSION = 2
 
+-- Localized labels for Bindings.xml (Options -> Keybindings -> AddOns -> Mob Compendium).
+-- Both bindings intentionally ship unbound by default.
+BINDING_HEADER_MOBCOMPENDIUM = "Mob Compendium"
+BINDING_NAME_MOBCOMPENDIUM_OPEN_TARGET = "Open Targeted Mob"
+BINDING_NAME_MOBCOMPENDIUM_TOGGLE = "Toggle Mob Compendium"
+
 -- Central registry for addon slash commands so every module's commands stay
 -- self-documenting in /mobchelp regardless of load order.
 NS.SLASH_COMMANDS = {}

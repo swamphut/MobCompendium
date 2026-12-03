@@ -2,7 +2,8 @@ local _, NS = ...
 NS.UI = NS.UI or {}
 NS.UI.List = {}
 
-local scrollChild, searchBox, emptyStateText
+local scrollFrame, scrollChild, searchBox, emptyStateText
+local pendingScrollToSelected = false
 -- Pooled row buttons are reused across list rebuilds because WoW frames cannot be garbage-collected.
 local buttons = {}
 
@@ -320,7 +321,7 @@ function NS.UI.List.Init(mainFrame)
         end
     end)
 
-    local scrollFrame = CreateFrame("ScrollFrame", nil, listBgFrame, "UIPanelScrollFrameTemplate")
+    scrollFrame = CreateFrame("ScrollFrame", nil, listBgFrame, "UIPanelScrollFrameTemplate")
     scrollFrame:SetPoint("TOPLEFT", listBgFrame, "TOPLEFT", 10, -50)
     scrollFrame:SetPoint("BOTTOMRIGHT", listBgFrame, "BOTTOMRIGHT", -30, 10)
     NS.ConfigureScrollStep(scrollFrame, 40)
@@ -424,9 +425,33 @@ function NS.UI.List.Reset()
     NS.UI.List.Update()
 end
 
--- Expands the matching region/zone branch and selects a specific creature by npcID
--- (used when clicking a discovery toast to jump straight to that entry).
-function NS.UI.List.SelectMob(npcID)
+local function ScoreEncounterForSelection(encKey, enc, wantInstances, preferredLocation)
+    local encIsInstance = NS.IsInstanceType(enc.instType)
+    if preferredLocation then
+        local prefIsInstance = preferredLocation.isInInstance == true
+        local sameParent = (enc.parentMap or "") == (preferredLocation.parentMapName or "")
+        local sameZone = (enc.zoneName or "") == (preferredLocation.zoneName or "")
+        local sameInstType = (enc.instType or "none") == (preferredLocation.instType or "none")
+        local sameDiff = (enc.diffName or "") == (preferredLocation.shortDiff or "")
+
+        if (preferredLocation.encounterKey ~= nil and encKey == preferredLocation.encounterKey)
+            or (sameParent and sameZone and sameInstType and sameDiff) then
+            return 4
+        elseif sameParent and sameZone and encIsInstance == prefIsInstance then
+            return 3
+        elseif sameParent and encIsInstance == prefIsInstance then
+            return 2
+        elseif encIsInstance == prefIsInstance then
+            return 1
+        end
+        return 0
+    end
+    return (encIsInstance == wantInstances) and 1 or 0
+end
+
+-- Expands the matching region/zone branch, scrolls the list into view, and selects a specific
+-- creature by npcID (used by clickable discovery toasts and the targeted-mob shortcut/keybind).
+function NS.UI.List.SelectMob(npcID, preferredLocation)
     npcID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
     if not npcID or not MobCompendiumDB or not MobCompendiumDB[npcID] then
         return false
@@ -441,14 +466,14 @@ function NS.UI.List.SelectMob(npcID)
     local wantInstances = (activeTab == NS.TAB_INSTANCES)
 
     local bestEnc = nil
-    for _, enc in pairs(mobData.encounters) do
-        local encIsInstance = NS.IsInstanceType(enc.instType)
-        if not bestEnc then
+    local bestScore = -1
+    for encKey, enc in pairs(mobData.encounters) do
+        local score = ScoreEncounterForSelection(encKey, enc, wantInstances, preferredLocation)
+        if not bestEnc
+            or score > bestScore
+            or (score == bestScore and (enc.kills or 0) > (bestEnc.kills or 0)) then
             bestEnc = enc
-        elseif encIsInstance == wantInstances and NS.IsInstanceType(bestEnc.instType) ~= wantInstances then
-            bestEnc = enc
-        elseif encIsInstance == NS.IsInstanceType(bestEnc.instType) and (enc.kills or 0) > (bestEnc.kills or 0) then
-            bestEnc = enc
+            bestScore = score
         end
     end
 
@@ -467,6 +492,12 @@ function NS.UI.List.SelectMob(npcID)
     expandedParents[pKey] = true
     expandedSubZones[GetSubZoneKey(pKey, zKey)] = true
 
+    local isSameSelection = (selectedNpcID == npcID)
+        and selectedContext ~= nil
+        and selectedContext.groupParent == pKey
+        and selectedContext.groupZone == zKey
+        and selectedContext.isInstance == targetIsInstance
+
     selectedNpcID = npcID
     selectedContext = {
         groupParent = pKey,
@@ -482,12 +513,13 @@ function NS.UI.List.SelectMob(npcID)
         NS.ClearUnreadDiscovery(selectedNpcID)
     end
 
+    pendingScrollToSelected = true
     NS.UI.List.Update()
     if NS.UI.Details and NS.UI.Details.ShowMob then
         NS.UI.Details.ShowMob(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance)
     end
     if NS.UI.RightColumn and NS.UI.RightColumn.Update then
-        NS.UI.RightColumn.Update(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance)
+        NS.UI.RightColumn.Update(selectedNpcID, selectedContext.groupParent, selectedContext.groupZone, selectedContext.isInstance, isSameSelection)
     end
     return true
 end
@@ -721,6 +753,8 @@ function NS.UI.List.Update()
 
     local heightAccumulator = 0
     local itemSpacing = 1
+    local selectedRowTop = nil
+    local selectedRowBottom = nil
 
     for i, item in ipairs(displayList) do
         local btn = buttons[i]
@@ -1049,6 +1083,8 @@ function NS.UI.List.Update()
                     and item.isInstance == selectedContext.isInstance
 
                 if isSelected then
+                    selectedRowTop = heightAccumulator
+                    selectedRowBottom = heightAccumulator + rowHeight
                     btn.text:SetTextColor(0.2, 1, 1, 1)
                     btn.highlight:SetColorTexture(0.2, 1, 1, 0.1)
                 elseif hasUnread then
@@ -1096,4 +1132,29 @@ function NS.UI.List.Update()
     end
 
     scrollChild:SetHeight(heightAccumulator)
+
+    if pendingScrollToSelected then
+        pendingScrollToSelected = false
+        if scrollFrame and selectedRowTop ~= nil then
+            if scrollFrame.UpdateScrollChildRect then
+                scrollFrame:UpdateScrollChildRect()
+            end
+            local viewHeight = scrollFrame:GetHeight() or 0
+            if viewHeight <= 0 then
+                viewHeight = 520
+            end
+            local maxScroll = math.max(0, heightAccumulator - viewHeight)
+            local currentScroll = scrollFrame:GetVerticalScroll() or 0
+            if selectedRowTop < currentScroll or selectedRowBottom > (currentScroll + viewHeight) then
+                local rowMid = (selectedRowTop + selectedRowBottom) * 0.5
+                local targetScroll = rowMid - (viewHeight * 0.5)
+                if targetScroll < 0 then
+                    targetScroll = 0
+                elseif targetScroll > maxScroll then
+                    targetScroll = maxScroll
+                end
+                scrollFrame:SetVerticalScroll(targetScroll)
+            end
+        end
+    end
 end

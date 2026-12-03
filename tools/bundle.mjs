@@ -34,7 +34,7 @@ const TOC_FILE = `${ADDON_NAME}.toc`;
 const DEFAULT_ADDONS_DIR =
     "D:\\Games\\BattleNet\\Games\\World of Warcraft\\_retail_\\Interface\\AddOns";
 const DEFAULT_DIST_DIR = path.join(ROOT_DIR, "dist");
-const EXTRA_INCLUDE_FILES = ["LICENSE"];
+const EXTRA_INCLUDE_FILES = ["LICENSE", "Bindings.xml"];
 
 // ---------------------------------------------------------------------------
 // CLI Parsing

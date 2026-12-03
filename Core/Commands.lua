@@ -67,11 +67,67 @@ function NS.PrintCommandHelp(filter)
     end
 end
 
+-- Opens the compendium directly to the currently targeted creature's Field Lore tab if it
+-- has already been archived (preferring the player's current zone). Silent no-op otherwise.
+function NS.OpenTargetedMob()
+    if not MobCompendiumDB or not Core.SafeUnitGUID or not Core.SafeParseCreatureGUID then
+        return false
+    end
+
+    local guid = Core.SafeUnitGUID("target")
+    local npcID = Core.SafeParseCreatureGUID(guid)
+    if not npcID then
+        return false
+    end
+
+    if Core.SafeVal(UnitIsPlayer("target")) == true
+        or Core.SafeVal(UnitPlayerControlled("target")) == true
+        or (UnitIsBattlePetCompanion and Core.SafeVal(UnitIsBattlePetCompanion("target")) == true) then
+        return false
+    end
+
+    local location = Core.GetLocationData and Core.GetLocationData() or nil
+    local unitName = Core.SafeUnitName("target")
+    local rank = Core.ResolveRank and Core.ResolveRank("target") or "unknown"
+    local creatureType = Core.SafeVal(UnitCreatureType("target"))
+    local dbNpcID = Core.FindExistingDBEntryForUnit
+        and Core.FindExistingDBEntryForUnit(npcID, unitName, rank, creatureType, location)
+        or nil
+
+    if not dbNpcID then
+        return false
+    end
+
+    local entry = MobCompendiumDB[dbNpcID]
+    if type(entry) ~= "table" or type(entry.encounters) ~= "table" or next(entry.encounters) == nil then
+        return false
+    end
+
+    if NS.OpenToMob then
+        NS.OpenToMob(dbNpcID, "lore", location)
+        return true
+    end
+    return false
+end
+
+-- Global keybinding entry points referenced by Bindings.xml.
+function MobCompendium_OpenTarget()
+    if NS.OpenTargetedMob then
+        NS.OpenTargetedMob()
+    end
+end
+
+function MobCompendium_ToggleUI()
+    if NS.ToggleUI then
+        NS.ToggleUI()
+    end
+end
+
 NS.RegisterSlashCommand({
     id = "MobCompendium",
     command = "/mobc",
-    usage = "/mobc",
-    description = "Toggle the Mob Compendium main window (or use /mobc help to list commands).",
+    usage = "/mobc [target|help]",
+    description = "Toggle the Mob Compendium main window (or use /mobc target to inspect your target, /mobc help to list commands).",
     category = "General",
     order = 10,
     handler = function(msg)
@@ -79,6 +135,10 @@ NS.RegisterSlashCommand({
         local lowerArg = rawArg:lower()
         if lowerArg == "" then
             NS.ToggleUI()
+            return
+        end
+        if lowerArg == "target" then
+            NS.OpenTargetedMob()
             return
         end
         if lowerArg == "help" or lowerArg == "?" or lowerArg == "commands" then
@@ -105,6 +165,18 @@ NS.RegisterSlashCommand({
     order = 11,
     handler = function(msg)
         NS.PrintCommandHelp(msg)
+    end,
+})
+
+NS.RegisterSlashCommand({
+    id = "MobCompendiumTarget",
+    command = "/mobctarget",
+    usage = "/mobctarget",
+    description = "Open the Compendium directly to your currently targeted creature's Field Lore (also /mobc target; bindable in Keybindings -> AddOns).",
+    category = "General",
+    order = 12,
+    handler = function()
+        NS.OpenTargetedMob()
     end,
 })
 
