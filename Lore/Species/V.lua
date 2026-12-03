@@ -2091,3 +2091,22 @@ NS.RegisterSpecies("velocidrake", {
     },
 })
 -- === END: velocidrake ===
+
+-- === ENTRY: voidcrawler ===
+-- generated: e11e3785160e
+NS.RegisterSpecies("voidcrawler", {
+    kind = "species",
+    title = "Voidcrawler",
+    subtitle = "Species",
+    source = "Voidcrawler",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "voidcrawler" },
+    facts = {},
+    summary = [=[
+        Voidcrawlers are void-themed insectoid beasts that have established themselves on K'aresh and in the Voidstorm.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: voidcrawler ===

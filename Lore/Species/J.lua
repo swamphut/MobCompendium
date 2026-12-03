@@ -536,3 +536,34 @@ NS.RegisterSpecies("jiro", {
     },
 })
 -- === END: jiro ===
+
+-- === ENTRY: jawcrawler ===
+-- generated: 796cd857f276
+NS.RegisterSpecies("jawcrawler", {
+    kind = "species",
+    title = "Jawcrawler",
+    subtitle = "Species",
+    source = "Jawcrawler",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "jawcrawler" },
+    facts = {},
+    summary = [=[
+        Jawcrawlers (also known as cave borers, ploughworms, or jawgrubs) are many-legged, burrowing worms native to Khaz Algar. Lacking both sight and scent, they are aware of their surroundings by sensing reverberations in the ground.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Eyeless, noseless, and devoid of sentience, jawcrawlers are born in darkness as creatures of pure hunger with an endless desire to feed, unaware and indifferent as to what they consume. They are aware of their surroundings through reverberations and resonances and hunt by "hearing" the vibrations of footsteps on the ground. In combat, they spit acid or digestive juices at enemies. They are skilled at rooting out rich minerals from the ground. Jawcrawlers are not social creatures as a rule and normally don't gather in large numbers, but groups of them will usually be led by broodmothers. Despite their seeming mindlessness, jawcrawler broodmothers can display strong motherly instincts by giving their lives to protect their eggs from predators.
+
+                It is possible to summon and control jawcrawlers by magically broadcasting certain acoustic resonances through crystals. At large sizes, they are used both in battle and as pack animals. The Kaheti nerubians use them both to transport silk and to excavate veins of Black Blood. Wormcaller Iz'tikrine summoned large numbers of jawcrawlers to Azj-Kahet's Wormlands, where they threatened to consume the great roots in the area until the infestation was stopped by Greenspeaker Na'layro. The kobold grubtenders of the Chittering Den in the Ringing Deeps domesticate jawcrawlers and harvest their eggs, which they consider a delicacy. The den came under attack from undercrawlers, who prey on both jawcrawlers and jawcrawler eggs and lay their own eggs in the bodies of living jawcrawlers. Some fungarians ride jawcrawlers as mounts after infecting them with their spores.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Jawcrawlers are tamable as worms.]=],
+        },
+    },
+})
+-- === END: jawcrawler ===

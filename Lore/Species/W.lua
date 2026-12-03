@@ -626,12 +626,13 @@ NS.RegisterSpecies("wretched", {
 -- === END: wretched ===
 
 -- === ENTRY: wasp ===
--- generated: ec3819706a62
+-- generated: 5b6c7da5cfb3
 NS.RegisterSpecies("wasp", {
     kind = "species",
     title = "Wasp",
     subtitle = "Species",
     source = "Wasp",
+    aliases = { "fire_wasp" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "wasp" },
     facts = {},
@@ -2096,3 +2097,57 @@ NS.RegisterSpecies("wylderdrake", {
     },
 })
 -- === END: wylderdrake ===
+
+-- === ENTRY: wax_golem ===
+-- generated: ca2181e9aa16
+NS.RegisterSpecies("wax_golem", {
+    kind = "species",
+    title = "Wax golem",
+    subtitle = "Species",
+    source = "Wax golem",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wax golem" },
+    facts = {},
+    summary = [=[
+        Wax golems are a type of golem composed of wax. Their abilities revolve around the use of fire and molten wax. Within the Ringing Deeps, some Algari kobolds have become adept at a certain magic that centers around the manipulation of wax. These "waxmancers" throw molten wax at their enemies and manipulate it to create giant animated wax golems.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Clump o' Wax",
+        },
+        {
+            name = "Congealed Wax-Hulks",
+        },
+        {
+            name = "Flickerflame Candlecrushers",
+        },
+        {
+            name = "Wandering Candles",
+        },
+        {
+            name = "Waxen Bones",
+        },
+        {
+            name = "Waxy Blobs",
+        },
+        {
+            name = "Waxy Globules",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Blazikon
+                - Take
+                - Waximus
+                - Waxx
+                - Wayne
+            ]=],
+        },
+    },
+})
+-- === END: wax_golem ===

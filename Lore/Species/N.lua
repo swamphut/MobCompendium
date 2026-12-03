@@ -2882,3 +2882,78 @@ NS.RegisterSpecies("niffen", {
     },
 })
 -- === END: niffen ===
+
+-- === ENTRY: nerubian_hulk ===
+-- generated: e3321a223125
+NS.RegisterSpecies("nerubian_hulk", {
+    kind = "species",
+    title = "Nerubian hulk",
+    subtitle = "Species",
+    source = "Nerubian hulk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nerubian hulk" },
+    facts = {},
+    summary = [=[
+        Hulks are a monstrously huge bipedal form of nerubian, built like a C'Thrax. They were created during the refining of the ascension process, with many of these monstrous creatures being used as guardians and watchdogs by the Sureki forces within Nerub-ar Palace. Created by Ansurek's evolutionary experimentation, they are guardians of her throne. The monstrous Ulgrax the Devourer stands as the first line of defense against would-be invaders of the palace.
+
+        Many of these creations are crazed and those that fail to ascend properly are turned into them. They are kept deep under the City of Threads within a hidden delve known as The Underkeep. Despite this, they are capable of vast intelligence, as Zekvir, the hand of the Harbinger, attempts to stop the efforts of Brann Bronzebeard and the adventurer throughout their pursuits in the delves.
+
+        The First Ascended is one of these monstrous hulks; a mocking epitaph bequeathed unto them.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: nerubian_hulk ===
+
+-- === ENTRY: nerubian_queen ===
+-- generated: 9ae142bca596
+NS.RegisterSpecies("nerubian_queen", {
+    kind = "species",
+    title = "Nerubian queen",
+    subtitle = "Species",
+    source = "Nerubian queen",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "nerubian queen" },
+    facts = {},
+    summary = [=[
+        Nerubian queens are a nerubian form who serve as both leaders and mothers to their subjects. They are able to pass down their memories from mother to daughter by weaving them into strands, a process unique to them and sages.
+
+        The first queen was Anub'izek, supposedly a unique creature crafted by the Old Gods to be a military commander of the Black Empire, but who defied her creators to found Azjol-Nerub. It's unclear what societal role the queens had in Azjol-Nerub, which was ruled by spiderlord kings. Azj-Kahet is solely ruled by queens, with spiderlords being reduced to a purely military role. Traditionally, each Kaheti queen only takes the throne after her mother has died. There have been instances of kinslaying and usurping throughout history, as with Queen Yz and the current queen, Ansurek, who took the throne from her mother Neferess, though this comes with the risk of losing the knowledge contained in said queen's body.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Known queens",
+            text = [=[3]=],
+        },
+        {
+            title = "Azjol-Nerub",
+            text = [=[
+                - Queen Anub'izek, the First Queen of True Nerub
+                - Queen Nezar'Azret
+                - Nerubian Queens
+                - Azhuul'Mehab, queen of the Sundered Monolith
+                3
+            ]=],
+        },
+        {
+            title = "Azj-Kahet",
+            text = [=[
+                - The Deathbringer
+                - Queen Xekatha of the Reign of Blue
+                - Queen Xy'lasa, the Queen of Rivers
+                - Queen Yz, Queenslayer and Usurper
+                - Queen Zaltra, the Queen of Cobwebs
+                - Queen Neferess
+                - Queen Ansurek
+                3
+            ]=],
+        },
+        {
+            title = "Unknown",
+            text = [=[- Moaj'arak]=],
+        },
+    },
+})
+-- === END: nerubian_queen ===

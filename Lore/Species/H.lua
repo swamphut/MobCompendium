@@ -2242,3 +2242,22 @@ NS.RegisterSpecies("hornswog", {
     },
 })
 -- === END: hornswog ===
+
+-- === ENTRY: haulbot ===
+-- generated: 336d6accd4e4
+NS.RegisterSpecies("haulbot", {
+    kind = "species",
+    title = "Haulbot",
+    subtitle = "Species",
+    source = "Haulbot",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "haulbot" },
+    facts = {},
+    summary = [=[
+        Haulbots are robots built by the Machine Speakers. They are used to haul and load cargo, for repairs, as training dummies, and as guards. In combat, they fight by winding up and letting out mighty punches, spinning up their servos and pursuing their target and by leaping at their enemy. They can also overclock themselves, increasing their attack and movement speed.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: haulbot ===

@@ -2765,8 +2765,155 @@
       "mobsAdded": 82,
       "mobsExisting": 5,
       "speciesAdded": 0
+    },
+    "Azj-Kahet mobs": {
+      "completedAt": "2026-12-03T11:31:21.747Z",
+      "targetFile": "AzjKahet.lua",
+      "mobsAdded": 142,
+      "mobsExisting": 0,
+      "speciesAdded": 11
+    },
+    "City of Threads mobs": {
+      "completedAt": "2026-12-03T11:31:24.916Z",
+      "targetFile": "CityOfThreads.lua",
+      "mobsAdded": 66,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Dornogal mobs": {
+      "completedAt": "2026-12-03T11:31:26.180Z",
+      "targetFile": "Dornogal.lua",
+      "mobsAdded": 16,
+      "mobsExisting": 3,
+      "speciesAdded": 1
+    },
+    "Hallowfall mobs": {
+      "completedAt": "2026-12-03T11:31:33.251Z",
+      "targetFile": "Hallowfall.lua",
+      "mobsAdded": 163,
+      "mobsExisting": 14,
+      "speciesAdded": 2
+    },
+    "Isle of Dorn mobs": {
+      "completedAt": "2026-12-03T11:31:45.637Z",
+      "targetFile": "IsleOfDorn.lua",
+      "mobsAdded": 281,
+      "mobsExisting": 23,
+      "speciesAdded": 5
+    },
+    "K'aresh mobs": {
+      "completedAt": "2026-12-03T11:31:51.297Z",
+      "targetFile": "Karesh.lua",
+      "mobsAdded": 123,
+      "mobsExisting": 2,
+      "speciesAdded": 6
+    },
+    "Ringing Deeps mobs": {
+      "completedAt": "2026-12-03T11:31:57.507Z",
+      "targetFile": "RingingDeeps.lua",
+      "mobsAdded": 140,
+      "mobsExisting": 17,
+      "speciesAdded": 4
+    },
+    "Siren Isle mobs": {
+      "completedAt": "2026-12-03T11:32:01.502Z",
+      "targetFile": "SirenIsle.lua",
+      "mobsAdded": 87,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Undermine mobs": {
+      "completedAt": "2026-12-03T11:32:07.807Z",
+      "targetFile": "Undermine.lua",
+      "mobsAdded": 157,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Ara-Kara, City of Echoes mobs": {
+      "completedAt": "2026-12-03T11:32:09.361Z",
+      "targetFile": "AraKaraCityOfEchoes.lua",
+      "mobsAdded": 22,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Cinderbrew Meadery mobs": {
+      "completedAt": "2026-12-03T11:32:11.025Z",
+      "targetFile": "CinderbrewMeadery.lua",
+      "mobsAdded": 22,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Darkflame Cleft mobs": {
+      "completedAt": "2026-12-03T11:32:12.279Z",
+      "targetFile": "DarkflameCleft.lua",
+      "mobsAdded": 19,
+      "mobsExisting": 1,
+      "speciesAdded": 1
+    },
+    "Dawnbreaker mobs": {
+      "completedAt": "2026-12-03T11:32:13.289Z",
+      "targetFile": "Dawnbreaker.lua",
+      "mobsAdded": 19,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Eco-Dome Al'dani mobs": {
+      "completedAt": "2026-12-03T11:32:14.504Z",
+      "targetFile": "EcoDomeAldani.lua",
+      "mobsAdded": 17,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Liberation of Undermine mobs": {
+      "completedAt": "2026-12-03T11:32:18.708Z",
+      "targetFile": "LiberationOfUndermine.lua",
+      "mobsAdded": 95,
+      "mobsExisting": 5,
+      "speciesAdded": 2
+    },
+    "Manaforge Omega mobs": {
+      "completedAt": "2026-12-03T11:32:21.376Z",
+      "targetFile": "ManaforgeOmega.lua",
+      "mobsAdded": 49,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Nerub-ar Palace mobs": {
+      "completedAt": "2026-12-03T11:32:24.646Z",
+      "targetFile": "NerubArPalace.lua",
+      "mobsAdded": 64,
+      "mobsExisting": 3,
+      "speciesAdded": 0
+    },
+    "Operation: Floodgate mobs": {
+      "completedAt": "2026-12-03T11:32:25.849Z",
+      "targetFile": "OperationFloodgate.lua",
+      "mobsAdded": 19,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Priory of the Sacred Flame mobs": {
+      "completedAt": "2026-12-03T11:32:27.494Z",
+      "targetFile": "PrioryOfTheSacredFlame.lua",
+      "mobsAdded": 23,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Rookery mobs": {
+      "completedAt": "2026-12-03T11:32:28.761Z",
+      "targetFile": "Rookery.lua",
+      "mobsAdded": 18,
+      "mobsExisting": 0,
+      "speciesAdded": 1
+    },
+    "Stonevault mobs": {
+      "completedAt": "2026-12-03T11:32:30.408Z",
+      "targetFile": "Stonevault.lua",
+      "mobsAdded": 23,
+      "mobsExisting": 1,
+      "speciesAdded": 0
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-03T11:28:39.963Z"
+  "updatedAt": "2026-12-03T11:32:30.408Z"
 }

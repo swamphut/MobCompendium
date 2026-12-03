@@ -3253,3 +3253,34 @@ NS.RegisterSpecies("galeorn", {
     },
 })
 -- === END: galeorn ===
+
+-- === ENTRY: glowmite ===
+-- generated: 1b44506f0fcc
+NS.RegisterSpecies("glowmite", {
+    kind = "species",
+    title = "Glowmite",
+    subtitle = "Species",
+    source = "Glowmite",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "glowmite" },
+    facts = {},
+    summary = [=[
+        Glowmites are a type of firefly found primarily in underground areas such as the Ringing Deeps, Hallowfall, Azj-Kahet, and Harandar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Glowmites slowly grow larger as they age. Glowmites are well-known in the Ringing Deeps for making surprisingly sturdy mounts. Cyan glowmites produce a soft cyan glow that kobolds find especially relaxing.
+
+                The flickering of azure flickerflies is said to bring an unnatural and eerie calm to travelers and predators alike. The green glow of Fallowspark Glowfly|fallowspark glowflies]] is seen as an ill omen for those who travel in darkness. Though their light is sometimes mistaken for the glow of toxic substances or dark magic, nerubians and Arathi alike find vibrant glowflies hauntingly beautiful.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Glowmites are tameable by hunters as part of the Moth pet family.]=],
+        },
+    },
+})
+-- === END: glowmite ===

@@ -3961,3 +3961,302 @@ NS.RegisterNamedMob(186481, {
     },
 })
 -- === END: 186481 ===
+
+-- === ENTRY: 222587 ===
+-- generated: add480275159
+NS.RegisterNamedMob(222587, {
+    name = "Common Ploughworm",
+    subtitle = "Jawcrawler",
+    aliasIDs = { 222584 },
+    species = "jawcrawler",
+    source = "Common Ploughworm",
+    facts = {
+        { "Race", "Jawcrawler" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Common Ploughworms are jawcrawler critters found in Azj-Kahet, the City of Threads, Hallowfall, and the Ringing Deeps.
+    ]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                Used both in battle and as pack animals when they're larger, at this size they're only a danger to your ankles.
+            ]=],
+        },
+    },
+})
+-- === END: 222587 ===
+
+-- === ENTRY: 222751 ===
+-- generated: 02be3b11fef7
+NS.RegisterNamedMob(222751, {
+    name = "Azure Flickerfly",
+    subtitle = "Glowmite",
+    aliasIDs = { 222614 },
+    species = "glowmite",
+    source = "Azure Flickerfly",
+    facts = {
+        { "Race", "Glowmite" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Azure Flickerflies are glowmites found throughout the Ringing Deeps, Hallowfall, and Azj-Kahet.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[
+                The flickering of these lightbugs is said to bring an unnatural and eerie calm to travelers and predators alike.
+            ]=],
+        },
+    },
+})
+-- === END: 222751 ===
+
+-- === ENTRY: 222737 ===
+-- generated: 0e36d816d4b0
+NS.RegisterNamedMob(222737, {
+    name = "Subterranean Dartswog",
+    subtitle = "Frog",
+    aliasIDs = { 222736 },
+    species = "frog",
+    source = "Subterranean Dartswog",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Subterranean Dartswogs are frogs located throughout the areas of Khaz Algar.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Found predominately underground, some of them prefer the surface. But that's none of my business.]=],
+        },
+    },
+})
+-- === END: 222737 ===
+
+-- === ENTRY: 222738 ===
+-- generated: e4ad8d2b1f1b
+NS.RegisterNamedMob(222738, {
+    name = "Troglofrog",
+    subtitle = "Frog",
+    aliasIDs = { 222739 },
+    species = "frog",
+    source = "Troglofrog",
+    facts = {
+        { "Race", "Frog" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Troglofrogs are frogs located throughout the areas of Khaz Algar.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[The sound of the troglofrog echoing throughout deep caverns sounds almost like... ragtime music?]=],
+        },
+    },
+})
+-- === END: 222738 ===
+
+-- === ENTRY: 226697 ===
+-- generated: 3872037fd41f
+NS.RegisterNamedMob(226697, {
+    name = "Spider (The War Within)",
+    subtitle = "Spider",
+    aliasIDs = { 227612 },
+    species = "spider",
+    source = "Spider (The War Within)",
+    facts = {
+        { "Race", "Spider" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Spiders are critter located in Nerub-ar Palace and the City of Threads.]=],
+    sections = {
+    },
+})
+-- === END: 226697 ===
+
+-- === ENTRY: 222781 ===
+-- generated: 01ce845bccad
+NS.RegisterNamedMob(222781, {
+    name = "Sandstone Mosswool",
+    subtitle = "Mosswool",
+    aliasIDs = { 222775 },
+    species = "mosswool",
+    source = "Sandstone Mosswool",
+    facts = {
+        { "Race", "Mosswool" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[Sandstone Mosswools are mosswools located in Dornogal and the Isle of Dorn.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[These lambs savor a journey to the beaches of Khaz Algar to rest in warm sands.]=],
+        },
+    },
+})
+-- === END: 222781 ===
+
+-- === ENTRY: 214947 ===
+-- generated: c428b8871bea
+NS.RegisterNamedMob(214947, {
+    name = "Eye of Topaz",
+    subtitle = "Butterfly",
+    species = "butterfly",
+    source = "Eye of Topaz",
+    facts = {
+        { "Race", "Butterfly" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Eyes of Topaz are butterflies located in Dornogal and the Isle of Dorn. One is sketched in the Reconstructed Ledger.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 214947 ===
+
+-- === ENTRY: 222712 ===
+-- generated: 2b8832bd83d9
+NS.RegisterNamedMob(222712, {
+    name = "Magmashell Crawler",
+    subtitle = "Magma snail",
+    aliasIDs = { 222713 },
+    species = "magma_snail",
+    source = "Magmashell Crawler",
+    facts = {
+        { "Race", "Magma snail" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Magmashell Crawlers are magma snails located in Dornogal and the Ringing Deeps.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Not to be kept indoors if you live in a wooden house.]=],
+        },
+    },
+})
+-- === END: 222712 ===
+
+-- === ENTRY: hermit_crab_khaz_algar ===
+-- generated: 107beab50ce8
+NS.RegisterNamedMob("hermit_crab_khaz_algar", {
+    name = "Hermit Crab (Khaz Algar)",
+    subtitle = "Hermit crab",
+    species = "hermit_crab",
+    source = "Hermit Crab (Khaz Algar)",
+    facts = {
+        { "Race", "Hermit crab" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Hermit Crabs are hermit crabs located on the Isle of Dorn, Hallowfall, Sinkhole, and Tak-Rethan Abyss. Some in Hallowfall appear as Shadowed Crabs.
+    ]=],
+    sections = {
+    },
+})
+-- === END: hermit_crab_khaz_algar ===
+
+-- === ENTRY: undercrawler_hatchling ===
+-- generated: cd9ffebd7ac1
+NS.RegisterNamedMob("undercrawler_hatchling", {
+    name = "Undercrawler Hatchling",
+    subtitle = "Undercrawler",
+    species = "undercrawler",
+    source = "Undercrawler Hatchling",
+    facts = {
+        { "Race", "Undercrawler" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Undercrawler Hatchlings are undercrawlers located in the Warrens in the Ringing Deeps, near Lothar's Landing, Sina's Yearning, and Cliffside Beacon in Hallowfall, and in several delves.
+    ]=],
+    sections = {
+    },
+})
+-- === END: undercrawler_hatchling ===
+
+-- === ENTRY: 223095 ===
+-- generated: a68447a90923
+NS.RegisterNamedMob(223095, {
+    name = "Bedrock Stonecharger",
+    subtitle = "Ramolith",
+    aliasIDs = { 223090 },
+    species = "ramolith",
+    source = "Bedrock Stonecharger",
+    facts = {
+        { "Race", "Ramolith" },
+        { "Creature Type", "Critter / Battle Pet" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Bedrock Stonechargers are ramoliths located in Dornogal and throughout the Isle of Dorn.]=],
+    sections = {
+        {
+            title = "Pet Journal",
+            text = [=[Young protorams love to play and bluff charge. They also love to actually charge.]=],
+        },
+    },
+})
+-- === END: 223095 ===
+
+-- === ENTRY: 234091 ===
+-- generated: 4a93cbd59318
+NS.RegisterNamedMob(234091, {
+    name = "Sandspinner",
+    subtitle = "Baubleworm",
+    aliasIDs = { 235494 },
+    species = "baubleworm",
+    source = "Sandspinner",
+    facts = {
+        { "Race", "Baubleworm" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Sandspinners are baubleworms located in K'aresh and Tazavesh, the Veiled Market.]=],
+    sections = {
+    },
+})
+-- === END: 234091 ===
+
+-- === ENTRY: 234046 ===
+-- generated: c16b3b6f83f5
+NS.RegisterNamedMob(234046, {
+    name = "Grimy Croach",
+    subtitle = "Roach",
+    aliasIDs = { 240179 },
+    species = "roach",
+    source = "Grimy Croach",
+    facts = {
+        { "Race", "Roach" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Grimy Croaches are roaches located throughout Undermine.]=],
+    sections = {
+    },
+})
+-- === END: 234046 ===
+
+-- === ENTRY: 234044 ===
+-- generated: 34e3b17355a0
+NS.RegisterNamedMob(234044, {
+    name = "Scrungly Rat",
+    subtitle = "Rat",
+    aliasIDs = { 235506 },
+    species = "rat",
+    source = "Scrungly Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Scrungly Rats are rats located throughout Undermine.]=],
+    sections = {
+    },
+})
+-- === END: 234044 ===

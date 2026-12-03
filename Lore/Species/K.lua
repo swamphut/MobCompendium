@@ -124,12 +124,13 @@ NS.RegisterSpecies("kraken", {
 -- === END: kraken ===
 
 -- === ENTRY: kobold ===
--- generated: 1fbaeed2fbfd
+-- generated: 851c5758cc63
 NS.RegisterSpecies("kobold", {
     kind = "species",
     title = "Kobold",
     subtitle = "Species",
     source = "Kobold",
+    aliases = { "swolbold" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "kobold" },
     facts = {
@@ -1253,3 +1254,136 @@ NS.RegisterSpecies("kakapo", {
     },
 })
 -- === END: kakapo ===
+
+-- === ENTRY: kobyss ===
+-- generated: e4f1dcffa6d0
+NS.RegisterSpecies("kobyss", {
+    kind = "species",
+    title = "Kobyss",
+    subtitle = "Species",
+    source = "Kobyss",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "kobyss" },
+    facts = {
+        { "Leader", "Tribal chieftains" },
+        { "Faction", "Independent, Order of Night" },
+    },
+    summary = [=[
+        The kobyss are a vicious amphibious race resembling large humanoid anglerfish that live deep in the Undersea in Khaz Algar. They are descended from ankoan, making them distant relatives to jinyu and murlocs. The kobyss pose a constant threat to the Hallowfall Arathi, emerging from the Undersea to raid settlements in Hallowfall to eat or necromantically reanimate the dead.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Tribes",
+    subgroups = {
+        {
+            name = "Darkwater",
+            leader = "Dreadfang the Merciless",
+            location = "Morgaen's Tears, Hallowfall",
+            zones = { "Morgaen's Tears", "Hallowfall" },
+            requireName = true,
+        },
+        {
+            name = "Fathomless tribe",
+            leader = "Unknown",
+            location = "Fangs, Hallowfall",
+            zones = { "Fangs", "Hallowfall" },
+            requireName = true,
+        },
+        {
+            name = "Gutter tribe",
+            leader = "Grand Gluttony",
+            location = "Salien Gutters, Azj-Kahet",
+            zones = { "Salien Gutters", "Azj-Kahet" },
+        },
+        {
+            name = "Hungering tribe",
+            leader = "Sharpscale the Devourer",
+            location = "Hungering Pool, Hallowfall",
+            zones = { "Hungering Pool", "Hallowfall" },
+            requireName = true,
+        },
+        {
+            name = "Murkfin tribe",
+            leader = "Unknown",
+            location = "Velhan's Claim, Hallowfall",
+            zones = { "Velhan's Claim", "Hallowfall" },
+            requireName = true,
+        },
+        {
+            name = "Ragefin tribe",
+            leader = "Unknown",
+            location = "Veneration Grounds, Hallowfall",
+            zones = { "Veneration Grounds", "Hallowfall" },
+            requireName = true,
+        },
+        {
+            name = "Sunless tribe",
+            leader = "Chieftain Gillcarver",
+            location = "Sunless Strand, Hallowfall",
+            zones = { "Sunless Strand", "Hallowfall" },
+            requireName = true,
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                The kobyss were once an ankoan tribe, the only members of their race who could match the viciousness of their naga nemeses, and the two races fought for generations. It's not known when the kobyss diverged from other ankoan, but they were still actively fighting the Zanj'ir at the time that the naga subjugated the ankoan tribes.
+
+                Kobyss are violent and foul-smelling creatures who normally dwell far offshore in the deepest parts of the Undersea. They live in tribes led by chieftains. They are capable of speech but only use simple phrases like "Animate bones", "Devour", and "Violence". They enjoy eating sentient humanoids. They consider "land meat" to taste the best and eat their prey alive if given the chance. When hunting alone, they lurk in the shallows of murky water and snatch any who come near, faster than a viper. In large numbers, they are a swarm to be reckoned with. Kobyss can use the lures dangling from their heads to make themselves invisible while projecting images of other humanoids in order to lure victims into an ambush. The kobyss wield Void magic and seem to detest the Light. They are implied to worship the Black Blood dripping from the ceiling of Hallowfall into the Undersea, though according to the Peculiar Fish, they have "twisted the bellowing truths that lie below". They also practice some kind of necromancy which they use to raise their victims as zombie thralls and amalgamate flesh and detritus into abominations. They have been seen working with makrura. They keep aquatic creatures like crabs, eels, and salamanthers as pets.
+
+                According to some sources, the kobyss have raided the Hallowfall Arathi's outskirt villages since the day the latter first arrived in Hallowfall. According to other sources, they only first appeared after Beledar began shifting to shadow on the Day of Darkness, years after the Arathi arrived and settled in Hallowfall. Either way, the kobyss emerge every Beledar's Shadow, seemingly drawn toward the crystal by the pull of the Void, to eat or reanimate the Arathi. Faerin Lothar speculates that they choose which option to use by raising the strongest and eating the plumpest. There were initially some Arathi who tried to establish peace with the kobyss, but it quickly became apparent that they only see the Arathi as food. Every scholar sent to study how to communicate with them has ended up dead and eaten. At least some kobyss have joined and worked alongside the Order of Night, such as by aiding Aelric Leid in his attack on the Veneration Grounds. According to Aelric, the Harbinger manipulates the kobyss through their hunger. Other kobyss have been seen fighting both the Void and the Order of Night at the Bleak Sand.
+
+                The nerubian alchemist Al'kubian observed the kobyss tribe that dwelt in the Salien Gutters of the City of Threads for weeks. He determined that the kobyss there were stronger than the rest of their kin and requested an adventurer to retrieve their innards for his 'kobyss-based alchemy'. These kobyss appeared to be getting stronger based on what they were consuming, which included Ascended nerubians, and were hunting the nerubians to grow in strength. Grand Gluttony was noted to also have become much smarter from consuming the amount of nerubians they had eaten.
+
+                Following the war in Khaz Algar, some kobyss found their way to the surface. One, Lightwalker, was present all the way in Zul'Aman and led the Deepfin tribe of deep sea murlocs.
+            ]=],
+        },
+    },
+})
+-- === END: kobyss ===
+
+-- === ENTRY: karroc ===
+-- generated: 895c57a2c98e
+NS.RegisterSpecies("karroc", {
+    kind = "species",
+    title = "K'arroc",
+    subtitle = "Species",
+    source = "K'arroc",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "k'arroc" },
+    facts = {},
+    summary = [=[
+        K'arrocs are a type of bird that can be found on K'aresh. They were originally driven extinct when K'aresh exploded, but Ve'nari was able to revive the species during the process of Project Eco-Dome.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[K'arrocs are tameable by hunters as part of the Bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: karroc ===
+
+-- === ENTRY: karesh_elemental ===
+-- generated: 6754905220bd
+NS.RegisterSpecies("karesh_elemental", {
+    kind = "species",
+    title = "K'aresh elemental",
+    subtitle = "Species",
+    source = "K'aresh elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "k'aresh elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        K'aresh elementals are elementals found across the shattered remnants of K'aresh. They possess earth and sand-based abilities and drops K'aresh Dust upon death.
+
+        The Void Tempests at the Fracture of Laacuna have been corrupted by the Void. Their energy was eventually harnessed to empower the cosmic worm Ramon'ta.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: karesh_elemental ===

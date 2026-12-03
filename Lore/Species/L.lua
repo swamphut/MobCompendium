@@ -1144,3 +1144,22 @@ NS.RegisterSpecies("lupine", {
     },
 })
 -- === END: lupine ===
+
+-- === ENTRY: lashroom ===
+-- generated: c1244fdacbe8
+NS.RegisterSpecies("lashroom", {
+    kind = "species",
+    title = "Lashroom",
+    subtitle = "Species",
+    source = "Lashroom",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lashroom" },
+    facts = {},
+    summary = [=[
+        Lashrooms are a race of mushroom creatures found in Khaz Algar. They are typically violent and carnivorous. They can submerge themselves into the ground and are often located in places that fungarians inhabit as well, infesting those areas together. They use their alluring mushroom cap colors to attract both sentient and bestial victims. Lashrooms choke the life out of crops and farmhands alike, making them quite a problem for the Hallowfall Arathi, who frequently have to deal with these creatures. Their caps make for good sponges for the earthen.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: lashroom ===

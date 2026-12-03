@@ -579,3 +579,36 @@ NS.RegisterSpecies("underlight_moth", {
     },
 })
 -- === END: underlight_moth ===
+
+-- === ENTRY: undercrawler ===
+-- generated: 05ca3969ca35
+NS.RegisterSpecies("undercrawler", {
+    kind = "species",
+    title = "Undercrawler",
+    subtitle = "Species",
+    source = "Undercrawler",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "undercrawler" },
+    facts = {},
+    summary = [=[
+        Undercrawlers (or understriders) are social, parasitic spiders native to Khaz Algar. In addition to having eight legs like other arachnids, they also possess large arm-like mandibles and luminescent elytra on their abdomens.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Undercrawlers prefer to keep their prey alive by biting them with paralytic venom and trapping them in webs. Undercrawlers live in groups ruled by queens. They eat jawcrawlers and jawcrawler eggs, as well as kobolds, and lay their own eggs in the bodies of still-living jawcrawlers. Normally dwelling in darkness, they are afraid of—and can be repelled with—light.
+
+                The Kaheti nerubians domesticate undercrawlers. Patents of lineage are used to demarcate the history and value of thoroughbred individuals, which can sometimes prove difficult since undercrawlers have a tendency to suddenly eat their record-keepers. Undercrawler husbandry is a time-honored tradition among the Heritage Forces, who mostly use them for transport labor or shock troops. The finest examples of their brood are occasionally trained as parade mounts.
+
+                A brood of undercrawlers invaded the Chittering Den in the Ringing Deeps, preying on the area's kobold grubtenders and their tamed jawcrawlers. The Glumtooth Gang captured many undercrawlers, among other bugs, and forced them to serve as companions and mounts. Imperial lynxes enjoy chasing and eating undercrawler hatchlings.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Undercrawlers are tameable by hunters as part of the Spider pet family.]=],
+        },
+    },
+})
+-- === END: undercrawler ===

@@ -511,13 +511,13 @@ NS.RegisterSpecies("ogre_mage", {
 -- === END: ogre_mage ===
 
 -- === ENTRY: ooze ===
--- generated: a255fa4c4d03
+-- generated: 0755f18672d3
 NS.RegisterSpecies("ooze", {
     kind = "species",
     title = "Ooze",
     subtitle = "Species",
     source = "Ooze",
-    aliases = { "oozeling" },
+    aliases = { "oozeling", "slime" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "ooze" },
     facts = {},

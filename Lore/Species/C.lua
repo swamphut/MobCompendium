@@ -492,12 +492,13 @@ NS.RegisterSpecies("cricket", {
 -- === END: cricket ===
 
 -- === ENTRY: crocolisk ===
--- generated: f3a224ba4049
+-- generated: 963bdd9eacb2
 NS.RegisterSpecies("crocolisk", {
     kind = "species",
     title = "Crocolisk",
     subtitle = "Species",
     source = "Crocolisk",
+    aliases = { "crocolisks" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "crocolisk" },
     facts = {},
@@ -2930,3 +2931,161 @@ NS.RegisterSpecies("claws_of_ursoc", {
     },
 })
 -- === END: claws_of_ursoc ===
+
+-- === ENTRY: cloudrook ===
+-- generated: c4bad438ad5f
+NS.RegisterSpecies("cloudrook", {
+    kind = "species",
+    title = "Cloudrook",
+    subtitle = "Species",
+    source = "Cloudrook",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cloudrook" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Cloudrooks are elemental beasts related to gryphons, native to Skywall in the Elemental Plane, who can also be found on Azeroth, specifically on the Isle of Dorn, where they live in flocks.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Like nesting seabirds, cloudrooks appear to favor islands for safety, though they have also been encountered atop mountain peaks. Cloudrooks fashion no nests and lay no eggs, yet they remain vulnerable to predators as they lack the tenacity and fortitude of their stormrook cousins. Cloudrooks follow clear behavioral patterns: every morning at sunrise, and again at dusk, they hunt. During these times, their den (usually a cave) is empty. The presence of cloudrooks can imbue their den with elemental essence.
+
+                Unlike normal birds, cloudrooks do not need to eat or drink. As elementals, they draw their energy from an unknown source, likely spirit. Yet they have still been observed hunting electric eels. The eels carry a small electrical charge, similar to the energized mosswool favored by stormrooks, which, when consumed, has a reinvigorating effect on the stormrooks. Cloudrooks seem to enjoy the eels for similar reasons. Unlike some predatory birds that insist on eating only prey they kill themselves, cloudrooks are equally comfortable as scavengers.
+
+                When a cloudrook is killed, it dissipates into nothingness, returning to Skywall. When this happens, the flock will circle in the sky, calling out to their departed to bring them back from the elemental plane. When the call is eventually answered, a vortex forms, and the lost cloudrook is reborn.
+
+                Cloudrooks, like their cousins, are known to be tamed by the earthen of Khaz Algar. They are slower and more docile than stormrooks, serving as transport mounts for messengers, workers, and dignitaries. For this reason, they are often overlooked by the Stormriders. Cloudrooks demonstrate deference to their earthen riders. Compared to stormrooks, they are far more responsive and receptive to the hand of their trained rider and readily comply with instructions.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Cloudrooks are tameable by hunters as part of the feathermane family.]=],
+        },
+    },
+})
+-- === END: cloudrook ===
+
+-- === ENTRY: cinderbee ===
+-- generated: 6d3a05192a5d
+NS.RegisterSpecies("cinderbee", {
+    kind = "species",
+    title = "Cinderbee",
+    subtitle = "Species",
+    source = "Cinderbee",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cinderbee" },
+    facts = {},
+    summary = [=[
+        Cinderbees (or fire bees) are bee-like elementals that live in the Cinderwold on the Isle of Dorn.
+
+        The earthen on the isle harvest their fire honey (a source of elemental fire, organic and untainted) to make cinderbrew. Stunning yet perilous creatures, their tempers are as hot as their flames. When their numbers surge, honey production halts, triggering extreme aggression instead. It is then necessary to cull their population to calm them down and guide them back to their honey-making duties. Their pollen is highly explosive.
+
+        The Arathi have an Undersea "Cookie" recipe that utilizes cinderbee honey. Cinderbees also produce fire beeswax which Janky asked adventurers to collect to make new candles from.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Cinderbees are tameable by hunters as part of the Wasp family.]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Dornogal, Khaz Algar, earthen, eastern quadrant, Wenbrandt, Kriegval
+            -- zones = { "" },
+            text = [=[
+                Originally discovered in subterranean magma channels beneath the quadrant east of Dornogal, cinderbees are among the most temperamental elementals in Khaz Algar. During the earthen's early survey operations in the eastern quadrant of the Isle of Dorn, their excavators accidentally discovered a connecting passage between an underground magma lake and the cinderbees' tunnel system. The fiery creatures were violent and territorial, resulting in the earthen's immediate departure from the area. It was decided that until the magma chambers in that sector were required for future projects, the eastern quadrant would be off-limits to further construction.
+
+                Due to their enclosed habitat and the proximity the earthen put between their work sites and their territory, cinderbees remained largely unstudied. Although they were rarely seen on the surface, tremorstone surveys indicated that the tunnel systems they inhabited spanned for miles under the surface. Earthen workers excavating belowground were alerted to approach magma lakes with extreme caution. As new flora continued to bloom across the isle, the cinderbees quadrant (which the earthen had started referring to as the Cindercreg) remained far too inhospitable for plant life.
+
+                Eventually, the earthen started a new project to try and make use of the Cindercreg's magma vents. Thermalseer Wenbrandt and Overseer Kriegval had shared their plans for a new thermal-powered refinery terminal, complete with a built-in transit system to deliver materials from dig sites outside Khaz Algar into the city. Their plan was to build overtop the Cindercreg and tap into the magma vents through embedded thermal towers, but the region had to be cooled in order to begin initial operations. Geomender Harmot raised concerns about the suggestions to flood and destroy the cinderbees' subterranean hives, hoping to find a way to coexist with the cinderbees instead. Some of the thermalmancers too had expressed an interest in finding ways to utilize the cinderbees for energy rather than destroy them.
+
+                After much deliberation, Stonebound volunteers and the thermalmancers assigned to the Cindercreg managed to successfully transplant several ironwood trees into the region. Their heat-conductive nature (as discovered by Harmot) and the restructuring of the nearby streams led to a rapid drop in temperature for the surface substrate. Wenbrandt ordered a full project halt on the thermal tower until they could further observe the effects these trees would have on the Cindergreg.
+
+                The experiment proved fruitful; the Cindercreg was transformed into a mighty forest, referred to as the Cinderwold from then on. This allowed the cinderbees to thrive and rise to the surface. Wenbrandt would eventually discover how to make cinderbrew using fire honey harvested by the cinderbees, and the refinery he had planned to build would instead become the Cinderbrew Meadery.
+            ]=],
+        },
+    },
+})
+-- === END: cinderbee ===
+
+-- === ENTRY: cindermite ===
+-- generated: 61694117b20a
+NS.RegisterSpecies("cindermite", {
+    kind = "species",
+    title = "Cindermite",
+    subtitle = "Species",
+    source = "Cindermite",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cindermite" },
+    facts = {},
+    summary = [=[
+        Cindermites are a species of insects that are found on the Isle of Dorn. They are known to infest cinderbee hives, latching onto the cinderbees and eventually killing them. However, blasting the bees with smoke can dislodge the cindermites, allowing them to be exterminated.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Bloated Cindermite",
+        },
+        {
+            name = "Infesting Cindermite",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: cindermite ===
+
+-- === ENTRY: cosmic_worm ===
+-- generated: d0df0f40a4c8
+NS.RegisterSpecies("cosmic_worm", {
+    kind = "species",
+    title = "Cosmic worm",
+    subtitle = "Species",
+    source = "Cosmic worm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cosmic worm" },
+    facts = {},
+    summary = [=[
+        Cosmic worms (also called Inchshifters) are a type of worm that consume Void energy in order to grow. They can be found on K'aresh.
+
+        Odds of their successful integration into the Oasis were projected at less than one percent.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Cosmic worms can be tamed by hunters as part of the worm family.]=],
+        },
+    },
+})
+-- === END: cosmic_worm ===
+
+-- === ENTRY: cave_giant ===
+-- generated: 875b789f377b
+NS.RegisterSpecies("cave_giant", {
+    kind = "species",
+    title = "Cave giant",
+    subtitle = "Species",
+    source = "Cave giant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cave giant" },
+    creatureTypes = { "Giant" },
+    facts = {},
+    summary = [=[
+        Cave giants are a type of earth elemental found in Khaz Algar. In combat, they use elemental earth attacks causing tremors, smashing rocks, and releasing torrents of earth on their foes.
+
+        The cave giant Urthgrafr Riftcaller was the source behind the elemental attack in Nibelgaz Mine, summoning rampaging elementals through elemental rifts. They were angry at the earthen who were mining healing crystals in there.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: cave_giant ===

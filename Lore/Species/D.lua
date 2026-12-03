@@ -4449,3 +4449,22 @@ NS.RegisterSpecies("deepstrider", {
     },
 })
 -- === END: deepstrider ===
+
+-- === ENTRY: deepwalker ===
+-- generated: 51985b2ef353
+NS.RegisterSpecies("deepwalker", {
+    kind = "species",
+    title = "Deepwalker",
+    subtitle = "Species",
+    source = "Deepwalker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "deepwalker" },
+    facts = {},
+    summary = [=[
+        Deepwalkers are an ancient race of giant, tusked, elemental creatures found in Khaz Algar. They are territorial and capable of speaking. Also, they are vulnerable to the Black Blood, which caused a colony of them to be corrupted. In combat, they fight by smashing the ground in front of themselves, inflicting damage and knocking nearby enemies into the air. They are also known to become enraged during combat, making them more durable and agile.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: deepwalker ===

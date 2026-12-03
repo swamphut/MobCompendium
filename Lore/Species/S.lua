@@ -2930,12 +2930,13 @@ NS.RegisterSpecies("saptor", {
 -- === END: saptor ===
 
 -- === ENTRY: sea_slug ===
--- generated: 671b8dcd4424
+-- generated: 9facafea3bf0
 NS.RegisterSpecies("sea_slug", {
     kind = "species",
     title = "Sea slug",
     subtitle = "Small animal (aquatic)",
     source = "Sea slug",
+    aliases = { "water_slug" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "sea slug" },
     facts = {
@@ -6103,3 +6104,185 @@ NS.RegisterSpecies("swallow", {
     },
 })
 -- === END: swallow ===
+
+-- === ENTRY: skyrazor ===
+-- generated: 879efdc133c7
+NS.RegisterSpecies("skyrazor", {
+    kind = "species",
+    title = "Skyrazor",
+    subtitle = "Species",
+    source = "Skyrazor",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skyrazor" },
+    facts = {},
+    summary = [=[
+        Skyrazors are winged nerubian behemoths, created through Queen Ansurek's experiments with Black Blood. According to Shalba, skyrazors have a slew of issues due to having imbalanced genetic materials.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: skyrazor ===
+
+-- === ENTRY: shalehorn ===
+-- generated: 964c718ebf23
+NS.RegisterSpecies("shalehorn", {
+    kind = "species",
+    title = "Shalehorn",
+    subtitle = "Species",
+    source = "Shalehorn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shalehorn" },
+    facts = {},
+    summary = [=[
+        Shalehorns are large unicorn-like ungulates native to the Isle of Dorn and Hallowfall. They are brachycephalic, meaning they have short muzzles, and they also have a twisted horn. Their main predators are bears and imperial lynxes.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Shalehorns are tamable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: shalehorn ===
+
+-- === ENTRY: skipper ===
+-- generated: ec1fdde500b9
+NS.RegisterSpecies("skipper", {
+    kind = "species",
+    title = "Skipper",
+    subtitle = "Species",
+    source = "Skipper",
+    aliases = { "mudskip" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skipper" },
+    facts = {},
+    summary = [=[
+        Skippers are amphibious fish found on the Isle of Dorn and many of the underground realms of Azeroth, primarily in Harandar and the Ringing Deeps. Some have also made their way into the Undermine sewers and were starting to populate, causing all sorts of problems. They were being organized by an especially big one the local goblins took to calling "the Captain." They are generally not hostile but can defend themselves by launching a bubble barrage at their foes, inflicting frost damage.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Skippers are tameable as part of the Hopper family.]=],
+        },
+    },
+})
+-- === END: skipper ===
+
+-- === ENTRY: slateback ===
+-- generated: 193cdaefa6ab
+NS.RegisterSpecies("slateback", {
+    kind = "species",
+    title = "Slateback",
+    subtitle = "Species",
+    source = "Slateback",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "slateback" },
+    facts = {},
+    summary = [=[Slatebacks are large ungulates native to K'aresh.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Slatebacks became extinct after the destruction of K'aresh, but they were restored through the efforts of Project Eco-Dome. They display virility by engaging in races. Slatebacks used to gather bones of dead animals for birthing nests. Slateback fur is coarse and wiry. It springs back into position when you brush your hand across it.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Shalehorns are tameable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: slateback ===
+
+-- === ENTRY: skardyn ===
+-- generated: 8c182fb28c2c
+NS.RegisterSpecies("skardyn", {
+    kind = "species",
+    title = "Skardyn",
+    subtitle = "Corrupted Dwarves and Earthen",
+    source = "Skardyn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skardyn" },
+    facts = {
+        { "Type", "Corrupted Dwarves and Earthen" },
+        { "Leader", "Stormguard Gorren, High Speaker Eirich" },
+        { "Faction", "Independent (Dwarven), Xal'atath (Earthen)" },
+    },
+    summary = [=[
+        Skardyn refers to two different races of earthen or dwarves created by Xal'atath. The first are reptilian creatures who inhabit the depths of Grim Batol, descended from Dark Iron dwarves who hid in the city after the War of the Three Hammers and were transformed by Modgud Thaurissan's magic. The second are maddened, Void-corrupted earthen in Khaz Algar, created when several earthen betrayed their people to Xal'atath for power. The Grim Batol type was introduced in the novel Night of the Dragon (2008) and do not appear in World of Warcraft (though they were initially planned to appear in ), while the Khaz Algar type was introduced in (2024).
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Dwarven",
+            text = [=[
+                During the War of the Three Hammers (230 BDP), Dark Iron clan forces led by Queen Modgud Thaurissan besieged the Wildhammer capital of Grim Batol. During the battle, Modgud used the dagger Xal'atath to curse the city with shadow magic, but was herself then killed by Khardros Wildhammer. Most of the Dark Irons tried to flee back south to Thaurissan and were subsequently destroyed by the Wildhammer and Bronzebeard armies, but some instead fled into Grim Batol. Modgud's evil magic transformed the descendants of these Dark Irons into the skardyn.
+
+                More animal than sentient being but not without cunning, these skardyn are described as being close in shape to a dwarf, but with clawed, paw-like hands, covered in black, coarse, scales on their bodies (even where there should be a beard), and a double-forked tongue. Their bodies are slightly shorter than the average dwarf, but have slightly extra width made up of muscle, from digging through earth with their bare hands. Their hands allow them to run as quadrupeds, and even scale cave walls and ceilings like spiders. Despite their stocky shape, they can move with far more swiftness than one would assume. Even when disarmed, they can fight with tooth and claw. A mouth full of sharp, reptilian teeth is used to devour any kind of meat they come across, no matter what state it's in; this causes them to have foul breath and a bite that can make a victim ill. Their eyes are red, much like modern Dark Irons, described as molten earth, blood red, and crimson. They tend to hiss, will howl when hunting, and their laughter sounds like someone choking on something. The skardyn will use their sense of smell to examine their surroundings, such as the earth, air, and what life there is around them when hunting (and presumably tracking). While there are male and female skardyn, even dwarves cannot tell the difference between the two genders.
+
+                The skardyn tend to wear ragged, brown hooded garments with armor, and use belts. They still use the markings of the Dark Iron clan on their garments, which decisively identified their origins. In terms of weapons, they have daggers on their belts, use axes with the same style from the War of the Three Hammers, and palm-sized, spiked balls made of metal, which are either tossed by hand or thrown using slings. They also favor pikes and whips along with the axes. As the War occurred a few decades before the dwarven discovery of gunpowder, the skardyn also use the dwyar'hun (literally "star bow" from the older dwarven dialect), a long-range weapon akin to a tiny crossbow. It fires a tiny spiked ball carved from stone, with the spikes being at least two inches long (the "star"). So long ago that the weapon has been abandoned, modern dwarves would not recognize it unless having seen or read about it in the historical records.
+
+                Skardyn have carried down the love of the pipe from their ancestors. Instead of the carved wooden pipes of the dwarves, they use curled pipes crafted from clay. What they fill them with is a mystery, as the only known substance that dead skardyn have been found with for smoking smells like old grass and mulched earth worms, something even the hardiest of dwarves would rather not experiment with. They also at least know of the ritual of Gwyarbrawden and the legends tied to it; whether they practice it is unknown. The skardyn speak a form of Dwarven, even if they often talk in a manner that's unintelligible to other dwarves. They consider dwarves from the Bronzebeard clan good eating.
+            ]=],
+        },
+        {
+            title = "Earthen",
+            text = [=[
+                A new type of skardyn terrorizes the earthen of Khaz Algar. They are beings corrupted by the Void in the Ringing Deeps and the Rookery. There are various stages of corruption for these skardyn: at early stages the still look like earthen but with Void-colored crystals protruding from their bodies, glowing hands, and sometimes horns. At later stages of corruption they become far more monstrous in appearance, losing any resemblance to their previous earthen shape. Skardyn are also able to fuse together, forming enormous, grotesque monstrosities.
+
+                There were two major instances of skardyn in Khaz Algar: the corrupted Stormriders led by Stormguard Gorren and the infected Machine Speakers in the Ringing Deeps caused by High Speaker Eirich's deal with Xal'atath.
+            ]=],
+        },
+    },
+})
+-- === END: skardyn ===
+
+-- === ENTRY: stormrook ===
+-- generated: ff1b68d0aeb0
+NS.RegisterSpecies("stormrook", {
+    kind = "species",
+    title = "Stormrook",
+    subtitle = "Species",
+    source = "Stormrook",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stormrook" },
+    facts = {},
+    summary = [=[
+        Stormrooks are gryphon-like elemental beasts; volatile creatures of pure lightning that are native to Skywall in the Elemental Plane. They can also be found on the Isle of Dorn on Azeroth. Fast, clever, and capable of powerful offensive attacks, they are the favored mounts and companions of the Stormriders. A stormrook can not only navigate extreme winds with grace but also conjure fierce tempests to defend itself. While stormrooks do not need to eat, Stormriders feed them charged moss, sourced from the mosswool in Rambleshire, which helps heal and empower the rooks.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Beast Mastery hunters can tame Aradan, a stormrook found in the Rookery after defeating Stormguard Gorren, who is tamable with the Void-Scarred Stormhammer found on the Isle of Dorn. Unlike cloudrooks, which are tameable as part of the feathermane family, Aradan is a spirit beast.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Isle of Dorn, earthen, ramolith, Durzan, Belzt, Dornogal
+            -- zones = { "" },
+            text = [=[
+                In the early years of the earthen in Khaz Algar, a clash between the mighty ramoliths, Durzan and Belzt, collapsed the storming mountain range southwest of Dornogal in what would later be known as Dhar Oztan. The concussive shockwave generated from the impact of their horns shot through the heavens and into the storm above. This event caused the stormrooks to be summoned in Khaz Algar for the first time.
+
+                The rooks would soon start wreaking havoc down upon earthen work sites. Although the mountain giants were able to shield much of the surface workers from harm, the rooks were growing in number and ferocity by the day. The earthen sent word to their Keeper, Archaedas, for help, who in turn called on Highkeeper Ra. After surveying the damage from the elementals, the two ascended the mountain together.
+
+                When the Keepers returned, the skies had cleared, and while the earthen were unaware of what transpired atop the mountain, Ra spoke of a battle fought in a past age, the storm its scar. In his grasp, now bound and controlled, he held one of the winged creatures and proclaimed, "These elementals were the first to rain their unordered chaos down upon this sector. Now, they will be its guardians and the weapons you will wield to protect this site." And so the first of the Stormriders were chosen.
+
+                The Stormriders used magical leg bindings to keep their stormrooks in check. No Stormrider was permitted to combat train a rook without bindings. However, this created a stifled bond between rider and rook. While obedient and responsive to their riders' commands, the inherent connection observed in other creatures tamed by the earthen, such as the cloudrooks or ramoliths, was far more muted in the stormrooks. Their guardianship was displayed through strict commands, and their responsiveness was tied to the discipline of their rider. Despite this, some riders and rooks managed to form a strong bond to the point where the rooks would refuse to take on another rider in the event of their rider's passing.
+
+                When a stormrook falls in Azeroth, it is sent back to Skywall. The leader of the Stormriders, Stormward Baelgrim, learned how to summon the rooks back, allowing the Stormriders to replenish their numbers.
+
+                During the war in Khaz Algar, following the betrayal of Stormguard Gorren and Stormward Baelgrim's death, the Stormrider order was decimated, and most of the stormrooks had been dispelled back to Skywall. Because of her unique bond with Shraubendre, a wild stormrook who willingly stayed with her, Rooktender Lufsela journeyed with Thrall and adventurers to Dhar Oztan, hoping to discover how to summon the stormrooks back. With guidance from Thrall and Olbarig (Baelgrim's old Stormguard) and help from the adventurers, Lufsela eventually succeeded in summoning new stormrooks using the Conduit of the Southern Storm. These stormrooks had chosen to serve, even calling to the earthen from the other side. The earthen who could hear the call had gathered in Dhar Oztan and thus bonded with the newly arrived stormrooks, forming the new generation of Stormriders. Stormrooks are no longer bound to service; instead, they now choose to serve and select their own riders.
+            ]=],
+        },
+    },
+})
+-- === END: stormrook ===

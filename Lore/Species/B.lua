@@ -2164,12 +2164,13 @@ NS.RegisterSpecies("bloodpetal", {
 -- === END: bloodpetal ===
 
 -- === ENTRY: blood_elemental ===
--- generated: ec55bc6fb477
+-- generated: d881ed4f1057
 NS.RegisterSpecies("blood_elemental", {
     kind = "species",
     title = "Blood elemental",
     subtitle = "Species",
     source = "Blood elemental",
+    aliases = { "black_blood_elemental" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "blood elemental" },
     creatureTypes = { "Aberration", "Elemental" },
@@ -3205,3 +3206,70 @@ NS.RegisterSpecies("bakar", {
     },
 })
 -- === END: bakar ===
+
+-- === ENTRY: baubleworm ===
+-- generated: 755104954236
+NS.RegisterSpecies("baubleworm", {
+    kind = "species",
+    title = "Baubleworm",
+    subtitle = "Species",
+    source = "Baubleworm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "baubleworm" },
+    facts = {},
+    summary = [=[
+        Baubleworms are critters in Tazavesh, the Veiled Market. Baubleworms were found by the brokers on an unknown world, and so gorgeous were their gems, that quickly the expedition turned against one another. Baubleworms are highly prized in the Veiled Market, where those featuring few gemstone flaws can fetch extreme prices. The gemstones on a baubleworm will quickly deteriorate if the worm is killed. Healthy worms are kept as prized pets by wealthy Brokers. Baubleworms have no natural predators, and grow their gemstones to attract mates.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Invasive Palewurm",
+        },
+        {
+            name = "Invasive Wurm",
+        },
+        {
+            name = "Sandspinner",
+        },
+        {
+            name = "Waste Wurm",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: baubleworm ===
+
+-- === ENTRY: beast ===
+-- generated: 92ae605f9a84
+NS.RegisterSpecies("beast", {
+    kind = "species",
+    title = "Beast",
+    subtitle = "Species",
+    source = "Beast",
+    -- Name keywords intentionally omitted (too generic); matched via explicit species links only.
+    keywords = {},
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[Most standard animals in World of Warcraft are beasts, such as bears, wolves, raptors, etc.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics in World of Warcraft",
+            text = [=[
+                - Nearly all beasts can be skinned, with the exception of intelligent beasts, most birds, and some insects.
+                - Some beasts can stealth, have diseases, poisonous attacks, or great speed; a few have more exotic attacks.
+                - Trolls have a Beast Slaying racial trait that gives them bonus attack power against beasts.
+                - Enchanters can enchant weapons with Beastslaying, which gives the player bonus attack power against beasts, and also causes their weapon to glow red.
+                - Not all are hostile. Some will only attack if you attack them or another nearby creature first.
+                - Can be polymorphed by mages.
+                - Most can be hibernated by Druids.
+                - Most can be tamed by Hunters, making them the player's pet. Can also be tracked, scared, and learned about.
+                - Druids who shapeshift into Bear Form, Cat Form, Travel Form, Aquatic Form, Flight Form or Swift Flight Form, and Shamans who cast Ghost Wolf are considered beasts.
+            ]=],
+        },
+    },
+})
+-- === END: beast ===

@@ -1574,3 +1574,34 @@ NS.RegisterSpecies("rock_mouse", {
     },
 })
 -- === END: rock_mouse ===
+
+-- === ENTRY: ramolith ===
+-- generated: 1213e1652964
+NS.RegisterSpecies("ramolith", {
+    kind = "species",
+    title = "Ramolith",
+    subtitle = "Species",
+    source = "Ramolith",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ramolith" },
+    facts = {},
+    summary = [=[
+        Ramoliths are ram-shaped earth elementals predominantly found in the mountain slopes and crags of the Isle of Dorn.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Their calm nature made them ideal candidates for domestication by the local earthen, who use them as mounts and beasts of burden. With the assistance of geomenders, ramoliths were integrated into daily operations, significantly increasing labor efficiency in tasks such as hauling ore, clearing quarries, and other heavy-duty activities. While some ramoliths can be stubborn, a firm and guiding hand has proven effective in directing these creatures. Ramoliths have been observed stubbornly following their rider or rancher into the foothills or work sites and have even shown protective displays of guardianship when others attempted to separate them from their earthen. In the spring, the Unbound have a tradition of adorning their ramoliths with flowers, symbolizing harmony and their gratitude for nature's gifts.
+
+                Their stone hides are receptive to healing clay properties, much like the earthen. They are capable of slow regeneration by entering a state of torpor, which can last upwards of over forty thousand recorded solar cycles. The emergence of flora and plant life around Khaz Algar was well-received by the ramoliths and has since served as a primary source of energy for them. Excessive consumption of vegetation appears to affect their own bodies, resulting in strange growth of moss along their stony hides. Earthen also use certain types of rocks, which are too bland for them, as ramolith feed.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Ramoliths can be tamed by hunters as part of the Gruffhorn pet family.]=],
+        },
+    },
+})
+-- === END: ramolith ===

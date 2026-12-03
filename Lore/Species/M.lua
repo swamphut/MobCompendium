@@ -4178,3 +4178,52 @@ NS.RegisterSpecies("magma_serpent", {
     },
 })
 -- === END: magma_serpent ===
+
+-- === ENTRY: mosswool ===
+-- generated: 72180ae7794e
+NS.RegisterSpecies("mosswool", {
+    kind = "species",
+    title = "Mosswool",
+    subtitle = "Species",
+    source = "Mosswool",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mosswool" },
+    facts = {},
+    summary = [=[Mosswools are sheep-like earth elementals predominantly found on the Isle of Dorn.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                They have been domesticated by the earthen, and are herded at ranches like Rambleshire. The electrified mosswool harvested from the flocks in Rambleshire is used by the Stormriders to feed their Stormrooks, who, while having no need to eat, become energized from the consumption of it. Mosswool thread is spun from their wool and is both durable and versatile. It is sold by tailoring vendors in Khaz Algar and used in various crafting recipes. Mosswools spend winters bereft of their flowers. When the seasons turn, the plains are filled with a variety of earthy, sweet scents. Expert earthen florists are capable of arranging beautiful floral patterns upon their backs.
+            ]=],
+        },
+    },
+})
+-- === END: mosswool ===
+
+-- === ENTRY: mechasaur ===
+-- generated: dd2912962b22
+NS.RegisterSpecies("mechasaur", {
+    kind = "species",
+    title = "Mechasaur",
+    subtitle = "Species",
+    source = "Mechasaur",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mechasaur" },
+    facts = {},
+    summary = [=[Mechasaurs are robotic devilsaurs created by the goblins in the Undermine.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Crimson Mechasaur is sold by Ditty Fuzeboy in the Toys-For-Less for 10 Miscellaneous Mechanica.
+                - Fuz-Size Flarendo is sold by Snix Longpocket for 6,500 Resonance Crystals after reaching Renown 9 with the Gallagio Loyalty Rewards Club.
+                - Viridian Mechasaur has a chance to drop from Sifted Pile of Scrap, which can be bought for 333 Empty Kaja'Cola Can or 1 Vintage Kaja'Cola Can acquired from participating in S.C.R.A.P..
+                - Wavebreaker Mechasaur is sold by Boatswain Hardee in the Port Authority for 6,500 Resonance Crystals after reaching the Revered reputation with the Blackwater Cartel.
+            ]=],
+        },
+    },
+})
+-- === END: mechasaur ===

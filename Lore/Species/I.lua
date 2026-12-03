@@ -1098,3 +1098,57 @@ NS.RegisterSpecies("ice_spider", {
     },
 })
 -- === END: ice_spider ===
+
+-- === ENTRY: imperial_lynx ===
+-- generated: 84cdbc2a16bd
+NS.RegisterSpecies("imperial_lynx", {
+    kind = "species",
+    title = "Imperial lynx",
+    subtitle = "Species",
+    source = "Imperial lynx",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "imperial lynx" },
+    facts = {},
+    summary = [=[
+        Imperial lynxes are a breed of large lynx native to the Arathi Empire. The Arathi domesticate them as fierce and loyal companions and mounts. The Hallowfall Expedition brought lynxes with them to Hallowfall in Khaz Algar.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                A bonded imperial lynx is (aside from their mastery of the Sacred Flame) the ideal Arathi soldier's biggest advantage on the battlefield, and it is every soldier's duty to try and foster a bond with one of the cats.
+
+                The lynxes themselves choose their riders, not the other way around. Once a lynx has bonded to a person, they are friends for life. The cats are trained as well as the soldiers are. The Arathi teach the cats warfare by letting them play and taking them through mock battles. They regularly brush their mounts to manage shedding and reinforce bonding; brushed lynx fur is reused as fiber. In the Empire, the Army conducts military parades with soldiers riding through city streets on lynxes in ceremonial armor.
+
+                Lynxes prefer to eat large prey, such as shalehorn, but also enjoy hammerfish and undercrawler hatchlings. They communicate their mood through ear and tail movements, as well as through purring. Like other cats, imperial lynxes have a weakness for catnip. They sometimes need to be taken on rides to get rid of excess energy (which the Arathi call "zoomies"). While nocturnal, these carnivores sometimes get lost in the darkness, for even they can feel scared.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Imperial lynxes are tameable as part of the Cat pet family.]=],
+        },
+    },
+})
+-- === END: imperial_lynx ===
+
+-- === ENTRY: ironstrider ===
+-- generated: 7892d9b0104f
+NS.RegisterSpecies("ironstrider", {
+    kind = "species",
+    title = "Ironstrider",
+    subtitle = "Species",
+    source = "Ironstrider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ironstrider" },
+    facts = {},
+    summary = [=[
+        Ironstriders are mechsuits conceived by the Machine Speakers earthen for their mining operations in the Ringing Deeps and protect their settlements. They can be either piloted or programmed to operate automatically. The earliest ironstriders had a risk of over-thermalization due to the power source at the heart of the machine, until the Machine Speakers innovated to counter the problem.
+
+        Cooperation between the newly-awakened earthen Ordinants and the Arathi smiths of Hallowfall has resulted into an improved, light-forged earthen mechsuit.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ironstrider ===

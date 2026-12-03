@@ -2551,3 +2551,65 @@ NS.RegisterSpecies("amber", {
     },
 })
 -- === END: amber ===
+
+-- === ENTRY: ascended_nerubian ===
+-- generated: 391e78350231
+NS.RegisterSpecies("ascended_nerubian", {
+    kind = "species",
+    title = "Ascended nerubian",
+    subtitle = "Species",
+    source = "Ascended nerubian",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ascended nerubian" },
+    facts = {},
+    summary = [=[
+        Ascended nerubians (known in development as evolved nerubians) are an elite type of nerubians found in Azj-Kahet. In return for the nerubians' loyalty, the Harbinger Xal'atath has provided them with knowledge of a dark alchemical process through which they can evolve chosen nerubians into paragons of their race, enhancing their viciousness and turning them into deadly soldiers. Queen Ansurek has eagerly embraced these modifications and offered up her army to achieve Xal'atath's goals, but not all nerubians share Ansurek's enthusiasm for change and have in response begun to plot against her.
+
+        Ascended are created through the alchemical machinations of toying with the Black Blood of the Old Gods, a process closely guarded by Izo, the Grand Splicer. Though this process also resulted in other forms, such as the nerubian hulks and skyrazors, the Ascended were presented as the first new nerubian form in millennia. Astonishingly fast, powerful, and cunning, they master many traits unattainable to previous nerubian forms. They're also capable spellcasters and venom wielders.
+
+        Their most well-known shortcoming lies in being virtually unable to sense scents, as well as unable to emit pheromones with any consistency or coherence. Since pheromones are a key form of nerubian communication cultivated over eons, the Ascended's inability to use them has caused a divide among the ranks of Azj-Kahet, with many viewing them as aberrations or incomplete. They're considered alien in both physique and scent. Ascended nerubians are also said to act distant and elitist after their evolution, even to their former friends and family, having mutated beyond empathy or community.
+
+        As demonstrated by Xal'atath, the Ascended hold another hidden key feature: subservience to the Void. Using her powers, Xal'atath can completely dominate the mind of the Ascended, bending them to her will. Y'tekhi, an infiltrator working on behalf of The Weaver, was unable to resist Xal'atath, turning on her allies and nearly killing the adventurer and Lilian Voss.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - High Elevator Etak'kaht
+                - Meesk the Venomtongue
+                - Nix'k the Wicked
+                - Ren'khat
+                - Researcher Ven'kex
+                - Royal Quartermaster Ze'erik
+                - The Puppetmaster
+                - Tox
+                - Vexidal
+                - Zev'kall
+            ]=],
+        },
+    },
+})
+-- === END: ascended_nerubian ===
+
+-- === ENTRY: arathi ===
+-- generated: 614a7e22dea3
+NS.RegisterSpecies("arathi", {
+    kind = "species",
+    title = "Arathi",
+    subtitle = "Species",
+    source = "Arathi",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "arathi" },
+    facts = {
+        { "Leader", "Emperor Thoradin IX" },
+        { "Faction", "Arathi Empire (Hallowfall Arathi), Order of Night" },
+    },
+    summary = [=[
+        The Arathi ( or ) are the people of the Arathi Empire and its Hallowfall Expedition. They are mixed-race descendants of humans from Arathor and high elves from Quel'Thalas who long ago left the Eastern Kingdoms and traveled across the sea to a landmass where they founded the new Arathi Empire together. The two peoples became one and have remained united ever since. As such, modern Arathi do not consider themselves humans, elves, or half-elves, only Arathi. They vary in appearance between more human-like and more elf-like. The majority of Arathi individuals have a predominantly human appearance but with slightly pointed ears. A handful look like high elves with shorter ears, and a few are entirely human in appearance with round ears.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: arathi ===
