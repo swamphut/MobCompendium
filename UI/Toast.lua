@@ -412,8 +412,8 @@ end
 NS.RegisterSlashCommand({
     id = "MobCompendiumToast",
     command = "/mobctoast",
-    usage = "/mobctoast [accolade]",
-    description = "Queue sample discovery toasts (or '/mobctoast accolade' to preview an accolade toast and fanfare).",
+    usage = "/mobctoast [accolade|legendary]",
+    description = "Queue sample discovery notifications (or '/mobctoast accolade' / '/mobctoast legendary' to preview an accolade notification and fanfare).",
     category = "Preview & Diagnostics",
     order = 30,
     handler = function(msg)
@@ -427,7 +427,7 @@ NS.RegisterSlashCommand({
                 accoladeID = "first_mastered_creature",
                 force = true,
             })
-            print("|cff00ffffMobCompendium:|r Queued sample Accolade toast.")
+            print("|cff00ffffMobCompendium:|r Queued sample Accolade notification.")
             return
         elseif arg == "legendary" then
             Toast.Enqueue({
@@ -438,7 +438,7 @@ NS.RegisterSlashCommand({
                 accoladeID = "legendary_all_accolades",
                 force = true,
             })
-            print("|cff00ffffMobCompendium:|r Queued sample Legendary Accolade toast.")
+            print("|cff00ffffMobCompendium:|r Queued sample Legendary Accolade notification.")
             return
         end
         Toast.Enqueue({
@@ -486,6 +486,6 @@ NS.RegisterSlashCommand({
             accoladeID = "first_mastered_creature",
             force = true,
         })
-        print("|cff00ffffMobCompendium:|r Queued 6 sample discovery toasts.")
+        print("|cff00ffffMobCompendium:|r Queued 6 sample discovery notifications.")
     end,
 })
