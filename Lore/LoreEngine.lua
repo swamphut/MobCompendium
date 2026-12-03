@@ -1417,16 +1417,7 @@ end
 -- Sub-Group Discovery (Broods / Tribes / Clans / Types — Zero Zone Spoilers)
 -- =========================================================================
 
--- Checks whether a species sub-group (brood, tribe, clan, type) has been discovered by
--- encountering the species in one of its zones OR slaying a creature bearing its name/type.
-function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats)
-    if type(subgroup) ~= "table" then
-        return false
-    end
-
-    local resolvedStats = stats or LoreEngine.GetSpeciesStats(speciesID)
-
-    -- 1. Check slain mob names (and explicit NamedMobs affiliations/subtitles/species aliases) in this species.
+local function GetSubgroupNameKeywords(subgroup)
     local nameKeywords = {}
     local coreName = StripSubgroupSuffix(subgroup.name)
     if coreName ~= "" then
@@ -1439,21 +1430,44 @@ function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats)
             end
         end
     end
+    return nameKeywords
+end
 
+local function DoesMobMatchSubgroupKeywords(nameKeywords, mobName, named)
+    if #nameKeywords == 0 then
+        return false
+    end
+    local lowerMobName = type(mobName) == "string" and mobName:lower() or ""
+    local lowerSub = named and type(named.subtitle) == "string" and named.subtitle:lower() or ""
+    local lowerSpeciesSlug = named and type(named.species) == "string" and named.species:lower():gsub("_", " ") or ""
+
+    for _, kw in ipairs(nameKeywords) do
+        if (lowerMobName ~= "" and MatchesKeyword(lowerMobName, kw))
+            or (lowerSub ~= "" and MatchesKeyword(lowerSub, kw))
+            or (lowerSpeciesSlug ~= "" and MatchesKeyword(lowerSpeciesSlug, kw)) then
+            return true
+        end
+    end
+    return false
+end
+
+-- Checks whether a species sub-group (brood, tribe, clan, type) has been discovered by
+-- encountering the species in one of its zones OR slaying a creature bearing its name/type.
+function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats)
+    if type(subgroup) ~= "table" then
+        return false
+    end
+
+    local resolvedStats = stats or LoreEngine.GetSpeciesStats(speciesID)
+
+    -- 1. Check slain mob names (and explicit NamedMobs affiliations/subtitles/species aliases) in this species.
+    local nameKeywords = GetSubgroupNameKeywords(subgroup)
     if #nameKeywords > 0 and resolvedStats and resolvedStats.mobIDs then
         for mobID, _ in pairs(resolvedStats.mobIDs) do
             local mobData = MobCompendiumDB and MobCompendiumDB[mobID]
-            local lowerMobName = mobData and type(mobData.name) == "string" and mobData.name:lower() or ""
             local named = LoreEngine.GetNamedMob(mobID)
-            local lowerSub = named and type(named.subtitle) == "string" and named.subtitle:lower() or ""
-            local lowerSpeciesSlug = named and type(named.species) == "string" and named.species:lower():gsub("_", " ") or ""
-
-            for _, kw in ipairs(nameKeywords) do
-                if (lowerMobName ~= "" and MatchesKeyword(lowerMobName, kw))
-                    or (lowerSub ~= "" and MatchesKeyword(lowerSub, kw))
-                    or (lowerSpeciesSlug ~= "" and MatchesKeyword(lowerSpeciesSlug, kw)) then
-                    return true
-                end
+            if DoesMobMatchSubgroupKeywords(nameKeywords, mobData and mobData.name, named) then
+                return true
             end
         end
     end
@@ -1470,7 +1484,7 @@ function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats)
     return false
 end
 
-function LoreEngine.EvaluateSubgroups(species, stats, filterParent, filterZone)
+function LoreEngine.EvaluateSubgroups(species, stats, filterParent, filterZone, mobName, named)
     local results = {}
     if not species or type(species.subgroups) ~= "table" then
         return results, 0, 0
@@ -1478,12 +1492,21 @@ function LoreEngine.EvaluateSubgroups(species, stats, filterParent, filterZone)
     Normalize(species)
 
     local discoveredCount = 0
+    local anyDirectMobMatch = false
     for index, sg in ipairs(species.subgroups) do
         local discovered = LoreEngine.IsSubgroupDiscovered(species.id, sg, stats)
         if discovered then
             discoveredCount = discoveredCount + 1
         end
-        local matchesCurrentZone = discovered
+        local matchesMob = discovered
+            and (mobName or named)
+            and DoesMobMatchSubgroupKeywords(GetSubgroupNameKeywords(sg), mobName, named)
+            or false
+        if matchesMob then
+            anyDirectMobMatch = true
+        end
+        local matchesZone = discovered
+            and not sg.requireName
             and type(sg.zones) == "table"
             and LoreEngine.ZoneMatches(sg.zones, filterZone, filterParent)
             or false
@@ -1497,11 +1520,20 @@ function LoreEngine.EvaluateSubgroups(species, stats, filterParent, filterZone)
             text = sg.text,
             zones = sg.zones,
             discovered = discovered,
-            matchesCurrentZone = matchesCurrentZone,
+            matchesMob = matchesMob,
+            matchesCurrentZone = matchesZone,
         })
     end
 
-    -- Float current-zone and discovered sub-groups above undiscovered placeholders.
+    -- Prefer direct creature-to-subgroup matches when the selected mob names its subgroup;
+    -- otherwise fall back to single-subgroup zone matching.
+    if anyDirectMobMatch then
+        for _, item in ipairs(results) do
+            item.matchesCurrentZone = item.matchesMob
+        end
+    end
+
+    -- Float matching and discovered sub-groups above undiscovered placeholders.
     table.sort(results, function(a, b)
         if a.matchesCurrentZone ~= b.matchesCurrentZone then
             return a.matchesCurrentZone
@@ -1814,10 +1846,11 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
     local namedSections = named and LoreEngine.EvaluateSections(named, mobSectionStats, filterParent, filterZone, insightSections) or {}
 
     -- Species lore is never unlockable with Field Insights (insightUnlockedSections omitted).
+    local displayMobName = (mobData and mobData.name) or (named and named.name)
     local speciesSummary = species and LoreEngine.EvaluateSpeciesSummary(species, speciesStats) or nil
     local speciesSections = species and LoreEngine.EvaluateSections(species, speciesStats, filterParent, filterZone) or {}
     local speciesSubgroups, speciesSubgroupsDiscovered, speciesSubgroupsTotal =
-        LoreEngine.EvaluateSubgroups(species, speciesStats, filterParent, filterZone)
+        LoreEngine.EvaluateSubgroups(species, speciesStats, filterParent, filterZone, displayMobName, named)
     local speciesHistory, speciesHistoryUnlocked, speciesHistoryTotal =
         LoreEngine.EvaluateHistory(species, speciesStats, filterParent, filterZone)
 

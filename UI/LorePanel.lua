@@ -577,11 +577,10 @@ function LorePanel.Render(resetScroll)
                     row.bg:SetColorTexture(0.12, 0.14, 0.18, 0.65)
                     if item.matchesCurrentZone then
                         row.accent:SetColorTexture(0.3, 0.82, 1, 0.95)
-                        row.title:SetText(item.name .. "  |cff4dd2ff[Here]|r")
                     else
                         row.accent:SetColorTexture(1, 0.82, 0, 0.85)
-                        row.title:SetText(item.name)
                     end
+                    row.title:SetText(item.name)
                     row.title:SetTextColor(1, 0.82, 0)
 
                     local detailParts = {}
@@ -998,7 +997,6 @@ function LorePanel.Render(resetScroll)
                     titleStr = titleStr .. string.format(" (%d/%d)", item.unlockedChunks or 0, item.totalChunks)
                 end
                 if item.matchesCurrentZone then
-                    titleStr = titleStr .. "  |cff4dd2ff[Here]|r"
                     btn.accent:SetColorTexture(0.3, 0.82, 1, 0.95)
                 else
                     btn.accent:SetColorTexture(1, 0.82, 0, isOpen and 0.95 or 0.45)
@@ -1200,7 +1198,6 @@ function LorePanel.Render(resetScroll)
                     titleStr = titleStr .. string.format(" (%d/%d)", item.unlockedChunks or 0, item.totalChunks)
                 end
                 if item.matchesCurrentZone then
-                    titleStr = titleStr .. "  |cff4dd2ff[Here]|r"
                     btn.accent:SetColorTexture(0.3, 0.82, 1, 0.95)
                 else
                     btn.accent:SetColorTexture(0.85, 0.62, 0.25, isOpen and 0.95 or 0.45)
