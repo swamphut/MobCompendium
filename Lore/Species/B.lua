@@ -2778,3 +2778,348 @@ NS.RegisterSpecies("blood_abomination", {
     },
 })
 -- === END: blood_abomination ===
+
+-- === ENTRY: boggart ===
+-- generated: bad8c34d1336
+NS.RegisterSpecies("boggart", {
+    kind = "species",
+    title = "Boggart",
+    subtitle = "Species",
+    source = "Boggart",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "boggart" },
+    creatureTypes = { "Aberration" },
+    facts = {},
+    summary = [=[
+        Boggarts, also called changelings, are shapeshifting spirits found in Ardenweald. They can turn into animals or members of other races, such as faeries and vorkai, allowing them to sow chaos and discontent; they are often seen turning into Drust-like or ravager wasp-like illusions. A place full of disguised boggarts is considered haunted. They appear to be collaborating with the spriggans and are empowered by Mueh'zala, such as Noisul of Many Faces.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: boggart ===
+
+-- === ENTRY: bloodtusk ===
+-- generated: d07c49357156
+NS.RegisterSpecies("bloodtusk", {
+    kind = "species",
+    title = "Bloodtusk",
+    subtitle = "Species",
+    source = "Bloodtusk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bloodtusk" },
+    facts = {},
+    summary = [=[
+        Bloodtusks (also known as skullboars) are boar-like beasts found in Maldraxxus. Their tusks are made of porous bone that can absorb liquids; depending on where they've been, their tusks may contain a powerful compound of poisons or other alchemical rarities. A newborn bonetusk has no visible tusks, but within weeks their tusks grow to a size proportional to their body. Some bloodtusks are used to dig up Tenebrous Truffles that are enjoyed by liches and gladiators alike.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Bloodtusks are tameable by hunters as part of the Boar pet family.]=],
+        },
+    },
+})
+-- === END: bloodtusk ===
+
+-- === ENTRY: broker ===
+-- generated: 5e1bb457f8ad
+NS.RegisterSpecies("broker", {
+    kind = "species",
+    title = "Broker",
+    subtitle = "Species",
+    source = "Broker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "broker" },
+    facts = {
+        { "Leader", "See below" },
+        { "Faction", "Broker cartels, K'aresh Trust, Enlightened, Independent" },
+    },
+    summary = [=[
+        Brokers are a race of energy beings who dwell within the Shadowlands. The brokers originally came from the world of K'aresh. Before it was destroyed by the void lord Dimensius the All-Devouring, its inhabitants were transmuted by Xal'atath's rituals and the Reshii Ribbons into beings made of energy. Those who would travel to the Shadowlands became the brokers. However, the Shadowlands demanded stronger containment suits, causing them to differ from the K'areshi who would become the ethereals.
+
+        Independent from the Covenants and the Maw, the brokers possess an innate affinity for anima and act as soul-traders that can move freely around the realms. They navigate through the In-Between, the space between the different realms of the Shadowlands, which also hosts various broker cities, most of which are hidden and change location on a whim. One of these cities is Tazavesh, the Veiled Market. They have also been known to travel to the physical universe in service of their businesses operations.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Groups",
+    subgroups = {
+        {
+            name = "Cartel Al",
+            leader = "Unknown",
+            location = "Unknown",
+            zones = { "Unknown" },
+            requireName = true,
+        },
+        {
+            name = "Cartel Au",
+            leader = "Leader Au'llano",
+            location = "Tazavesh\n Hall of Shapes, Oribos\n Challenger's Promenade, Maldraxxus",
+            zones = { "Tazavesh", "Hall of Shapes", "Oribos", "Challenger's Promenade", "Maldraxxus" },
+            requireName = true,
+        },
+        {
+            name = "Cartel Ba",
+            leader = "Cartel elders",
+            location = "Tazavesh\n Broker's Den, Oribos",
+            zones = { "Tazavesh", "Broker's Den", "Oribos" },
+            requireName = true,
+        },
+        {
+            name = "Cartel Fe",
+            leader = "Unknown",
+            location = "Unknown",
+            zones = { "Unknown" },
+            requireName = true,
+        },
+        {
+            name = "Cartel Om",
+            leader = "Ve'nari",
+            location = "Tazavesh\n • Eco-Dome Al'dani\n • Eco-Dome: Primus\n • Eco-Dome: Rhovan",
+            zones = { "Tazavesh", "Eco-Dome Al'dani", "Eco-Dome: Primus", "Eco-Dome: Rhovan" },
+            requireName = true,
+        },
+        {
+            name = "Cartel So",
+            leader = "So'leah",
+            location = "Tazavesh",
+            zones = { "Tazavesh" },
+            requireName = true,
+        },
+        {
+            name = "Cartel Ta",
+            leader = "Matriarch Ta'dolla",
+            location = "Tazavesh\n Hall of Curiosities & Idyllia, Oribos\n Transfer Station Ta, Bastion\n Night Market, Revendreth",
+            zones = { "Tazavesh", "Hall of Curiosities", "Idyllia", "Oribos", "Transfer Station Ta", "Bastion", "Night Market", "Revendreth" },
+            requireName = true,
+        },
+        {
+            name = "Cartel Ve",
+            leader = "Unknown",
+            location = "Unknown",
+            zones = { "Unknown" },
+            requireName = true,
+        },
+        {
+            name = "Cartel Xy",
+            leader = "Cartel Boss Xy'eolm",
+            location = "Tazavesh",
+            zones = { "Tazavesh" },
+            requireName = true,
+        },
+        {
+            name = "Cartel Zo",
+            leader = "Unknown",
+            location = "Tazavesh\n Enclave, Oribos",
+            zones = { "Tazavesh", "Enclave", "Oribos" },
+            requireName = true,
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Appearance",
+            text = [=[
+                Brokers use encounter suits which are designed to be aesthetically pleasing to mortal sensibilities. These suits are humanoid-shaped, usually with two legs and two arms, and with a mask instead of a face. The suits come in a variety of clothes and mask shapes. Some brokers can be seen using bigger encounter suits with four legs and four arms. The brokers themselves seem not to have a solid form, instead what looks like a blue flame, or red in the case of some cartel assassins, can be seen where their heads would be. Below is a non-exhaustive collection of various broker encounter suits.
+            ]=],
+        },
+        {
+            title = "Culture",
+            text = [=[
+                Brokers are savvy, adaptable, and keep their true intentions to themselves. They value success and are not afraid to display the results of their endeavors. They travel extensively and learn from the denizens from every realm they visit which allows them to cater their offerings to the needs of their clientele. Brokers, such as Opulence Ba'hare, value the accumulation of information and knowledge, which in turn allows them to accumulate much influence and wealth. The lure of information is appealing enough for certain brokers, such as Ve'nari, for them to even go to places as dangerous as the Maw. Some brokers consider their fellow cartel associates as family members. There are few things more distasteful to a broker than a patron incapable of discretion.
+
+                Brokers love to collect various exotic items and oddities and put them on display. Their methods of storage are bigger on the inside. They use children's toys to teach their cartel's encryption methods. They are an inventive people and have created their own anima-powered constructs, such as the P.O.S.T. Master or the Prying Eyes.
+
+                Broker society is divided into cartels. Usually, broker names have the name of their cartel attached as a prefix; for example, Opulence Ba'hare is of Cartel Ba, while Ta'lan the Antiquary is of Cartel Ta.
+
+                Purrkins are a traditional pet of the brokers, and the two races have a mutually beneficial relationship—a necessity in Broker culture.
+
+                Like their fellow K'areshi, the ethereals, the brokers also practice technomancy, using it to proliferate the eco-domes to help K'aresh flourish once more.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: K'aresh, K'areshi, Dimensius the All-Devouring, Devouring War, Ravel, magic
+            -- zones = { "" },
+            text = [=[
+                Hailing from the planet K'aresh, the brokers were once flesh beings known as the K'areshi until the arrival of Dimensius the All-Devouring, thousands of years ago. To survive the Devouring War, the Ravel put magical barriers of arcane in place using the ancient Reshii Ribbons to protect the city-states of K'aresh from the forces of the Void. However, the domes emitted intense radiation that caused their inhabitants to wither, their skin peeling away and scorched to ash. It was called many things at first, but soon all came to know it as simply the "Wasting". In time, it spread away from the laborers who had the closest contact with the arcane barriers to the people of the cities themselves. Over time, the people of K'aresh wrapped themselves in special wrappings, and though many died, Xal'atath would eventually use the Reshii Ribbons to complete their transformation -- turning them into the brokers and ethereals.
+
+                Since the brokers first set out from their realm of origin upon their great barge cities that navigate the In-Between, they have been driven, first and foremost, by one goal: to learn the truths of the First Ones and lay claim to their ancient secrets. The journey began by seeking centers of knowledge that legends told were shaped by the First Ones' hands, such as Oribos, Baraneth, Nirem-Ahn, Korthia, and more. In some cases, they were successful; in others, they continue their search. The brokers were finally able to set foot in Oribos due to a whim of a navigator belonging to Cartel Au. Following their discovery of the city, the brokers were allowed to establish themselves within.
+
+                After Cartel Al outbid Cartel Ta to lead an expedition to the Sepulcher of the First Ones, they discovered a clue to its location—a piece of writing seemingly from the First Ones. Al'firim, known for his skill in translation and codebreaking, began deciphering it. Despite his self-proclaimed genius, the complexity of the task nearly overwhelmed him. However, he managed to decode some glyphs, achieving more progress than brokers had made in ages. As the expedition continued searching the Shadowlands for the Sepulcher, their dispatches grew increasingly incoherent. Al'firim journeyed across the Shadowlands, seeking scholars and explorers to aid his work but found little support.
+
+                Eventually, however, the fractals aligned, and Al'firim's expedition reached Zereth Mortis, the realm of the First Ones. Upon arrival, some members attempted to plunder the realm's secrets but were killed by the First Ones' servants. The survivors, heeding Al'firim's warnings, founded the village of Haven as a base for their research. As they delved deeper into Zereth Mortis' mysteries, they came to see their discoveries as sacred. They destroyed their portals and erased their translocation equations, willingly stranding themselves in the realm. Renouncing their cartel prefixes, they named themselves the Enlightened, while Al'firim adopted the name "Firim".
+
+                A schism soon arose among the Enlightened. While Firim remained determined to reach the Sepulcher, the others deemed it too sacred and began sabotaging his research. The feud escalated until the Enlightened declared Firim a heretic and banished him from Haven. Undeterred, Firim relocated to Exile's Hollow, resolved to outpace his former allies.
+
+                Meanwhile, Cartel Ve financed an exploratory venture into the Maw to gain access to an untapped source of information, untouched resources, and untold influence. The venture was an unmitigated success. Shortly after confirmation of a defensible position was acquired, all communication with Ve agents was severed. Ve'nari, the broker in charge of the expedition, allegedly arranged the elimination of her fellow cartel members to secure exclusive access to their newfound resources (though Ve'nari claims otherwise).
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: the Maw, Arbiter, Azeroth, Maw Walker, profession, Cartel Au
+            -- zones = { "" },
+            text = [=[
+                In the wake of the anima drought caused by the breaking of the Arbiter and the arrival of living mortals from Azeroth to Oribos, the Maw Walkers, the brokers quickly started providing a variety of exotic merchandise and profession knowledge to them.
+
+                In Oribos, Cartel Au established themselves as the main source of all crafting-related services in the Hall of Shapes. Cartel Ta meanwhile had a strong presence in the Hall of Curiosities where they specialized in sourcing exotic items and beasts, and providing access to services such as Void Storage, transmogrification, and barbershops. The cartel also ran the inn at the Idyllia. Cartel Ba seemed to be working with Cartel Ta while Cartel Zo could be found in the Enclave where they were interested in observing how the Maw Walkers did battle, be it through arena matches, battlegrounds or out in the Shadowlands and reporting their findings to "the Observer".
+
+                In Bastion, Cartel Ta run Transfer Station Ta where various captured creatures and collected items from that realm, bound to be exported elsewhere in the Shadowlands through the broker portal network, could be seen being handled by them.
+
+                In Maldraxxus, Au'narim was the top broker in the Challenger's Promenade. She kept the place supplied with powerful creatures for the Maldraxxi to fight in the Theater of Pain. She also ran a myriad of other businesses there, including betting rings, performance enhancers, and whatever else the customers were willing to purchase. Brokers from Cartel So and Cartel Zo were also seen working with or for her in there. Elsewhere in the realm, Ta'eran, with the aid of the Maw Walkers, collected the writings of the Primus and the Margraves from the Sepulcher of Knowledge.
+
+                In De Other Side, Maw Walkers had to fight Dealer Xy'exa, a broker who was a "business partner" of Bwonsamdi and had acquired some of his mojo in a deal they had made.
+
+                In Revendreth, Cartel Ta had been given permission to establish the Night Market by The Fearstalker. Market Collectors could be seen gathering pieces of the local flora, presumably shipping them off-world. The cartel also provided decorations for the Ember Court. In Castle Nathria, the leader of Cartel Xy, Artificer Xy'mox, had managed to infiltrate Sire Denathrius' inner court and intended to steal the powerful artifacts being held in the castle's vault.
+
+                In the Maw, Ve'nari became a valuable ally to Maw Walker, who set out to fight the Jailer's minions in their own realm. Cartel Ve brokers could also be found inside Torghast, Tower of the Damned, where they aided Maw Walkers exploring the tower by selling them various items that could aid them in the tower. Another member of the cartel, Ve'nish, made a box that would grant the user power to travel the halls of Torghast with impunity.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: united covenant Maw assault and the Korthia expedition, Al'dalil, Tazavesh, the Veiled Market, Cartel So, So'leah, Tazavesh, the Veiled Market#Narrative
+            -- zones = { "" },
+            text = [=[
+                During the events of the united covenant Maw assault and the Korthia expedition, Al'dalil of Cartel Al enlisted the aid of Maw Walkers in traveling to Tazavesh, the Veiled Market and stopping the leader of Cartel So, So'leah, from assembling a dangerous relic of the First Ones which she sought to use for her own selfish gains.
+
+                There were three leading cartels in Tazavesh: Cartels Au, Xy, and Zo. In the city, Cartel Au focused mostly on hospitality and entertainment services, operating Myza's Oasis as well as the Lap of Luxury Cartel Xy owned the Grand Menagerie, where they sold rare and valuable items and beasts they had acquired in their operations. While Cartel Zo were the main peacekeepers in Tazavesh. A few other cartels who had a notable presence there were, Cartel Ba that operated the Primary Office for Sending Things (P.O.S.T.), Cartel Ta who was in charge of the Portal Authority and Cartel So who presumably operated the Opulent Nexus.
+
+                In Korthia, Cartel Ta had quietly spread observational devices all across the realm for the purpose of collecting information. Ta'nasi tasked Maw Walkers on retrieving the data from these devices. While Xy'lonu set up at Keeper's Respite, and sent Maw Walkers in quests to collect boxes with various items acquired by her associates in Korthia. She also sent them in bounties to kill various powerful Mawsworn hindering the work of her cartel in Korthia.
+
+                Cartel Ba was part of a trade deal with Kel'Thuzad and the House of Rituals, having sold him a Domination dagger from the Maw.
+            ]=],
+        },
+        {
+            title = "Shadowlands",
+            -- Mentioned: Zereth Mortis, Zereth Mortis campaign, Enlightened, Sepulcher of the First Ones, Al'dalil, Rana
+            -- zones = { "" },
+            text = [=[
+                During the Zereth Mortis campaign, the Maw Walkers and the Covenants came in contact with the Enlightened with whom they allied to fight the Jailer and his Mawsworn who had invaded the realm to reach the Sepulcher of the First Ones and use it to remake reality according to the Jailer's design. Maw Walkers also encountered Firim, with whom they were able to decipher some of the secrets left behind by the First Ones.
+
+                Once the passage to Zereth Mortis was opened, the Cartel Xy was quick to attempt to profit off that realm. Members of the cartel were stopped by Al'dalil, Rana, and a Maw Walker from sabotaging the Enlightened in Haven. The group was also able to stop the Xy agents who had broken inside the Slumbering Vault, though not before Artificer Xy'mox was able to get what he was looking for in there, according to Xy'kaz. A Maw Walker later had to stop Xy assassins that were targeting Firim. The Maw Walkers had another confrontation with Artificer Xy'mox and Cartel Xy in the Sepulcher of the First Ones where they were in the process of plundering the ancient knowledge and powerful relics buried there.
+            ]=],
+        },
+        {
+            title = "The War Within",
+            -- Mentioned: Shadowguard, Dark Heart, Dimensius, Ve'nari, K'aresh, Cartel Om
+            -- zones = { "" },
+            text = [=[
+                After the Shadowguard acquired the Dark Heart and began resurrecting Dimensius, Ve'nari decided to put her vision of restoring K'aresh into motion. To that end, Ve'nari eventually took control of Cartel Om, and used her resources to pull together an alliance of broker cartels. This alliance, the K'aresh Trust, then proceeded to purchase Tazavesh to be used as a staging ground for their operations, namely Project Eco-Dome. They returned the Veiled Market to K'aresh and reunited with their ethereal kin from the Consortium and Protectorate with the common purpose of revitalizing the remains of their homeworld. However, they were assailed by the Shadowguard, those of their kind that fell to the Void and served the All-Devouring.
+
+                With the aid of Azerothian ecology experts, Ve'nari worked to restore life on K'aresh in her eco-domes. After the Wastelanders learned that she had built Eco-Dome Al'dani over the former High Temple of K'aresh, they raided it, furious that she would desecrate their holy site. She repelled their attack with the aid of the champions of Azeroth and presented Soul-Scribe with a fragment of K'aresh's worldsoul. Choosing to honor her oath to their world, Soul-Scribe sacrificed herself to empower the worldsoul. From her death, the world's flora and fauna began to flourish once more, fulfilling Ve'nari's ancient oath. Though it would still be a long road before their world was fully healed, Project Eco-Dome had been successful.
+            ]=],
+        },
+    },
+})
+-- === END: broker ===
+
+-- === ENTRY: boneguard ===
+-- generated: ffc97b0b8bb8
+NS.RegisterSpecies("boneguard", {
+    kind = "species",
+    title = "Boneguard",
+    subtitle = "Species",
+    source = "Boneguard",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "boneguard" },
+    facts = {},
+    summary = [=[
+        Boneguards are a type of powerful, skeletal Maldraxxi construct. Summoning one of these beings requires a large amount of anima. Successfully summoning one and defeating it is the test of the House of Rituals for the ritualist's mantle. As evidenced by Mortanis, powerful necromancers can undergo a ritual to transform themselves into a boneguard.
+
+        Boneguards appear to be the precursors to the similar-looking bone wraiths of Azeroth.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: boneguard ===
+
+-- === ENTRY: biggun ===
+-- generated: 158d058e5f1c
+NS.RegisterSpecies("biggun", {
+    kind = "species",
+    title = "Biggun",
+    subtitle = "Species",
+    source = "Biggun",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "biggun" },
+    facts = {},
+    summary = [=[
+        Bigguns (also known as dredger brutes or dredger giants) are multiple dredgers that have been reshaped together within a muck pool into huge, hulking creatures capable of impressive feats.
+
+        They consider bugs, ash, glass, and what appear to be naaru fragments snacks. During times of battle, their ability to move allies across the field by tossing them makes bigguns a valuable asset.
+
+        They generally appear to be less intelligent than dredgers, referring to themselves in third-person. Rendle charitably notes that they "can be... a bit much sometimes."
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: biggun ===
+
+-- === ENTRY: bloodlouse ===
+-- generated: f2f0b8129fde
+NS.RegisterSpecies("bloodlouse", {
+    kind = "species",
+    title = "Bloodlouse",
+    subtitle = "Species",
+    source = "Bloodlouse",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bloodlouse" },
+    facts = {},
+    summary = [=[Bloodlice are found in Maldraxxus.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[- Smorgas the Feaster]=],
+        },
+        {
+            title = "Unnamed",
+            text = [=[
+                - Bloated Corpselouse
+                - Corpselouse Spawnling
+                - Corpselouse Mother
+                - Devouring Sloughskin
+                - Engorged Bonegnawer
+                - Gluttonous Blood Tick
+                - Marrow Scraper
+                - Peaceful Bloodlouse
+                - Plagueborer
+                - Rigged Plagueborer
+                - Sloughskin Larva
+                - Suckling Corpselouse
+            ]=],
+        },
+    },
+})
+-- === END: bloodlouse ===
+
+-- === ENTRY: bufonid ===
+-- generated: 7bff2547fb37
+NS.RegisterSpecies("bufonid", {
+    kind = "species",
+    title = "Bufonid",
+    subtitle = "Species",
+    source = "Bufonid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bufonid" },
+    facts = {},
+    summary = [=[Bufonids are protoform toads found in Zereth Mortis.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characterisitcs",
+            text = [=[
+                Bufonids have slippery skin, vocal sacs, and powerful legs, though they can't leap very far. They have throat guards, an intricate piece of metal used for both consumption and defense. Some bufonids will sit perfectly still for hours or days at a time if left to their own devices. Russet is a rare color among bufonids that is normally only seen on specimens that are tainted by other cosmic forces, or synthesized from a perplexing schematic that invokes that color. The signature song of the bufonid croaker can be heard across vast distances. Some of the more adventurous denizens of Zereth Mortis consider venomous bufonids to be a delicacy. Bufonid often steal Catalyzed Apple Pies from the jiro. The aroma of Chromatic Rosid can make bufonid change color, while the water of the Dimensional Falls can shrink them. Bufonids can be synthesized in the Protoform Forge using Bufonid Lattices.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Bufonids are tameable by hunters as part of the hopper family.]=],
+        },
+    },
+})
+-- === END: bufonid ===

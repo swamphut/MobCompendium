@@ -3918,3 +3918,106 @@ NS.RegisterSpecies("death_elemental", {
     },
 })
 -- === END: death_elemental ===
+
+-- === ENTRY: dredger ===
+-- generated: 7bb5da1113c7
+NS.RegisterSpecies("dredger", {
+    kind = "species",
+    title = "Dredger",
+    subtitle = "Species",
+    source = "Dredger",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dredger" },
+    facts = {
+        { "Faction", "Venthyr Covenant" },
+    },
+    summary = [=[
+        Dredgers (also called muckborn) are humanoid beings native to Revendreth in the Shadowlands.
+
+        They are made from mud, being born from underground pits. They keep attempting to rebuild Revendreth's dilapidated infrastructure and constructions, but it is a losing battle considering the anima drought. The ideal dredger is absolutely subservient and works "out of sight, out of mind". It is considered distasteful for dredgers to seek appreciation for their work.
+
+        Despite often having no choice in who they serve, dredgers have their own independent thoughts and opinions. If treated badly, they will dislike and resent the offender, even if they cannot physically act against it. They refer to venthyr they're not friendly with as "fangs." Nadjia the Mistblade is a notable venthyr that befriended dredgers and stoneborn, leading some to state that a friend of hers is a friend to them as well. All in all, dredgers are often not respected, but when given respect will gladly return it in kind.
+
+        They can be reshaped into bigguns that are created from multiple dredgers using a Gem of Binding.
+
+        All dredgers are made from muck pools using filth and fiber through an alchemical process, which are found in the Dredgewood and Muck Pool: Banewood. It seems the Blistering Bog was once a muck pool. When muck pools go untreated due to lack of filthy rubble, they begin to generate elementals.
+
+        The adventurer of the Venthyr Covenant can customize their dredger butler.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: dredger ===
+
+-- === ENTRY: deathroach ===
+-- generated: ed225b0c433b
+NS.RegisterSpecies("deathroach", {
+    kind = "species",
+    title = "Deathroach",
+    subtitle = "Species",
+    source = "Deathroach",
+    aliases = { "maw_roach" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "deathroach" },
+    facts = {},
+    summary = [=[
+        Deathroaches (also known as maw roaches) are a type of roach found in the Maw. No one is quite sure what these vile pests eat or why they exist, nor have they been able to get rid of them. Many have asked where they came from and how they made it to the Maw, but none who researched them have ever been heard from again. Environments full of hardship and agony, such as Torghast, are perfect for deathroaches.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Deathroaches are tameable by hunters and are part of the Beetle pet family.]=],
+        },
+    },
+})
+-- === END: deathroach ===
+
+-- === ENTRY: deathroc ===
+-- generated: eaef94a7c171
+NS.RegisterSpecies("deathroc", {
+    kind = "species",
+    title = "Deathroc",
+    subtitle = "Species",
+    source = "Deathroc",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "deathroc" },
+    facts = {},
+    summary = [=[
+        Deathrocs are stitched monstrosities found in Maldraxxus. They are formed from the discarded viscera, bone, and organs that were not required to construct soldiers for the House of Constructs.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Deathrocs are tameable by hunters as part of the Bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: deathroc ===
+
+-- === ENTRY: dredbat ===
+-- generated: a5a74656726e
+NS.RegisterSpecies("dredbat", {
+    kind = "species",
+    title = "Dredbat",
+    subtitle = "Species",
+    source = "Dredbat",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "dredbat" },
+    facts = {},
+    summary = [=[
+        Dredbats (or dredwings) are a type of bat found in Revendreth. They are created in the same manner as stoneborn but lack their intelligence. Dredbats patrol the skies of Revendreth, alerting their stoneborn brethren to attack intruders, but they are more than capable of killing adversaries by themselves. With the anima drought, the venthyr's dominion over the bats has waned. A group of dredbats is called a fright.
+
+        A variety of dredbats called dreadgliders, more similar to slyverns or wolfhawks than bats, are known to be more vicious and resilient than the run-of-the-mill variety.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Dredbats are tameable by hunters as part of the bat pet family.]=],
+        },
+    },
+})
+-- === END: dredbat ===

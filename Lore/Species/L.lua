@@ -1069,3 +1069,78 @@ NS.RegisterSpecies("living_honey", {
     },
 })
 -- === END: living_honey ===
+
+-- === ENTRY: larion ===
+-- generated: e88d6e404b0c
+NS.RegisterSpecies("larion", {
+    kind = "species",
+    title = "Larion",
+    subtitle = "Species",
+    source = "Larion",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "larion" },
+    facts = {},
+    summary = [=[
+        Larions are mighty lion-like creatures native to the Shadowlands. They are highly territorial, and alphas will vie to become dominant over one of Bastion's many hills, fending off all who tread near. Far deadlier foes than lions, their wings allow them to chase prey with unparalleled precision, and their massive claws and teeth take care of the rest. Long ago, kyrian aspirants trained against these creatures, before the advent of the centurions. While effective, it is not recommended to attempt to stop a larion mid-attack, as it would most likely result in death. Should one encounter a larion, it is suggested they appreciate it from a safe distance.
+
+        Larions spend much of their lives airborne. Being social creatures, they bond through hunting and will not eat without their pride. They also need to chew in order to keep their teeth sharp and healthy; some like chewing on cloudstrider antlers. Larions can become destructive if they don't get proper things to chew on. Young tamed larions enjoy kyrian-made toys such as balls and squeakers.
+
+        Earning the trust of a larion is no easy feat, since they are particular, noble, and stubborn creatures.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Andira
+                - Ariella
+                - Basilofos, King of the Hill
+                - Lentios
+                - Theonara
+                - Kala
+                - Lentios
+                - Leonid
+                - Nemaeus
+            ]=],
+        },
+        {
+            title = "Unnamed",
+            text = [=[
+                - Aurumane Larion
+                - Aurumane Patriarch
+                - Larion Sire
+                - Playful Larion
+                - Tamed Larion
+                - Trusted Goldclaw
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Larions are tamable by hunters as part of the Feathermane family. In order to tame Feathermanes, hunters must purchase the Tome of the Hybrid Beast from Pan the Kind Hand at Trueshot Lodge at a cost of .
+            ]=],
+        },
+    },
+})
+-- === END: larion ===
+
+-- === ENTRY: lupine ===
+-- generated: 834e0166602b
+NS.RegisterSpecies("lupine", {
+    kind = "species",
+    title = "Lupine",
+    subtitle = "Species",
+    source = "Lupine",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "lupine" },
+    facts = {},
+    summary = [=[Lupines are protoform wolves found in Zereth Mortis. Like wolves, they often live in packs.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Lupines are tamable by hunters as part of the Wolf pet family.]=],
+        },
+    },
+})
+-- === END: lupine ===

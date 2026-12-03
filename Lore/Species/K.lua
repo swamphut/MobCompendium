@@ -419,13 +419,13 @@ NS.RegisterSpecies("kodo", {
 -- === END: kodo ===
 
 -- === ENTRY: kul_tiras_kingdom ===
--- generated: 491dcb83101b
+-- generated: 90273dfe4460
 NS.RegisterSpecies("kul_tiras_kingdom", {
     kind = "faction",
     title = "Kul Tiras (kingdom)",
     subtitle = "Faction",
     source = "Kul Tiras (kingdom)",
-    aliases = { "kul_tiran_human" },
+    aliases = { "kul_tiran_human", "kul_tiran" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "kul tiras (kingdom)" },
     facts = {
@@ -1084,3 +1084,149 @@ NS.RegisterSpecies("kajamite_elemental", {
     },
 })
 -- === END: kajamite_elemental ===
+
+-- === ENTRY: kyrian ===
+-- generated: 39913e1073dc
+NS.RegisterSpecies("kyrian", {
+    kind = "species",
+    title = "Kyrian",
+    subtitle = "Species",
+    source = "Kyrian",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "kyrian" },
+    facts = {
+        { "Leader", "Kyrestia the Firstborne" },
+        { "Faction", "Kyrian Covenant; Forsworn; Mawsworn" },
+    },
+    summary = [=[
+        The steadfast kyrian (sometimes pluralized as kyrians) of Bastion are one of the Covenants in the Shadowlands. They are a race of angelic beings that serve as soul guides whose discipline and duty compels them to safeguard souls from the mortal realm as they pass into the Shadowlands. They are messengers, couriers, and some of the purest souls in the realm of death. They are the forebears of the Val'kyr, the spirit healers, and more.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Those who have lived a life of service are drawn to Bastion to assume the highest duty of all — carrying the souls to the Shadowlands. Amongst Bastion's gleaming spires and sweeping vistas await challenges to test the mettle of the steadfast kyrians.
+
+                The souls sent to Bastion by the Arbiter are ones that have been deemed noble enough and who felt a calling to some form of service in life. The noble kyrian shepherd the souls of the dead to Oribos so that they can be judged by the impassive Arbiter before being sent to their final destinations.
+            ]=],
+        },
+        {
+            title = "Aspirants",
+            text = [=[
+                The origins of our Aspirants are diverse. but they are united in singular purpose here in Bastion: to prove worthy and Ascend so other souls may be carried by their wings.
+
+                Fresh souls who arrive in Bastion are given new physical forms, for which they become wingless Kyrian Aspirants. They spend eons of training, meditating, and reflecting on themselves through combat and other means to shed their burdens. Anima-fueled automatons called Centurions are responsible for drilling Aspirants in meditative combat, but originally all kyrians trained fighting against the fauna of Bastion. As kyrian shed the burdens of their past lives, physical manifestations of their tormented thoughts are expelled from their bodies. The kyrian must strike these manifestations down in order to cleanse themselves and reach ascendance.
+
+                Within the Aspirant's Crucible, Aspirants go through a final rite in the Chamber of First Reflection that lets others know they are ready to begin the Five Rites. This initial rite is called the First Cleansing.
+
+                Aspirants venture through five temples and learn their virtues: Purity, Courage, Humility, Wisdom, and Loyalty (now Devotion) in that order. This journey known as the Five Rites may encompass eons. When aspirants are ready, they will ascend. Kyrestia awaits aspirants at the end of this long road, for it is she who grants aspirants the gift of flight and charges kyrian with their most sacred task. Aspirants shed their memories at the Temple of Purity, the justification for this being that they must ferry souls without judgment. The memories of other worlds and all kyrians are kept within the Eonian Archives, another name for the Temple of Wisdom, where the former are processed upon arrival into Bastion but the memories of kyrians are collected in the Mnemonic Locus, to be observed within the Walk of Recollection. The memories of the Archon, Paragons, and Hands are seemingly only viewed in the Vault of the Archon. The Temple of Humility is a center of instruction on the duties of kyrians. The final step for an aspirant to ascend is to travel to the living world and ferry their first soul. The opening of these portals is done at the Court of Elation's Exaltion Rise, through a ritual that requires lighting four censers of Discipline, Service, Spirit, and Faith.
+            ]=],
+        },
+        {
+            title = "Ascended",
+            text = [=[
+                It is our Ascended [sic] arms that carry the dead from their mortal forms. Our mission is one to service -- carrying souls to Oribos and placing them before the Arbiter.
+
+                The Aspirants who surpass their trials join a higher calling beside Kyrestia the Firstborne, first among the kyrian, earning their wings and joining the ranks of the Ascended. At this point, they become ready for an eternity of service as a spirit healer, or one of a couple of other paths. Ascension is done through the Crest of Ascension, originally created with the assistance of the Night Fae and a Vessel of Ardenweald, which contains the powers of the Grove of Awakening within an animacone through the self-sacrifice of a fae. The new Crest of Ascension was made by Mikanikos using a new vessel, but also the heart of Margrave Gharmal that contains the power of fleshcrafting of the House of Constructs and the Seal of Contrition, a venthyr artifact created by Mindscorched Alwin that purged sins from souls quickly but didn't produce much anima. New Ascended will now contain not only their traditional power of all five temples and the vessel of Ardenweald, but also strength from Maldraxxus and purity from Revendreth. These wings are not impervious however, and other beings such as necromancers from Maldraxxus can use their magic to corrode their wings.
+            ]=],
+        },
+        {
+            title = "Watchers",
+            text = [=[
+                Spirit Healers are true kyrian called Watchers whose role is to eternally evaluate souls. If the Watchers deem the soul ready, they will call forth a kyrian Bearer to come and bring their soul to the Shadowlands. If they aren't ready, the Watchers return them to life.
+
+                The Watchers linger at the edge of the Veil and greet mortal souls into the Shadowlands, and are able to weigh that soul by peering into its existence and judge whether it is their time. This burdens the Watcher with that soul's memories, and thus see and know things that weigh heavy in their mind; this role is only for the strong of heart who can endure with the Purpose in mind at all times. The Kyrian will know souls, and their deeds, with a gaze of compassion. If the soul is tethered by a sufficiently powerful force, the Watcher nudges the soul back into the mortal plane or the soul is given over to the force that claims it; this includes returning lich souls to their phylactery, allowing souls to be taken by the Lich King or Val'kyr, and more. It is the Watcher's gaze that determines when a mortal's existence is fated to end.
+
+                The Watchers belong to the Temple of Purity.
+            ]=],
+        },
+        {
+            title = "Bearers",
+            text = [=[
+                The Bearers perform the vital task of bearing souls across the Veil to Oribos. They see countless worlds beyond the Shadowlands and encounter beings of all shapes and sizes that will be carried to Oribos to serve the Purpose. The Bearers belong to the Temple of Courage.
+            ]=],
+        },
+        {
+            title = "Collectors",
+            text = [=[
+                Collectors are the Ascended who alongside the Stewards maintain the realm and contribute to all of Bastion's great works. They are responsible for the collection and ordering of anima in Bastion. There are many Collectors, but no two are the same. A Collector may take the form of a Forgelite, led by the steward Forgelite Prime Mikanikos, or perhaps a scholar. They craft armor, furnishings, carve statues, build fantastic works of architecture, and write our many stories and songs. They weave masterful works from anima itself. They are great craftsmen and musicians. A Collector will, over the course of their eternity, dedicate themselves to honing their skill and perfecting the arts of their choice. Only they know how to utilize the Anima Condenser, the key of the centurions. Collectors are based in the Terrace of the Collectors and the Eternal Forge. The Collectors belong to the Temple of Wisdom.
+            ]=],
+        },
+        {
+            title = "Paragons and Hands",
+            text = [=[
+                Each of the five temples is presided over by a Paragon. These ancient beings demonstrate the ultimate expression of their respective virtue and are responsible for the care and training of all aspirants that enter their domain. Each is bolstered by their chosen Hand, selected for their excellence in service to their temple.
+
+                Paragons can choose to personally train aspirants if they wish. However, such hands-on work is considered beneath their station and at best, a highly unusual action.
+            ]=],
+        },
+        {
+            title = "Forsworn",
+            text = [=[
+                Determination is the key to inspiring others to follow. Faithless are those who quit the field when the way ahead becomes darkest.
+
+                Rarely, an Aspirant will fail to complete a rite of passage and darken into one of the Forsworn, who wander the plains of Bastion to lament and can spread doubt like a disease if left unchecked. Aspirants who fall into doubt, are unwilling to part with their memories, or fail to meet the Archon's standards otherwise and cannot achieve ascension change and have their skin and hair darken from bright azure blue to darker purple. Normally, the Aspirant is able to return to their purified state, but if they cannot, they are exiled from Bastion and the Arbiter judges them again.
+
+                Many of the ascended who once served Bastion have become Forsworn and have wholly turned against all that the kyrian stand for.
+
+                While kyrian aspirants had to wait patiently during the anima drought for their overdue ascension, the Forsworn have been unafraid to grant their faithful wings.
+            ]=],
+        },
+        {
+            title = "Mawsworn",
+            text = [=[
+                Even the most sinful souls, who had failed to find redemption in Revendreth and are cast into the Maw for eternity, or were sent there directly by the Arbiter, are transformed into Maw-corrupted kyrian after pledging their allegiance to the Jailer or been forcibly corrupted by the Maw and Helya, thus joining the ranks of the Mawsworn.
+            ]=],
+        },
+    },
+    -- Foldable History archives unlock progressively by paragraph chunk. Add `zones = { "Zone Name" }` for zone-scoped kills.
+    history = {
+        {
+            title = "History",
+            -- Mentioned: Agthia, Void, In Agthia's Memory, Mercia, devourer, Elysian Hold
+            -- zones = { "" },
+            text = [=[
+                Eons ago Agthia, Paragon of Courage led the kyrian to save all of Bastion and the Shadowlands from the Void's attempted invasion of the Shadowlands. Similarly, eons ago the first Paragon of Humility Mercia fell after an invasion of devourers so great that they were forced to retreat to Elysian Hold, and Mercia sacrificed herself.
+
+                When Odyn gazed into the Shadowlands, he was inspired by the kyrian to create the Val'kyr.
+            ]=],
+        },
+        {
+            title = "Recent upheaval",
+            -- Mentioned: Arbiter, Maw, Shadowlands, Bolvar, Sylvanas, Azeroth
+            -- zones = { "" },
+            text = [=[
+                With the Arbiter put into a slumber, souls begin to plunge into the Maw, and an upheaval begins to doom the Shadowlands. Scores of aspiring kyrian find themselves unable to continue their journey to ascension. Their numbers are now dwindling, and their duty to ferry souls to eternity is in jeopardy.
+
+                After Bolvar's defeat by Sylvanas and the shattering of the veil between the Shadowlands and Azeroth, Mawsworn kyrian entered Azeroth and took king Anduin and other leaders of Azeroth to the Maw. The Scourge and the Cult of the Damned are emboldened and are made new minions of The Jailer by a message brought by Herald Dalora. Mawsworn Soulbearers raise undead bosses in Icecrown.
+
+                A schism is torn in the ranks of the kyrian by The Jailer's schemes. Devos fell into rebellion after being overwhelmed by doubt from Uther's troubling past, she listened to the Jailer's words and is aided in her rebellion by the darkest powers of the Shadowlands. She has the goal of destroying the Archon and for the Forsworn to forge a new path for Bastion.
+
+                The Mawsworn hold Forsworn captive inside Perdition Hold in the Maw, transforming them against their will. Normal kyrian are drowned in Gorgoa: River of Souls by Helya until they break and join the Mawsworn's ranks.
+            ]=],
+        },
+    },
+})
+-- === END: kyrian ===
+
+-- === ENTRY: kareshi_automaton ===
+-- generated: fb5dd2f2df7d
+NS.RegisterSpecies("kareshi_automaton", {
+    kind = "species",
+    title = "K'areshi automaton",
+    subtitle = "Species",
+    source = "K'areshi automaton",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "k'areshi automaton" },
+    facts = {},
+    summary = [=[
+        The K'areshi automatons are armored mechanical machines used by the Shadowguard ethereals. They made their first appearance during the war on K'aresh, when the Shadowguard attacked Tazavesh, and could be found among the invaders of the Archival Assault. They were later seen protecting the Shadowguard settlements across K'aresh, and fought alongside Nexus-King Salhadaar in Manaforge Omega.
+
+        Within Manaforge Omega, the Plexus Sentinel ensured that energy from the shattered world of K'aresh was cleanly filtered into the manaforge's central chamber, and acted as the first line of defense.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: kareshi_automaton ===

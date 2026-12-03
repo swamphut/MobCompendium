@@ -2443,8 +2443,183 @@
       "mobsAdded": 26,
       "mobsExisting": 6,
       "speciesAdded": 0
+    },
+    "Ardenweald mobs": {
+      "completedAt": "2026-12-03T11:13:56.620Z",
+      "targetFile": "Ardenweald.lua",
+      "mobsAdded": 466,
+      "mobsExisting": 3,
+      "speciesAdded": 22
+    },
+    "Bastion mobs": {
+      "completedAt": "2026-12-03T11:14:14.612Z",
+      "targetFile": "Bastion.lua",
+      "mobsAdded": 442,
+      "mobsExisting": 3,
+      "speciesAdded": 14
+    },
+    "Ember Court mobs": {
+      "completedAt": "2026-12-03T11:14:17.402Z",
+      "targetFile": "EmberCourt.lua",
+      "mobsAdded": 56,
+      "mobsExisting": 0,
+      "speciesAdded": 9
+    },
+    "Korthia mobs": {
+      "completedAt": "2026-12-03T11:14:23.068Z",
+      "targetFile": "Korthia.lua",
+      "mobsAdded": 129,
+      "mobsExisting": 1,
+      "speciesAdded": 14
+    },
+    "Maldraxxus mobs": {
+      "completedAt": "2026-12-03T11:14:44.583Z",
+      "targetFile": "Maldraxxus.lua",
+      "mobsAdded": 509,
+      "mobsExisting": 13,
+      "speciesAdded": 7
+    },
+    "Oribos mobs": {
+      "completedAt": "2026-12-03T11:14:45.569Z",
+      "targetFile": "Oribos.lua",
+      "mobsAdded": 10,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "Revendreth mobs": {
+      "completedAt": "2026-12-03T11:15:08.461Z",
+      "targetFile": "Revendreth.lua",
+      "mobsAdded": 559,
+      "mobsExisting": 10,
+      "speciesAdded": 2
+    },
+    "Seat of the Primus mobs": {
+      "completedAt": "2026-12-03T11:15:09.384Z",
+      "targetFile": "SeatOfThePrimus.lua",
+      "mobsAdded": 4,
+      "mobsExisting": 0,
+      "speciesAdded": 0
+    },
+    "Sinfall mobs": {
+      "completedAt": "2026-12-03T11:15:10.289Z",
+      "targetFile": "Sinfall.lua",
+      "mobsAdded": 3,
+      "mobsExisting": 2,
+      "speciesAdded": 0
+    },
+    "The Maw mobs": {
+      "completedAt": "2026-12-03T11:15:25.767Z",
+      "targetFile": "Maw.lua",
+      "mobsAdded": 385,
+      "mobsExisting": 12,
+      "speciesAdded": 2
+    },
+    "Zereth Mortis mobs": {
+      "completedAt": "2026-12-03T11:15:38.409Z",
+      "targetFile": "ZerethMortis.lua",
+      "mobsAdded": 320,
+      "mobsExisting": 3,
+      "speciesAdded": 16
+    },
+    "Escape from the Maw mobs": {
+      "completedAt": "2026-12-03T11:15:40.047Z",
+      "targetFile": "Maw.lua",
+      "mobsAdded": 22,
+      "mobsExisting": 7,
+      "speciesAdded": 0
+    },
+    "Castle Nathria mobs": {
+      "completedAt": "2026-12-03T11:15:44.747Z",
+      "targetFile": "CastleNathria.lua",
+      "mobsAdded": 95,
+      "mobsExisting": 2,
+      "speciesAdded": 3
+    },
+    "Halls of Atonement mobs": {
+      "completedAt": "2026-12-03T11:15:46.414Z",
+      "targetFile": "HallsOfAtonement.lua",
+      "mobsAdded": 24,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Mists of Tirna Scithe mobs": {
+      "completedAt": "2026-12-03T11:15:48.069Z",
+      "targetFile": "MistsOfTirnaScithe.lua",
+      "mobsAdded": 27,
+      "mobsExisting": 4,
+      "speciesAdded": 0
+    },
+    "Necrotic Wake mobs": {
+      "completedAt": "2026-12-03T11:15:50.587Z",
+      "targetFile": "NecroticWake.lua",
+      "mobsAdded": 34,
+      "mobsExisting": 10,
+      "speciesAdded": 0
+    },
+    "Other Side mobs": {
+      "completedAt": "2026-12-03T11:15:52.524Z",
+      "targetFile": "OtherSide.lua",
+      "mobsAdded": 34,
+      "mobsExisting": 4,
+      "speciesAdded": 1
+    },
+    "Plaguefall mobs": {
+      "completedAt": "2026-12-03T11:15:54.908Z",
+      "targetFile": "Plaguefall.lua",
+      "mobsAdded": 47,
+      "mobsExisting": 6,
+      "speciesAdded": 0
+    },
+    "Sanctum of Domination mobs": {
+      "completedAt": "2026-12-03T11:15:58.700Z",
+      "targetFile": "SanctumOfDomination.lua",
+      "mobsAdded": 86,
+      "mobsExisting": 9,
+      "speciesAdded": 0
+    },
+    "Sanguine Depths mobs": {
+      "completedAt": "2026-12-03T11:16:00.397Z",
+      "targetFile": "SanguineDepths.lua",
+      "mobsAdded": 28,
+      "mobsExisting": 6,
+      "speciesAdded": 0
+    },
+    "Sepulcher of the First Ones mobs": {
+      "completedAt": "2026-12-03T11:16:04.236Z",
+      "targetFile": "SepulcherOfTheFirstOnes.lua",
+      "mobsAdded": 83,
+      "mobsExisting": 5,
+      "speciesAdded": 0
+    },
+    "Spires of Ascension mobs": {
+      "completedAt": "2026-12-03T11:16:05.853Z",
+      "targetFile": "SpiresOfAscension.lua",
+      "mobsAdded": 24,
+      "mobsExisting": 4,
+      "speciesAdded": 0
+    },
+    "Tazavesh, the Veiled Market mobs": {
+      "completedAt": "2026-12-03T11:16:09.789Z",
+      "targetFile": "TazaveshTheVeiledMarket.lua",
+      "mobsAdded": 76,
+      "mobsExisting": 5,
+      "speciesAdded": 4
+    },
+    "Theater of Pain mobs": {
+      "completedAt": "2026-12-03T11:16:11.488Z",
+      "targetFile": "TheaterOfPain.lua",
+      "mobsAdded": 35,
+      "mobsExisting": 5,
+      "speciesAdded": 0
+    },
+    "Torghast, Tower of the Damned mobs": {
+      "completedAt": "2026-12-03T11:16:19.335Z",
+      "targetFile": "TorghastTowerOfTheDamned.lua",
+      "mobsAdded": 195,
+      "mobsExisting": 19,
+      "speciesAdded": 0
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-03T10:47:12.317Z"
+  "updatedAt": "2026-12-03T11:16:19.335Z"
 }

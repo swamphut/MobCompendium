@@ -498,3 +498,41 @@ NS.RegisterSpecies("jellyfish", {
     },
 })
 -- === END: jellyfish ===
+
+-- === ENTRY: jiro ===
+-- generated: f41734294a3b
+NS.RegisterSpecies("jiro", {
+    kind = "species",
+    title = "Jiro",
+    subtitle = "Species",
+    source = "Jiro",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "jiro" },
+    facts = {},
+    summary = [=[
+        The jiro are a race of small automa workers who repair and harmonize Zereth Mortis. They are more quirky, independent, and sentient than their larger kin, which they assist to operate properly. They cluster together in small collectives of linked individuals, named "circles", with each group having their own name prefix and purpose. If they are severed from their circle, the jiro are no longer stable and become a danger to the order of the realm, or are exiled by their brethren. When under attack, they can empower the larger Jiro Prime to restore order.
+
+        They use neomotes, a necessary creation component, along with Compilation Nodules and Composition Motes to complete their work across the realm of the First Ones. The crescendals are powerful tools created by automa and given to jiro when work is hard or important. It can be used to analyse and collect informations.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                During the war against the Jailer, many jiro were corrupted by Domination magic and joined the ranks of the Mawsworn to serve Zovaal the Jailer. When the Primus opened a portal to Zereth Mortis, devourers found their way into the realm and attacked the jiro to consume them. Without the automa to protect them, the jiro extracted the magic from the devourers' flesh, using their powers to protect themselves.
+            ]=],
+        },
+        {
+            title = "Circles",
+            text = [=[
+                - Circle Koh
+                - Circle Olea
+            ]=],
+        },
+        {
+            title = "Toys",
+            text = [=[- Jiro Circle of Song is sold by Olea Manu for 100 Cyphers of the First Ones.]=],
+        },
+    },
+})
+-- === END: jiro ===

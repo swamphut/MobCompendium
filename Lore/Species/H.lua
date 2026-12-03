@@ -2132,3 +2132,43 @@ NS.RegisterSpecies("helhound", {
     },
 })
 -- === END: helhound ===
+
+-- === ENTRY: husk ===
+-- generated: 56bc9ebfdf7d
+NS.RegisterSpecies("husk", {
+    kind = "species",
+    title = "Husk",
+    subtitle = "Species",
+    source = "Husk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "husk" },
+    facts = {},
+    summary = [=[Husks are a type of undead creature in the Maw.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: husk ===
+
+-- === ENTRY: helicid ===
+-- generated: 5aeca95beae0
+NS.RegisterSpecies("helicid", {
+    kind = "species",
+    title = "Helicid",
+    subtitle = "Species",
+    source = "Helicid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "helicid" },
+    facts = {},
+    summary = [=[
+        Helicids are snail-like protoforms native to Zereth Mortis. Some variants retreat into their shells to reduce damage and use sticky mucus to slow opponents.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Helicids are tameable by hunters as part of the Carapid exotic pet family.]=],
+        },
+    },
+})
+-- === END: helicid ===

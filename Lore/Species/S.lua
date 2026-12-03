@@ -5461,3 +5461,424 @@ NS.RegisterSpecies("sabertusk", {
     },
 })
 -- === END: sabertusk ===
+
+-- === ENTRY: shadowstalker ===
+-- generated: 2eac1b7abfa5
+NS.RegisterSpecies("shadowstalker", {
+    kind = "species",
+    title = "Shadowstalker",
+    subtitle = "Species",
+    source = "Shadowstalker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shadowstalker" },
+    facts = {},
+    summary = [=[
+        Shadowstalkers are large cats found in Ardenweald. They are cunning, careful, and stealthy. When a shadowstalker population grows too quickly, the Night Fae call a hunt to cull their numbers. As a result of starvation brought on by the anima drought, hungry shadowstalkers began preying on souls and attacking wildseeds in attempts to feed on their anima. They do not normally prey on gorm.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Shadowstalkers are tameable by hunters part of the Cat pet family.]=],
+        },
+    },
+})
+-- === END: shadowstalker ===
+
+-- === ENTRY: spriggan ===
+-- generated: f4c768042b2d
+NS.RegisterSpecies("spriggan", {
+    kind = "species",
+    title = "Spriggan",
+    subtitle = "Species",
+    source = "Spriggan",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "spriggan" },
+    facts = {},
+    summary = [=[
+        Spriggans (sometimes pluralized as spriggan) are a race of small, malicious creatures native to Ardenweald who live to create chaos. Some have heard the whispers of the death loa Mueh'zala and gleefully carry out his plans, while others are independent and simply revel in unleashing mischief and destruction upon Ardenweald's inhabitants. They cannot resist games, and the magical mischief they cause work similarly to faerie curses in that they must obey "the rules". They are seen regularly collaborating with boggarts, and appear to be taking orders from Mueh'zala. Despite all this, they are not entirely evil. They sometimes help people, by mending shoes, growing fields, reuniting lost loves, but rarely get praise in return.
+
+        The Sicklethorn spriggans are found in the Garden of Night, the Blackthorn spriggans are found in the Gossamer Cliffs, the Bristlecone spriggans are found in Mistveil Tangle, the Brittlebark spriggans are found in the Grove of Memory, the Gnarlbranch spriggans are found in Glitterfall Heights, and some nameless spriggans are found in Spirit Glen.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: spriggan ===
+
+-- === ENTRY: sylvar ===
+-- generated: 63665ad2f04d
+NS.RegisterSpecies("sylvar", {
+    kind = "species",
+    title = "Sylvar",
+    subtitle = "Species",
+    source = "Sylvar",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sylvar" },
+    facts = {
+        { "Leader", "Winter Queen" },
+        { "Environment", "Forests, groves" },
+        { "Faction", "Night Fae Covenant, Court of Night, Wild Hunt" },
+    },
+    summary = [=[
+        The sylvar (also pluralized as sylvari) are a satyr-like race of the Night Fae Covenant in Ardenweald. Graceful and loyal, the sylvar serve as crafters and enchanters who create tools, foci, and magical objects to maintain the ebb and flow of existence in Ardenweald.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: sylvar ===
+
+-- === ENTRY: steward ===
+-- generated: 2d4a285a0aa5
+NS.RegisterSpecies("steward", {
+    kind = "species",
+    title = "Steward",
+    subtitle = "Species",
+    source = "Steward",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "steward" },
+    facts = {
+        { "Leader", "Mikanikos" },
+        { "Faction", "Kyrian Covenant; Forsworn" },
+    },
+    summary = [=[
+        Stewards are owl-like beings native to Bastion in the Shadowlands. Born of the magic of Death, they serve as groundskeepers and artificers who keep Bastion pristine, assemble anima-fueled automatons known as Centurions, fix anything broken, and offer companionship and support to the kyrian. Stewards exist solely to aid the kyrian, and they become rather depressed if they can't perform their duties. Each steward dotes on a "Paragon" and keeps mementos of their achievements. Mikanikos, the Forgelite Prime, is considered the smartest of all stewards. They are skilled in forging, serving, combat, and otherwise.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: steward ===
+
+-- === ENTRY: stoneborn ===
+-- generated: 6cb5e544cd97
+NS.RegisterSpecies("stoneborn", {
+    kind = "species",
+    title = "Stoneborn",
+    subtitle = "Species",
+    source = "Stoneborn",
+    aliases = { "gravewing" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stoneborn" },
+    facts = {
+        { "Leader", "General Draven" },
+        { "Faction", "The Stone Legion, Darkwing, Venthyr Covenant" },
+    },
+    summary = [=[
+        The stoneborn, also known as gargoyles, are winged stone constructs who serve the venthyr of Revendreth as soldiers and guards.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                As their name implies, stoneborn are carved from stone and then awakened by being infused with anima. When deprived of anima or when their services are no longer required, they return to their natural stone form but can be reawakened at a later date. It is implied that they are fully conscious while in this state.
+
+                Stoneborn serve their venthyr masters with a sense of infallible loyalty forged over a lifetime of fighting side by side. Most stoneborn serve Sire Denathrius as members of the Stone Legion under the command of the Stone Legion Generals and are responsible for protecting Revendreth, keeping order in each of the Wards, and purging manifestations. The Darkwing have instead sided with Prince Renathal's rebellion under General Draven. After the events of the rebellion, the return of the nathrezim to Revendreth, and the Stonewright's allegiance to Renathal, the stoneborn are operating as the Stone Legion once more.
+
+                The first stoneborn were created by the Stonewright long ago to defend Revendreth against the Light's invasion, as the Maldraxxi did not rise up to defend Revendreth during that event. The Stonewright sees each stoneborn as her "stonechild", and they, in turn, view her as their mother. Prince Renathal remembers when the first stoneborn were made by the Stonewright. Stoneborn refer to each other as "stonebrother" and "stone sister".
+
+                The venthyr carve stoneborn into different shapes because diversity in form allows for diversity in strategy; their different shapes give them different purpose. The most common humanoid type is called stoneborn brutes. In battle, brutes bludgeon their enemies with an array of martial weapon skills or use their unparalleled mobility to outflank them. A larger, unnamed type resemble felbats and move on all fours while on the ground. A third type is the gravewings (somewhat confusingly also called "stoneborn brutes" by one source), which act as flying mounts for the venthyr. Gravewings are fearless and nearly indestructible and were reawakened by the Stonewright after anima began flowing again in Sinfall.
+
+                Stone fiends, gargon, and dredbats are made in the same way as stoneborn, but gargons and dredbats lack the stoneborn's intelligence. Stone fiends are sometimes considered stoneborn.
+            ]=],
+        },
+    },
+})
+-- === END: stoneborn ===
+
+-- === ENTRY: sinstone_golem ===
+-- generated: 185d044fd58b
+NS.RegisterSpecies("sinstone_golem", {
+    kind = "species",
+    title = "Sinstone golem",
+    subtitle = "Species",
+    source = "Sinstone golem",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sinstone golem" },
+    facts = {},
+    summary = [=[
+        Sinstone golems (or sinstone constructs) are golems made out of sinstones, found in Revendreth. They are generated through the unresolved sins of those souls who failed their redemption and were condemned to the Maw. They can grow more powerful if exposed to anima. Sinstone fragments—which naturally contain anima—eventually amalgam into golems on their own, but the venthyr can use alchemy to accelerate the process. The nature of the golem depends on the sins contained in the fragments: some strengthen the amalgamation, while others increase its resilience.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: sinstone_golem ===
+
+-- === ENTRY: stone_fiend ===
+-- generated: 5e78d43176f6
+NS.RegisterSpecies("stone_fiend", {
+    kind = "species",
+    title = "Stone fiend",
+    subtitle = "Species",
+    source = "Stone fiend",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "stone fiend" },
+    facts = {},
+    summary = [=[
+        Stone fiends, referred to as Stoneborn Messengers, are small stoneborn gargoyles found in Revendreth made in the same manner as other stoneborn.
+
+        They primarily serve as messengers for venthyr, with Temel having various and more important roles throughout Revendreth. Others are part of the Stone Legion or Darkwing. They keep track of famous venthyr they have encountered.
+
+        The stone fiends also serve as flight masters for all of Revendreth, styled "Couriers".
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named stone fiends",
+            text = [=[
+                - Temel
+                - Lemet
+                - Courier Gevoraal - Pridefall Hamlet
+                - Courier Rehkaash - Absolution Crypt
+                - Courier Tarehaar - Old Gate
+                - Courier Rokalai - Darkhaven
+                - Courier Skraal - Menagerie of the Master
+                - Courier Rabatur - Wanecrypt Hill
+                - Courier Chip - Charred Ramparts
+                - Courier Dreadcarrier - Dominance Keep
+                - Courier Shaal - Sanctuary of the Mad
+                - Courier Snaggle - Sinfall
+            ]=],
+        },
+        {
+            title = "Companions",
+            text = [=[
+                - Court Messenger Scroll is bought from Court of Harvesters vendors at for .
+                - Dal's Courier Badge is obtained from opening a cage in the Chalice District after completing A Stolen Stone Fiend.
+                - Trapped Stonefiend has a chance to drop from Bleakwood Chest in Revendreth.
+            ]=],
+        },
+    },
+})
+-- === END: stone_fiend ===
+
+-- === ENTRY: soul_seeker ===
+-- generated: 00f50c6fe42e
+NS.RegisterSpecies("soul_seeker", {
+    kind = "species",
+    title = "Soul seeker",
+    subtitle = "Species",
+    source = "Soul seeker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "soul seeker" },
+    facts = {},
+    summary = [=[
+        Soul seekers (or soulseekers) act as eyes for the Jailer. They keep an ever-watchful gaze over the Maw for any suspicious activity and will eliminate intruders—no questions asked. The greatest of them is the Eye of the Jailer itself, which keeps watch over the entire Maw and commands many lesser soulseekers.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: soul_seeker ===
+
+-- === ENTRY: shardhide ===
+-- generated: acf5748e54a1
+NS.RegisterSpecies("shardhide", {
+    kind = "species",
+    title = "Shardhide",
+    subtitle = "Species",
+    source = "Shardhide",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shardhide" },
+    facts = {},
+    summary = [=[
+        Shardhides are a type of beast found in Korthia. Enveloped in calloused hides and armed with vicious claws, these lumbering beasts ferociously fight anyone who encroaches on their territory.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Shardhides were among the few hardy species to survive when Korthia was pulled into the Maw. The bright colors of Korthian wildlife indicate that they have either few predators or are tough enough to fight back, while some shardhides hide easily in the underbrush, and tamed ones are rare. The Mauler's Outlook is the home of many of them. Malbog has preyed on the animals in the stables at Keeper's Respite, and Kah-Bear is skilled at tracking her own kind. Older shardhides like Darkmaul can be relatively tame around Korthians.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Shardhides are tameable by hunters as part of the scalehide pet family.]=],
+        },
+    },
+})
+-- === END: shardhide ===
+
+-- === ENTRY: soul_eater ===
+-- generated: b484a549a833
+NS.RegisterSpecies("soul_eater", {
+    kind = "species",
+    title = "Soul eater",
+    subtitle = "Species",
+    source = "Soul eater",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "soul eater" },
+    facts = {},
+    summary = [=[
+        Soul eaters (sometimes written as soul-eaters), also called shadebeasts, are beasts that lurk in the Maw. They prey with wicked talons, relishing the screams of their victims before consuming them soul and all. There are two types of soul eaters: winged soul eaters as well as those without wings. They were once considered apex predators before the creation of the Mawsworn.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: soul_eater ===
+
+-- === ENTRY: shadehound ===
+-- generated: 84bdd52d198b
+NS.RegisterSpecies("shadehound", {
+    kind = "species",
+    title = "Shadehound",
+    subtitle = "Species",
+    source = "Shadehound",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "shadehound" },
+    facts = {},
+    summary = [=[
+        Shadehounds are magical beasts created using powerful runic magic notably deep within the Beastwarrens of the Maw. They are created by joining armored husks made of metal forged from Stygia and willing souls together. Their armor plating is covered in slowly shifting and flowing runes. Their fur can spontaneously combust.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Shadehounds are tameable by hunters as part of the Hound pet family.]=],
+        },
+    },
+})
+-- === END: shadehound ===
+
+-- === ENTRY: soul_rotted_flesh ===
+-- generated: e6e1330883a5
+NS.RegisterSpecies("soul_rotted_flesh", {
+    kind = "species",
+    title = "Soul-rotted flesh",
+    subtitle = "Species",
+    source = "Soul-rotted flesh",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "soul-rotted flesh" },
+    facts = {},
+    summary = [=[
+        Soul-rotted fleshes are huge, powerful creatures that patrol Maldraxxus. Similar to abominations, they are amalgamations of countless fallen warriors and make the earth tremble with every step they take.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Soul-Rotted Flesh",
+        },
+        {
+            name = "Soured-Flesh Growth",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[
+                - Champion Bloodrot
+                - Decadious
+                - Scunner
+            ]=],
+        },
+    },
+})
+-- === END: soul_rotted_flesh ===
+
+-- === ENTRY: sinrunner ===
+-- generated: b3d3c96dc066
+NS.RegisterSpecies("sinrunner", {
+    kind = "species",
+    title = "Sinrunner",
+    subtitle = "Species",
+    source = "Sinrunner",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "sinrunner" },
+    facts = {},
+    summary = [=[
+        Sinrunners (affectionately called death ponies by some dredgers) are a type of black horse found in Revendreth. The venthyr use them as mounts or to pull their carriages throughout the realm, and the dredgers use them as a quick taxi service as well. Sinrunners were once the steeds of dark souls, carried in the wake of either their sins or their masters' sins to Revendreth. While some chose to run free, many continue to serve darkness in death as they did in life. Superstitious venthyr use sinrunner horseshoes as luck amulets.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Like other horses, sinrunners are tamable by hunters as part of the courser family.]=],
+        },
+    },
+})
+-- === END: sinrunner ===
+
+-- === ENTRY: scarabid ===
+-- generated: a284fcc973cc
+NS.RegisterSpecies("scarabid", {
+    kind = "species",
+    title = "Scarabid",
+    subtitle = "Species",
+    source = "Scarabid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "scarabid" },
+    facts = {},
+    summary = [=[
+        Scarabids are protoform beetles found in Zereth Mortis. They can be synthesized in the Protoform Forge using Scarabid Lattices. Some of the smaller scarabids of Zereth Mortis have metallic outer shells to protect themselves which makes them very resilient. The red coloring on the Fierce Scarabid lets potential opponents know it is not to be trifled with. While the Emerald Scarabid's brightly colored shell makes it more interesting to potential mates. Unfortunately, this also makes them interesting to potential predators.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Scarabids are tameable by hunters as part of the Beetle pet family.]=],
+        },
+    },
+})
+-- === END: scarabid ===
+
+-- === ENTRY: spraybot ===
+-- generated: 3578ba39a46f
+NS.RegisterSpecies("spraybot", {
+    kind = "species",
+    title = "Spraybot",
+    subtitle = "Species",
+    source = "Spraybot",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "spraybot" },
+    facts = {},
+    summary = [=[
+        Spraybots (or spray bots) are small mechanical robots from Mechagon Island. They are capable of showering their target in colored paint, grease, or water spray.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Malfunctioning Microbot can be caught from pet battles on Mechagon Island.
+                - Spraybot 0D has a chance to drop from The Kleptoboss on Mechagon Island.
+            ]=],
+        },
+        {
+            title = "Items",
+            text = [=[
+                - Blue Spraybot
+                - Green Spraybot
+                - Orange Spraybot
+            ]=],
+        },
+    },
+})
+-- === END: spraybot ===
+
+-- === ENTRY: skrat ===
+-- generated: ed383ab8effa
+NS.RegisterSpecies("skrat", {
+    kind = "species",
+    title = "Skrat",
+    subtitle = "Species",
+    source = "Skrat",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "skrat" },
+    facts = {},
+    summary = [=[
+        Skrats are critters in Tazavesh, the Veiled Market and K'aresh. They are both poisonous and venomous, and are an especially invasive species, in that they can reproduce with only a sole skrat, and consume almost anything.
+
+        The purrkin hunt the invasive skrats in the Veiled Market.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: skrat ===

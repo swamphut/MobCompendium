@@ -3144,13 +3144,13 @@ NS.RegisterSpecies("murghoul", {
 -- === END: murghoul ===
 
 -- === ENTRY: maldraxxi ===
--- generated: d1d32932b490
+-- generated: be895e816710
 NS.RegisterSpecies("maldraxxi", {
     kind = "species",
     title = "Maldraxxi",
     subtitle = "Species",
     source = "Maldraxxi",
-    aliases = { "maldraxxi_skeleton", "abomination_leftover" },
+    aliases = { "maldraxxi_skeleton", "abomination_leftover", "maldraxxi_necromancer", "maldraxxi_abomination", "maldraxxi_gladiator", "maldraxxi_scientist" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "maldraxxi" },
     facts = {
@@ -3646,3 +3646,327 @@ NS.RegisterSpecies("mawfiend", {
     },
 })
 -- === END: mawfiend ===
+
+-- === ENTRY: maw_caster ===
+-- generated: dd05f9a9f97e
+NS.RegisterSpecies("maw_caster", {
+    kind = "species",
+    title = "Maw caster",
+    subtitle = "Species",
+    source = "Maw caster",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "maw caster" },
+    facts = {},
+    summary = [=[Maw casters (or Maw guard casters) are floating humanoid Mawsworn.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: maw_caster ===
+
+-- === ENTRY: mawsworn_construct ===
+-- generated: 6584e12453c4
+NS.RegisterSpecies("mawsworn_construct", {
+    kind = "species",
+    title = "Mawsworn construct",
+    subtitle = "Species",
+    source = "Mawsworn construct",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mawsworn construct" },
+    facts = {},
+    summary = [=[Mawsworn constructs are golems found among Mawsworn forces.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mawsworn_construct ===
+
+-- === ENTRY: mawsworn ===
+-- generated: 0053a05857c7
+NS.RegisterSpecies("mawsworn", {
+    kind = "faction",
+    title = "Mawsworn",
+    subtitle = "Faction",
+    source = "Mawsworn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mawsworn" },
+    facts = {
+        { "Leader", "None" },
+        { "Affiliation", "Independent" },
+        { "Faction", "Neutral" },
+    },
+    summary = [=[
+        The Mawsworn are minions who serve Zovaal the Jailer in the Maw. They bring pain and punishment to the most wicked of souls. These soldiers are the very worst the damned have to offer: the result of the Jailer torturing mortal souls until only a mere shade of their former glory remains and they willingly serve their tormentor for eternity, all begin as empty suits of armor forged at Zovaal's Cauldron, and then are infused with a decrepit shade to be brought to "life".
+
+        The size of the Mawsworn army rivals that of the Burning Legion, and with the soul-river Gorgoa overflowing, their ranks continue to swell. The Mawsworn's weapons and armor were designed by the Runecarver against his will.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                In the deepest depths of the Shadowlands lies the inescapable Maw. The wretched souls imprisoned in this hopeless realm are the unforgiven and irredeemable. They are imprisoned forever and suffer without end, until they are twisted into a mere shade of their former glory. It is then that the tormented willingly serve their tormentor as the Mawsworn.
+
+                After she committed suicide at Icecrown, the soul of Sylvanas Windrunner was sent to the Maw and tortured by the Mawsworn until Zovaal intervened and revealed himself to her. Years later, when Zovaal instructed Sylvanas to start unleashing death and destruction on Azeroth, she complied and used her position as warchief to plunge Azeroth into the Fourth War, causing mass casualties and thereby feeding the Maw with even more new souls that could be conscripted into the Mawsworn army.
+
+                With the role of the Lich King having been ended by Sylvanas, the Mawsworn sent Herald Dalora to bring the message of the Jailer, and to embolden both the Scourge and the Cult of the Damned. To aid their offensive into Azeroth, Mawsworn Soulbearers raised fallen Scourge champions from the past in Icecrown. At the same time, a group of them captured Thrall, Baine Bloodhoof, Jaina Proudmoore, and Anduin Wrynn and took them to the Maw. The Mawsworn also attempted to capture Tyrande Whisperwind, but she slew her attackers. During the resurgence of the Scourge, both factions were supported by the Argent Crusade and the Knights of the Ebon Blade which led the offensive against them, and enlisted the aid of Horde and Alliance champions to fight against the Cult of the Damned. Seeking to strike a definite blow against the Mawsworn, Azeroth's heroes confronted and killed Herald Dalora in the Cathedral of Darkness.
+
+                When the heroes of Azeroth entered the Shadowlands, the death knights of the Ebon Blade who accompanied them were scattered, and their forces were already depleted after only mere moments there, losing a large number of their troops during their advance against the Mawsworn forces. After the adventurers saved the leader, they began charging a waystone to leave the Maw, an effort that was noticed by the Jailer and prompted him to send his Mawsworn armies to stop them. When the party was about to be overwhelmed, Anduin called down a barrier of holy magic which held off the Mawsworn long enough for the champions to escape to Oribos.
+
+                In order to claim the sigil of the Winter Queen, the Jailer sent his Mawsworn—led by Sylvanas herself—to invade Ardenweald. The covenants ultimately pushed the Mawsworn out of Ardenweald, but the dominated Anduin managed to breach the Heart of the Forest and steal the Winter Queen's sigil. Meanwhile, the Jailer's forces assaulted Oribos to claim yet another sigil, that of the Arbiter, but the covenants and the Knights of the Ebon Blade managed to hold off the attackers. After successfully claiming four of the five sigils, Zovaal began enacting his plan to escape the Maw, and Sylvanas personally commanded the Mawsworn defenses against the Maw Walkers who attempted to breach the Sanctum of Domination.
+
+                When Zovaal entered in Zereth Mortis, his Mawsworn quickly spread across the realm like a plague in search of a way into the Sepulcher of the First Ones. The Mawsworn initially laid siege to the Enlightened village of Haven, but the Jailer personally arrived to call off the attack since he believed that the place was of no consequence. They later used Domination to take control of automa, the realm's caretakers, and destroy the obelisks protecting the Forge of Afterlives.
+
+                Following the death of Zovaal at the Sepulcher of the First Ones, the Mawsworn remained active but leaderless, as Sylvanas confronted them during her penance to free all souls of the Maw.
+            ]=],
+        },
+        {
+            title = "Type of forces",
+            text = [=[
+                - Maw guard
+                - Maw caster
+                  - Mawsworn Shadowcasters in the Maw are powerful magic wielders, Mawsworn Shadowcasters lob powerful bolts of dark energy to destroy those who oppose the Jailer’s will.
+                - Mawsworn kyrian
+                  - Mawsworn Avengers in the Maw circle the skies above, these winged warriors use their spears to impale intruders.
+                - Charred behemoth
+                - Shade
+                - Shadehound
+                - Soul seeker
+                - Soul eater
+                - Maw necromancer
+                - Maw fog beast
+                - Husk
+                - Crawling hand
+                - Bone wraith
+                - Death elemental
+                - Mawsworn construct
+                - Automa
+
+                In Azeroth, the Scourge and the Cult of the Damned were emboldened by the message of the Jailer brought by Herald Dalora.
+            ]=],
+        },
+        {
+            title = "Allies",
+            text = [=[
+                - Venthyr, Stone Legion stoneborn, and nathrezim formerly under Denathrius
+                - Mueh'zala's forces including spriggans, boggarts and skeletal trolls
+                - Forsworn forces formerly under Devos and Helya
+                - Helsworn forces under Helya
+                - Maldraxxi forces
+                  - House of Rituals forces first under Margrave Sin'dane and then under Kel'Thuzad
+                  - House of Constructs forces formerly under Margrave Gharmal
+                  - House of the Chosen forces formerly under Margrave Vyraz
+                - Certain broker cartels collaborating with the factions above
+                  - Cartel Xy
+                  - Cartel Ku
+                  - Cartel Ba
+            ]=],
+        },
+        {
+            title = "Named",
+            text = [=[
+                - Herald Dalora
+                - Soulrender Dormazain
+                - Painsmith Raznal
+                - Fatescribe Roh-Kalo
+                - Dausegne
+                - Rygelon
+                - See Better to Be Lucky Than Dead
+            ]=],
+        },
+    },
+})
+-- === END: mawsworn ===
+
+-- === ENTRY: maw_guard ===
+-- generated: fc571daa7cc3
+NS.RegisterSpecies("maw_guard", {
+    kind = "species",
+    title = "Maw guard",
+    subtitle = "Species",
+    source = "Maw guard",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "maw guard" },
+    facts = {},
+    summary = [=[
+        Maw guards (or Mawguards) are humanoid Mawsworn. These Mawsworn begin as inanimate suits of armor, forged by the stygian smiths of Zovaal's Cauldron. Once fashioned, they await infusion of a decrepit shade to complete their genesis.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Armored Husk",
+        },
+        {
+            name = "Assassin",
+        },
+        {
+            name = "Crucible Overseer",
+        },
+        {
+            name = "Flameforge Enforcer",
+        },
+        {
+            name = "Flamewrath Soulshatterer",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: maw_guard ===
+
+-- === ENTRY: manifestation ===
+-- generated: bc6c1103d0a7
+NS.RegisterSpecies("manifestation", {
+    kind = "species",
+    title = "Manifestation",
+    subtitle = "Species",
+    source = "Manifestation",
+    aliases = { "memory" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "manifestation" },
+    facts = {},
+    summary = [=[
+        Manifestations (or memories) are aberrations found in Bastion, Revendreth, and the Maw.
+
+        In Bastion, shedding memories of life can result in dangerous creatures known as manifestations. As the Kyrian shed the burdens of their past lives, physical manifestations of their tormented thoughts are expelled from their bodies. Only by striking them down can the Kyrian cleanse themselves and achieve ascendance. Manifestations carry great power within them--power that may be purified and used in creations at the Eternal Forge. The echoes of fallen kyrian are also considered memories of that person, and while they sometimes continue serving in the ways their soul did in life, it is best to lay them to rest.
+
+        In Revendreth, manifestations are the result of unresolved issues made manifest in the process venthyr used to extract anima as well as produced when souls in Revendreth are unable to be tended to. These entities are dangerous if left unchecked, and must be purged by Stoneborn regularly.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As battle pets",
+            text = [=[
+                - Bottled Up Rage has a chance to drop from Manifestation of Wrath and Prideful Hulk in Revendreth.
+                - Contained Essence of Dread has a chance to drop from Eternas the Tormentor in the Maw.
+                - Vial of Roiling Emotions is a rare drop from Grand Proctor Beryllia in mythic Sanguine Depths.
+            ]=],
+        },
+    },
+})
+-- === END: manifestation ===
+
+-- === ENTRY: mad_scientist ===
+-- generated: 43403a301908
+NS.RegisterSpecies("mad_scientist", {
+    kind = "species",
+    title = "Mad scientist",
+    subtitle = "Species",
+    source = "Mad scientist",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mad scientist" },
+    facts = {},
+    summary = [=[
+        While "mad scientists", often referred as doctors, can come in any race and certainly are not exclusive to the Forsaken, Scourge, or Necrolords, the undead do have their own specific kind of mad scientist, typically male Forsaken alchemists who utilizes their on own strain of chemicals from tanks strapped to their backs. While some work with Sylvanas Windrunner to create an even deadlier plague, several are in the employ of the Lich King or the Shadow Council. Maldraxxi mad scientists are mainly found among the ranks of the House of Constructs.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mad_scientist ===
+
+-- === ENTRY: maw_fog_beast ===
+-- generated: 67178f7502fd
+NS.RegisterSpecies("maw_fog_beast", {
+    kind = "species",
+    title = "Maw fog beast",
+    subtitle = "Species",
+    source = "Maw fog beast",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "maw fog beast" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[Maw fog beasts are a type of undead in the Maw.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: maw_fog_beast ===
+
+-- === ENTRY: maw_necromancer ===
+-- generated: e93e67993333
+NS.RegisterSpecies("maw_necromancer", {
+    kind = "species",
+    title = "Maw necromancer",
+    subtitle = "Species",
+    source = "Maw necromancer",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "maw necromancer" },
+    facts = {},
+    summary = [=[
+        In the Maw, necromancers (occasionally referred to as Maw magi) are humanoids employed by the Mawsworn army. The Jailer all too well knows there is great power in the dark art of necromancy.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: maw_necromancer ===
+
+-- === ENTRY: mawrat ===
+-- generated: a83dbdd5296b
+NS.RegisterSpecies("mawrat", {
+    kind = "species",
+    title = "Mawrat",
+    subtitle = "Species",
+    source = "Mawrat",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mawrat" },
+    facts = {},
+    summary = [=[
+        Mawrats are creatures found in Shadowlands, roaming the Maw and the corridors of Torghast, Tower of the Damned. Though their size might not pose a threat, their nails are capable of inflicting afterlife-ending diseases. Their teeth are razor sharp and will chew through just about anything.
+
+        Tiny flakes of skin seem to perpetually fall off of the decaying mawrats, leaving behind a trail and a very distinct, foul odor.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Mawrats are tameable by hunters as part of the Rodent pet family.]=],
+        },
+    },
+})
+-- === END: mawrat ===
+
+-- === ENTRY: mire_creeper ===
+-- generated: 3ed83f19a54c
+NS.RegisterSpecies("mire_creeper", {
+    kind = "species",
+    title = "Mire creeper",
+    subtitle = "Species",
+    source = "Mire creeper",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mire creeper" },
+    facts = {},
+    summary = [=[
+        Mire creepers, also called simply creepers, are small elementals that skulk around the Endmire in Revendreth. They feed on residual anima and other creatures in the area. As juveniles, they wait in the reeds near muck pools to ambush weak prey. They also chew on the mortar used in Revendreth's walls, and their breath smells of mold. Dredgers like the way they look and taste.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[- Mire Creeper and Withering Creeper can be caught from pet battles in Revendreth.]=],
+        },
+    },
+})
+-- === END: mire_creeper ===
+
+-- === ENTRY: mawhorse ===
+-- generated: 820d0d94507d
+NS.RegisterSpecies("mawhorse", {
+    kind = "species",
+    title = "Mawhorse",
+    subtitle = "Species",
+    source = "Mawhorse",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mawhorse" },
+    facts = {},
+    summary = [=[
+        Mawhorses are a type of incorporeal horse found in the Maw. Only the Jailer's most powerful lieutenants are gifted these steeds to stalk the halls of Torghast, Tower of the Damned.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: mawhorse ===

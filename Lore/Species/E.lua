@@ -2199,3 +2199,63 @@ NS.RegisterSpecies("explosive", {
     },
 })
 -- === END: explosive ===
+
+-- === ENTRY: etherwyrm ===
+-- generated: cbc8263a8a74
+NS.RegisterSpecies("etherwyrm", {
+    kind = "species",
+    title = "Etherwyrm",
+    subtitle = "Species",
+    source = "Etherwyrm",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "etherwyrm" },
+    facts = {},
+    summary = [=[
+        Etherwyrms (or simply wyrms) are wind serpent-like creatures found in Bastion. Without the anima streams to feed on, they are attracted to any source of anima. Etherwyrms do not leave feathers out in the wild. If a feather happens to ever detach from their body, the feather glows brilliantly for a moment and then vanishes from sight.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Copperback Etherwyrm can drop from Ascended War Chests during an Ascended assault in the Maw.
+                - Infused Etherwyrm comes from an Etherwyrm Cage during a Night Fae assault in the Maw.
+                - Wild Etherwyrm can be caught from pet battles in Bastion.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Etherwyrms are tameable by hunters as part of the Wind Serpent pet family.]=],
+        },
+    },
+})
+-- === END: etherwyrm ===
+
+-- === ENTRY: eternal_ones ===
+-- generated: 02afa05522fb
+NS.RegisterSpecies("eternal_ones", {
+    kind = "species",
+    title = "Eternal Ones",
+    subtitle = "Species",
+    source = "Eternal Ones",
+    aliases = { "eternal_one" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "eternal ones" },
+    facts = {
+        { "Leader", "Arbiter Pelagos" },
+        { "Faction", "Pantheon of Death, Mawsworn" },
+    },
+    summary = [=[
+        The Eternal Ones (sometimes called the Eternals or lords of death) are the most powerful beings in the Shadowlands and rule over the realm of Death. They founded four covenants for the purpose of carrying out the many duties required to maintain their respective realms, and each one rules over one of the six main realms of the Shadowlands: Kyrestia over the kyrian and Bastion, the Primus over the necrolords and Maldraxxus, the Winter Queen over the night fae and Ardenweald, Denathrius over the venthyr and Revendreth, the Arbiter over the attendants and Oribos, and Zovaal over the Mawsworn and the Maw, which does not have a covenant as it prefers to torture souls rather than work with them.
+
+        Together, the Eternal Ones make up the Pantheon of Death. They are one of several pantheons created by the First Ones to embody the six cosmic forces and were created in the realm of Zereth Mortis. Their physical bodies were forged in the Endless Foundry within the Sepulcher of the First Ones and then infused with souls. The Prototype Pantheon are a group of incomplete prototypes of them. The Eternal Ones are forbidden from returning to Zereth Mortis according to the laws of the First Ones. Long ago, each Eternal One was given a sigil symbolizing their covenant's purpose. Zovaal served as the original Arbiter, until he betrayed the rest of the pantheon. Led by the Primus, they united against him, imprisoned him in the Maw, and created a new Arbiter to replace him.
+
+        The pantheon's traditional meeting place is the Crucible atop Oribos. The pillar where Zovaal once stood has since been broken.
+
+        At least some attendants pray to the Eternal Ones like deities.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: eternal_ones ===

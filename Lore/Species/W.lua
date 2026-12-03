@@ -1705,12 +1705,13 @@ NS.RegisterSpecies("wisp", {
 -- === END: wisp ===
 
 -- === ENTRY: worm ===
--- generated: 367e68b1b71b
+-- generated: 6144d1ca7b3a
 NS.RegisterSpecies("worm", {
     kind = "species",
     title = "Worm",
     subtitle = "Species",
     source = "Worm",
+    aliases = { "annelid" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "worm" },
     creatureTypes = { "Beast" },
@@ -1997,3 +1998,35 @@ NS.RegisterSpecies("wicker_construct", {
     },
 })
 -- === END: wicker_construct ===
+
+-- === ENTRY: wilderling ===
+-- generated: 315847a85f11
+NS.RegisterSpecies("wilderling", {
+    kind = "species",
+    title = "Wilderling",
+    subtitle = "Species",
+    source = "Wilderling",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "wilderling" },
+    facts = {},
+    summary = [=[
+        Wilderlings (or wolf serpents) are benevolent and magical flying creatures of Ardenweald. They have sinuous fur-covered bodies with antlered wolf heads and are drawn to strong, pure souls. In battle, they act as support units by preserving their allies and disabling enemy magics. When anima once again began flowing to Ardenweald's distant forests, the wilderlings cautiously emerged from their canopy burrows.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Brilliant Wildclaw",
+        },
+        {
+            name = "Twilight Wilderling",
+        },
+        {
+            name = "Young Wildclaw",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: wilderling ===

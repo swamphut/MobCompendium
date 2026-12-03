@@ -2264,3 +2264,197 @@ NS.RegisterSpecies("ankylodon", {
     },
 })
 -- === END: ankylodon ===
+
+-- === ENTRY: ardenmoth ===
+-- generated: 625ed459cd90
+NS.RegisterSpecies("ardenmoth", {
+    kind = "species",
+    title = "Ardenmoth",
+    subtitle = "Species",
+    source = "Ardenmoth",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ardenmoth" },
+    facts = {},
+    summary = [=[Ardenmoths are a type of moth found in Ardenweald.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Ardenmoths are tameable by hunters as part of the Moth pet family.]=],
+        },
+    },
+})
+-- === END: ardenmoth ===
+
+-- === ENTRY: ardenweald_toad ===
+-- generated: ef30237aa925
+NS.RegisterSpecies("ardenweald_toad", {
+    kind = "species",
+    title = "Ardenweald toad",
+    subtitle = "Species",
+    source = "Ardenweald toad",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ardenweald toad" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Ardenweald toads, as the name suggests, are toads found in Ardenweald. The wood and foliage growing atop these toads is a natural part of their body, helping them siphon anima from the air to nourish themselves.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Ardenweald toads are tameable as part of the hopper family.]=],
+        },
+    },
+})
+-- === END: ardenweald_toad ===
+
+-- === ENTRY: ashen_elemental ===
+-- generated: d6fa8e7ad57c
+NS.RegisterSpecies("ashen_elemental", {
+    kind = "species",
+    title = "Ashen elemental",
+    subtitle = "Species",
+    source = "Ashen elemental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ashen elemental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Ashen elementals are a type of elemental found in Revendreth. They are persistent creatures able to exist in the harsh conditions of the Ember Ward. They use dust-based abilities.
+
+        During the War against the Jailer, Summoner Marcelis and his venthyr cohorts were dabbling in dangerous magics, calling forth ashen elementals in the Light-scorched lands. As the summoned ash creatures of Cinderwall continued to plague the lands, the Maw Walker's companions were tasked with dealing with the threat.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ashen_elemental ===
+
+-- === ENTRY: ash_ghoul ===
+-- generated: bb66036ec48c
+NS.RegisterSpecies("ash_ghoul", {
+    kind = "species",
+    title = "Ash ghoul",
+    subtitle = "Species",
+    source = "Ash ghoul",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ash ghoul" },
+    facts = {},
+    summary = [=[
+        The ash ghouls (or the withered) are venthyr who have been exposed to the Light for too long, turning them into crawling wretches. The overwhelming pain caused by the Light breaks the venthyr's willpower, their mind, and finally their body. With the right skills, it is possible to reverse the Light's desecration if it is treated quickly, but the ones that inhabit the Light-burned crater in the Ember Ward are beyond redemption. However, these ash ghouls can be cured via slime from Maldraxxus.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ash_ghoul ===
+
+-- === ENTRY: attendant ===
+-- generated: d4eccf5a94c7
+NS.RegisterSpecies("attendant", {
+    kind = "species",
+    title = "Attendant",
+    subtitle = "Species",
+    source = "Attendant",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "attendant" },
+    facts = {
+        { "Leader", "Arbiter Pelagos, - Tal-Inara, Archivist Roh-Suir" },
+    },
+    summary = [=[
+        The Attendants are a race of mysterious beings who are summoned into existence to maintain the city of Oribos and ensure that the Arbiter carries out her duties without interruption. All of their decisions are guided by "the Purpose", a belief that the Shadowlands follow a pattern laid out by the Arbiter in her infinite wisdom. Each Attendant that serves the Purpose is assigned to one of three paths:
+        - Caretakers maintain the stability and operations of Oribos and tend to the Arbiter's needs, referred to as the Hands of the Arbiter.
+        - Scholars hold the knowledge of the Eternal City. From within this circle, the Honored Voice Tal-Inara was selected to speak on behalf of the ever-silent Arbiter and interpret her will and wisdom, as well as Fatescribe Roh-Tahl who has insight into the threads of fate and is said to have the power to affect the destinies of living mortals.
+        - Protectors serve as a stoic militia who defend Oribos and maintain the order within, referred to as the Shield of the Arbiter.
+
+        Recently, the Arbiter has gone dormant and is no longer directing souls to their just afterlives. Attendants have sought in vain to unravel this mystery, causing some to question their faith in the Purpose.
+
+        Korthian attendants led by their Archivist have committed their existence to researching the relics from across the Shadowlands, they are dedicated to recovering the relics scattered across Korthia in the wake of the Mawsworn invasion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: attendant ===
+
+-- === ENTRY: aranakk ===
+-- generated: eca7dfad2cf9
+NS.RegisterSpecies("aranakk", {
+    kind = "species",
+    title = "Aranakk",
+    subtitle = "Species",
+    source = "Aranakk",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "aranakk" },
+    facts = {},
+    summary = [=[
+        The aranakk are a spider-like race belonging to the House of Eyes in Maldraxxus. They once served as the house's master assassins and scouts, but with their necropolis lying in ruins, they now find themselves bannerless nomads. However, they still retain their sense of purpose and are willing to share their secrets for a price. A venthyr historian speculated that the aranakk were created long ago specifically for their purpose to be spies for Maldraxxus.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: aranakk ===
+
+-- === ENTRY: automa ===
+-- generated: dd630bb3b60a
+NS.RegisterSpecies("automa", {
+    kind = "species",
+    title = "Automa",
+    subtitle = "Species",
+    source = "Automa",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "automa" },
+    facts = {},
+    summary = [=[
+        The automa are a mechanical race created by the First Ones to take care of their realm of Zereth Mortis and ensure that it fulfills its purpose of creating afterlives. They come in several different types, namely builders, protectors, and casters, as well as the diminutive and more independent jiro, who have more personality than the others and have in some cases split off to pursue their own desires. The automa speak the language of their creators—a musical, runic language that Maw Walkers will need to learn how to understand through the Cypher of the First Ones.
+
+        During the war against the Jailer, a number of automa were corrupted by Domination magic and joined the ranks of the Mawsworn to serve Zovaal the Jailer.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: automa ===
+
+-- === ENTRY: ambystan ===
+-- generated: 9c327779fe02
+NS.RegisterSpecies("ambystan", {
+    kind = "species",
+    title = "Ambystan",
+    subtitle = "Species",
+    source = "Ambystan",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ambystan" },
+    creatureTypes = { "Critter" },
+    facts = {},
+    summary = [=[
+        Ambystans are aquatic animals native to Zereth Mortis. They are swift, but cowardly creatures that will hide at the first sight of danger in any nearby holes.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: ambystan ===
+
+-- === ENTRY: aurelid ===
+-- generated: be46d0aedd93
+NS.RegisterSpecies("aurelid", {
+    kind = "species",
+    title = "Aurelid",
+    subtitle = "Species",
+    source = "Aurelid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "aurelid" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Aurelids are aquatic jellyfish-like beasts native to Zereth Mortis that also possess the ability to take flight. Some of them were created to defend the Sepulcher of the First Ones.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: aurelid ===

@@ -1696,3 +1696,81 @@ NS.RegisterSpecies("panthara", {
     },
 })
 -- === END: panthara ===
+
+-- === ENTRY: phalynx ===
+-- generated: 1e672ea7599b
+NS.RegisterSpecies("phalynx", {
+    kind = "species",
+    title = "Phalynx",
+    subtitle = "Species",
+    source = "Phalynx",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "phalynx" },
+    facts = {
+        { "Faction", "Ascended, Forsworn" },
+    },
+    summary = [=[
+        Phalynx are a type of cat-like centurion found in Bastion. Pelodis describes them as efficient, obedient, and easy to work with. Phalynx units excel in combat. They are thoroughly trained in taking foes down by the legs, as well as hunting down beasts gone awry. They have precise detection mechanisms that allow for excellent scouting. The kyrian sometimes use them as mounts, and some among the Ascended keep them as pets. The armored phalynx in particular—a rare marvel of steward engineering—are favorite companions of the Ascended's strongest warriors, since they are both fearless and vicious.
+
+        Little is known about the origins of phalynx technology, which is taught more akin to religion than technology. When an armored phalynx is forged, stewards clap their hammers together as a show of reverence for the skill required to create one.
+
+        Some belong to the Forsworn.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Phalynx are tamable by hunters as part of the Mechanical family.]=],
+        },
+    },
+})
+-- === END: phalynx ===
+
+-- === ENTRY: proto_avian ===
+-- generated: c8e482bbd1b1
+NS.RegisterSpecies("proto_avian", {
+    kind = "species",
+    title = "Proto avian",
+    subtitle = "Species",
+    source = "Proto avian",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "proto avian" },
+    facts = {},
+    summary = [=[
+        Proto avians are protoform birds found in Zereth Mortis. They are known to pilfer various small items. While larger proto avians are known to feed on small animals, fledglings mostly eat insects and grubs. The distinctive red coloration of scarlet proto avians makes it difficult for them to hide from predators, which ironically means they're very hard to find.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a companion",
+            text = [=[
+                - Archetype of Motion is crafted with Protoform Synthesis.
+                - Proto Avian Fledglings and Scarlet Proto Avians can be captured in the wilds of Zereth Mortis.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Proto avians are tameable by hunters as part of the Bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: proto_avian ===
+
+-- === ENTRY: purrkin ===
+-- generated: d0425ca6b4a9
+NS.RegisterSpecies("purrkin", {
+    kind = "species",
+    title = "Purrkin",
+    subtitle = "Species",
+    source = "Purrkin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "purrkin" },
+    facts = {},
+    summary = [=[
+        Purrkins (also pluralized as purrkin) are cat-like creatures and traditional pets of the brokers. The two have a mutually beneficial relationship, a necessity in broker culture. The purrkin hunt the invasive skrats in the Veiled Market, keeping the population just high enough that they are still needed.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: purrkin ===

@@ -1720,3 +1720,318 @@ NS.RegisterSpecies("vulpera", {
     },
 })
 -- === END: vulpera ===
+
+-- === ENTRY: veilwing ===
+-- generated: a714290b0a78
+NS.RegisterSpecies("veilwing", {
+    kind = "species",
+    title = "Veilwing",
+    subtitle = "Species",
+    source = "Veilwing",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "veilwing" },
+    facts = {},
+    summary = [=[
+        Veilwings are feathered dragonkin native to Ardenweald. They stand unique among the draconic for their gradient transition of scales into a glorious mane of feathers. The strength and beauty of the veilwing are said to be so celebrated in Ardenweald that those who master the ability of soul shaping commonly choose to emulate their majestic forms.
+
+        No creature in Ardenweald is more respected for its fierce defense of its family or territory than the graceful and dangerous veilwings, and they are held in the highest esteem by the Night Fae. They can breathe charged anima at their enemies, either in a cone like how Azerothian dragons breathe fire, or by spitting it out in bolts. The latter allow the night fae to effectively use them as anti-air cannons. Veilwing hearts are sources of great magical power and are especially useful in necromantic rituals.
+
+        It is unknown whether veilwings are creations of the First Ones or evolved from spirits sent through the Arbiter's will.
+
+        A group of veilwings known as Sylverian Dreamers came into existence as the result of a Dalaranian artist on Azeroth dreaming of a "beautiful feathered dragon" and subsequently painting it. The unsold paintings came to life to save the citizens of Dalaran during the city's destruction by Xal'atath, after which the high elves of the Silver Covenant began caring for them and using them as mounts.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Veilwings are tameable by hunters as Lesser Dragonkin.]=],
+        },
+    },
+})
+-- === END: veilwing ===
+
+-- === ENTRY: vulpin ===
+-- generated: 2767e87c3ed0
+NS.RegisterSpecies("vulpin", {
+    kind = "species",
+    title = "Vulpin",
+    subtitle = "Species",
+    source = "Vulpin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "vulpin" },
+    facts = {},
+    summary = [=[
+        Vulpin are fox-like creatures native to the Shadowlands that can be found in Ardenweald and Bastion.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Vulpin are very elusive: one may journey in Bastion for millennia before they encounter vulpin in the wild. Although they are predators, instead of the largest fangs or claws, they employ stealth and cunning when hunting. This also makes it quite difficult to hunt one. Vulpin are able to use anima to bolster these abilities, allowing them to reinforce their fur, increase their speed, and even veil themselves completely from sight. Their flowing tails are very valued for alchemical pursuits. Vulpin can instantly teleport between the realms of the Shadowlands. Vulpin actually have very light-colored skin, but their incredibly thick coats hide any color from showing through.
+
+                Red-furred vulpin can often be considered a sign of distress when born into a golden-furred family. Golden vulpin are known for their loud, echoing howls. The Verdant Kits of Ardenweald are infused with the essence of rebirth. Gilnean legend states the Crimson Glimmerfur only crosses the Winter Veil during one season. The Snowpaw Glimmerfur Prowlers inhabit the frigid afterlives of the Shadowlands, reveling in their frosty environment. Travelers thought lost to the deadly blizzards of Northrend would sometimes miraculously be found alive, proclaiming that they owed their lives to the mysterious foxes that protected them.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Vulpin are tameable by hunters as part of the Fox pet family.]=],
+        },
+    },
+})
+-- === END: vulpin ===
+
+-- === ENTRY: vorkai ===
+-- generated: c8f6bef9ccf0
+NS.RegisterSpecies("vorkai", {
+    kind = "species",
+    title = "Vorkai",
+    subtitle = "Species",
+    source = "Vorkai",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "vorkai" },
+    facts = {
+        { "Leader", "Winter Queen" },
+        { "Environment", "Forests, groves" },
+        { "Faction", "Night Fae Covenant, Court of Night, Wild Hunt" },
+    },
+    summary = [=[
+        The vorkai are a ferocious dryad-like race native to Ardenweald. They serve as the realm's protectors and guardians and make up the bulk of the Winter Queen's Wild Hunt, who safeguard the domain against those seeking to bring imbalance. During the anima drought, it has fallen to the vorkai to enact the Winter Queen's decrees of which groves to save and which ones to let wither.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: vorkai ===
+
+-- === ENTRY: venthyr ===
+-- generated: c2a6e9f7e3eb
+NS.RegisterSpecies("venthyr", {
+    kind = "species",
+    title = "Venthyr",
+    subtitle = "Species",
+    source = "Venthyr",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "venthyr" },
+    facts = {
+        { "Leader", "Prince Renathal, Court of Harvesters" },
+        { "Faction", "Venthyr Covenant, Court of Harvesters, The Avowed, Ember Court" },
+    },
+    summary = [=[
+        The venthyr of Revendreth are vampiric punishers of the unworthy, charged with rehabilitating the sinful souls sent to them by the Arbiter. Souls who are successfully rehabilitated can then choose to be sent to another realm to serve for eternity, or become a venthyr themselves and continue the cycle as an instrument of repentance.
+
+        The venthyr were created by Sire Denathrius in his own likeness. The first of them, Prince Renathal, and other members of the original Court of Harvesters such as the Curator and the first Harvester of Wrath were willed into being by Denathrius. Later venthyr—the first of which was the Stonewright—were (and are) created from redeemed souls who are given a new name and taught the ways of Revendreth by a venthyr, who endorse and sire them in turn. Their original names are still very important to them, for they could potentially let someone find their sinstones and compel the venthyr to their will. A venthyr is unable to act directly against someone with their sinstone.
+
+        Venthyr find exposure to the Light extremely painful. If a venthyr is exposed to the Light for too long, they're driven mad and eventually becomes an ash ghoul. The only preventative remedy after too much exposure is to quickly find a dark spot and to consume the anima that venthyr extract, referred to as liquid shadows. It is noted to taste bad to the dredgers. The Light is not normally lethal to venthyr, but if focused through mirrors, depending on the amount of concentrated Light a venthyr can be trapped in one spot, torturously unable to move, all the way up to instantly bursting into a cloud of ash.
+
+        The Venthyr Covenant is one of the four covenants ruling over the Shadowlands.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                The venthyr have a good thing going. They lord over Revendreth's castles and ceaseless twilight while arrogant souls are delivered to their tables. The harvesters' otherworldly punishments strip the pride from their thralls, sparing them an even worse fate: eternal torment in the Maw.
+
+                But souls thus drained can't just leave Revendreth for a better place. They have years of penance to slog through while they reflect on the precarity of their afterlives. And, after eons of service, the venthyr are increasingly ruled by their decadence and pride. The very purpose of the plane may be flawed… and those who were once accusers have become gluttonous and corrupt.
+
+                Revendreth must always have a master, and rumor suggests that Denathrius, foremost among the venthyr, may no longer be fit for the role. Crowning a new Sire could return the plane to its former glory… or leave Revendreth mired in the same decadence and sin it is charged with cleansing.
+
+                The venthyr are aristocratic overseers of souls burdened with excessive pride and wickedness. They guide troubled souls upon the rigorous path to atonement, harvesting anima to keep their realm strong.
+            ]=],
+        },
+        {
+            title = "Nobility",
+            text = [=[
+                Redelav District
+                - House Briarbane
+                - House Darkvein
+                - House Duskmire
+                - House Iremoore
+                - House Primrose
+                - House Redelav
+                - House Sinfang
+                - House Sourwine
+                Chalice District
+                - House Blackbale
+                - House Grinchin
+                Old Gate
+                - House Thornhill
+
+                Banished
+                - House Scowl
+            ]=],
+        },
+        {
+            title = "Venthyr quartermasters",
+            text = [=[
+                Venthyr Covenant
+                - Chachi the Artiste in Sinfall Reaches
+                - Gregor the Pallidblade in Sinfall Depths
+
+                Ember Court
+                - Temel in the Spire of the Unseen Guests
+                - Lady Rovinette in the Spire of the Unseen Guests
+                - Lady Ilinca in the un-instanced Ember Court
+
+                Court of Harvesters
+                - Mistress Mihaela in Darkhaven
+
+                The Avowed
+                - Archivist Janeera in the Halls of Atonement
+            ]=],
+        },
+        {
+            title = "Inspirations",
+            text = [=[
+                - The appearance and themes of the venthyr seem mainly inspired by Dracula and its adaptations.
+                - The name "venthyr" is similar to the Ventrue, a prominent vampire clan from Vampire: The Masquerade; it's also similar to a number of Eastern European names for vampires or vampire-like creatures, such as Dhamphir. The venthyr's creation of a race of gargoyle guardians with an infusion of anima also has an analogue in Masquerade: the sorcerous Tremere clan created a race of gargoyle protectors through blood magic.
+                - Specific Venthyr that are references to real-world vampire myths or franchises that have been noticed by the editors are:
+                  - Sire Denathrius and Duke Vlad are references to Count Vlad Tepes III the Dracul (Dracula).
+                  - Tremen Winefang is a reference to the Tremere clan of Vampire: The Masquerade.
+                  - The Countess and is a reference to Countess Elizabeth Bathory.
+                  - Prince Renathal and The Stonewright are likely references to Castlevania.
+                  - Nadjia the Mistblade, Sir Nandru, Nandor, and Lord Afanas are references to What We Do In The Shadows.
+                  - Dredhunter Eileena is a reference to Bloodborne.
+                  - The three venthyr of the Council of Blood and Lord Stefan may be references to The Vampire Diaries.
+                  - Lord Stefan may also be a reference to the character of the same name in the Subspecies movie series.
+                  - Madame Sorina, Lord Sorin, and Inquisitor Sorin may be a reference to "Sorin, Vampire Lord" of Magic: The Gathering.
+                  - High Inquisitor Radu may be a reference to Radu Bavron in the anime/manga Trinity Blood or the character of the same name in the Subspecies movie series.
+                  - High Inquisitor Dacian may be a reference to the Dacian Clan of Twilight.
+                  - Sir Marius may be a reference to the character of the same name in the Underworld movies.
+                  - Duke Grigore may be a reference to either the Nephilim (called Grigori), who in the Blue Bloods vampire novels are vampires, or to the vampire Gregor of The Vampire Diaries.
+                  - Lord Andrei may be a reference to the Tzimisce Clan vampire Andrei from Vampire: The Masquerade.
+                - Some of the male venthyr NPCs are voiced by Simon Templeman, who is known for his role as Kain, a vampire antihero in the video game series Legacy of Kain.
+            ]=],
+        },
+    },
+})
+-- === END: venthyr ===
+
+-- === ENTRY: vespoid ===
+-- generated: bc0df5cbd649
+NS.RegisterSpecies("vespoid", {
+    kind = "species",
+    title = "Vespoid",
+    subtitle = "Species",
+    source = "Vespoid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "vespoid" },
+    facts = {},
+    summary = [=[
+        Vespoids are protoform wasps found in Zereth Mortis. A flutterer is an overgrown vespoid worker created to carry a rider. Rather than looking to a queen for leadership, it looks to its rider to guide it in all things. Bronzewing Vespoids are the result of attempting to synthesize a vespoid queen with no other members of a new hive. While no mortal has yet discovered how to synthesize a hive, the bronzewings are reliable mounts just as they are.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Vespoids are tameable by hunters as part of the Wasp pet family.]=],
+        },
+    },
+})
+-- === END: vespoid ===
+
+-- === ENTRY: viperid ===
+-- generated: e6ec9d4d2e5f
+NS.RegisterSpecies("viperid", {
+    kind = "species",
+    title = "Viperid",
+    subtitle = "Species",
+    source = "Viperid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "viperid" },
+    facts = {},
+    summary = [=[
+        Viperids are protoform snakes found in Zereth Mortis. They can sit still for hours, silently awaiting their prey. Though the Viperid Menace variety stalks their intended meals for hours instead. Viperids are heavier than they look, with King Viperids said to weigh around 350 pounds. The distinctive red coloration of a Red Viperid serves as a warning to potential predators.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Viperids are tameable as part of the Serpent pet family.]=],
+        },
+    },
+})
+-- === END: viperid ===
+
+-- === ENTRY: vombata ===
+-- generated: 643602f0b337
+NS.RegisterSpecies("vombata", {
+    kind = "species",
+    title = "Vombata",
+    subtitle = "Species",
+    source = "Vombata",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "vombata" },
+    facts = {},
+    summary = [=[
+        Vombata are a type of prototype creature found in Zereth Mortis. Gentle and kind, they originally approached the brokers who would become Enlightened. They are generally peaceful herbivores but are capable of powerful headbutts in self-defense.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Vombata are tameable by hunters as part of the Rodent pet family.]=],
+        },
+    },
+})
+-- === END: vombata ===
+
+-- === ENTRY: vampire ===
+-- generated: 3892e99c76ff
+NS.RegisterSpecies("vampire", {
+    kind = "species",
+    title = "Vampire",
+    subtitle = "Species",
+    source = "Vampire",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "vampire" },
+    facts = {},
+    summary = [=[
+        Vampires or vampyr are a type of immortal undead that feed on the blood or life force of living creatures. This curse has afflicted both some vrykul and the San'layn, a faction of darkfallen.
+
+        "Vampire" and "vampiric" are also used in a more general sense to describe beings and animals that consume other creatures' blood or energy, such as the venthyr and nathrezim.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "The vampire curse",
+            text = [=[
+                Some ancient vrykul suffered from vampirism. One, Blood-Thane Lucard, was imprisoned by the Bonespeakers in Dreyrgrot, Stormheim until he was accidentally woken up by the Red Blade, a crew of human pirates, during the third invasion of the Burning Legion. Lucard transformed some of the pirates into blood-crazed vampires.
+
+                The San'layn are a sect of vampiric darkfallen, made up of blood elves that were raised into undeath by the Scourge following the ascension of the Lich King. They suffer from the same curse as Lucard.
+
+                Vampires suffer from an endless hunger for blood, which they obtain by either physically biting and drinking from their victims using their sharp fangs or by magically draining it out of their bodies at a range. They can survive for years without feeding, but this will leave them starving and wracked with pain. For the most part, the blood seemingly has to come from living bodies. Lucard kept Drained Corsairs alive in his tomb so that he could feed on them when he needed to replenish his health. Similarly, the Scourge in the Temple City of En'kilah kept captives alive in order to harvest their blood and feed the San'layn Prince Valanar. This was noted to be unusual for the Scourge, who do not normally keep live prisoners. The San'layn Blood Prince Dreven could also drain blood from undead, although he preferred not to as he had to drain several Forsaken in order to match the power from a single live night elf.
+
+                Vampirism is contagious. The San'layn queen Lana'thel and her daughter Thal'ena could turn others into vampires by biting them and infusing them with their own blood. The infected victims had to quickly sate their newfound bloodthirst by biting and infecting another person, or else succumb to a mindless frenzy.
+
+                Silver weapons and holy water are possibly effective for slaying vampires. Sir Finley Mrrgglton believed that vampires could be killed by stabbing a wooden stake through their heart, but this proved ineffective against Blood-Thane Lucard, and Finley conceded that he must have gotten his undead types mixed up. Finley also raised doubts as to whether vampires can truly die.
+            ]=],
+        },
+        {
+            title = "Other vampires",
+            text = [=[
+                Kirtonos the Herald, an undead who formerly dwelled in the Scholomance, feeds on blood and can transform into a vampire form (resembling a gargoyle). It's not known if his vampirism is due to the same curse as the vrykul and San'layn vampires.
+
+                Blood death knights, wielders of blood magic who drain life energy to sustain themselves, use some abilities based around vampirism and the consumption of enemy blood. San'layn death knights take this a step further by using vampiric blood and shadow magic like that of their darkfallen namesakes to strengthen themselves and weaken enemies.
+
+                Many of the Icetusk ice trolls display vampirism. Both living and undead warriors of the tribe leech life from enemies with vampiric bites, while their necromancers magically drain blood to heal themselves.
+
+                The realm of Revendreth in the Shadowlands is home to two vampiric races created by Sire Denathrius: the venthyr, "eaters of sin" who harvest anima from sinful souls, and the nathrezim, "psychic vampires" who feed on the energies of mortal creatures. Nathrezim use vampiric abilities to leech life from enemies and can spread a vampiric aura that causes allies to gain life by spilling enemy blood.
+
+                Some animals drink blood in a vampiric fashion, including vampire bats and Revendreth's dredbats. Some felbats are vampiric. Felhounds are vampiric in the sense that they feed on magical energy they drain from spellcasters.
+
+                The Void is vampiric in nature. Priests can use vampiric shadow magic to heal themselves or their allies by inflicting damage on enemies.
+
+                Potions and equipment that cause the user to leech life from enemies in combat can be termed "vampiric". The high elf Renthar Hawkspear used the word in a metaphorical sense when he accused the blood elves of "suck[ing] magic from living things like vampires" to sate their magic addiction.
+            ]=],
+        },
+        {
+            title = "In Warcraft Rumble",
+            text = [=[
+                One of the talents for Cheat Death, an Undead spell, is named "Vampirism" and causes affected minis to heal when dealing damage.
+            ]=],
+        },
+    },
+})
+-- === END: vampire ===

@@ -3108,3 +3108,136 @@ NS.RegisterNamedMob(137412, {
     },
 })
 -- === END: 137412 ===
+
+-- === ENTRY: 168948 ===
+-- generated: 18df89c769f4
+NS.RegisterNamedMob(168948, {
+    name = "Terrified Peachick",
+    subtitle = "Peafowl",
+    aliasIDs = { 251413 },
+    species = "peafowl",
+    source = "Terrified Peachick",
+    facts = {
+        { "Race", "Peafowl" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Terrified Peachicks are peafowl found getting chased around and killed by Goldenpaw Stalkers just southwest of the Mnemonic Locus in Bastion. They are also found inside the Little Treasures building at the Bazaar in Silvermoon City.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 168948 ===
+
+-- === ENTRY: 174650 ===
+-- generated: 2174f8895081
+NS.RegisterNamedMob(174650, {
+    name = "Bubbling Refuse",
+    subtitle = "Ooze",
+    species = "ooze",
+    source = "Bubbling Refuse",
+    facts = {
+        { "Race", "Ooze" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Bubbling Refuses are small oozes found in Maldraxxus and Aberrus, the Shadowed Crucible.]=],
+    sections = {
+    },
+})
+-- === END: 174650 ===
+
+-- === ENTRY: 156540 ===
+-- generated: d8f3c7d523a1
+NS.RegisterNamedMob(156540, {
+    name = "Scrawny Rat",
+    subtitle = "Rat",
+    species = "rat",
+    source = "Scrawny Rat",
+    facts = {
+        { "Race", "Rat" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Scrawny Rats are rats located in Sanguine Depths and Revendreth.]=],
+    sections = {
+    },
+})
+-- === END: 156540 ===
+
+-- === ENTRY: 168702 ===
+-- generated: a63160abe8d5
+NS.RegisterNamedMob(168702, {
+    name = "Spider (Revendreth)",
+    subtitle = "Spider",
+    aliasIDs = { 156544, 168703 },
+    species = "spider",
+    source = "Spider (Revendreth)",
+    facts = {
+        { "Race", "Spider" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Spiders are located in Revendreth.]=],
+    sections = {
+    },
+})
+-- === END: 168702 ===
+
+-- === ENTRY: 234088 ===
+-- generated: d6d39debdccb
+NS.RegisterNamedMob(234088, {
+    name = "Limned Purrkin",
+    subtitle = "Purrkin",
+    species = "purrkin",
+    source = "Limned Purrkin",
+    facts = {
+        { "Race", "Purrkin" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Limned Purrkins are purrkins located in Bazaar of Tangible Delights in Tazavesh, the Veiled Market.]=],
+    sections = {
+    },
+})
+-- === END: 234088 ===
+
+-- === ENTRY: 234087 ===
+-- generated: c9ba05b433a0
+NS.RegisterNamedMob(234087, {
+    name = "Silvery Purrkin",
+    subtitle = "Purrkin",
+    species = "purrkin",
+    source = "Silvery Purrkin",
+    facts = {
+        { "Race", "Purrkin" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[
+        Silvery Purrkins are purrkins located in Bazaar of Tangible Delights in Tazavesh, the Veiled Market.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 234087 ===
+
+-- === ENTRY: 234086 ===
+-- generated: 499534d30a0d
+NS.RegisterNamedMob(234086, {
+    name = "Tazavesh Scurrier",
+    subtitle = "Skrat",
+    aliasIDs = { 235493 },
+    species = "skrat",
+    source = "Tazavesh Scurrier",
+    facts = {
+        { "Race", "Skrat" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Tazavesh Scurriers are skrats located in Myza's Oasis in Tazavesh, the Veiled Market.]=],
+    sections = {
+    },
+})
+-- === END: 234086 ===

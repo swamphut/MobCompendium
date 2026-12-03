@@ -4,13 +4,13 @@
 local _, NS = ...
 
 -- === ENTRY: rabbit ===
--- generated: adaf528eb157
+-- generated: f19ba2449fce
 NS.RegisterSpecies("rabbit", {
     kind = "species",
     title = "Rabbit",
     subtitle = "Critter",
     source = "Rabbit",
-    aliases = { "hare" },
+    aliases = { "hare", "leporid" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "rabbit", "hare", "cottontail" },
     creatureTypes = { "Critter", "Beast" },
@@ -1285,3 +1285,116 @@ NS.RegisterSpecies("ranishu", {
     },
 })
 -- === END: ranishu ===
+
+-- === ENTRY: runestag ===
+-- generated: 539c3268b475
+NS.RegisterSpecies("runestag", {
+    kind = "species",
+    title = "Runestag",
+    subtitle = "Species",
+    source = "Runestag",
+    aliases = { "runedeer" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "runestag" },
+    facts = {},
+    summary = [=[
+        Runestags (or, more generally, runedeer) are a type of deer native to Ardenweald. They have long served as companions to the Night Fae.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Calm and enduring, the majestic runestags of Ardenweald can siphon anima from the ambient light of the forest with their elaborate antlers. The anima is used as nourishment and to power the runestag's speed and magic. In combat, runestags can use anima to heal themselves and damage attacking predators.
+
+                Those who have pledged their service to the Winter Queen and the Court of Night are granted runestag mounts. The Night Fae use runestag leather to craft tools. The Wild Hunt breed shadeleaf runestags for their ferocity and beauty. A shadeleaf can gore creatures as powerful as a gorm matriarch in defense of its herd, and the Wild Hunt ride them into dangerous areas of the Shadowlands when Ardenweald must be defended from threats.
+
+                Wakener runestags enjoy lying near wildseeds and are believed to be able to hear the dreams of the spirits sleeping within. The stags display a range of emotions, reflecting the spirits' dreams or nightmares, and they fiercely protect the groves where the wildseeds lie. When the groves began to fail during the anima drought, many runestags went berserk.
+
+                Winterborn runestags are blessed by the Winter Queen herself. They can warn their herds of predators by the flaring of their runes. They serve as the Winter Queen's own favored mounts, and she only bestows them on her most favored subjects.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Runestags are tameable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: runestag ===
+
+-- === ENTRY: razorwing ===
+-- generated: 465e70a60f3f
+NS.RegisterSpecies("razorwing", {
+    kind = "species",
+    title = "Razorwing",
+    subtitle = "Species",
+    source = "Razorwing",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "razorwing" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Razorwings are wyvern-like flying beasts native to Korthia and mainly found at the Windswept Aerie. They are solitary predators who are feared for their grisly hunting tactics: they swoop down on unsuspecting prey and savagely eviscerate them. Their boney beaks can snap through armor and their powerful claws have been known to perforate even the strongest equipment. Their spines are thin, hollow, and needle-like. Their hides are light, allowing them to fly, but also quite tough, which allowed them to survive Korthia's arrival to the Maw. Razorwings make their nests on high hills and in trees. They sometimes abandon their own eggs by knocking them out of their nests. They generally stay away from other Korthian species, but they can be tamed with time and patience.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Notable specimens and types",
+            text = [=[
+                - Dusklight Matriarch
+                - Grimtalon
+                - Frenzied Razorwing
+                - Predatory Razorwing
+                - Razorwing Gnasher
+                - Razorwing Matriarch
+                - Razorwing Nestguard
+                - Razorwing Hatchling
+                - Scavenging Razorwing
+                - Voracious Razorwing
+            ]=],
+        },
+    },
+})
+-- === END: razorwing ===
+
+-- === ENTRY: raptora ===
+-- generated: 5d7a7ba771b5
+NS.RegisterSpecies("raptora", {
+    kind = "species",
+    title = "Raptora",
+    subtitle = "Species",
+    source = "Raptora",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "raptora" },
+    facts = {},
+    summary = [=[
+        Raptora are raptorial bird protoforms found in Zereth Mortis. They can be synthesized in the Protoform Forge using Raptora Lattices. In service of the great Purpose, raptora were designed to fill distant skies of forgotten realms of the Shadowlands. Since the Jailer's incursion, new raptora have been synthesized by Zereth Mortis that are capable of resisting the corrupting influence of the Maw. The raptora swooper is one of the most vicious iterations of its kind, perfectly suited for its ecological niche. Needing no further adjustments, the ones synthesized today are identical to those created in the past.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Raptora are tameable by hunters as part of bird of prey pet family.]=],
+        },
+    },
+})
+-- === END: raptora ===
+
+-- === ENTRY: revendreth_jailer ===
+-- generated: aef2f91d97b9
+NS.RegisterSpecies("revendreth_jailer", {
+    kind = "species",
+    title = "Revendreth jailer",
+    subtitle = "Species",
+    source = "Revendreth jailer",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "revendreth jailer" },
+    facts = {},
+    summary = [=[
+        Revendreth jailers are floating humanoid creatures found in Revendreth. They look similar to jailer demons. Many venthyr consider the extraction of anima from souls to be their sacred duty, but as a result of Revendreth's fall to depravity under Sire Denathrius, creatures like Executor Tarvold were allowed to torture souls for their own pleasure.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: revendreth_jailer ===

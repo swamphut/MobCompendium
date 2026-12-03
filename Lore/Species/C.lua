@@ -67,12 +67,13 @@ NS.RegisterSpecies("category_web_cocoons", {
 -- === END: category_web_cocoons ===
 
 -- === ENTRY: chicken ===
--- generated: 888e76729f23
+-- generated: 03a5ddca4ecf
 NS.RegisterSpecies("chicken", {
     kind = "species",
     title = "Chicken",
     subtitle = "Species",
     source = "Chicken",
+    aliases = { "poultrid" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "chicken" },
     creatureTypes = { "Critter" },
@@ -2588,3 +2589,282 @@ NS.RegisterSpecies("cave_crab", {
     },
 })
 -- === END: cave_crab ===
+
+-- === ENTRY: cloudrunner ===
+-- generated: 6430fc4801ff
+NS.RegisterSpecies("cloudrunner", {
+    kind = "species",
+    title = "Cloudrunner",
+    subtitle = "Species",
+    source = "Cloudrunner",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cloudrunner" },
+    facts = {},
+    summary = [=[Cloudrunners are mighty unicorns native to the Shadowlands.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Majestic and swift, there are few beings in any realm that can hope to match one at full gallop or match their endurance. Their horn is able to store and channel small bursts of anima. Combined with their speed, they can be a formidable opponent in combat. Their horn is prized by predator and hunter alike, so they must often put their speed and endurance to use. Some attempt to bond with these creatures so that they may serve as mounts.
+
+                Some of those native to Ardenweald are called valerunners. Gloomrunners are a darker variant. It's said that the birth of a gloomrunner heralds the passing of a particularly benevolent Wild God, and that seeing a gloomrunner is therefore both a blessing and a curse.
+            ]=],
+        },
+        {
+            title = "As a companion",
+            text = [=[
+                - Indigo (pet) is rewarded from defeating Alderyn and Myn'ir in the Path of Ascension on Trial of Wisdom difficulty.
+                - Spirited Skyfoal is rewarded from Campaign: Save the Skyfoal.
+                - Starry Dreamfoal drops from Cache of the Night in Ardenweald.
+                - Willowbreeze is purchased from Spindlenose for at with Court of Night.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Cloudrunners are tameable by hunters as part of the Courser pet family.]=],
+        },
+    },
+})
+-- === END: cloudrunner ===
+
+-- === ENTRY: centurion ===
+-- generated: 25dc1f2e9867
+NS.RegisterSpecies("centurion", {
+    kind = "species",
+    title = "Centurion",
+    subtitle = "Species",
+    source = "Centurion",
+    aliases = { "aquilon", "goliath" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "centurion" },
+    facts = {
+        { "Faction", "Kyrian Covenant; Forsworn; Mawsworn" },
+    },
+    summary = [=[
+        Centurions are anima-fueled automatons found in Bastion. They are built by the stewards and are responsible for training kyrian aspirants as well as defending Bastion, and come in several different types. Since they are constructs, they do not possess souls.
+
+        Centurions were created by the First Forgelite partly to replace how the aspirants originally had to fight against the fauna of Bastion in order to progress and train.
+
+        Mikanikos, the Forgelite Prime who is responsible for the Eternal Forge, is in charge of creating centurions. At one point, the Forsworn briefly took over production at the forge, and Overseer Atticus harnessed the power of Mikanikos' instrument Phaestus to create a centurion army of his own.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Praetor",
+            text = [=[
+                Also called praetorians, these flying automatons are charged with training Aspirants who show particular martial promise.
+
+                Notable
+                - Adjutant Mikaros
+                - Adjutant Nikos
+                - Altered Sentinel
+                - Archilon
+                  - Epilon
+                  - Straticus
+                - Binkiros
+                - Dactylis
+                - Provisioner Prothos
+                - Salvaged Praetor
+                - Ventunax
+            ]=],
+        },
+        {
+            title = "Mnemis",
+            text = [=[
+                A variation of the praetor type that curates a wealth of knowledge on behalf of the Eonian Archives and the Eternal Forge. Mikanikos created the first Mnemis unit by installing a mind core in a praetor after he realized that all of the previously existing centurion types—while capable of speech—lacked intelligence and the ability to store knowledge.
+
+                - Bookkeeper Mnemis
+                - Forge-Keeper Mnemis
+                - Greeter Mnemis
+                - Locus-Keeper Mnemis
+                - Messenger Mnemis
+                - Surveyer Mnemis
+                - Vault-Keeper Mnemis
+            ]=],
+        },
+        {
+            title = "Goliath",
+            text = [=[
+                Unyielding bulwarks and powerful warriors that enforce order in Bastion.
+
+                Notable
+                - Adjutant Galos
+                - Athanos
+                - Battlemaster Endios
+                - Bron
+                - Destinos
+                - Enforcer Aegeon
+                - Enforcer Asorius
+                - Herculon
+                - Imdomitable
+                - Overcharged Centurion
+            ]=],
+        },
+        {
+            title = "Colossus",
+            text = [=[
+                Eternal protectors, these guardians have stood watch and defended Bastion for ages. They are the mightiest of the centurions, but are a weapon only called upon in times of dire need.
+
+                Several wrecked colossi can be found at Agthia's Repose, destroyed eons ago by Void invaders.
+
+                Notable
+                - Heraclor
+                - Oryphrion
+                - Soulsteel Colossus
+                - Valinor
+            ]=],
+        },
+        {
+            title = "Vanguard",
+            text = [=[
+                A smaller, experimental variation of the colossus type, created by Mikanikos during the campaign in Korthia after he noticed that normal colossi are too large to bring to Korthia.
+
+                Notable
+                - Atleos
+            ]=],
+        },
+        {
+            title = "Phalynx",
+            text = [=[Cat-like, four-legged centurions that serve as combat allies and mounts.]=],
+        },
+        {
+            title = "Aquilon",
+            text = [=[
+                Powerful, winged centurions that can rapidly transport kyrian and stewards alike as well as serve as valuable combat allies, with capabilities beyond those of a phalynx. Aquilon were not seen for ages, but the reactivation of anima to the Eternal Forge in time for the assault on the Maw allowed the stewards to start producing them once again. The Forsworn stole some aquilon blueprints to create their own version.
+            ]=],
+        },
+    },
+})
+-- === END: centurion ===
+
+-- === ENTRY: cloudstrider ===
+-- generated: 09426d22cf2f
+NS.RegisterSpecies("cloudstrider", {
+    kind = "species",
+    title = "Cloudstrider",
+    subtitle = "Species",
+    source = "Cloudstrider",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cloudstrider" },
+    facts = {},
+    summary = [=[
+        Cloudstriders (also known as owl steeds and lighthoofs) are feathermanes found in Bastion. They resemble a mix between stags and birds, with hooves and antlers but also beaks and feathers.
+
+        Cloudstriders usually shed their antlers, but the anima drought disturbed that habit.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Cloudstriders are tamable by hunters as part of the Feathermane family. In order to tame Feathermanes, hunters must purchase the Tome of the Hybrid Beast from Pan the Kind Hand at Trueshot Lodge at a cost of .
+            ]=],
+        },
+    },
+})
+-- === END: cloudstrider ===
+
+-- === ENTRY: crawling_spine ===
+-- generated: b74d492004ba
+NS.RegisterSpecies("crawling_spine", {
+    kind = "species",
+    title = "Crawling spine",
+    subtitle = "Species",
+    source = "Crawling spine",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "crawling spine" },
+    facts = {},
+    summary = [=[Crawling spines are skeleton spines in Maldraxxus.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: crawling_spine ===
+
+-- === ENTRY: charred_behemoth ===
+-- generated: 7b8b0477f1ef
+NS.RegisterSpecies("charred_behemoth", {
+    kind = "species",
+    title = "Charred behemoth",
+    subtitle = "Species",
+    source = "Charred behemoth",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "charred behemoth" },
+    facts = {},
+    summary = [=[
+        Charred behemoths are giant, powerful Mawsworn. These brutish iron-clad creatures use their brawn to pulverize everything that stands in their way.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: charred_behemoth ===
+
+-- === ENTRY: corpsefly ===
+-- generated: 24db23e35d10
+NS.RegisterSpecies("corpsefly", {
+    kind = "species",
+    title = "Corpsefly",
+    subtitle = "Species",
+    source = "Corpsefly",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "corpsefly" },
+    facts = {},
+    summary = [=[Corpseflies are giant flies native to Maldraxxus.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                They are strongly attracted to the smell of corpses and will swarm an active battlefield as soon as the first combatant falls. They were once found throughout their home realm, but many died out during the anima drought. With the anima flows restored, the corpseflies are now swarming once again. Their eggs end up everywhere in Maldraxxus and are easily transported by accident, so some specimens have appeared in Korthia as well. They are also found in the Undermine.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Corpseflies are tameable by hunters as part of the Wasp family.]=],
+        },
+    },
+})
+-- === END: corpsefly ===
+
+-- === ENTRY: cervid ===
+-- generated: 581e9bae56cd
+NS.RegisterSpecies("cervid", {
+    kind = "species",
+    title = "Cervid",
+    subtitle = "Species",
+    source = "Cervid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cervid" },
+    facts = {},
+    summary = [=[Cervids are protoform deer found in Zereth Mortis.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Cervids are tameable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: cervid ===
+
+-- === ENTRY: cogwalker ===
+-- generated: 6c7c5e821711
+NS.RegisterSpecies("cogwalker", {
+    kind = "species",
+    title = "Cogwalker",
+    subtitle = "Species",
+    source = "Cogwalker",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "cogwalker" },
+    creatureTypes = { "Mechanical" },
+    facts = {},
+    summary = [=[
+        Cogwalkers are small quadrupedal robots with a small turret on the front and a shell-like head. These types of robots have commonly been utilized by gnomes and earthen so far. Some models are capable of flight and small fire attacks. They are used for a myriad of purposes such as eradicating bugs, recording and projecting audible holograms, long-distance communication, taking photos, scouting, and surveillance.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: cogwalker ===

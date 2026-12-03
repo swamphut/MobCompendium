@@ -4274,3 +4274,127 @@ NS.RegisterSpecies("ferret", {
     },
 })
 -- === END: ferret ===
+
+-- === ENTRY: faerie ===
+-- generated: 796b611e5115
+NS.RegisterSpecies("faerie", {
+    kind = "species",
+    title = "Faerie",
+    subtitle = "Species",
+    source = "Faerie",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "faerie" },
+    facts = {
+        { "Leader", "Winter Queen" },
+        { "Environment", "Forests, groves" },
+        { "Faction", "Night Fae Covenant, Court of Night, Wild Hunt" },
+    },
+    summary = [=[
+        Faeries are a race of small, winged forest tricksters affiliated with the Night Fae Covenant of Ardenweald. Mercurial, mischievous, and both easily appeased and easily offended, they use song to soothe the pain of rejuvenating nature spirits or to lure in lesser creatures to grind into poultices. They used to bind and seal curses by the spriggans all the time, keeping an archive of curses at the Grove of Memory. Faeries are able to see secret things hidden in the world, and are able to grant others the ability to do so through moonsight. Faeries are born from the land itself like a flower and live in trees. The entirety of Tirna Fenn's central grove is faeries, and Shimmerfly states it is her home tree, but it is unclear if it's the home of all faeries.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Quotes",
+            text = [=[
+                Greeting
+                - Need some help?
+                - Welcome to the weald.
+                - A song to lift your spirits?
+                - Hello there!
+                - Greetings, friend!
+                - Could I lend a hand?
+                - I serve the Queen.
+
+                Farewell
+                - All things in balance
+                - I'm sure we'll meet again.
+                - Now go have some fun!
+                - Queen's blessing upon you.
+                - Carry a song in your heart.
+                - Stay safe out there.
+                - Take care!
+
+                Irritated
+                - Do you know the legend of the adventurer and the angry faerie? You're about to.
+            ]=],
+        },
+    },
+})
+-- === END: faerie ===
+
+-- === ENTRY: fungret ===
+-- generated: c3e3ec93453a
+NS.RegisterSpecies("fungret", {
+    kind = "species",
+    title = "Fungret",
+    subtitle = "Species",
+    source = "Fungret",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "fungret" },
+    facts = {},
+    summary = [=[
+        Fungrets are creatures located in Maldraxxus and Ardenweald. Within Maldraxxus, they are primarily found within Glutharn's Decay, and hate the House of Rituals, presumably for imprisoning and killing them. In Ardenweald, above ground one can grow Humon'gozz, but within the Underweald below the zone, some fungrets are being corrupted by magic from the Maw and are trying to kidnap Princess Penicilla of the Mushroom Kingdom.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Frightened Fungret",
+        },
+        {
+            name = "Fungret Mushroom",
+        },
+        {
+            name = "Fungret Shroomtender",
+        },
+        {
+            name = "Furious Fungret",
+        },
+        {
+            name = "Odd Fungret",
+        },
+        {
+            name = "Forlorn Fungret",
+        },
+        {
+            name = "Roving Fungret",
+        },
+        {
+            name = "Fungret",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: fungret ===
+
+-- === ENTRY: flayedwing ===
+-- generated: 752a4a19cf03
+NS.RegisterSpecies("flayedwing", {
+    kind = "species",
+    title = "Flayedwing",
+    subtitle = "Species",
+    source = "Flayedwing",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "flayedwing" },
+    facts = {},
+    summary = [=[
+        Flayedwings (also known as death chimaeras) are winged, rylak-like beasts found in Maldraxxus in the Shadowlands.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Flayedwings are a necessary force in the cycle of life for the Shadowlands, acting as both prey and predator in Maldraxxus. They soar effortlessly through the skies of the Shadowlands, giving their riders an opportunity to surprise foes or support allies.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Flayedwings are part of the Chimaera exotic pet family.]=],
+        },
+    },
+})
+-- === END: flayedwing ===

@@ -3035,3 +3035,202 @@ NS.RegisterSpecies("goblin_drone", {
     },
 })
 -- === END: goblin_drone ===
+
+-- === ENTRY: gorm ===
+-- generated: 255ddc3a6728
+NS.RegisterSpecies("gorm", {
+    kind = "species",
+    title = "Gorm",
+    subtitle = "Species",
+    source = "Gorm",
+    aliases = { "gorm_flyer", "gormling" },
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gorm" },
+    facts = {},
+    summary = [=[
+        Gorm are giant bugs native to Ardenweald, where they are responsible for helping the process of decomposition and decay.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                The purpose of the gorm is to devour discarded wildseeds, and unused parts of the forest, allowing new life to grow there. Expended wildseeds are thrown to Gormhive for the gorm to consume.This is done through their digestive juices that dissipate the anima in their food. They are drawn to consume anything that is lacking anima. The gorm only know to consume, and normally the Night Fae keep them under control. Spriggans use bits of anima-less detritus tied to the end of sticks to steer the gorm they use as mounts.
+
+                However, with the Night Fae busy responding to the anima drought, there aren't enough resources to keep the gorm in check, and they've started growing out of control, becoming a threat to Ardenweald instead of one of its natural mechanisms. Due to the anima drought, even the land has become a source of food for them, and they have begun chewing at the edges of Ardenweald itself. This can cause parts of the land to collapse or break away from Ardenweald. A few gorm have found and consumed wildseeds that still contain ancient nature spirits—an act that grants them the spirits' strength and intelligence. Gorm who have consumed such wildseeds can gain the ability to speak.
+
+                The parts of gorm are used for a variety of purposes by the crafters and artisans of Ardenweald. Gorm gris, a type of ambergrease that a gorm may regurgitate after eating, is used in construction, mending, crafts, and even as an addition to rations. Gorm husks that have been soaked in running water for several days can be shaped into high-quality armor, while gorm claws and stingers can be made into sharp-edged weapons that never break. A person who creates equipment out of gorm parts is known as a gormsmith. In the absence of a matriarch, the fae egg-tenders are able to control the hive. Gorm can be rounded up with lures made from culexwood, which requires an offering, usually song, for the tree to willingly give its wood.
+
+                While some gorm (usually gormlings) are kept domesticated, wild gorm grow in hives across Ardenweald, including the Creeping Hive, Gormhive, Crumbled Ridge, and Dusty Burrows, and likely previously Blackthorn Grove. The Darkwarren gorm are inhabiting the Creeping Hive. The place has been overrun, and the gorm dealt with. The Spinemaw gorm are found in the Mists of Tirna Scithe. The Dustwilt gorm are found near and at Tirna Scithe. In the absence of a matriarch, gorm egg-tenders are the leaders of a hive, and they can turn into queens. The wild gorm encroach across the land and have invaded both Tirna Scithe and the abandoned Tirna Noch.
+
+                The sting of a flying gorm is incredibly painful and can cause temporary paralysis, even to creatures much larger than the gorm itself.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Gorm are tamable by hunters as part of two different pet families. Mature gorm are part of the Carapid pet family; gorm flyers are part of the Wasp pet family.
+            ]=],
+        },
+    },
+})
+-- === END: gorm ===
+
+-- === ENTRY: glimmerfly ===
+-- generated: bdcf2790ff07
+NS.RegisterSpecies("glimmerfly", {
+    kind = "species",
+    title = "Glimmerfly",
+    subtitle = "Species",
+    source = "Glimmerfly",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "glimmerfly" },
+    facts = {},
+    summary = [=[
+        Glimmerflies are butterfly-like creatures native to the realm of Bastion in the Shadowlands. The wings of glimmerflies are almost always saturated with some sort of pollen, causing a very steady flow of glittery dust to fall off of them as they fly. A glimmerfly can load up nearly fifty percent of its weight as pollen and still retain full agility while flying. Fluttering glimmerflies are often afraid of water.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Glimmerflies are tameable by hunters as part of the Moth pet family.]=],
+        },
+    },
+})
+-- === END: glimmerfly ===
+
+-- === ENTRY: gargon ===
+-- generated: fe5b6c99f508
+NS.RegisterSpecies("gargon", {
+    kind = "species",
+    title = "Gargon",
+    subtitle = "Species",
+    source = "Gargon",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gargon" },
+    facts = {},
+    summary = [=[
+        Gargons (also pluralized as gargon) are Stoneborn creatures found in Revendreth. Chiseled in the image of things that go bump in the night, these vicious quadrupeds prowl the cobblestone streets of Revendreth to maintain order, by fear or force. Gargons are crafted from stone and animated with anima. The venthyr use them as guards, pets, hunting companions, and fellow tormenters of souls. In the rare battles Revendreth has fought, gargons have been used on the front line against ground forces.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Gargons are tamable by hunters as part of the stone hound family. In order to tame gargons, hunters must first learn the skill from Gargon Training Manual, a guaranteed drop from Huntmaster Petrus in Revendreth.
+            ]=],
+        },
+    },
+})
+-- === END: gargon ===
+
+-- === ENTRY: gromit ===
+-- generated: 6b7d45b34719
+NS.RegisterSpecies("gromit", {
+    kind = "species",
+    title = "Gromit",
+    subtitle = "Species",
+    source = "Gromit",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gromit" },
+    creatureTypes = { "Beast" },
+    facts = {},
+    summary = [=[
+        Gromits, often also called hoppers, are a species of small rabbit-like beasts found in Korthia. These docile creatures gracefully hop through the ruins of Korthia, avoiding predators as they forage for food. When threatened, they lash out with whip-like tongues. Though not native to the planet, they can also be found scavenging the wastes of K'aresh, where they are able to survive without the protective barrier of the eco-domes.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Gromits are tameable as part of the hopper family.]=],
+        },
+    },
+})
+-- === END: gromit ===
+
+-- === ENTRY: gnasher ===
+-- generated: 6938447ce7bf
+NS.RegisterSpecies("gnasher", {
+    kind = "species",
+    title = "Gnasher",
+    subtitle = "Species",
+    source = "Gnasher",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gnasher" },
+    facts = {},
+    summary = [=[
+        Gnashers are small flying critters found in Maldraxxus and the Voidstorm, somewhat bat-like in appearance, that are recognizable by their distinct anatomy, which consists almost entirely of a single, massive mouth.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: gnasher ===
+
+-- === ENTRY: geomental ===
+-- generated: 0fd6ab9fc229
+NS.RegisterSpecies("geomental", {
+    kind = "species",
+    title = "Geomental",
+    subtitle = "Species",
+    source = "Geomental",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "geomental" },
+    creatureTypes = { "Elemental" },
+    facts = {},
+    summary = [=[
+        Geomentals are a type of protoform elemental found in Zereth Mortis. They share the appearance of the earth elementals and use similar abilities. Creating them requires two components: the Glimmer of Metamorphosis to synthesize their soul and the Geomental Lattice to form their bodies. Lihuvim's geomental creations are the most majestic of walking rock piles.
+
+        The geomentals within the Untamed Verdure have become deviants after the area was abandoned for too long.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Acquisitions Automa",
+        },
+        {
+            name = "Ancient Guardians",
+        },
+        {
+            name = "Bygone Geomentals",
+        },
+        {
+            name = "Cliff Battlers",
+        },
+        {
+            name = "Cliff Reclaimers",
+        },
+        {
+            name = "Cliff Reforgers",
+        },
+        {
+            name = "Forgotten Geomentals",
+        },
+        {
+            name = "Generated Automentals",
+        },
+        {
+            name = "Hulking Geomentals",
+        },
+        {
+            name = "Lost Rubbles",
+        },
+        {
+            name = "Overgrown Geomentals",
+        },
+        {
+            name = "Remnants of Creation",
+        },
+        {
+            name = "Time-Scarred Geomentals",
+        },
+        {
+            name = "Unstable Geomentals",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: geomental ===

@@ -1711,12 +1711,13 @@ NS.RegisterSpecies("troll", {
 -- === END: troll ===
 
 -- === ENTRY: teroclaw ===
--- generated: 908a178f8c47
+-- generated: 42f83704a345
 NS.RegisterSpecies("teroclaw", {
     kind = "species",
     title = "Teroclaw",
     subtitle = "Species",
     source = "Teroclaw",
+    aliases = { "cloudfeather" },
     -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
     keywords = { "teroclaw" },
     facts = {},
@@ -3858,3 +3859,140 @@ NS.RegisterSpecies("troll_spectre", {
     },
 })
 -- === END: troll_spectre ===
+
+-- === ENTRY: tirnenn ===
+-- generated: 065cb2e3f870
+NS.RegisterSpecies("tirnenn", {
+    kind = "species",
+    title = "Tirnenn",
+    subtitle = "Species",
+    source = "Tirnenn",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tirnenn" },
+    facts = {
+        { "Leader", "Winter Queen" },
+        { "Faction", "Night Fae Covenant" },
+    },
+    summary = [=[
+        The tirnenn are an enigmatic tree-like race native to Ardenweald. They are the eldest of the Fae Court—quiet, thoughtful, and generally friendly unless outsiders threaten their groves. Although they are slow to action as well as anger, they are terrible to behold in battle as they are capable of shaping the land and flora around their enemies with startling speed. The tirnenn are responsible for much of the maintenance and crafting work in Ardenweald, such as creating root archways by sticking their arms into the soil and forcing roots out of the ground. They are mostly silent, hard-working, and secretive, and remain more in the background than the other, more active Night Fae races.
+
+        The tirnenn are somehow related to the great trees of Ardenweald, though they are so old and strange that even other Night Fae do not know exactly how. The tirnenn can hear the trees speak to them in song and melody. They consider themselves kin to the trees, and were among the first to grow when the Winter Queen created Ardenweald, and built the groves.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Quotes",
+            text = [=[
+                Greeting
+                - You nourish me with your presence.
+                - Your advent was etched in sunlight.
+                - Strong roots do not always run deep.
+                - All belong to the cycle.
+                - Friends of the forest deserve a greeting.
+                - The weald sings. We are its melody.
+                - Growth is the nature of all things.
+
+                Farewell
+                - Your path is revealed with each step you take.
+                - You will grow, you will bloom, and then...
+                - This has been an enriching conversation.
+                - The cycle continues always.
+                - Cultivate your spirit.
+                - The weald will be watching.
+                - See the colors of the forest. Find their power.
+
+                Irritated
+                - Every passing moment is a chance to grow. I am growing impatient.
+            ]=],
+        },
+    },
+})
+-- === END: tirnenn ===
+
+-- === ENTRY: terrapin ===
+-- generated: 70c70546f71c
+NS.RegisterSpecies("terrapin", {
+    kind = "species",
+    title = "Terrapin",
+    subtitle = "Species",
+    source = "Terrapin",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "terrapin" },
+    facts = {},
+    summary = [=[Terrapins are a type of turtles native to Bastion, though some can also be found in Ardenweald.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                They are some of the most ancient creatures in all of the Shadowlands and never stop growing as they age, infusing ancient ambient anima into their protective shells as they do. The oldest terrapins grow crystalline structures throughout their bodies. Though they may look friendly, a bite from their beaks can sever the digits of even a centurion. Terrapins prefer berries as their primary food source, though they will eat almost anything. Contrary to popular belief, a terrapin's diet has nothing to do with its shell color. The brightscales are the rarest type of terrapin seen in the wild. Rubbing the top of one's shell is considered lucky.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Terrapin are tameable by hunters as part of the Stag pet family.]=],
+        },
+    },
+})
+-- === END: terrapin ===
+
+-- === ENTRY: tauralus ===
+-- generated: 1a2437ef8c92
+NS.RegisterSpecies("tauralus", {
+    kind = "species",
+    title = "Tauralus",
+    subtitle = "Species",
+    source = "Tauralus",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tauralus" },
+    facts = {},
+    summary = [=[
+        Tauraluses are beasts native to Maldraxxus that resemble undead oxen. They enjoy juicy nibblers as food, and wranglers sometimes use the grubs as bait to lead tauraluses. Tauralus milk and bone marrow are widely sold by innkeepers in Maldraxxus. The Maldraxxi army uses them as mounts. Dundae is a tauralus wrangler.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Tauralus are tamable by hunters as part of the oxen pet family.]=],
+        },
+    },
+})
+-- === END: tauralus ===
+
+-- === ENTRY: tormenter ===
+-- generated: ef563b8a0129
+NS.RegisterSpecies("tormenter", {
+    kind = "species",
+    title = "Tormenter",
+    subtitle = "Species",
+    source = "Tormenter",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tormenter" },
+    facts = {},
+    summary = [=[Tormenters are a type of creature introduced in Shadowlands.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: tormenter ===
+
+-- === ENTRY: tarachnid ===
+-- generated: e13053a1f795
+NS.RegisterSpecies("tarachnid", {
+    kind = "species",
+    title = "Tarachnid",
+    subtitle = "Species",
+    source = "Tarachnid",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "tarachnid" },
+    facts = {},
+    summary = [=[Tarachnids are protoform spiders found in Zereth Mortis.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Tarachnids are tameable by hunters as part of the Spider pet family.]=],
+        },
+    },
+})
+-- === END: tarachnid ===
