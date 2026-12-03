@@ -2076,3 +2076,83 @@ NS.RegisterSpecies("avatar", {
     },
 })
 -- === END: avatar ===
+
+-- === ENTRY: antaen ===
+-- generated: 40b57b2b9391
+NS.RegisterSpecies("antaen", {
+    kind = "species",
+    title = "Antaen",
+    subtitle = "Species",
+    source = "Antaen",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "antaen" },
+    creatureTypes = { "Demon" },
+    facts = {},
+    summary = [=[
+        Antaen are massive demons found on Argus. They are so large that Illidan Stormrage and Prophet Velen mistook the top of one's head for a siege weapon. Two are similarly submerged in front of the Xenedar, using their horns as portals to summon Soulripper Warfiends. The only other example directly encountered is Kin'garoth, creator of the Garothi fel reavers.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Antaen Light-Breaker",
+        },
+        {
+            name = "Antaen",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[- Kin'garoth]=],
+        },
+    },
+})
+-- === END: antaen ===
+
+-- === ENTRY: ammunition ===
+-- generated: e9d2c99a0532
+NS.RegisterSpecies("ammunition", {
+    kind = "species",
+    title = "Ammunition",
+    subtitle = "Species",
+    source = "Ammunition",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "ammunition" },
+    facts = {},
+    summary = [=[
+        Ammunition was used by ranged weapons such as bows, guns, and crossbows. It was sold by vendors in stacks of 200, but stacked up to 1000 in your inventory.
+
+        Crafted Thorium Shells could be traded for Thorium Headed Arrows in Ironforge/Orgrimmar near the innkeeper/mining trainer, respectively.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Arrows",
+            text = [=[
+                Arrows were ammo for bows and crossbows. Better arrows had better DPS bonuses.
+
+                - All prices are base prices (before reputation discount) per stack of 200.
+                - Note there is no ammo specifically for crossbows — all arrows are usable with both bows and crossbows (real world crossbow bolts are quite different from bow arrows).
+                - Ice Threaded Arrow and Iceblade Arrow have an icy-blue glow, and seem to be the only way to apply a glow to a ranged weapon.
+                - The Macho Gnome's Arrow was accessible on the PTR.
+            ]=],
+        },
+        {
+            title = "Bullets",
+            text = [=[
+                Bullets were ammo for Guns. Better bullets had better DPS bonuses. Pellets, Pebbles, Shells, Shot, and Slugs are all types of bullets.
+
+                - All prices are base prices (before reputation discount) per stack of 200.
+            ]=],
+        },
+        {
+            title = "Cataclysm",
+            text = [=[
+                Ammunition was removed in cata. There was a plan originally to replace the current mechanic of mandatory per-shot consumable ammunition with "some new functionality that would continue to make ammunition a compelling element of game-play", announced to be implemented in the Patch 3.1.0 but was delayed. During BlizzCon 2009, it was mentioned as one of the changes planned for Cataclysm. The plans were eventually scrapped and it was decided that ammo would just be completely removed from the game. The existing ammunition bags turned into large normal bags but only if they're owned by a hunter at the time of the change.
+            ]=],
+        },
+    },
+})
+-- === END: ammunition ===

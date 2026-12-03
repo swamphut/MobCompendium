@@ -2212,8 +2212,57 @@
       "mobsAdded": 61,
       "mobsExisting": 3,
       "speciesAdded": 1
+    },
+    "Antoran Wastes mobs": {
+      "completedAt": "2026-12-03T07:24:59.143Z",
+      "targetFile": "AntoranWastes.lua",
+      "mobsAdded": 79,
+      "mobsExisting": 5,
+      "speciesAdded": 5
+    },
+    "Eredath mobs": {
+      "completedAt": "2026-12-03T07:25:05.528Z",
+      "targetFile": "Eredath.lua",
+      "mobsAdded": 147,
+      "mobsExisting": 3,
+      "speciesAdded": 2
+    },
+    "Invasion Point mobs": {
+      "completedAt": "2026-12-03T07:25:08.060Z",
+      "targetFile": "InvasionPoint.lua",
+      "mobsAdded": 57,
+      "mobsExisting": 1,
+      "speciesAdded": 0
+    },
+    "Krokuun mobs": {
+      "completedAt": "2026-12-03T07:25:12.786Z",
+      "targetFile": "Krokuun.lua",
+      "mobsAdded": 97,
+      "mobsExisting": 6,
+      "speciesAdded": 2
+    },
+    "Shattered Grove mobs": {
+      "completedAt": "2026-12-03T07:25:13.963Z",
+      "targetFile": "ShatteredGrove.lua",
+      "mobsAdded": 5,
+      "mobsExisting": 0,
+      "speciesAdded": 2
+    },
+    "Antorus, the Burning Throne mobs": {
+      "completedAt": "2026-12-03T07:25:17.340Z",
+      "targetFile": "AntorusTheBurningThrone.lua",
+      "mobsAdded": 63,
+      "mobsExisting": 3,
+      "speciesAdded": 3
+    },
+    "Seat of the Triumvirate mobs": {
+      "completedAt": "2026-12-03T07:25:19.035Z",
+      "targetFile": "SeatOfTheTriumvirate.lua",
+      "mobsAdded": 29,
+      "mobsExisting": 11,
+      "speciesAdded": 0
     }
   },
   "errors": {},
-  "updatedAt": "2026-12-03T07:17:41.386Z"
+  "updatedAt": "2026-12-03T07:25:19.035Z"
 }

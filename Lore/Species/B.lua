@@ -2348,3 +2348,51 @@ NS.RegisterSpecies("bomb", {
     },
 })
 -- === END: bomb ===
+
+-- === ENTRY: bilescourge ===
+-- generated: 9d8417ffa734
+NS.RegisterSpecies("bilescourge", {
+    kind = "species",
+    title = "Bilescourge",
+    subtitle = "Species",
+    source = "Bilescourge",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "bilescourge" },
+    creatureTypes = { "Demon", "Critter" },
+    facts = {},
+    summary = [=[
+        Bilescourge are flying demons on Argus. They mostly feed on the corpses of victims of the Legion. However, since the arrival of the Army of the Light, it has developed a taste for demon corpses as well.
+
+        Their life cycle begin as a larva. If a bile larva stays burrowed for an extended period of time they begin to lose their pigment. When they finally do emerge, they can be quite ravenous.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Antoran Bilescourge",
+        },
+        {
+            name = "Bilescourge",
+        },
+        {
+            name = "Demonfly Acidmaw",
+        },
+        {
+            name = "Antoran Bile Larva",
+        },
+        {
+            name = "Bile Larva",
+        },
+        {
+            name = "Fossorial Bile Larva",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Named",
+            text = [=[- Earseeker]=],
+        },
+    },
+})
+-- === END: bilescourge ===

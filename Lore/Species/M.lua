@@ -3509,3 +3509,49 @@ NS.RegisterSpecies("musken", {
     },
 })
 -- === END: musken ===
+
+-- === ENTRY: mana_ray ===
+-- generated: cb3267bf6462
+NS.RegisterSpecies("mana_ray", {
+    kind = "species",
+    title = "Mana ray",
+    subtitle = "Species",
+    source = "Mana ray",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "mana ray" },
+    facts = {},
+    summary = [=[
+        Mana rays (also known as skyfin) are flying creatures native to Argus. Skyfin can fly from birth, and there are some observed cases of mothers giving birth midflight. They can be observed in a wide variety of colors. Biologists believe the vibrancy of those colors both helps attract mates and wards off predators.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Mana rays are tameable by hunters as part of the Ray pet family.]=],
+        },
+    },
+})
+-- === END: mana_ray ===
+
+-- === ENTRY: marsuul ===
+-- generated: 69147f6de8c7
+NS.RegisterSpecies("marsuul", {
+    kind = "species",
+    title = "Marsuul",
+    subtitle = "Species",
+    source = "Marsuul",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "marsuul" },
+    facts = {},
+    summary = [=[
+        Marsuul are small creatures native to Argus. Most marsuul feed on fruit, but the Felclaw Marsuul prefers the juicy crunch of small rodents. They lay eggs and like to be petted behind the fins.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "As a hunter pet",
+            text = [=[Marsuul are tamable by hunters as part of the Rodent pet family.]=],
+        },
+    },
+})
+-- === END: marsuul ===

@@ -1667,3 +1667,32 @@ NS.RegisterSpecies("psyfiend", {
     },
 })
 -- === END: psyfiend ===
+
+-- === ENTRY: panthara ===
+-- generated: 6d942aa67a38
+NS.RegisterSpecies("panthara", {
+    kind = "species",
+    title = "Panthara",
+    subtitle = "Species",
+    source = "Panthara",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "panthara" },
+    facts = {},
+    summary = [=[The panthara are cat-like beasts from Argus.]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                Energetic apex hunters of Argus, the panthara hunt by sensing the energy within living things. A panthara approaching a powerful energy source will visibly change color and become more excited. They have scales covered in mana-sensitive particulate. They are solitary creatures and devour energy to survive. They change color based on mood. The Luminous Starseeker demonstrates the ability to grow feathery wings, but no other panthara have been seen doing this.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[
+                Panthara are tameable by hunters as part of the Cat pet family. Originally, panthara would resist attempts to tame them. In order to tame successfully, Fresh Talbuk Meat was required to be thrown at them while out of combat in order to distract them.
+            ]=],
+        },
+    },
+})
+-- === END: panthara ===

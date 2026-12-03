@@ -2421,3 +2421,40 @@ NS.RegisterNamedMob(93097, {
     },
 })
 -- === END: 93097 ===
+
+-- === ENTRY: 125387 ===
+-- generated: f61023900c62
+NS.RegisterNamedMob(125387, {
+    name = "Unstable Felshard",
+    subtitle = "Unbound fire elemental",
+    species = "unbound_fire_elemental",
+    source = "Unstable Felshard",
+    facts = {
+        { "Race", "Unbound fire elemental" },
+        { "Creature Type", "Critter" },
+        { "Status", "Killable" },
+    },
+    summary = [=[Unstable Felshards are unbound fire elementals located in the Deceiver's Scar in Krokuun.]=],
+    sections = {
+    },
+})
+-- === END: 125387 ===
+
+-- === ENTRY: 127608 ===
+-- generated: c234d7b79a62
+NS.RegisterNamedMob(127608, {
+    name = "Zephyr Surfer",
+    subtitle = "Nether ray",
+    species = "nether_ray",
+    source = "Zephyr Surfer",
+    facts = {
+        { "Race", "Nether ray" },
+        { "Creature Type", "Critter" },
+    },
+    summary = [=[
+        Zephyr Surfer are nether rays located in Invasion Point: Bonich. A single one is found swimming with a Tiny Bluefin and a Coldscale Puffer near a Tortollan Tamer in the bay west of Atal'Dazar in Zuldazar.
+    ]=],
+    sections = {
+    },
+})
+-- === END: 127608 ===

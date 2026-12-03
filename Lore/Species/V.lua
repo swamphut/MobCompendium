@@ -1526,3 +1526,65 @@ NS.RegisterSpecies("voidscarred", {
     },
 })
 -- === END: voidscarred ===
+
+-- === ENTRY: vilefiend ===
+-- generated: e0519c158b75
+NS.RegisterSpecies("vilefiend", {
+    kind = "species",
+    title = "Vilefiend",
+    subtitle = "Species",
+    source = "Vilefiend",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "vilefiend" },
+    creatureTypes = { "Demon" },
+    facts = {},
+    summary = [=[
+        Vilefiends (or simply fiends) are a type of demon found on Argus. They are infused with acidic blood through a terrifying ritual.
+
+        Warlocks can summon them using Summon Vilefiend.
+    ]=],
+    -- Sub-groups stay hidden as [Undiscovered ...] until encountered in their zone or by name.
+    subgroupLabel = "Types",
+    subgroups = {
+        {
+            name = "Antoran Hound",
+        },
+        {
+            name = "Burning Fiend",
+        },
+        {
+            name = "Burning Fiend",
+        },
+        {
+            name = "Felflame Scavenger",
+        },
+        {
+            name = "Hunting Soulseeker",
+        },
+        {
+            name = "Ravenous Scavenger",
+        },
+        {
+            name = "Slobbering Fiend",
+        },
+        {
+            name = "Soulripper Warfiend",
+        },
+        {
+            name = "Talgathi Hound",
+        },
+        {
+            name = "Vilefiend",
+        },
+        {
+            name = "Vilefiend Tracker",
+        },
+        {
+            name = "Voracious Scavenger",
+        },
+    },
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: vilefiend ===

@@ -3580,3 +3580,76 @@ NS.RegisterSpecies("devourer_of_souls", {
     },
 })
 -- === END: devourer_of_souls ===
+
+-- === ENTRY: devourer ===
+-- generated: b09140f20ac9
+NS.RegisterSpecies("devourer", {
+    kind = "species",
+    title = "Devourer",
+    subtitle = "Species",
+    source = "Devourer",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "devourer" },
+    facts = {},
+    summary = [=[
+        Devourers are aberrations that hail from the farthest reaches of the Shadowlands and feed on the energies they find. They crawl forth from the cracks between the realms, usually through glowing blue rifts, and have a voracious appetite for anima.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                No one knows where the devourers came from, but it is theorized that they have their origins in the In-Between and that they flourish on several lost land masses there. According to Saezurah, an oracle of Zereth Mortis, the devourers once "had purpose" and were "made for balance", but they have since become "altered" and now instead pose a threat to the design of the First Ones. It's unclear if she's referring to all devourers or only the mutated ones in Zereth Mortis.
+
+                In recent times, the anima drought has fueled the devourers' relentless hunger, driving them to seek new sources, and all denizens of the Shadowlands see their recent boldness as a sign of the end times.
+
+                Devourers are attracted to the scent of anima like moths to a flame. Anima they consume gains some strange properties, such as the ability to open rifts to the In-Between and "infest" objects, causing them to glow with energy. Devourer bodies contain a liquid that resembles blood but is heavily infused with anima.
+
+                Devourers exist in various types and levels of power throughout the In-Between. So far, six variants have been seen: giant-like worldeaters or goliaths, who can drain anima from an entire region within a matter of moments; a slightly smaller, hunched version referred to as gorgers; small, flying insect-like creatures called mites or animites; two-legged, bestial scavengers or maulers; levitating, humanoid controllers, who are often seen maintaining rifts for other devourers; and giant, burrowing sandworms.
+
+                Devourers can be found infesting most of the main afterlives of the Shadowlands, most prominently Revendreth. Some even broke into Castle Nathria, drawn to Denathrius's abundant store of anima. When the Primus opened a portal to Zereth Mortis, devourers found their way into that realm as well and began consuming the magic of the First Ones, causing them to begin mutating and falling apart.
+
+                Devourers were brought outside of the Shadowlands and introduced to the planet K'aresh by the brokers.
+            ]=],
+        },
+        {
+            title = "Devourer-infested locations",
+            text = [=[
+                2
+                Ardenweald
+                - Elder Stand
+
+                Bastion
+                - Everdawn Commons
+
+                Maldraxxus
+                - Sepulcher of Knowledge
+
+                Revendreth
+                - The Banewood
+                - Catacombs of Regret
+                - Destroyer's Breach in Castle Nathria
+                - The Endmire
+                - Sanguine Depths
+
+                2
+                Korthia
+                - Estuary of Awakening
+                - Sanctuary of Guidance
+                - Windswept Aerie
+
+                Zereth Mortis
+                - Devouring Pit in the Sepulcher of the First Ones
+                - Genesis Fields
+                - Provis Esper
+                - Resonant Peaks
+                - Terrace of Formation
+                - Zovaal's Grasp
+
+                Other
+                - Shattered Grove
+            ]=],
+        },
+    },
+})
+-- === END: devourer ===

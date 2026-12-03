@@ -994,3 +994,50 @@ NS.RegisterSpecies("loa", {
     },
 })
 -- === END: loa ===
+
+-- === ENTRY: legion_ship ===
+-- generated: c4cbc6071a83
+NS.RegisterSpecies("legion_ship", {
+    kind = "species",
+    title = "Legion ship",
+    subtitle = "Species",
+    source = "Legion ship",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "legion ship" },
+    facts = {},
+    summary = [=[
+        Legion ships (also called command ships, battleships, cruisers, warships, or command centers) are spaceships created by the Burning Legion that can teleport and travel between the Twisting Nether and the Great Dark Beyond. Being dagger-shaped, the tip of the ships forms a portal that can then be used to summon in more demons and bombard enemy troops with infernal-like fireballs.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Background",
+            text = [=[
+                Souls are used in Legion ships' creation and are consumed over time by fel energies. Such torment is beyond the comprehension of the mortal mind. Destroyed ships can release the remnants of said souls, which are then lost in endless pain and wail in agony.
+
+                Each ship requires multiple power cores, which are standard hyper-injection fel matter anti-matter devices, charged with the energy of fel geysers.
+
+                They are used to transport and deploy troops directly on the field, as well as acting like gateways for the Legion to summon their armies. They are thus present on both the worlds they invade as well as their own worlds where the demons reside, serving as bases of operations. They were deployed in great numbers during the various stages of the Legion's third invasion of Azeroth, including the Battle for the Broken Shore, the Legion invasions and the assault on Karazhan.
+
+                Their primary port-of-call is Terminus in the Antoran Wastes. There are also fighter-sized versions there, flown by some of the Legion's most skilled pilots.
+            ]=],
+        },
+        {
+            title = "Functionalities and characteristics",
+            text = [=[
+                Matron Mother Malevolence used the Fel Hammer's warp systems to transport the bulk of the recently freed Illidari forces aboard, but doing so greatly taxed the ship's power. Instead, the leader of the Illidari used the power of their warglaives to tear a rift in reality and open a permanent gateway, powered by captured demons' souls, from Dalaran to the Fel Hammer. From the other side of the portal, the gateway is being kept open by Priestesses of Dementia.
+
+                The Lightbreaker could only be accessed through a portal locked to those without the key, divided in two halves which were given to the powerful lieutenants of the demon Azoran, commander of the operations in Felsoul Hold.
+
+                Viz'aduum the Watcher tried to utilize two of them in Netherspace to secure Karazhan and tether the tower to every single Legion world in existence, which would've allowed the infinite armies of the Legion to pour into Azeroth. A massive number of them could be seen in the distance.
+
+                When Mephistroth's ship crashed on the Broken Shore, the souls used in its creation were released and wander the area in ceaseless agony and pain.
+
+                The top of a Legion ship's spire is a cannon, a weapon demonstrated by the Fel Hammer.
+
+                When traveling or generally on the move, Legion ships will be horizontal, and their commanders will sometimes stand on top of the ship itself as the upper hull is apparently designed to be a platform and walkway in that position. When being used as a command center, however, the ship will be maneuvered vertically until its bow is pointing straight up, like a tower. In this position, the decks become accessible to players and the ship is more like a building. It's possible some sort of artificial gravity system is used in the ship, otherwise the Dreadex would have to reorganize its substantial amount of cargo every time it flew somewhere.
+            ]=],
+        },
+    },
+})
+-- === END: legion_ship ===

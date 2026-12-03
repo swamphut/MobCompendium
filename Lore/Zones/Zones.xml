@@ -1,5 +1,12 @@
 <Ui xmlns="http://www.blizzard.com/wow/ui/">
     <!-- Auto-maintained by tools/fetch-zone.mjs and tools/fetch-wiki.mjs -->
+    <Script file="Argus\AntoranWastes.lua"/>
+    <Script file="Argus\AntorusTheBurningThrone.lua"/>
+    <Script file="Argus\Eredath.lua"/>
+    <Script file="Argus\InvasionPoint.lua"/>
+    <Script file="Argus\Krokuun.lua"/>
+    <Script file="Argus\SeatOfTheTriumvirate.lua"/>
+    <Script file="Argus\ShatteredGrove.lua"/>
     <Script file="BrokenIsles\Arcway.lua"/>
     <Script file="BrokenIsles\AssaultOnVioletHold.lua"/>
     <Script file="BrokenIsles\Azsuna.lua"/>

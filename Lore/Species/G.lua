@@ -2995,3 +2995,22 @@ NS.RegisterSpecies("genesaur", {
     },
 })
 -- === END: genesaur ===
+
+-- === ENTRY: gloomhound ===
+-- generated: 9389e2138794
+NS.RegisterSpecies("gloomhound", {
+    kind = "species",
+    title = "Gloomhound",
+    subtitle = "Species",
+    source = "Gloomhound",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "gloomhound" },
+    facts = {},
+    summary = [=[
+        Gloomhounds are demons created by Sargeras himself. The first perhaps began as a felhound or felstalker, but was repeatedly reshaped until the Dark Titan was satisfied with its new form and began creating more of them. Where charhounds are infused with flame, gloomhounds are infused with shadow.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: gloomhound ===

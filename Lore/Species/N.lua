@@ -2785,3 +2785,32 @@ NS.RegisterSpecies("nightmare_spider", {
     },
 })
 -- === END: nightmare_spider ===
+
+-- === ENTRY: necroray ===
+-- generated: d74d65116995
+NS.RegisterSpecies("necroray", {
+    kind = "species",
+    title = "Necroray",
+    subtitle = "Species",
+    source = "Necroray",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "necroray" },
+    facts = {},
+    summary = [=[
+        Necrorays are flying beasts native to Maldraxxus, especially the areas of Glutharn's Decay and the Sepulcher of Knowledge.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Characteristics",
+            text = [=[
+                They prefer to congregate around the realm's enormous decaying mushrooms and lay their eggs in small clusters within the frills of decaying fungi. When a necroray hatches, spores fly everywhere. Toxic spores rain down wherever the animals fly, turning small critters into a gruesome feast. The House of Rituals often burn necroray spore clusters as incense to aid in concentration during intense rituals. Though distinct, the necrorays of the Shadowlands bear similarities to the rays that once inhabited K'aresh.
+            ]=],
+        },
+        {
+            title = "As a hunter pet",
+            text = [=[Necrorays are tameable by hunters as part of the Ray pet family.]=],
+        },
+    },
+})
+-- === END: necroray ===

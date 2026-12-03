@@ -3587,3 +3587,54 @@ NS.RegisterSpecies("titan_orb", {
     },
 })
 -- === END: titan_orb ===
+
+-- === ENTRY: titan ===
+-- generated: aa0e125d11e1
+NS.RegisterSpecies("titan", {
+    kind = "species",
+    title = "Titan",
+    subtitle = "Species",
+    source = "Titan",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "titan" },
+    facts = {
+        { "Leader", "Aman'Thul, Sargeras" },
+        { "Faction", "Pantheon of Order, Burning Legion" },
+    },
+    summary = [=[
+        The titans (sometimes capitalized) are a race of colossal, planet-sized cosmic beings, composed of arcane magic and the primordial matter from which the universe was born. As the main manifestation of Order, they roamed across the cosmos like walking worlds, imbued with the raw power of creation itself. The titans used this incredible force to find and awaken others of their kind. Hailing from the far reaches of the cosmos, they shaped and brought life and order to countless worlds across the Great Dark Beyond. They were described as perfect and majestic beings who are akin to gods.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+        {
+            title = "Description",
+            text = [=[
+                The titans are colossal godlike beings made up of the primordial matter from which the very universe was born. Imbued with the raw power of creation itself, they roam the cosmos like walking worlds. Titans are born from Worldsouls, spirits who are formed within the fiery cores of a small number of worlds and who slumber for ages, suffusing the planets they inhabit with Spirit energy before finally awakening. Described as living worlds, their bodies are covered in mountain peaks and rivers, their forms wrapped in cloaks of stardust and their eyes shining like brilliant stars. Bastions of purity and good, the titans are unable to conceive of evil or wickedness in any form.
+
+                Titans are tied to the cosmic force known as Order and are the embodiments of arcane. In fact, arcane is their very lifeblood. The original Well of Eternity, an enormous lake of volatile arcane energies, was literally the very lifeblood of Azeroth's worldsoul. They are also uniquely susceptible to fel magic, their polar opposite. Mature titans are immune to the corruptive influences of the void lords.
+
+                Despite what is commonly known on Azeroth as history, the titans were in some way connected to the First Ones, the same entities that organized and designed the Pantheon of Death of the Shadowlands, along with the Shadowlands themselves. The titans connection to the Progenitors, and the otherwise unknown facility known as Zereth Ordus, was concealed and forbidden by the command of Odyn, placing Titans as the absolute pinnacle of existence in their records so as not to 'confuse' mortals, in his words.
+            ]=],
+        },
+        {
+            title = "Mentions of titans",
+            text = [=[
+                - According to Magni Bronzebeard, they built the Hall of Communion.
+                - Wrathion mentions a being called "The Final Titan" after eating the heart of Lei Shen during Heart of the Thunder King (quest). The titan referred was Azeroth.
+                - According to a prophecy by Skeram, a titan battled an unimaginable evil (C'Thun) in Silithus. The titan fell, but may not have been vanquished in the battle. Chronicle Volume 1 states that this was not the case.
+                - Dwarves believe Greatfather Winter to be a personification of one of the titans.
+                - The Core of an Unknown Titan item in Korthia.
+                - Some titanic creations were implied to be titans but this is not the case. Actual titans (albeit their spirits and avatars) were only introduced to the game with Patch 7.3.0, almost 13 years after the release of World of Warcraft.
+                - In BlizzCast 12, Chris Metzen said "Will we see actual titans one day? Will we ever get to the truth and origin of the Old Gods? There's all sorts of meta-themes that's all rich fertile ground and we will get there." These questions were ultimately answered in Chronicle Volume 1.
+            ]=],
+        },
+        {
+            title = "Inspirations",
+            text = [=[
+                - The name "titan" is inspired by the eponymous giants or proto-gods from Greek mythology who inhabited the world during the First Era, and later ruled it during the Second Era. Their leader was Kronos. Notable titans include Rhea, Atlas, and Prometheus. Unlike their Warcraft counterparts, most of them were inherently malevolent. They were defeated by Zeus and the Olympians at the start of the Third Era.
+                - The Æsir and Vanir come from Viking (Norse) mythology. The Aesir are the rulers of Asgard and the more altruistic force in the universe, the greatest of them being Odin and Thor. The Vanir come from Vanaheim and are allied with the Æsir. They mostly live apart from each other, but a few Vanir have been taken into Asgard and are considered as "one of the Æsir." Both have a common enemy in the Jotnar (giants). In an interesting contrast from Blizzard's direction, which places the dwarves close to the titans, the Vanir of Norse myth had stronger ties to the elves.
+            ]=],
+        },
+    },
+})
+-- === END: titan ===

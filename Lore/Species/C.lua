@@ -2359,3 +2359,22 @@ NS.RegisterSpecies("crystal_scorpid", {
     },
 })
 -- === END: crystal_scorpid ===
+
+-- === ENTRY: charhound ===
+-- generated: e3c304be556c
+NS.RegisterSpecies("charhound", {
+    kind = "species",
+    title = "Charhound",
+    subtitle = "Species",
+    source = "Charhound",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "charhound" },
+    facts = {},
+    summary = [=[
+        Charhounds are demons created by Sargeras himself. The first perhaps began as a felhound or felstalker, but was repeatedly reshaped until the Dark Titan was satisfied with its new form and began creating more of them. Where gloomhounds are infused with shadow, charhounds are infused with flame.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: charhound ===

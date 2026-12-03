@@ -5235,3 +5235,26 @@ NS.RegisterSpecies("spirit_of_vengeance", {
     },
 })
 -- === END: spirit_of_vengeance ===
+
+-- === ENTRY: spire_of_woe ===
+-- generated: 492dfd914283
+NS.RegisterSpecies("spire_of_woe", {
+    kind = "species",
+    title = "Spire of woe",
+    subtitle = "Species",
+    source = "Spire of woe",
+    -- Name keywords used to auto-match slain mobs to this entry (case-insensitive).
+    keywords = { "spire of woe" },
+    facts = {},
+    summary = [=[
+        Spires of woe are a type of defense tower built by the Burning Legion. They were used during the defense of Mardum, the Shattered Abyss against the Illidari assault, and again a decade later at the Battle for the Broken Shore. They guard Nath'raxas Hold.
+
+        While at the Broken Shore, they were accompanied crystals which anchored the structures to Azeroth. When the crystals were destroyed, the spires crumbled. Destroying the crystals paired to the spires in Mardum, however, just disabled them.
+
+        The spires of woe of Nath'raxas Hold were neutralized by destroying their Spire Stabilizers in Dark Machinations.
+    ]=],
+    -- Field Guide sections unlock progressively by paragraph chunk (optional `minKills = N` overrides start threshold).
+    sections = {
+    },
+})
+-- === END: spire_of_woe ===
