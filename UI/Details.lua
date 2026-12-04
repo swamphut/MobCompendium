@@ -52,6 +52,11 @@ function NS.CaptureCreatureDisplayID(npcID)
 end
 
 local HEADER_HEIGHT = 82
+local MAP_BTN_SIZE = 30
+local MAP_ICON_SIZE = 28
+local MAP_ICON_PUSHED_SIZE = 26
+local MAP_BORDER_SIZE = 52
+local MAP_BUTTON_ICON = "Interface\\Icons\\INV_Misc_Map07"
 
 local function ResolveEncounterMapID(encounter, encKey)
     if not encounter then
@@ -73,9 +78,20 @@ local function ResolveEncounterMapID(encounter, encKey)
 end
 
 local function ApplyMapIcon(tex)
-    tex:SetTexture("Interface\\Icons\\INV_Misc_Map02")
-    tex:SetTexCoord(0.08, 0.92, 0.08, 0.92)
-    tex:SetSize(20, 20)
+    tex:SetTexture(MAP_BUTTON_ICON)
+    tex:SetTexCoord(0.07, 0.93, 0.07, 0.93)
+    tex:SetSize(MAP_ICON_SIZE, MAP_ICON_SIZE)
+end
+
+local function ResetMapPinPressVisual(btn)
+    if not btn or not btn.icon then
+        return
+    end
+    btn.icon:SetSize(MAP_ICON_SIZE, MAP_ICON_SIZE)
+    btn.icon:SetPoint("CENTER", btn, "CENTER", 0, 0)
+    if btn:IsEnabled() then
+        btn.icon:SetVertexColor(1, 1, 1)
+    end
 end
 
 local function UpdateMapPinButtonVisuals()
@@ -91,18 +107,25 @@ local function UpdateMapPinButtonVisuals()
     local canAct = lastEncounterState.canPin or lastEncounterState.canOpenMap
     mapPinBtn:SetEnabled(canAct)
 
+    mapPinBtn.icon:SetSize(MAP_ICON_SIZE, MAP_ICON_SIZE)
+    mapPinBtn.icon:SetPoint("CENTER", mapPinBtn, "CENTER", 0, 0)
+
     if canAct then
-        mapPinBtn:SetBackdropColor(0.20, 0.16, 0.11, 0.96)
-        mapPinBtn:SetBackdropBorderColor(0.88, 0.72, 0.22, 0.95)
+        mapPinBtn.shadow:SetAlpha(1)
+        mapPinBtn.slotBg:SetColorTexture(0.06, 0.05, 0.05, 0.94)
+        mapPinBtn.border:SetDesaturated(false)
+        mapPinBtn.border:SetVertexColor(1, 0.95, 0.82, 1)
         mapPinBtn.icon:SetDesaturated(false)
         mapPinBtn.icon:SetVertexColor(1, 1, 1)
         mapPinBtn.icon:SetAlpha(1)
     else
-        mapPinBtn:SetBackdropColor(0.10, 0.10, 0.12, 0.80)
-        mapPinBtn:SetBackdropBorderColor(0.38, 0.38, 0.42, 0.70)
+        mapPinBtn.shadow:SetAlpha(0.45)
+        mapPinBtn.slotBg:SetColorTexture(0.08, 0.08, 0.10, 0.82)
+        mapPinBtn.border:SetDesaturated(true)
+        mapPinBtn.border:SetVertexColor(0.55, 0.55, 0.58, 0.72)
         mapPinBtn.icon:SetDesaturated(true)
-        mapPinBtn.icon:SetVertexColor(0.55, 0.55, 0.60)
-        mapPinBtn.icon:SetAlpha(0.65)
+        mapPinBtn.icon:SetVertexColor(0.52, 0.52, 0.56)
+        mapPinBtn.icon:SetAlpha(0.70)
     end
 end
 
@@ -275,34 +298,54 @@ function NS.UI.Details.Init(mainFrame)
     countText:SetJustifyH("RIGHT")
     countText:SetTextColor(1, 1, 1)
 
-    mapPinBtn = CreateFrame("Button", nil, headerFrame, "BackdropTemplate")
-    mapPinBtn:SetSize(28, 28)
+    -- Warcraft action-button styled map-pin ability ("Show Last Encounter").
+    mapPinBtn = CreateFrame("Button", nil, headerFrame)
+    mapPinBtn:SetSize(MAP_BTN_SIZE, MAP_BTN_SIZE)
     mapPinBtn:SetPoint("TOPRIGHT", headerFrame, "TOPRIGHT", -14, -28)
-    mapPinBtn:SetBackdrop({
-        bgFile = "Interface\\DialogFrame\\UI-DialogBox-Background",
-        edgeFile = "Interface\\DialogFrame\\UI-DialogBox-Border",
-        tile = true, tileSize = 32, edgeSize = 8,
-        insets = { left = 2, right = 2, top = 2, bottom = 2 }
-    })
+    mapPinBtn:RegisterForClicks("LeftButtonUp")
     mapPinBtn:SetMotionScriptsWhileDisabled(true)
+
+    mapPinBtn.shadow = mapPinBtn:CreateTexture(nil, "BACKGROUND", nil, 0)
+    mapPinBtn.shadow:SetPoint("TOPLEFT", mapPinBtn, "TOPLEFT", -2, 2)
+    mapPinBtn.shadow:SetPoint("BOTTOMRIGHT", mapPinBtn, "BOTTOMRIGHT", 2, -3)
+    mapPinBtn.shadow:SetColorTexture(0, 0, 0, 0.45)
+
+    mapPinBtn.slotBg = mapPinBtn:CreateTexture(nil, "BACKGROUND", nil, 1)
+    mapPinBtn.slotBg:SetPoint("TOPLEFT", mapPinBtn, "TOPLEFT", 1, -1)
+    mapPinBtn.slotBg:SetPoint("BOTTOMRIGHT", mapPinBtn, "BOTTOMRIGHT", -1, 1)
+    mapPinBtn.slotBg:SetColorTexture(0.06, 0.05, 0.05, 0.94)
 
     mapPinBtn.icon = mapPinBtn:CreateTexture(nil, "ARTWORK")
     mapPinBtn.icon:SetPoint("CENTER", mapPinBtn, "CENTER", 0, 0)
     ApplyMapIcon(mapPinBtn.icon)
 
-    mapPinBtn.highlight = mapPinBtn:CreateTexture(nil, "HIGHLIGHT")
-    mapPinBtn.highlight:SetPoint("TOPLEFT", 2, -2)
-    mapPinBtn.highlight:SetPoint("BOTTOMRIGHT", -2, 2)
-    mapPinBtn.highlight:SetColorTexture(1, 0.85, 0.35, 0.16)
+    mapPinBtn.border = mapPinBtn:CreateTexture(nil, "OVERLAY", nil, 0)
+    mapPinBtn.border:SetSize(MAP_BORDER_SIZE, MAP_BORDER_SIZE)
+    mapPinBtn.border:SetPoint("CENTER", mapPinBtn, "CENTER", 0, 0)
+    mapPinBtn.border:SetTexture("Interface\\Buttons\\UI-Quickslot2")
+
+    local pushedTex = mapPinBtn:CreateTexture(nil, "OVERLAY", nil, 1)
+    pushedTex:SetTexture("Interface\\Buttons\\UI-Quickslot-Depress")
+    pushedTex:SetPoint("TOPLEFT", mapPinBtn, "TOPLEFT", 1, -1)
+    pushedTex:SetPoint("BOTTOMRIGHT", mapPinBtn, "BOTTOMRIGHT", -1, 1)
+    mapPinBtn:SetPushedTexture(pushedTex)
+
+    local highlightTex = mapPinBtn:CreateTexture(nil, "HIGHLIGHT")
+    highlightTex:SetTexture("Interface\\Buttons\\ButtonHilight-Square")
+    highlightTex:SetBlendMode("ADD")
+    highlightTex:SetPoint("TOPLEFT", mapPinBtn, "TOPLEFT", 1, -1)
+    highlightTex:SetPoint("BOTTOMRIGHT", mapPinBtn, "BOTTOMRIGHT", -1, 1)
+    mapPinBtn:SetHighlightTexture(highlightTex, "ADD")
 
     mapPinBtn:SetScript("OnMouseDown", function(self)
         if self:IsEnabled() then
-            self.icon:SetPoint("CENTER", self, "CENTER", 1, -1)
+            self.icon:SetSize(MAP_ICON_PUSHED_SIZE, MAP_ICON_PUSHED_SIZE)
+            self.icon:SetPoint("CENTER", self, "CENTER", 0, -1)
+            self.icon:SetVertexColor(0.84, 0.84, 0.84)
         end
     end)
-    mapPinBtn:SetScript("OnMouseUp", function(self)
-        self.icon:SetPoint("CENTER", self, "CENTER", 0, 0)
-    end)
+    mapPinBtn:SetScript("OnMouseUp", ResetMapPinPressVisual)
+    mapPinBtn:SetScript("OnHide", ResetMapPinPressVisual)
     mapPinBtn:SetScript("OnClick", ShowLastEncounterOnMap)
     mapPinBtn:SetScript("OnEnter", function(self)
         local state = lastEncounterState
