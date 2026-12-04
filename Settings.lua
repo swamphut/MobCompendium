@@ -226,7 +226,7 @@ function NS.InitSettings()
     end)
     settingCheckboxes.lockWindow = cbLock
 
-    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Notifications", cbLock, -8, MobCompendiumDB.settings.showToasts, function(checked)
+    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Toasts", cbLock, -8, MobCompendiumDB.settings.showToasts, function(checked)
         MobCompendiumDB.settings.showToasts = checked
         UpdateToastCategoryEnabledState()
         if not checked and NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
@@ -283,7 +283,7 @@ function NS.InitSettings()
     end
     UpdateToastCategoryEnabledState()
 
-    local cbToastSound = CreateSettingCheckbox(panel, "Play Notification Sound", toastCategoriesGroup, -8, MobCompendiumDB.settings.toastSound, function(checked)
+    local cbToastSound = CreateSettingCheckbox(panel, "Play Toast Sound", toastCategoriesGroup, -8, MobCompendiumDB.settings.toastSound, function(checked)
         MobCompendiumDB.settings.toastSound = checked
     end)
     cbToastSound:ClearAllPoints()
@@ -325,7 +325,7 @@ function NS.InitSettings()
         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
         GameTooltip:SetText("Sound Channel", 1, 0.82, 0)
         GameTooltip:AddLine(
-            "Choose which World of Warcraft audio channel is used for all sounds played by Mob Compendium (discovery notifications, UI clicks, book open/close, and creature voice previews).",
+            "Choose which World of Warcraft audio channel is used for all sounds played by Mob Compendium (discovery toasts, UI clicks, book open/close, and creature voice previews).",
             0.85, 0.85, 0.85, true
         )
         GameTooltip:Show()
@@ -346,7 +346,7 @@ function NS.InitSettings()
         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
         GameTooltip:SetText("Test Sound Channel", 1, 0.82, 0)
         GameTooltip:AddLine(
-            "Plays a sample notification sound on the currently selected audio channel.",
+            "Plays a sample toast sound on the currently selected audio channel.",
             0.85, 0.85, 0.85, true
         )
         GameTooltip:Show()

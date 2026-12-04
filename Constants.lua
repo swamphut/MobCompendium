@@ -109,42 +109,42 @@ NS.TOAST_CATEGORIES = {
     {
         key = "creature",
         label = "New Creatures",
-        tooltip = "Show a notification when you discover a creature for the first time.",
+        tooltip = "Show a toast when you discover a creature for the first time.",
     },
     {
         key = "ability",
         label = "Abilities",
-        tooltip = "Show a notification when you observe a creature's spell or unlock a Field Lore ability.",
+        tooltip = "Show a toast when you observe a creature's spell or unlock a Field Lore ability.",
     },
     {
         key = "section",
         label = "Field Notes",
-        tooltip = "Show a notification when you unlock creature notes or species Field Guide entries.",
+        tooltip = "Show a toast when you unlock creature notes or species Field Guide entries.",
     },
     {
         key = "subgroup",
         label = "Groups & Tribes",
-        tooltip = "Show a notification when you discover a new species brood, tribe, clan, or variant.",
+        tooltip = "Show a toast when you discover a new species brood, tribe, clan, or variant.",
     },
     {
         key = "history",
         label = "History",
-        tooltip = "Show a notification when you unlock a species History chapter.",
+        tooltip = "Show a toast when you unlock a species History chapter.",
     },
     {
         key = "fieldInsight",
         label = "Field Insights",
-        tooltip = "Show a notification when you earn a zone Field Insight charge.",
+        tooltip = "Show a toast when you earn a zone Field Insight charge.",
     },
     {
         key = "accolade",
         label = "Accolades",
-        tooltip = "Show a notification when you earn a Field Accolade.",
+        tooltip = "Show a toast when you earn a Field Accolade.",
     },
     {
         key = "legendaryAccolade",
         label = "Legendary Accolades",
-        tooltip = "Show a notification when you earn one of the 10 Legendary Accolades.",
+        tooltip = "Show a toast when you earn one of the 10 Legendary Accolades.",
     },
 }
 

@@ -306,7 +306,7 @@ local function EnsureToastFrame()
             GameTooltip:AddLine("Left-click: Open entry in Compendium", 0.35, 0.9, 0.45)
         end
         GameTooltip:AddLine("Right-click: Dismiss", 0.75, 0.75, 0.8)
-        GameTooltip:AddLine("Shift + Drag: Move notification position", 0.6, 0.6, 0.65)
+        GameTooltip:AddLine("Shift + Drag: Move toast position", 0.6, 0.6, 0.65)
         GameTooltip:Show()
     end)
 
@@ -413,7 +413,7 @@ NS.RegisterSlashCommand({
     id = "MobCompendiumToast",
     command = "/mobctoast",
     usage = "/mobctoast [accolade|legendary]",
-    description = "Queue sample discovery notifications (or '/mobctoast accolade' / '/mobctoast legendary' to preview an accolade notification and fanfare).",
+    description = "Queue sample discovery toasts (or '/mobctoast accolade' / '/mobctoast legendary' to preview an accolade toast and fanfare).",
     category = "Preview & Diagnostics",
     order = 30,
     handler = function(msg)
@@ -427,7 +427,7 @@ NS.RegisterSlashCommand({
                 accoladeID = "first_mastered_creature",
                 force = true,
             })
-            print("|cff00ffffMobCompendium:|r Queued sample Accolade notification.")
+            print("|cff00ffffMobCompendium:|r Queued sample Accolade toast.")
             return
         elseif arg == "legendary" then
             Toast.Enqueue({
@@ -438,7 +438,7 @@ NS.RegisterSlashCommand({
                 accoladeID = "legendary_all_accolades",
                 force = true,
             })
-            print("|cff00ffffMobCompendium:|r Queued sample Legendary Accolade notification.")
+            print("|cff00ffffMobCompendium:|r Queued sample Legendary Accolade toast.")
             return
         end
         Toast.Enqueue({
@@ -486,6 +486,6 @@ NS.RegisterSlashCommand({
             accoladeID = "first_mastered_creature",
             force = true,
         })
-        print("|cff00ffffMobCompendium:|r Queued 6 sample discovery notifications.")
+        print("|cff00ffffMobCompendium:|r Queued 6 sample discovery toasts.")
     end,
 })
