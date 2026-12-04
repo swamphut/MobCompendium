@@ -125,7 +125,7 @@ function NS.UI.RightColumn.Init(mainFrame, tabsParent)
         TAB_LORE,
         "Field Lore",
         "Species background, regional context, and biography for the selected creature.",
-        "Interface\\Icons\\INV_Misc_Book_09",
+        "Interface\\Icons\\INV_Misc_Note_01",
         nil
     )
     CreateSideTab(

@@ -37,7 +37,7 @@ local STYLE_CONFIG = {
         header = "GROUP DISCOVERED",
         accent = { 1.0, 0.82, 0.15 },
         border = { 0.95, 0.78, 0.2 },
-        defaultIcon = "Interface\\Icons\\INV_Misc_Map02",
+        defaultIcon = "Interface\\Icons\\INV_Banner_01",
         rightTab = "lore",
     },
     section = {
