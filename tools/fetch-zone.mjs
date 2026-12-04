@@ -273,6 +273,9 @@ function locationMentionsZone(location, zoneLabel) {
 function isMultiZoneCritterLocation(location, zoneLabel) {
     if (!location) return false;
     const raw = String(location).trim();
+    if (/^(?:various|varies|multiple|many|everywhere|azeroth|worldwide|all)$/i.test(raw)) {
+        return true;
+    }
     if (raw.includes(";")) return true;
     const parts = raw
         .split(",")

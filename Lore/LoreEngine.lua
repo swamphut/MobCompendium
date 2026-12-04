@@ -153,6 +153,17 @@ local function Normalize(entry)
     return entry
 end
 
+local GLOBAL_ENTRY_ZONES = {
+    ["various"] = true,
+    ["varies"] = true,
+    ["multiple"] = true,
+    ["everywhere"] = true,
+    ["azeroth"] = true,
+    ["unknown"] = true,
+    ["all"] = true,
+    ["worldwide"] = true,
+}
+
 -- Resolves a creature to its NamedMob lore entry:
 --   1. Exact npcID match in Lore/Zones/*.lua
 --   2. Explicit aliasIDs registration on a NamedMob entry
@@ -217,7 +228,8 @@ function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
             local globalMatch = nil
             for _, entry in ipairs(candidates) do
                 if not entry.exactIDOnly then
-                    local hasEntryZone = (type(entry.zone) == "string" and entry.zone ~= "")
+                    local normEntryZone = (type(entry.zone) == "string") and LoreEngine.NormalizeZone(entry.zone) or ""
+                    local hasEntryZone = (normEntryZone ~= "" and not GLOBAL_ENTRY_ZONES[normEntryZone])
                     if hasZones and hasEntryZone then
                         if EntryZoneMatchesCandidates(entry.zone, zoneSet) then
                             return Normalize(entry)
