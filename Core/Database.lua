@@ -27,25 +27,14 @@ function Core.CheckDatabaseVersion()
 end
 
 -- Backfills study-unlocked curated abilities (such as Midnight-secret combat buffs) into
--- entry.spells on load so they appear in Known Abilities and spell search immediately.
+-- entry.studyUnlocks and entry.spells on load so they never cascade and appear in Known Abilities immediately.
 function Core.SyncStudiedAbilities()
-    if not MobCompendiumDB or not NS.LoreEngine or not NS.LoreEngine.GetNamedMob or not NS.LoreEngine.EvaluateAbilities then
+    if not MobCompendiumDB or not NS.LoreEngine or not NS.LoreEngine.SyncMobStudyUnlocks then
         return
     end
     for id, entry in pairs(MobCompendiumDB) do
         if type(id) == "number" and type(entry) == "table" then
-            local named = NS.LoreEngine.GetNamedMob(id, entry.name)
-            if named and type(named.abilities) == "table" and #named.abilities > 0 then
-                local abilities = NS.LoreEngine.EvaluateAbilities(named, id)
-                for _, item in ipairs(abilities) do
-                    if item.observed and type(item.spellID) == "number" then
-                        entry.spells = entry.spells or {}
-                        if not NS.LoreEngine.HasSpellOrSameName(entry.spells, item.spellID, item.name) then
-                            entry.spells[item.spellID] = true
-                        end
-                    end
-                end
-            end
+            NS.LoreEngine.SyncMobStudyUnlocks(id, entry.name)
         end
     end
 end
@@ -225,6 +214,12 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
 
     if NS.CaptureCreatureDisplayID then
         NS.CaptureCreatureDisplayID(npcID)
+    end
+
+    -- Persist any newly earned Study Milestone unlocks right after updating kills and buffered
+    -- combat spells so DiffNamedAbilities fires their unlock toasts and they never cascade.
+    if NS.LoreEngine and NS.LoreEngine.SyncMobStudyUnlocks then
+        NS.LoreEngine.SyncMobStudyUnlocks(npcID, entry.name, location.parentMapName, location.zoneName)
     end
 
     local deferCreatureToast = Core.DispatchKillDiscoveries({

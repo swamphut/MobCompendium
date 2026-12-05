@@ -178,6 +178,15 @@ function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
     local lookupKey = (type(npcID) == "string") and npcID:lower() or npcID
     local resolvedID = (type(lookupKey) == "number" and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(lookupKey)) or lookupKey
 
+    if NS.EnsureNamedMobLoaded then
+        if resolvedID then
+            NS.EnsureNamedMobLoaded(resolvedID)
+        end
+        if lookupKey and lookupKey ~= resolvedID then
+            NS.EnsureNamedMobLoaded(lookupKey)
+        end
+    end
+
     if resolvedID and lore.NamedMobs and lore.NamedMobs[resolvedID] then
         return Normalize(lore.NamedMobs[resolvedID])
     end
@@ -195,6 +204,9 @@ function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
     local mobData = (type(resolvedID) == "number") and MobCompendiumDB and MobCompendiumDB[resolvedID] or nil
     if mobData and type(mobData.aliasIDs) == "table" then
         for aliasID, _ in pairs(mobData.aliasIDs) do
+            if NS.EnsureNamedMobLoaded then
+                NS.EnsureNamedMobLoaded(aliasID)
+            end
             if lore.NamedMobs and lore.NamedMobs[aliasID] then
                 return Normalize(lore.NamedMobs[aliasID])
             end
@@ -206,7 +218,11 @@ function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
 
     local resolvedName = mobName or (mobData and mobData.name)
     if type(resolvedName) == "string" and resolvedName ~= "" and resolvedName ~= "Unknown (Looted)" then
-        local candidates = lore.NamedMobsByName and lore.NamedMobsByName[resolvedName:lower()]
+        local lowerName = resolvedName:lower()
+        if NS.EnsureNamedMobsByNameLoaded then
+            NS.EnsureNamedMobsByNameLoaded(lowerName)
+        end
+        local candidates = lore.NamedMobsByName and lore.NamedMobsByName[lowerName]
         if type(candidates) == "table" and #candidates > 0 then
             local zoneSet = {}
             local function addZone(z)
@@ -510,6 +526,9 @@ function LoreEngine.FindDBEntryForNpcID(npcID)
     end
     -- Fallback for cross-links like [[npc:53704|Corsac Fox]] or slug-keyed entries like
     -- [[npc:fe_feng_ruffian|Fe-Feng Ruffian]] when the player encountered a clone/phase npcID.
+    if NS.EnsureNamedMobLoaded then
+        NS.EnsureNamedMobLoaded(lookupKey)
+    end
     local named = NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[lookupKey]
     local sameNameIDs = named and type(named.name) == "string" and named.name ~= ""
         and NS.Core and NS.Core.GetEntryIDsByName and NS.Core.GetEntryIDsByName(named.name)
@@ -1243,27 +1262,42 @@ function LoreEngine.EvaluateHistory(entry, stats, filterParent, filterZone)
 end
 
 -- =========================================================================
--- Ability Observation & Study-Kill Fallback
+-- Ability Observation & Study-Milestone Fallback
 -- =========================================================================
 -- Midnight hides non-damaging enemy combat casts and combat buffs behind Secret Values.
 -- Curated abilities unlock immediately when witnessed in combat (via C_DamageMeter or
--- non-secret casts/auras), OR automatically after studying the creature across repeated
--- kills (fixed wiki order: 7, 11, 15, then tapering gently for 10+ ability bosses;
--- overridable per ability via `unlockKills`).
+-- non-secret casts/auras), OR through order-independent Study Milestones earned by
+-- repeated kills of the creature (7, 11, 15, then tapering gently for 10+ ability bosses).
+-- Each Study Milestone unlocks the next still-locked ability, automatically skipping any
+-- abilities already observed in combat or unlocked with a Field Insight.
+-- Overridable per ability via `unlockKills` or disabled via `requireObservation`.
 local ABILITY_STUDY_CURVE = { 7, 11, 15, 18, 21, 23, 25, 27 }
 
-local function GetAbilityStudyThreshold(ability, abilityIndex)
-    if type(ability) ~= "table" or ability.requireObservation then
-        return nil
-    end
-    if type(ability.unlockKills) == "number" then
-        return ability.unlockKills > 0 and ability.unlockKills or nil
-    end
-    local idx = (type(abilityIndex) == "number" and abilityIndex >= 1) and math.floor(abilityIndex) or 1
+local function GetStudyMilestoneThreshold(slot)
+    local idx = (type(slot) == "number" and slot >= 1) and math.floor(slot) or 1
     if idx <= #ABILITY_STUDY_CURVE then
         return ABILITY_STUDY_CURVE[idx]
     end
     return ABILITY_STUDY_CURVE[#ABILITY_STUDY_CURVE] + (idx - #ABILITY_STUDY_CURVE)
+end
+
+local function CountEarnedStudyMilestones(kills)
+    if type(kills) ~= "number" or kills <= 0 then
+        return 0
+    end
+    local earned = 0
+    for _, req in ipairs(ABILITY_STUDY_CURVE) do
+        if kills >= req then
+            earned = earned + 1
+        else
+            return earned
+        end
+    end
+    local last = ABILITY_STUDY_CURVE[#ABILITY_STUDY_CURVE]
+    if kills > last then
+        earned = earned + (kills - last)
+    end
+    return earned
 end
 
 -- Insight unlocks are stored by spellID or name; an ability with neither could never read back
@@ -1290,6 +1324,28 @@ local function IsAbilityUnlockedByInsight(mobData, ability)
     return false
 end
 
+local function GetStudyUnlockKey(ability)
+    if type(ability) ~= "table" then
+        return nil
+    end
+    if type(ability.spellID) == "number" then
+        return "id:" .. tostring(ability.spellID)
+    end
+    if type(ability.name) == "string" and ability.name ~= "" then
+        return "name:" .. ability.name:lower()
+    end
+    return nil
+end
+
+local function IsAbilityUnlockedByStudy(mobData, ability)
+    local studied = mobData and mobData.studyUnlocks
+    if type(studied) ~= "table" then
+        return false
+    end
+    local key = GetStudyUnlockKey(ability)
+    return key ~= nil and studied[key] == true
+end
+
 -- Spell names are static for the session; only successful lookups are cached so spells whose
 -- data is not loaded yet are retried later.
 local function GetLowerSpellName(spellID)
@@ -1309,6 +1365,25 @@ local function GetLowerSpellName(spellID)
     return nil
 end
 
+local function IsAbilityInMobSpells(mobData, ability)
+    local spells = mobData and mobData.spells
+    if type(spells) ~= "table" or type(ability) ~= "table" then
+        return false
+    end
+    if ability.spellID and spells[ability.spellID] then
+        return true
+    end
+    if type(ability.name) == "string" and ability.name ~= "" and C_Spell and C_Spell.GetSpellInfo then
+        local targetName = ability.name:lower()
+        for recordedID, _ in pairs(spells) do
+            if type(recordedID) == "number" and GetLowerSpellName(recordedID) == targetName then
+                return true
+            end
+        end
+    end
+    return false
+end
+
 -- Checks whether a wiki-documented ability is unlocked for a creature.
 -- Returns: isUnlocked (boolean), method ("observed" | "insight" | "studied" | nil)
 function LoreEngine.IsAbilityObserved(npcID, ability, abilityIndex)
@@ -1317,32 +1392,42 @@ function LoreEngine.IsAbilityObserved(npcID, ability, abilityIndex)
     end
 
     local mobData = LoreEngine.FindDBEntryForNpcID(npcID)
-    local spells = mobData and mobData.spells
-    if type(spells) == "table" then
-        if ability.spellID and spells[ability.spellID] then
-            return true, "observed"
-        end
-
-        if type(ability.name) == "string" and ability.name ~= "" and C_Spell and C_Spell.GetSpellInfo then
-            local targetName = ability.name:lower()
-            for recordedID, _ in pairs(spells) do
-                if type(recordedID) == "number" and GetLowerSpellName(recordedID) == targetName then
-                    return true, "observed"
-                end
-            end
-        end
-    end
 
     -- Permanently unlocked by spending a zone Field Insight charge.
     if IsAbilityUnlockedByInsight(mobData, ability) then
         return true, "insight"
     end
 
-    -- Fallback for non-damaging buffs/heals/CC masked by Midnight's Secret Values:
-    -- unlock through repeated encounters with the creature.
-    local studyThreshold = GetAbilityStudyThreshold(ability, abilityIndex)
-    if studyThreshold and LoreEngine.GetMobKills(npcID) >= studyThreshold then
+    -- Permanently unlocked by a Study Milestone.
+    if IsAbilityUnlockedByStudy(mobData, ability) then
         return true, "studied"
+    end
+
+    -- Witnessed directly in combat (or backfilled into mobData.spells).
+    if IsAbilityInMobSpells(mobData, ability) then
+        return true, "observed"
+    end
+
+    -- Explicit per-ability kill override.
+    if not ability.requireObservation and type(ability.unlockKills) == "number" and ability.unlockKills > 0 then
+        if LoreEngine.GetMobKills(npcID) >= ability.unlockKills then
+            return true, "studied"
+        end
+        return false, nil
+    end
+
+    -- Fallback: consult full Study Milestone evaluation on the creature's curated ability list
+    -- so standalone callers stay 100% consistent with EvaluateAbilities even before persistence.
+    local named = LoreEngine.GetNamedMob(npcID, mobData and mobData.name)
+    if named and type(named.abilities) == "table" then
+        local evaluated = LoreEngine.EvaluateAbilities(named, npcID)
+        for _, item in ipairs(evaluated) do
+            if item.ability == ability
+                or (abilityIndex and item.index == abilityIndex)
+                or (type(ability.spellID) == "number" and item.spellID == ability.spellID) then
+                return item.observed, item.method
+            end
+        end
     end
 
     return false, nil
@@ -1398,6 +1483,8 @@ function LoreEngine.GetMobSectionStats(mobData)
     return stats
 end
 
+-- Pure read-only evaluation of a creature's curated abilities using order-independent Study Milestones.
+-- Each returned item includes `studyThreshold` and `killsRemaining` when locked and eligible for study.
 function LoreEngine.EvaluateAbilities(entry, npcID)
     local results = {}
     if not entry or type(entry.abilities) ~= "table" then
@@ -1405,12 +1492,50 @@ function LoreEngine.EvaluateAbilities(entry, npcID)
     end
     Normalize(entry)
 
+    local mobData = LoreEngine.FindDBEntryForNpcID(npcID)
+    local mobKills = LoreEngine.GetMobKills(npcID)
+    local alreadyStudiedCount = 0
     local observedCount = 0
+
+    -- Pass 1: resolve direct unlocks (Field Insight, persisted Study Milestone, combat observation,
+    -- or explicit `unlockKills` override) without mutating SavedVariables.
     for idx, ab in ipairs(entry.abilities) do
-        local observed, method = LoreEngine.IsAbilityObserved(npcID, ab, idx)
+        local observed = false
+        local method = nil
+        local studyThreshold = nil
+        local killsRemaining = nil
+        local milestoneEligible = false
+
+        local hasExplicitKills = (not ab.requireObservation) and type(ab.unlockKills) == "number" and ab.unlockKills > 0
+
+        if IsAbilityUnlockedByInsight(mobData, ab) then
+            observed = true
+            method = "insight"
+        elseif IsAbilityUnlockedByStudy(mobData, ab) then
+            observed = true
+            method = "studied"
+            if not hasExplicitKills then
+                alreadyStudiedCount = alreadyStudiedCount + 1
+            end
+        elseif IsAbilityInMobSpells(mobData, ab) then
+            observed = true
+            method = "observed"
+        elseif hasExplicitKills then
+            studyThreshold = ab.unlockKills
+            if mobKills >= studyThreshold then
+                observed = true
+                method = "studied"
+            else
+                killsRemaining = studyThreshold - mobKills
+            end
+        elseif not ab.requireObservation then
+            milestoneEligible = true
+        end
+
         if observed then
             observedCount = observedCount + 1
         end
+
         table.insert(results, {
             index = idx,
             ability = ab,
@@ -1419,10 +1544,87 @@ function LoreEngine.EvaluateAbilities(entry, npcID)
             text = ab.text or "",
             observed = observed,
             method = method,
+            studyThreshold = studyThreshold,
+            killsRemaining = killsRemaining,
+            milestoneEligible = milestoneEligible,
+            newlyStudied = false,
         })
     end
 
+    -- Pass 2: assign earned Study Milestones to the next still-locked eligible abilities,
+    -- and compute the next Study Milestone kill threshold + remaining kills for locked rows.
+    local earnedMilestones = CountEarnedStudyMilestones(mobKills)
+    local availableNewStudies = math.max(0, earnedMilestones - alreadyStudiedCount)
+    local assignedStudied = 0
+    local lockedSlot = 0
+
+    for _, item in ipairs(results) do
+        if not item.observed and item.milestoneEligible then
+            if availableNewStudies > 0 then
+                availableNewStudies = availableNewStudies - 1
+                assignedStudied = assignedStudied + 1
+                item.observed = true
+                item.method = "studied"
+                item.newlyStudied = true
+                item.studyThreshold = GetStudyMilestoneThreshold(alreadyStudiedCount + assignedStudied)
+                item.killsRemaining = 0
+                observedCount = observedCount + 1
+            else
+                lockedSlot = lockedSlot + 1
+                local milestoneIndex = alreadyStudiedCount + assignedStudied + lockedSlot
+                local threshold = GetStudyMilestoneThreshold(milestoneIndex)
+                item.studyThreshold = threshold
+                item.killsRemaining = math.max(1, threshold - mobKills)
+            end
+        end
+    end
+
     return results, observedCount, #results
+end
+
+-- Persists any newly earned Study Milestone unlocks into `mobData.studyUnlocks` and backfills
+-- `mobData.spells` so studied abilities never cascade on later kills and appear in SpellList/search.
+function LoreEngine.SyncMobStudyUnlocks(npcID, mobName, filterParent, filterZone)
+    if not npcID then
+        return false
+    end
+    local mobData, resolvedID = LoreEngine.FindDBEntryForNpcID(npcID)
+    if not mobData or not resolvedID then
+        return false
+    end
+    local named = LoreEngine.GetNamedMob(resolvedID, mobName or mobData.name, filterParent, filterZone)
+    if not named or type(named.abilities) ~= "table" or #named.abilities == 0 then
+        return false
+    end
+
+    local evaluated = LoreEngine.EvaluateAbilities(named, resolvedID)
+    local changed = false
+    for _, item in ipairs(evaluated) do
+        if item.observed then
+            if item.newlyStudied then
+                local key = GetStudyUnlockKey(item.ability)
+                if key then
+                    mobData.studyUnlocks = mobData.studyUnlocks or {}
+                    if not mobData.studyUnlocks[key] then
+                        mobData.studyUnlocks[key] = true
+                        changed = true
+                    end
+                end
+            end
+            if type(item.spellID) == "number" then
+                mobData.spells = mobData.spells or {}
+                if not LoreEngine.HasSpellOrSameName(mobData.spells, item.spellID, item.name) then
+                    mobData.spells[item.spellID] = true
+                    changed = true
+                end
+            end
+        end
+    end
+
+    if changed then
+        LoreEngine.InvalidateCache()
+    end
+    return changed
 end
 
 -- =========================================================================

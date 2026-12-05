@@ -4,13 +4,13 @@ NS.LoreEngine = NS.LoreEngine or {}
 local LoreEngine = NS.LoreEngine
 
 -- =========================================================================
--- Zone Field Insights (20 Combat Kills per Charge, Max 3 per Zone)
+-- Zone Field Insights (20 Combat Kills per Charge, Max 5 per Zone)
 -- =========================================================================
 -- Stored per Open World Zone (rolling micro-caves into their parent Zone) or per Instance
--- (shared across floors and difficulties). Excludes critters; pauses progress at 3/3.
+-- (shared across floors and difficulties). Excludes critters; pauses progress at 5/5.
 -- Charges can ONLY unlock individual Named Mob abilities or visited-zone Named Mob notes — never Species lore.
 
-LoreEngine.FIELD_INSIGHT_MAX_CHARGES = 3
+LoreEngine.FIELD_INSIGHT_MAX_CHARGES = 5
 LoreEngine.FIELD_INSIGHT_KILLS_PER_CHARGE = 20
 
 local INVALID_INSIGHT_ZONES = {

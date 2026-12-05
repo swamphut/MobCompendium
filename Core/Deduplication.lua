@@ -221,6 +221,15 @@ function Core.MergeEntryInto(sourceID, targetID)
         end
     end
 
+    if type(src.studyUnlocks) == "table" then
+        dst.studyUnlocks = dst.studyUnlocks or {}
+        for k, v in pairs(src.studyUnlocks) do
+            if v then
+                dst.studyUnlocks[k] = true
+            end
+        end
+    end
+
     dst.aliasIDs = dst.aliasIDs or {}
     dst.aliasIDs[sourceID] = true
     if type(src.aliasIDs) == "table" then
@@ -339,7 +348,8 @@ local function MatchCanonicalDBEntry(excludeID, mobName, rank, creatureType, loc
                 if EncounterMatchesLocation(enc, location)
                     and RanksCompatible(enc.rank, rank)
                     and TypesCompatible(enc.type, creatureType) then
-                    local hasDirectLore = (NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[existingID] ~= nil)
+                    local hasDirectLore = (NS.HasDirectNamedMob and NS.HasDirectNamedMob(existingID))
+                        or (NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[existingID] ~= nil)
                     if not bestID or (hasDirectLore and not bestHasLore) or (hasDirectLore == bestHasLore and existingID < bestID) then
                         bestID = existingID
                         bestHasLore = hasDirectLore
@@ -475,8 +485,10 @@ function Core.DeduplicateExistingEntries()
             --   2. Higher total kills
             --   3. Lower npcID
             table.sort(idList, function(a, b)
-                local loreA = NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[a] ~= nil
-                local loreB = NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[b] ~= nil
+                local loreA = (NS.HasDirectNamedMob and NS.HasDirectNamedMob(a))
+                    or (NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[a] ~= nil)
+                local loreB = (NS.HasDirectNamedMob and NS.HasDirectNamedMob(b))
+                    or (NS.Lore and NS.Lore.NamedMobs and NS.Lore.NamedMobs[b] ~= nil)
                 if loreA ~= loreB then
                     return loreA
                 end

@@ -31,11 +31,17 @@ local function OnAddonLoaded()
     if NS.Accolades and NS.Accolades.Evaluate then
         NS.Accolades.Evaluate({ silent = true })
     end
+    if NS.PruneZonePacks then
+        NS.PruneZonePacks(8)
+    end
     print("|cff00ff00MobCompendium:|r Loaded successfully (Midnight Ready). Type |cffffd24d/mobchelp|r for commands.")
 end
 
 local function OnPlayerEnterWorld()
     ClearCombatCaches()
+    if NS.PruneZonePacks then
+        NS.PruneZonePacks(12)
+    end
     Core.inCombat = Core.SafeVal(UnitAffectingCombat("player")) == true
     -- Snapshot the existing meter segment & per-spell totals so logging in or zoning never
     -- harvests stale combat data, while still catching new damage if Blizzard merges the next pull.

@@ -105,7 +105,7 @@ function NS.RegisterSpecies(id, data)
     end
 end
 
-function NS.RegisterNamedMob(idOrKey, data)
+local function RegisterNamedMobInternal(idOrKey, data, packRecord)
     local idType = type(idOrKey)
     if (idType ~= "number" and (idType ~= "string" or idOrKey == "")) or type(data) ~= "table" then
         return
@@ -119,6 +119,10 @@ function NS.RegisterNamedMob(idOrKey, data)
         NS.Lore.NamedMobsByZone[previous.zone][key] = nil
     end
     NS.Lore.NamedMobs[key] = data
+    if packRecord then
+        packRecord.keys[key] = data
+    end
+
     if idType == "number" and type(data.zone) == "string" and data.zone ~= "" then
         NS.Lore.NamedMobsByZone[data.zone] = NS.Lore.NamedMobsByZone[data.zone] or {}
         NS.Lore.NamedMobsByZone[data.zone][key] = data
@@ -128,6 +132,9 @@ function NS.RegisterNamedMob(idOrKey, data)
         for _, aliasID in ipairs(data.aliasIDs) do
             if type(aliasID) == "number" then
                 NS.Lore.NamedMobByAlias[aliasID] = data
+                if packRecord then
+                    packRecord.aliases[aliasID] = data
+                end
             end
         end
     end
@@ -147,5 +154,467 @@ function NS.RegisterNamedMob(idOrKey, data)
         if not replaced then
             table.insert(list, data)
         end
+        if packRecord then
+            packRecord.names[nameKey] = true
+        end
     end
+end
+
+function NS.RegisterNamedMob(idOrKey, data)
+    RegisterNamedMobInternal(idOrKey, data, nil)
+end
+
+-- =========================================================================
+-- Lazy Compressed Zone Pack Loader (Bundled Mode)
+-- =========================================================================
+-- When bundled via tools/bundle.mjs, the 400+ Lore/Zones/*.lua files are
+-- packed into per-zone Deflate+Base64 JSON blobs and unpacked on demand via
+-- WoW's native C_EncodingUtil API. Raw Lore/Zones/*.lua files still register
+-- directly via NS.RegisterNamedMob with zero behavior change.
+
+local zonePacks = {}
+local totalPackCount = 0
+local loadedPacks = {}
+local loadedPackCount = 0
+local packClock = 0
+local packOwnerByKey = {}
+
+local MAX_HOT_PACKS = 48
+local TRIM_HOT_PACKS = 36
+
+local rawDirectIdChunks = nil
+local rawAliasIdChunks = nil
+local packByDirectID = nil
+local packByAliasID = nil
+local slugIndexStr = nil
+local rawNameIndexB64 = nil
+local nameIndexStr = nil
+local multiPackSubZones = nil
+local reportedDecodeError = false
+
+local function DecodeBase64Deflate(b64)
+    if type(b64) ~= "string" or b64 == "" then
+        return nil
+    end
+    if not C_EncodingUtil or not C_EncodingUtil.DecodeBase64 or not C_EncodingUtil.DecompressString then
+        if not reportedDecodeError then
+            reportedDecodeError = true
+            print("|cffff4444MobCompendium:|r Native C_EncodingUtil API unavailable; cannot unpack compressed zone lore.")
+        end
+        return nil
+    end
+    local okB64, raw = pcall(C_EncodingUtil.DecodeBase64, b64)
+    if not okB64 or type(raw) ~= "string" then
+        if not reportedDecodeError then
+            reportedDecodeError = true
+            print("|cffff4444MobCompendium:|r Failed to Base64-decode zone lore pack.")
+        end
+        return nil
+    end
+    local deflateMethod = (Enum and Enum.CompressionMethod and Enum.CompressionMethod.Deflate) or 0
+    local okInf, text = pcall(C_EncodingUtil.DecompressString, raw, deflateMethod)
+    if not okInf or type(text) ~= "string" then
+        if not reportedDecodeError then
+            reportedDecodeError = true
+            print("|cffff4444MobCompendium:|r Failed to decompress zone lore pack: " .. tostring(text))
+        end
+        return nil
+    end
+    return text
+end
+
+local function ParseDeltaIdChunks(chunks, out)
+    if type(chunks) ~= "table" then
+        return
+    end
+    for _, chunk in ipairs(chunks) do
+        for packStr, idList in chunk:gmatch("(%d+)=([^;]+)") do
+            local packID = tonumber(packStr)
+            if packID then
+                local current = 0
+                for numStr in idList:gmatch("(%d+)") do
+                    current = current + tonumber(numStr)
+                    out[current] = packID
+                end
+            end
+        end
+    end
+end
+
+local function EnsureIDIndex()
+    if packByDirectID then
+        return
+    end
+    packByDirectID = {}
+    packByAliasID = {}
+    if rawDirectIdChunks then
+        ParseDeltaIdChunks(rawDirectIdChunks, packByDirectID)
+        rawDirectIdChunks = nil
+    end
+    if rawAliasIdChunks then
+        ParseDeltaIdChunks(rawAliasIdChunks, packByAliasID)
+        rawAliasIdChunks = nil
+    end
+end
+
+local function EnsureNameIndex()
+    if nameIndexStr ~= nil then
+        return nameIndexStr
+    end
+    if rawNameIndexB64 then
+        nameIndexStr = DecodeBase64Deflate(rawNameIndexB64) or ""
+        rawNameIndexB64 = nil
+    else
+        nameIndexStr = ""
+    end
+    return nameIndexStr
+end
+
+local function LookupSlugPack(lowerSlug)
+    if not slugIndexStr or type(lowerSlug) ~= "string" or lowerSlug == "" then
+        return nil
+    end
+    local needle = "\n" .. lowerSlug .. "="
+    local startPos, endPos = slugIndexStr:find(needle, 1, true)
+    if not startPos then
+        return nil
+    end
+    local nlPos = slugIndexStr:find("\n", endPos + 1, true)
+    local valStr = nlPos and slugIndexStr:sub(endPos + 1, nlPos - 1) or slugIndexStr:sub(endPos + 1)
+    return tonumber(valStr)
+end
+
+local function EvictZonePack(packID)
+    local record = loadedPacks[packID]
+    if not record then
+        return
+    end
+
+    local namedMobs = NS.Lore.NamedMobs
+    local namedByAlias = NS.Lore.NamedMobByAlias
+    local namedByName = NS.Lore.NamedMobsByName
+    local namedByZone = NS.Lore.NamedMobsByZone
+
+    for key, entry in pairs(record.keys) do
+        if namedMobs[key] == entry then
+            namedMobs[key] = nil
+        end
+        if packOwnerByKey[key] == packID then
+            packOwnerByKey[key] = nil
+        end
+        if type(key) == "number" and type(entry.zone) == "string" and entry.zone ~= "" then
+            local zTbl = namedByZone[entry.zone]
+            if zTbl and zTbl[key] == entry then
+                zTbl[key] = nil
+                if next(zTbl) == nil then
+                    namedByZone[entry.zone] = nil
+                end
+            end
+        end
+    end
+
+    for aliasID, entry in pairs(record.aliases) do
+        if namedByAlias[aliasID] == entry then
+            namedByAlias[aliasID] = nil
+        end
+    end
+
+    for nameKey, _ in pairs(record.names) do
+        local list = namedByName[nameKey]
+        if list then
+            for i = #list, 1, -1 do
+                local item = list[i]
+                if item and record.keys[item.key] == item then
+                    table.remove(list, i)
+                end
+            end
+            if #list == 0 then
+                namedByName[nameKey] = nil
+            end
+        end
+    end
+
+    loadedPacks[packID] = nil
+    loadedPackCount = math.max(0, loadedPackCount - 1)
+end
+
+function NS.PruneZonePacks(maxKeep)
+    if totalPackCount == 0 then
+        return 0
+    end
+    local limit = tonumber(maxKeep) or 12
+    if limit < 0 then
+        limit = 0
+    end
+    if loadedPackCount <= limit then
+        return 0
+    end
+
+    local order = {}
+    for packID, rec in pairs(loadedPacks) do
+        table.insert(order, rec)
+    end
+    table.sort(order, function(a, b)
+        return a.lastUsed < b.lastUsed
+    end)
+
+    local toEvict = loadedPackCount - limit
+    local evicted = 0
+    for i = 1, toEvict do
+        local rec = order[i]
+        if rec then
+            EvictZonePack(rec.id)
+            evicted = evicted + 1
+        end
+    end
+    return evicted
+end
+
+local function LoadZonePack(packID)
+    if not packID then
+        return false
+    end
+    local existing = loadedPacks[packID]
+    if existing then
+        packClock = packClock + 1
+        existing.lastUsed = packClock
+        return true
+    end
+
+    local b64 = zonePacks[packID]
+    if not b64 then
+        return false
+    end
+
+    local jsonText = DecodeBase64Deflate(b64)
+    if not jsonText then
+        return false
+    end
+    if not C_EncodingUtil or not C_EncodingUtil.DeserializeJSON then
+        if not reportedDecodeError then
+            reportedDecodeError = true
+            print("|cffff4444MobCompendium:|r Native C_EncodingUtil.DeserializeJSON unavailable.")
+        end
+        return false
+    end
+    local okJson, entries = pcall(C_EncodingUtil.DeserializeJSON, jsonText)
+    if not okJson or type(entries) ~= "table" then
+        if not reportedDecodeError then
+            reportedDecodeError = true
+            print("|cffff4444MobCompendium:|r Failed to parse zone lore pack #" .. tostring(packID))
+        end
+        return false
+    end
+
+    packClock = packClock + 1
+    local record = {
+        id = packID,
+        lastUsed = packClock,
+        keys = {},
+        aliases = {},
+        names = {},
+    }
+
+    for i = 1, #entries do
+        local pair = entries[i]
+        if type(pair) == "table" then
+            local key = pair[1]
+            local data = pair[2]
+            if data then
+                data._normalized = true
+                RegisterNamedMobInternal(key, data, record)
+                local storedKey = (type(key) == "string") and key:lower() or key
+                packOwnerByKey[storedKey] = packID
+            end
+        end
+    end
+
+    loadedPacks[packID] = record
+    loadedPackCount = loadedPackCount + 1
+
+    if loadedPackCount > MAX_HOT_PACKS then
+        NS.PruneZonePacks(TRIM_HOT_PACKS)
+    end
+    return true
+end
+
+function NS.RegisterZonePackIndex(index)
+    if type(index) ~= "table" then
+        return
+    end
+    rawDirectIdChunks = index.directIdChunks
+    rawAliasIdChunks = index.aliasIdChunks
+    slugIndexStr = index.slugIndex
+    rawNameIndexB64 = index.nameIndexB64
+    multiPackSubZones = index.multiPackSubZones
+    packByDirectID = nil
+    packByAliasID = nil
+    nameIndexStr = nil
+end
+
+function NS.RegisterZonePack(packID, base64Payload)
+    if type(packID) ~= "number" or type(base64Payload) ~= "string" then
+        return
+    end
+    if not zonePacks[packID] then
+        totalPackCount = totalPackCount + 1
+    end
+    zonePacks[packID] = base64Payload
+end
+
+function NS.HasDirectNamedMob(idOrKey)
+    if idOrKey == nil then
+        return false
+    end
+    local key = (type(idOrKey) == "string") and idOrKey:lower() or idOrKey
+    if NS.Lore.NamedMobs[key] ~= nil then
+        return true
+    end
+    if totalPackCount == 0 then
+        return false
+    end
+    if type(key) == "number" then
+        EnsureIDIndex()
+        return packByDirectID[key] ~= nil
+    elseif type(key) == "string" then
+        return LookupSlugPack(key) ~= nil
+    end
+    return false
+end
+
+function NS.EnsureNamedMobLoaded(idOrKey)
+    if idOrKey == nil or totalPackCount == 0 then
+        return
+    end
+    local key = (type(idOrKey) == "string") and idOrKey:lower() or idOrKey
+    local owner = packOwnerByKey[key]
+    if owner and loadedPacks[owner] then
+        packClock = packClock + 1
+        loadedPacks[owner].lastUsed = packClock
+        return
+    end
+    if NS.Lore.NamedMobs[key] ~= nil then
+        return
+    end
+    if type(key) == "number" then
+        local aliasEntry = NS.Lore.NamedMobByAlias[key]
+        if aliasEntry ~= nil then
+            local aliasOwner = packOwnerByKey[aliasEntry.key]
+            if aliasOwner and loadedPacks[aliasOwner] then
+                packClock = packClock + 1
+                loadedPacks[aliasOwner].lastUsed = packClock
+            end
+            return
+        end
+        EnsureIDIndex()
+        local packID = packByDirectID[key] or packByAliasID[key]
+        if packID then
+            LoadZonePack(packID)
+        end
+    elseif type(key) == "string" then
+        local packID = LookupSlugPack(key)
+        if packID then
+            LoadZonePack(packID)
+        end
+    end
+end
+
+function NS.EnsureNamedMobsByNameLoaded(lowerName)
+    if totalPackCount == 0 or type(lowerName) ~= "string" or lowerName == "" then
+        return
+    end
+    local idx = EnsureNameIndex()
+    if idx == "" then
+        return
+    end
+    local needle = "\n" .. lowerName .. "="
+    local startPos, endPos = idx:find(needle, 1, true)
+    if not startPos then
+        return
+    end
+    local nlPos = idx:find("\n", endPos + 1, true)
+    local packList = nlPos and idx:sub(endPos + 1, nlPos - 1) or idx:sub(endPos + 1)
+    for numStr in packList:gmatch("(%d+)") do
+        local packID = tonumber(numStr)
+        if packID then
+            LoadZonePack(packID)
+        end
+    end
+end
+
+function NS.EnsureSubZoneLoaded(exactZone)
+    if totalPackCount == 0 or not multiPackSubZones or type(exactZone) ~= "string" then
+        return
+    end
+    local packs = multiPackSubZones[exactZone]
+    if type(packs) == "table" then
+        for _, packID in ipairs(packs) do
+            LoadZonePack(packID)
+        end
+    end
+end
+
+function NS.FindNamedMobByQuery(query)
+    if type(query) ~= "string" or query == "" then
+        return nil
+    end
+    local lowerQuery = query:lower()
+
+    NS.EnsureNamedMobLoaded(lowerQuery)
+    if NS.Lore.NamedMobs[lowerQuery] then
+        return lowerQuery
+    end
+
+    for id, named in pairs(NS.Lore.NamedMobs) do
+        if named.name and named.name:lower():find(lowerQuery, 1, true) then
+            return id
+        end
+    end
+
+    if totalPackCount == 0 then
+        return nil
+    end
+
+    local idx = EnsureNameIndex()
+    if idx == "" then
+        return nil
+    end
+
+    local searchFrom = 1
+    while true do
+        local matchStart, matchEnd = idx:find(lowerQuery, searchFrom, true)
+        if not matchStart then
+            return nil
+        end
+        local lineStart = matchStart
+        while lineStart > 1 and idx:byte(lineStart - 1) ~= 10 do
+            lineStart = lineStart - 1
+        end
+        local lineEnd = idx:find("\n", matchEnd + 1, true) or (#idx + 1)
+        local eqPos = idx:find("=", lineStart, true)
+        if eqPos and eqPos < lineEnd and matchStart < eqPos then
+            local matchedName = idx:sub(lineStart, eqPos - 1)
+            local packList = idx:sub(eqPos + 1, lineEnd - 1)
+            local firstPack = tonumber(packList:match("(%d+)"))
+            if firstPack and LoadZonePack(firstPack) then
+                local candidates = NS.Lore.NamedMobsByName[matchedName]
+                if type(candidates) == "table" and candidates[1] then
+                    return candidates[1].key
+                end
+            end
+        end
+        searchFrom = lineEnd + 1
+        if searchFrom > #idx then
+            return nil
+        end
+    end
+end
+
+function NS.GetZonePackStats()
+    return {
+        packedMode = totalPackCount > 0,
+        totalPacks = totalPackCount,
+        loadedPacks = loadedPackCount,
+        maxHotPacks = MAX_HOT_PACKS,
+    }
 end

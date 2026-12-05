@@ -324,7 +324,11 @@ local function IsSpellLikelyFromAnotherNearbyMob(singleNpcID, spellID)
 
     -- 3. Check any other mob registered in the exact same specific sub-zone (e.g. "Zeth'Gor, Hellfire Peninsula").
     local singleZone = type(singleNamed.zone) == "string" and singleNamed.zone or nil
-    local sameZoneNamed = singleZone and singleZone:find(",", 1, true) and not singleZone:find(";", 1, true)
+    local hasSpecificSubZone = singleZone and singleZone:find(",", 1, true) and not singleZone:find(";", 1, true)
+    if hasSpecificSubZone and NS.EnsureSubZoneLoaded then
+        NS.EnsureSubZoneLoaded(singleZone)
+    end
+    local sameZoneNamed = hasSpecificSubZone
         and NS.Lore and NS.Lore.NamedMobsByZone and NS.Lore.NamedMobsByZone[singleZone]
     if sameZoneNamed then
         for _, otherNamed in pairs(sameZoneNamed) do

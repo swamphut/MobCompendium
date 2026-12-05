@@ -920,13 +920,20 @@ function LorePanel.Render(resetScroll)
                             "Witness this creature use this ability in combat — or continue defeating it — to uncover its details.",
                             1, 0.72, 0.25, true
                         )
+                        if type(item.killsRemaining) == "number" and item.killsRemaining > 0 then
+                            local killWord = item.killsRemaining == 1 and "kill" or "kills"
+                            GameTooltip:AddLine(
+                                string.format("Study unlock: %d more %s needed.", item.killsRemaining, killWord),
+                                0.45, 0.85, 1, true
+                            )
+                        end
                         if rowCanSpend then
                             GameTooltip:AddLine(" ", 1, 1, 1)
                             GameTooltip:AddLine(
                                 string.format(
                                     "Shift+Click to spend 1 Field Insight (%d/%d available in %s).",
                                     insightInfo.charges or 0,
-                                    insightInfo.maxCharges or 3,
+                                    insightInfo.maxCharges or 5,
                                     insightInfo.displayName or "this zone"
                                 ),
                                 0.35, 0.92, 0.78, true
@@ -937,7 +944,7 @@ function LorePanel.Render(resetScroll)
                                 string.format(
                                     "Field Insights (%s): 0/%d (%d/%d kills toward next).",
                                     insightInfo.displayName or "Zone",
-                                    insightInfo.maxCharges or 3,
+                                    insightInfo.maxCharges or 5,
                                     insightInfo.progress or 0,
                                     insightInfo.killsPerCharge or 20
                                 ),
@@ -1085,7 +1092,7 @@ function LorePanel.Render(resetScroll)
                             string.format(
                                 "Shift+Click to spend 1 Field Insight (%d/%d available in %s).",
                                 insightInfo.charges or 0,
-                                insightInfo.maxCharges or 3,
+                                insightInfo.maxCharges or 5,
                                 insightInfo.displayName or "this zone"
                             ),
                             0.35, 0.92, 0.78, true
@@ -1096,7 +1103,7 @@ function LorePanel.Render(resetScroll)
                             string.format(
                                 "Field Insights (%s): 0/%d (%d/%d kills toward next).",
                                 insightInfo.displayName or "Zone",
-                                insightInfo.maxCharges or 3,
+                                insightInfo.maxCharges or 5,
                                 insightInfo.progress or 0,
                                 insightInfo.killsPerCharge or 20
                             ),

@@ -724,10 +724,10 @@ function NS.UI.List.Update()
         GameTooltip:SetOwner(anchor, "ANCHOR_RIGHT")
         GameTooltip:SetText("Field Insights — " .. (info.displayName or "Zone"), 0.35, 0.92, 0.78)
         GameTooltip:AddLine(
-            string.format("Available Charges: %d / %d", info.charges or 0, info.maxCharges or 3),
+            string.format("Available Charges: %d / %d", info.charges or 0, info.maxCharges or 5),
             1, 0.85, 0.35
         )
-        if (info.charges or 0) >= (info.maxCharges or 3) then
+        if (info.charges or 0) >= (info.maxCharges or 5) then
             GameTooltip:AddLine("Maximum charges stored. Spend a charge to resume earning.", 0.75, 0.85, 0.85, true)
         else
             GameTooltip:AddLine(

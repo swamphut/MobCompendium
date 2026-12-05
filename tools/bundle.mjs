@@ -11,9 +11,10 @@
  *      with a top-level MobCompendium/ folder.
  *
  * Usage:
- *   node tools/bundle.mjs                   # Sync to WoW AddOns folder
+ *   node tools/bundle.mjs                   # Sync packed addon to WoW AddOns folder
  *   node tools/bundle.mjs --zip             # Sync to WoW AND build release .zip
  *   node tools/bundle.mjs --zip-only        # Build release .zip only
+ *   node tools/bundle.mjs --raw             # Sync/zip raw unpacked Lore/Zones/*.lua
  *   node tools/bundle.mjs --dry-run         # Preview included files & actions
  *   node tools/bundle.mjs --verbose         # Print every bundled file
  *   node tools/bundle.mjs --target "<dir>"  # Override WoW AddOns directory
@@ -24,6 +25,7 @@ import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
 import { fileURLToPath } from "node:url";
+import { buildPackedZones } from "./pack-zones.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -44,6 +46,7 @@ function parseArgs(argv) {
     const opts = {
         sync: true,
         zip: false,
+        raw: false,
         dryRun: false,
         verbose: false,
         help: false,
@@ -58,6 +61,8 @@ function parseArgs(argv) {
         } else if (arg === "--zip-only") {
             opts.zip = true;
             opts.sync = false;
+        } else if (arg === "--raw") {
+            opts.raw = true;
         } else if (arg === "--dry-run" || arg === "-n") {
             opts.dryRun = true;
         } else if (arg === "--verbose" || arg === "-v") {
@@ -90,6 +95,7 @@ Usage:
 Options:
   -z, --zip             Sync to WoW AddOns folder AND create a release .zip
       --zip-only        Create a release .zip without touching WoW AddOns
+      --raw             Bundle raw uncompressed Lore/Zones/*.lua instead of packed blobs
   -n, --dry-run         Preview bundled files and changes without writing
   -v, --verbose         List every bundled file and individual sync action
   -t, --target <dir>    Override WoW Interface\\AddOns directory
@@ -167,7 +173,7 @@ function scanLuaForAddonAssets(luaPosixRel, fileSet) {
     }
 }
 
-function collectBundleManifest() {
+function collectBundleManifest({ raw = false } = {}) {
     const tocFullPath = path.join(ROOT_DIR, TOC_FILE);
     if (!fs.existsSync(tocFullPath)) {
         throw new Error(`Could not find ${TOC_FILE} in ${ROOT_DIR}`);
@@ -230,14 +236,33 @@ function collectBundleManifest() {
         }
     }
 
+    // Replace raw Lore/Zones/*.lua + Zones.xml with compressed per-continent packs
+    let virtualFiles = new Map();
+    let packStats = null;
+    if (!raw) {
+        const packed = buildPackedZones(ROOT_DIR);
+        virtualFiles = packed.files;
+        packStats = packed.stats;
+        for (const replaced of packed.replacedFiles) {
+            fileSet.delete(replaced);
+        }
+        for (const virtualRel of virtualFiles.keys()) {
+            fileSet.add(virtualRel);
+        }
+    }
+
     const files = [...fileSet].sort((a, b) => a.localeCompare(b));
     let totalBytes = 0;
     for (const rel of files) {
-        const { fullPath } = resolveInsideRoot(rel);
-        totalBytes += fs.statSync(fullPath).size;
+        if (virtualFiles.has(rel)) {
+            totalBytes += virtualFiles.get(rel).length;
+        } else {
+            const { fullPath } = resolveInsideRoot(rel);
+            totalBytes += fs.statSync(fullPath).size;
+        }
     }
 
-    return { version, files, totalBytes };
+    return { version, files, virtualFiles, totalBytes, packStats };
 }
 
 // ---------------------------------------------------------------------------
@@ -269,7 +294,7 @@ function pruneEmptyDirs(dir, isRoot = true) {
     }
 }
 
-function syncToAddonsDir(files, addonsDir, { dryRun, verbose }) {
+function syncToAddonsDir(files, virtualFiles, addonsDir, { dryRun, verbose }) {
     const resolvedAddonsDir = path.resolve(addonsDir);
     if (!fs.existsSync(resolvedAddonsDir)) {
         throw new Error(
@@ -298,9 +323,10 @@ function syncToAddonsDir(files, addonsDir, { dryRun, verbose }) {
     }
 
     for (const rel of files) {
-        const srcPath = path.join(ROOT_DIR, rel.replace(/\//g, path.sep));
         const destPath = path.join(targetDir, rel.replace(/\//g, path.sep));
-        const srcBuf = fs.readFileSync(srcPath);
+        const srcBuf = virtualFiles.has(rel)
+            ? virtualFiles.get(rel)
+            : fs.readFileSync(path.join(ROOT_DIR, rel.replace(/\//g, path.sep)));
 
         let isSame = false;
         if (fs.existsSync(destPath)) {
@@ -376,16 +402,25 @@ function toDosDateTime(date) {
     return { dosTime, dosDate };
 }
 
-function buildZipBuffer(files) {
+function buildZipBuffer(files, virtualFiles) {
     const localChunks = [];
     const centralChunks = [];
     let offset = 0;
+    const zonesXmlPath = path.join(ROOT_DIR, "Lore", "Zones", "Zones.xml");
+    const virtualMtime = fs.existsSync(zonesXmlPath) ? fs.statSync(zonesXmlPath).mtime : new Date();
 
     for (const rel of files) {
-        const srcPath = path.join(ROOT_DIR, rel.replace(/\//g, path.sep));
-        const rawData = fs.readFileSync(srcPath);
-        const stat = fs.statSync(srcPath);
-        const { dosTime, dosDate } = toDosDateTime(stat.mtime);
+        let rawData;
+        let mtime;
+        if (virtualFiles.has(rel)) {
+            rawData = virtualFiles.get(rel);
+            mtime = virtualMtime;
+        } else {
+            const srcPath = path.join(ROOT_DIR, rel.replace(/\//g, path.sep));
+            rawData = fs.readFileSync(srcPath);
+            mtime = fs.statSync(srcPath).mtime;
+        }
+        const { dosTime, dosDate } = toDosDateTime(mtime);
 
         const entryName = `${ADDON_NAME}/${rel}`;
         const nameBuf = Buffer.from(entryName, "utf8");
@@ -453,7 +488,7 @@ function buildZipBuffer(files) {
     return Buffer.concat([...localChunks, centralDirBuf, eocd]);
 }
 
-function writeReleaseZip(files, version, customOut, { dryRun }) {
+function writeReleaseZip(files, virtualFiles, version, customOut, { dryRun }) {
     const safeVersion = version.replace(/[^0-9A-Za-z._-]+/g, "_");
     const zipPath = customOut
         ? path.resolve(customOut)
@@ -463,7 +498,7 @@ function writeReleaseZip(files, version, customOut, { dryRun }) {
         return { zipPath, zipBytes: null };
     }
 
-    const zipBuf = buildZipBuffer(files);
+    const zipBuf = buildZipBuffer(files, virtualFiles);
     fs.mkdirSync(path.dirname(zipPath), { recursive: true });
     fs.writeFileSync(zipPath, zipBuf);
     return { zipPath, zipBytes: zipBuf.length };
@@ -477,6 +512,10 @@ function formatKB(bytes) {
     return `${(bytes / 1024).toFixed(1)} KB`;
 }
 
+function formatMB(bytes) {
+    return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+}
+
 function main() {
     const opts = parseArgs(process.argv.slice(2));
     if (opts.help) {
@@ -484,11 +523,21 @@ function main() {
         return;
     }
 
-    const { version, files, totalBytes } = collectBundleManifest();
+    const { version, files, virtualFiles, totalBytes, packStats } = collectBundleManifest({
+        raw: opts.raw,
+    });
     const prefix = opts.dryRun ? "[DRY RUN] " : "";
 
+    if (packStats) {
+        console.log(
+            `${prefix}Packed ${packStats.sourceFiles} zone files (${packStats.mobCount} mobs): ` +
+                `${formatMB(packStats.rawBytes)} -> ${formatMB(packStats.packedBytes)} ` +
+                `across ${packStats.packedFiles} files in ${packStats.elapsedMs}ms`
+        );
+    }
+
     console.log(
-        `${prefix}${ADDON_NAME} v${version}: ${files.length} files (${formatKB(totalBytes)})`
+        `${prefix}${ADDON_NAME} v${version}: ${files.length} files (${formatMB(totalBytes)})`
     );
 
     if (opts.verbose && !opts.sync) {
@@ -498,7 +547,7 @@ function main() {
     }
 
     if (opts.sync) {
-        const res = syncToAddonsDir(files, opts.addonsDir, opts);
+        const res = syncToAddonsDir(files, virtualFiles, opts.addonsDir, opts);
         console.log(
             `${prefix}Synced to ${res.targetDir} ` +
                 `(${res.copied} copied, ${res.unchanged} unchanged, ${res.removed} stale removed)`
@@ -506,7 +555,7 @@ function main() {
     }
 
     if (opts.zip) {
-        const res = writeReleaseZip(files, version, opts.zipOut, opts);
+        const res = writeReleaseZip(files, virtualFiles, version, opts.zipOut, opts);
         if (opts.dryRun) {
             console.log(`${prefix}Would create release zip: ${res.zipPath}`);
         } else {

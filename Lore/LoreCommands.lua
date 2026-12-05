@@ -17,11 +17,27 @@ NS.RegisterSlashCommand({
     handler = function(msg)
         local query = (msg or ""):match("^%s*(.-)%s*$")
         if query == "" then
-            print("|cff00ffffMobCompendium Lore:|r Usage: /mobclore <npcID or mob name>")
+            print("|cff00ffffMobCompendium Lore:|r Usage: /mobclore <npcID or mob name> (or '/mobclore packs' for memory pack stats)")
+            return
+        end
+
+        if query:lower() == "packs" and NS.GetZonePackStats then
+            local st = NS.GetZonePackStats()
+            if st.packedMode then
+                print(string.format(
+                    "|cff00ffff[MobC Lore]|r Packed zone mode active: %d / %d zone packs currently unpacked (LRU cap: %d).",
+                    st.loadedPacks, st.totalPacks, st.maxHotPacks
+                ))
+            else
+                print("|cff00ffff[MobC Lore]|r Running in raw unpacked zone mode.")
+            end
             return
         end
 
         local npcID = tonumber(query)
+        if npcID and NS.EnsureNamedMobLoaded then
+            NS.EnsureNamedMobLoaded(npcID)
+        end
         if not npcID and MobCompendiumDB then
             local lowerQuery = query:lower()
             for id, mobData in pairs(MobCompendiumDB) do
@@ -32,7 +48,9 @@ NS.RegisterSlashCommand({
             end
         end
 
-        if not npcID and NS.Lore and NS.Lore.NamedMobs then
+        if not npcID and NS.FindNamedMobByQuery then
+            npcID = NS.FindNamedMobByQuery(query)
+        elseif not npcID and NS.Lore and NS.Lore.NamedMobs then
             local lowerQuery = query:lower()
             if NS.Lore.NamedMobs[lowerQuery] then
                 npcID = lowerQuery

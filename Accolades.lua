@@ -209,7 +209,7 @@ Accolades.LIST = {
         end,
     },
 
-    -- Field Insights Used (1 -> 150)
+    -- Field Insights Used (1 -> 250)
     {
         id = "field_insights_used_1",
         title = "Sharp Eye",
@@ -224,10 +224,10 @@ Accolades.LIST = {
     {
         id = "field_insights_used_5",
         title = "Keen Deduction",
-        condition = "Spend 5 Field Insights to uncover locked creature abilities or field notes.",
+        condition = "Spend 10 Field Insights to uncover locked creature abilities or field notes.",
         flavor = "You're learning to read the telltale signs left behind on the field.",
         icon = "Interface\\Icons\\INV_Misc_Spyglass_02",
-        target = 5,
+        target = 10,
         evaluate = function(stats)
             return stats.fieldInsightsUsed or 0
         end,
@@ -235,10 +235,10 @@ Accolades.LIST = {
     {
         id = "field_insights_used_25",
         title = "Field Analyst",
-        condition = "Spend 25 Field Insights to uncover locked creature abilities or field notes.",
-        flavor = "Twenty-five hidden secrets pried loose through pure observation.",
+        condition = "Spend 50 Field Insights to uncover locked creature abilities or field notes.",
+        flavor = "Fifty hidden secrets pried loose through pure observation.",
         icon = "Interface\\Icons\\INV_Misc_Spyglass_03",
-        target = 25,
+        target = 50,
         evaluate = function(stats)
             return stats.fieldInsightsUsed or 0
         end,
@@ -246,10 +246,10 @@ Accolades.LIST = {
     {
         id = "field_insights_used_75",
         title = "Piercing Gaze",
-        condition = "Spend 75 Field Insights to uncover locked creature abilities or field notes.",
+        condition = "Spend 125 Field Insights to uncover locked creature abilities or field notes.",
         flavor = "No trick or hidden trait escapes your field glass for long.",
         icon = "Interface\\Icons\\Ability_EyeOfTheOwl",
-        target = 75,
+        target = 125,
         evaluate = function(stats)
             return stats.fieldInsightsUsed or 0
         end,
@@ -257,10 +257,10 @@ Accolades.LIST = {
     {
         id = "field_insights_used_150",
         title = "Omniscient Scholar",
-        condition = "Spend 150 Field Insights to uncover locked creature abilities or field notes.",
-        flavor = "One hundred and fifty breakthroughs — you see right through the wilds themselves.",
+        condition = "Spend 250 Field Insights to uncover locked creature abilities or field notes.",
+        flavor = "Two hundred and fifty breakthroughs — you see right through the wilds themselves.",
         icon = "Interface\\Icons\\Spell_Holy_MindVision",
-        target = 150,
+        target = 250,
         evaluate = function(stats)
             return stats.fieldInsightsUsed or 0
         end,
@@ -441,14 +441,14 @@ Accolades.LIST = {
         end,
     },
 
-    -- Minion Compendium Entries (10 -> 150)
+    -- Minion Compendium Entries (5 -> 75)
     {
         id = "entries_minion_10",
         title = "Summoner's Footnote",
-        condition = "Record 10 unique Minions in your Compendium.",
+        condition = "Record 5 unique Minions in your Compendium.",
         flavor = "Even conjured lackeys deserve a proper margin entry.",
         icon = "Interface\\Icons\\inv_babyfaeriedragon",
-        target = 10,
+        target = 5,
         evaluate = function(stats)
             return (stats.entriesByRank and stats.entriesByRank.minion) or 0
         end,
@@ -456,10 +456,10 @@ Accolades.LIST = {
     {
         id = "entries_minion_50",
         title = "Catalog of Thralls",
-        condition = "Record 50 unique Minions in your Compendium.",
+        condition = "Record 25 unique Minions in your Compendium.",
         flavor = "Summon as many servants as you like — you'll log every variety.",
         icon = "Interface\\Icons\\Spell_Shadow_SummonImp",
-        target = 50,
+        target = 25,
         evaluate = function(stats)
             return (stats.entriesByRank and stats.entriesByRank.minion) or 0
         end,
@@ -467,23 +467,23 @@ Accolades.LIST = {
     {
         id = "entries_minion_150",
         title = "Index of the Underlings",
-        condition = "Record 150 unique Minions in your Compendium.",
-        flavor = "One hundred and fifty summoned thralls, sprites, and servants archived.",
+        condition = "Record 75 unique Minions in your Compendium.",
+        flavor = "Seventy-five summoned thralls, sprites, and servants archived.",
         icon = "Interface\\Icons\\Spell_Shadow_EnslaveDemon",
-        target = 150,
+        target = 75,
         evaluate = function(stats)
             return (stats.entriesByRank and stats.entriesByRank.minion) or 0
         end,
     },
 
-    -- Critter Compendium Entries (15 -> 200)
+    -- Critter Compendium Entries (10 -> 100)
     {
         id = "entries_critter_15",
         title = "Small Wonders",
-        condition = "Record 15 unique Critters in your Compendium.",
+        condition = "Record 10 unique Critters in your Compendium.",
         flavor = "Strictly for scientific classification, of course.",
         icon = "Interface\\Icons\\INV_Misc_Rabbit_2",
-        target = 15,
+        target = 10,
         evaluate = function(stats)
             return (stats.entriesByRank and stats.entriesByRank.critter) or 0
         end,
@@ -491,10 +491,10 @@ Accolades.LIST = {
     {
         id = "entries_critter_75",
         title = "Underbrush Naturalist",
-        condition = "Record 75 unique Critters in your Compendium.",
+        condition = "Record 40 unique Critters in your Compendium.",
         flavor = "Not a single squirrel, frog, or beetle escapes your field notes.",
         icon = "Interface\\Icons\\Spell_Magic_PolymorphChicken",
-        target = 75,
+        target = 40,
         evaluate = function(stats)
             return (stats.entriesByRank and stats.entriesByRank.critter) or 0
         end,
@@ -502,23 +502,23 @@ Accolades.LIST = {
     {
         id = "entries_critter_200",
         title = "Grand Critterologist",
-        condition = "Record 200 unique Critters in your Compendium.",
+        condition = "Record 100 unique Critters in your Compendium.",
         flavor = "The smallest denizens of Azeroth have never been so thoroughly indexed.",
         icon = "Interface\\Icons\\Spell_Nature_Polymorph",
-        target = 200,
+        target = 100,
         evaluate = function(stats)
             return (stats.entriesByRank and stats.entriesByRank.critter) or 0
         end,
     },
 
-    -- Wild Pet Compendium Entries (15 -> 200)
+    -- Wild Pet Compendium Entries (10 -> 100)
     {
         id = "entries_wildpet_15",
         title = "Wild Menagerie",
-        condition = "Record 15 unique Wild Pets in your Compendium.",
+        condition = "Record 10 unique Wild Pets in your Compendium.",
         flavor = "Some travelers carry cages. You carry a field journal.",
         icon = "Interface\\Icons\\inv_box_petcarrier_01",
-        target = 15,
+        target = 10,
         evaluate = function(stats)
             return (stats.entriesByRank and stats.entriesByRank.wildpet) or 0
         end,
@@ -526,10 +526,10 @@ Accolades.LIST = {
     {
         id = "entries_wildpet_75",
         title = "Roving Tamer's Guide",
-        condition = "Record 75 unique Wild Pets in your Compendium.",
-        flavor = "Seventy-five spirited wild companions logged across meadow and crag.",
+        condition = "Record 40 unique Wild Pets in your Compendium.",
+        flavor = "Forty spirited wild companions logged across meadow and crag.",
         icon = "Interface\\Icons\\Ability_Hunter_MendPet",
-        target = 75,
+        target = 40,
         evaluate = function(stats)
             return (stats.entriesByRank and stats.entriesByRank.wildpet) or 0
         end,
@@ -537,10 +537,10 @@ Accolades.LIST = {
     {
         id = "entries_wildpet_200",
         title = "Compendium of Companions",
-        condition = "Record 200 unique Wild Pets in your Compendium.",
-        flavor = "Two hundred wild companions catalogued from every corner of Azeroth.",
+        condition = "Record 100 unique Wild Pets in your Compendium.",
+        flavor = "One hundred wild companions catalogued from every corner of Azeroth.",
         icon = "Interface\\Icons\\Ability_Hunter_Pet_Cat",
-        target = 200,
+        target = 100,
         evaluate = function(stats)
             return (stats.entriesByRank and stats.entriesByRank.wildpet) or 0
         end,
@@ -1127,10 +1127,10 @@ Accolades.LIST = {
     {
         id = "single_mob_kills_100",
         title = "Personal Vendetta",
-        condition = "Slay a single creature 100 times.",
+        condition = "Slay a single creature 50 times.",
         flavor = "At some point, field research stops being strictly academic.",
         icon = "Interface\\Icons\\Ability_Warrior_EndlessRage",
-        target = 100,
+        target = 50,
         detailLabel = "Nemesis",
         evaluate = function(stats)
             return stats.maxKillsSingleMob or 0, stats.nemesisMobName
@@ -1139,10 +1139,10 @@ Accolades.LIST = {
     {
         id = "single_mob_kills_500",
         title = "Arch-Nemesis",
-        condition = "Slay a single creature 500 times.",
+        condition = "Slay a single creature 125 times.",
         flavor = "Whatever grudge started this, it has long since become legend.",
         icon = "Interface\\Icons\\Spell_Shadow_DeathCoil",
-        target = 500,
+        target = 125,
         detailLabel = "Nemesis",
         evaluate = function(stats)
             return stats.maxKillsSingleMob or 0, stats.nemesisMobName
@@ -1174,7 +1174,7 @@ Accolades.LIST = {
     {
         id = "maxed_insight_zones_3",
         title = "Well-Prepared",
-        condition = "Hold 3/3 Field Insight charges simultaneously in 3 different zones.",
+        condition = "Hold 5/5 Field Insight charges simultaneously in 3 different zones.",
         flavor = "A sharp scholar always keeps a few breakthroughs in reserve.",
         icon = "Interface\\Icons\\Ability_Rogue_Preparation",
         target = 3,
@@ -1198,12 +1198,12 @@ Accolades.LIST = {
     },
     {
         id = "legendary_total_kills_100000",
-        title = "One Hundred Thousand Strong",
-        condition = "Record 100,000 total creature kills across the Compendium.",
+        title = "Ten Thousand Strong",
+        condition = "Record 10,000 total creature kills across the Compendium.",
         flavor = "Armies have risen and fallen with fewer names on their ledgers.",
         icon = "Interface\\Icons\\INV_Hammer_Unique_Sulfuras",
         legendary = true,
-        target = 100000,
+        target = 10000,
         evaluate = function(stats)
             return stats.totalKillsAllMobs or 0
         end,
@@ -1211,11 +1211,11 @@ Accolades.LIST = {
     {
         id = "legendary_single_mob_kills_2500",
         title = "Eternal Grudge",
-        condition = "Slay a single creature 2,500 times.",
+        condition = "Slay a single creature 250 times.",
         flavor = "You no longer need field notes for this one. You could sketch it blindfolded.",
         icon = "Interface\\Icons\\Spell_Shadow_Possession",
         legendary = true,
-        target = 2500,
+        target = 250,
         detailLabel = "Nemesis",
         evaluate = function(stats)
             return stats.maxKillsSingleMob or 0, stats.nemesisMobName
@@ -1224,13 +1224,13 @@ Accolades.LIST = {
     {
         id = "legendary_all_12_continents_mastered",
         title = "Master of All Twelve",
-        condition = "Master at least 100 creatures on every single one of the 12 main continents.",
+        condition = "Master at least 350 creatures on every single one of the 12 main continents.",
         flavor = "No corner of Azeroth, Draenor, Outland, or the afterlives escaped your rigorous study.",
         icon = "Interface\\Icons\\Spell_Nature_StarFall",
         legendary = true,
         target = 12,
         evaluate = function(stats)
-            return stats.continentsMastered100Count or 0
+            return stats.continentsMastered350Count or 0
         end,
     },
     {
@@ -1711,7 +1711,7 @@ function Accolades.ComputeStats()
         entriesByContinent = {},
         masteredByContinent = {},
         continentsVisited = 0,
-        continentsMastered100Count = 0,
+        continentsMastered350Count = 0,
         openWorldZonesVisited = 0,
         maxZonesForSingleMob = 0,
         smallWorldMobName = nil,
@@ -1732,7 +1732,7 @@ function Accolades.ComputeStats()
                 stats.fieldInsightsUsed = insightStore.totalSpent
             end
             if type(insightStore.zones) == "table" then
-                local maxCharges = NS.LoreEngine.FIELD_INSIGHT_MAX_CHARGES or 3
+                local maxCharges = NS.LoreEngine.FIELD_INSIGHT_MAX_CHARGES or 5
                 for _, rec in pairs(insightStore.zones) do
                     if type(rec) == "table" and (rec.charges or 0) >= maxCharges then
                         stats.maxedInsightZones = stats.maxedInsightZones + 1
@@ -1990,8 +1990,8 @@ function Accolades.ComputeStats()
     end
 
     for _, count in pairs(stats.masteredByContinent) do
-        if count and count >= 100 then
-            stats.continentsMastered100Count = stats.continentsMastered100Count + 1
+        if count and count >= 350 then
+            stats.continentsMastered350Count = stats.continentsMastered350Count + 1
         end
     end
 
