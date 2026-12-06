@@ -38,9 +38,9 @@ NS.RegisterSlashCommand({
         if npcID and NS.EnsureNamedMobLoaded then
             NS.EnsureNamedMobLoaded(npcID)
         end
-        if not npcID and MobCompendiumDB then
+        if not npcID and NS.db then
             local lowerQuery = query:lower()
-            for id, mobData in pairs(MobCompendiumDB) do
+            for id, mobData in pairs(NS.db) do
                 if type(id) == "number" and mobData.name and mobData.name:lower():find(lowerQuery, 1, true) then
                     npcID = id
                     break
@@ -191,13 +191,13 @@ end
 
 function LoreEngine.GetMissingLoreMobs(zoneFilter)
     local missing = {}
-    if not MobCompendiumDB then
+    if not NS.db then
         return missing
     end
 
     local normFilter = zoneFilter and LoreEngine.NormalizeZone(zoneFilter) or ""
 
-    for id, mobData in pairs(MobCompendiumDB) do
+    for id, mobData in pairs(NS.db) do
         if type(id) == "number" and type(mobData) == "table" then
             local hasNamed = LoreEngine.GetNamedMob(id, mobData.name) ~= nil
             local matchedSpecies = LoreEngine.ResolveSpeciesForMob(id, mobData.name)
@@ -346,12 +346,12 @@ NS.RegisterSlashCommand({
     category = "Lore & Authoring",
     order = 22,
     handler = function(msg)
-        if not MobCompendiumDB then
+        if not NS.globalDB then
             print("|cffff6666MobCompendium:|r Database not initialized yet.")
             return
         end
-        MobCompendiumDB.flaggedIssues = MobCompendiumDB.flaggedIssues or {}
-        local flags = MobCompendiumDB.flaggedIssues
+        NS.globalDB.flaggedIssues = NS.globalDB.flaggedIssues or {}
+        local flags = NS.globalDB.flaggedIssues
 
         local raw = (msg or ""):match("^%s*(.-)%s*$")
         local lower = raw:lower()
@@ -379,7 +379,7 @@ NS.RegisterSlashCommand({
                 ))
             end
             if #flags > shown then
-                print(string.format("  |cff888888...and %d older flags saved in MobCompendiumDB.flaggedIssues.|r", #flags - shown))
+                print(string.format("  |cff888888...and %d older flags saved in MobCompendiumDB.global.flaggedIssues.|r", #flags - shown))
             end
             return
         elseif lower == "undo" then
@@ -396,7 +396,7 @@ NS.RegisterSlashCommand({
             return
         elseif lower == "clear" then
             local count = #flags
-            MobCompendiumDB.flaggedIssues = {}
+            NS.globalDB.flaggedIssues = {}
             print(string.format("|cff00ffffMobCompendium:|r Cleared %d flagged issue%s.", count, count == 1 and "" or "s"))
             return
         end
@@ -443,7 +443,7 @@ NS.RegisterSlashCommand({
         local species = nil
         if npcID then
             local canonical = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
-            local mobData = MobCompendiumDB[canonical] or MobCompendiumDB[npcID]
+            local mobData = NS.db and (NS.db[canonical] or NS.db[npcID])
             if not mobName and mobData and mobData.name then
                 mobName = mobData.name
             end
@@ -460,6 +460,7 @@ NS.RegisterSlashCommand({
         local entry = {
             timestamp = time and time() or 0,
             date = date and date("%Y-%m-%d %H:%M") or "",
+            profile = (NS.Profiles and NS.Profiles.GetActiveProfileName and NS.Profiles.GetActiveProfileName()) or nil,
             source = source,
             npcID = npcID,
             name = mobName,

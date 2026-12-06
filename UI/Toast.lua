@@ -94,14 +94,14 @@ local function AreToastsEnabled(kind)
     if NS.IsToastKindEnabled then
         return NS.IsToastKindEnabled(kind)
     end
-    if MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.showToasts == false then
+    if NS.globalDB and NS.globalDB.settings and NS.globalDB.settings.showToasts == false then
         return false
     end
     return true
 end
 
 local function IsToastSoundEnabled()
-    if MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.toastSound == false then
+    if NS.globalDB and NS.globalDB.settings and NS.globalDB.settings.toastSound == false then
         return false
     end
     return true
@@ -237,8 +237,8 @@ local function EnsureToastFrame()
     toastFrame:RegisterForClicks("LeftButtonUp", "RightButtonUp")
     toastFrame:RegisterForDrag("LeftButton")
 
-    if MobCompendiumDB and MobCompendiumDB.toastPos then
-        local pos = MobCompendiumDB.toastPos
+    if NS.globalDB and NS.globalDB.toastPos then
+        local pos = NS.globalDB.toastPos
         toastFrame:SetPoint(pos.point, UIParent, pos.relativePoint, pos.x, pos.y)
     else
         toastFrame:SetPoint("TOP", UIParent, "TOP", 0, -110)
@@ -326,9 +326,9 @@ local function EnsureToastFrame()
         if self.isMoving then
             self.isMoving = false
             self:StopMovingOrSizing()
-            if MobCompendiumDB then
+            if NS.globalDB then
                 local p, _, rp, x, y = self:GetPoint()
-                MobCompendiumDB.toastPos = { point = p, relativePoint = rp, x = x, y = y }
+                NS.globalDB.toastPos = { point = p, relativePoint = rp, x = x, y = y }
             end
         end
     end)

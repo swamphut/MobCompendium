@@ -11,7 +11,7 @@ local MAX_UNREAD_LABELS_PER_MOB = 12
 NS.UNREAD_NEW_CREATURE_LABEL = "New creature discovered"
 
 function NS.MarkUnreadDiscovery(rawNpcID, label)
-    if not rawNpcID or not MobCompendiumDB then
+    if not rawNpcID or not NS.db then
         return
     end
     if NS.IsMainWindowShown and NS.IsMainWindowShown() then
@@ -22,11 +22,11 @@ function NS.MarkUnreadDiscovery(rawNpcID, label)
         return
     end
 
-    MobCompendiumDB.unreadDiscoveries = MobCompendiumDB.unreadDiscoveries or {}
-    local list = MobCompendiumDB.unreadDiscoveries[npcID]
+    NS.db.unreadDiscoveries = NS.db.unreadDiscoveries or {}
+    local list = NS.db.unreadDiscoveries[npcID]
     if type(list) ~= "table" then
         list = {}
-        MobCompendiumDB.unreadDiscoveries[npcID] = list
+        NS.db.unreadDiscoveries[npcID] = list
     end
 
     local text = (type(label) == "string" and label ~= "") and label or "New discovery"
@@ -41,11 +41,11 @@ function NS.MarkUnreadDiscovery(rawNpcID, label)
 end
 
 function NS.GetUnreadDiscoveries(rawNpcID)
-    if not rawNpcID or not MobCompendiumDB or type(MobCompendiumDB.unreadDiscoveries) ~= "table" then
+    if not rawNpcID or not NS.db or type(NS.db.unreadDiscoveries) ~= "table" then
         return nil
     end
     local npcID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(rawNpcID)) or rawNpcID
-    local list = MobCompendiumDB.unreadDiscoveries[npcID] or MobCompendiumDB.unreadDiscoveries[rawNpcID]
+    local list = NS.db.unreadDiscoveries[npcID] or NS.db.unreadDiscoveries[rawNpcID]
     if type(list) == "table" and #list > 0 then
         return list
     end
@@ -57,27 +57,27 @@ function NS.HasUnreadDiscovery(rawNpcID)
 end
 
 function NS.ClearUnreadDiscovery(rawNpcID)
-    if not rawNpcID or not MobCompendiumDB or type(MobCompendiumDB.unreadDiscoveries) ~= "table" then
+    if not rawNpcID or not NS.db or type(NS.db.unreadDiscoveries) ~= "table" then
         return
     end
     local npcID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(rawNpcID)) or rawNpcID
-    MobCompendiumDB.unreadDiscoveries[rawNpcID] = nil
-    MobCompendiumDB.unreadDiscoveries[npcID] = nil
+    NS.db.unreadDiscoveries[rawNpcID] = nil
+    NS.db.unreadDiscoveries[npcID] = nil
 
-    local entry = MobCompendiumDB[npcID]
+    local entry = NS.db[npcID]
     if entry and type(entry.aliasIDs) == "table" then
         for aliasID, _ in pairs(entry.aliasIDs) do
-            MobCompendiumDB.unreadDiscoveries[aliasID] = nil
+            NS.db.unreadDiscoveries[aliasID] = nil
         end
     end
-    if not next(MobCompendiumDB.unreadDiscoveries) then
-        MobCompendiumDB.unreadDiscoveries = nil
+    if not next(NS.db.unreadDiscoveries) then
+        NS.db.unreadDiscoveries = nil
     end
 end
 
 function NS.ClearAllUnreadDiscoveries()
-    if MobCompendiumDB then
-        MobCompendiumDB.unreadDiscoveries = nil
+    if NS.db then
+        NS.db.unreadDiscoveries = nil
     end
 end
 
@@ -115,7 +115,7 @@ function Core.NotifyNewSpell(npcID, spellID)
         return
     end
 
-    local entry = MobCompendiumDB and MobCompendiumDB[npcID]
+    local entry = NS.db and NS.db[npcID]
     local meta = Core.GetUnitMeta and Core.GetUnitMeta(npcID)
     local mobName = (entry and entry.name) or (meta and meta.name) or "Unknown Creature"
     local matchedLoreAbility = NS.LoreEngine and NS.LoreEngine.FindMatchingNamedAbility(npcID, spellID)

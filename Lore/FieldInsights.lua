@@ -164,25 +164,25 @@ function LoreEngine.ResolveInsightZoneForMob(npcID, filterParent, filterZone, is
 end
 
 function LoreEngine.EnsureFieldInsightsInitialized()
-    if not MobCompendiumDB then
+    if not NS.db then
         return nil
     end
 
-    if type(MobCompendiumDB.fieldInsights) ~= "table" then
-        MobCompendiumDB.fieldInsights = {
+    if type(NS.db.fieldInsights) ~= "table" then
+        NS.db.fieldInsights = {
             seeded = false,
             zones = {},
         }
     end
-    local store = MobCompendiumDB.fieldInsights
+    local store = NS.db.fieldInsights
     if type(store.zones) ~= "table" then
         store.zones = {}
     end
 
-    -- One-time retroactive count of previously spent Field Insights from MobCompendiumDB.
+    -- One-time retroactive count of previously spent Field Insights from NS.db.
     if type(store.totalSpent) ~= "number" then
         local spent = 0
-        for id, mobData in pairs(MobCompendiumDB) do
+        for id, mobData in pairs(NS.db) do
             if type(id) == "number" and type(mobData) == "table" and type(mobData.insightUnlocks) == "table" then
                 local abilities = mobData.insightUnlocks.abilities
                 if type(abilities) == "table" then
@@ -211,13 +211,13 @@ function LoreEngine.EnsureFieldInsightsInitialized()
         store.totalSpent = spent
     end
 
-    -- One-time retroactive seed from existing non-critter kills in MobCompendiumDB.
+    -- One-time retroactive seed from existing non-critter kills in NS.db.
     if not store.seeded then
         store.seeded = true
         local killsByZone = {}
         local displayByZone = {}
 
-        for id, mobData in pairs(MobCompendiumDB) do
+        for id, mobData in pairs(NS.db) do
             if type(id) == "number" and type(mobData) == "table" and type(mobData.encounters) == "table" then
                 for _, enc in pairs(mobData.encounters) do
                     local kills = enc.kills or 0

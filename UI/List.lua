@@ -27,8 +27,8 @@ local searchMenu = nil
 local searchCheckboxes = {}
 
 local function EnsureSearchFilterDefaults()
-    if MobCompendiumDB and not MobCompendiumDB.searchFilter then
-        MobCompendiumDB.searchFilter = {
+    if NS.globalDB and not NS.globalDB.searchFilter then
+        NS.globalDB.searchFilter = {
             mobs = true,
             zones = true,
             loot = true,
@@ -270,16 +270,16 @@ function NS.UI.List.Init(mainFrame)
         cb.text:SetText(label)
         cb.text:SetFontObject("GameFontNormalSmall")
 
-        if MobCompendiumDB and MobCompendiumDB.searchFilter then
-            cb:SetChecked(MobCompendiumDB.searchFilter[key])
+        if NS.globalDB and NS.globalDB.searchFilter then
+            cb:SetChecked(NS.globalDB.searchFilter[key])
         else
             cb:SetChecked(true)
         end
 
         cb:SetScript("OnClick", function(self)
             local isChecked = self:GetChecked()
-            if MobCompendiumDB and MobCompendiumDB.searchFilter then
-                MobCompendiumDB.searchFilter[key] = isChecked
+            if NS.globalDB and NS.globalDB.searchFilter then
+                NS.globalDB.searchFilter[key] = isChecked
                 NS.PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
                 if searchBox:GetText() ~= "" then
                     NS.UI.List.Update()
@@ -348,7 +348,7 @@ end
 function NS.UI.List.RestoreTabSelection(tabKey)
     SyncCanonicalSelections()
     local saved = tabKey and selectionByTab[tabKey] or nil
-    if saved and saved.npcID and MobCompendiumDB and MobCompendiumDB[saved.npcID] then
+    if saved and saved.npcID and NS.db and NS.db[saved.npcID] then
         selectedNpcID = saved.npcID
         selectedContext = saved.context
         if NS.UI.Details and NS.UI.Details.ShowMob then
@@ -377,7 +377,7 @@ function NS.UI.List.RefreshSelected()
         return
     end
     SyncCanonicalSelections()
-    if not MobCompendiumDB or not MobCompendiumDB[selectedNpcID] then
+    if not NS.db or not NS.db[selectedNpcID] then
         NS.UI.List.ClearSelection()
         if NS.UI.Details and NS.UI.Details.Reset then
             NS.UI.Details.Reset()
@@ -398,7 +398,7 @@ end
 function NS.UI.List.Reset()
     EnsureSearchFilterDefaults()
     for key, cb in pairs(searchCheckboxes) do
-        local isChecked = (MobCompendiumDB and MobCompendiumDB.searchFilter and MobCompendiumDB.searchFilter[key])
+        local isChecked = (NS.globalDB and NS.globalDB.searchFilter and NS.globalDB.searchFilter[key])
         if isChecked == nil then
             isChecked = true
         end
@@ -453,11 +453,11 @@ end
 -- creature by npcID (used by clickable discovery toasts and the targeted-mob shortcut/keybind).
 function NS.UI.List.SelectMob(npcID, preferredLocation)
     npcID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
-    if not npcID or not MobCompendiumDB or not MobCompendiumDB[npcID] then
+    if not npcID or not NS.db or not NS.db[npcID] then
         return false
     end
 
-    local mobData = MobCompendiumDB[npcID]
+    local mobData = NS.db[npcID]
     if not mobData.encounters then
         return false
     end
@@ -543,15 +543,16 @@ function NS.UI.List.Update()
     local searchText = searchBox and strlower(searchBox:GetText() or "") or ""
     local isSearching = (searchText ~= "")
 
-    local filters = MobCompendiumDB.searchFilter or { mobs = true, zones = true, loot = true, spells = true }
+    local filters = (NS.globalDB and NS.globalDB.searchFilter) or { mobs = true, zones = true, loot = true, spells = true }
 
     local rankFilters = nil
     if NS.UI.FilterBar and NS.UI.FilterBar.GetState then
         rankFilters = NS.UI.FilterBar.GetState()
     end
 
-    -- Numeric keys in MobCompendiumDB are npcIDs; string keys hold metadata (settings, dbVersion, windowPos).
-    for id, mobData in pairs(MobCompendiumDB) do
+    -- Numeric keys in NS.db are npcIDs; string keys hold per-profile metadata (accolades, fieldInsights, unreadDiscoveries).
+    local profileDB = NS.db or {}
+    for id, mobData in pairs(profileDB) do
         if type(id) == "number" then
             if MatchesFilter(mobData, searchText, filters, wantInstances) then
                 if mobData.encounters then

@@ -387,8 +387,8 @@ function NS.CreateUI()
     mainFrame:SetSize(1150, 650)
     mainFrame:SetFrameLevel(10)
 
-    if MobCompendiumDB and MobCompendiumDB.windowPos then
-        local pos = MobCompendiumDB.windowPos
+    if NS.globalDB and NS.globalDB.windowPos then
+        local pos = NS.globalDB.windowPos
         mainFrame:SetPoint(pos.point, UIParent, pos.relativePoint, pos.x, pos.y)
     else
         mainFrame:SetPoint("CENTER")
@@ -402,7 +402,7 @@ function NS.CreateUI()
     end)
     mainFrame:SetScript("OnHide", function()
         NS.PlaySoundFile(4256145)
-        if MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.clearDiscoveriesOnClose then
+        if NS.globalDB and NS.globalDB.settings and NS.globalDB.settings.clearDiscoveriesOnClose then
             if NS.ClearAllUnreadDiscoveries then
                 NS.ClearAllUnreadDiscoveries()
             end
@@ -433,15 +433,17 @@ function NS.CreateUI()
     windowFrame:RegisterForDrag("LeftButton")
 
     windowFrame:SetScript("OnDragStart", function()
-        if not MobCompendiumDB.settings.lockWindow then
+        if not (NS.globalDB and NS.globalDB.settings and NS.globalDB.settings.lockWindow) then
             mainFrame:StartMoving()
         end
     end)
 
     windowFrame:SetScript("OnDragStop", function()
         mainFrame:StopMovingOrSizing()
-        local p, _, rp, x, y = mainFrame:GetPoint()
-        MobCompendiumDB.windowPos = { point = p, relativePoint = rp, x = x, y = y }
+        if NS.globalDB then
+            local p, _, rp, x, y = mainFrame:GetPoint()
+            NS.globalDB.windowPos = { point = p, relativePoint = rp, x = x, y = y }
+        end
     end)
 
     if windowFrame.CloseButton then

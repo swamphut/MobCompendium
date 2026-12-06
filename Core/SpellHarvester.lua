@@ -252,7 +252,7 @@ local function IsSpellLikelyFromAnotherNearbyMob(singleNpcID, spellID)
         return false
     end
 
-    local entry = MobCompendiumDB and MobCompendiumDB[singleNpcID]
+    local entry = NS.db and NS.db[singleNpcID]
     local singleMeta = Core.GetUnitMeta and Core.GetUnitMeta(singleNpcID)
     local singleName = (entry and entry.name) or (singleMeta and singleMeta.name)
     local singleNamed = NS.LoreEngine.GetNamedMob(singleNpcID, singleName)
@@ -412,7 +412,7 @@ local function ScanPostCombatPlayerDebuffs(foughtNpcs, hasUnknownSource)
     local addedAny = false
     for spellID, _ in pairs(candidateDebuffs) do
         if not IsSpellLikelyFromAnotherNearbyMob(singleCanonicalID, spellID) then
-            local entry = MobCompendiumDB and MobCompendiumDB[singleCanonicalID]
+            local entry = NS.db and NS.db[singleCanonicalID]
             if entry then
                 entry.spells = entry.spells or {}
                 if not entry.spells[spellID] then
@@ -610,7 +610,7 @@ function HarvestDamageMeterSpells(foughtNpcs, attempt, seq, hasUnknownSource)
     local addedAny = false
     local function CreditSpellToNpc(rawTargetID, spellID, spellName)
         local targetNpcID = NS.ResolveCanonicalNpcID(rawTargetID)
-        local entry = MobCompendiumDB and MobCompendiumDB[targetNpcID]
+        local entry = NS.db and NS.db[targetNpcID]
         if entry then
             if not entry.spells then
                 entry.spells = {}
@@ -645,7 +645,7 @@ function HarvestDamageMeterSpells(foughtNpcs, attempt, seq, hasUnknownSource)
             local lowerCreature = strlower(sp.creatureName)
             for npcID, _ in pairs(foughtNpcs) do
                 local meta = Core.GetUnitMeta and Core.GetUnitMeta(npcID)
-                local dbEntry = MobCompendiumDB and MobCompendiumDB[npcID]
+                local dbEntry = NS.db and NS.db[npcID]
                 local candidateName = (meta and meta.name) or (dbEntry and dbEntry.name)
                 if candidateName and strlower(candidateName) == lowerCreature then
                     creatureNameMatchesBySpell[spellID] = creatureNameMatchesBySpell[spellID] or {}
@@ -805,12 +805,12 @@ function Core.OnUnitSpellCast(event, unitTarget, _, spellID)
     if isEngaged then
         Core.MarkEngaged(guid, npcID, meta)
         local canonicalID = NS.ResolveCanonicalNpcID(npcID)
-        if MobCompendiumDB[canonicalID] then
-            if not MobCompendiumDB[canonicalID].spells then
-                MobCompendiumDB[canonicalID].spells = {}
+        if NS.db[canonicalID] then
+            if not NS.db[canonicalID].spells then
+                NS.db[canonicalID].spells = {}
             end
-            if not MobCompendiumDB[canonicalID].spells[resolvedSpellID] then
-                MobCompendiumDB[canonicalID].spells[resolvedSpellID] = true
+            if not NS.db[canonicalID].spells[resolvedSpellID] then
+                NS.db[canonicalID].spells[resolvedSpellID] = true
                 Core.NotifyNewSpell(canonicalID, resolvedSpellID)
                 if Core.debugMode then
                     print("|cff00ff00[MobC Debug]|r Saved spell " .. resolvedSpellID .. " directly to npcID " .. canonicalID)

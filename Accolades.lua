@@ -7,7 +7,7 @@ local Accolades = NS.Accolades
 -- Accolade Registry
 -- =========================================================================
 -- Each entry defines:
---   id          : unique string key stored in MobCompendiumDB.accolades
+--   id          : unique string key stored in NS.db.accolades
 --   title       : short display name shown beneath the icon in the Accolades grid
 --   condition   : unlock requirement shown ONLY in the hover tooltip
 --   flavor      : optional short in-universe line shown at the bottom of the hover tooltip
@@ -1318,23 +1318,23 @@ end
 -- =========================================================================
 
 local function EnsureStore()
-    if not MobCompendiumDB then
+    if not NS.db then
         return nil
     end
-    if type(MobCompendiumDB.accolades) ~= "table" then
-        MobCompendiumDB.accolades = {}
+    if type(NS.db.accolades) ~= "table" then
+        NS.db.accolades = {}
     end
-    return MobCompendiumDB.accolades
+    return NS.db.accolades
 end
 
 local function EnsureProgressStore()
-    if not MobCompendiumDB then
+    if not NS.db then
         return nil
     end
-    if type(MobCompendiumDB.accoladeProgress) ~= "table" then
-        MobCompendiumDB.accoladeProgress = {}
+    if type(NS.db.accoladeProgress) ~= "table" then
+        NS.db.accoladeProgress = {}
     end
-    return MobCompendiumDB.accoladeProgress
+    return NS.db.accoladeProgress
 end
 
 function Accolades.RecordVoiceHeard(npcID)
@@ -1368,10 +1368,10 @@ function Accolades.RecordMapPinUsed(mobName)
 end
 
 function Accolades.IsUnlocked(accoladeID)
-    if not accoladeID or not MobCompendiumDB or type(MobCompendiumDB.accolades) ~= "table" then
+    if not accoladeID or not NS.db or type(NS.db.accolades) ~= "table" then
         return nil
     end
-    return MobCompendiumDB.accolades[accoladeID]
+    return NS.db.accolades[accoladeID]
 end
 
 -- =========================================================================
@@ -1643,7 +1643,7 @@ local function ResolveItemQuality(itemID)
     if type(itemID) ~= "number" then
         return nil
     end
-    local cache = MobCompendiumDB and MobCompendiumDB.itemQualities
+    local cache = NS.globalDB and NS.globalDB.itemQualities
     if type(cache) == "table" and type(cache[itemID]) == "number" then
         return cache[itemID]
     end
@@ -1662,9 +1662,9 @@ local function ResolveItemQuality(itemID)
         end
     end
 
-    if type(quality) == "number" and MobCompendiumDB then
-        MobCompendiumDB.itemQualities = MobCompendiumDB.itemQualities or {}
-        MobCompendiumDB.itemQualities[itemID] = quality
+    if type(quality) == "number" and NS.globalDB then
+        NS.globalDB.itemQualities = NS.globalDB.itemQualities or {}
+        NS.globalDB.itemQualities[itemID] = quality
     end
     return quality
 end
@@ -1721,7 +1721,7 @@ function Accolades.ComputeStats()
         earnedNonMetaCount = 0,
     }
 
-    if not MobCompendiumDB then
+    if not NS.db then
         return stats
     end
 
@@ -1742,7 +1742,7 @@ function Accolades.ComputeStats()
         end
     end
 
-    local progStore = MobCompendiumDB.accoladeProgress
+    local progStore = NS.db.accoladeProgress
     if type(progStore) == "table" then
         if type(progStore.voicesHeard) == "table" then
             -- Resolved through aliases so saves from before merges moved voice records count once.
@@ -1779,12 +1779,12 @@ function Accolades.ComputeStats()
     local bestPatientTime = nil
     local bestCritterTime = nil
 
-    -- ResolveItemQuality writes here; adding a new key to MobCompendiumDB mid-pairs() is undefined.
-    if MobCompendiumDB and type(MobCompendiumDB.itemQualities) ~= "table" then
-        MobCompendiumDB.itemQualities = {}
+    -- Pre-create the global quality cache table before iterating profile entries.
+    if NS.globalDB and type(NS.globalDB.itemQualities) ~= "table" then
+        NS.globalDB.itemQualities = {}
     end
 
-    for npcID, mobData in pairs(MobCompendiumDB) do
+    for npcID, mobData in pairs(NS.db) do
         if type(npcID) == "number" and type(mobData) == "table" then
             stats.uniqueEntriesCount = stats.uniqueEntriesCount + 1
             if type(mobData.spells) == "table" then
@@ -1995,9 +1995,9 @@ function Accolades.ComputeStats()
         end
     end
 
-    if MobCompendiumDB and type(MobCompendiumDB.accolades) == "table" then
+    if NS.db and type(NS.db.accolades) == "table" then
         for _, def in ipairs(Accolades.LIST) do
-            if not def.isMetaAll and MobCompendiumDB.accolades[def.id] then
+            if not def.isMetaAll and NS.db.accolades[def.id] then
                 stats.earnedNonMetaCount = stats.earnedNonMetaCount + 1
             end
         end

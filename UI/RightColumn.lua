@@ -159,7 +159,7 @@ end
 -- isRefresh: re-render after a data change, not a user selection (Lore panel keeps link history).
 function NS.UI.RightColumn.Update(npcID, filterParent, filterZone, isInstance, isRefresh)
     npcID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
-    local data = MobCompendiumDB and MobCompendiumDB[npcID]
+    local data = NS.db and NS.db[npcID]
 
     if NS.UI.LootList then
         NS.UI.LootList.Update(data, filterParent, filterZone, isInstance)

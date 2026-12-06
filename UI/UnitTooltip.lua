@@ -159,10 +159,10 @@ local function TryInjectTooltipStatus(tooltip, lineData, tooltipData, isLineCall
         return
     end
     local Core = NS.Core
-    if not MobCompendiumDB or not Core or not Core.SafeVal or not Core.FindExistingDBEntryForUnit then
+    if not NS.db or not Core or not Core.SafeVal or not Core.FindExistingDBEntryForUnit then
         return
     end
-    if MobCompendiumDB.settings and MobCompendiumDB.settings.showTooltipStatus == false then
+    if NS.globalDB and NS.globalDB.settings and NS.globalDB.settings.showTooltipStatus == false then
         HideTooltipStarOverlay()
         return
     end

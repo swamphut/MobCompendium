@@ -29,10 +29,10 @@ button:SetHighlightTexture("Interface\\Minimap\\UI-Minimap-ZoomButton-Highlight"
 -- Storing position as a polar angle rather than raw X/Y keeps the button anchored cleanly
 -- along the minimap perimeter regardless of UI scaling or minimap resizing.
 local function UpdatePosition()
-    if not MobCompendiumDB or not MobCompendiumDB.settings or not MobCompendiumDB.settings.minimap then
+    if not NS.globalDB or not NS.globalDB.settings or not NS.globalDB.settings.minimap then
         return
     end
-    local settings = MobCompendiumDB.settings.minimap
+    local settings = NS.globalDB.settings.minimap
     button:SetShown(not settings.hide)
 
     local angle = math.rad(settings.angle or 45)
@@ -65,7 +65,7 @@ button:SetScript("OnDragStart", function(self)
 
         local newAngle = math.deg(math.atan2(dy, dx))
 
-        MobCompendiumDB.settings.minimap.angle = newAngle
+        NS.globalDB.settings.minimap.angle = newAngle
         UpdatePosition()
     end)
 end)
@@ -130,11 +130,13 @@ end
 local f = CreateFrame("Frame")
 f:RegisterEvent("PLAYER_LOGIN")
 f:SetScript("OnEvent", function()
-    if not MobCompendiumDB.settings.minimap then
-        MobCompendiumDB.settings.minimap = {
-            hide = false,
-            angle = 45
-        }
+    if NS.globalDB and NS.globalDB.settings then
+        if not NS.globalDB.settings.minimap then
+            NS.globalDB.settings.minimap = {
+                hide = false,
+                angle = 45
+            }
+        end
+        UpdatePosition()
     end
-    UpdatePosition()
 end)

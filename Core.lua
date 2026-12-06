@@ -17,11 +17,18 @@ local function ClearCombatCaches()
 end
 
 local function OnAddonLoaded()
-    if MobCompendiumDB == nil then
-        MobCompendiumDB = {}
+    local migratedProfile = nil
+    if NS.Profiles and NS.Profiles.Init then
+        migratedProfile = NS.Profiles.Init()
+    else
+        if MobCompendiumDB == nil then
+            MobCompendiumDB = {}
+        end
+        NS.db = MobCompendiumDB
+        NS.globalDB = MobCompendiumDB
+        Core.CheckDatabaseVersion()
     end
 
-    Core.CheckDatabaseVersion()
     NS.InitSettings()
     Core.DeduplicateExistingEntries()
     Core.SyncStudiedAbilities()
@@ -34,7 +41,17 @@ local function OnAddonLoaded()
     if NS.PruneZonePacks then
         NS.PruneZonePacks(8)
     end
-    print("|cff00ff00MobCompendium:|r Loaded successfully (Midnight Ready). Type |cffffd24d/mobchelp|r for commands.")
+    if migratedProfile then
+        print(string.format(
+            "|cff00ffffMobCompendium:|r Migrated existing compendium data into character profile |cffffd24d%s|r. New characters start with their own profile (Options -> AddOns -> Mob Compendium -> Profiles).",
+            migratedProfile
+        ))
+    end
+    local activeProfile = (NS.Profiles and NS.Profiles.GetActiveProfileName and NS.Profiles.GetActiveProfileName()) or "Default"
+    print(string.format(
+        "|cff00ff00MobCompendium:|r Loaded successfully (Profile: |cffffd24d%s|r). Type |cffffd24d/mobchelp|r for commands.",
+        activeProfile
+    ))
 end
 
 local function OnPlayerEnterWorld()

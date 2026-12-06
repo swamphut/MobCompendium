@@ -27,8 +27,8 @@ function NS.UI.FilterBar.Init(mainFrame)
 
     local prevAnchor = nil
 
-    if not MobCompendiumDB.settings.rankFilters then
-        MobCompendiumDB.settings.rankFilters = {}
+    if not NS.globalDB.settings.rankFilters then
+        NS.globalDB.settings.rankFilters = {}
     end
 
     for _, rankKey in ipairs(RANK_DISPLAY_ORDER) do
@@ -66,7 +66,7 @@ function NS.UI.FilterBar.Init(mainFrame)
             cb.text:SetPoint("LEFT", cb.icon, "RIGHT", 5, 0)
 
             -- Default newly added ranks to enabled when loading older SavedVariables.
-            local savedState = MobCompendiumDB.settings.rankFilters[rankKey]
+            local savedState = NS.globalDB.settings.rankFilters[rankKey]
             if savedState == nil then
                 savedState = true
             end
@@ -76,7 +76,7 @@ function NS.UI.FilterBar.Init(mainFrame)
                 local isChecked = self:GetChecked()
                 NS.PlaySound(isChecked and SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON or SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_OFF)
 
-                MobCompendiumDB.settings.rankFilters[rankKey] = isChecked
+                NS.globalDB.settings.rankFilters[rankKey] = isChecked
 
                 if NS.UI.List and NS.UI.List.Update then
                     NS.UI.List.Update()
@@ -91,7 +91,7 @@ function NS.UI.FilterBar.Init(mainFrame)
 end
 
 function NS.UI.FilterBar.Reset()
-    local rf = MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.rankFilters
+    local rf = NS.globalDB and NS.globalDB.settings and NS.globalDB.settings.rankFilters
     for key, cb in pairs(checkButtons) do
         local savedState = rf and rf[key]
         if savedState == nil then

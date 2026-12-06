@@ -147,7 +147,7 @@ local function UpdateBackBar()
         local prev = history[#history]
         local prevName = "Previous"
         if prev.kind == "mob" and prev.npcID then
-            local mob = MobCompendiumDB and MobCompendiumDB[prev.npcID]
+            local mob = NS.db and NS.db[prev.npcID]
             local named = NS.LoreEngine and NS.LoreEngine.GetNamedMob(prev.npcID)
             prevName = (mob and mob.name) or (named and named.name) or "Mob"
         elseif prev.kind == "species" and prev.speciesID then
@@ -155,7 +155,7 @@ local function UpdateBackBar()
             prevName = (sp and sp.title) or prev.speciesID
         elseif prev.kind == "npc" and prev.npcID then
             local named = NS.LoreEngine and NS.LoreEngine.GetNamedMob(prev.npcID)
-            local mob = (type(prev.npcID) == "number" and MobCompendiumDB) and MobCompendiumDB[prev.npcID] or nil
+            local mob = (type(prev.npcID) == "number" and NS.db) and NS.db[prev.npcID] or nil
             prevName = (named and named.name) or (mob and mob.name) or "Entry"
         end
 
@@ -734,7 +734,7 @@ function LorePanel.Render(resetScroll)
             if NS.IsToastKindEnabled then
                 toastsEnabled = NS.IsToastKindEnabled(toastPayload.kind)
             else
-                toastsEnabled = not (MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.showToasts == false)
+                toastsEnabled = not (NS.globalDB and NS.globalDB.settings and NS.globalDB.settings.showToasts == false)
             end
         end
         if toastPayload and toastsEnabled and NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then

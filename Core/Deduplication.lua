@@ -18,8 +18,8 @@ local function EnsureNameIndex()
         return idsByLowerName
     end
     idsByLowerName = {}
-    if MobCompendiumDB then
-        for id, entry in pairs(MobCompendiumDB) do
+    if NS.db then
+        for id, entry in pairs(NS.db) do
             if type(id) == "number" and type(entry) == "table" and type(entry.name) == "string" and entry.name ~= "" then
                 local key = strlower(entry.name)
                 idsByLowerName[key] = idsByLowerName[key] or {}
@@ -42,7 +42,7 @@ end
 -- Returns the live set { [npcID] = true } of DB entries named `name` (case-insensitive), or nil.
 -- Callers must not rename entries while iterating it (adding keys mid-pairs() is undefined).
 function Core.GetEntryIDsByName(name)
-    if type(name) ~= "string" or name == "" or not MobCompendiumDB then
+    if type(name) ~= "string" or name == "" or not NS.db then
         return nil
     end
     local key = strlower(name)
@@ -51,7 +51,7 @@ function Core.GetEntryIDsByName(name)
         return nil
     end
     for id, _ in pairs(bucket) do
-        local entry = MobCompendiumDB[id]
+        local entry = NS.db[id]
         if type(entry) ~= "table" or type(entry.name) ~= "string" or strlower(entry.name) ~= key then
             bucket[id] = nil
         end
@@ -73,7 +73,7 @@ function NS.ResolveCanonicalNpcID(npcID)
         if not mapped or mapped == current then
             break
         end
-        if MobCompendiumDB and MobCompendiumDB[mapped] then
+        if NS.db and NS.db[mapped] then
             current = mapped
         else
             break
@@ -91,7 +91,7 @@ function Core.LinkAlias(rawNpcID, canonicalNpcID)
     if not rawNpcID or not canonicalNpcID or rawNpcID == canonicalNpcID then
         return
     end
-    local entry = MobCompendiumDB and MobCompendiumDB[canonicalNpcID]
+    local entry = NS.db and NS.db[canonicalNpcID]
     if type(entry) == "table" then
         entry.aliasIDs = entry.aliasIDs or {}
         entry.aliasIDs[rawNpcID] = true
@@ -162,13 +162,13 @@ end
 
 function Core.RebuildAliasIndex()
     aliasToCanonical = {}
-    if not MobCompendiumDB then
+    if not NS.db then
         return
     end
-    for id, entry in pairs(MobCompendiumDB) do
+    for id, entry in pairs(NS.db) do
         if type(id) == "number" and type(entry) == "table" and type(entry.aliasIDs) == "table" then
             for aliasID, _ in pairs(entry.aliasIDs) do
-                if type(aliasID) == "number" and aliasID ~= id and not MobCompendiumDB[aliasID] then
+                if type(aliasID) == "number" and aliasID ~= id and not NS.db[aliasID] then
                     aliasToCanonical[aliasID] = id
                 end
             end
@@ -177,11 +177,11 @@ function Core.RebuildAliasIndex()
 end
 
 function Core.MergeEntryInto(sourceID, targetID)
-    if not MobCompendiumDB or not sourceID or not targetID or sourceID == targetID then
+    if not NS.db or not sourceID or not targetID or sourceID == targetID then
         return false
     end
-    local src = MobCompendiumDB[sourceID]
-    local dst = MobCompendiumDB[targetID]
+    local src = NS.db[sourceID]
+    local dst = NS.db[targetID]
     if type(src) ~= "table" or type(dst) ~= "table" then
         return false
     end
@@ -285,10 +285,10 @@ function Core.MergeEntryInto(sourceID, targetID)
         end
     end
 
-    MobCompendiumDB[sourceID] = nil
-    if type(MobCompendiumDB.unreadDiscoveries) == "table" and MobCompendiumDB.unreadDiscoveries[sourceID] then
-        local srcUnread = MobCompendiumDB.unreadDiscoveries[sourceID]
-        local dstUnread = MobCompendiumDB.unreadDiscoveries[targetID]
+    NS.db[sourceID] = nil
+    if type(NS.db.unreadDiscoveries) == "table" and NS.db.unreadDiscoveries[sourceID] then
+        local srcUnread = NS.db.unreadDiscoveries[sourceID]
+        local dstUnread = NS.db.unreadDiscoveries[targetID]
         if type(srcUnread) == "table" then
             if type(dstUnread) ~= "table" then
                 dstUnread = {}
@@ -308,14 +308,14 @@ function Core.MergeEntryInto(sourceID, targetID)
                 end
             end
             if #dstUnread > 0 then
-                MobCompendiumDB.unreadDiscoveries[targetID] = dstUnread
+                NS.db.unreadDiscoveries[targetID] = dstUnread
             end
         end
-        MobCompendiumDB.unreadDiscoveries[sourceID] = nil
+        NS.db.unreadDiscoveries[sourceID] = nil
     end
 
-    local voicesHeard = type(MobCompendiumDB.accoladeProgress) == "table"
-        and MobCompendiumDB.accoladeProgress.voicesHeard
+    local voicesHeard = type(NS.db.accoladeProgress) == "table"
+        and NS.db.accoladeProgress.voicesHeard
     if type(voicesHeard) == "table" and voicesHeard[sourceID] then
         voicesHeard[sourceID] = nil
         voicesHeard[targetID] = true
@@ -330,7 +330,7 @@ function Core.MergeEntryInto(sourceID, targetID)
 end
 
 local function MatchCanonicalDBEntry(excludeID, mobName, rank, creatureType, location)
-    if not MobCompendiumDB or type(mobName) ~= "string" or mobName == "" or mobName == "Unknown (Looted)" then
+    if not NS.db or type(mobName) ~= "string" or mobName == "" or mobName == "Unknown (Looted)" then
         return nil
     end
 
@@ -342,7 +342,7 @@ local function MatchCanonicalDBEntry(excludeID, mobName, rank, creatureType, loc
     local bestHasLore = false
 
     for existingID, _ in pairs(candidates) do
-        local entry = MobCompendiumDB[existingID]
+        local entry = NS.db[existingID]
         if existingID ~= excludeID and type(entry) == "table" and type(entry.encounters) == "table" then
             for _, enc in pairs(entry.encounters) do
                 if EncounterMatchesLocation(enc, location)
@@ -367,7 +367,7 @@ end
 -- same zone/instance) so Blizzard's duplicate AI-script npcIDs fold into a single entry.
 function Core.FindCanonicalNpcID(npcID, mobName, rank, creatureType, location)
     local mapped = NS.ResolveCanonicalNpcID(npcID)
-    if mapped and MobCompendiumDB and MobCompendiumDB[mapped] then
+    if mapped and NS.db and NS.db[mapped] then
         return mapped
     end
 
@@ -382,14 +382,14 @@ end
 -- Read-only lookup matching FindCanonicalNpcID so hovering a Blizzard duplicate-ID spawn
 -- recognizes the canonical compendium entry without mutating any caches or SavedVariables.
 function Core.FindExistingDBEntryForUnit(npcID, unitName, rank, creatureType, location)
-    if not npcID or not MobCompendiumDB then
+    if not npcID or not NS.db then
         return nil
     end
     local canonical = NS.ResolveCanonicalNpcID(npcID)
-    if canonical and MobCompendiumDB[canonical] then
+    if canonical and NS.db[canonical] then
         return canonical
     end
-    if MobCompendiumDB[npcID] then
+    if NS.db[npcID] then
         return npcID
     end
     return MatchCanonicalDBEntry(npcID, unitName, rank, creatureType, location)
@@ -399,10 +399,10 @@ end
 -- boundary before corpse loot was pinned to the kill's encounter) into a real encounter in
 -- the same tab so no recorded drops are lost.
 function Core.FoldPhantomZeroKillEncounters()
-    if not MobCompendiumDB then
+    if not NS.db then
         return
     end
-    for id, entry in pairs(MobCompendiumDB) do
+    for id, entry in pairs(NS.db) do
         if type(id) == "number" and type(entry) == "table" and type(entry.encounters) == "table" then
             local zeroKeys = nil
             local hasRealEncounter = false
@@ -461,12 +461,12 @@ end
 -- Merges any pre-existing duplicate same-name/rank/zone entries in SavedVariables on load,
 -- preferring IDs directly registered in Lore/Zones/*.lua as the canonical entry.
 function Core.DeduplicateExistingEntries()
-    if not MobCompendiumDB then
+    if not NS.db then
         return
     end
 
     local byName = {}
-    for id, entry in pairs(MobCompendiumDB) do
+    for id, entry in pairs(NS.db) do
         if type(id) == "number" and type(entry) == "table"
             and type(entry.name) == "string" and entry.name ~= "" and entry.name ~= "Unknown (Looted)" then
             local key = strlower(entry.name)
@@ -492,8 +492,8 @@ function Core.DeduplicateExistingEntries()
                 if loreA ~= loreB then
                     return loreA
                 end
-                local killsA = GetEntryTotalKills(MobCompendiumDB[a])
-                local killsB = GetEntryTotalKills(MobCompendiumDB[b])
+                local killsA = GetEntryTotalKills(NS.db[a])
+                local killsB = GetEntryTotalKills(NS.db[b])
                 if killsA ~= killsB then
                     return killsA > killsB
                 end
@@ -502,11 +502,11 @@ function Core.DeduplicateExistingEntries()
 
             for i = 1, #idList do
                 local keepID = idList[i]
-                local keepEntry = MobCompendiumDB[keepID]
+                local keepEntry = NS.db[keepID]
                 if keepEntry then
                     for j = i + 1, #idList do
                         local dupID = idList[j]
-                        local dupEntry = MobCompendiumDB[dupID]
+                        local dupEntry = NS.db[dupID]
                         if dupEntry and Core.EntriesOverlapZoneAndRank(keepEntry, dupEntry) then
                             local mobLabel = keepEntry.name or ("NPC " .. keepID)
                             if Core.MergeEntryInto(dupID, keepID) then

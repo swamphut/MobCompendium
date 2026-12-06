@@ -1,13 +1,13 @@
 local _, NS = ...
 
 -- Lore Lookup, Research Progression & Cross-Link Engine.
--- Connects slain creatures in MobCompendiumDB to Species/Faction lore,
+-- Connects slain creatures in NS.db to Species/Faction lore,
 -- zone-specific field notes, unique named-mob profiles, and fog-of-war links.
 NS.LoreEngine = NS.LoreEngine or {}
 
 local LoreEngine = NS.LoreEngine
 
--- Cached per-species stats derived from MobCompendiumDB; invalidated whenever
+-- Cached per-species stats derived from NS.db; invalidated whenever
 -- a new kill is recorded or the database is reset.
 local speciesStatsCache = {}
 local allSpeciesStatsBuilt = false
@@ -201,7 +201,7 @@ function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
         return Normalize(lore.NamedMobByAlias[lookupKey])
     end
 
-    local mobData = (type(resolvedID) == "number") and MobCompendiumDB and MobCompendiumDB[resolvedID] or nil
+    local mobData = (type(resolvedID) == "number") and NS.db and NS.db[resolvedID] or nil
     if mobData and type(mobData.aliasIDs) == "table" then
         for aliasID, _ in pairs(mobData.aliasIDs) do
             if NS.EnsureNamedMobLoaded then
@@ -267,11 +267,11 @@ function LoreEngine.GetNamedMob(npcID, mobName, filterParent, filterZone)
 end
 
 local function GetMobCreatureType(npcID)
-    if not npcID or not MobCompendiumDB then
+    if not npcID or not NS.db then
         return nil
     end
     local resolvedID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
-    local mobData = MobCompendiumDB[resolvedID] or MobCompendiumDB[npcID]
+    local mobData = NS.db[resolvedID] or NS.db[npcID]
     if not mobData or type(mobData.encounters) ~= "table" then
         return nil
     end
@@ -397,15 +397,15 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
     end
 
     local resolvedName = mobName
-    if not resolvedName and npcID and MobCompendiumDB and MobCompendiumDB[npcID] then
-        resolvedName = MobCompendiumDB[npcID].name
+    if not resolvedName and npcID and NS.db and NS.db[npcID] then
+        resolvedName = NS.db[npcID].name
     end
 
     -- Keyed by name too: a result cached under "Unknown (Looted)" must not outlive the real name,
     -- whichever path (kill, merge, metadata upgrade) renamed the entry.
     if npcID and mobToSpeciesCache[npcID] ~= nil
         and mobToSpeciesCacheName[npcID] == resolvedName
-        and (not creatureTypeOverride or (MobCompendiumDB and MobCompendiumDB[npcID])) then
+        and (not creatureTypeOverride or (NS.db and NS.db[npcID])) then
         return Normalize(mobToSpeciesCache[npcID] or nil)
     end
 
@@ -507,21 +507,21 @@ function LoreEngine.GetSpecies(speciesID)
 end
 
 -- =========================================================================
--- Dynamic Discovery & Research Stats (Computed From MobCompendiumDB)
+-- Dynamic Discovery & Research Stats (Computed From NS.db)
 -- =========================================================================
 
 function LoreEngine.FindDBEntryForNpcID(npcID)
-    if not npcID or not MobCompendiumDB then
+    if not npcID or not NS.db then
         return nil, nil
     end
     local lookupKey = (type(npcID) == "string") and npcID:lower() or npcID
     if type(lookupKey) == "number" then
         local resolvedID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(lookupKey)) or lookupKey
-        if MobCompendiumDB[resolvedID] then
-            return MobCompendiumDB[resolvedID], resolvedID
+        if NS.db[resolvedID] then
+            return NS.db[resolvedID], resolvedID
         end
-        if MobCompendiumDB[lookupKey] then
-            return MobCompendiumDB[lookupKey], lookupKey
+        if NS.db[lookupKey] then
+            return NS.db[lookupKey], lookupKey
         end
     end
     -- Fallback for cross-links like [[npc:53704|Corsac Fox]] or slug-keyed entries like
@@ -535,7 +535,7 @@ function LoreEngine.FindDBEntryForNpcID(npcID)
     if sameNameIDs then
         local fallbackData, fallbackID = nil, nil
         for id, _ in pairs(sameNameIDs) do
-            local data = MobCompendiumDB[id]
+            local data = NS.db[id]
             if type(data) == "table" then
                 if type(named.zone) == "string" and named.zone ~= "" and type(data.encounters) == "table" then
                     local zoneSet = {}
@@ -588,7 +588,7 @@ local EMPTY_SPECIES_STATS = {
 }
 
 -- Builds per-species kill/zone stats for ALL encountered species in ONE single pass over
--- MobCompendiumDB, turning O(TotalSpecies * SlainMobs) lookups into O(SlainMobs) + O(1) reads.
+-- NS.db, turning O(TotalSpecies * SlainMobs) lookups into O(SlainMobs) + O(1) reads.
 local function EnsureAllSpeciesStats()
     if allSpeciesStatsBuilt then
         return speciesStatsCache
@@ -597,8 +597,8 @@ local function EnsureAllSpeciesStats()
     speciesStatsCache = {}
     local seenDisplayBySpecies = {}
 
-    if MobCompendiumDB then
-        for id, mobData in pairs(MobCompendiumDB) do
+    if NS.db then
+        for id, mobData in pairs(NS.db) do
             if type(id) == "number" and type(mobData) == "table" then
                 local matched = LoreEngine.ResolveSpeciesForMob(id, mobData.name)
                 if matched and matched.id then
@@ -1678,7 +1678,7 @@ function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats)
     local nameKeywords = GetSubgroupNameKeywords(subgroup)
     if #nameKeywords > 0 and resolvedStats and resolvedStats.mobIDs then
         for mobID, _ in pairs(resolvedStats.mobIDs) do
-            local mobData = MobCompendiumDB and MobCompendiumDB[mobID]
+            local mobData = NS.db and NS.db[mobID]
             local named = LoreEngine.GetNamedMob(mobID)
             if DoesMobMatchSubgroupKeywords(nameKeywords, mobData and mobData.name, named) then
                 return true
@@ -1779,7 +1779,7 @@ function LoreEngine.SingularizeGroupLabel(label)
 end
 
 -- Captures which summary chunks, sections, sub-groups, and history chunks are currently
--- unlocked for a species right before a kill is written to MobCompendiumDB.
+-- unlocked for a species right before a kill is written to NS.db.
 function LoreEngine.SnapshotSpeciesUnlocks(speciesID)
     if not speciesID then
         return nil

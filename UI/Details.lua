@@ -14,15 +14,15 @@ local captureModelFrame = nil
 local lastCaptureNpcID = nil
 local lastCaptureDisplayID = nil
 
--- Captures and caches a creature's local DisplayID in MobCompendiumDB while the creature is
+-- Captures and caches a creature's local DisplayID in NS.db while the creature is
 -- warm in the client cache (e.g., on kill), so future Compendium views can use SetDisplayInfo()
 -- reliably even after WoW patches or restarts wipe creaturecache.wdb.
 function NS.CaptureCreatureDisplayID(npcID)
-    if type(npcID) ~= "number" or not MobCompendiumDB then
+    if type(npcID) ~= "number" or not NS.db then
         return
     end
     local canonical = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
-    local entry = MobCompendiumDB[canonical]
+    local entry = NS.db[canonical]
     if not entry or (type(entry.displayID) == "number" and entry.displayID > 0) then
         return
     end
@@ -530,7 +530,7 @@ function NS.UI.Details.Init(mainFrame)
         end
         -- Only fill a missing ID: a late load event from the previously viewed creature must never
         -- overwrite a known-good one.
-        local entry = currentNpcID and MobCompendiumDB and MobCompendiumDB[currentNpcID]
+        local entry = currentNpcID and NS.db and NS.db[currentNpcID]
         local hasDisplayID = entry and type(entry.displayID) == "number" and entry.displayID > 0
         if entry and not hasDisplayID and self.GetDisplayInfo then
             local ok, dispID = pcall(self.GetDisplayInfo, self)
@@ -617,7 +617,7 @@ end
 
 function NS.UI.Details.ShowMob(npcID, filterParent, filterZone, isInstance)
     npcID = (npcID and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
-    local data = MobCompendiumDB and MobCompendiumDB[npcID]
+    local data = NS.db and NS.db[npcID]
     if not data then
         return
     end

@@ -9,7 +9,7 @@ local Core = NS.Core
 
 -- Session-only caches keep the compendium strictly "engage-only": observing a creature via
 -- targeting, mouseover, or nameplates enriches metadata in memory, but nothing is persisted
--- to MobCompendiumDB until the mob is actively fought and defeated or looted.
+-- to NS.db until the mob is actively fought and defeated or looted.
 local npcMetaCache = {}    -- [npcID] = { name, rank, type, lastSeen }
 local engagedGUIDs = {}    -- [guid]  = { npcID, name, rank, type, time, location }
 local seenAliveGUIDs = {}  -- [guid]  = { time, location }; stops already-dead world corpses from firing a false kill
@@ -247,7 +247,7 @@ local function TryConfirmKillFromUnit(unit, guid, npcID, meta)
         engagedGUIDs[guid] = nil
         seenAliveGUIDs[guid] = nil
         local canonicalBossID = NS.ResolveCanonicalNpcID(npcID)
-        Core.FlushSpellsToEntry(MobCompendiumDB[canonicalBossID], guid, canonicalBossID)
+        Core.FlushSpellsToEntry(NS.db[canonicalBossID], guid, canonicalBossID)
         return
     end
 
@@ -464,10 +464,10 @@ function Core.OnLootAvailable()
                     if alreadyCountedAsBoss then
                         killedGUIDs[sourceGUID] = recentBoss.location or true
                         local canonicalBossID = NS.ResolveCanonicalNpcID(npcID)
-                        Core.FlushSpellsToEntry(MobCompendiumDB[canonicalBossID], sourceGUID, canonicalBossID)
+                        Core.FlushSpellsToEntry(NS.db[canonicalBossID], sourceGUID, canonicalBossID)
                     else
                         local meta = npcMetaCache[npcID]
-                        local existingEntry = MobCompendiumDB[NS.ResolveCanonicalNpcID(npcID)]
+                        local existingEntry = NS.db[NS.ResolveCanonicalNpcID(npcID)]
                         local name = (eng and eng.name) or (meta and meta.name) or (existingEntry and existingEntry.name) or "Unknown (Looted)"
                         local rank = (eng and eng.rank ~= "unknown" and eng.rank) or (meta and meta.rank) or "unknown"
                         local cType = (eng and eng.type) or (meta and meta.type)

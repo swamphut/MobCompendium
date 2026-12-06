@@ -70,7 +70,7 @@ end
 -- Opens the compendium directly to the currently targeted creature's Field Lore tab if it
 -- has already been archived (preferring the player's current zone). Silent no-op otherwise.
 function NS.OpenTargetedMob()
-    if not MobCompendiumDB or not Core.SafeUnitGUID or not Core.SafeParseCreatureGUID then
+    if not NS.db or not Core.SafeUnitGUID or not Core.SafeParseCreatureGUID then
         return false
     end
 
@@ -98,7 +98,7 @@ function NS.OpenTargetedMob()
         return false
     end
 
-    local entry = MobCompendiumDB[dbNpcID]
+    local entry = NS.db[dbNpcID]
     if type(entry) ~= "table" or type(entry.encounters) ~= "table" or next(entry.encounters) == nil then
         return false
     end
@@ -138,8 +138,8 @@ end
 NS.RegisterSlashCommand({
     id = "MobCompendium",
     command = "/mobc",
-    usage = "/mobc [target|help]",
-    description = "Toggle the Mob Compendium main window (or use /mobc target to inspect your target, /mobc help to list commands).",
+    usage = "/mobc [target|profile|help]",
+    description = "Toggle the Mob Compendium main window (or use /mobc target, /mobc profile, or /mobc help).",
     category = "General",
     order = 10,
     handler = function(msg)
@@ -151,6 +151,19 @@ NS.RegisterSlashCommand({
         end
         if lowerArg == "target" then
             NS.OpenTargetedMob()
+            return
+        end
+        if lowerArg == "profile" or lowerArg == "profiles" then
+            if NS.Profiles and NS.Profiles.HandleSlashCommand then
+                NS.Profiles.HandleSlashCommand("")
+            end
+            return
+        end
+        local profileSub = rawArg:match("^[Pp][Rr][Oo][Ff][Ii][Ll][Ee][Ss]?%s+(.+)$")
+        if profileSub then
+            if NS.Profiles and NS.Profiles.HandleSlashCommand then
+                NS.Profiles.HandleSlashCommand(profileSub)
+            end
             return
         end
         if lowerArg == "help" or lowerArg == "?" or lowerArg == "commands" then
@@ -196,12 +209,13 @@ NS.RegisterSlashCommand({
     id = "MobCompendiumReset",
     command = "/mobcreset",
     usage = "/mobcreset",
-    description = "Wipe all saved mobs, kills, drops, and spells from the database and reset settings to defaults.",
+    description = "Wipe all saved mobs, kills, drops, spells, Field Insights, and Accolades from the active profile and reset settings to defaults.",
     category = "Maintenance",
     order = 40,
     handler = function()
         Core.ResetDatabase()
-        print("|cff00ffffMobCompendium:|r Database has been reset.")
+        local activeName = (NS.Profiles and NS.Profiles.GetActiveProfileName and NS.Profiles.GetActiveProfileName()) or "Default"
+        print(string.format("|cff00ffffMobCompendium:|r Active profile '%s' and UI settings have been reset.", activeName))
     end,
 })
 
@@ -235,7 +249,7 @@ NS.RegisterSlashCommand({
         local diag = Core.GetDamageMeterDiagnostics and Core.GetDamageMeterDiagnostics() or {}
         local foughtParts = {}
         for cid, _ in pairs(diag.lastHarvestedFoughtIDs or {}) do
-            local entry = MobCompendiumDB and MobCompendiumDB[cid]
+            local entry = NS.db and NS.db[cid]
             local meta = Core.GetUnitMeta and Core.GetUnitMeta(cid)
             local label = (entry and entry.name) or (meta and meta.name) or "?"
             table.insert(foughtParts, tostring(cid) .. " (" .. label .. ")")

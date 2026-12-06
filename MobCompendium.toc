@@ -2,7 +2,7 @@
 ## Title: MobCompendium
 ## Notes: A World of Warcraft Addon that acts as a living compendium for mobs you slay.
 ## Author: Mumb0 (Michael Zauchinger)
-## Version: 3.1
+## Version: 3.2
 ## SavedVariables: MobCompendiumDB
 ## IconTexture: Interface\AddOns\MobCompendium\icon.tga
 ## AddonCompartmentFunc: MobCompendium_OnAddonCompartmentClick
@@ -10,6 +10,7 @@
 ## AddonCompartmentFuncOnLeave: MobCompendium_OnAddonCompartmentLeave
 
 Constants.lua
+Profiles.lua
 Settings.lua
 Lore\Registry.lua
 Lore\Species\Species.xml

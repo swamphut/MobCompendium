@@ -43,7 +43,7 @@ local minimapCheckbox = nil
 local soundChannelDropdown = nil
 
 local function UpdateToastCategoryEnabledState()
-    local masterEnabled = not (MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.showToasts == false)
+    local masterEnabled = not (NS.globalDB and NS.globalDB.settings and NS.globalDB.settings.showToasts == false)
     for _, cb in pairs(toastCategoryCheckboxes) do
         if cb then
             if cb.SetEnabled then
@@ -62,15 +62,15 @@ local function UpdateToastCategoryEnabledState()
 end
 
 local function SyncSettingsWidgets()
-    if not MobCompendiumDB or not MobCompendiumDB.settings then
+    if not NS.globalDB or not NS.globalDB.settings then
         return
     end
     for key, cb in pairs(settingCheckboxes) do
         if cb and cb.SetChecked then
-            cb:SetChecked(MobCompendiumDB.settings[key] == true)
+            cb:SetChecked(NS.globalDB.settings[key] == true)
         end
     end
-    local toastCats = MobCompendiumDB.settings.toastCategories
+    local toastCats = NS.globalDB.settings.toastCategories
     for key, cb in pairs(toastCategoryCheckboxes) do
         if cb and cb.SetChecked then
             cb:SetChecked(not (type(toastCats) == "table" and toastCats[key] == false))
@@ -78,7 +78,7 @@ local function SyncSettingsWidgets()
     end
     UpdateToastCategoryEnabledState()
     if minimapCheckbox and minimapCheckbox.SetChecked then
-        local hide = MobCompendiumDB.settings.minimap and MobCompendiumDB.settings.minimap.hide == true
+        local hide = NS.globalDB.settings.minimap and NS.globalDB.settings.minimap.hide == true
         minimapCheckbox:SetChecked(not hide)
     end
     if soundChannelDropdown then
@@ -91,10 +91,10 @@ local function SyncSettingsWidgets()
 end
 
 function NS.ResetSettingsToDefaults()
-    if not MobCompendiumDB then
+    if not NS.globalDB then
         return
     end
-    MobCompendiumDB.settings = CopyTable(defaultSettings)
+    NS.globalDB.settings = CopyTable(defaultSettings)
     SyncSettingsWidgets()
     if NS.UpdateMinimapButton then
         NS.UpdateMinimapButton()
@@ -136,43 +136,46 @@ local function EnsureDataResetDialog()
 end
 
 function NS.InitSettings()
+    if not NS.globalDB then
+        return
+    end
     -- CopyTable prevents mutating the default template in place when settings are first created.
-    if not MobCompendiumDB.settings then
-        MobCompendiumDB.settings = CopyTable(defaultSettings)
+    if not NS.globalDB.settings then
+        NS.globalDB.settings = CopyTable(defaultSettings)
     else
         for k, v in pairs(defaultSettings) do
-            if MobCompendiumDB.settings[k] == nil then
-                MobCompendiumDB.settings[k] = (type(v) == "table") and CopyTable(v) or v
+            if NS.globalDB.settings[k] == nil then
+                NS.globalDB.settings[k] = (type(v) == "table") and CopyTable(v) or v
             end
         end
 
         -- Backfill nested sub-tables separately because the top-level merge skips existing sub-tables.
-        if not MobCompendiumDB.settings.toastCategories then
-            MobCompendiumDB.settings.toastCategories = CopyTable(defaultSettings.toastCategories)
+        if not NS.globalDB.settings.toastCategories then
+            NS.globalDB.settings.toastCategories = CopyTable(defaultSettings.toastCategories)
         else
             for k, v in pairs(defaultSettings.toastCategories) do
-                if MobCompendiumDB.settings.toastCategories[k] == nil then
-                    MobCompendiumDB.settings.toastCategories[k] = v
+                if NS.globalDB.settings.toastCategories[k] == nil then
+                    NS.globalDB.settings.toastCategories[k] = v
                 end
             end
         end
 
-        if not MobCompendiumDB.settings.minimap then
-            MobCompendiumDB.settings.minimap = CopyTable(defaultSettings.minimap)
+        if not NS.globalDB.settings.minimap then
+            NS.globalDB.settings.minimap = CopyTable(defaultSettings.minimap)
         else
             for k, v in pairs(defaultSettings.minimap) do
-                if MobCompendiumDB.settings.minimap[k] == nil then
-                    MobCompendiumDB.settings.minimap[k] = v
+                if NS.globalDB.settings.minimap[k] == nil then
+                    NS.globalDB.settings.minimap[k] = v
                 end
             end
         end
 
-        if not MobCompendiumDB.settings.rankFilters then
-            MobCompendiumDB.settings.rankFilters = CopyTable(defaultSettings.rankFilters)
+        if not NS.globalDB.settings.rankFilters then
+            NS.globalDB.settings.rankFilters = CopyTable(defaultSettings.rankFilters)
         else
             for k, v in pairs(defaultSettings.rankFilters) do
-                if MobCompendiumDB.settings.rankFilters[k] == nil then
-                    MobCompendiumDB.settings.rankFilters[k] = v
+                if NS.globalDB.settings.rankFilters[k] == nil then
+                    NS.globalDB.settings.rankFilters[k] = v
                 end
             end
         end
@@ -221,13 +224,13 @@ function NS.InitSettings()
         return cb
     end
 
-    local cbLock = CreateSettingCheckbox(panel, "Lock Main Window", desc, -16, MobCompendiumDB.settings.lockWindow, function(checked)
-        MobCompendiumDB.settings.lockWindow = checked
+    local cbLock = CreateSettingCheckbox(panel, "Lock Main Window", desc, -16, NS.globalDB.settings.lockWindow, function(checked)
+        NS.globalDB.settings.lockWindow = checked
     end)
     settingCheckboxes.lockWindow = cbLock
 
-    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Toasts", cbLock, -8, MobCompendiumDB.settings.showToasts, function(checked)
-        MobCompendiumDB.settings.showToasts = checked
+    local cbShowToasts = CreateSettingCheckbox(panel, "Show Discovery Toasts", cbLock, -8, NS.globalDB.settings.showToasts, function(checked)
+        NS.globalDB.settings.showToasts = checked
         UpdateToastCategoryEnabledState()
         if not checked and NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
             NS.UI.Toast.Clear()
@@ -262,11 +265,11 @@ function NS.InitSettings()
         text:SetText(cat.label)
         text:SetFontObject("GameFontHighlightSmall")
 
-        local initial = not (MobCompendiumDB.settings.toastCategories and MobCompendiumDB.settings.toastCategories[cat.key] == false)
+        local initial = not (NS.globalDB.settings.toastCategories and NS.globalDB.settings.toastCategories[cat.key] == false)
         cb:SetChecked(initial)
         cb:SetScript("OnClick", function(self)
-            MobCompendiumDB.settings.toastCategories = MobCompendiumDB.settings.toastCategories or CopyTable(defaultSettings.toastCategories)
-            MobCompendiumDB.settings.toastCategories[cat.key] = self:GetChecked()
+            NS.globalDB.settings.toastCategories = NS.globalDB.settings.toastCategories or CopyTable(defaultSettings.toastCategories)
+            NS.globalDB.settings.toastCategories[cat.key] = self:GetChecked()
         end)
         if cat.tooltip then
             cb:SetScript("OnEnter", function(self)
@@ -283,8 +286,8 @@ function NS.InitSettings()
     end
     UpdateToastCategoryEnabledState()
 
-    local cbToastSound = CreateSettingCheckbox(panel, "Play Toast Sound", toastCategoriesGroup, -8, MobCompendiumDB.settings.toastSound, function(checked)
-        MobCompendiumDB.settings.toastSound = checked
+    local cbToastSound = CreateSettingCheckbox(panel, "Play Toast Sound", toastCategoriesGroup, -8, NS.globalDB.settings.toastSound, function(checked)
+        NS.globalDB.settings.toastSound = checked
     end)
     cbToastSound:ClearAllPoints()
     cbToastSound:SetPoint("TOPLEFT", toastCategoriesGroup, "BOTTOMLEFT", -24, -8)
@@ -313,7 +316,7 @@ function NS.InitSettings()
                         return NS.GetSoundChannel() == entry.value
                     end,
                     function()
-                        MobCompendiumDB.settings.soundChannel = entry.value
+                        NS.globalDB.settings.soundChannel = entry.value
                         local clickID = (SOUNDKIT and SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON) or 856
                         NS.PlaySound(clickID)
                     end
@@ -360,9 +363,9 @@ function NS.InitSettings()
         "Clear New Discovery Markers on Close",
         soundChannelRow,
         -8,
-        MobCompendiumDB.settings.clearDiscoveriesOnClose,
+        NS.globalDB.settings.clearDiscoveriesOnClose,
         function(checked)
-            MobCompendiumDB.settings.clearDiscoveriesOnClose = checked
+            NS.globalDB.settings.clearDiscoveriesOnClose = checked
         end
     )
     cbClearOnClose:SetScript("OnEnter", function(self)
@@ -384,20 +387,20 @@ function NS.InitSettings()
     end)
     settingCheckboxes.clearDiscoveriesOnClose = cbClearOnClose
 
-    local cbTooltipStatus = CreateSettingCheckbox(panel, "Show Compendium Status in Unit Tooltips", cbClearOnClose, -8, MobCompendiumDB.settings.showTooltipStatus, function(checked)
-        MobCompendiumDB.settings.showTooltipStatus = checked
+    local cbTooltipStatus = CreateSettingCheckbox(panel, "Show Compendium Status in Unit Tooltips", cbClearOnClose, -8, NS.globalDB.settings.showTooltipStatus, function(checked)
+        NS.globalDB.settings.showTooltipStatus = checked
     end)
     settingCheckboxes.showTooltipStatus = cbTooltipStatus
 
-    minimapCheckbox = CreateSettingCheckbox(panel, "Show Minimap Button", cbTooltipStatus, -8, not MobCompendiumDB.settings.minimap.hide, function(checked)
-        MobCompendiumDB.settings.minimap.hide = not checked
+    minimapCheckbox = CreateSettingCheckbox(panel, "Show Minimap Button", cbTooltipStatus, -8, not NS.globalDB.settings.minimap.hide, function(checked)
+        NS.globalDB.settings.minimap.hide = not checked
         if NS.UpdateMinimapButton then
             NS.UpdateMinimapButton()
         end
     end)
 
-    local cbChatDebug = CreateSettingCheckbox(panel, "Chat Debug", minimapCheckbox, -8, MobCompendiumDB.settings.chatDebug, function(checked)
-        MobCompendiumDB.settings.chatDebug = checked
+    local cbChatDebug = CreateSettingCheckbox(panel, "Chat Debug", minimapCheckbox, -8, NS.globalDB.settings.chatDebug, function(checked)
+        NS.globalDB.settings.chatDebug = checked
     end)
     cbChatDebug:SetScript("OnEnter", function(self)
         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
@@ -447,6 +450,10 @@ function NS.InitSettings()
     dataResetBtn:SetScript("OnClick", function()
         local clickID = (SOUNDKIT and SOUNDKIT.IG_MAINMENU_OPEN) or 850
         NS.PlaySound(clickID)
+        if NS.Profiles and NS.Profiles.PromptResetActiveProfile then
+            NS.Profiles.PromptResetActiveProfile()
+            return
+        end
         EnsureDataResetDialog()
         if StaticPopup_Show then
             StaticPopup_Show(DATA_RESET_POPUP_KEY)
@@ -454,9 +461,9 @@ function NS.InitSettings()
     end)
     dataResetBtn:SetScript("OnEnter", function(self)
         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-        GameTooltip:SetText("Data Reset", 1, 0.35, 0.35)
+        GameTooltip:SetText("Reset Active Profile Data", 1, 0.35, 0.35)
         GameTooltip:AddLine(
-            "Permanently deletes ALL Mob Compendium and Accolades data so you start completely empty. Opens a confirmation warning first.",
+            "Permanently deletes all Mob Compendium and Accolades data in the currently active profile only. Other profiles and shared UI settings are preserved. Opens a confirmation warning first.",
             0.85, 0.85, 0.85, true
         )
         GameTooltip:Show()
@@ -469,4 +476,8 @@ function NS.InitSettings()
     local category = Settings.RegisterCanvasLayoutCategory(panel, "Mob Compendium")
     NS.SettingsCategory = category
     Settings.RegisterAddOnCategory(category)
+
+    if NS.Profiles and NS.Profiles.InitSettingsUI then
+        NS.Profiles.InitSettingsUI(category)
+    end
 end

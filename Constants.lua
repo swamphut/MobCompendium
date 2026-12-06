@@ -1,7 +1,7 @@
 local _, NS = ...
 
--- Incrementing this triggers migration logic in Core.lua when the SavedVariables schema changes.
-NS.DB_VERSION = 2
+-- Incrementing this triggers migration logic in Profiles.lua when the SavedVariables schema changes.
+NS.DB_VERSION = 3
 
 -- Localized labels for Bindings.xml (Options -> Keybindings -> Mob Compendium).
 -- Both bindings intentionally ship unbound by default.
@@ -161,7 +161,7 @@ NS.TOAST_KIND_TO_CATEGORY = {
 }
 
 function NS.IsToastKindEnabled(kind)
-    local settings = MobCompendiumDB and MobCompendiumDB.settings
+    local settings = NS.globalDB and NS.globalDB.settings
     if settings and settings.showToasts == false then
         return false
     end
@@ -173,9 +173,9 @@ function NS.IsToastKindEnabled(kind)
 end
 
 function NS.IsChatDebugEnabled()
-    return MobCompendiumDB ~= nil
-        and MobCompendiumDB.settings ~= nil
-        and MobCompendiumDB.settings.chatDebug == true
+    return NS.globalDB ~= nil
+        and NS.globalDB.settings ~= nil
+        and NS.globalDB.settings.chatDebug == true
 end
 
 function NS.ChatDebug(tag, message)
@@ -206,7 +206,7 @@ for _, entry in ipairs(NS.SOUND_CHANNELS) do
 end
 
 function NS.GetSoundChannel()
-    local ch = MobCompendiumDB and MobCompendiumDB.settings and MobCompendiumDB.settings.soundChannel
+    local ch = NS.globalDB and NS.globalDB.settings and NS.globalDB.settings.soundChannel
     if type(ch) == "string" and VALID_SOUND_CHANNELS[ch] then
         return ch
     end

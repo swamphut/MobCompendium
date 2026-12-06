@@ -14,8 +14,10 @@ function Core.ResetDatabaseSession()
 end
 
 function Core.CheckDatabaseVersion()
-    if MobCompendiumDB.dbVersion == nil then
+    if not MobCompendiumDB then
         MobCompendiumDB = {}
+    end
+    if MobCompendiumDB.dbVersion == nil then
         MobCompendiumDB.dbVersion = NS.DB_VERSION
         return
     end
@@ -29,10 +31,10 @@ end
 -- Backfills study-unlocked curated abilities (such as Midnight-secret combat buffs) into
 -- entry.studyUnlocks and entry.spells on load so they never cascade and appear in Known Abilities immediately.
 function Core.SyncStudiedAbilities()
-    if not MobCompendiumDB or not NS.LoreEngine or not NS.LoreEngine.SyncMobStudyUnlocks then
+    if not NS.db or not NS.LoreEngine or not NS.LoreEngine.SyncMobStudyUnlocks then
         return
     end
-    for id, entry in pairs(MobCompendiumDB) do
+    for id, entry in pairs(NS.db) do
         if type(id) == "number" and type(entry) == "table" then
             NS.LoreEngine.SyncMobStudyUnlocks(id, entry.name)
         end
@@ -40,12 +42,18 @@ function Core.SyncStudiedAbilities()
 end
 
 function Core.ResetDatabase(preserveSettings)
-    local savedSettings = (preserveSettings and MobCompendiumDB and type(MobCompendiumDB.settings) == "table")
-        and CopyTable(MobCompendiumDB.settings)
-        or nil
-    MobCompendiumDB = { dbVersion = NS.DB_VERSION }
-    if savedSettings then
-        MobCompendiumDB.settings = savedSettings
+    if NS.Profiles and NS.Profiles.ReplaceActiveProfileTable then
+        NS.Profiles.ReplaceActiveProfileTable({})
+    else
+        MobCompendiumDB = { dbVersion = NS.DB_VERSION }
+        NS.db = MobCompendiumDB
+        NS.globalDB = MobCompendiumDB
+    end
+    if not preserveSettings and NS.globalDB then
+        NS.globalDB.settings = nil
+        NS.globalDB.windowPos = nil
+        NS.globalDB.toastPos = nil
+        NS.globalDB.searchFilter = nil
     end
     if Core.ResetAliases then
         Core.ResetAliases()
@@ -73,10 +81,13 @@ function Core.ResetDatabase(preserveSettings)
     if NS.UI and NS.UI.Toast and NS.UI.Toast.Clear then
         NS.UI.Toast.Clear()
     end
+    if NS.Profiles and NS.Profiles.RefreshUI then
+        NS.Profiles.RefreshUI()
+    end
 end
 
 function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, originLocation)
-    if not rawNpcID then
+    if not rawNpcID or not NS.db then
         return false
     end
 
@@ -106,7 +117,7 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
     -- Fold duplicate same-name / same-rank / same-type / same-zone Blizzard clone IDs into one canonical entry.
     local npcID = Core.FindCanonicalNpcID(rawNpcID, finalName, finalRank, finalType, location)
 
-    -- Snapshot current lore & ability unlocks BEFORE mutating MobCompendiumDB so we can accurately
+    -- Snapshot current lore & ability unlocks BEFORE mutating NS.db so we can accurately
     -- detect newly unlocked abilities (study threshold), broods/tribes, Field Notes, and History.
     local beforeAbilitySnap = NS.LoreEngine and NS.LoreEngine.SnapshotNamedAbilities(
         npcID,
@@ -127,8 +138,8 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
     local currentTime = date("%Y-%m-%d %H:%M")
     local newMob = false
 
-    if not MobCompendiumDB[npcID] then
-        MobCompendiumDB[npcID] = {
+    if not NS.db[npcID] then
+        NS.db[npcID] = {
             name = finalName,
             spells = {},
             encounters = {},
@@ -137,7 +148,7 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
         newMob = true
     end
 
-    local entry = MobCompendiumDB[npcID]
+    local entry = NS.db[npcID]
     if rawNpcID ~= npcID then
         Core.LinkAlias(rawNpcID, npcID)
     end
@@ -251,7 +262,7 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
 end
 
 function Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbackRank, fallbackType)
-    local entry = MobCompendiumDB and MobCompendiumDB[canonicalID]
+    local entry = NS.db and NS.db[canonicalID]
     if not entry then
         return false
     end
@@ -319,9 +330,9 @@ function Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbac
         local itemName = (NS.GetItemInfo and NS.GetItemInfo(itemID)) or ("Item #" .. tostring(itemID))
         NS.ChatDebug("Loot", string.format("%s dropped %s (ID %d)", entry.name or ("NPC " .. tostring(canonicalID)), itemName, itemID))
     end
-    if NS.IsSafe(lootQuality) and type(lootQuality) == "number" then
-        MobCompendiumDB.itemQualities = MobCompendiumDB.itemQualities or {}
-        MobCompendiumDB.itemQualities[itemID] = lootQuality
+    if NS.IsSafe(lootQuality) and type(lootQuality) == "number" and NS.globalDB then
+        NS.globalDB.itemQualities = NS.globalDB.itemQualities or {}
+        NS.globalDB.itemQualities[itemID] = lootQuality
     end
     return true
 end
@@ -331,7 +342,7 @@ end
 -- name, rank, and creature type without inflating kill counts.
 function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
     local npcID = NS.ResolveCanonicalNpcID(rawNpcID)
-    local entry = MobCompendiumDB and MobCompendiumDB[npcID]
+    local entry = NS.db and NS.db[npcID]
     if not entry then
         return
     end
@@ -366,7 +377,7 @@ function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
     local sameNameIDs = upgradedName and entry.encounters and Core.GetEntryIDsByName(name)
     if sameNameIDs then
         for existingID, _ in pairs(sameNameIDs) do
-            local existingEntry = MobCompendiumDB[existingID]
+            local existingEntry = NS.db[existingID]
             if existingID ~= npcID and type(existingEntry) == "table"
                 and Core.EntriesOverlapZoneAndRank(existingEntry, entry) then
                 Core.MergeEntryInto(npcID, existingID)
