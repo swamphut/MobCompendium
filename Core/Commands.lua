@@ -230,6 +230,9 @@ NS.RegisterSlashCommand({
     handler = function()
         Core.debugMode = not Core.debugMode
         print("|cff00ffffMobCompendium:|r Debug logging " .. (Core.debugMode and "|cff00ff00ENABLED|r" or "|cffff4444DISABLED|r"))
+        if NS.UI and NS.UI.LorePanel and NS.UI.LorePanel.Render then
+            NS.UI.LorePanel.Render(false)
+        end
     end,
 })
 

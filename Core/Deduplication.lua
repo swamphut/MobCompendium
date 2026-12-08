@@ -458,12 +458,53 @@ function Core.FoldPhantomZeroKillEncounters()
     end
 end
 
+-- Repairs encounters previously recorded under "Unknown Region" (for example, campaign scenarios
+-- whose internal Blizzard instance name started with a patch number like "12.0 - ...").
+function Core.RepairUnknownRegionEncounters()
+    if not NS.db then
+        return
+    end
+    for id, entry in pairs(NS.db) do
+        if type(id) == "number" and type(entry) == "table" and type(entry.encounters) == "table" then
+            for _, enc in pairs(entry.encounters) do
+                if type(enc) == "table"
+                    and (not enc.parentMap or enc.parentMap == "" or enc.parentMap == "Unknown Region") then
+                    if NS.IsInstanceType(enc.instType) then
+                        if type(enc.zoneName) == "string" and enc.zoneName ~= ""
+                            and enc.zoneName ~= "General"
+                            and enc.zoneName ~= "Unknown Zone"
+                            and enc.zoneName ~= "Unknown Region" then
+                            enc.parentMap = enc.zoneName
+                            enc.zoneName = "General"
+                        elseif type(enc.mapID) == "number" and C_Map and C_Map.GetMapInfo then
+                            local info = C_Map.GetMapInfo(enc.mapID)
+                            if info and type(info.name) == "string" and info.name ~= "" and not string.match(info.name, "^%d") then
+                                enc.parentMap = info.name:gsub("%s*%(Surface%)", "")
+                                if enc.zoneName == enc.parentMap or enc.zoneName == "Unknown Zone" then
+                                    enc.zoneName = "General"
+                                end
+                            end
+                        end
+                    elseif type(enc.mapID) == "number" and Core.GetContinentName then
+                        local cont = Core.GetContinentName(enc.mapID)
+                        if type(cont) == "string" and cont ~= "" and not string.match(cont, "^%d") then
+                            enc.parentMap = cont:gsub("%s*%(Surface%)", "")
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
+
 -- Merges any pre-existing duplicate same-name/rank/zone entries in SavedVariables on load,
 -- preferring IDs directly registered in Lore/Zones/*.lua as the canonical entry.
 function Core.DeduplicateExistingEntries()
     if not NS.db then
         return
     end
+
+    Core.RepairUnknownRegionEncounters()
 
     local byName = {}
     for id, entry in pairs(NS.db) do

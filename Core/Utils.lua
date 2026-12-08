@@ -137,6 +137,42 @@ function Core.GetContinentName(mapID)
     return nil
 end
 
+local function CleanLocationLabel(label)
+    if not NS.IsSafe(label) or type(label) ~= "string" then
+        return nil
+    end
+    -- Strip "(Surface)" suffixes and reject internal numeric-prefixed placeholder map names
+    -- (such as Blizzard's "12.0 - ..." dev names on quest scenarios).
+    local cleaned = label:gsub("%s*%(Surface%)", "")
+    cleaned = cleaned:match("^%s*(.-)%s*$") or ""
+    if cleaned == "" or string.match(cleaned, "^%d") then
+        return nil
+    end
+    return cleaned
+end
+
+local function GetScenarioDisplayName()
+    if C_ScenarioInfo and C_ScenarioInfo.GetScenarioInfo then
+        local ok, info = pcall(C_ScenarioInfo.GetScenarioInfo)
+        if ok and NS.IsSafe(info) and type(info) == "table" then
+            local name = CleanLocationLabel(info.name)
+            if name then
+                return name
+            end
+        end
+    end
+    if C_Scenario and C_Scenario.GetInfo then
+        local ok, name = pcall(C_Scenario.GetInfo)
+        if ok then
+            local cleaned = CleanLocationLabel(name)
+            if cleaned then
+                return cleaned
+            end
+        end
+    end
+    return nil
+end
+
 function Core.GetLocationData()
     local mapID = C_Map.GetBestMapForUnit("player")
     local zoneName = "Unknown Zone"
@@ -145,7 +181,7 @@ function Core.GetLocationData()
     if mapID then
         local mapInfo = C_Map.GetMapInfo(mapID)
         if mapInfo and mapInfo.name then
-            zoneName = mapInfo.name
+            zoneName = CleanLocationLabel(mapInfo.name) or "Unknown Zone"
         end
     end
 
@@ -155,38 +191,39 @@ function Core.GetLocationData()
     -- Instances group under the instance name (with individual floors as sub-zones), while
     -- open-world areas group under their continent (falling back to immediate parent map for
     -- special maps like The Wandering Isle that sit outside standard continent hierarchies).
-    if isInInstance and instName and instName ~= "" then
-        parentMapName = instName
-        if zoneName == "Unknown Zone" then
-            zoneName = instName
+    if isInInstance then
+        parentMapName = CleanLocationLabel(instName)
+        -- Blizzard frequently gives campaign/quest scenarios internal numeric-prefixed instance
+        -- names ("12.0 - ..."); fall back to the localized Scenario title or zone name instead
+        -- of collapsing into "Unknown Region".
+        if not parentMapName and instanceType == "scenario" then
+            parentMapName = GetScenarioDisplayName()
+        end
+        if not parentMapName and GetRealZoneText then
+            parentMapName = CleanLocationLabel(GetRealZoneText())
+        end
+        if not parentMapName and zoneName ~= "Unknown Zone" then
+            parentMapName = zoneName
+        end
+        if not parentMapName then
+            parentMapName = CleanLocationLabel(Core.GetContinentName(mapID))
+        end
+        if zoneName == "Unknown Zone" and parentMapName then
+            zoneName = parentMapName
         end
     else
-        parentMapName = Core.GetContinentName(mapID)
+        parentMapName = CleanLocationLabel(Core.GetContinentName(mapID))
         if not parentMapName and mapID then
             local mapInfo = C_Map.GetMapInfo(mapID)
             if mapInfo and mapInfo.parentMapID then
                 local pInfo = C_Map.GetMapInfo(mapInfo.parentMapID)
                 if pInfo then
-                    parentMapName = pInfo.name
+                    parentMapName = CleanLocationLabel(pInfo.name)
                 end
             end
         end
     end
 
-    -- Strip "(Surface)" suffixes and reject internal numeric-prefixed placeholder map names
-    -- that occasionally leak from Blizzard's map database.
-    if zoneName then
-        zoneName = zoneName:gsub("%s*%(Surface%)", "")
-        if string.match(zoneName, "^%d") then
-            zoneName = "Unknown Zone"
-        end
-    end
-    if parentMapName then
-        parentMapName = parentMapName:gsub("%s*%(Surface%)", "")
-        if string.match(parentMapName, "^%d") then
-            parentMapName = nil
-        end
-    end
     -- Avoid redundant "Instance -> Instance" nesting when a single-floor instance shares its map name.
     if parentMapName == zoneName then
         zoneName = "General"

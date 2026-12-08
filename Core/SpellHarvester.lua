@@ -885,6 +885,9 @@ function Core.OnCombatEnd()
     if Core.ScanActiveUnits then
         Core.ScanActiveUnits()
     end
+    if Core.ResolveUnknownEntries then
+        Core.ResolveUnknownEntries({ onlyTracked = true })
+    end
 
     -- Snapshot fought enemies before the 0.3s delay so re-entering combat cannot corrupt
     -- the set while waiting for C_DamageMeter to finalize and un-secret the segment.

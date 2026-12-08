@@ -622,6 +622,32 @@ function NS.UI.Details.ShowMob(npcID, filterParent, filterZone, isInstance)
         return
     end
 
+    if NS.Core and NS.Core.IsUnknownMobName and NS.Core.IsUnknownMobName(data.name)
+        and NS.Core.TryResolveSingleUnknownEntry then
+        local upgraded = NS.Core.TryResolveSingleUnknownEntry(npcID, { deferUI = true, silentToast = true })
+        npcID = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+        data = NS.db and NS.db[npcID]
+        if not data then
+            return
+        end
+        if upgraded then
+            if C_Timer and C_Timer.After then
+                C_Timer.After(0, function()
+                    if NS.UpdateUI then
+                        NS.UpdateUI()
+                    end
+                end)
+            end
+        elseif C_Timer and C_Timer.After then
+            local retryID = npcID
+            C_Timer.After(1.0, function()
+                if NS.Core and NS.Core.TryResolveSingleUnknownEntry then
+                    NS.Core.TryResolveSingleUnknownEntry(retryID, { silentToast = true })
+                end
+            end)
+        end
+    end
+
     nameText:SetText(data.name)
 
     local totalKills = 0

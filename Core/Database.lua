@@ -8,9 +8,118 @@ local Core = NS.Core
 -- =========================================================================
 
 local pendingCreatureToast = {} -- [npcID] = true; defers discovery toast if mob was first logged as "Unknown (Looted)"
+local unresolvedUnknownIDs = {} -- [npcID] = true; tracks entries still awaiting client creature cache resolution
+local resolveRetryGen = 0
 
 function Core.ResetDatabaseSession()
     pendingCreatureToast = {}
+    unresolvedUnknownIDs = {}
+    resolveRetryGen = resolveRetryGen + 1
+end
+
+function Core.IsUnknownMobName(name)
+    if not NS.IsSafe(name) or type(name) ~= "string" or name == "" then
+        return true
+    end
+    if name == "Unknown (Looted)" or name == "Unknown" then
+        return true
+    end
+    if (UNKNOWN and name == UNKNOWN) or (UNKNOWNOBJECT and name == UNKNOWNOBJECT) then
+        return true
+    end
+    if strfind(name, "^Retrieving") then
+        return true
+    end
+    return false
+end
+
+local function ExtractLoreCreatureType(named)
+    if type(named) ~= "table" or type(named.facts) ~= "table" then
+        return nil
+    end
+    for _, fact in ipairs(named.facts) do
+        if type(fact) == "table" and fact[1] == "Creature Type" then
+            local val = fact[2]
+            if type(val) == "string" and val ~= ""
+                and not strfind(val, "[,/;%(]")
+                and val ~= "Unknown" and val ~= "Not specified" then
+                return val
+            end
+        end
+    end
+    return nil
+end
+
+local function QueryTooltipCreatureName(npcID)
+    if type(npcID) ~= "number" or not C_TooltipInfo or not C_TooltipInfo.GetHyperlink then
+        return nil
+    end
+    local ok, tooltipData = pcall(C_TooltipInfo.GetHyperlink, "unit:Creature-0-0-0-0-" .. tostring(npcID) .. "-0")
+    if not ok or not NS.IsSafe(tooltipData) or type(tooltipData) ~= "table" then
+        return nil
+    end
+    local lines = tooltipData.lines
+    if not NS.IsSafe(lines) or type(lines) ~= "table" then
+        return nil
+    end
+    local line1 = lines[1]
+    if not NS.IsSafe(line1) or type(line1) ~= "table" then
+        return nil
+    end
+    local rawName = line1.leftText
+    if not NS.IsSafe(rawName) or type(rawName) ~= "string" then
+        return nil
+    end
+    local cleanName = rawName:match("^%s*(.-)%s*$") or ""
+    if Core.IsUnknownMobName(cleanName) then
+        return nil
+    end
+    return cleanName
+end
+
+-- Resolves a creature's name (and optional rank / creatureType) from only its numeric npcID.
+-- Used when Midnight's instance secret values hide UnitGUID() during combat/targeting, leaving
+-- GetLootSourceInfo() as the only source of the creature's npcID:
+--   1. Queries WoW's local creature cache via C_TooltipInfo.GetHyperlink("unit:Creature-0-0-0-0-<id>-0").
+--   2. Falls back to our bundled Lore/Zones database by exact npcID / aliasID.
+--   3. Joins name-keyed session metadata (rank/type) captured when UnitName remained readable.
+function Core.ResolveNpcMetadataFromCache(npcID, knownName)
+    if type(npcID) ~= "number" then
+        return nil, nil, nil
+    end
+
+    local resolvedName = (not Core.IsUnknownMobName(knownName)) and knownName or nil
+    local resolvedRank = nil
+    local resolvedType = nil
+
+    if not resolvedName then
+        resolvedName = QueryTooltipCreatureName(npcID)
+    end
+
+    local named = nil
+    if NS.LoreEngine and NS.LoreEngine.GetNamedMob then
+        named = NS.LoreEngine.GetNamedMob(npcID, resolvedName)
+        if named then
+            if not resolvedName and not Core.IsUnknownMobName(named.name) then
+                resolvedName = named.name
+            end
+            resolvedType = ExtractLoreCreatureType(named)
+        end
+    end
+
+    if resolvedName and Core.GetUnitMetaByName then
+        local nameMeta = Core.GetUnitMetaByName(resolvedName)
+        if nameMeta then
+            if nameMeta.rank and nameMeta.rank ~= "unknown" then
+                resolvedRank = nameMeta.rank
+            end
+            if nameMeta.type and nameMeta.type ~= "" then
+                resolvedType = nameMeta.type
+            end
+        end
+    end
+
+    return resolvedName, resolvedRank, resolvedType
 end
 
 function Core.CheckDatabaseVersion()
@@ -92,9 +201,29 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
     end
 
     local meta = Core.GetUnitMeta and Core.GetUnitMeta(rawNpcID)
-    local finalName = mobName or (meta and meta.name) or "Unknown (Looted)"
+    local finalName = (not Core.IsUnknownMobName(mobName)) and mobName
+        or (meta and not Core.IsUnknownMobName(meta.name) and meta.name)
+        or nil
     local finalRank = (rank and rank ~= "unknown") and rank or (meta and meta.rank) or "unknown"
     local finalType = creatureType or (meta and meta.type)
+
+    if not finalName or finalRank == "unknown" or not finalType then
+        local cachedName, cachedRank, cachedType = Core.ResolveNpcMetadataFromCache(rawNpcID, finalName)
+        if not finalName and cachedName then
+            finalName = cachedName
+        end
+        if finalRank == "unknown" and cachedRank and cachedRank ~= "unknown" then
+            finalRank = cachedRank
+        end
+        if not finalType and cachedType then
+            finalType = cachedType
+        end
+        if Core.RememberNpcMeta and (finalName or finalRank ~= "unknown" or finalType) then
+            Core.RememberNpcMeta(rawNpcID, finalName, finalRank, finalType)
+        end
+    end
+
+    finalName = finalName or "Unknown (Looted)"
 
     local currentLocation = Core.GetLocationData()
     local location = currentLocation
@@ -249,6 +378,12 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
     if deferCreatureToast then
         pendingCreatureToast[npcID] = true
     end
+    if Core.IsUnknownMobName(entry.name) then
+        unresolvedUnknownIDs[npcID] = true
+    else
+        unresolvedUnknownIDs[npcID] = nil
+        unresolvedUnknownIDs[rawNpcID] = nil
+    end
 
     if NS.Accolades and NS.Accolades.Evaluate then
         NS.Accolades.Evaluate()
@@ -337,25 +472,38 @@ function Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbac
     return true
 end
 
--- If an AoE-looted enemy was logged before the player ever targeted or hovered it, later
--- inspecting its corpse or another instance of the same npcID silently fills in the real
--- name, rank, and creature type without inflating kill counts.
-function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
+-- If an AoE-looted or instanced enemy was logged before its name/rank/type could be read,
+-- later inspecting its corpse, querying the client creature cache, or matching lore fills in
+-- the real metadata without inflating kill counts.
+function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType, opts)
     local npcID = NS.ResolveCanonicalNpcID(rawNpcID)
     local entry = NS.db and NS.db[npcID]
     if not entry then
-        return
+        return false, false
     end
+
+    local silentToast = (type(opts) == "table" and opts.silentToast == true)
+    local deferUI = (type(opts) == "table" and opts.deferUI == true)
 
     local changed = false
     local upgradedName = false
-    if name and (not entry.name or entry.name == "Unknown (Looted)") then
+    if not Core.IsUnknownMobName(name) and Core.IsUnknownMobName(entry.name) then
         entry.name = name
         Core.IndexEntryName(npcID, name)
+        unresolvedUnknownIDs[npcID] = nil
+        unresolvedUnknownIDs[rawNpcID] = nil
         changed = true
         upgradedName = true
-        if NS.LoreEngine and NS.LoreEngine.InvalidateMobSpecies then
-            NS.LoreEngine.InvalidateMobSpecies(npcID)
+        if NS.LoreEngine then
+            if NS.LoreEngine.InvalidateMobSpecies then
+                NS.LoreEngine.InvalidateMobSpecies(npcID)
+            end
+            if NS.LoreEngine.InvalidateCache then
+                NS.LoreEngine.InvalidateCache()
+            end
+            if NS.LoreEngine.SyncMobStudyUnlocks then
+                NS.LoreEngine.SyncMobStudyUnlocks(npcID, name)
+            end
         end
     end
 
@@ -383,10 +531,18 @@ function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
                 Core.MergeEntryInto(npcID, existingID)
                 pendingCreatureToast[npcID] = nil
                 pendingCreatureToast[rawNpcID] = nil
-                if NS.UpdateUI then
-                    NS.UpdateUI()
+                if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
+                    NS.LoreEngine.InvalidateCache()
                 end
-                return
+                if not deferUI then
+                    if NS.Accolades and NS.Accolades.Evaluate then
+                        NS.Accolades.Evaluate({ silent = silentToast })
+                    end
+                    if NS.UpdateUI then
+                        NS.UpdateUI()
+                    end
+                end
+                return true, true
             end
         end
     end
@@ -394,17 +550,165 @@ function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType)
     if upgradedName and (pendingCreatureToast[npcID] or pendingCreatureToast[rawNpcID]) then
         pendingCreatureToast[npcID] = nil
         pendingCreatureToast[rawNpcID] = nil
-        local toastZone = nil
-        if entry.encounters then
-            for _, enc in pairs(entry.encounters) do
-                toastZone = (enc.zoneName and enc.zoneName ~= "General") and enc.zoneName or enc.parentMap
-                break
+        if not silentToast then
+            local toastZone = nil
+            local toastRank = rank
+            if entry.encounters then
+                for _, enc in pairs(entry.encounters) do
+                    toastZone = (enc.zoneName and enc.zoneName ~= "General") and enc.zoneName or enc.parentMap
+                    if (not toastRank or toastRank == "unknown") and enc.rank then
+                        toastRank = enc.rank
+                    end
+                    break
+                end
             end
+            Core.EnqueueCreatureToast(npcID, name, toastRank, toastZone)
         end
-        Core.EnqueueCreatureToast(npcID, name, rank, toastZone)
     end
 
-    if changed and NS.UpdateUI then
-        NS.UpdateUI()
+    if changed and not deferUI then
+        if upgradedName and NS.Accolades and NS.Accolades.Evaluate then
+            NS.Accolades.Evaluate({ silent = silentToast })
+        end
+        if NS.UpdateUI then
+            NS.UpdateUI()
+        end
     end
+    return changed, upgradedName
+end
+
+-- Attempts to resolve a single "Unknown (Looted)" DB entry via client tooltip cache / Lore DB.
+function Core.TryResolveSingleUnknownEntry(rawNpcID, opts)
+    if type(rawNpcID) ~= "number" or not NS.db then
+        return false
+    end
+    local npcID = NS.ResolveCanonicalNpcID(rawNpcID)
+    local entry = NS.db[npcID]
+    if type(entry) ~= "table" or not Core.IsUnknownMobName(entry.name) then
+        unresolvedUnknownIDs[npcID] = nil
+        unresolvedUnknownIDs[rawNpcID] = nil
+        return false
+    end
+
+    local resolvedName, resolvedRank, resolvedType = Core.ResolveNpcMetadataFromCache(npcID)
+    if not resolvedName and type(entry.aliasIDs) == "table" then
+        for aliasID, _ in pairs(entry.aliasIDs) do
+            if type(aliasID) == "number" and aliasID ~= npcID then
+                resolvedName, resolvedRank, resolvedType = Core.ResolveNpcMetadataFromCache(aliasID)
+                if resolvedName then
+                    break
+                end
+            end
+        end
+    end
+
+    if not resolvedName then
+        unresolvedUnknownIDs[npcID] = true
+        return false
+    end
+
+    if Core.RememberNpcMeta then
+        Core.RememberNpcMeta(npcID, resolvedName, resolvedRank, resolvedType)
+    end
+    local _, upgradedName = Core.UpgradeExistingEntryMetadata(npcID, resolvedName, resolvedRank, resolvedType, opts)
+    return upgradedName == true
+end
+
+-- Retroactively resolves saved "Unknown (Looted)" entries (such as instanced Delve/Dungeon mobs
+-- logged while UnitGUID was secret) using WoW's creature cache and our Lore DB. When the client
+-- cache is cold on first query, C_TooltipInfo.GetHyperlink primes it and a single delayed retry
+-- picks up newly cached names without polling.
+function Core.ResolveUnknownEntries(opts)
+    if not NS.db then
+        return 0
+    end
+    local onlyTracked = (type(opts) == "table" and opts.onlyTracked == true)
+    local silent = (type(opts) == "table" and opts.silent == true)
+    local announce = (type(opts) == "table" and opts.announce == true)
+    local isRetry = (type(opts) == "table" and opts.isRetry == true)
+
+    local candidates = {}
+    if onlyTracked then
+        if not next(unresolvedUnknownIDs) then
+            return 0
+        end
+        for id, _ in pairs(unresolvedUnknownIDs) do
+            local entry = NS.db[id]
+            if type(id) == "number" and type(entry) == "table" and Core.IsUnknownMobName(entry.name) then
+                table.insert(candidates, id)
+            else
+                unresolvedUnknownIDs[id] = nil
+            end
+        end
+    else
+        for id, entry in pairs(NS.db) do
+            if type(id) == "number" and type(entry) == "table" and Core.IsUnknownMobName(entry.name) then
+                table.insert(candidates, id)
+                unresolvedUnknownIDs[id] = true
+            end
+        end
+    end
+
+    if #candidates == 0 then
+        return 0
+    end
+
+    local resolvedCount = 0
+    local remainingCount = 0
+    local upgradeOpts = {
+        silentToast = silent,
+        deferUI = true,
+    }
+
+    for _, id in ipairs(candidates) do
+        if Core.TryResolveSingleUnknownEntry(id, upgradeOpts) then
+            resolvedCount = resolvedCount + 1
+        else
+            local canonical = NS.ResolveCanonicalNpcID(id)
+            local entry = NS.db[canonical]
+            if type(entry) == "table" and Core.IsUnknownMobName(entry.name) then
+                remainingCount = remainingCount + 1
+            end
+        end
+    end
+
+    if resolvedCount > 0 then
+        if Core.RebuildAliasIndex then
+            Core.RebuildAliasIndex()
+        end
+        if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
+            NS.LoreEngine.InvalidateCache()
+        end
+        if NS.Accolades and NS.Accolades.Evaluate then
+            NS.Accolades.Evaluate({ silent = silent })
+        end
+        if NS.UpdateUI then
+            NS.UpdateUI()
+        end
+        if announce then
+            print(string.format(
+                "|cff00ffffMobCompendium:|r Resolved %d previously unknown creature %s from cache.",
+                resolvedCount,
+                resolvedCount == 1 and "entry" or "entries"
+            ))
+        end
+    end
+
+    local inInstance = NS.IsInstanceType and NS.IsInstanceType(select(2, IsInInstance()))
+    if remainingCount > 0 and not isRetry and not inInstance and C_Timer and C_Timer.After then
+        local myGen = resolveRetryGen
+        C_Timer.After(1.5, function()
+            if myGen ~= resolveRetryGen then
+                return
+            end
+            Core.ResolveUnknownEntries({
+                onlyTracked = true,
+                silent = silent,
+                announce = announce,
+                isRetry = true,
+            })
+        end)
+    end
+
+    return resolvedCount
 end

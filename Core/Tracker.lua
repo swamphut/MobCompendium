@@ -11,6 +11,7 @@ local Core = NS.Core
 -- targeting, mouseover, or nameplates enriches metadata in memory, but nothing is persisted
 -- to NS.db until the mob is actively fought and defeated or looted.
 local npcMetaCache = {}    -- [npcID] = { name, rank, type, lastSeen }
+local nameMetaCache = {}   -- [lowerName] = { name, rank, type, lastSeen }; catches rank/type when instance UnitGUID is secret
 local engagedGUIDs = {}    -- [guid]  = { npcID, name, rank, type, time, location }
 local seenAliveGUIDs = {}  -- [guid]  = { time, location }; stops already-dead world corpses from firing a false kill
 local killedGUIDs = {}     -- [guid]  = location or true; deduplicates live unit death against subsequent corpse looting
@@ -36,6 +37,7 @@ function Core.ResetTrackerSession(fullReset)
     recentUnitKills = {}
     lastTargetGUID = nil
     if fullReset then
+        nameMetaCache = {}
         killedGUIDs = {}
         recentBossKills = {}
         lootCache = {}
@@ -44,6 +46,65 @@ end
 
 function Core.GetUnitMeta(npcID)
     return npcID and npcMetaCache[npcID] or nil
+end
+
+function Core.GetUnitMetaByName(name)
+    if type(name) ~= "string" or name == "" then
+        return nil
+    end
+    return nameMetaCache[strlower(name)]
+end
+
+function Core.RememberNpcMeta(npcID, name, rank, cType)
+    if type(npcID) ~= "number" then
+        return nil
+    end
+    local existing = npcMetaCache[npcID]
+    if not existing then
+        existing = {}
+        npcMetaCache[npcID] = existing
+    end
+    if type(name) == "string" and name ~= ""
+        and (not Core.IsUnknownMobName or not Core.IsUnknownMobName(name)) then
+        existing.name = name
+    end
+    if rank and rank ~= "unknown" then
+        existing.rank = rank
+    elseif not existing.rank then
+        existing.rank = "unknown"
+    end
+    if type(cType) == "string" and cType ~= "" then
+        existing.type = cType
+    end
+    existing.lastSeen = GetTime()
+    return existing
+end
+
+local function CacheNameMetadata(name, rank, cType)
+    if type(name) ~= "string" or name == "" then
+        return nil
+    end
+    if Core.IsUnknownMobName and Core.IsUnknownMobName(name) then
+        return nil
+    end
+    local key = strlower(name)
+    local existing = nameMetaCache[key]
+    if not existing then
+        existing = { name = name }
+        nameMetaCache[key] = existing
+    else
+        existing.name = name
+    end
+    if rank and rank ~= "unknown" then
+        existing.rank = rank
+    elseif not existing.rank then
+        existing.rank = "unknown"
+    end
+    if type(cType) == "string" and cType ~= "" then
+        existing.type = cType
+    end
+    existing.lastSeen = GetTime()
+    return existing
 end
 
 function Core.GetNpcMetaCache()
@@ -287,6 +348,24 @@ function Core.ObserveUnit(unit)
     local guid = Core.SafeUnitGUID(unit)
     local npcID = Core.SafeParseCreatureGUID(guid)
     if not npcID then
+        -- Inside Midnight instances (Delves, Dungeons, Raids), UnitGUID() can be a Secret Value.
+        -- If UnitName/Classification/CreatureType remain readable, cache them by name so loot-sourced
+        -- npcIDs can recover real rank and creature type once the creature's name resolves.
+        if Core.SafeVal(UnitIsPlayer(unit)) == false
+            and Core.SafeVal(UnitPlayerControlled(unit)) == false then
+            local canAttack = Core.SafeVal(UnitCanAttack("player", unit))
+            local isFriend = Core.SafeVal(UnitIsFriend("player", unit))
+            if not (isFriend == true and canAttack ~= true) then
+                local name = Core.SafeUnitName(unit)
+                if name and name ~= "" then
+                    local rank = Core.ResolveRank(unit)
+                    local cType = Core.SafeVal(UnitCreatureType(unit))
+                    if (rank and rank ~= "unknown") or (type(cType) == "string" and cType ~= "") then
+                        CacheNameMetadata(name, rank, cType)
+                    end
+                end
+            end
+        end
         return
     end
 
@@ -369,6 +448,7 @@ local function TryRecordBossByName(encounterName)
     end
 
     local lowerEnc = strlower(encounterName)
+    CacheNameMetadata(encounterName, "boss", nil)
 
     for guid, eng in pairs(engagedGUIDs) do
         if eng.name and strlower(eng.name) == lowerEnc and not killedGUIDs[guid] then
@@ -404,6 +484,38 @@ local function TryRecordBossByName(encounterName)
         local _, usedLocation = Core.RecordMobKill(bestNpcID, bestMeta.name, "boss", bestMeta.type, nil)
         recentBossKills[bestNpcID] = { time = now, location = usedLocation }
         return true
+    end
+
+    -- Final fallback for Midnight instances where live UnitGUID was secret throughout the fight:
+    -- resolve the boss npcID directly from our Lore DB if an exact-name entry matches this instance.
+    if NS.LoreEngine and NS.LoreEngine.GetNamedMob and NS.LoreEngine.NormalizeZone then
+        local loc = Core.GetLocationData and Core.GetLocationData() or nil
+        if loc and loc.isInInstance then
+            local named = NS.LoreEngine.GetNamedMob(nil, encounterName, loc.parentMapName, loc.zoneName)
+            if named and type(named.npcID) == "number" and type(named.zone) == "string" and named.zone ~= "" then
+                local normEntryZone = NS.LoreEngine.NormalizeZone(named.zone)
+                local normParent = NS.LoreEngine.NormalizeZone(loc.parentMapName)
+                local normZone = NS.LoreEngine.NormalizeZone(loc.zoneName)
+                local zoneMatches = (normParent ~= "" and (normEntryZone == normParent or normEntryZone:find(normParent, 1, true) or normParent:find(normEntryZone, 1, true)))
+                    or (normZone ~= "" and normZone ~= "general" and (normEntryZone == normZone or normEntryZone:find(normZone, 1, true) or normZone:find(normEntryZone, 1, true)))
+                if zoneMatches then
+                    local now = GetTime()
+                    local unitKillTime = recentUnitKills[named.npcID]
+                    if unitKillTime and (now - unitKillTime) < BOSS_DEDUPE_WINDOW then
+                        local existingBoss = recentBossKills[named.npcID]
+                        recentBossKills[named.npcID] = {
+                            time = now,
+                            location = (type(existingBoss) == "table" and existingBoss.location) or loc,
+                        }
+                        return true
+                    end
+                    local nameMeta = nameMetaCache[lowerEnc]
+                    local _, usedLocation = Core.RecordMobKill(named.npcID, encounterName, "boss", nameMeta and nameMeta.type or nil, nil)
+                    recentBossKills[named.npcID] = { time = now, location = usedLocation }
+                    return true
+                end
+            end
+        end
     end
 
     return false

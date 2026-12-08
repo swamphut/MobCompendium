@@ -30,6 +30,9 @@ local function OnAddonLoaded()
     end
 
     NS.InitSettings()
+    if Core.ResolveUnknownEntries then
+        Core.ResolveUnknownEntries({ silent = true, announce = true })
+    end
     Core.DeduplicateExistingEntries()
     Core.SyncStudiedAbilities()
     if NS.LoreEngine and NS.LoreEngine.EnsureFieldInsightsInitialized then
@@ -63,6 +66,11 @@ local function OnPlayerEnterWorld()
     -- Snapshot the existing meter segment & per-spell totals so logging in or zoning never
     -- harvests stale combat data, while still catching new damage if Blizzard merges the next pull.
     Core.SnapshotCurrentDamageMeterState()
+    -- Retroactively resolve any "Unknown (Looted)" entries (e.g. instanced Delve/Dungeon mobs)
+    -- once the client creature cache is warm or after zoning back into the open world.
+    if Core.ResolveUnknownEntries then
+        Core.ResolveUnknownEntries({ silent = true, announce = true })
+    end
 end
 
 -- =========================================================================

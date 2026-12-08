@@ -318,11 +318,15 @@ function LorePanel.Init(parent)
     end)
 end
 
+local function IsDevDebug()
+    return NS.Core ~= nil and NS.Core.debugMode == true
+end
+
 local function SetCopyCommand(cmd)
     if not copyBox or not copyHint then
         return
     end
-    if cmd and cmd ~= "" then
+    if cmd and cmd ~= "" and IsDevDebug() then
         copyBox.commandText = cmd
         copyBox:SetText(cmd)
         copyBox:SetCursorPosition(0)
@@ -1274,14 +1278,15 @@ function LorePanel.Render(resetScroll)
     end
 
     local pendingIndividualCmd = nil
+    local devDebug = IsDevDebug()
 
     -- Render according to current view mode.
     if currentView.kind == "species" then
         local species = NS.LoreEngine.GetSpecies(currentView.speciesID)
         if not species then
-            emptyTitle:SetText("Entry Not Found")
-            emptyBody:SetText("No species lore is registered for '" .. tostring(currentView.speciesID) .. "'.")
-            emptyMeta:SetText("")
+            emptyTitle:SetText("Unrecorded Entry")
+            emptyBody:SetText("No archive lore is available for this subject yet.")
+            emptyMeta:SetText(devDebug and ("Species ID: " .. tostring(currentView.speciesID)) or "")
             emptyFrame:Show()
             scrollChild:SetHeight(1)
             return
@@ -1312,9 +1317,9 @@ function LorePanel.Render(resetScroll)
     elseif currentView.kind == "npc" then
         local bundle = NS.LoreEngine.ResolveMobLore(currentView.npcID, nil, nil)
         if not bundle.hasAnyLore then
-            emptyTitle:SetText("No Field Lore Yet")
-            emptyBody:SetText("No lore entry has been written for this creature yet.")
-            emptyMeta:SetText("NPC ID: " .. tostring(currentView.npcID))
+            emptyTitle:SetText("Unrecorded Creature")
+            emptyBody:SetText("No archive lore is available for this creature yet.")
+            emptyMeta:SetText(devDebug and ("NPC ID: " .. tostring(currentView.npcID)) or "")
             emptyFrame:Show()
             scrollChild:SetHeight(1)
             return
@@ -1385,18 +1390,22 @@ function LorePanel.Render(resetScroll)
                 zoneHint = currentView.filterParent
             end
             emptyTitle:SetText(mobName)
-            emptyBody:SetText("No field lore recorded for this creature or its species yet.\n\nUse the wiki fetcher tool to add an entry, then /reload.")
-            emptyMeta:SetText(string.format(
-                "NPC ID: %s%s",
-                tostring(currentView.npcID or "?"),
-                zoneHint and ("\nZone: " .. zoneHint) or ""
-            ))
-            local safeName = mobName:gsub('"', '\\"')
-            SetCopyCommand(string.format(
-                'node tools/fetch-wiki.mjs "%s" --npc --id %s',
-                safeName,
-                tostring(currentView.npcID or "")
-            ))
+            emptyBody:SetText("No archive lore is available for this creature yet.\n\nYour encounters, loot, and observed abilities are still recorded in the Loot & Abilities tab.")
+            if devDebug then
+                emptyMeta:SetText(string.format(
+                    "NPC ID: %s%s",
+                    tostring(currentView.npcID or "?"),
+                    zoneHint and ("\nZone: " .. zoneHint) or ""
+                ))
+                local safeName = mobName:gsub('"', '\\"')
+                SetCopyCommand(string.format(
+                    'node tools/fetch-wiki.mjs "%s" --npc --id %s',
+                    safeName,
+                    tostring(currentView.npcID or "")
+                ))
+            else
+                emptyMeta:SetText(zoneHint and ("Observed in " .. zoneHint) or "")
+            end
             emptyFrame:Show()
             scrollChild:SetHeight(1)
             return
@@ -1456,7 +1465,7 @@ function LorePanel.Render(resetScroll)
             AddSource(bundle.species.source)
         end
 
-        if bundle.species and not bundle.named and currentView.npcID then
+        if devDebug and bundle.species and not bundle.named and currentView.npcID then
             local mobName = bundle.mobData and bundle.mobData.name
             if type(mobName) == "string" and mobName ~= "" and mobName ~= "Unknown (Looted)" then
                 local safeName = mobName:gsub('"', '\\"')

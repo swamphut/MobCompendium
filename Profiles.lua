@@ -318,6 +318,9 @@ local function OnProfileChanged()
         if Core.ResetSpellHarvesterSession then
             Core.ResetSpellHarvesterSession()
         end
+        if Core.ResolveUnknownEntries then
+            Core.ResolveUnknownEntries({ silent = true })
+        end
         if Core.DeduplicateExistingEntries then
             Core.DeduplicateExistingEntries()
         end
