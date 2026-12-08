@@ -24,6 +24,7 @@ local abilityRowPool = {}
 local factPool = {}
 local hintPool = {}
 local dividerPool = {}
+local noticeCardPool = {}
 
 -- =========================================================================
 -- Font, Texture & Height Measurement Helpers
@@ -97,6 +98,7 @@ function LoreWidgets.InitPools(parent, child, handlers)
     factPool = {}
     hintPool = {}
     dividerPool = {}
+    noticeCardPool = {}
 end
 
 function LoreWidgets.AcquireTextBlock(index)
@@ -300,6 +302,44 @@ function LoreWidgets.AcquireAbilityRow(index)
     return row
 end
 
+function LoreWidgets.AcquireNoticeCard(index)
+    local card = noticeCardPool[index]
+    if card then
+        return card
+    end
+
+    card = CreateFrame("Frame", nil, scrollChild)
+    card:SetWidth(CONTENT_WIDTH)
+
+    card.bg = card:CreateTexture(nil, "BACKGROUND")
+    card.bg:SetAllPoints()
+    card.bg:SetColorTexture(0.11, 0.09, 0.07, 0.62)
+
+    card.accent = card:CreateTexture(nil, "ARTWORK")
+    card.accent:SetWidth(2)
+    card.accent:SetPoint("TOPLEFT", 0, 0)
+    card.accent:SetPoint("BOTTOMLEFT", 0, 0)
+    card.accent:SetColorTexture(0.82, 0.64, 0.28, 0.85)
+
+    card.title = card:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    LoreWidgets.ApplyFontBump(card.title, GameFontNormalSmall)
+    card.title:SetPoint("TOPLEFT", 10, -7)
+    card.title:SetWidth(CONTENT_WIDTH - 18)
+    card.title:SetJustifyH("LEFT")
+    card.title:SetTextColor(0.95, 0.80, 0.42)
+
+    card.body = card:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    LoreWidgets.ApplyFontBump(card.body, GameFontHighlightSmall)
+    card.body:SetPoint("TOPLEFT", card.title, "BOTTOMLEFT", 0, -4)
+    card.body:SetWidth(CONTENT_WIDTH - 18)
+    card.body:SetJustifyH("LEFT")
+    card.body:SetSpacing(3)
+    card.body:SetTextColor(0.82, 0.79, 0.72)
+
+    noticeCardPool[index] = card
+    return card
+end
+
 function LoreWidgets.HideAll()
     for _, w in ipairs(textPool) do
         w.html:Hide()
@@ -322,5 +362,8 @@ function LoreWidgets.HideAll()
     end
     for _, d in ipairs(dividerPool) do
         d:Hide()
+    end
+    for _, n in ipairs(noticeCardPool) do
+        n:Hide()
     end
 end

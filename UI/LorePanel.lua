@@ -19,6 +19,26 @@ local AcquireHintRow = LoreWidgets.AcquireHintRow
 local AcquireSectionButton = LoreWidgets.AcquireSectionButton
 local AcquireDivider = LoreWidgets.AcquireDivider
 local AcquireAbilityRow = LoreWidgets.AcquireAbilityRow
+local AcquireNoticeCard = LoreWidgets.AcquireNoticeCard
+
+local MISSING_CREATURE_LORE_NOTES = {
+    "The Lorewalkers' scrolls and the vaulted shelves of Dalaran hold no separate account of this creature yet. Until its own tale is inked, consult what is known of its kind below.",
+    "No scribe of the Explorers' League or the Reliquary has yet penned a monograph on this individual. For now, only the broader lore of its kind can light your path below.",
+    "This creature's page in the Grand Archives remains blank — its deeds unrecorded by scholar or scout alike. Draw upon your field notes on its kind below until more comes to light.",
+    "Neither tavern rumor nor expedition ledger speaks of this particular foe by name. Until a dedicated chronicle is scribed, rely on what the archives know of its kind below.",
+}
+
+local function PickMissingCreatureLoreNote(npcID, mobName)
+    local seed = 0
+    if type(npcID) == "number" then
+        seed = math.abs(math.floor(npcID))
+    elseif type(mobName) == "string" then
+        for i = 1, #mobName do
+            seed = seed + mobName:byte(i) * i
+        end
+    end
+    return MISSING_CREATURE_LORE_NOTES[(seed % #MISSING_CREATURE_LORE_NOTES) + 1]
+end
 
 local container, scrollFrame, scrollChild, backBar, backBtn, backLabel
 local emptyFrame, emptyTitle, emptyBody, emptyMeta, copyHint, copyBox
@@ -410,6 +430,7 @@ function LorePanel.Render(resetScroll)
     local usedSections = 0
     local usedAbilities = 0
     local usedDividers = 0
+    local usedNotices = 0
     local sources = {}
     local seenSources = {}
 
@@ -713,6 +734,29 @@ function LorePanel.Render(resetScroll)
         div:SetPoint("TOPLEFT", 0, -y)
         div:Show()
         y = y + 1 + BLOCK_GAP
+    end
+
+    local function PlaceNoticeCard(titleText, bodyText)
+        if type(bodyText) ~= "string" or bodyText == "" then
+            return
+        end
+        usedNotices = usedNotices + 1
+        local card = AcquireNoticeCard(usedNotices)
+        card:ClearAllPoints()
+        card:SetPoint("TOPLEFT", 0, -y)
+        card.title:SetText(titleText or "")
+        card.body:SetText(bodyText)
+        local titleH = card.title:GetStringHeight() or 12
+        local bodyH = card.body:GetStringHeight() or 12
+        local h = 7 + titleH + 4 + bodyH + 8
+        card:SetHeight(h)
+        card:Show()
+        y = y + h + BLOCK_GAP
+    end
+
+    local function PlaceMissingCreatureLore(mobName, metaText, seedID)
+        PlaceHeader(mobName, "Uncharted Specimen", metaText, false)
+        PlaceNoticeCard("No Individual Chronicle", PickMissingCreatureLoreNote(seedID, mobName))
     end
 
     local function RefreshAfterInsightSpend()
@@ -1334,14 +1378,18 @@ function LorePanel.Render(resetScroll)
             PlaceAbilities("npc:" .. tostring(currentView.npcID), bundle.namedAbilities, bundle.namedAbilitiesObserved, bundle.namedAbilitiesTotal, namedInsightCtx)
             PlaceSections("npc:" .. tostring(currentView.npcID), bundle.namedSections, namedInsightCtx)
             AddSource(bundle.named.source)
+        elseif bundle.species then
+            local mobName = (bundle.mobData and bundle.mobData.name)
+                or (type(currentView.npcID) == "string" and currentView.npcID)
+                or "Unknown Creature"
+            local metaText = bundle.mobKills > 0 and ("Recorded kills: " .. bundle.mobKills) or nil
+            PlaceMissingCreatureLore(mobName, metaText, bundle.resolvedNpcID or currentView.npcID)
         end
 
         if bundle.species then
-            if bundle.named then
-                y = y + 12
-                PlaceDivider()
-                y = y + 6
-            end
+            y = y + 12
+            PlaceDivider()
+            y = y + 6
             local stats = bundle.speciesStats
             local metaText = string.format(
                 "Research: %d slain · %d %s · %d %s",
@@ -1352,10 +1400,10 @@ function LorePanel.Render(resetScroll)
                 #stats.zoneDisplayNames == 1 and "region" or "regions"
             )
             PlaceHeader(
-                bundle.named and ("Species: " .. bundle.species.title) or bundle.species.title,
+                "Species: " .. bundle.species.title,
                 bundle.species.subtitle,
                 metaText,
-                bundle.named ~= nil
+                true
             )
             if not bundle.named then
                 PlaceFacts(bundle.species.facts, BuildObservedRegionFacts(stats))
@@ -1419,14 +1467,15 @@ function LorePanel.Render(resetScroll)
             PlaceAbilities("npc:" .. tostring(currentView.npcID), bundle.namedAbilities, bundle.namedAbilitiesObserved, bundle.namedAbilitiesTotal, namedInsightCtx)
             PlaceSections("npc:" .. tostring(currentView.npcID), bundle.namedSections, namedInsightCtx)
             AddSource(bundle.named.source)
+        elseif bundle.species then
+            local mobName = (bundle.mobData and bundle.mobData.name) or "Unknown Creature"
+            PlaceMissingCreatureLore(mobName, nil, bundle.resolvedNpcID or currentView.npcID)
         end
 
         if bundle.species then
-            if bundle.named then
-                y = y + 12
-                PlaceDivider()
-                y = y + 6
-            end
+            y = y + 12
+            PlaceDivider()
+            y = y + 6
             local stats = bundle.speciesStats
             local metaText = string.format(
                 "Research: %d slain · %d %s · %d %s",
@@ -1437,10 +1486,10 @@ function LorePanel.Render(resetScroll)
                 #stats.zoneDisplayNames == 1 and "region" or "regions"
             )
             PlaceHeader(
-                bundle.named and ("Species: " .. bundle.species.title) or bundle.species.title,
+                "Species: " .. bundle.species.title,
                 bundle.species.subtitle,
                 metaText,
-                bundle.named ~= nil
+                true
             )
             if not bundle.named then
                 PlaceFacts(bundle.species.facts, BuildObservedRegionFacts(stats))
