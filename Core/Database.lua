@@ -183,6 +183,9 @@ function Core.ResetDatabase(preserveSettings)
             NS.LoreEngine.EnsureFieldInsightsInitialized()
         end
     end
+    if NS.Accolades and NS.Accolades.InvalidateCache then
+        NS.Accolades.InvalidateCache()
+    end
     NS.ResetUI()
     if NS.UpdateMinimapButton then
         NS.UpdateMinimapButton()
@@ -200,6 +203,7 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
         return false
     end
 
+    local profStart = NS.Perf and NS.Perf.Start() or nil
     local meta = Core.GetUnitMeta and Core.GetUnitMeta(rawNpcID)
     local finalName = (not Core.IsUnknownMobName(mobName)) and mobName
         or (meta and not Core.IsUnknownMobName(meta.name) and meta.name)
@@ -362,6 +366,17 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
         NS.LoreEngine.SyncMobStudyUnlocks(npcID, entry.name, location.parentMapName, location.zoneName)
     end
 
+    -- Incrementally update per-species stats, discovered subgroups, and mob completion caches
+    -- in O(1) so neither DiffSpeciesUnlocks nor subsequent kills re-scan NS.db.
+    local speciesStatsUpdated = false
+    if NS.LoreEngine and NS.LoreEngine.OnMobKilledIncremental then
+        NS.LoreEngine.OnMobKilledIncremental(npcID, entry, location, matchedSpecies)
+        speciesStatsUpdated = true
+    end
+    if NS.Accolades and NS.Accolades.MarkMobDirty then
+        NS.Accolades.MarkMobDirty(npcID)
+    end
+
     local deferCreatureToast = Core.DispatchKillDiscoveries({
         npcID = npcID,
         entry = entry,
@@ -374,6 +389,7 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
         beforeNamedSectionSnap = beforeNamedSectionSnap,
         matchedSpecies = matchedSpecies,
         beforeSpeciesSnap = beforeSpeciesSnap,
+        speciesStatsUpdated = speciesStatsUpdated,
     })
     if deferCreatureToast then
         pendingCreatureToast[npcID] = true
@@ -393,6 +409,9 @@ function Core.RecordMobKill(rawNpcID, mobName, rank, creatureType, sourceGUID, o
         NS.UpdateUI()
     end
 
+    if NS.Perf and profStart then
+        NS.Perf.Stop("RecordMobKill", profStart)
+    end
     return true, location
 end
 
@@ -461,15 +480,20 @@ function Core.RecordLootDrop(canonicalID, location, itemID, lootQuality, fallbac
     targetEncounter.drops = targetEncounter.drops or {}
     local isNewDrop = not targetEncounter.drops[itemID]
     targetEncounter.drops[itemID] = true
-    if isNewDrop and NS.IsChatDebugEnabled and NS.IsChatDebugEnabled() then
-        local itemName = (NS.GetItemInfo and NS.GetItemInfo(itemID)) or ("Item #" .. tostring(itemID))
-        NS.ChatDebug("Loot", string.format("%s dropped %s (ID %d)", entry.name or ("NPC " .. tostring(canonicalID)), itemName, itemID))
+    if isNewDrop then
+        if NS.Accolades and NS.Accolades.MarkMobDirty then
+            NS.Accolades.MarkMobDirty(canonicalID)
+        end
+        if NS.IsChatDebugEnabled and NS.IsChatDebugEnabled() then
+            local itemName = (NS.GetItemInfo and NS.GetItemInfo(itemID)) or ("Item #" .. tostring(itemID))
+            NS.ChatDebug("Loot", string.format("%s dropped %s (ID %d)", entry.name or ("NPC " .. tostring(canonicalID)), itemName, itemID))
+        end
     end
     if NS.IsSafe(lootQuality) and type(lootQuality) == "number" and NS.globalDB then
         NS.globalDB.itemQualities = NS.globalDB.itemQualities or {}
         NS.globalDB.itemQualities[itemID] = lootQuality
     end
-    return true
+    return true, isNewDrop
 end
 
 -- If an AoE-looted or instanced enemy was logged before its name/rank/type could be read,
@@ -534,6 +558,9 @@ function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType, o
                 if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
                     NS.LoreEngine.InvalidateCache()
                 end
+                if NS.Accolades and NS.Accolades.InvalidateCache then
+                    NS.Accolades.InvalidateCache()
+                end
                 if not deferUI then
                     if NS.Accolades and NS.Accolades.Evaluate then
                         NS.Accolades.Evaluate({ silent = silentToast })
@@ -566,12 +593,17 @@ function Core.UpgradeExistingEntryMetadata(rawNpcID, name, rank, creatureType, o
         end
     end
 
-    if changed and not deferUI then
-        if upgradedName and NS.Accolades and NS.Accolades.Evaluate then
-            NS.Accolades.Evaluate({ silent = silentToast })
+    if changed then
+        if NS.Accolades and NS.Accolades.MarkMobDirty then
+            NS.Accolades.MarkMobDirty(npcID)
         end
-        if NS.UpdateUI then
-            NS.UpdateUI()
+        if not deferUI then
+            if upgradedName and NS.Accolades and NS.Accolades.Evaluate then
+                NS.Accolades.Evaluate({ silent = silentToast })
+            end
+            if NS.UpdateUI then
+                NS.UpdateUI()
+            end
         end
     end
     return changed, upgradedName
@@ -678,6 +710,9 @@ function Core.ResolveUnknownEntries(opts)
         end
         if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
             NS.LoreEngine.InvalidateCache()
+        end
+        if NS.Accolades and NS.Accolades.InvalidateCache then
+            NS.Accolades.InvalidateCache()
         end
         if NS.Accolades and NS.Accolades.Evaluate then
             NS.Accolades.Evaluate({ silent = silent })

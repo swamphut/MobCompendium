@@ -306,3 +306,57 @@ NS.RegisterSlashCommand({
         end
     end,
 })
+
+NS.RegisterSlashCommand({
+    id = "MobCompendiumProf",
+    command = "/mobcprof",
+    usage = "/mobcprof [reset]",
+    description = "Display timing statistics (count, last, avg, max ms) for kills, lore snapshots, accolades, loot, and zone packs.",
+    category = "Preview & Diagnostics",
+    order = 33,
+    handler = function(msg)
+        local arg = (msg or ""):match("^%s*(.-)%s*$"):lower()
+        if arg == "reset" then
+            if NS.Perf and NS.Perf.Reset then
+                NS.Perf.Reset()
+            end
+            print("|cff00ffff[MobC Prof]|r Timing counters reset.")
+            return
+        end
+
+        print("|cff00ffffMobCompendium — Performance Profile:|r")
+        local buckets = (NS.Perf and NS.Perf.GetAll and NS.Perf.GetAll()) or {}
+        local names = {}
+        for name, _ in pairs(buckets) do
+            table.insert(names, name)
+        end
+        table.sort(names)
+
+        if #names == 0 then
+            print("  |cffaaaaaaNo samples recorded yet. Defeat a few enemies and run /mobcprof again.|r")
+        else
+            for _, name in ipairs(names) do
+                local b = buckets[name]
+                local avg = (b.count > 0) and (b.totalMs / b.count) or 0
+                print(string.format(
+                    "  |cffffd24d%-24s|r count=%d  last=%.2fms  avg=%.2fms  max=%.2fms",
+                    name, b.count, b.lastMs, avg, b.maxMs
+                ))
+            end
+        end
+
+        if NS.GetZonePackStats then
+            local st = NS.GetZonePackStats()
+            if st.packedMode then
+                print(string.format(
+                    "  |cff88ccffZone Packs:|r %d/%d hot (cap %d)  loads=%d  evictions=%d",
+                    st.loadedPacks, st.totalPacks, st.maxHotPacks,
+                    st.totalLoads or 0, st.totalEvictions or 0
+                ))
+            else
+                print("  |cff88ccffZone Packs:|r Raw unpacked mode")
+            end
+        end
+        print("  |cff888888Tip: Run '/mobcprof reset' to clear counters before a test pull.|r")
+    end,
+})

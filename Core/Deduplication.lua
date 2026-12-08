@@ -326,6 +326,10 @@ function Core.MergeEntryInto(sourceID, targetID)
             aliasToCanonical[aID] = targetID
         end
     end
+    if NS.Accolades and NS.Accolades.MarkMobDirty then
+        NS.Accolades.MarkMobDirty(sourceID)
+        NS.Accolades.MarkMobDirty(targetID)
+    end
     return true
 end
 
@@ -565,6 +569,9 @@ function Core.DeduplicateExistingEntries()
     Core.RebuildAliasIndex()
 
     if mergedCount > 0 then
+        if NS.Accolades and NS.Accolades.InvalidateCache then
+            NS.Accolades.InvalidateCache()
+        end
         local sampleNames = {}
         for name, _ in pairs(mergedNames) do
             table.insert(sampleNames, name)

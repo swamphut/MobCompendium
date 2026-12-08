@@ -241,7 +241,11 @@ function Core.DispatchKillDiscoveries(ctx)
     end
 
     if ctx.matchedSpecies and ctx.beforeSpeciesSnap and NS.LoreEngine then
-        local newUnlocks = NS.LoreEngine.DiffSpeciesUnlocks(ctx.matchedSpecies.id, ctx.beforeSpeciesSnap)
+        local newUnlocks = NS.LoreEngine.DiffSpeciesUnlocks(
+            ctx.matchedSpecies.id,
+            ctx.beforeSpeciesSnap,
+            ctx.speciesStatsUpdated == true
+        )
         for _, unlock in ipairs(newUnlocks) do
             unlock.npcID = npcID
             local spTitle = ctx.matchedSpecies.title or "Species"

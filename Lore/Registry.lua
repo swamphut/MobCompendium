@@ -179,8 +179,8 @@ local loadedPackCount = 0
 local packClock = 0
 local packOwnerByKey = {}
 
-local MAX_HOT_PACKS = 48
-local TRIM_HOT_PACKS = 36
+local MAX_HOT_PACKS = 64
+local TRIM_HOT_PACKS = 48
 
 local rawDirectIdChunks = nil
 local rawAliasIdChunks = nil
@@ -191,6 +191,17 @@ local rawNameIndexB64 = nil
 local nameIndexStr = nil
 local multiPackSubZones = nil
 local reportedDecodeError = false
+
+-- Session caches avoiding repeated string scans on unindexed names/slugs.
+local namePackLookupCache = {} -- [lowerName] = packID | { p1, p2 } | false
+local namePackLookupCount = 0
+local slugPackLookupCache = {} -- [lowerSlug] = packID | false
+local slugPackLookupCount = 0
+local MAX_INDEX_LOOKUP_CACHE = 4096
+
+-- Diagnostic counters surfaced by /mobclore packs and /mobcprof.
+local totalPackLoads = 0
+local totalPackEvictions = 0
 
 local function DecodeBase64Deflate(b64)
     if type(b64) ~= "string" or b64 == "" then
@@ -270,18 +281,56 @@ local function EnsureNameIndex()
     return nameIndexStr
 end
 
+-- Binary search over a newline-delimited, lexicographically sorted "key=value\n" index string
+-- ("\nkey1=val1\nkey2=val2\n"). Cuts 36,000-line / 763 KB lookups from O(N) scan to ~16 probes
+-- with zero extra table RAM.
+local function BinarySearchLineIndex(idx, targetKey)
+    local len = #idx
+    if len < 3 then
+        return nil
+    end
+    local lo = 2
+    local hi = len - 1
+    while lo <= hi do
+        local mid = math.floor((lo + hi) * 0.5)
+        local lineStart = mid
+        while lineStart > 1 and idx:byte(lineStart - 1) ~= 10 do
+            lineStart = lineStart - 1
+        end
+        local lineEnd = idx:find("\n", lineStart, true) or (len + 1)
+        local eqPos = idx:find("=", lineStart, true)
+        if not eqPos or eqPos >= lineEnd then
+            return nil
+        end
+        local key = idx:sub(lineStart, eqPos - 1)
+        if key == targetKey then
+            return idx:sub(eqPos + 1, lineEnd - 1)
+        elseif key < targetKey then
+            lo = lineEnd + 1
+        else
+            hi = lineStart - 2
+        end
+    end
+    return nil
+end
+
 local function LookupSlugPack(lowerSlug)
     if not slugIndexStr or type(lowerSlug) ~= "string" or lowerSlug == "" then
         return nil
     end
-    local needle = "\n" .. lowerSlug .. "="
-    local startPos, endPos = slugIndexStr:find(needle, 1, true)
-    if not startPos then
-        return nil
+    local cached = slugPackLookupCache[lowerSlug]
+    if cached ~= nil then
+        return cached ~= false and cached or nil
     end
-    local nlPos = slugIndexStr:find("\n", endPos + 1, true)
-    local valStr = nlPos and slugIndexStr:sub(endPos + 1, nlPos - 1) or slugIndexStr:sub(endPos + 1)
-    return tonumber(valStr)
+    local valStr = BinarySearchLineIndex(slugIndexStr, lowerSlug)
+    local packID = valStr and tonumber(valStr) or nil
+    if slugPackLookupCount >= MAX_INDEX_LOOKUP_CACHE then
+        slugPackLookupCache = {}
+        slugPackLookupCount = 0
+    end
+    slugPackLookupCache[lowerSlug] = packID or false
+    slugPackLookupCount = slugPackLookupCount + 1
+    return packID
 end
 
 local function EvictZonePack(packID)
@@ -336,6 +385,7 @@ local function EvictZonePack(packID)
 
     loadedPacks[packID] = nil
     loadedPackCount = math.max(0, loadedPackCount - 1)
+    totalPackEvictions = totalPackEvictions + 1
 end
 
 function NS.PruneZonePacks(maxKeep)
@@ -386,14 +436,21 @@ local function LoadZonePack(packID)
         return false
     end
 
+    local profStart = NS.Perf and NS.Perf.Start() or nil
     local jsonText = DecodeBase64Deflate(b64)
     if not jsonText then
+        if NS.Perf and profStart then
+            NS.Perf.Stop("LoadZonePack", profStart)
+        end
         return false
     end
     if not C_EncodingUtil or not C_EncodingUtil.DeserializeJSON then
         if not reportedDecodeError then
             reportedDecodeError = true
             print("|cffff4444MobCompendium:|r Native C_EncodingUtil.DeserializeJSON unavailable.")
+        end
+        if NS.Perf and profStart then
+            NS.Perf.Stop("LoadZonePack", profStart)
         end
         return false
     end
@@ -402,6 +459,9 @@ local function LoadZonePack(packID)
         if not reportedDecodeError then
             reportedDecodeError = true
             print("|cffff4444MobCompendium:|r Failed to parse zone lore pack #" .. tostring(packID))
+        end
+        if NS.Perf and profStart then
+            NS.Perf.Stop("LoadZonePack", profStart)
         end
         return false
     end
@@ -431,9 +491,13 @@ local function LoadZonePack(packID)
 
     loadedPacks[packID] = record
     loadedPackCount = loadedPackCount + 1
+    totalPackLoads = totalPackLoads + 1
 
     if loadedPackCount > MAX_HOT_PACKS then
         NS.PruneZonePacks(TRIM_HOT_PACKS)
+    end
+    if NS.Perf and profStart then
+        NS.Perf.Stop("LoadZonePack", profStart)
     end
     return true
 end
@@ -450,6 +514,10 @@ function NS.RegisterZonePackIndex(index)
     packByDirectID = nil
     packByAliasID = nil
     nameIndexStr = nil
+    namePackLookupCache = {}
+    namePackLookupCount = 0
+    slugPackLookupCache = {}
+    slugPackLookupCount = 0
 end
 
 function NS.RegisterZonePack(packID, base64Payload)
@@ -519,27 +587,70 @@ function NS.EnsureNamedMobLoaded(idOrKey)
     end
 end
 
+-- Returns the packID owning a numeric npcID (direct or alias) without unpacking it.
+-- Used by batch scanners (e.g. Accolades initial pass) to group reads by packID so the
+-- zone-pack LRU cache never thrashes across randomly-ordered DB iterations.
+function NS.GetPackIDForNpcID(npcID)
+    if totalPackCount == 0 or type(npcID) ~= "number" then
+        return nil
+    end
+    EnsureIDIndex()
+    return packByDirectID[npcID] or packByAliasID[npcID]
+end
+
 function NS.EnsureNamedMobsByNameLoaded(lowerName)
     if totalPackCount == 0 or type(lowerName) ~= "string" or lowerName == "" then
         return
     end
+    local cached = namePackLookupCache[lowerName]
+    if cached ~= nil then
+        if cached == false then
+            return
+        elseif type(cached) == "number" then
+            LoadZonePack(cached)
+        else
+            for i = 1, #cached do
+                LoadZonePack(cached[i])
+            end
+        end
+        return
+    end
+
     local idx = EnsureNameIndex()
     if idx == "" then
         return
     end
-    local needle = "\n" .. lowerName .. "="
-    local startPos, endPos = idx:find(needle, 1, true)
-    if not startPos then
+
+    local packList = BinarySearchLineIndex(idx, lowerName)
+    if namePackLookupCount >= MAX_INDEX_LOOKUP_CACHE then
+        namePackLookupCache = {}
+        namePackLookupCount = 0
+    end
+
+    if not packList then
+        namePackLookupCache[lowerName] = false
+        namePackLookupCount = namePackLookupCount + 1
         return
     end
-    local nlPos = idx:find("\n", endPos + 1, true)
-    local packList = nlPos and idx:sub(endPos + 1, nlPos - 1) or idx:sub(endPos + 1)
+
+    local firstPack = nil
+    local multiPacks = nil
     for numStr in packList:gmatch("(%d+)") do
         local packID = tonumber(numStr)
         if packID then
+            if not firstPack then
+                firstPack = packID
+            elseif not multiPacks then
+                multiPacks = { firstPack, packID }
+            else
+                table.insert(multiPacks, packID)
+            end
             LoadZonePack(packID)
         end
     end
+
+    namePackLookupCache[lowerName] = multiPacks or firstPack or false
+    namePackLookupCount = namePackLookupCount + 1
 end
 
 function NS.EnsureSubZoneLoaded(exactZone)
@@ -616,5 +727,7 @@ function NS.GetZonePackStats()
         totalPacks = totalPackCount,
         loadedPacks = loadedPackCount,
         maxHotPacks = MAX_HOT_PACKS,
+        totalLoads = totalPackLoads,
+        totalEvictions = totalPackEvictions,
     }
 end

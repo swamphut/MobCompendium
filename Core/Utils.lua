@@ -40,6 +40,7 @@ function Core.IsGroupUnitToken(unit)
         return false
     end
     return unit == "player"
+        or unit == "pet"
         or strfind(unit, "^party") ~= nil
         or strfind(unit, "^raid") ~= nil
         or strfind(unit, "^arena") ~= nil
@@ -74,7 +75,7 @@ end
 
 -- Wild battle pets and critters often report "normal" from UnitClassification, so checking
 -- those specialized predicates first keeps them categorized accurately in the rank filter bar.
-function Core.ResolveRank(unitToken)
+function Core.ResolveRank(unitToken, cTypeHint)
     if not NS.IsSafe(unitToken) then
         return "unknown"
     end
@@ -83,7 +84,7 @@ function Core.ResolveRank(unitToken)
         return "wildpet"
     end
 
-    local cType = Core.SafeVal(UnitCreatureType(unitToken))
+    local cType = (cTypeHint ~= nil) and cTypeHint or Core.SafeVal(UnitCreatureType(unitToken))
     if cType == "Critter" then
         return "critter"
     end
@@ -173,8 +174,40 @@ local function GetScenarioDisplayName()
     return nil
 end
 
+local cachedLocation = nil
+local cachedLocMapID = nil
+local cachedLocInstType = nil
+local cachedLocDiffID = nil
+local cachedLocInstID = nil
+
+function Core.InvalidateLocationCache()
+    cachedLocation = nil
+    cachedLocMapID = nil
+    cachedLocInstType = nil
+    cachedLocDiffID = nil
+    cachedLocInstID = nil
+end
+
 function Core.GetLocationData()
     local mapID = C_Map.GetBestMapForUnit("player")
+    local instName, instanceType, difficultyID, _, _, _, _, instanceID = GetInstanceInfo()
+
+    if cachedLocation
+        and cachedLocMapID == mapID
+        and cachedLocInstType == instanceType
+        and cachedLocDiffID == difficultyID
+        and cachedLocInstID == instanceID then
+        return {
+            mapID = cachedLocation.mapID,
+            zoneName = cachedLocation.zoneName,
+            parentMapName = cachedLocation.parentMapName,
+            instType = cachedLocation.instType,
+            shortDiff = cachedLocation.shortDiff,
+            encounterKey = cachedLocation.encounterKey,
+            isInInstance = cachedLocation.isInInstance,
+        }
+    end
+
     local zoneName = "Unknown Zone"
     local parentMapName = nil
 
@@ -185,7 +218,6 @@ function Core.GetLocationData()
         end
     end
 
-    local instName, instanceType, difficultyID, _, _, _, _, instanceID = GetInstanceInfo()
     local isInInstance = NS.IsInstanceType(instanceType)
 
     -- Instances group under the instance name (with individual floors as sub-zones), while
@@ -275,7 +307,7 @@ function Core.GetLocationData()
         encounterKey = baseID .. ":" .. difficultyID
     end
 
-    return {
+    cachedLocation = {
         mapID = mapID,
         zoneName = zoneName,
         parentMapName = parentMapName,
@@ -283,6 +315,20 @@ function Core.GetLocationData()
         shortDiff = shortDiff,
         encounterKey = encounterKey,
         isInInstance = isInInstance,
+    }
+    cachedLocMapID = mapID
+    cachedLocInstType = instanceType
+    cachedLocDiffID = difficultyID
+    cachedLocInstID = instanceID
+
+    return {
+        mapID = cachedLocation.mapID,
+        zoneName = cachedLocation.zoneName,
+        parentMapName = cachedLocation.parentMapName,
+        instType = cachedLocation.instType,
+        shortDiff = cachedLocation.shortDiff,
+        encounterKey = cachedLocation.encounterKey,
+        isInInstance = cachedLocation.isInInstance,
     }
 end
 

@@ -8,6 +8,41 @@ NS.DB_VERSION = 3
 BINDING_NAME_MOBCOMPENDIUM_OPEN_TARGET = "Open Targeted Mob"
 BINDING_NAME_MOBCOMPENDIUM_TOGGLE = "Toggle Mob Compendium"
 
+-- Lightweight timing buckets for /mobcprof diagnostics (debugprofilestop is sub-microsecond).
+NS.Perf = NS.Perf or {}
+local perfBuckets = {}
+
+function NS.Perf.Start()
+    return debugprofilestop and debugprofilestop() or nil
+end
+
+function NS.Perf.Stop(bucket, startMs)
+    if not startMs or not debugprofilestop then
+        return 0
+    end
+    local elapsed = debugprofilestop() - startMs
+    local rec = perfBuckets[bucket]
+    if not rec then
+        rec = { count = 0, totalMs = 0, maxMs = 0, lastMs = 0 }
+        perfBuckets[bucket] = rec
+    end
+    rec.count = rec.count + 1
+    rec.totalMs = rec.totalMs + elapsed
+    rec.lastMs = elapsed
+    if elapsed > rec.maxMs then
+        rec.maxMs = elapsed
+    end
+    return elapsed
+end
+
+function NS.Perf.GetAll()
+    return perfBuckets
+end
+
+function NS.Perf.Reset()
+    perfBuckets = {}
+end
+
 -- Central registry for addon slash commands so every module's commands stay
 -- self-documenting in /mobchelp regardless of load order.
 NS.SLASH_COMMANDS = {}

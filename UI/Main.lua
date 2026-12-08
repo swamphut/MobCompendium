@@ -331,10 +331,9 @@ end
 -- When the window is closed, skip expensive list/panel rebuilds (re-opening calls UpdateUI).
 -- Data events (kills, loot, harvests) share one rebuild per UPDATE_COALESCE_DELAY so an AoE pull
 -- does not rebuild the whole window once per mob; pass immediate = true for user actions.
+-- LoreEngine caches are maintained incrementally by callers (RecordMobKill, merges, insight spends)
+-- rather than wiped blindly here.
 function NS.UpdateUI(immediate)
-    if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
-        NS.LoreEngine.InvalidateCache()
-    end
     if not mainFrame or not mainFrame:IsShown() then
         return
     end

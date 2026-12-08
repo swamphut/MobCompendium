@@ -59,8 +59,11 @@ end
 
 local function OnPlayerEnterWorld()
     ClearCombatCaches()
+    if Core.InvalidateLocationCache then
+        Core.InvalidateLocationCache()
+    end
     if NS.PruneZonePacks then
-        NS.PruneZonePacks(12)
+        NS.PruneZonePacks(16)
     end
     Core.inCombat = Core.SafeVal(UnitAffectingCombat("player")) == true
     -- Snapshot the existing meter segment & per-spell totals so logging in or zoning never
@@ -100,6 +103,9 @@ frame:RegisterEvent("LOOT_READY")
 frame:RegisterEvent("LOOT_OPENED")
 frame:RegisterEvent("LOOT_CLOSED")
 frame:RegisterEvent("BOSS_KILL")
+frame:RegisterEvent("ZONE_CHANGED")
+frame:RegisterEvent("ZONE_CHANGED_INDOORS")
+frame:RegisterEvent("ZONE_CHANGED_NEW_AREA")
 
 frame:SetScript("OnEvent", function(_, event, arg1, arg2, arg3)
     if event == "ADDON_LOADED" then
@@ -176,6 +182,13 @@ frame:SetScript("OnEvent", function(_, event, arg1, arg2, arg3)
 
     if event == "BOSS_KILL" then
         Core.OnBossKill(arg1, arg2)
+        return
+    end
+
+    if event == "ZONE_CHANGED" or event == "ZONE_CHANGED_INDOORS" or event == "ZONE_CHANGED_NEW_AREA" then
+        if Core.InvalidateLocationCache then
+            Core.InvalidateLocationCache()
+        end
         return
     end
 end)

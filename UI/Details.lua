@@ -13,10 +13,91 @@ local userAdjustedCamera = false
 local captureModelFrame = nil
 local lastCaptureNpcID = nil
 local lastCaptureDisplayID = nil
+local pendingDisplayCaptures = {}
+local pendingDisplayCaptureSet = {}
+local displayCaptureAttempted = {}
+local displayCaptureTimer = nil
+local displayCaptureCombatWatcher = nil
 
--- Captures and caches a creature's local DisplayID in NS.db while the creature is
--- warm in the client cache (e.g., on kill), so future Compendium views can use SetDisplayInfo()
--- reliably even after WoW patches or restarts wipe creaturecache.wdb.
+local function IsPlayerInCombatForCapture()
+    if InCombatLockdown and InCombatLockdown() then
+        return true
+    end
+    return NS.Core and NS.Core.inCombat == true
+end
+
+local function ProcessNextDisplayCapture()
+    displayCaptureTimer = nil
+    if #pendingDisplayCaptures == 0 then
+        return
+    end
+    if IsPlayerInCombatForCapture() then
+        return
+    end
+
+    local npcID = table.remove(pendingDisplayCaptures, 1)
+    pendingDisplayCaptureSet[npcID] = nil
+
+    local canonical = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+    local entry = NS.db and NS.db[canonical]
+    if entry and not (type(entry.displayID) == "number" and entry.displayID > 0) then
+        local profStart = NS.Perf and NS.Perf.Start() or nil
+        if not captureModelFrame then
+            captureModelFrame = CreateFrame("PlayerModel", nil, UIParent)
+            captureModelFrame:SetSize(1, 1)
+            captureModelFrame:SetAlpha(0)
+            captureModelFrame:Hide()
+        end
+        -- The frame is reused, so a SetCreature that fails (creature not cached) would otherwise
+        -- leave the previous kill's model in place and save it onto this creature permanently.
+        captureModelFrame:ClearModel()
+        pcall(captureModelFrame.SetCreature, captureModelFrame, npcID)
+        if captureModelFrame.GetDisplayInfo then
+            local ok, dispID = pcall(captureModelFrame.GetDisplayInfo, captureModelFrame)
+            if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
+                -- Same ID as the previous, different creature is either a shared model or a stale read.
+                -- Skipping is harmless: the Details view captures it on first open instead.
+                local looksStale = (dispID == lastCaptureDisplayID and npcID ~= lastCaptureNpcID)
+                lastCaptureNpcID = npcID
+                lastCaptureDisplayID = dispID
+                if not looksStale then
+                    entry.displayID = dispID
+                end
+            end
+        end
+        if NS.Perf and profStart then
+            NS.Perf.Stop("DisplayCapture", profStart)
+        end
+    end
+
+    if #pendingDisplayCaptures > 0 and C_Timer and C_Timer.NewTimer then
+        displayCaptureTimer = C_Timer.NewTimer(0.5, ProcessNextDisplayCapture)
+    end
+end
+
+local function ScheduleDisplayCaptureDrain()
+    if displayCaptureTimer or #pendingDisplayCaptures == 0 then
+        return
+    end
+    if IsPlayerInCombatForCapture() then
+        if not displayCaptureCombatWatcher then
+            displayCaptureCombatWatcher = CreateFrame("Frame")
+            displayCaptureCombatWatcher:RegisterEvent("PLAYER_REGEN_ENABLED")
+            displayCaptureCombatWatcher:SetScript("OnEvent", function()
+                if #pendingDisplayCaptures > 0 then
+                    ScheduleDisplayCaptureDrain()
+                end
+            end)
+        end
+        return
+    end
+    if C_Timer and C_Timer.NewTimer then
+        displayCaptureTimer = C_Timer.NewTimer(0.5, ProcessNextDisplayCapture)
+    end
+end
+
+-- Queues a creature's local DisplayID for out-of-combat background capture so PlayerModel:SetCreature()
+-- never blocks a combat death frame, and each uncached creature is attempted at most once per session.
 function NS.CaptureCreatureDisplayID(npcID)
     if type(npcID) ~= "number" or not NS.db then
         return
@@ -26,29 +107,13 @@ function NS.CaptureCreatureDisplayID(npcID)
     if not entry or (type(entry.displayID) == "number" and entry.displayID > 0) then
         return
     end
-    if not captureModelFrame then
-        captureModelFrame = CreateFrame("PlayerModel", nil, UIParent)
-        captureModelFrame:SetSize(1, 1)
-        captureModelFrame:SetAlpha(0)
-        captureModelFrame:Hide()
+    if displayCaptureAttempted[canonical] or pendingDisplayCaptureSet[npcID] then
+        return
     end
-    -- The frame is reused, so a SetCreature that fails (creature not cached) would otherwise
-    -- leave the previous kill's model in place and save it onto this creature permanently.
-    captureModelFrame:ClearModel()
-    pcall(captureModelFrame.SetCreature, captureModelFrame, npcID)
-    if captureModelFrame.GetDisplayInfo then
-        local ok, dispID = pcall(captureModelFrame.GetDisplayInfo, captureModelFrame)
-        if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
-            -- Same ID as the previous, different creature is either a shared model or a stale read.
-            -- Skipping is harmless: the Details view captures it on first open instead.
-            local looksStale = (dispID == lastCaptureDisplayID and npcID ~= lastCaptureNpcID)
-            lastCaptureNpcID = npcID
-            lastCaptureDisplayID = dispID
-            if not looksStale then
-                entry.displayID = dispID
-            end
-        end
-    end
+    displayCaptureAttempted[canonical] = true
+    pendingDisplayCaptureSet[npcID] = true
+    table.insert(pendingDisplayCaptures, npcID)
+    ScheduleDisplayCaptureDrain()
 end
 
 local HEADER_HEIGHT = 82
@@ -935,6 +1000,13 @@ function NS.UI.Details.ShowMob(npcID, filterParent, filterZone, isInstance)
 end
 
 function NS.UI.Details.Reset()
+    pendingDisplayCaptures = {}
+    pendingDisplayCaptureSet = {}
+    displayCaptureAttempted = {}
+    if displayCaptureTimer then
+        displayCaptureTimer:Cancel()
+        displayCaptureTimer = nil
+    end
     if not nameText then
         return
     end

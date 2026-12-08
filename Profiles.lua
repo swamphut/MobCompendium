@@ -338,8 +338,13 @@ local function OnProfileChanged()
         end
     end
 
-    if NS.Accolades and NS.Accolades.Evaluate then
-        NS.Accolades.Evaluate({ silent = true })
+    if NS.Accolades then
+        if NS.Accolades.InvalidateCache then
+            NS.Accolades.InvalidateCache()
+        end
+        if NS.Accolades.Evaluate then
+            NS.Accolades.Evaluate({ silent = true })
+        end
     end
 
     if NS.ResetUI then

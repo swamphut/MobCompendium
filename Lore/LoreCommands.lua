@@ -25,8 +25,8 @@ NS.RegisterSlashCommand({
             local st = NS.GetZonePackStats()
             if st.packedMode then
                 print(string.format(
-                    "|cff00ffff[MobC Lore]|r Packed zone mode active: %d / %d zone packs currently unpacked (LRU cap: %d).",
-                    st.loadedPacks, st.totalPacks, st.maxHotPacks
+                    "|cff00ffff[MobC Lore]|r Packed zone mode active: %d / %d zone packs currently unpacked (LRU cap: %d, total loads: %d, evictions: %d).",
+                    st.loadedPacks, st.totalPacks, st.maxHotPacks, st.totalLoads or 0, st.totalEvictions or 0
                 ))
             else
                 print("|cff00ffff[MobC Lore]|r Running in raw unpacked zone mode.")

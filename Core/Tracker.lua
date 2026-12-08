@@ -183,12 +183,23 @@ end
 -- Unit Metadata & Engagement Checks
 -- =========================================================================
 
-function Core.CacheUnitMetadata(unit, npcID)
-    local name = Core.SafeUnitName(unit)
-    local rank = Core.ResolveRank(unit)
-    local cType = Core.SafeVal(UnitCreatureType(unit))
+local META_REFRESH_INTERVAL = 5
 
+function Core.CacheUnitMetadata(unit, npcID)
+    local now = GetTime()
     local existing = npcMetaCache[npcID]
+    -- High-frequency UNIT_HEALTH/UNIT_FLAGS ticks hit the same creature hundreds of times per
+    -- pull; once we have complete metadata, skip redundant API reads and DB upgrade loops.
+    if existing and existing.name and existing.rank and existing.rank ~= "unknown" and existing.type
+        and (now - (existing.lastSeen or 0)) < META_REFRESH_INTERVAL then
+        existing.lastSeen = now
+        return existing
+    end
+
+    local name = Core.SafeUnitName(unit)
+    local cType = Core.SafeVal(UnitCreatureType(unit))
+    local rank = Core.ResolveRank(unit, cType)
+
     if not existing then
         existing = {}
         npcMetaCache[npcID] = existing
@@ -205,7 +216,7 @@ function Core.CacheUnitMetadata(unit, npcID)
     if cType then
         existing.type = cType
     end
-    existing.lastSeen = GetTime()
+    existing.lastSeen = now
 
     Core.UpgradeExistingEntryMetadata(npcID, existing.name, existing.rank, existing.type)
     return existing
@@ -369,6 +380,11 @@ function Core.ObserveUnit(unit)
         return
     end
 
+    local isDead = Core.SafeVal(UnitIsDead(unit))
+    if isDead == true and killedGUIDs[guid] then
+        return
+    end
+
     -- Filter out friendly NPCs while still allowing hostile/neutral corpses whose canAttack flag
     -- may flip false upon death.
     local canAttack = Core.SafeVal(UnitCanAttack("player", unit))
@@ -378,7 +394,6 @@ function Core.ObserveUnit(unit)
     end
 
     local meta = Core.CacheUnitMetadata(unit, npcID)
-    local isDead = Core.SafeVal(UnitIsDead(unit))
 
     if isDead == true then
         TryConfirmKillFromUnit(unit, guid, npcID, meta)
@@ -386,9 +401,10 @@ function Core.ObserveUnit(unit)
     end
 
     if canAttack == true then
+        local now = GetTime()
         if not seenAliveGUIDs[guid] then
             seenAliveGUIDs[guid] = {
-                time = GetTime(),
+                time = now,
                 location = Core.CaptureOriginLocation and Core.CaptureOriginLocation() or nil,
             }
         end
@@ -399,6 +415,11 @@ function Core.ObserveUnit(unit)
 
         if unit == "target" then
             lastTargetGUID = guid
+        end
+
+        local existingEng = engagedGUIDs[guid]
+        if existingEng and (now - (existingEng.time or 0)) < 1.0 then
+            return
         end
 
         if Core.IsUnitEngagedWithGroup(unit) then
@@ -544,11 +565,15 @@ function Core.OnLootAvailable()
         return
     end
 
+    local profStart = NS.Perf and NS.Perf.Start() or nil
     local location = Core.GetLocationData()
     local foundNewData = false
     local isNonKillLoot = (GetTime() - lastNonKillLootCastTime) < NON_KILL_LOOT_WINDOW
     -- Pickpocket loot is a generic class table, not something the creature drops.
     if isNonKillLoot and lastNonKillLootIsPickPocket then
+        if NS.Perf and profStart then
+            NS.Perf.Stop("OnLootAvailable", profStart)
+        end
         return
     end
 
@@ -601,9 +626,12 @@ function Core.OnLootAvailable()
                             local killRecord = killedGUIDs[sourceGUID]
                             local dropLocation = (type(killRecord) == "table" and killRecord.encounterKey and killRecord) or location
 
-                            if Core.RecordLootDrop(canonicalID, dropLocation, itemID, lootQuality, fallbackRank, fallbackType) then
+                            local recorded, isNewDrop = Core.RecordLootDrop(canonicalID, dropLocation, itemID, lootQuality, fallbackRank, fallbackType)
+                            if recorded then
                                 lootCache[sourceGUID][itemID] = true
-                                foundNewData = true
+                                if isNewDrop then
+                                    foundNewData = true
+                                end
                             end
                         end
                     end
@@ -619,5 +647,8 @@ function Core.OnLootAvailable()
         if NS.UpdateUI then
             NS.UpdateUI()
         end
+    end
+    if NS.Perf and profStart then
+        NS.Perf.Stop("OnLootAvailable", profStart)
     end
 end

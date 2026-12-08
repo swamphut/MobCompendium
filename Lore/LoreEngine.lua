@@ -7,17 +7,34 @@ NS.LoreEngine = NS.LoreEngine or {}
 
 local LoreEngine = NS.LoreEngine
 
--- Cached per-species stats derived from NS.db; invalidated whenever
--- a new kill is recorded or the database is reset.
+-- Cached per-species stats derived from NS.db; updated incrementally on kills and
+-- invalidated on merges, renames, resets, or profile switches.
 local speciesStatsCache = {}
 local allSpeciesStatsBuilt = false
 local mobToSpeciesCache = {}
 local mobToSpeciesCacheName = {} -- [npcID] = name the cached species was resolved with
 local speciesScheduleCache = {}
-local mobCompletionCache = {}
+local mobOwnCompletionCache = {} -- [npcID] = { [ctxKey] = { hasNamed, mobComplete, speciesID } }
 local speciesCompletionCache = {}
 local speciesMatchCache = {}
 local lowerSpellNameCache = {}
+
+-- Word-token / ID / subgroup indexes for O(words) Tier-2 & Tier-3 Species resolution.
+local speciesIndexBuilt = false
+local speciesByNpcID = {}
+local speciesByFirstWord = {}
+local speciesBySubgroupName = {}
+local speciesFallbackKeywords = {}
+
+-- Cached subgroup matchers, per-mob lowercase subgroup strings, and discovered-subgroup sets.
+local subgroupMatchCache = {}
+local mobSubgroupFieldsCache = {}
+local discoveredSubgroupsCache = {}
+
+-- Memoized zone normalization (bounded) to avoid repeated gsub/lower churn on hot paths.
+local normalizeZoneCache = {}
+local normalizeZoneCacheCount = 0
+local MAX_NORMALIZE_ZONE_CACHE = 2048
 
 -- =========================================================================
 -- Normalization Helpers
@@ -29,6 +46,10 @@ function LoreEngine.NormalizeZone(zoneName)
     if type(zoneName) ~= "string" then
         return ""
     end
+    local cached = normalizeZoneCache[zoneName]
+    if cached ~= nil then
+        return cached
+    end
     local s = zoneName:lower()
     -- Strip trailing difficulty brackets like " [N]", " [H]", " [M]", " [LFR]".
     s = s:gsub("%s*%[[^%]]+%]%s*$", "")
@@ -36,6 +57,12 @@ function LoreEngine.NormalizeZone(zoneName)
     s = s:match("^%s*(.-)%s*$") or ""
     -- Strip leading English article "the " so "The Wandering Isle" == "Wandering Isle".
     s = s:gsub("^the%s+", "")
+    if normalizeZoneCacheCount >= MAX_NORMALIZE_ZONE_CACHE then
+        normalizeZoneCache = {}
+        normalizeZoneCacheCount = 0
+    end
+    normalizeZoneCache[zoneName] = s
+    normalizeZoneCacheCount = normalizeZoneCacheCount + 1
     return s
 end
 
@@ -111,11 +138,19 @@ end
 function LoreEngine.InvalidateCache(fullReset)
     speciesStatsCache = {}
     allSpeciesStatsBuilt = false
-    mobCompletionCache = {}
+    mobOwnCompletionCache = {}
     speciesCompletionCache = {}
+    discoveredSubgroupsCache = {}
     if fullReset then
         mobToSpeciesCache = {}
         mobToSpeciesCacheName = {}
+        mobSubgroupFieldsCache = {}
+    end
+end
+
+function LoreEngine.InvalidateMobCompletion(npcID)
+    if npcID ~= nil then
+        mobOwnCompletionCache[npcID] = nil
     end
 end
 
@@ -123,6 +158,8 @@ function LoreEngine.InvalidateMobSpecies(npcID)
     if npcID ~= nil then
         mobToSpeciesCache[npcID] = nil
         mobToSpeciesCacheName[npcID] = nil
+        mobSubgroupFieldsCache[npcID] = nil
+        mobOwnCompletionCache[npcID] = nil
     end
 end
 
@@ -386,6 +423,66 @@ local function GetSpeciesMatchCache(species)
     return entry
 end
 
+-- Builds one-time O(1) / O(words) lookup tables across all registered Species so resolving
+-- an unindexed creature inspects 0-3 candidate species instead of scanning all 1,019 species.
+local function EnsureSpeciesSearchIndex()
+    if speciesIndexBuilt then
+        return
+    end
+    speciesByNpcID = {}
+    speciesByFirstWord = {}
+    speciesBySubgroupName = {}
+    speciesFallbackKeywords = {}
+
+    local lore = NS.Lore
+    if lore and lore.Species then
+        for _, species in pairs(lore.Species) do
+            if type(species.npcIDs) == "table" then
+                for _, id in ipairs(species.npcIDs) do
+                    if type(id) == "number" and not speciesByNpcID[id] then
+                        speciesByNpcID[id] = species
+                    end
+                end
+            end
+
+            local mc = GetSpeciesMatchCache(species)
+            if mc.keywords then
+                local seenWords = {}
+                local addedFallback = false
+                for _, kw in ipairs(mc.keywords) do
+                    local firstWord = kw.lower:match("^%w+")
+                    if firstWord then
+                        if not seenWords[firstWord] then
+                            seenWords[firstWord] = true
+                            local list = speciesByFirstWord[firstWord]
+                            if not list then
+                                list = {}
+                                speciesByFirstWord[firstWord] = list
+                            end
+                            table.insert(list, species)
+                        end
+                    elseif not addedFallback then
+                        addedFallback = true
+                        table.insert(speciesFallbackKeywords, species)
+                    end
+                end
+            end
+
+            if mc.subgroups then
+                for coreName, _ in pairs(mc.subgroups) do
+                    local list = speciesBySubgroupName[coreName]
+                    if not list then
+                        list = {}
+                        speciesBySubgroupName[coreName] = list
+                    end
+                    table.insert(list, species)
+                end
+            end
+        end
+    end
+    speciesIndexBuilt = true
+end
+
 -- Resolves a creature to its Species/Faction lore entry:
 --   1. Explicit link from Lore/Zones/*.lua (`named.species`, including alias/name-matched entries)
 --   2. Explicit `npcIDs` list on a Species entry
@@ -422,63 +519,76 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
         end
     end
 
-    local lowerName = type(resolvedName) == "string" and resolvedName:lower() or ""
-    local mobType = creatureTypeOverride or GetMobCreatureType(npcID)
-    local lowerType = (type(mobType) == "string" and mobType ~= "") and mobType:lower() or nil
+    EnsureSpeciesSearchIndex()
 
+    -- Tier 2: Explicit npcID whitelist on a species entry (O(1) hash lookup).
+    if npcID and speciesByNpcID[npcID] then
+        local sp = speciesByNpcID[npcID]
+        mobToSpeciesCache[npcID] = sp
+        mobToSpeciesCacheName[npcID] = resolvedName
+        return Normalize(sp)
+    end
+
+    local lowerName = type(resolvedName) == "string" and resolvedName:lower() or ""
     local bestSpecies = nil
     local bestScore = 0
 
-    if lore.Species then
-        for _, species in pairs(lore.Species) do
-            -- Tier 2: Explicit npcID whitelist on the species entry.
-            if npcID and type(species.npcIDs) == "table" then
-                for _, id in ipairs(species.npcIDs) do
-                    if id == npcID then
-                        mobToSpeciesCache[npcID] = species
-                        mobToSpeciesCacheName[npcID] = resolvedName
-                        return Normalize(species)
-                    end
-                end
+    if lowerName ~= "" then
+        local mobType = creatureTypeOverride or GetMobCreatureType(npcID)
+        local lowerType = (type(mobType) == "string" and mobType ~= "") and mobType:lower() or nil
+        local checked = {}
+
+        local function EvaluateCandidateList(list)
+            if not list then
+                return
             end
-
-            -- Tier 3: Keyword match against creature name (longest keyword wins),
-            -- guarded by optional creatureTypes and excludeKeywords to avoid false positives.
-            if lowerName ~= "" then
-                local mc = GetSpeciesMatchCache(species)
-                local typeOK = (not mc.allowedTypes) or (not lowerType) or (mc.allowedTypes[lowerType] == true)
-                if typeOK then
-                    local excluded = false
-                    if mc.excludes then
-                        for _, ex in ipairs(mc.excludes) do
-                            if lowerName == ex.lower or lowerName:find(ex.pattern) ~= nil then
-                                excluded = true
-                                break
-                            end
-                        end
-                    end
-
-                    if not excluded then
-                        if mc.keywords then
-                            for _, kw in ipairs(mc.keywords) do
-                                if kw.len > bestScore and (lowerName == kw.lower or lowerName:find(kw.pattern) ~= nil) then
-                                    bestSpecies = species
-                                    bestScore = kw.len
+            for i = 1, #list do
+                local species = list[i]
+                if not checked[species] then
+                    checked[species] = true
+                    local mc = GetSpeciesMatchCache(species)
+                    local typeOK = (not mc.allowedTypes) or (not lowerType) or (mc.allowedTypes[lowerType] == true)
+                    if typeOK then
+                        local excluded = false
+                        if mc.excludes then
+                            for _, ex in ipairs(mc.excludes) do
+                                if lowerName == ex.lower or lowerName:find(ex.pattern) ~= nil then
+                                    excluded = true
+                                    break
                                 end
                             end
                         end
-                        -- Also allow an exact full-name match against a species' documented sub-types/sub-groups
-                        -- (e.g. "Lake Strider" or "Water Pincer" matching Water strider's Types list).
-                        if mc.subgroups then
-                            local subLen = mc.subgroups[lowerName]
-                            if subLen and subLen > bestScore then
-                                bestSpecies = species
-                                bestScore = subLen
+
+                        if not excluded then
+                            if mc.keywords then
+                                for _, kw in ipairs(mc.keywords) do
+                                    if kw.len > bestScore and (lowerName == kw.lower or lowerName:find(kw.pattern) ~= nil) then
+                                        bestSpecies = species
+                                        bestScore = kw.len
+                                    end
+                                end
+                            end
+                            -- Also allow an exact full-name match against a species' documented sub-types/sub-groups
+                            -- (e.g. "Lake Strider" or "Water Pincer" matching Water strider's Types list).
+                            if mc.subgroups then
+                                local subLen = mc.subgroups[lowerName]
+                                if subLen and subLen > bestScore then
+                                    bestSpecies = species
+                                    bestScore = subLen
+                                end
                             end
                         end
                     end
                 end
             end
+        end
+
+        for word in lowerName:gmatch("%w+") do
+            EvaluateCandidateList(speciesByFirstWord[word])
+        end
+        EvaluateCandidateList(speciesBySubgroupName[lowerName])
+        if #speciesFallbackKeywords > 0 then
+            EvaluateCandidateList(speciesFallbackKeywords)
         end
     end
 
@@ -589,64 +699,99 @@ local EMPTY_SPECIES_STATS = {
 
 -- Builds per-species kill/zone stats for ALL encountered species in ONE single pass over
 -- NS.db, turning O(TotalSpecies * SlainMobs) lookups into O(SlainMobs) + O(1) reads.
+-- After the initial pass, RecordMobKill updates affected species incrementally in O(1) via
+-- LoreEngine.OnMobKilledIncremental so kills never re-scan NS.db.
 local function EnsureAllSpeciesStats()
     if allSpeciesStatsBuilt then
         return speciesStatsCache
     end
 
     speciesStatsCache = {}
-    local seenDisplayBySpecies = {}
 
     if NS.db then
-        for id, mobData in pairs(NS.db) do
-            if type(id) == "number" and type(mobData) == "table" then
-                local matched = LoreEngine.ResolveSpeciesForMob(id, mobData.name)
-                if matched and matched.id then
-                    local spID = matched.id
-                    local stats = speciesStatsCache[spID]
-                    if not stats then
-                        stats = {
-                            totalKills = 0,
-                            uniqueMobs = 0,
-                            mobIDs = {},
-                            zones = {},
-                            killsByZone = {},
-                            zoneDisplayNames = {},
-                            discovered = true,
-                        }
-                        speciesStatsCache[spID] = stats
-                        seenDisplayBySpecies[spID] = {}
-                    end
+        -- Group numeric npcIDs by zone packID when packed mode is active so building
+        -- species stats across many zones unpacks each zone pack at most once.
+        local orderedIDs = nil
+        if NS.GetPackIDForNpcID then
+            orderedIDs = {}
+            local packOf = {}
+            for id, mobData in pairs(NS.db) do
+                if type(id) == "number" and type(mobData) == "table" then
+                    table.insert(orderedIDs, id)
+                    packOf[id] = NS.GetPackIDForNpcID(id) or 0
+                end
+            end
+            table.sort(orderedIDs, function(a, b)
+                local pa, pb = packOf[a], packOf[b]
+                if pa ~= pb then
+                    return pa < pb
+                end
+                return a < b
+            end)
+        end
 
-                    stats.uniqueMobs = stats.uniqueMobs + 1
-                    stats.mobIDs[id] = true
+        local function ProcessMob(id, mobData)
+            local matched = LoreEngine.ResolveSpeciesForMob(id, mobData.name)
+            if not (matched and matched.id) then
+                return
+            end
+            local spID = matched.id
+            local stats = speciesStatsCache[spID]
+            if not stats then
+                stats = {
+                    totalKills = 0,
+                    uniqueMobs = 0,
+                    mobIDs = {},
+                    zones = {},
+                    killsByZone = {},
+                    zoneDisplayNames = {},
+                    _seenDisplayZones = {},
+                    discovered = true,
+                }
+                speciesStatsCache[spID] = stats
+            end
 
-                    if mobData.encounters then
-                        local seenDisplayZones = seenDisplayBySpecies[spID]
-                        for _, enc in pairs(mobData.encounters) do
-                            local encKills = enc.kills or 0
-                            stats.totalKills = stats.totalKills + encKills
+            stats.uniqueMobs = stats.uniqueMobs + 1
+            stats.mobIDs[id] = true
 
-                            -- Deduplicate normalized zone keys per encounter so parentMap == zoneName
-                            -- never double-counts kills for the same region.
-                            local countedThisEnc = {}
-                            local rawZones = { enc.zoneName, enc.parentMap }
-                            for _, z in ipairs(rawZones) do
-                                local norm = LoreEngine.NormalizeZone(z)
-                                if norm ~= "" and norm ~= "general" and norm ~= "unknown zone" and norm ~= "unknown region" then
-                                    stats.zones[norm] = true
-                                    if not countedThisEnc[norm] then
-                                        countedThisEnc[norm] = true
-                                        stats.killsByZone[norm] = (stats.killsByZone[norm] or 0) + encKills
-                                    end
-                                    if not seenDisplayZones[norm] then
-                                        seenDisplayZones[norm] = true
-                                        table.insert(stats.zoneDisplayNames, z)
-                                    end
-                                end
+            if mobData.encounters then
+                local seenDisplayZones = stats._seenDisplayZones
+                for _, enc in pairs(mobData.encounters) do
+                    local encKills = enc.kills or 0
+                    stats.totalKills = stats.totalKills + encKills
+
+                    -- Deduplicate normalized zone keys per encounter so parentMap == zoneName
+                    -- never double-counts kills for the same region.
+                    local countedThisEnc = {}
+                    local z1, z2 = enc.zoneName, enc.parentMap
+                    for idx = 1, 2 do
+                        local z = (idx == 1) and z1 or z2
+                        local norm = LoreEngine.NormalizeZone(z)
+                        if norm ~= "" and norm ~= "general" and norm ~= "unknown zone" and norm ~= "unknown region" then
+                            stats.zones[norm] = true
+                            if not countedThisEnc[norm] then
+                                countedThisEnc[norm] = true
+                                stats.killsByZone[norm] = (stats.killsByZone[norm] or 0) + encKills
+                            end
+                            if not seenDisplayZones[norm] then
+                                seenDisplayZones[norm] = true
+                                table.insert(stats.zoneDisplayNames, z)
                             end
                         end
                     end
+                end
+            end
+        end
+
+        if orderedIDs then
+            for i = 1, #orderedIDs do
+                local id = orderedIDs[i]
+                ProcessMob(id, NS.db[id])
+            end
+        else
+            for id, mobData in pairs(NS.db) do
+                if type(id) == "number" and type(mobData) == "table" then
+                    ProcessMob(id, mobData)
                 end
             end
         end
@@ -1622,7 +1767,7 @@ function LoreEngine.SyncMobStudyUnlocks(npcID, mobName, filterParent, filterZone
     end
 
     if changed then
-        LoreEngine.InvalidateCache()
+        LoreEngine.InvalidateMobCompletion(resolvedID)
     end
     return changed
 end
@@ -1631,38 +1776,87 @@ end
 -- Sub-Group Discovery (Broods / Tribes / Clans / Types — Zero Zone Spoilers)
 -- =========================================================================
 
-local function GetSubgroupNameKeywords(subgroup)
-    local nameKeywords = {}
+-- Precompiles each subgroup's keyword matchers and normalized zone names once so repeated
+-- discovery checks never allocate tables or re-run EscapePattern/StripSubgroupSuffix.
+local function GetSubgroupMatchCache(subgroup)
+    local cached = subgroupMatchCache[subgroup]
+    if cached then
+        return cached
+    end
+
+    local matchers = {}
     local coreName = StripSubgroupSuffix(subgroup.name)
     if coreName ~= "" then
-        table.insert(nameKeywords, coreName)
+        table.insert(matchers, {
+            lower = coreName,
+            pattern = "%f[%w]" .. EscapePattern(coreName) .. "%f[%W]",
+        })
     end
     if type(subgroup.keywords) == "table" then
         for _, kw in ipairs(subgroup.keywords) do
             if type(kw) == "string" and kw ~= "" then
-                table.insert(nameKeywords, kw:lower())
+                local lkw = kw:lower()
+                table.insert(matchers, {
+                    lower = lkw,
+                    pattern = "%f[%w]" .. EscapePattern(lkw) .. "%f[%W]",
+                })
             end
         end
     end
-    return nameKeywords
+
+    local normZones = nil
+    if not subgroup.requireName and type(subgroup.zones) == "table" and #subgroup.zones > 0 then
+        normZones = {}
+        for _, z in ipairs(subgroup.zones) do
+            local nz = LoreEngine.NormalizeZone(z)
+            if nz ~= "" then
+                table.insert(normZones, nz)
+            end
+        end
+        if #normZones == 0 then
+            normZones = nil
+        end
+    end
+
+    cached = {
+        matchers = matchers,
+        normZones = normZones,
+    }
+    subgroupMatchCache[subgroup] = cached
+    return cached
 end
 
-local function DoesMobMatchSubgroupKeywords(nameKeywords, mobName, named)
-    if #nameKeywords == 0 then
-        return false
-    end
-    local lowerMobName = type(mobName) == "string" and mobName:lower() or ""
-    local lowerSub = named and type(named.subtitle) == "string" and named.subtitle:lower() or ""
-    local lowerSpeciesSlug = named and type(named.species) == "string" and named.species:lower():gsub("_", " ") or ""
-
-    for _, kw in ipairs(nameKeywords) do
-        if (lowerMobName ~= "" and MatchesKeyword(lowerMobName, kw))
-            or (lowerSub ~= "" and MatchesKeyword(lowerSub, kw))
-            or (lowerSpeciesSlug ~= "" and MatchesKeyword(lowerSpeciesSlug, kw)) then
+local function FieldsMatchSubgroupCache(sgCache, lowerMobName, lowerSub, lowerSpeciesSlug)
+    local matchers = sgCache.matchers
+    for i = 1, #matchers do
+        local m = matchers[i]
+        local kw = m.lower
+        local pat = m.pattern
+        if (lowerMobName ~= "" and (lowerMobName == kw or lowerMobName:find(pat) ~= nil))
+            or (lowerSub ~= "" and (lowerSub == kw or lowerSub:find(pat) ~= nil))
+            or (lowerSpeciesSlug ~= "" and (lowerSpeciesSlug == kw or lowerSpeciesSlug:find(pat) ~= nil)) then
             return true
         end
     end
     return false
+end
+
+-- Caches the 3 tiny lowercase strings a mob contributes to subgroup matching so repeated
+-- subgroup checks never call GetNamedMob() or unpack evicted zone packs.
+local function GetMobSubgroupFields(mobID)
+    local cached = mobSubgroupFieldsCache[mobID]
+    if cached then
+        return cached
+    end
+    local mobData = NS.db and NS.db[mobID]
+    local named = LoreEngine.GetNamedMob(mobID, mobData and mobData.name)
+    cached = {
+        name = (mobData and type(mobData.name) == "string") and mobData.name:lower() or "",
+        subtitle = (named and type(named.subtitle) == "string") and named.subtitle:lower() or "",
+        speciesSlug = (named and type(named.species) == "string") and named.species:lower():gsub("_", " ") or "",
+    }
+    mobSubgroupFieldsCache[mobID] = cached
+    return cached
 end
 
 -- Checks whether a species sub-group (brood, tribe, clan, type) has been discovered by
@@ -1673,29 +1867,162 @@ function LoreEngine.IsSubgroupDiscovered(speciesID, subgroup, stats)
     end
 
     local resolvedStats = stats or LoreEngine.GetSpeciesStats(speciesID)
+    local sgCache = GetSubgroupMatchCache(subgroup)
 
-    -- 1. Check slain mob names (and explicit NamedMobs affiliations/subtitles/species aliases) in this species.
-    local nameKeywords = GetSubgroupNameKeywords(subgroup)
-    if #nameKeywords > 0 and resolvedStats and resolvedStats.mobIDs then
-        for mobID, _ in pairs(resolvedStats.mobIDs) do
-            local mobData = NS.db and NS.db[mobID]
-            local named = LoreEngine.GetNamedMob(mobID)
-            if DoesMobMatchSubgroupKeywords(nameKeywords, mobData and mobData.name, named) then
+    -- 1. Check discovered zones first (O(zones) hash lookup, avoids scanning mobIDs at all).
+    if sgCache.normZones and resolvedStats and resolvedStats.zones then
+        local zones = resolvedStats.zones
+        for i = 1, #sgCache.normZones do
+            if zones[sgCache.normZones[i]] then
                 return true
             end
         end
     end
 
-    -- 2. Check discovered zones (unless subgroup explicitly requires a name match).
-    if not subgroup.requireName and type(subgroup.zones) == "table" and resolvedStats and resolvedStats.zones then
-        for _, z in ipairs(subgroup.zones) do
-            if resolvedStats.zones[LoreEngine.NormalizeZone(z)] then
+    -- 2. Check slain mob names & cached NamedMob affiliations/subtitles/species aliases.
+    if #sgCache.matchers > 0 and resolvedStats and resolvedStats.mobIDs then
+        for mobID, _ in pairs(resolvedStats.mobIDs) do
+            local fields = GetMobSubgroupFields(mobID)
+            if FieldsMatchSubgroupCache(sgCache, fields.name, fields.subtitle, fields.speciesSlug) then
                 return true
             end
         end
     end
 
     return false
+end
+
+-- Returns a cached set { [subgroupIndex] = true } of discovered subgroups for `species`.
+-- Built once per species, then updated incrementally on kills in O(undiscovered subgroups).
+local function GetDiscoveredSubgroups(species, stats)
+    if not species or not species.id or type(species.subgroups) ~= "table" then
+        return nil
+    end
+    local cached = discoveredSubgroupsCache[species.id]
+    if cached then
+        return cached
+    end
+    local resolvedStats = stats or LoreEngine.GetSpeciesStats(species.id)
+    local set = {}
+    for index, sg in ipairs(species.subgroups) do
+        if LoreEngine.IsSubgroupDiscovered(species.id, sg, resolvedStats) then
+            set[index] = true
+        end
+    end
+    discoveredSubgroupsCache[species.id] = set
+    return set
+end
+
+-- Updates per-species kill/zone stats and discovered-subgroup caches in O(1) after a single kill,
+-- avoiding full-DB rebuilds on the death frame.
+function LoreEngine.OnMobKilledIncremental(npcID, entry, location, matchedSpecies)
+    if npcID ~= nil then
+        mobOwnCompletionCache[npcID] = nil
+        if entry and type(entry.name) == "string" and mobSubgroupFieldsCache[npcID] then
+            local lowerName = entry.name:lower()
+            if mobSubgroupFieldsCache[npcID].name ~= lowerName then
+                mobSubgroupFieldsCache[npcID] = nil
+            end
+        end
+    end
+
+    if not matchedSpecies or not matchedSpecies.id then
+        return
+    end
+    local spID = matchedSpecies.id
+    speciesCompletionCache[spID] = nil
+
+    if not allSpeciesStatsBuilt then
+        return
+    end
+
+    local stats = speciesStatsCache[spID]
+    if not stats then
+        stats = {
+            totalKills = 0,
+            uniqueMobs = 0,
+            mobIDs = {},
+            zones = {},
+            killsByZone = {},
+            zoneDisplayNames = {},
+            _seenDisplayZones = {},
+            discovered = true,
+        }
+        speciesStatsCache[spID] = stats
+    end
+
+    stats.totalKills = stats.totalKills + 1
+    if npcID and not stats.mobIDs[npcID] then
+        stats.mobIDs[npcID] = true
+        stats.uniqueMobs = stats.uniqueMobs + 1
+    end
+
+    local newNormZones = nil
+    if type(location) == "table" then
+        local seenDisplayZones = stats._seenDisplayZones
+        if not seenDisplayZones then
+            seenDisplayZones = {}
+            stats._seenDisplayZones = seenDisplayZones
+            for _, zName in ipairs(stats.zoneDisplayNames) do
+                seenDisplayZones[LoreEngine.NormalizeZone(zName)] = true
+            end
+        end
+
+        local countedThisKill = {}
+        local addedDisplay = false
+        local z1, z2 = location.zoneName, location.parentMapName
+        for idx = 1, 2 do
+            local z = (idx == 1) and z1 or z2
+            local norm = LoreEngine.NormalizeZone(z)
+            if norm ~= "" and norm ~= "general" and norm ~= "unknown zone" and norm ~= "unknown region" then
+                if not stats.zones[norm] then
+                    stats.zones[norm] = true
+                    newNormZones = newNormZones or {}
+                    newNormZones[norm] = true
+                end
+                if not countedThisKill[norm] then
+                    countedThisKill[norm] = true
+                    stats.killsByZone[norm] = (stats.killsByZone[norm] or 0) + 1
+                end
+                if not seenDisplayZones[norm] then
+                    seenDisplayZones[norm] = true
+                    table.insert(stats.zoneDisplayNames, z)
+                    addedDisplay = true
+                end
+            end
+        end
+        if addedDisplay then
+            table.sort(stats.zoneDisplayNames)
+        end
+    end
+
+    -- Incrementally check ONLY still-undiscovered subgroups against ONLY the newly slain mob + new zone.
+    local discSet = discoveredSubgroupsCache[spID]
+    if discSet and type(matchedSpecies.subgroups) == "table" then
+        local mobFields = npcID and GetMobSubgroupFields(npcID) or nil
+        for index, sg in ipairs(matchedSpecies.subgroups) do
+            if not discSet[index] then
+                local sgCache = GetSubgroupMatchCache(sg)
+                local matchedNow = false
+                if newNormZones and sgCache.normZones then
+                    for i = 1, #sgCache.normZones do
+                        if newNormZones[sgCache.normZones[i]] then
+                            matchedNow = true
+                            break
+                        end
+                    end
+                end
+                if not matchedNow and mobFields and #sgCache.matchers > 0 then
+                    if FieldsMatchSubgroupCache(sgCache, mobFields.name, mobFields.subtitle, mobFields.speciesSlug) then
+                        matchedNow = true
+                    end
+                end
+                if matchedNow then
+                    discSet[index] = true
+                end
+            end
+        end
+    end
 end
 
 function LoreEngine.EvaluateSubgroups(species, stats, filterParent, filterZone, mobName, named)
@@ -1705,16 +2032,24 @@ function LoreEngine.EvaluateSubgroups(species, stats, filterParent, filterZone, 
     end
     Normalize(species)
 
+    local discSet = GetDiscoveredSubgroups(species, stats) or {}
+    local checkMob = (mobName ~= nil or named ~= nil)
+    local lowerMobName = (checkMob and type(mobName) == "string") and mobName:lower() or ""
+    local lowerSub = (checkMob and named and type(named.subtitle) == "string") and named.subtitle:lower() or ""
+    local lowerSpeciesSlug = (checkMob and named and type(named.species) == "string") and named.species:lower():gsub("_", " ") or ""
+
     local discoveredCount = 0
     local anyDirectMobMatch = false
     for index, sg in ipairs(species.subgroups) do
-        local discovered = LoreEngine.IsSubgroupDiscovered(species.id, sg, stats)
+        local discovered = (discSet[index] == true)
         if discovered then
             discoveredCount = discoveredCount + 1
         end
+        local sgCache = GetSubgroupMatchCache(sg)
         local matchesMob = discovered
-            and (mobName or named)
-            and DoesMobMatchSubgroupKeywords(GetSubgroupNameKeywords(sg), mobName, named)
+            and checkMob
+            and #sgCache.matchers > 0
+            and FieldsMatchSubgroupCache(sgCache, lowerMobName, lowerSub, lowerSpeciesSlug)
             or false
         if matchesMob then
             anyDirectMobMatch = true
@@ -1789,6 +2124,7 @@ function LoreEngine.SnapshotSpeciesUnlocks(speciesID)
         return nil
     end
 
+    local profStart = NS.Perf and NS.Perf.Start() or nil
     local stats = LoreEngine.GetSpeciesStats(speciesID)
     local summaryEval = LoreEngine.EvaluateSpeciesSummary(species, stats)
     local snap = {
@@ -1801,21 +2137,26 @@ function LoreEngine.SnapshotSpeciesUnlocks(speciesID)
     for _, item in ipairs(LoreEngine.EvaluateSections(species, stats, nil, nil)) do
         snap.sections[item.index] = item.unlockedChunks or 0
     end
-    for _, item in ipairs(LoreEngine.EvaluateSubgroups(species, stats, nil, nil)) do
-        if item.discovered then
-            snap.subgroups[item.index] = true
+    local discSet = GetDiscoveredSubgroups(species, stats)
+    if discSet then
+        for index, _ in pairs(discSet) do
+            snap.subgroups[index] = true
         end
     end
     for _, item in ipairs(LoreEngine.EvaluateHistory(species, stats, nil, nil)) do
         snap.history[item.index] = item.unlockedChunks or 0
     end
 
+    if NS.Perf and profStart then
+        NS.Perf.Stop("SnapshotSpecies", profStart)
+    end
     return snap
 end
 
 -- Compares current unlock state against a pre-kill snapshot and returns any newly unlocked
 -- sub-groups, summary beats, Field Guide section chunks, or History chunks.
-function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
+-- Pass `alreadyUpdated = true` when OnMobKilledIncremental has already updated the caches.
+function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap, alreadyUpdated)
     local unlocked = {}
     if not speciesID or not beforeSnap then
         return unlocked
@@ -1826,19 +2167,25 @@ function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
         return unlocked
     end
 
-    LoreEngine.InvalidateCache()
+    local profStart = NS.Perf and NS.Perf.Start() or nil
+    if not alreadyUpdated then
+        LoreEngine.InvalidateCache()
+    end
     local stats = LoreEngine.GetSpeciesStats(speciesID)
 
-    local singularGroup = LoreEngine.SingularizeGroupLabel(species.subgroupLabel)
-    for _, item in ipairs(LoreEngine.EvaluateSubgroups(species, stats, nil, nil)) do
-        if item.discovered and not beforeSnap.subgroups[item.index] then
-            table.insert(unlocked, {
-                kind = "subgroup",
-                header = singularGroup:upper() .. " DISCOVERED",
-                title = item.name,
-                subtitle = item.location and (species.title .. " · " .. item.location) or species.title,
-                dedupeKey = "subgroup:" .. speciesID .. ":" .. item.index,
-            })
+    if type(species.subgroups) == "table" and #species.subgroups > 0 then
+        local singularGroup = LoreEngine.SingularizeGroupLabel(species.subgroupLabel)
+        local discSet = GetDiscoveredSubgroups(species, stats) or {}
+        for index, sg in ipairs(species.subgroups) do
+            if discSet[index] and not beforeSnap.subgroups[index] then
+                table.insert(unlocked, {
+                    kind = "subgroup",
+                    header = singularGroup:upper() .. " DISCOVERED",
+                    title = sg.name or "Unknown",
+                    subtitle = sg.location and (species.title .. " · " .. sg.location) or species.title,
+                    dedupeKey = "subgroup:" .. speciesID .. ":" .. index,
+                })
+            end
         end
     end
 
@@ -1894,6 +2241,9 @@ function LoreEngine.DiffSpeciesUnlocks(speciesID, beforeSnap)
         end
     end
 
+    if NS.Perf and profStart then
+        NS.Perf.Stop("DiffSpecies", profStart)
+    end
     return unlocked
 end
 
@@ -2105,7 +2455,7 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
 end
 
 -- Zone filters only reorder species rows (matchesCurrentZone), never change what is unlocked,
--- so one evaluation per species serves every mob and encounter until the next InvalidateCache.
+-- so one evaluation per species serves every mob and encounter until that species changes.
 function LoreEngine.GetSpeciesCompletion(species)
     if not species or not species.id then
         return nil
@@ -2117,9 +2467,17 @@ function LoreEngine.GetSpeciesCompletion(species)
 
     local stats = LoreEngine.GetSpeciesStats(species.id)
     local summary = LoreEngine.EvaluateSpeciesSummary(species, stats)
-    local _, subDiscovered, subTotal = LoreEngine.EvaluateSubgroups(species, stats, nil, nil)
+    local subTotal = (type(species.subgroups) == "table") and #species.subgroups or 0
+    local subDiscovered = 0
+    if subTotal > 0 then
+        local discSet = GetDiscoveredSubgroups(species, stats)
+        if discSet then
+            for _ in pairs(discSet) do
+                subDiscovered = subDiscovered + 1
+            end
+        end
+    end
     local _, histUnlocked, histTotal = LoreEngine.EvaluateHistory(species, stats, nil, nil)
-    subDiscovered, subTotal = subDiscovered or 0, subTotal or 0
     histUnlocked, histTotal = histUnlocked or 0, histTotal or 0
 
     local complete = not (summary and summary.hasMore)
@@ -2148,55 +2506,67 @@ end
 --   "mob_complete" -> This creature's own abilities & notes are 100% unlocked, but its Species still has locked lore.
 --   "incomplete"   -> Creature still has unobserved abilities or locked creature notes.
 --   "none"         -> No lore entry exists yet for this creature or its species.
+-- Mob-level completion is cached per npcID separately from species-level completion so updating
+-- a species never requires invalidating every mob's cached completion status.
 function LoreEngine.GetMobCompletionStatus(npcID, filterParent, filterZone)
     if not npcID then
         return "none"
     end
-    local cacheKey = tostring(npcID) .. "\0" .. tostring(filterParent or "") .. "\0" .. tostring(filterZone or "")
-    local cached = mobCompletionCache[cacheKey]
-    if cached ~= nil then
-        return cached
-    end
+    local ctxKey = tostring(filterParent or "") .. "\0" .. tostring(filterZone or "")
+    local byCtx = mobOwnCompletionCache[npcID]
+    local own = byCtx and byCtx[ctxKey] or nil
 
-    -- Same resolution as ResolveMobLore, minus the display text and Field Insight lookups the
-    -- status never needs; species-level completeness comes from the per-species cache.
-    local mobData, resolvedID = LoreEngine.FindDBEntryForNpcID(npcID)
-    local effectiveID = resolvedID or npcID
-    local named = LoreEngine.GetNamedMob(effectiveID, mobData and mobData.name, filterParent, filterZone)
-    local species = LoreEngine.ResolveSpeciesForMob(effectiveID, mobData and mobData.name or (named and named.name))
-    if not named and not species then
-        mobCompletionCache[cacheKey] = "none"
-        return "none"
-    end
+    if not own then
+        local mobData, resolvedID = LoreEngine.FindDBEntryForNpcID(npcID)
+        local effectiveID = resolvedID or npcID
+        local named = LoreEngine.GetNamedMob(effectiveID, mobData and mobData.name, filterParent, filterZone)
+        local species = LoreEngine.ResolveSpeciesForMob(effectiveID, mobData and mobData.name or (named and named.name))
 
-    local mobComplete = false
-    if named then
-        local _, observed, total = LoreEngine.EvaluateAbilities(named, npcID)
-        mobComplete = (observed or 0) >= (total or 0)
-        if mobComplete then
-            local insightSections = mobData and mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
-            local sections = LoreEngine.EvaluateSections(named, LoreEngine.GetMobSectionStats(mobData), filterParent, filterZone, insightSections)
-            for _, item in ipairs(sections or {}) do
-                if not item.fullyUnlocked then
-                    mobComplete = false
-                    break
+        local mobComplete = false
+        if named then
+            local _, observed, total = LoreEngine.EvaluateAbilities(named, npcID)
+            mobComplete = (observed or 0) >= (total or 0)
+            if mobComplete and type(named.sections) == "table" and #named.sections > 0 then
+                local insightSections = mobData and mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
+                local sections = LoreEngine.EvaluateSections(named, LoreEngine.GetMobSectionStats(mobData), filterParent, filterZone, insightSections)
+                for _, item in ipairs(sections or {}) do
+                    if not item.fullyUnlocked then
+                        mobComplete = false
+                        break
+                    end
                 end
             end
         end
+
+        own = {
+            hasNamed = (named ~= nil),
+            mobComplete = mobComplete,
+            speciesID = species and species.id or nil,
+        }
+        if not byCtx then
+            byCtx = {}
+            mobOwnCompletionCache[npcID] = byCtx
+        end
+        byCtx[ctxKey] = own
+    end
+
+    if not own.hasNamed and not own.speciesID then
+        return "none"
     end
 
     local speciesComplete = true
-    if species then
-        local completion = LoreEngine.GetSpeciesCompletion(species)
-        speciesComplete = completion ~= nil and completion.complete
+    if own.speciesID then
+        local species = LoreEngine.GetSpecies(own.speciesID)
+        if species then
+            local completion = LoreEngine.GetSpeciesCompletion(species)
+            speciesComplete = completion ~= nil and completion.complete
+        end
     end
 
-    local result = "incomplete"
-    if (named and mobComplete and speciesComplete) or (not named and species and speciesComplete) then
-        result = "complete"
-    elseif named and mobComplete then
-        result = "mob_complete"
+    if (own.hasNamed and own.mobComplete and speciesComplete) or (not own.hasNamed and own.speciesID and speciesComplete) then
+        return "complete"
+    elseif own.hasNamed and own.mobComplete then
+        return "mob_complete"
     end
-    mobCompletionCache[cacheKey] = result
-    return result
+    return "incomplete"
 end

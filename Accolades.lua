@@ -1375,34 +1375,33 @@ function Accolades.IsUnlocked(accoladeID)
 end
 
 -- =========================================================================
--- Single-Pass Statistics Collector
+-- Single-Pass Statistics Collector (With Per-Mob Contribution Cache)
 -- =========================================================================
+-- Caches each creature's static + mob-local contribution (kills, drops, spells,
+-- ranks, zones, continents, mob-level mastery, and Patient Observer eligibility)
+-- so post-combat evaluations only re-inspect the 1-few dirty npcIDs instead of
+-- re-running GetNamedMob/EvaluateAbilities across the entire DB and thrashing
+-- the zone-pack LRU cache.
 
-local function ResolveBestCompletionStatus(npcID, mobData)
-    if not NS.LoreEngine or not NS.LoreEngine.GetMobCompletionStatus then
-        return "none"
+local mobContribCache = {} -- [npcID] = cached summary table
+local mobContribDBRef = nil
+
+function Accolades.MarkMobDirty(rawNpcID)
+    if type(rawNpcID) ~= "number" then
+        return
     end
-
-    local best = "none"
-    if type(mobData.encounters) == "table" then
-        for _, enc in pairs(mobData.encounters) do
-            if type(enc) == "table" then
-                local status = NS.LoreEngine.GetMobCompletionStatus(npcID, enc.parentMap, enc.zoneName)
-                if status == "complete" then
-                    return "complete"
-                elseif status == "mob_complete" then
-                    best = "mob_complete"
-                elseif status == "incomplete" and best == "none" then
-                    best = "incomplete"
-                end
-            end
+    mobContribCache[rawNpcID] = nil
+    if NS.ResolveCanonicalNpcID then
+        local canonical = NS.ResolveCanonicalNpcID(rawNpcID)
+        if canonical and canonical ~= rawNpcID then
+            mobContribCache[canonical] = nil
         end
     end
+end
 
-    if best == "none" then
-        best = NS.LoreEngine.GetMobCompletionStatus(npcID)
-    end
-    return best
+function Accolades.InvalidateCache()
+    mobContribCache = {}
+    mobContribDBRef = nil
 end
 
 -- "2026-12-02 14:52" -> 202612021452: still sorts chronologically and keeps comparisons numeric.
@@ -1511,40 +1510,78 @@ local function HasSpentInsightOnMob(mobData)
     return false
 end
 
-local function IsPatientObserverCandidate(npcID, mobData)
+-- Evaluates a creature's own lore completion (abilities + named sections) and
+-- Patient Observer eligibility in a single pass over its encounters.
+local function EvaluateMobOwnLoreAndPatient(npcID, mobData)
     local le = NS.LoreEngine
-    if not le or not le.GetNamedMob or HasSpentInsightOnMob(mobData) then
-        return false
+    if not le or not le.GetNamedMob then
+        return false, false, nil, false
     end
-    if type(mobData.encounters) ~= "table" then
-        return false
-    end
+
+    local hasNamed = false
+    local mobComplete = false
+    local isPatient = false
+    local canBePatient = not HasSpentInsightOnMob(mobData)
     local mobStats = nil
     local insightSections = mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
-    for _, enc in pairs(mobData.encounters) do
-        if type(enc) == "table" and not (NS.IsInstanceType and NS.IsInstanceType(enc.instType)) then
-            local named = le.GetNamedMob(npcID, mobData.name, enc.parentMap, enc.zoneName)
-            if named and type(named.abilities) == "table" and #named.abilities >= 3 then
-                local _, observed, total = le.EvaluateAbilities(named, npcID)
-                if (total or 0) >= 3 and (observed or 0) >= total then
-                    local sectionsDone = true
-                    if type(named.sections) == "table" and #named.sections > 0 then
-                        mobStats = mobStats or le.GetMobSectionStats(mobData)
-                        for _, item in ipairs(le.EvaluateSections(named, mobStats, enc.parentMap, enc.zoneName, insightSections) or {}) do
-                            if not item.fullyUnlocked then
-                                sectionsDone = false
-                                break
-                            end
-                        end
+    local evaluatedNamed = {}
+
+    local function CheckNamed(named, filterParent, filterZone, isOpenWorld)
+        if not named then
+            return
+        end
+        hasNamed = true
+        local cachedEval = evaluatedNamed[named]
+        local completeThis, abTotal
+        if cachedEval then
+            completeThis = cachedEval.complete
+            abTotal = cachedEval.abTotal
+        else
+            local _, observed, total = le.EvaluateAbilities(named, npcID)
+            abTotal = total or 0
+            completeThis = (observed or 0) >= abTotal
+            if completeThis and type(named.sections) == "table" and #named.sections > 0 then
+                mobStats = mobStats or le.GetMobSectionStats(mobData)
+                for _, item in ipairs(le.EvaluateSections(named, mobStats, filterParent, filterZone, insightSections) or {}) do
+                    if not item.fullyUnlocked then
+                        completeThis = false
+                        break
                     end
-                    if sectionsDone then
-                        return true
-                    end
+                end
+            end
+            evaluatedNamed[named] = { complete = completeThis, abTotal = abTotal }
+        end
+
+        if completeThis then
+            mobComplete = true
+            if canBePatient and isOpenWorld and abTotal >= 3 then
+                isPatient = true
+            end
+        end
+    end
+
+    if type(mobData.encounters) == "table" then
+        for _, enc in pairs(mobData.encounters) do
+            if type(enc) == "table" then
+                local isOpenWorld = not (NS.IsInstanceType and NS.IsInstanceType(enc.instType))
+                local named = le.GetNamedMob(npcID, mobData.name, enc.parentMap, enc.zoneName)
+                if named then
+                    CheckNamed(named, enc.parentMap, enc.zoneName, isOpenWorld)
                 end
             end
         end
     end
-    return false
+
+    if not hasNamed then
+        local named = le.GetNamedMob(npcID, mobData.name)
+        if named then
+            CheckNamed(named, nil, nil, false)
+        end
+    end
+
+    local species = le.ResolveSpeciesForMob and le.ResolveSpeciesForMob(npcID, mobData.name) or nil
+    local speciesID = species and species.id or nil
+    return hasNamed, mobComplete, speciesID, isPatient
 end
 
 local CONTINENT_ALIASES = {
@@ -1669,7 +1706,151 @@ local function ResolveItemQuality(itemID)
     return quality
 end
 
+local function BuildMobContribution(npcID, mobData)
+    local hasNamed, mobComplete, speciesID, isPatient = EvaluateMobOwnLoreAndPatient(npcID, mobData)
+
+    local spells = nil
+    if type(mobData.spells) == "table" then
+        for spellID, known in pairs(mobData.spells) do
+            if known then
+                spells = spells or {}
+                table.insert(spells, spellID)
+            end
+        end
+    end
+
+    local totalKills = 0
+    local earliestTs = nil
+    local ranks = nil
+    local isCritter = false
+    local creatureTypes = nil
+    local continents = nil
+    local instances = nil
+    local openZones = nil
+    local openZoneCount = 0
+    local uniqueDrops = nil
+    local dropCount = 0
+
+    if type(mobData.encounters) == "table" then
+        local seenRanks = {}
+        local seenTypes = {}
+        local seenContinents = {}
+        local seenOpenZones = {}
+        local seenDrops = {}
+        local instByNorm = nil
+
+        for _, enc in pairs(mobData.encounters) do
+            if type(enc) == "table" then
+                local ts = EncounterSortTime(enc)
+                if ts > 0 and (not earliestTs or ts < earliestTs) then
+                    earliestTs = ts
+                end
+
+                if type(enc.kills) == "number" and enc.kills > 0 then
+                    totalKills = totalKills + enc.kills
+                end
+
+                if type(enc.drops) == "table" then
+                    for itemID, dropped in pairs(enc.drops) do
+                        if dropped and type(itemID) == "number" and not seenDrops[itemID] then
+                            seenDrops[itemID] = true
+                            uniqueDrops = uniqueDrops or {}
+                            table.insert(uniqueDrops, itemID)
+                            dropCount = dropCount + 1
+                        end
+                    end
+                end
+
+                local r = type(enc.rank) == "string" and enc.rank:lower() or "unknown"
+                if r == "unknown" and type(enc.type) == "string" and enc.type:lower() == "critter" then
+                    r = "critter"
+                end
+                if not seenRanks[r] then
+                    seenRanks[r] = true
+                    ranks = ranks or {}
+                    table.insert(ranks, r)
+                    if r == "critter" then
+                        isCritter = true
+                    end
+                end
+
+                if type(enc.type) == "string" then
+                    local normType = strlower(enc.type:match("^%s*(.-)%s*$") or "")
+                    if not INVALID_CREATURE_TYPES[normType] and not seenTypes[normType] then
+                        seenTypes[normType] = true
+                        creatureTypes = creatureTypes or {}
+                        table.insert(creatureTypes, normType)
+                    end
+                end
+
+                local cKey = ResolveContinentKey(enc)
+                if cKey and not seenContinents[cKey] then
+                    seenContinents[cKey] = true
+                    continents = continents or {}
+                    table.insert(continents, cKey)
+                end
+
+                local isInst = (NS.IsInstanceType and NS.IsInstanceType(enc.instType)) or false
+                if isInst then
+                    local rawInst = type(enc.parentMap) == "string" and enc.parentMap or ""
+                    local cleanInst = rawInst:gsub("%s*%[[^%]]+%]%s*$", ""):match("^%s*(.-)%s*$") or ""
+                    local normInst = strlower(cleanInst)
+                    if not INVALID_LOCATION_NAMES[normInst] then
+                        instByNorm = instByNorm or {}
+                        local prev = instByNorm[normInst]
+                        if not prev
+                            or (ts > 0 and (prev.ts == 0 or ts < prev.ts))
+                            or (ts == prev.ts and cleanInst < prev.cleanInst) then
+                            instByNorm[normInst] = { normInst = normInst, cleanInst = cleanInst, ts = ts }
+                        end
+                    end
+                else
+                    local normZone = NormalizeContinentName(enc.zoneName)
+                    if not INVALID_LOCATION_NAMES[normZone] then
+                        local normParent = NormalizeContinentName(enc.parentMap)
+                        local zoneKey = normParent .. "::" .. normZone
+                        if not seenOpenZones[zoneKey] then
+                            seenOpenZones[zoneKey] = true
+                            openZones = openZones or {}
+                            table.insert(openZones, zoneKey)
+                            openZoneCount = openZoneCount + 1
+                        end
+                    end
+                end
+            end
+        end
+
+        if instByNorm then
+            instances = {}
+            for _, rec in pairs(instByNorm) do
+                table.insert(instances, rec)
+            end
+        end
+    end
+
+    return {
+        mobName = mobData.name or ("Creature #" .. tostring(npcID)),
+        earliestTs = earliestTs or 0,
+        totalKills = totalKills,
+        spells = spells,
+        ranks = ranks,
+        isCritter = isCritter,
+        creatureTypes = creatureTypes,
+        continents = continents,
+        instances = instances,
+        openZones = openZones,
+        openZoneCount = openZoneCount,
+        uniqueDrops = uniqueDrops,
+        dropCount = dropCount,
+        hasNamed = hasNamed,
+        mobComplete = mobComplete,
+        speciesID = speciesID,
+        isPatient = isPatient,
+    }
+end
+
 function Accolades.ComputeStats()
+    local profStart = NS.Perf and NS.Perf.Start() or nil
     local stats = {
         uniqueEntriesCount = 0,
         totalKillsAllMobs = 0,
@@ -1722,7 +1903,15 @@ function Accolades.ComputeStats()
     }
 
     if not NS.db then
+        if NS.Perf and profStart then
+            NS.Perf.Stop("Accolades.ComputeStats", profStart)
+        end
         return stats
+    end
+
+    if mobContribDBRef ~= NS.db then
+        mobContribCache = {}
+        mobContribDBRef = NS.db
     end
 
     if NS.LoreEngine and NS.LoreEngine.EnsureFieldInsightsInitialized then
@@ -1766,6 +1955,64 @@ function Accolades.ComputeStats()
         end
     end
 
+    -- Evaluate encountered species first so mob-level aggregation can read `speciesCompleteByID[spID]` in O(1).
+    local speciesCompleteByID = {}
+    if NS.LoreEngine and NS.LoreEngine.GetAllSpeciesStats and NS.LoreEngine.GetSpecies then
+        local allSpeciesStats = NS.LoreEngine.GetAllSpeciesStats()
+        for spID, spStats in pairs(allSpeciesStats) do
+            if spStats and (spStats.totalKills or 0) > 0 then
+                local species = NS.LoreEngine.GetSpecies(spID)
+                if species then
+                    local isSpeciesMastered, subDiscovered, histUnlocked = EvaluateSpeciesProgress(species, spStats)
+                    speciesCompleteByID[spID] = (isSpeciesMastered == true)
+                    stats.discoveredSubgroupsCount = stats.discoveredSubgroupsCount + subDiscovered
+                    stats.unlockedHistoryCount = stats.unlockedHistoryCount + histUnlocked
+                    if isSpeciesMastered then
+                        stats.masteredSpeciesCount = stats.masteredSpeciesCount + 1
+                        local spTitle = species.title or species.id
+                        if not stats.firstMasteredSpeciesName or spTitle < stats.firstMasteredSpeciesName then
+                            stats.firstMasteredSpeciesName = spTitle
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    -- Collect any uncached / dirty numeric npcIDs and build their contributions sorted by zone packID
+    -- so even a cold login pass unpacks each zone pack at most once without LRU thrashing.
+    local missingIDs = nil
+    for npcID, mobData in pairs(NS.db) do
+        if type(npcID) == "number" and type(mobData) == "table" and not mobContribCache[npcID] then
+            missingIDs = missingIDs or {}
+            table.insert(missingIDs, npcID)
+        end
+    end
+
+    if missingIDs then
+        if #missingIDs > 1 and NS.GetPackIDForNpcID then
+            local packOf = {}
+            for i = 1, #missingIDs do
+                local id = missingIDs[i]
+                packOf[id] = NS.GetPackIDForNpcID(id) or 0
+            end
+            table.sort(missingIDs, function(a, b)
+                local pa, pb = packOf[a], packOf[b]
+                if pa ~= pb then
+                    return pa < pb
+                end
+                return a < b
+            end)
+        end
+        for i = 1, #missingIDs do
+            local id = missingIDs[i]
+            local mobData = NS.db[id]
+            if type(mobData) == "table" then
+                mobContribCache[id] = BuildMobContribution(id, mobData)
+            end
+        end
+    end
+
     local seenOpenZones = {}
     local seenInstances = {}
     local seenCreatureTypes = {}
@@ -1784,161 +2031,162 @@ function Accolades.ComputeStats()
         NS.globalDB.itemQualities = {}
     end
 
+    local le = NS.LoreEngine
+
     for npcID, mobData in pairs(NS.db) do
         if type(npcID) == "number" and type(mobData) == "table" then
-            stats.uniqueEntriesCount = stats.uniqueEntriesCount + 1
-            if type(mobData.spells) == "table" then
-                for spellID, known in pairs(mobData.spells) do
-                    if known and not seenAbilities[spellID] then
-                        seenAbilities[spellID] = true
-                        stats.distinctAbilitiesCount = stats.distinctAbilitiesCount + 1
+            local c = mobContribCache[npcID]
+            if c then
+                stats.uniqueEntriesCount = stats.uniqueEntriesCount + 1
+
+                if c.spells then
+                    for i = 1, #c.spells do
+                        local spellID = c.spells[i]
+                        if not seenAbilities[spellID] then
+                            seenAbilities[spellID] = true
+                            stats.distinctAbilitiesCount = stats.distinctAbilitiesCount + 1
+                        end
                     end
                 end
-            end
 
-            local status = ResolveBestCompletionStatus(npcID, mobData)
-            local isMastered = (status == "mob_complete" or status == "complete")
+                if c.uniqueDrops then
+                    for i = 1, #c.uniqueDrops do
+                        local itemID = c.uniqueDrops[i]
+                        if not seenUniqueLoot[itemID] then
+                            seenUniqueLoot[itemID] = true
+                            stats.uniqueLootCount = stats.uniqueLootCount + 1
 
-            if type(mobData.encounters) == "table" then
-                local seenRanksForMob = {}
-                local seenContinentsForMob = {}
-                local mobOpenZones = {}
-                local mobOpenZoneCount = 0
-                local mobUniqueDrops = {}
-                local mobDropCount = 0
-                local mobTotalKills = 0
-
-                for _, enc in pairs(mobData.encounters) do
-                    if type(enc) == "table" then
-                        if type(enc.kills) == "number" and enc.kills > 0 then
-                            mobTotalKills = mobTotalKills + enc.kills
-                        end
-                        if type(enc.drops) == "table" then
-                            for itemID, dropped in pairs(enc.drops) do
-                                if dropped and type(itemID) == "number" then
-                                    if not mobUniqueDrops[itemID] then
-                                        mobUniqueDrops[itemID] = true
-                                        mobDropCount = mobDropCount + 1
-                                    end
-                                    if not seenUniqueLoot[itemID] then
-                                        seenUniqueLoot[itemID] = true
-                                        stats.uniqueLootCount = stats.uniqueLootCount + 1
-
-                                        local quality = ResolveItemQuality(itemID)
-                                        if quality == 0 and not seenPoorLoot[itemID] then
-                                            seenPoorLoot[itemID] = true
-                                            stats.poorLootCount = stats.poorLootCount + 1
-                                        elseif quality == 4 and not seenEpicLoot[itemID] then
-                                            seenEpicLoot[itemID] = true
-                                            stats.epicLootCount = stats.epicLootCount + 1
-                                            if not stats.firstEpicItemName and NS.GetItemInfo then
-                                                local itemName = NS.GetItemInfo(itemID)
-                                                if type(itemName) == "string" and itemName ~= "" then
-                                                    stats.firstEpicItemName = itemName
-                                                end
-                                            end
-                                        end
+                            local quality = ResolveItemQuality(itemID)
+                            if quality == 0 and not seenPoorLoot[itemID] then
+                                seenPoorLoot[itemID] = true
+                                stats.poorLootCount = stats.poorLootCount + 1
+                            elseif quality == 4 and not seenEpicLoot[itemID] then
+                                seenEpicLoot[itemID] = true
+                                stats.epicLootCount = stats.epicLootCount + 1
+                                if not stats.firstEpicItemName and NS.GetItemInfo then
+                                    local itemName = NS.GetItemInfo(itemID)
+                                    if type(itemName) == "string" and itemName ~= "" then
+                                        stats.firstEpicItemName = itemName
                                     end
                                 end
                             end
                         end
+                    end
+                end
 
-                        local r = type(enc.rank) == "string" and enc.rank:lower() or "unknown"
-                        if r == "unknown" and type(enc.type) == "string" and enc.type:lower() == "critter" then
-                            r = "critter"
-                        end
-                        if stats.entriesByRank[r] ~= nil and not seenRanksForMob[r] then
-                            seenRanksForMob[r] = true
+                if c.ranks then
+                    for i = 1, #c.ranks do
+                        local r = c.ranks[i]
+                        if stats.entriesByRank[r] ~= nil then
                             stats.entriesByRank[r] = stats.entriesByRank[r] + 1
                         end
+                    end
+                end
 
-                        if type(enc.type) == "string" then
-                            local normType = strlower(enc.type:match("^%s*(.-)%s*$") or "")
-                            if not INVALID_CREATURE_TYPES[normType] and not seenCreatureTypes[normType] then
-                                seenCreatureTypes[normType] = true
-                                stats.creatureTypesCount = stats.creatureTypesCount + 1
-                            end
-                        end
-
-                        local cKey = ResolveContinentKey(enc)
-                        if cKey and not seenContinentsForMob[cKey] then
-                            seenContinentsForMob[cKey] = true
-                            stats.entriesByContinent[cKey] = (stats.entriesByContinent[cKey] or 0) + 1
-                            if isMastered then
-                                stats.masteredByContinent[cKey] = (stats.masteredByContinent[cKey] or 0) + 1
-                            end
-                        end
-
-                        local isInst = (NS.IsInstanceType and NS.IsInstanceType(enc.instType)) or false
-                        if isInst then
-                            local rawInst = type(enc.parentMap) == "string" and enc.parentMap or ""
-                            local cleanInst = rawInst:gsub("%s*%[[^%]]+%]%s*$", ""):match("^%s*(.-)%s*$") or ""
-                            local normInst = strlower(cleanInst)
-                            if not INVALID_LOCATION_NAMES[normInst] then
-                                if not seenInstances[normInst] then
-                                    seenInstances[normInst] = true
-                                    stats.instancesVisited = stats.instancesVisited + 1
-                                end
-                                local ts = EncounterSortTime(enc)
-                                if not stats.firstInstanceName
-                                    or (ts > 0 and (not bestInstanceTime or bestInstanceTime == 0 or ts < bestInstanceTime))
-                                    or (ts == bestInstanceTime and cleanInst < stats.firstInstanceName) then
-                                    stats.firstInstanceName = cleanInst
-                                    bestInstanceTime = ts
-                                end
-                            end
-                        else
-                            local normZone = NormalizeContinentName(enc.zoneName)
-                            if not INVALID_LOCATION_NAMES[normZone] then
-                                local normParent = NormalizeContinentName(enc.parentMap)
-                                local zoneKey = normParent .. "::" .. normZone
-                                if not seenOpenZones[zoneKey] then
-                                    seenOpenZones[zoneKey] = true
-                                    stats.openWorldZonesVisited = stats.openWorldZonesVisited + 1
-                                end
-                                if not mobOpenZones[zoneKey] then
-                                    mobOpenZones[zoneKey] = true
-                                    mobOpenZoneCount = mobOpenZoneCount + 1
-                                end
-                            end
+                if c.creatureTypes then
+                    for i = 1, #c.creatureTypes do
+                        local normType = c.creatureTypes[i]
+                        if not seenCreatureTypes[normType] then
+                            seenCreatureTypes[normType] = true
+                            stats.creatureTypesCount = stats.creatureTypesCount + 1
                         end
                     end
                 end
 
-                if mobOpenZoneCount > 0 then
-                    local mobName = mobData.name or ("Creature #" .. tostring(npcID))
-                    if mobOpenZoneCount > stats.maxZonesForSingleMob
-                        or (mobOpenZoneCount == stats.maxZonesForSingleMob
+                local speciesComplete = true
+                if c.speciesID then
+                    local cachedSpComplete = speciesCompleteByID[c.speciesID]
+                    if cachedSpComplete ~= nil then
+                        speciesComplete = cachedSpComplete
+                    elseif le and le.GetSpecies and le.GetSpeciesCompletion then
+                        local sp = le.GetSpecies(c.speciesID)
+                        local comp = sp and le.GetSpeciesCompletion(sp) or nil
+                        speciesComplete = (comp ~= nil and comp.complete == true)
+                        speciesCompleteByID[c.speciesID] = speciesComplete
+                    end
+                end
+
+                local status = "none"
+                if c.hasNamed or c.speciesID then
+                    if (c.hasNamed and c.mobComplete and speciesComplete)
+                        or (not c.hasNamed and c.speciesID and speciesComplete) then
+                        status = "complete"
+                    elseif c.hasNamed and c.mobComplete then
+                        status = "mob_complete"
+                    else
+                        status = "incomplete"
+                    end
+                end
+                local isMastered = (status == "mob_complete" or status == "complete")
+
+                if c.continents then
+                    for i = 1, #c.continents do
+                        local cKey = c.continents[i]
+                        stats.entriesByContinent[cKey] = (stats.entriesByContinent[cKey] or 0) + 1
+                        if isMastered then
+                            stats.masteredByContinent[cKey] = (stats.masteredByContinent[cKey] or 0) + 1
+                        end
+                    end
+                end
+
+                if c.instances then
+                    for i = 1, #c.instances do
+                        local inst = c.instances[i]
+                        if not seenInstances[inst.normInst] then
+                            seenInstances[inst.normInst] = true
+                            stats.instancesVisited = stats.instancesVisited + 1
+                        end
+                        local ts = inst.ts
+                        if not stats.firstInstanceName
+                            or (ts > 0 and (not bestInstanceTime or bestInstanceTime == 0 or ts < bestInstanceTime))
+                            or (ts == bestInstanceTime and inst.cleanInst < stats.firstInstanceName) then
+                            stats.firstInstanceName = inst.cleanInst
+                            bestInstanceTime = ts
+                        end
+                    end
+                end
+
+                if c.openZones then
+                    for i = 1, #c.openZones do
+                        local zoneKey = c.openZones[i]
+                        if not seenOpenZones[zoneKey] then
+                            seenOpenZones[zoneKey] = true
+                            stats.openWorldZonesVisited = stats.openWorldZonesVisited + 1
+                        end
+                    end
+                end
+
+                local mobName = c.mobName
+                if c.openZoneCount > 0 then
+                    if c.openZoneCount > stats.maxZonesForSingleMob
+                        or (c.openZoneCount == stats.maxZonesForSingleMob
                             and (not stats.smallWorldMobName or mobName < stats.smallWorldMobName)) then
-                        stats.maxZonesForSingleMob = mobOpenZoneCount
+                        stats.maxZonesForSingleMob = c.openZoneCount
                         stats.smallWorldMobName = mobName
                     end
                 end
 
-                if mobDropCount > 0 then
-                    local mobName = mobData.name or ("Creature #" .. tostring(npcID))
-                    if mobDropCount > stats.maxLootSingleMob
-                        or (mobDropCount == stats.maxLootSingleMob
+                if c.dropCount > 0 then
+                    if c.dropCount > stats.maxLootSingleMob
+                        or (c.dropCount == stats.maxLootSingleMob
                             and (not stats.pinataMobName or mobName < stats.pinataMobName)) then
-                        stats.maxLootSingleMob = mobDropCount
+                        stats.maxLootSingleMob = c.dropCount
                         stats.pinataMobName = mobName
                     end
                 end
 
-                if mobTotalKills > 0 then
-                    stats.totalKillsAllMobs = stats.totalKillsAllMobs + mobTotalKills
-                    local mobName = mobData.name or ("Creature #" .. tostring(npcID))
-                    if mobTotalKills > stats.maxKillsSingleMob
-                        or (mobTotalKills == stats.maxKillsSingleMob
+                if c.totalKills > 0 then
+                    stats.totalKillsAllMobs = stats.totalKillsAllMobs + c.totalKills
+                    if c.totalKills > stats.maxKillsSingleMob
+                        or (c.totalKills == stats.maxKillsSingleMob
                             and (not stats.nemesisMobName or mobName < stats.nemesisMobName)) then
-                        stats.maxKillsSingleMob = mobTotalKills
+                        stats.maxKillsSingleMob = c.totalKills
                         stats.nemesisMobName = mobName
                     end
                 end
 
-                if seenRanksForMob.critter then
-                    local ts = EarliestEncounterTimestamp(mobData)
-                    local mobName = mobData.name or ("Creature #" .. tostring(npcID))
+                local ts = c.earliestTs
+                if c.isCritter then
                     if not stats.firstCritterName
                         or (ts > 0 and (not bestCritterTime or bestCritterTime == 0 or ts < bestCritterTime))
                         or (ts == bestCritterTime and mobName < stats.firstCritterName) then
@@ -1946,37 +2194,35 @@ function Accolades.ComputeStats()
                         bestCritterTime = ts
                     end
                 end
-            end
 
-            if isMastered then
-                stats.masteredCount = stats.masteredCount + 1
-                local ts = EarliestEncounterTimestamp(mobData)
-                local mobName = mobData.name or ("Creature #" .. tostring(npcID))
+                if isMastered then
+                    stats.masteredCount = stats.masteredCount + 1
 
-                if status == "complete" then
-                    stats.fullyMasteredCount = stats.fullyMasteredCount + 1
-                    if not stats.firstFullyMasteredName
-                        or (ts > 0 and (not bestFullyMasteredTime or bestFullyMasteredTime == 0 or ts < bestFullyMasteredTime))
-                        or (ts == bestFullyMasteredTime and mobName < stats.firstFullyMasteredName) then
-                        stats.firstFullyMasteredName = mobName
-                        bestFullyMasteredTime = ts
+                    if status == "complete" then
+                        stats.fullyMasteredCount = stats.fullyMasteredCount + 1
+                        if not stats.firstFullyMasteredName
+                            or (ts > 0 and (not bestFullyMasteredTime or bestFullyMasteredTime == 0 or ts < bestFullyMasteredTime))
+                            or (ts == bestFullyMasteredTime and mobName < stats.firstFullyMasteredName) then
+                            stats.firstFullyMasteredName = mobName
+                            bestFullyMasteredTime = ts
+                        end
                     end
-                end
 
-                if not stats.firstMasteredName
-                    or (ts > 0 and (not bestMasteredTime or bestMasteredTime == 0 or ts < bestMasteredTime))
-                    or (ts == bestMasteredTime and mobName < stats.firstMasteredName) then
-                    stats.firstMasteredName = mobName
-                    bestMasteredTime = ts
-                end
+                    if not stats.firstMasteredName
+                        or (ts > 0 and (not bestMasteredTime or bestMasteredTime == 0 or ts < bestMasteredTime))
+                        or (ts == bestMasteredTime and mobName < stats.firstMasteredName) then
+                        stats.firstMasteredName = mobName
+                        bestMasteredTime = ts
+                    end
 
-                if IsPatientObserverCandidate(npcID, mobData) then
-                    stats.patientObserverCount = stats.patientObserverCount + 1
-                    if not stats.patientObserverMobName
-                        or (ts > 0 and (not bestPatientTime or bestPatientTime == 0 or ts < bestPatientTime))
-                        or (ts == bestPatientTime and mobName < stats.patientObserverMobName) then
-                        stats.patientObserverMobName = mobName
-                        bestPatientTime = ts
+                    if c.isPatient then
+                        stats.patientObserverCount = stats.patientObserverCount + 1
+                        if not stats.patientObserverMobName
+                            or (ts > 0 and (not bestPatientTime or bestPatientTime == 0 or ts < bestPatientTime))
+                            or (ts == bestPatientTime and mobName < stats.patientObserverMobName) then
+                            stats.patientObserverMobName = mobName
+                            bestPatientTime = ts
+                        end
                     end
                 end
             end
@@ -2003,29 +2249,9 @@ function Accolades.ComputeStats()
         end
     end
 
-    -- Only evaluate species the player has actually encountered (from the single-pass stats index)
-    -- instead of scanning every registered species across all expansions on every evaluation.
-    if NS.LoreEngine and NS.LoreEngine.GetAllSpeciesStats and NS.LoreEngine.GetSpecies then
-        local allSpeciesStats = NS.LoreEngine.GetAllSpeciesStats()
-        for spID, spStats in pairs(allSpeciesStats) do
-            if spStats and (spStats.totalKills or 0) > 0 then
-                local species = NS.LoreEngine.GetSpecies(spID)
-                if species then
-                    local isSpeciesMastered, subDiscovered, histUnlocked = EvaluateSpeciesProgress(species, spStats)
-                    stats.discoveredSubgroupsCount = stats.discoveredSubgroupsCount + subDiscovered
-                    stats.unlockedHistoryCount = stats.unlockedHistoryCount + histUnlocked
-                    if isSpeciesMastered then
-                        stats.masteredSpeciesCount = stats.masteredSpeciesCount + 1
-                        local spTitle = species.title or species.id
-                        if not stats.firstMasteredSpeciesName or spTitle < stats.firstMasteredSpeciesName then
-                            stats.firstMasteredSpeciesName = spTitle
-                        end
-                    end
-                end
-            end
-        end
+    if NS.Perf and profStart then
+        NS.Perf.Stop("Accolades.ComputeStats", profStart)
     end
-
     return stats
 end
 
@@ -2092,10 +2318,6 @@ local function RunEvaluateNow(opts)
     end
     if not hasUnearned then
         return {}
-    end
-
-    if NS.LoreEngine and NS.LoreEngine.InvalidateCache then
-        NS.LoreEngine.InvalidateCache()
     end
 
     local silent = opts and opts.silent == true
@@ -2182,7 +2404,7 @@ local function ScheduleEvaluate()
     if pendingEvaluateTimer then
         pendingEvaluateTimer:Cancel()
     end
-    pendingEvaluateTimer = C_Timer.NewTimer(0.35, function()
+    pendingEvaluateTimer = C_Timer.NewTimer(0.6, function()
         pendingEvaluateTimer = nil
         -- A new pull may have started during the debounce window.
         if IsPlayerInCombat() then
