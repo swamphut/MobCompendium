@@ -21,6 +21,7 @@ Lore\LoreLinks.lua
 Lore\LoreCommands.lua
 Accolades.lua
 Data\CreatureSounds.lua
+Data\CreatureSpecies.lua
 UI\LootList.lua
 UI\SpellList.lua
 UI\LoreWidgets.lua

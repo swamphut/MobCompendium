@@ -87,15 +87,31 @@ NS.RegisterSlashCommand({
             or (type(npcID) == "number" and npcID)
             or nil
         local idLabel = numericID and ("npcID " .. tostring(numericID)) or ("key '" .. tostring(npcID) .. "'")
+        local speciesLabel = "none"
+        if bundle.species then
+            speciesLabel = bundle.species.title or bundle.species.id or "unknown"
+            local matchSrc = numericID and LoreEngine.GetSpeciesMatchSource and LoreEngine.GetSpeciesMatchSource(numericID)
+            if matchSrc == "model" or matchSrc == "display" then
+                speciesLabel = speciesLabel .. " [rig:" .. matchSrc .. "]"
+            end
+        end
         print(string.format(
             "|cff00ffff[MobC Lore]|r %s (%s) — Named=%s, Species=%s, MobKills=%d, SpeciesKills=%d",
             displayName,
             idLabel,
             bundle.named and bundle.named.name or "none",
-            bundle.species and bundle.species.title or "none",
+            speciesLabel,
             bundle.mobKills,
             bundle.speciesStats.totalKills
         ))
+
+        if bundle.mobData and (bundle.mobData.displayID or bundle.mobData.modelFileID) then
+            print(string.format(
+                "  |cffaaaaaaModel Rig: displayID=%s, modelFileID=%s|r",
+                tostring(bundle.mobData.displayID or "none"),
+                tostring(bundle.mobData.modelFileID or "none")
+            ))
+        end
 
         if bundle.mobData and type(bundle.mobData.aliasIDs) == "table" then
             local aliases = {}

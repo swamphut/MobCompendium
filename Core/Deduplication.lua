@@ -193,6 +193,9 @@ function Core.MergeEntryInto(sourceID, targetID)
     if (not dst.displayID or dst.displayID <= 0) and type(src.displayID) == "number" and src.displayID > 0 then
         dst.displayID = src.displayID
     end
+    if (not dst.modelFileID or dst.modelFileID <= 0) and type(src.modelFileID) == "number" and src.modelFileID > 0 then
+        dst.modelFileID = src.modelFileID
+    end
 
     if type(src.spells) == "table" then
         dst.spells = dst.spells or {}

@@ -13,6 +13,7 @@ local userAdjustedCamera = false
 local captureModelFrame = nil
 local lastCaptureNpcID = nil
 local lastCaptureDisplayID = nil
+local lastCaptureModelFileID = nil
 local pendingDisplayCaptures = {}
 local pendingDisplayCaptureSet = {}
 local displayCaptureAttempted = {}
@@ -24,6 +25,36 @@ local function IsPlayerInCombatForCapture()
         return true
     end
     return NS.Core and NS.Core.inCombat == true
+end
+
+local function CommitCapturedModelIDs(canonical, entry, dispID, fileID, allowToasts)
+    if not canonical or type(entry) ~= "table" then
+        return false
+    end
+    local wantDisp = (not (type(entry.displayID) == "number" and entry.displayID > 0))
+        and (type(dispID) == "number" and dispID > 0)
+    local wantFile = (not (type(entry.modelFileID) == "number" and entry.modelFileID > 0))
+        and (type(fileID) == "number" and fileID > 0)
+    if not wantDisp and not wantFile then
+        return false
+    end
+
+    local hadSpeciesBefore = false
+    if NS.LoreEngine and NS.LoreEngine.ResolveSpeciesForMob then
+        hadSpeciesBefore = (NS.LoreEngine.ResolveSpeciesForMob(canonical, entry.name) ~= nil)
+    end
+
+    if wantDisp then
+        entry.displayID = dispID
+    end
+    if wantFile then
+        entry.modelFileID = fileID
+    end
+
+    if NS.LoreEngine and NS.LoreEngine.OnCreatureModelCaptured then
+        NS.LoreEngine.OnCreatureModelCaptured(canonical, entry, hadSpeciesBefore, allowToasts)
+    end
+    return true
 end
 
 local function ProcessNextDisplayCapture()
@@ -40,7 +71,9 @@ local function ProcessNextDisplayCapture()
 
     local canonical = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
     local entry = NS.db and NS.db[canonical]
-    if entry and not (type(entry.displayID) == "number" and entry.displayID > 0) then
+    local hasDisplayID = entry and type(entry.displayID) == "number" and entry.displayID > 0
+    local hasModelFileID = entry and type(entry.modelFileID) == "number" and entry.modelFileID > 0
+    if entry and (not hasDisplayID or not hasModelFileID) then
         local profStart = NS.Perf and NS.Perf.Start() or nil
         if not captureModelFrame then
             captureModelFrame = CreateFrame("PlayerModel", nil, UIParent)
@@ -51,20 +84,45 @@ local function ProcessNextDisplayCapture()
         -- The frame is reused, so a SetCreature that fails (creature not cached) would otherwise
         -- leave the previous kill's model in place and save it onto this creature permanently.
         captureModelFrame:ClearModel()
-        pcall(captureModelFrame.SetCreature, captureModelFrame, npcID)
-        if captureModelFrame.GetDisplayInfo then
+        if hasDisplayID and not hasModelFileID and captureModelFrame.SetDisplayInfo then
+            -- Fast local DB2 path: resolve modelFileID from already-persisted displayID without server query.
+            pcall(captureModelFrame.SetDisplayInfo, captureModelFrame, entry.displayID)
+        else
+            pcall(captureModelFrame.SetCreature, captureModelFrame, npcID)
+        end
+
+        local capturedDisp = nil
+        if not hasDisplayID and captureModelFrame.GetDisplayInfo then
             local ok, dispID = pcall(captureModelFrame.GetDisplayInfo, captureModelFrame)
             if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
                 -- Same ID as the previous, different creature is either a shared model or a stale read.
                 -- Skipping is harmless: the Details view captures it on first open instead.
                 local looksStale = (dispID == lastCaptureDisplayID and npcID ~= lastCaptureNpcID)
-                lastCaptureNpcID = npcID
                 lastCaptureDisplayID = dispID
                 if not looksStale then
-                    entry.displayID = dispID
+                    capturedDisp = dispID
                 end
             end
         end
+
+        local capturedFile = nil
+        if not hasModelFileID and captureModelFrame.GetModelFileID then
+            local ok, fileID = pcall(captureModelFrame.GetModelFileID, captureModelFrame)
+            if ok and NS.IsSafe(fileID) and type(fileID) == "number" and fileID > 0 then
+                -- When loading directly from a known-good displayID, the modelFileID is authoritative.
+                local looksStale = (not hasDisplayID) and (fileID == lastCaptureModelFileID and npcID ~= lastCaptureNpcID)
+                lastCaptureModelFileID = fileID
+                if not looksStale then
+                    capturedFile = fileID
+                end
+            end
+        end
+
+        if capturedDisp or capturedFile then
+            lastCaptureNpcID = npcID
+            CommitCapturedModelIDs(canonical, entry, capturedDisp, capturedFile, true)
+        end
+
         if NS.Perf and profStart then
             NS.Perf.Stop("DisplayCapture", profStart)
         end
@@ -96,15 +154,18 @@ local function ScheduleDisplayCaptureDrain()
     end
 end
 
--- Queues a creature's local DisplayID for out-of-combat background capture so PlayerModel:SetCreature()
--- never blocks a combat death frame, and each uncached creature is attempted at most once per session.
+-- Queues a creature's local DisplayID & ModelFileID for out-of-combat background capture so
+-- PlayerModel:SetCreature() never blocks a combat death frame, and each uncached creature is
+-- attempted at most once per session.
 function NS.CaptureCreatureDisplayID(npcID)
     if type(npcID) ~= "number" or not NS.db then
         return
     end
     local canonical = (NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
     local entry = NS.db[canonical]
-    if not entry or (type(entry.displayID) == "number" and entry.displayID > 0) then
+    local hasDisplayID = entry and type(entry.displayID) == "number" and entry.displayID > 0
+    local hasModelFileID = entry and type(entry.modelFileID) == "number" and entry.modelFileID > 0
+    if not entry or (hasDisplayID and hasModelFileID) then
         return
     end
     if displayCaptureAttempted[canonical] or pendingDisplayCaptureSet[npcID] then
@@ -593,14 +654,25 @@ function NS.UI.Details.Init(mainFrame)
         if modelFallbackText then
             modelFallbackText:Hide()
         end
-        -- Only fill a missing ID: a late load event from the previously viewed creature must never
-        -- overwrite a known-good one.
+        -- Only fill missing IDs: a late load event from the previously viewed creature must never
+        -- overwrite known-good ones.
         local entry = currentNpcID and NS.db and NS.db[currentNpcID]
-        local hasDisplayID = entry and type(entry.displayID) == "number" and entry.displayID > 0
-        if entry and not hasDisplayID and self.GetDisplayInfo then
-            local ok, dispID = pcall(self.GetDisplayInfo, self)
-            if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
-                entry.displayID = dispID
+        if entry then
+            local dispID, fileID = nil, nil
+            if (not entry.displayID or entry.displayID <= 0) and self.GetDisplayInfo then
+                local ok, val = pcall(self.GetDisplayInfo, self)
+                if ok and NS.IsSafe(val) and type(val) == "number" and val > 0 then
+                    dispID = val
+                end
+            end
+            if (not entry.modelFileID or entry.modelFileID <= 0) and self.GetModelFileID then
+                local ok, val = pcall(self.GetModelFileID, self)
+                if ok and NS.IsSafe(val) and type(val) == "number" and val > 0 then
+                    fileID = val
+                end
+            end
+            if dispID or fileID then
+                CommitCapturedModelIDs(currentNpcID, entry, dispID, fileID, false)
             end
         end
         if not userAdjustedCamera then
@@ -944,11 +1016,21 @@ function NS.UI.Details.ShowMob(npcID, filterParent, filterZone, isInstance)
                     modelView:SetFacing(0)
                     modelView:SetPosition(0, 0, 0)
                 end
+                local dispID, fileID = nil, nil
                 if (not data.displayID or data.displayID <= 0) and modelView.GetDisplayInfo then
-                    local ok, dispID = pcall(modelView.GetDisplayInfo, modelView)
-                    if ok and NS.IsSafe(dispID) and type(dispID) == "number" and dispID > 0 then
-                        data.displayID = dispID
+                    local ok, val = pcall(modelView.GetDisplayInfo, modelView)
+                    if ok and NS.IsSafe(val) and type(val) == "number" and val > 0 then
+                        dispID = val
                     end
+                end
+                if (not data.modelFileID or data.modelFileID <= 0) and modelView.GetModelFileID then
+                    local ok, val = pcall(modelView.GetModelFileID, modelView)
+                    if ok and NS.IsSafe(val) and type(val) == "number" and val > 0 then
+                        fileID = val
+                    end
+                end
+                if dispID or fileID then
+                    CommitCapturedModelIDs(npcID, data, dispID, fileID, false)
                 end
                 RefreshVoiceButton()
                 return
@@ -964,6 +1046,22 @@ function NS.UI.Details.ShowMob(npcID, filterParent, filterZone, isInstance)
                                 modelLoadedForToken = true
                                 if modelFallbackText then
                                     modelFallbackText:Hide()
+                                end
+                                local dispID, fileID = nil, nil
+                                if (not data.displayID or data.displayID <= 0) and modelView.GetDisplayInfo then
+                                    local ok, val = pcall(modelView.GetDisplayInfo, modelView)
+                                    if ok and NS.IsSafe(val) and type(val) == "number" and val > 0 then
+                                        dispID = val
+                                    end
+                                end
+                                if (not data.modelFileID or data.modelFileID <= 0) and modelView.GetModelFileID then
+                                    local ok, val = pcall(modelView.GetModelFileID, modelView)
+                                    if ok and NS.IsSafe(val) and type(val) == "number" and val > 0 then
+                                        fileID = val
+                                    end
+                                end
+                                if dispID or fileID then
+                                    CommitCapturedModelIDs(npcID, data, dispID, fileID, false)
                                 end
                                 RefreshVoiceButton()
                                 return

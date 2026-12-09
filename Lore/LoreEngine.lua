@@ -13,6 +13,7 @@ local speciesStatsCache = {}
 local allSpeciesStatsBuilt = false
 local mobToSpeciesCache = {}
 local mobToSpeciesCacheName = {} -- [npcID] = name the cached species was resolved with
+local mobToSpeciesMatchSource = {} -- [npcID] = "named" | "npcID" | "keyword" | "model" | "display" | nil
 local speciesScheduleCache = {}
 local mobOwnCompletionCache = {} -- [npcID] = { [ctxKey] = { hasNamed, mobComplete, speciesID } }
 local speciesCompletionCache = {}
@@ -144,6 +145,7 @@ function LoreEngine.InvalidateCache(fullReset)
     if fullReset then
         mobToSpeciesCache = {}
         mobToSpeciesCacheName = {}
+        mobToSpeciesMatchSource = {}
         mobSubgroupFieldsCache = {}
     end
 end
@@ -158,9 +160,18 @@ function LoreEngine.InvalidateMobSpecies(npcID)
     if npcID ~= nil then
         mobToSpeciesCache[npcID] = nil
         mobToSpeciesCacheName[npcID] = nil
+        mobToSpeciesMatchSource[npcID] = nil
         mobSubgroupFieldsCache[npcID] = nil
         mobOwnCompletionCache[npcID] = nil
     end
+end
+
+function LoreEngine.GetSpeciesMatchSource(npcID)
+    if npcID == nil then
+        return nil
+    end
+    local resolvedID = (type(npcID) == "number" and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+    return mobToSpeciesMatchSource[resolvedID] or mobToSpeciesMatchSource[npcID]
 end
 
 -- =========================================================================
@@ -487,6 +498,8 @@ end
 --   1. Explicit link from Lore/Zones/*.lua (`named.species`, including alias/name-matched entries)
 --   2. Explicit `npcIDs` list on a Species entry
 --   3. Longest matching keyword from `species.keywords` on the mob's name (filtered by `creatureTypes` / `excludeKeywords`)
+--   4. 3D Model Rig fallback (`NS.CreatureSpecies.Resolve` via persisted `modelFileID` / `displayID`,
+--      filtered by living-mortal Humanoid guard, `creatureTypes`, and `excludeKeywords`)
 function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
     local lore = NS.Lore
     if not lore then
@@ -514,6 +527,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
             if npcID then
                 mobToSpeciesCache[npcID] = sp
                 mobToSpeciesCacheName[npcID] = resolvedName
+                mobToSpeciesMatchSource[npcID] = "named"
             end
             return Normalize(sp)
         end
@@ -526,16 +540,18 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
         local sp = speciesByNpcID[npcID]
         mobToSpeciesCache[npcID] = sp
         mobToSpeciesCacheName[npcID] = resolvedName
+        mobToSpeciesMatchSource[npcID] = "npcID"
         return Normalize(sp)
     end
 
     local lowerName = type(resolvedName) == "string" and resolvedName:lower() or ""
+    local mobType = creatureTypeOverride or GetMobCreatureType(npcID)
+    local lowerType = (type(mobType) == "string" and mobType ~= "") and mobType:lower() or nil
     local bestSpecies = nil
     local bestScore = 0
+    local matchSource = nil
 
     if lowerName ~= "" then
-        local mobType = creatureTypeOverride or GetMobCreatureType(npcID)
-        local lowerType = (type(mobType) == "string" and mobType ~= "") and mobType:lower() or nil
         local checked = {}
 
         local function EvaluateCandidateList(list)
@@ -565,6 +581,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
                                     if kw.len > bestScore and (lowerName == kw.lower or lowerName:find(kw.pattern) ~= nil) then
                                         bestSpecies = species
                                         bestScore = kw.len
+                                        matchSource = "keyword"
                                     end
                                 end
                             end
@@ -575,6 +592,7 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
                                 if subLen and subLen > bestScore then
                                     bestSpecies = species
                                     bestScore = subLen
+                                    matchSource = "keyword"
                                 end
                             end
                         end
@@ -592,11 +610,120 @@ function LoreEngine.ResolveSpeciesForMob(npcID, mobName, creatureTypeOverride)
         end
     end
 
+    -- Tier 4: 3D Model Rig fallback (CreatureModelData FileDataID / CreatureDisplayInfo ID).
+    -- Covers un-wikied current-patch creatures whose names don't match legacy keywords.
+    if not bestSpecies and npcID and NS.CreatureSpecies and NS.CreatureSpecies.Resolve and NS.db then
+        local resolvedID = (type(npcID) == "number" and NS.ResolveCanonicalNpcID and NS.ResolveCanonicalNpcID(npcID)) or npcID
+        local entry = NS.db[resolvedID] or NS.db[npcID]
+        if type(entry) == "table" then
+            local dispID = entry.displayID
+            local fileID = entry.modelFileID
+            if (type(fileID) == "number" and fileID > 0) or (type(dispID) == "number" and dispID > 0) then
+                local rigSpeciesID, humanoidOnly, rigSource = NS.CreatureSpecies.Resolve(dispID, fileID)
+                if rigSpeciesID then
+                    local sp = LoreEngine.GetSpecies(rigSpeciesID)
+                    if sp then
+                        local humanoidOK = (not humanoidOnly) or (not lowerType) or (lowerType == "humanoid")
+                        local mc = GetSpeciesMatchCache(sp)
+                        local typeOK = (not mc.allowedTypes) or (not lowerType) or (mc.allowedTypes[lowerType] == true)
+                        local excluded = false
+                        if humanoidOK and typeOK and lowerName ~= "" and mc.excludes then
+                            for _, ex in ipairs(mc.excludes) do
+                                if lowerName == ex.lower or lowerName:find(ex.pattern) ~= nil then
+                                    excluded = true
+                                    break
+                                end
+                            end
+                        end
+                        if humanoidOK and typeOK and not excluded then
+                            bestSpecies = sp
+                            matchSource = rigSource or "model"
+                        end
+                    end
+                end
+            end
+        end
+    end
+
     if npcID then
         mobToSpeciesCache[npcID] = bestSpecies or false
         mobToSpeciesCacheName[npcID] = resolvedName
+        mobToSpeciesMatchSource[npcID] = matchSource
     end
     return Normalize(bestSpecies)
+end
+
+-- Called when a creature's displayID or modelFileID is newly captured after combat or model load.
+-- If the mob previously had no Species match, re-evaluates Tier 4 rig matching, refreshes cached
+-- species stats & accolades, and (for fresh kills) emits any newly unlocked Species lore toasts.
+function LoreEngine.OnCreatureModelCaptured(npcID, entry, hadSpeciesBefore, allowToasts)
+    if not npcID or type(entry) ~= "table" or hadSpeciesBefore then
+        return nil
+    end
+
+    local statsWereBuilt = allSpeciesStatsBuilt
+    LoreEngine.InvalidateMobSpecies(npcID)
+    local newSpecies = LoreEngine.ResolveSpeciesForMob(npcID, entry.name)
+    if not newSpecies or not newSpecies.id then
+        return nil
+    end
+
+    local beforeSnap = nil
+    if allowToasts and statsWereBuilt then
+        beforeSnap = LoreEngine.SnapshotSpeciesUnlocks(newSpecies.id)
+    end
+
+    -- Refresh per-species stats & completion caches so the newly linked mob counts immediately.
+    LoreEngine.InvalidateCache(false)
+
+    if allowToasts and beforeSnap then
+        local newUnlocks = LoreEngine.DiffSpeciesUnlocks(newSpecies.id, beforeSnap, true)
+        local spTitle = newSpecies.title or "Species"
+        for _, unlock in ipairs(newUnlocks) do
+            unlock.npcID = npcID
+            local unreadLabel
+            local debugTag
+            if unlock.kind == "subgroup" then
+                unreadLabel = string.format("%s (%s)", unlock.title or "Sub-group", spTitle)
+                debugTag = "Group"
+            elseif unlock.kind == "history" then
+                unreadLabel = string.format("History: %s (%s)", unlock.title or "Archive", spTitle)
+                debugTag = "History"
+            else
+                unreadLabel = string.format("%s: %s", spTitle, unlock.title or "Field Notes")
+                debugTag = "Field Notes"
+            end
+            if NS.MarkUnreadDiscovery then
+                NS.MarkUnreadDiscovery(npcID, unreadLabel)
+            end
+            if NS.ChatDebug then
+                NS.ChatDebug(debugTag, unreadLabel)
+            end
+            if NS.UI and NS.UI.Toast and NS.UI.Toast.Enqueue then
+                NS.UI.Toast.Enqueue(unlock)
+            end
+        end
+    end
+
+    if NS.ChatDebug then
+        local src = LoreEngine.GetSpeciesMatchSource(npcID) or "rig"
+        NS.ChatDebug("Rig Match", string.format("%s -> %s (%s)", entry.name or tostring(npcID), newSpecies.title or newSpecies.id, src))
+    end
+
+    if NS.Accolades then
+        if NS.Accolades.MarkMobDirty then
+            NS.Accolades.MarkMobDirty(npcID)
+        end
+        if NS.Accolades.Evaluate then
+            NS.Accolades.Evaluate()
+        end
+    end
+
+    if NS.UpdateUI then
+        NS.UpdateUI()
+    end
+
+    return newSpecies
 end
 
 function LoreEngine.GetSpecies(speciesID)
