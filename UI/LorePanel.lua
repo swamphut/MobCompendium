@@ -28,7 +28,14 @@ local MISSING_CREATURE_LORE_NOTES = {
     "Neither tavern rumor nor expedition ledger speaks of this particular foe by name. Until a dedicated chronicle is scribed, rely on what the archives know of its kind below.",
 }
 
-local function PickMissingCreatureLoreNote(npcID, mobName)
+local MISSING_CREATURE_NO_SPECIES_NOTES = {
+    "The Grand Archives hold no chronicle of this creature or its kind yet. Only the techniques you have witnessed firsthand in combat are recorded below.",
+    "No scholar of Dalaran or the Explorers' League has catalogued this foe yet. Until an archive entry is penned, your own combat observations stand in its place below.",
+    "This creature's page remains uninked in the archives, with no known kin on file. What little is known comes solely from your field observations below.",
+}
+
+local function PickMissingCreatureLoreNote(npcID, mobName, hasSpecies)
+    local pool = (hasSpecies == false) and MISSING_CREATURE_NO_SPECIES_NOTES or MISSING_CREATURE_LORE_NOTES
     local seed = 0
     if type(npcID) == "number" then
         seed = math.abs(math.floor(npcID))
@@ -37,7 +44,7 @@ local function PickMissingCreatureLoreNote(npcID, mobName)
             seed = seed + mobName:byte(i) * i
         end
     end
-    return MISSING_CREATURE_LORE_NOTES[(seed % #MISSING_CREATURE_LORE_NOTES) + 1]
+    return pool[(seed % #pool) + 1]
 end
 
 local container, scrollFrame, scrollChild, backBar, backBtn, backLabel
@@ -754,9 +761,9 @@ function LorePanel.Render(resetScroll)
         y = y + h + BLOCK_GAP
     end
 
-    local function PlaceMissingCreatureLore(mobName, metaText, seedID)
+    local function PlaceMissingCreatureLore(mobName, metaText, seedID, hasSpecies)
         PlaceHeader(mobName, "Uncharted Specimen", metaText, false)
-        PlaceNoticeCard("No Individual Chronicle", PickMissingCreatureLoreNote(seedID, mobName))
+        PlaceNoticeCard("No Individual Chronicle", PickMissingCreatureLoreNote(seedID, mobName, hasSpecies))
     end
 
     local function RefreshAfterInsightSpend()
@@ -807,8 +814,10 @@ function LorePanel.Render(resetScroll)
         }
     end
 
-    local function PlaceAbilities(keyPrefix, evaluatedAbilities, observedCount, totalCount, insightContext)
-        if type(evaluatedAbilities) ~= "table" or totalCount == 0 then
+    local function PlaceAbilities(keyPrefix, evaluatedAbilities, observedCount, totalCount, insightContext, extraObservedAbilities)
+        local curatedTotal = (type(evaluatedAbilities) == "table" and totalCount) or 0
+        local extraCount = (type(extraObservedAbilities) == "table") and #extraObservedAbilities or 0
+        if curatedTotal == 0 and extraCount == 0 then
             return
         end
 
@@ -827,10 +836,23 @@ function LorePanel.Render(resetScroll)
         btn.label:SetPoint("RIGHT", -6, 0)
 
         local prefix = isOpen and "- " or "+ "
-        local countTag = string.format(" (%d/%d)", observedCount or 0, totalCount)
-        btn.label:SetText(prefix .. "Abilities" .. countTag)
-        if observedCount and observedCount > 0 then
-            btn.accent:SetColorTexture(0.38, 0.85, 0.98, isOpen and 0.95 or 0.5)
+        local headerLabel
+        if curatedTotal > 0 and extraCount > 0 then
+            headerLabel = string.format("%sAbilities (%d/%d + %d)", prefix, observedCount or 0, curatedTotal, extraCount)
+        elseif curatedTotal > 0 then
+            headerLabel = string.format("%sAbilities (%d/%d)", prefix, observedCount or 0, curatedTotal)
+        else
+            headerLabel = string.format("%sObserved Abilities (%d)", prefix, extraCount)
+        end
+        btn.label:SetText(headerLabel)
+
+        local anyObserved = ((observedCount or 0) > 0) or (extraCount > 0)
+        if anyObserved then
+            if curatedTotal == 0 then
+                btn.accent:SetColorTexture(0.32, 0.86, 0.72, isOpen and 0.95 or 0.5)
+            else
+                btn.accent:SetColorTexture(0.38, 0.85, 0.98, isOpen and 0.95 or 0.5)
+            end
             btn.label:SetTextColor(1, 0.88, 0.45)
         else
             btn.accent:SetColorTexture(0.55, 0.55, 0.62, 0.65)
@@ -846,10 +868,23 @@ function LorePanel.Render(resetScroll)
         btn:SetScript("OnEnter", function(self)
             GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
             GameTooltip:SetText("Observed Combat Abilities", 1, 0.82, 0)
-            GameTooltip:AddLine(
-                "Abilities unlock when witnessed in combat, uncovered through repeated encounters, or studied with a zone Field Insight.",
-                0.85, 0.85, 0.85, true
-            )
+            if curatedTotal > 0 then
+                GameTooltip:AddLine(
+                    "Abilities unlock when witnessed in combat, uncovered through repeated encounters, or studied with a zone Field Insight.",
+                    0.85, 0.85, 0.85, true
+                )
+                if extraCount > 0 then
+                    GameTooltip:AddLine(
+                        string.format("Also includes %d additional %s recorded directly from combat.", extraCount, extraCount == 1 and "ability" or "abilities"),
+                        0.45, 0.88, 0.78, true
+                    )
+                end
+            else
+                GameTooltip:AddLine(
+                    "Abilities recorded firsthand from your combat encounters with this creature.",
+                    0.85, 0.85, 0.85, true
+                )
+            end
             GameTooltip:Show()
         end)
         btn:SetScript("OnLeave", function()
@@ -866,7 +901,19 @@ function LorePanel.Render(resetScroll)
             and (insightInfo.charges or 0) >= 1
 
         if isOpen then
-            for _, item in ipairs(evaluatedAbilities) do
+            local combined = {}
+            if curatedTotal > 0 then
+                for _, item in ipairs(evaluatedAbilities) do
+                    table.insert(combined, item)
+                end
+            end
+            if extraCount > 0 then
+                for _, item in ipairs(extraObservedAbilities) do
+                    table.insert(combined, item)
+                end
+            end
+
+            for _, item in ipairs(combined) do
                 usedAbilities = usedAbilities + 1
                 local row = AcquireAbilityRow(usedAbilities)
                 row:ClearAllPoints()
@@ -878,7 +925,11 @@ function LorePanel.Render(resetScroll)
 
                 if item.observed then
                     row.bg:SetColorTexture(0.12, 0.14, 0.18, 0.65)
-                    row.accent:SetColorTexture(0.38, 0.85, 0.98, 0.9)
+                    if item.isDynamicObserved then
+                        row.accent:SetColorTexture(0.32, 0.86, 0.72, 0.9)
+                    else
+                        row.accent:SetColorTexture(0.38, 0.85, 0.98, 0.9)
+                    end
                     row.title:SetText(item.name)
                     row.title:SetTextColor(1, 0.82, 0)
 
@@ -900,6 +951,10 @@ function LorePanel.Render(resetScroll)
                         if item.spellID then
                             GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
                             GameTooltip:SetSpellByID(item.spellID)
+                            if item.isDynamicObserved then
+                                GameTooltip:AddLine(" ")
+                                GameTooltip:AddLine("Observed in combat", 0.45, 0.88, 0.78)
+                            end
                             GameTooltip:Show()
                         end
                     end)
@@ -1375,15 +1430,25 @@ function LorePanel.Render(resetScroll)
             PlaceHeader(bundle.named.name, bundle.named.subtitle, metaText, false)
             PlaceFacts(bundle.named.facts)
             PlaceRichText(bundle.named.summary)
-            PlaceAbilities("npc:" .. tostring(currentView.npcID), bundle.namedAbilities, bundle.namedAbilitiesObserved, bundle.namedAbilitiesTotal, namedInsightCtx)
+            PlaceAbilities(
+                "npc:" .. tostring(currentView.npcID),
+                bundle.namedAbilities,
+                bundle.namedAbilitiesObserved,
+                bundle.namedAbilitiesTotal,
+                namedInsightCtx,
+                bundle.extraObservedAbilities
+            )
             PlaceSections("npc:" .. tostring(currentView.npcID), bundle.namedSections, namedInsightCtx)
             AddSource(bundle.named.source)
-        elseif bundle.species then
+        elseif bundle.species or (bundle.extraObservedAbilitiesCount or 0) > 0 then
             local mobName = (bundle.mobData and bundle.mobData.name)
                 or (type(currentView.npcID) == "string" and currentView.npcID)
                 or "Unknown Creature"
             local metaText = bundle.mobKills > 0 and ("Recorded kills: " .. bundle.mobKills) or nil
-            PlaceMissingCreatureLore(mobName, metaText, bundle.resolvedNpcID or currentView.npcID)
+            PlaceMissingCreatureLore(mobName, metaText, bundle.resolvedNpcID or currentView.npcID, bundle.species ~= nil)
+            if (bundle.extraObservedAbilitiesCount or 0) > 0 then
+                PlaceAbilities("npc:" .. tostring(currentView.npcID), nil, 0, 0, nil, bundle.extraObservedAbilities)
+            end
         end
 
         if bundle.species then
@@ -1464,12 +1529,22 @@ function LorePanel.Render(resetScroll)
             PlaceHeader(bundle.named.name, bundle.named.subtitle, nil, false)
             PlaceFacts(bundle.named.facts)
             PlaceRichText(bundle.named.summary)
-            PlaceAbilities("npc:" .. tostring(currentView.npcID), bundle.namedAbilities, bundle.namedAbilitiesObserved, bundle.namedAbilitiesTotal, namedInsightCtx)
+            PlaceAbilities(
+                "npc:" .. tostring(currentView.npcID),
+                bundle.namedAbilities,
+                bundle.namedAbilitiesObserved,
+                bundle.namedAbilitiesTotal,
+                namedInsightCtx,
+                bundle.extraObservedAbilities
+            )
             PlaceSections("npc:" .. tostring(currentView.npcID), bundle.namedSections, namedInsightCtx)
             AddSource(bundle.named.source)
-        elseif bundle.species then
+        elseif bundle.species or (bundle.extraObservedAbilitiesCount or 0) > 0 then
             local mobName = (bundle.mobData and bundle.mobData.name) or "Unknown Creature"
-            PlaceMissingCreatureLore(mobName, nil, bundle.resolvedNpcID or currentView.npcID)
+            PlaceMissingCreatureLore(mobName, nil, bundle.resolvedNpcID or currentView.npcID, bundle.species ~= nil)
+            if (bundle.extraObservedAbilitiesCount or 0) > 0 then
+                PlaceAbilities("npc:" .. tostring(currentView.npcID), nil, 0, 0, nil, bundle.extraObservedAbilities)
+            end
         end
 
         if bundle.species then
@@ -1514,7 +1589,7 @@ function LorePanel.Render(resetScroll)
             AddSource(bundle.species.source)
         end
 
-        if devDebug and bundle.species and not bundle.named and currentView.npcID then
+        if devDebug and not bundle.named and currentView.npcID then
             local mobName = bundle.mobData and bundle.mobData.name
             if type(mobName) == "string" and mobName ~= "" and mobName ~= "Unknown (Looted)" then
                 local safeName = mobName:gsub('"', '\\"')

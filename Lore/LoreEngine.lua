@@ -1854,6 +1854,94 @@ function LoreEngine.EvaluateAbilities(entry, npcID)
     return results, observedCount, #results
 end
 
+-- Builds dynamic ability entries from `NS.db[npcID].spells` for any observed combat spells
+-- that are NOT already represented in the creature's curated `Lore/Zones/*.lua` abilities.
+-- Never mutates zone files or affects curated completion/Field Insight counts.
+function LoreEngine.EvaluateObservedExtraAbilities(named, npcID, curatedAbilities)
+    local extras = {}
+    local mobData = LoreEngine.FindDBEntryForNpcID(npcID)
+    if not mobData or type(mobData.spells) ~= "table" then
+        return extras
+    end
+
+    local seenIDs = {}
+    local seenNames = {}
+
+    local function MarkSeen(spellID, fallbackName)
+        if type(spellID) == "number" and spellID > 0 then
+            seenIDs[spellID] = true
+            local info = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
+            if info and type(info.name) == "string" and info.name ~= "" then
+                seenNames[info.name:lower()] = true
+            end
+        end
+        if type(fallbackName) == "string" and fallbackName ~= "" then
+            seenNames[fallbackName:lower()] = true
+        end
+    end
+
+    if type(curatedAbilities) == "table" then
+        for _, item in ipairs(curatedAbilities) do
+            MarkSeen(item.spellID, item.name)
+            if type(item.ability) == "table" then
+                MarkSeen(item.ability.spellID, item.ability.name)
+            end
+        end
+    elseif named and type(named.abilities) == "table" then
+        for _, ab in ipairs(named.abilities) do
+            MarkSeen(ab.spellID, ab.name)
+        end
+    end
+
+    for spellID, recorded in pairs(mobData.spells) do
+        if recorded and type(spellID) == "number" and spellID > 0 and not seenIDs[spellID] then
+            local info = C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(spellID)
+            local spellName = info and info.name
+            if NS.IsSafe and not NS.IsSafe(spellName) then
+                spellName = nil
+            end
+            if type(spellName) == "string" and spellName ~= "" then
+                local lowerName = spellName:lower()
+                if not seenNames[lowerName] then
+                    seenIDs[spellID] = true
+                    seenNames[lowerName] = true
+
+                    local desc = ""
+                    if C_Spell and C_Spell.GetSpellDescription then
+                        local ok, rawDesc = pcall(C_Spell.GetSpellDescription, spellID)
+                        if ok and (not NS.IsSafe or NS.IsSafe(rawDesc)) and type(rawDesc) == "string" then
+                            desc = rawDesc:match("^%s*(.-)%s*$") or ""
+                        end
+                    end
+                    if desc == "" and C_Spell and C_Spell.RequestLoadSpellData then
+                        pcall(C_Spell.RequestLoadSpellData, spellID)
+                    end
+
+                    table.insert(extras, {
+                        spellID = spellID,
+                        name = spellName,
+                        text = desc,
+                        observed = true,
+                        method = "observed",
+                        isDynamicObserved = true,
+                    })
+                end
+            end
+        end
+    end
+
+    table.sort(extras, function(a, b)
+        local la = a.name:lower()
+        local lb = b.name:lower()
+        if la ~= lb then
+            return la < lb
+        end
+        return (a.spellID or 0) < (b.spellID or 0)
+    end)
+
+    return extras
+end
+
 -- Persists any newly earned Study Milestone unlocks into `mobData.studyUnlocks` and backfills
 -- `mobData.spells` so studied abilities never cascade on later kills and appear in SpellList/search.
 function LoreEngine.SyncMobStudyUnlocks(npcID, mobName, filterParent, filterZone)
@@ -2532,6 +2620,7 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
     }
 
     local namedAbilities, namedAbilitiesObserved, namedAbilitiesTotal = LoreEngine.EvaluateAbilities(named, npcID)
+    local extraObservedAbilities = LoreEngine.EvaluateObservedExtraAbilities(named, effectiveID, namedAbilities)
 
     local insightSections = mobData and mobData.insightUnlocks and mobData.insightUnlocks.sections or nil
     local namedSections = named and LoreEngine.EvaluateSections(named, mobSectionStats, filterParent, filterZone, insightSections) or {}
@@ -2565,6 +2654,8 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
         namedAbilities = namedAbilities,
         namedAbilitiesObserved = namedAbilitiesObserved,
         namedAbilitiesTotal = namedAbilitiesTotal,
+        extraObservedAbilities = extraObservedAbilities,
+        extraObservedAbilitiesCount = #extraObservedAbilities,
         namedSections = namedSections,
         speciesSections = speciesSections,
         speciesSubgroups = speciesSubgroups,
@@ -2577,7 +2668,7 @@ function LoreEngine.ResolveMobLore(npcID, filterParent, filterZone, isInstanceHi
         filterParent = filterParent,
         filterZone = filterZone,
         isInstance = isInstanceHint,
-        hasAnyLore = (named ~= nil or species ~= nil),
+        hasAnyLore = (named ~= nil or species ~= nil or #extraObservedAbilities > 0),
     }
 end
 
